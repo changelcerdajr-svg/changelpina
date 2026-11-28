@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 16.9 de 28 | corridas: 395
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 16.9 de 28 | corridas: 396
 - Capital inicial: $1,000.00 | valor actual: $1,001.64 | P&L: $+1.64 (+0.16%)
-- Efectivo libre: $403.56 | en ordenes abiertas: $393.46 (8) | en posiciones: $208.06 (5)
+- Efectivo libre: $404.27 | en ordenes abiertas: $342.74 (7) | en posiciones: $258.07 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 672 colocadas, 147 llenadas, 368 tocadas sin llenarse (sorteo 30%), 149 expiradas
+- Ordenes virtuales: 674 colocadas, 148 llenadas, 369 tocadas sin llenarse (sorteo 30%), 150 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,25 +34,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.26 | 99.4c | 95.5c | deportes_previo |  | Spread: Yellow-Red KV Mechelen (-3.5) |
 | $5.60 | 97.3c | 84.7c | deportes_previo |  | Cercle Brugge vs. Yellow-Red KV Mechelen: O/U 6.5 |
 | $50.26 | 99.0c | 97.0c | deportes_previo |  | Spread: LKP Motor Lublin (-3.5) |
+| $50.01 | 99.8c | 99.8c | otros_cierre |  | Will the next Gemini Flash-Lite model (3.6+) be released on November 28, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6381 | abiertas: 469 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6412 | abiertas: 452 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1810 | 98.73c | 99.39% | +0.67 pts | +0.31 a +1.02 | 11 |
 | cripto_cierre | tocadas | 1253 | 98.55c | 99.12% | +0.58 pts | +0.06 a +1.09 | 11 |
-| deportes_previo | todas | 3624 | 98.30c | 98.52% | +0.22 pts | -0.17 a +0.61 | 55 |
-| deportes_previo | tocadas | 2988 | 98.27c | 98.44% | +0.17 pts | -0.27 a +0.61 | 48 |
+| deportes_previo | todas | 3655 | 98.30c | 98.54% | +0.24 pts | -0.15 a +0.62 | 55 |
+| deportes_previo | tocadas | 3010 | 98.27c | 98.46% | +0.19 pts | -0.25 a +0.62 | 48 |
 | otros_cierre | todas | 837 | 98.86c | 99.40% | +0.54 pts | +0.02 a +1.07 | 5 |
 | otros_cierre | tocadas | 542 | 98.69c | 99.08% | +0.38 pts | -0.43 a +1.19 | 5 |
 | post_fin_95_97 | todas | 110 | 95.91c | 91.82% | -4.09 pts | -9.24 a +1.06 | 9 |
 | post_fin_95_97 | tocadas | 98 | 95.92c | 90.82% | -5.11 pts | -10.85 a +0.64 | 9 |
-| TOTAL | todas | 6381 | 98.45c | 98.77% | +0.32 pts | +0.05 a +0.58 | 80 |
-| TOTAL | tocadas | 4881 | 98.34c | 98.54% | +0.19 pts | -0.14 a +0.53 | 73 |
+| TOTAL | todas | 6412 | 98.45c | 98.78% | +0.32 pts | +0.06 a +0.59 | 80 |
+| TOTAL | tocadas | 4903 | 98.34c | 98.54% | +0.20 pts | -0.13 a +0.53 | 73 |
 
 Peores casos del registro sombra:
 
