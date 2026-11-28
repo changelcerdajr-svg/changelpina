@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 404.2711,
+ "cash": 404.4478,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "3930607-1795856467",
-   "id": "3930607",
-   "q": "Will Ben Carroll be the next Premier of Victoria?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "920856",
-   "side": 1,
-   "token": "6750143551418409101573409983851096167728153251204843858916066116041716379227",
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.98,
-   "ask": 0.999,
-   "shares": 50.8179,
-   "cost": 50.2589,
-   "ts": 1795856467.688461,
-   "end_ts": 1795928340.0,
-   "hours": 19.96,
-   "liq": 8225
-  },
   {
    "oid": "7233227-1795878068",
    "id": "7233227",
@@ -149,6 +128,27 @@
    "end_ts": 1795928400.0,
    "hours": 8.98,
    "liq": 10654
+  },
+  {
+   "oid": "6364898-1795899669",
+   "id": "6364898",
+   "q": "Will the next Claude Opus model (5.6+) be released on November 28, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1274168",
+   "side": 1,
+   "token": "11140998841480465526987896832604782350619247895622300794446536409054675399108",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.993,
+   "ask": 0.998,
+   "shares": 50.3338,
+   "cost": 50.0822,
+   "ts": 1795899669.72132,
+   "end_ts": 1795928340.0,
+   "hours": 7.96,
+   "liq": 4092
   }
  ],
  "positions": [
@@ -298,7 +298,9 @@
    "hours": 13.96,
    "liq": 3410,
    "fill_ts": 1795896071.351064,
-   "mark": 0.998
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -9665,13 +9667,26 @@
    "placed": 2,
    "shadow_open": 452,
    "shadow_closed": 31
+  },
+  {
+   "ts": "2026-11-28T21:02:35Z",
+   "equity": 1001.64,
+   "cash": 404.45,
+   "orders": 7,
+   "positions": 6,
+   "closed": 142,
+   "scanned": 19783,
+   "candidates": 186,
+   "placed": 1,
+   "shadow_open": 455,
+   "shadow_closed": 20
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 674,
+  "placed": 675,
   "filled": 148,
-  "expired": 150,
+  "expired": 151,
   "touched_not_filled": 369
  },
  "shadow": [
@@ -9962,19 +9977,6 @@
    "touched": 1
   },
   {
-   "id": "7031174",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "22674997320757335758522618354601367901400540818045951620642154697195713458570",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1795777270,
-   "end_ts": 1795885200,
-   "q": "VCU Rams vs. Ohio State Buckeyes (W)",
-   "touched": 1
-  },
-  {
    "id": "7031233",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10167,19 +10169,6 @@
    "ts": 1795792283,
    "end_ts": 1795895100,
    "q": "Paris Saint-Germain FC vs. FC Lorient: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7243145",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "104984954545711154795787893796607134589992501626936245519436888960544661755721",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1795795272,
-   "end_ts": 1795879800,
-   "q": "Will FC Emmen win on 2026-11-28?",
    "touched": 1
   },
   {
@@ -11964,149 +11953,6 @@
    "touched": 1
   },
   {
-   "id": "7233962",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "107371926401990975557958090394544830313674900811825687345627485457366846701534",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: SS Monopoli (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7233963",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "40152652043514036748304600013128023313464174561379263281641550452796861528888",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: US Salernitana (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7233999",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "109736625930748275401618295582467725556280709774776631835902558655942191572456",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: AS Giana Erminio (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234000",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75642512411624249902650908422929332385843924937453211353397201158246535915386",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: US Pergolettese Crema (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234043",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "19159572461299650902395022089738100293624295981999171991503670738035261159992",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: ACD Ospitaletto (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234046",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "102996656328606469947437836777317744840253579492520758023065710886109517270026",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: Union Brescia (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234081",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "2060563893032720243417725420107920375160002886861917889939204653207472860812",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795883400,
-   "q": "Spread: Calcio Desenzano (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234328",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "83570602107009530664624514784725654113600194975514929919943969074500786601919",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795885200,
-   "q": "Spread: Hapoel Petah Tikva FC (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234330",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44496456237503776921334929017019572332622308874068231863065732515193324349609",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795885200,
-   "q": "Spread: Hapoel Petah Tikva FC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234332",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "92081994384400513719969688318037175218641176218811141494207017030608709891606",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795885200,
-   "q": "Spread: Hapoel Petah Tikva FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7234337",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "96434477155591567316015647973330770705285493452429665207355747082238719761365",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795885200,
-   "q": "Maccabi Tel Aviv FC vs. Hapoel Petah Tikva FC: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "7221214",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -12588,32 +12434,6 @@
    "touched": 1
   },
   {
-   "id": "7233914",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105039398164883215058383829760941705571023561450372830525962082992063179598039",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1795849266,
-   "end_ts": 1795883400,
-   "q": "Spread: Cosenza Calcio (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7233936",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "109160271922042227452124572880362778628159091460826877386972677454834725693600",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1795849266,
-   "end_ts": 1795883400,
-   "q": "ASD Sorrento 1945 vs. Cosenza Calcio: O/U 5.5",
-   "touched": 1
-  },
-  {
    "id": "7207282",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -12939,71 +12759,6 @@
    "touched": 1
   },
   {
-   "id": "7232500",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44218740335893968151348279704178738756199509856722895896375038726361429525408",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1795856467,
-   "end_ts": 1795879800,
-   "q": "Hapoel Ramat Gan Givatayim FC vs. Hapoel Ironi Kiryat Shmona FC: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7233232",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "80076866389055522180291564714855735728217748681761774700201110291237790143487",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1795856467,
-   "end_ts": 1795885200,
-   "q": "Will the price of Ethereum be above $1,700 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7233259",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "52295859940608752502820271183315029612381320022535599012998682221513470876396",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795856467,
-   "end_ts": 1795885200,
-   "q": "Will the price of Ethereum be between $1,700 and $1,800 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7233917",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "42195639655738352705313516687777926427016393161363082592716209717662241380375",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795856467,
-   "end_ts": 1795883400,
-   "q": "Spread: Cosenza Calcio (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7233964",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "21659107019254904230380840626200144162861913566259842582329581482568599780030",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795856467,
-   "end_ts": 1795883400,
-   "q": "Spread: SS Monopoli (-3.5)",
-   "touched": null
-  },
-  {
    "id": "7390274",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13014,7 +12769,7 @@
    "ts": 1795856467,
    "end_ts": 1795906800,
    "q": "CA Vélez Sarsfield vs. CA Independiente: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7344326",
@@ -13027,7 +12782,7 @@
    "ts": 1795856467,
    "end_ts": 1795912200,
    "q": "Independiente Santa Fe vs. Atlético Nacional: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6651522",
@@ -13040,7 +12795,7 @@
    "ts": 1795856467,
    "end_ts": 1795928340,
    "q": "Will Chuang Ching-cheng win Hsinchu City and Cheng Chao-fang win Hsinchu County?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411784",
@@ -13053,7 +12808,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Ethereum reach $2,000 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411806",
@@ -13066,7 +12821,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana reach $95 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411807",
@@ -13079,7 +12834,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana reach $90 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411808",
@@ -13092,7 +12847,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana reach $85 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411809",
@@ -13105,7 +12860,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana reach $80 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411812",
@@ -13118,7 +12873,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana dip to $65 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411813",
@@ -13131,7 +12886,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana dip to $60 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411814",
@@ -13144,7 +12899,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana dip to $55 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411815",
@@ -13157,7 +12912,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will Solana dip to $50 on November 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7411826",
@@ -13170,7 +12925,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP reach $1.15 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411827",
@@ -13183,7 +12938,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP reach $1.10 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411828",
@@ -13196,7 +12951,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP reach $1.05 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411832",
@@ -13209,7 +12964,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP dip to $0.85 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411833",
@@ -13222,7 +12977,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP dip to $0.80 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411834",
@@ -13235,7 +12990,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP dip to $0.75 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411835",
@@ -13248,7 +13003,7 @@
    "ts": 1795856467,
    "end_ts": 1795928400,
    "q": "Will XRP dip to $0.70 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7228879",
@@ -13261,7 +13016,7 @@
    "ts": 1795856467,
    "end_ts": 1795960800,
    "q": "Spread: US Sassuolo Calcio (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7228881",
@@ -13274,7 +13029,7 @@
    "ts": 1795856467,
    "end_ts": 1795960800,
    "q": "Spread: US Sassuolo Calcio (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7228898",
@@ -13287,7 +13042,7 @@
    "ts": 1795856467,
    "end_ts": 1795960800,
    "q": "US Sassuolo Calcio vs. SSC Napoli: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229246",
@@ -13300,7 +13055,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Sunderland AFC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229248",
@@ -13313,7 +13068,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Sunderland AFC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229260",
@@ -13326,7 +13081,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Sunderland AFC vs. Tottenham Hotspur FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229268",
@@ -13339,7 +13094,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Sunderland AFC vs. Tottenham Hotspur FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229304",
@@ -13352,7 +13107,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Hull City AFC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229307",
@@ -13365,7 +13120,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Hull City AFC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229320",
@@ -13378,7 +13133,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Crystal Palace FC vs. Hull City AFC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229370",
@@ -13391,7 +13146,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Newcastle United FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229373",
@@ -13404,7 +13159,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Newcastle United FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229387",
@@ -13417,7 +13172,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Brighton & Hove Albion FC vs. Newcastle United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229425",
@@ -13430,7 +13185,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: Fulham FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229426",
@@ -13443,7 +13198,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Spread: AFC Bournemouth (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7229437",
@@ -13456,7 +13211,7 @@
    "ts": 1795856467,
    "end_ts": 1795961100,
    "q": "Fulham FC vs. AFC Bournemouth: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7229581",
@@ -13469,7 +13224,7 @@
    "ts": 1795856467,
    "end_ts": 1795962600,
    "q": "Spread: SC Freiburg (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7229615",
@@ -13482,7 +13237,7 @@
    "ts": 1795856467,
    "end_ts": 1795962600,
    "q": "SC Freiburg vs. RB Leipzig: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7051029",
@@ -15549,6 +15304,305 @@
    "ts": 1795896071,
    "end_ts": 1795965300,
    "q": "RCD Mallorca vs. CD Castellón: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7050961",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "115432201724613212190651585898637855813769812619813764879973700186992094628982",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1795899669,
+   "end_ts": 1795887900,
+   "q": "Spread: LSU (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "7051719",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "41352917365897491655993436340865850260378426923846906729973387343015120843453",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795888800,
+   "q": "Spread: Marshall (-7.5)",
+   "touched": null
+  },
+  {
+   "id": "7051720",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "85310967334645165390101037083548258076326394327423754909065424679196233727298",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795888800,
+   "q": "Spread: Marshall (-6.5)",
+   "touched": null
+  },
+  {
+   "id": "7295082",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "25416826265333771441151592308946826000151465074127918208733902219243732530238",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1795899669,
+   "end_ts": 1795887900,
+   "q": "Spread: LSU (-21.5)",
+   "touched": null
+  },
+  {
+   "id": "7411752",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "51486390578430814479515493831909580628202349066206263688007917655545806711400",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795928400,
+   "q": "Will Bitcoin reach $61,000 on November 28?",
+   "touched": null
+  },
+  {
+   "id": "7231632",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "113463535005545740289303964572891430849662541868867948282902656880880683135790",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795968900,
+   "q": "Spread: Stade Rennais FC 1901 (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7235494",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "26574432084339765317276034252298730769012469488459356107577424656888452123755",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795971600,
+   "q": "AS Roma vs. AC Monza: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7251943",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "39811228892896580860341956699748292662699233485083173432543687669558130578225",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795975200,
+   "q": "Gil Vicente FC vs. Estoril Praia: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7260586",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "62912032519933655799117824326250827745835571082373779155846420154679252702260",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795971600,
+   "q": "Will the price of Solana be above $75 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7058048",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "74545917071564462647845278114082753441853797251855752407122880655599640499617",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795982400,
+   "q": "Tennessee State Tigers vs. Oklahoma State Cowboys",
+   "touched": null
+  },
+  {
+   "id": "7251894",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "81885209696235250576476520327395529584005871397866728797698286672611913761083",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795984200,
+   "q": "FC Porto vs. Sporting CP: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7428254",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "89061577556463723925196925119583129931037681103666216453147684217544601984885",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795978800,
+   "q": "NEC vs. FC Twente: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7270197",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58108683580788987660282321225255521202949294143498496301261800943259612070374",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Club Guarani Asuncion win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270198",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "63127527013099579086585951641877099795464759492538152116455526156606626562842",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Club Guarani Asuncion vs. Sportivo Trinidense end in a draw?",
+   "touched": null
+  },
+  {
+   "id": "7270199",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "72355108477880757757890163789859570044996514736917237628127163982021423052690",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Sportivo Trinidense win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270204",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "12883928849662645147085402768200826606478774613685587544839537227100735789174",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Club Olimpia vs. Sportivo San Lorenzo end in a draw?",
+   "touched": null
+  },
+  {
+   "id": "7270206",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "32863523917518982764766683865004718190641174609429387335392237822372718059090",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Sportivo Ameliano win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270207",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "96054691530485610358341254538130213672930631946441375967201390074556376334994",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Sportivo Ameliano vs. Libertad Asuncion end in a draw?",
+   "touched": null
+  },
+  {
+   "id": "7270208",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "42164189563151299520965511510815054577966697399474769442692191887858733787101",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Libertad Asuncion win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270209",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14619091700086248492820558385199105989338375422987415028338784000409230579163",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Rubio Nu win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270210",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "4719804391829638403724972187989070119766143809723833774722624418425848192589",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Rubio Nu vs. Cerro Porteno end in a draw?",
+   "touched": null
+  },
+  {
+   "id": "7270211",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "39872977384760150958209709794939931855593228006664067747778428151148276065917",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will Cerro Porteno win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270213",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "70490423002660964739675316247289858419369989779311115926332517784371901247004",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1795899669,
+   "end_ts": 1795989600,
+   "q": "Will CS 2 de Mayo vs. Nacional Asuncion end in a draw?",
    "touched": null
   }
  ]
