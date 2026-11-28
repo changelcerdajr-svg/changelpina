@@ -269,7 +269,9 @@
    "hours": 6.23,
    "liq": 3272,
    "fill_ts": 1795878068.70508,
-   "mark": 0.994
+   "mark": 0.9535,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7306581-1795870866",
@@ -292,7 +294,9 @@
    "hours": 6.23,
    "liq": 2513,
    "fill_ts": 1795878068.70508,
-   "mark": 0.99
+   "mark": 0.6145,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -9551,6 +9555,19 @@
    "placed": 2,
    "shadow_open": 608,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-11-28T16:02:14Z",
+   "equity": 984.09,
+   "cash": 402.11,
+   "orders": 8,
+   "positions": 5,
+   "closed": 141,
+   "scanned": 21452,
+   "candidates": 168,
+   "placed": 0,
+   "shadow_open": 609,
+   "shadow_closed": 13
   }
  ],
  "halted": false,
@@ -9848,45 +9865,6 @@
    "touched": 1
   },
   {
-   "id": "7196792",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "89676997650353789743449672120427628025421438414189137504065584351944457009774",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1795762864,
-   "end_ts": 1795870800,
-   "q": "Spread: Rayo Vallecano de Madrid (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7196794",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "52114585510518125426495133355719396614983902888274849445238957505021912908642",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795762864,
-   "end_ts": 1795870800,
-   "q": "Spread: Rayo Vallecano de Madrid (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7196806",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44071100980069922234676536720583515045905156664966747254017694861575626037574",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1795762864,
-   "end_ts": 1795870800,
-   "q": "Real Betis Balompié vs. Rayo Vallecano de Madrid: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7201082",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -9939,58 +9917,6 @@
    "touched": 1
   },
   {
-   "id": "7227977",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "26479318871444935076098685198673623122358855078369178194249539078286317768405",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1795766467,
-   "end_ts": 1795867200,
-   "q": "Holstein Kiel vs. 1. FC Kaiserslautern: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7227978",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67544921964343213903150030320314530125172033912180925709798377799220422336107",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1795766467,
-   "end_ts": 1795867200,
-   "q": "Holstein Kiel vs. 1. FC Kaiserslautern: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7228014",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "56331902992123376820038852527382952560727648499006973789069320341201244251035",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795766467,
-   "end_ts": 1795867200,
-   "q": "SG Dynamo Dresden vs. FC St. Pauli 1910: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7228015",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "70328090696067320796708210753849871909174882388379507744678618067147795202435",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795766467,
-   "end_ts": 1795867200,
-   "q": "SG Dynamo Dresden vs. FC St. Pauli 1910: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7276114",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10014,19 +9940,6 @@
    "ts": 1795766467,
    "end_ts": 1795870800,
    "q": "UD Las Palmas vs. FC Andorra: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7196807",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "104291804035754611454254600375176598258976886457953573110694441946889732411015",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795770067,
-   "end_ts": 1795870800,
-   "q": "Real Betis Balompié vs. Rayo Vallecano de Madrid: O/U 8.5",
    "touched": 1
   },
   {
@@ -10313,32 +10226,6 @@
    "ts": 1795770067,
    "end_ts": 1795869000,
    "q": "FC Voluntari vs. FC CFR 1907 Cluj: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7228045",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "115107242712883077799283195971005282113889679809276365733418676886692906965249",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795773665,
-   "end_ts": 1795867200,
-   "q": "Hertha BSC vs. Karlsruher SC: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7228052",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "100949928266659894554464976697957367349806938854770308950233121941859183873687",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795773665,
-   "end_ts": 1795867200,
-   "q": "Hertha BSC vs. Karlsruher SC: O/U 7.5",
    "touched": 1
   },
   {
@@ -10706,32 +10593,6 @@
    "touched": 1
   },
   {
-   "id": "7343280",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "73573425954771176267490034111753638400844330001033797378197497100721131580843",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1795780870,
-   "end_ts": 1795863600,
-   "q": "AVS Futebol SAD vs. Leixoes SC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7343281",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "25007126831120236343900014495503700610748613469796683083129923699362229261300",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1795780870,
-   "end_ts": 1795863600,
-   "q": "AVS Futebol SAD vs. Leixoes SC: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7204643",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10833,19 +10694,6 @@
    "ts": 1795780870,
    "end_ts": 1795887000,
    "q": "Elche CF vs. Club Atlético de Madrid: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7228038",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "77418785613019819519785739808567999770694874919091511795912297773267700218457",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795784469,
-   "end_ts": 1795867200,
-   "q": "Spread: Karlsruher SC (-2.5)",
    "touched": 1
   },
   {
@@ -17463,6 +17311,188 @@
    "ts": 1795878068,
    "end_ts": 1795981500,
    "q": "Olympique Lyonnais vs. AS Monaco FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7233231",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "50729894998659148842377200934843462499855597579528690911333261145407878112291",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795885200,
+   "q": "Will the price of Bitcoin be between $58,000 and $60,000 on November 28?",
+   "touched": null
+  },
+  {
+   "id": "7233233",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "15741234343901799443101543995349216027713788357494916531042019876727655493311",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795885200,
+   "q": "Will the price of Bitcoin be between $60,000 and $62,000 on November 28?",
+   "touched": null
+  },
+  {
+   "id": "7233252",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "97182346594010566991098660080284238961290482935479158347457161383158778897791",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795885200,
+   "q": "Will the price of Bitcoin be above $60,000 on November 28?",
+   "touched": null
+  },
+  {
+   "id": "7233257",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "102900486360517126078978466555398307845048239072182940446738701944334224704627",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795885200,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on November 28?",
+   "touched": null
+  },
+  {
+   "id": "7411444",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "64559458360801250686449774128727440818331155079833897465945910654498202948000",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795915800,
+   "q": "Spread: 76ers (-13.5)",
+   "touched": null
+  },
+  {
+   "id": "6651508",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "14091973164850707990872085768200609927064577130087541625237631170685640689042",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795928340,
+   "q": "Will Ann Kao win Hsinchu City and Cheng Chao-fang win Hsinchu County?",
+   "touched": null
+  },
+  {
+   "id": "7411831",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "72633849212839500649149962248366321646871051208924017896074458879872732760066",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795928400,
+   "q": "Will XRP dip to $0.90 on November 28?",
+   "touched": null
+  },
+  {
+   "id": "7152895",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "106793025697991737858911938947466678585689198476363266644427349949274714386561",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795953600,
+   "q": "Will \"Hershey\" 5-Day Opening Weekend Box Office be between 8m and 9m?",
+   "touched": null
+  },
+  {
+   "id": "6939389",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "51315571974238997226086576269509859408312245350898363957706740325033171800627",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795986300,
+   "q": "Spread: Titans (-9.5)",
+   "touched": null
+  },
+  {
+   "id": "6939390",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "87821154569453930917368626465900444411514750664526033440568139533125126435337",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795986300,
+   "q": "Spread: Titans (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "7270201",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "10507467433889289395390098965109945480528342483538432489563662373084364117704",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795989600,
+   "q": "Will Recoleta FC vs. Sportivo Luqueno end in a draw?",
+   "touched": null
+  },
+  {
+   "id": "7270203",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "23963112565886836437826776140896787985696112940402277188569060419493103767837",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795989600,
+   "q": "Will Club Olimpia win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7270212",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "77738270644344816724410424430908644146276838999185958582061807331953357740020",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795989600,
+   "q": "Will CS 2 de Mayo win on 2026-11-29?",
+   "touched": null
+  },
+  {
+   "id": "7327612",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "29623686892533402827693463106061125593824340348071678685897105883294015444024",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1795881665,
+   "end_ts": 1795987500,
+   "q": "Brock Purdy: Passing Yards O/U 149.5",
    "touched": null
   }
  ]
