@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 0.0,
+ "cash": -0.0,
  "started": "2026-11-13T13:15:42Z",
  "orders": [
   {
@@ -44,6 +44,48 @@
    "end_ts": 1795928400.0,
    "hours": 7.96,
    "liq": 18833
+  },
+  {
+   "oid": "7050913-1795906938",
+   "id": "7050913",
+   "q": "Spread: Washington (-13.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1390345",
+   "side": 1,
+   "token": "82844356710152755534755701416439903118707194339478003922129894484750542634796",
+   "px": 0.989,
+   "tick": 0.001,
+   "mid": 0.975,
+   "bid": 0.96,
+   "ask": 0.99,
+   "shares": 86.4833,
+   "cost": 85.532,
+   "ts": 1795906938.766171,
+   "end_ts": 1795912200.0,
+   "hours": 1.46,
+   "liq": 8024
+  },
+  {
+   "oid": "7050914-1795906938",
+   "id": "7050914",
+   "q": "Spread: Washington (-10.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1390345",
+   "side": 1,
+   "token": "45940135670898491432301197072492051059784705191222815139994691486848801306735",
+   "px": 0.966,
+   "tick": 0.001,
+   "mid": 0.9635,
+   "bid": 0.96,
+   "ask": 0.967,
+   "shares": 7.962,
+   "cost": 7.6913,
+   "ts": 1795906938.766171,
+   "end_ts": 1795912200.0,
+   "hours": 1.46,
+   "liq": 11279
   }
  ],
  "positions": [
@@ -120,31 +162,6 @@
    "fill_ts": 1794978085.460753,
    "mark": 0.983,
    "stuck": true,
-   "disputed": false
-  },
-  {
-   "oid": "7030779-1795834964",
-   "id": "7030779",
-   "q": "Prairie View A&M Panthers vs. Iowa Hawkeyes",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1384474",
-   "side": 1,
-   "token": "113139611741215686773640422315905936459604734431736366197133916388097278919446",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.987,
-   "bid": 0.975,
-   "ask": 0.999,
-   "shares": 93.2233,
-   "cost": 93.0369,
-   "ts": 1795834964.831907,
-   "end_ts": 1795842000.0,
-   "hours": 1.95,
-   "liq": 6177,
-   "fill_ts": 1795838517.786346,
-   "mark": 0.995,
-   "stuck": false,
    "disputed": false
   },
   {
@@ -243,7 +260,7 @@
    "hours": 10.95,
    "liq": 3780,
    "fill_ts": 1795892543.97327,
-   "mark": 0.9955,
+   "mark": 0.9945,
    "stuck": false,
    "disputed": false
   },
@@ -293,7 +310,7 @@
    "hours": 1.96,
    "liq": 4661,
    "fill_ts": 1795903324.547906,
-   "mark": 0.9785,
+   "mark": 0.987,
    "stuck": false,
    "disputed": false
   }
@@ -9726,6 +9743,36 @@
    "result": 0.0,
    "closed_ts": "2026-11-28T19:02:29Z",
    "days": 0.13
+  },
+  {
+   "oid": "7030779-1795834964",
+   "id": "7030779",
+   "q": "Prairie View A&M Panthers vs. Iowa Hawkeyes",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1384474",
+   "side": 1,
+   "token": "113139611741215686773640422315905936459604734431736366197133916388097278919446",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.987,
+   "bid": 0.975,
+   "ask": 0.999,
+   "shares": 93.2233,
+   "cost": 93.0369,
+   "ts": 1795834964.831907,
+   "end_ts": 1795842000.0,
+   "hours": 1.95,
+   "liq": 6177,
+   "fill_ts": 1795838517.786346,
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false,
+   "payout": 93.2233,
+   "pnl": 0.1864,
+   "result": 1.0,
+   "closed_ts": "2026-11-28T23:02:21Z",
+   "days": 0.79
   }
  ],
  "runs": [
@@ -14434,11 +14481,24 @@
    "placed": 0,
    "shadow_open": 3460,
    "shadow_closed": 65
+  },
+  {
+   "ts": "2026-11-28T23:03:40Z",
+   "equity": 855.32,
+   "cash": -0.0,
+   "orders": 4,
+   "positions": 9,
+   "closed": 319,
+   "scanned": 23188,
+   "candidates": 1564,
+   "placed": 2,
+   "shadow_open": 3447,
+   "shadow_closed": 39
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 719,
+  "placed": 721,
   "filled": 328,
   "expired": 82,
   "touched_not_filled": 307
@@ -15833,19 +15893,6 @@
    "ts": 1795694503,
    "end_ts": 1795867200,
    "q": "Will the lowest temperature in Hong Kong be 26°C or higher on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7030764",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "12452916117792402950576593957823038626502397916776088552225083863964767835281",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1795694503,
-   "end_ts": 1795892400,
-   "q": "The Citadel Bulldogs vs. High Point Panthers",
    "touched": 1
   },
   {
@@ -17903,19 +17950,6 @@
    "touched": 1
   },
   {
-   "id": "7030779",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "113139611741215686773640422315905936459604734431736366197133916388097278919446",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795716114,
-   "end_ts": 1795842000,
-   "q": "Prairie View A&M Panthers vs. Iowa Hawkeyes",
-   "touched": 1
-  },
-  {
    "id": "7363781",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -17926,19 +17960,6 @@
    "ts": 1795716114,
    "end_ts": 1795867200,
    "q": "Will the highest temperature in Paris be 8°C on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7030751",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "39843499184084262031209404578275468942544372716269417855398731773818332457934",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795716114,
-   "end_ts": 1795910400,
-   "q": "Alcorn State Braves vs. Georgia Tech Yellow Jackets",
    "touched": 1
   },
   {
@@ -20136,19 +20157,6 @@
    "ts": 1795748498,
    "end_ts": 1795867200,
    "q": "Will the highest temperature in Mexico City be 8°C on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7030763",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "38898536824914659278830305559553183896701010307713306314087781518176103135316",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795748498,
-   "end_ts": 1795892400,
-   "q": "Marist Red Foxes vs. George Mason Patriots",
    "touched": 1
   },
   {
@@ -28329,461 +28337,6 @@
    "touched": 1
   },
   {
-   "id": "7336589",
-   "rule": "post_fin_90_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "112780486727016308290056720913232967486025220703448974811965057546625341171198",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795780800,
-   "q": "Will the highest temperature in London be 6°C on November 27?",
-   "touched": null
-  },
-  {
-   "id": "7364707",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "93321857327335175632848828222871755282965182777802659932643669118775105391486",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795825800,
-   "q": "76ers vs. Pacers: O/U 258.5",
-   "touched": null
-  },
-  {
-   "id": "7365431",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "35230460142782629979284229476782096562897050034248760961990602115402209144875",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795827600,
-   "q": "Onyeka Okongwu: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7382840",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "564835988566439840035593318254593391214584511086804321962626368407567597568",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795820700,
-   "q": "Hyperliquid Up or Down - November 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7382843",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "501796185769359588896595761604205507225394032785335300818913704183511121920",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795820700,
-   "q": "Solana Up or Down - November 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7382844",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "489997079080148213965413868027793266742009428679412359215671856905574154240",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795820700,
-   "q": "Dogecoin Up or Down - November 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7382845",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "694726337054883467690828654861434218703472970435518882444676782839681777664",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795820700,
-   "q": "XRP Up or Down - November 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7382847",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "509483632683414411880374077797551645565427855792879130594183001028440358912",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795820700,
-   "q": "BNB Up or Down - November 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7382950",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "93703851725944565046407464917394871505899197355334241225873155429837265300289",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795820700,
-   "q": "Ethereum Up or Down - November 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7240803",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "56167004737497791233684955294706181269887812476270735733024036671741613234087",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "RB Ōmiya Ardija vs. FC Imabari: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7240804",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "113641058233261763801751568671298200059424596454895673442828884948993878192254",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "RB Ōmiya Ardija vs. FC Imabari: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7248695",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48218112562845614591700426099984707652644953119893908957078070069623970835325",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "Spread: Gimhae FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7248698",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "38640295514838139468507949968768227621754909590233041476869061293763955273164",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "Spread: Seongnam Ilhwa (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7329397",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67613205149219863765840683474308627143029027354927421212610162791959011563834",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "Spread: FC Anyang (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7329399",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "87643259983385863670898984696391293699029151791345778467054222195509516883450",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "Spread: Jeju SK FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7363653",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "93737232110472753422783725659094121142132864455879222595904518517388962674769",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795833000,
-   "q": "Spread: Spurs (-34.5)",
-   "touched": null
-  },
-  {
-   "id": "7365064",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "93276389633902273637023700736863132933952965677098156499558820474565386714874",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795833000,
-   "q": "Spread: Jazz (-18.5)",
-   "touched": null
-  },
-  {
-   "id": "7389777",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "42713914647618977561868847577269549443468220376004108221416163379138989928842",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795833000,
-   "q": "Christian Braun: 3-Pointers Made O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7390476",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "55748269615437268194827233375770415565446666146730571139702801373893627974381",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795833000,
-   "q": "Kris Dunn: Assists O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7390643",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "8619943060440622308388507009816149658341411371276414232055827438934913146502",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795842000,
-   "q": "Kochi United SC vs. Nara Club: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7367380",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "110964915292284526379092259107485579060221041880334108518326276236283349179526",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795861800,
-   "q": "FC Kuressaare vs. Viimsi JK: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7367381",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "5212799231692356568234149488409620352033476140203311365650123487008133701128",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795861800,
-   "q": "FC Kuressaare vs. Viimsi JK: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7123579",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "39963572416602971041347172034566181475955595252928552233354411480741842351350",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795870800,
-   "q": "Will Tremblay FC win on 2026-11-28?",
-   "touched": null
-  },
-  {
-   "id": "7242264",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "69513274113417653577236230116160903369607499449572646196882078095839956183098",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795874400,
-   "q": "Spread: GD Chaves (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7256823",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "113310373347159114348751546689329384867880487192055675898991929511094804319320",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795874400,
-   "q": "NK Lokomotiva Zagreb vs. NK Slaven Belupo: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7276097",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23547360216619058269309820647165465811914285298383214456299341411244381962083",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795869000,
-   "q": "Spread: Budapest Honved FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7303310",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "79342401024990723699223415066781125215618192457904262330374307190673248666661",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795873500,
-   "q": "Spread: Zaglebie Lubin (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7303325",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "99428478048127934339808279956863069387149513404622246482796150637698291194808",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795873500,
-   "q": "Widzew Lodz vs. Zaglebie Lubin: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7307263",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "40029650945328734457363270355586831841277100494925030375767708880923288061289",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795874400,
-   "q": "Spread: Aluminij Kidricevo (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7307277",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "96228690492183440692951962461431290116146699696220153895370117033210854455629",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795874400,
-   "q": "Bravo Ljubljana vs. Aluminij Kidricevo: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7202360",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "85909202505140786472876768472837254571817837610393788196831071553419692960007",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795878000,
-   "q": "Manchester United FC vs. Brentford FC: Manchester United FC O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7221337",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "79905864295239148336018062766780324487563077894550885170806486075286653107142",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795879800,
-   "q": "Spread: Moreirense FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7204668",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67723312197707398732822059458134376709892852590989701379363308388409618144060",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795887000,
-   "q": "Ipswich Town FC vs. Aston Villa FC: Ipswich Town FC O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7237320",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "4346667651352373392709875646523983132015891087636428693488814527341872992660",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795820522,
-   "end_ts": 1795889700,
-   "q": "Spread: Hapoel Jerusalem FC (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7240568",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "66228563742688592945412013685169067696925817241226861823118320445777001454439",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795820522,
-   "end_ts": 1795886100,
-   "q": "Spread: Yellow-Red KV Mechelen (-2.5)",
-   "touched": null
-  },
-  {
    "id": "7404538",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -28794,7 +28347,7 @@
    "ts": 1795820522,
    "end_ts": 1795901400,
    "q": "Spread: New England Revolution (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7404540",
@@ -28807,7 +28360,7 @@
    "ts": 1795820522,
    "end_ts": 1795901400,
    "q": "Spread: New England Revolution (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7404545",
@@ -28820,7 +28373,7 @@
    "ts": 1795820522,
    "end_ts": 1795901400,
    "q": "Philadelphia Union vs. New England Revolution: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7404551",
@@ -28833,7 +28386,7 @@
    "ts": 1795820522,
    "end_ts": 1795901400,
    "q": "Philadelphia Union vs. New England Revolution: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7404552",
@@ -28846,7 +28399,7 @@
    "ts": 1795820522,
    "end_ts": 1795901400,
    "q": "Philadelphia Union vs. New England Revolution: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7400368",
@@ -28859,7 +28412,7 @@
    "ts": 1795820522,
    "end_ts": 1795910400,
    "q": "Maple Leafs vs. Penguins: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7400378",
@@ -28872,7 +28425,7 @@
    "ts": 1795820522,
    "end_ts": 1795910400,
    "q": "Capitals vs. Blues: O/U 2.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7400555",
@@ -28885,7 +28438,7 @@
    "ts": 1795820522,
    "end_ts": 1795917600,
    "q": "Ducks vs. Kings: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7400581",
@@ -28898,7 +28451,7 @@
    "ts": 1795820522,
    "end_ts": 1795912200,
    "q": "Islanders vs. Flyers: O/U 2.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7058440",
@@ -28911,7 +28464,7 @@
    "ts": 1795820522,
    "end_ts": 1795968000,
    "q": "Illinois Fighting Illini vs. Saint Joseph's Hawks (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6939272",
@@ -28924,7 +28477,7 @@
    "ts": 1795820522,
    "end_ts": 1795975200,
    "q": "Saints vs. Bengals: O/U 24.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6939273",
@@ -28937,7 +28490,7 @@
    "ts": 1795820522,
    "end_ts": 1795975200,
    "q": "Saints vs. Bengals: O/U 26.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7346564",
@@ -28950,7 +28503,7 @@
    "ts": 1795820522,
    "end_ts": 1795975200,
    "q": "Parker Washington: Receptions O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6939696",
@@ -28963,7 +28516,7 @@
    "ts": 1795820522,
    "end_ts": 1795987500,
    "q": "Spread: 49ers (-20.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7327612",
@@ -28976,7 +28529,7 @@
    "ts": 1795820522,
    "end_ts": 1795987500,
    "q": "Brock Purdy: Passing Yards O/U 149.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7368916",
@@ -28989,7 +28542,7 @@
    "ts": 1795820522,
    "end_ts": 1795987800,
    "q": "SC Internacional vs. Red Bull Bragantino: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7368962",
@@ -29002,7 +28555,7 @@
    "ts": 1795820522,
    "end_ts": 1795987800,
    "q": "Mirassol FC vs. CA Paranaense: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6940273",
@@ -29015,7 +28568,7 @@
    "ts": 1795820522,
    "end_ts": 1796001600,
    "q": "Spread: Chargers (-17.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7351188",
@@ -29028,7 +28581,7 @@
    "ts": 1795820522,
    "end_ts": 1796050800,
    "q": "Will \"Hershey\" score at least 35 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436448",
@@ -29041,7 +28594,7 @@
    "ts": 1795820522,
    "end_ts": 1796072400,
    "q": "Will NVIDIA (NVDA) close above $170 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7016280",
@@ -59422,6 +58975,344 @@
    "ts": 1795906238,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield dip below 4.47% in November?",
+   "touched": null
+  },
+  {
+   "id": "7050595",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "38549659461930960797736864437091005610216992916194641446099724436535785133562",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: South Carolina (-13.5)",
+   "touched": null
+  },
+  {
+   "id": "7050596",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "75961568818459220169310199686822599725809008055583085181932614571053158159845",
+   "px": 0.93,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: South Carolina (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "7050610",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "53676521670925941193571908808263885533106928845818391922060097293473704804925",
+   "px": 0.945,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: Clemson (-4.5)",
+   "touched": null
+  },
+  {
+   "id": "7050611",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90490077648027943132391593918273756154781280564534486039265352653614342059648",
+   "px": 0.955,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: Clemson (-5.5)",
+   "touched": null
+  },
+  {
+   "id": "7050612",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "37396401099035482928883226838911607783498840454396221237365144015313806928090",
+   "px": 0.956,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: Clemson (-6.5)",
+   "touched": null
+  },
+  {
+   "id": "7051667",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "14305224464216770132131883954106491434297630573134957250312847393303125282708",
+   "px": 0.93,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: Virginia (-7.5)",
+   "touched": null
+  },
+  {
+   "id": "7051669",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "75120707406283676494346809399767060564773649517576912461054629868188446841986",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Spread: Virginia (-5.5)",
+   "touched": null
+  },
+  {
+   "id": "7051699",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "13990674716771589457299489255405648765544763567928702225093167397928708450151",
+   "px": 0.958,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795896000,
+   "q": "Virginia vs. Virginia Tech: O/U 53.5",
+   "touched": null
+  },
+  {
+   "id": "7400990",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "78420656590384247435742433378249989691439733551785425622163284634792421144616",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795917600,
+   "q": "Map 3 Rounds Handicap: Fluxo W7M (-2.5) vs SÓ TEM VELHO (+2.5)",
+   "touched": null
+  },
+  {
+   "id": "7402249",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "45787461775687947473865528987932801802498583836867309622902670381289354553724",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795914000,
+   "q": "Spread: Bulls (-22.5)",
+   "touched": null
+  },
+  {
+   "id": "7253203",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "82807552379905329617225049184903790490197565743257126526132945400280105204613",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795928400,
+   "q": "Cheonan City FC vs. Daegu FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7269825",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "3002832223063554816450348319364651532983623357301815372535140210770539716787",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795928400,
+   "q": "Júbilo Iwata vs. Tochigi City FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7269826",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "28428477346081141503842376135218592582733871176169218053114593334365779803604",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795928400,
+   "q": "Júbilo Iwata vs. Tochigi City FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7269870",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14143588807854700111529553119854592417396525999270036521374559804720789634576",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795928400,
+   "q": "Albirex Niigata vs. Ventforet Kōfu: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7269960",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "66594576342032017594914330720557459260748211684018097286906411429049936339819",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795928400,
+   "q": "Blaublitz Akita vs. Yokohama FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7269990",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "18250317653818872947176640901046018567631523314673390419099699311902117116796",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795928400,
+   "q": "Spread: Montedio Yamagata (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7408423",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "41455790586325029184720701547337667030089070054412152135716313357562125165780",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795921200,
+   "q": "Spread: Loyola Marymount Lions (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "7259733",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "26200565826445468516764059902590403054049428357568985171537999932570366192043",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795932000,
+   "q": "Nagoya Grampus vs. Avispa Fukuoka: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7259764",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "39761596312450769612912012557732534754542318043556863413332296653782043952253",
+   "px": 0.96,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795932000,
+   "q": "Spread: Gamba Ōsaka (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7259778",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "33390759252435316174317687194385353327372033904944172098990949578829099318502",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1795932000,
+   "q": "Kawasaki Frontale vs. Gamba Ōsaka: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7257664",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "56521289237246622291438763111068923361959578808922328792069272687308091032604",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795959000,
+   "q": "Potenza Calcio vs. Audace Cerignola: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "6939003",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "24807973309953901961368261793484753330424724629442617217141384373712948029242",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1795975200,
+   "q": "Raiders vs. Browns: O/U 60.5",
+   "touched": null
+  },
+  {
+   "id": "7412146",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "28507162142480423773830672719022288020500949763005797330876993104149025689124",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Ankara be 8°C on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7412374",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "75556944559333357531387415392049342918395878718546568498269577535779018202778",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Moscow be -8°C on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7415771",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "52232017800556532568948640365976495738659386918682648180310921677815085301189",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1795906938,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in San Francisco be between 66-67°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7355224",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "71519044596833594582555888490572670789463323506285396328322495381049061416068",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795906938,
+   "end_ts": 1796101140,
+   "q": "Will MrBeast's next video get between 35 and 40 million views on day 1?",
    "touched": null
   }
  ]
