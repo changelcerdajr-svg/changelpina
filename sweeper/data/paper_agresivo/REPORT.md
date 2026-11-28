@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.4 de 28 | corridas: 361
-- Capital inicial: $1,000.00 | valor actual: $854.94 | P&L: $-145.06 (-14.51%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.4 de 28 | corridas: 362
+- Capital inicial: $1,000.00 | valor actual: $854.73 | P&L: $-145.27 (-14.53%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $165.89 (2) | en posiciones: $697.75 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
 - Ordenes virtuales: 719 colocadas, 328 llenadas, 307 tocadas sin llenarse (sorteo 30%), 82 expiradas
@@ -40,7 +40,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $93.96 | 96.5c | 99.8c | post_fin_90_97 |  | Will the highest temperature in Dallas be between 74-75°F on November 28? |
 | $60.20 | 96.0c | 96.0c | deportes_previo |  | Spread: VfL Osnabrück (-2.5) |
 | $86.44 | 96.0c | 86.0c | deportes_previo |  | UMass vs. Bowling Green: O/U 65.5 |
-| $19.55 | 98.9c | 98.9c | deportes_previo |  | Long Beach State Beach vs. Portland Pilots (W) |
+| $19.55 | 98.9c | 97.9c | deportes_previo |  | Long Beach State Beach vs. Portland Pilots (W) |
 | $86.14 | 99.8c | 99.2c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
 | $44.02 | 99.7c | 99.6c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on November 28, 2026? |
 
@@ -48,22 +48,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 18905 | abiertas: 3488 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 18970 | abiertas: 3460 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5177 | 98.80c | 99.01% | +0.21 pts | -0.06 a +0.48 | 51 |
-| clima_cierre | tocadas | 4826 | 98.83c | 98.94% | +0.12 pts | -0.17 a +0.40 | 51 |
-| cripto_cierre | todas | 2404 | 98.56c | 98.21% | -0.35 pts | -0.88 a +0.17 | 43 |
-| cripto_cierre | tocadas | 2186 | 98.63c | 98.03% | -0.59 pts | -1.17 a -0.02 | 43 |
-| deportes_previo | todas | 8928 | 98.04c | 97.26% | -0.78 pts | -1.12 a -0.44 | 249 |
-| deportes_previo | tocadas | 8705 | 98.08c | 97.21% | -0.87 pts | -1.21 a -0.53 | 247 |
+| clima_cierre | todas | 5189 | 98.80c | 99.02% | +0.21 pts | -0.05 a +0.48 | 51 |
+| clima_cierre | tocadas | 4838 | 98.83c | 98.95% | +0.12 pts | -0.17 a +0.40 | 51 |
+| cripto_cierre | todas | 2405 | 98.56c | 98.21% | -0.35 pts | -0.88 a +0.17 | 43 |
+| cripto_cierre | tocadas | 2187 | 98.63c | 98.03% | -0.59 pts | -1.17 a -0.02 | 43 |
+| deportes_previo | todas | 8980 | 98.04c | 97.26% | -0.79 pts | -1.12 a -0.45 | 251 |
+| deportes_previo | tocadas | 8755 | 98.08c | 97.22% | -0.86 pts | -1.21 a -0.52 | 248 |
 | otros_cierre | todas | 2079 | 98.93c | 97.84% | -1.10 pts | -1.72 a -0.48 | 45 |
 | otros_cierre | tocadas | 1920 | 98.89c | 97.66% | -1.23 pts | -1.90 a -0.56 | 45 |
 | post_fin_90_97 | todas | 317 | 94.06c | 91.80% | -2.26 pts | -5.25 a +0.74 | 26 |
 | post_fin_90_97 | tocadas | 272 | 94.15c | 90.44% | -3.70 pts | -7.16 a -0.25 | 26 |
-| TOTAL | todas | 18905 | 98.35c | 97.83% | -0.51 pts | -0.72 a -0.31 | 414 |
-| TOTAL | tocadas | 17909 | 98.38c | 97.72% | -0.65 pts | -0.87 a -0.44 | 412 |
+| TOTAL | todas | 18970 | 98.35c | 97.83% | -0.52 pts | -0.72 a -0.31 | 416 |
+| TOTAL | tocadas | 17972 | 98.38c | 97.73% | -0.65 pts | -0.86 a -0.43 | 413 |
 
 Peores casos del registro sombra:
 
