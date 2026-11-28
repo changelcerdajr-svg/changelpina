@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 402.7668,
+ "cash": 403.5589,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7233224-1795849266",
-   "id": "7233224",
-   "q": "Will the price of Ethereum be above $1,300 on November 28?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1437758",
-   "side": 0,
-   "token": "44610624782385604835653812812739541815201178351839818053651053672111260158722",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.997,
-   "ask": 1,
-   "shares": 50.2626,
-   "cost": 50.1621,
-   "ts": 1795849266.809822,
-   "end_ts": 1795885200.0,
-   "hours": 9.98,
-   "liq": 34361
-  },
   {
    "oid": "6364898-1795852627",
    "id": "6364898",
@@ -65,27 +44,6 @@
    "end_ts": 1795928340.0,
    "hours": 19.96,
    "liq": 8225
-  },
-  {
-   "oid": "7306593-1795870866",
-   "id": "7306593",
-   "q": "Wisla Krakow vs. LKP Motor Lublin: O/U 7.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1451808",
-   "side": 1,
-   "token": "89627614195943913342395123779513335967256446620489575783191446267990130645034",
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.985,
-   "ask": 0.994,
-   "shares": 45.2968,
-   "cost": 44.7986,
-   "ts": 1795870866.21006,
-   "end_ts": 1795893300.0,
-   "hours": 6.23,
-   "liq": 4503
   },
   {
    "oid": "7233227-1795878068",
@@ -170,6 +128,48 @@
    "end_ts": 1795928400.0,
    "hours": 10.98,
    "liq": 18145
+  },
+  {
+   "oid": "7410573-1795892471",
+   "id": "7410573",
+   "q": "Spread: St. Louis City SC (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1456274",
+   "side": 1,
+   "token": "92789390590185445802848251644618179774523070741458103123360040915679210497731",
+   "px": 0.981,
+   "tick": 0.001,
+   "mid": 0.981,
+   "bid": 0.975,
+   "ask": 0.987,
+   "shares": 44.9403,
+   "cost": 44.0864,
+   "ts": 1795892471.521901,
+   "end_ts": 1795915800.0,
+   "hours": 6.48,
+   "liq": 5886
+  },
+  {
+   "oid": "7411784-1795892471",
+   "id": "7411784",
+   "q": "Will Ethereum reach $2,000 on November 28?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1471366",
+   "side": 1,
+   "token": "108882186071624275773912094050704874015882522973849333344407727515911843806423",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 50.1825,
+   "cost": 50.0822,
+   "ts": 1795892471.521901,
+   "end_ts": 1795928400.0,
+   "hours": 9.98,
+   "liq": 10658
   }
  ],
  "positions": [
@@ -269,7 +269,7 @@
    "hours": 6.23,
    "liq": 2513,
    "fill_ts": 1795878068.70508,
-   "mark": 0.9695,
+   "mark": 0.97,
    "stuck": false,
    "disputed": false
   },
@@ -9637,14 +9637,27 @@
    "placed": 1,
    "shadow_open": 483,
    "shadow_closed": 140
+  },
+  {
+   "ts": "2026-11-28T19:02:23Z",
+   "equity": 1001.64,
+   "cash": 403.56,
+   "orders": 8,
+   "positions": 5,
+   "closed": 142,
+   "scanned": 20555,
+   "candidates": 165,
+   "placed": 2,
+   "shadow_open": 469,
+   "shadow_closed": 16
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 670,
+  "placed": 672,
   "filled": 147,
-  "expired": 148,
-  "touched_not_filled": 367
+  "expired": 149,
+  "touched_not_filled": 368
  },
  "shadow": [
   {
@@ -9934,19 +9947,6 @@
    "touched": 1
   },
   {
-   "id": "7312744",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105088432151944909455686856017153427900532739085863025792467467548307113638348",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795773665,
-   "end_ts": 1795878000,
-   "q": "Will KFUM-Kameratene Oslo win on 2026-11-28?",
-   "touched": 1
-  },
-  {
    "id": "7031174",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -9957,32 +9957,6 @@
    "ts": 1795777270,
    "end_ts": 1795885200,
    "q": "VCU Rams vs. Ohio State Buckeyes (W)",
-   "touched": 1
-  },
-  {
-   "id": "7202810",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "4173902402157362077210374552438086096218634051164533642017572337932720919641",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1795777270,
-   "end_ts": 1795882500,
-   "q": "Spread: Angers SCO (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7202824",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "35485493192297011830912570873107607408377704870035463058166377818840012676863",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795777270,
-   "end_ts": 1795882500,
-   "q": "Angers SCO vs. Racing Club de Lens: O/U 6.5",
    "touched": 1
   },
   {
@@ -10610,45 +10584,6 @@
    "touched": 0
   },
   {
-   "id": "7307276",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105554971513455579857951498155284179088281768694085320985302422854074229938861",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795822197,
-   "end_ts": 1795874400,
-   "q": "Bravo Ljubljana vs. Aluminij Kidricevo: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7307277",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "96228690492183440692951962461431290116146699696220153895370117033210854455629",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795822197,
-   "end_ts": 1795874400,
-   "q": "Bravo Ljubljana vs. Aluminij Kidricevo: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7230284",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48762791647820930849839374361371329508755628425765127494080128153999547099115",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795824066,
-   "end_ts": 1795878000,
-   "q": "Volos NPS vs. Asteras Tripolis: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7031077",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10766,58 +10701,6 @@
    "touched": 0
   },
   {
-   "id": "7230234",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "5285103616402785770083410862027247698668503784139600250818868777888796976377",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795827664,
-   "end_ts": 1795878000,
-   "q": "Spread: Panaitolikos Agrinio (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7230247",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "91555098274025135414509249885377091244857158029200411404366264662857288478365",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1795827664,
-   "end_ts": 1795878000,
-   "q": "POT Iraklis vs. Panaitolikos Agrinio: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7230283",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "103952664647965777928186973395823142743749105043531590777958112838115806128363",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795827664,
-   "end_ts": 1795878000,
-   "q": "Volos NPS vs. Asteras Tripolis: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7230285",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "59879802509510546788164610109994254018319874206736881383172268129436495325945",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795827664,
-   "end_ts": 1795878000,
-   "q": "Volos NPS vs. Asteras Tripolis: O/U 7.5",
-   "touched": 0
-  },
-  {
    "id": "7030703",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10893,19 +10776,6 @@
    "ts": 1795827664,
    "end_ts": 1795908600,
    "q": "FC Cincinnati vs. Nashville SC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7202825",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8975865057423959791217676044461726943224140953618816884853992384851720012010",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1795831264,
-   "end_ts": 1795882500,
-   "q": "Angers SCO vs. Racing Club de Lens: O/U 7.5",
    "touched": 1
   },
   {
@@ -11494,19 +11364,6 @@
    "touched": 1
   },
   {
-   "id": "7307264",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "68880870566647249611567064147776501640559461466578660183541697860568452727536",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1795842071,
-   "end_ts": 1795874400,
-   "q": "Spread: Bravo Ljubljana (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "7089325",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -11530,32 +11387,6 @@
    "ts": 1795842071,
    "end_ts": 1795879800,
    "q": "Spread: CD Santa Clara (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7230236",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "80085558704643185156756130608729230417063839205564830232369452691275871074326",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795842071,
-   "end_ts": 1795878000,
-   "q": "Spread: Panaitolikos Agrinio (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7230273",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "2638635475989099131704915093984192324360759543768764564313276626451451059949",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795842071,
-   "end_ts": 1795878000,
-   "q": "Spread: Asteras Tripolis (-3.5)",
    "touched": 1
   },
   {
@@ -12495,19 +12326,6 @@
    "touched": 1
   },
   {
-   "id": "7230272",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75878309964956850707908732477784181364074226347012971627477631427231269368130",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795878000,
-   "q": "Spread: Volos NPS (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "7232450",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13158,19 +12976,6 @@
    "touched": 1
   },
   {
-   "id": "7230286",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "57556321341160430009318816257273102210019126368421249431752084998686714677411",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795849266,
-   "end_ts": 1795878000,
-   "q": "Volos NPS vs. Asteras Tripolis: O/U 8.5",
-   "touched": null
-  },
-  {
    "id": "7233914",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13181,7 +12986,7 @@
    "ts": 1795849266,
    "end_ts": 1795883400,
    "q": "Spread: Cosenza Calcio (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7233936",
@@ -13194,7 +12999,7 @@
    "ts": 1795849266,
    "end_ts": 1795883400,
    "q": "ASD Sorrento 1945 vs. Cosenza Calcio: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7207282",
@@ -13207,7 +13012,7 @@
    "ts": 1795849266,
    "end_ts": 1795895100,
    "q": "Paris Saint-Germain FC vs. FC Lorient: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7268312",
@@ -13220,7 +13025,7 @@
    "ts": 1795849266,
    "end_ts": 1795894200,
    "q": "Servette Geneva vs. Lausanne-Sport: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7306581",
@@ -13233,7 +13038,7 @@
    "ts": 1795849266,
    "end_ts": 1795893300,
    "q": "Spread: LKP Motor Lublin (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7339674",
@@ -13246,7 +13051,7 @@
    "ts": 1795849266,
    "end_ts": 1795914000,
    "q": "Sporting FC vs. Puntarenas FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7339732",
@@ -13259,7 +13064,7 @@
    "ts": 1795849266,
    "end_ts": 1795914000,
    "q": "Spread: Inter San Carlos (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402278",
@@ -13272,7 +13077,7 @@
    "ts": 1795849266,
    "end_ts": 1795914000,
    "q": "Spread: Pacers (-21.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7259732",
@@ -13285,7 +13090,7 @@
    "ts": 1795849266,
    "end_ts": 1795932000,
    "q": "Nagoya Grampus vs. Avispa Fukuoka: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7411794",
@@ -13298,7 +13103,7 @@
    "ts": 1795849266,
    "end_ts": 1795928400,
    "q": "Will Ethereum reach $1,750 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7224038",
@@ -13311,7 +13116,7 @@
    "ts": 1795849266,
    "end_ts": 1795957200,
    "q": "Spread: CA Osasuna (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7224039",
@@ -13324,7 +13129,7 @@
    "ts": 1795849266,
    "end_ts": 1795957200,
    "q": "Spread: Valencia CF (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7224040",
@@ -13337,7 +13142,7 @@
    "ts": 1795849266,
    "end_ts": 1795957200,
    "q": "Spread: CA Osasuna (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7224050",
@@ -13350,7 +13155,7 @@
    "ts": 1795849266,
    "end_ts": 1795957200,
    "q": "Valencia CF vs. CA Osasuna: O/U 5.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7224059",
@@ -13363,7 +13168,7 @@
    "ts": 1795849266,
    "end_ts": 1795957200,
    "q": "Valencia CF vs. CA Osasuna: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7344621",
@@ -15924,6 +15729,32 @@
    "ts": 1795888865,
    "end_ts": 1795982400,
    "q": "West Florida Argonauts vs. Florida State Seminoles",
+   "touched": null
+  },
+  {
+   "id": "7259822",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "32636045453216156980423463138477953104971255308195903445907375435546537338887",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1795892471,
+   "end_ts": 1795928400,
+   "q": "FC Mito Holly Hock vs. V-Varen Nagasaki: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7223275",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "103244398066623547555785769716228751923470039807579554772441320610832421812604",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1795892471,
+   "end_ts": 1795953600,
+   "q": "Everton FC vs. Liverpool FC: O/U 7.5",
    "touched": null
   }
  ]

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.2 de 28 | corridas: 357
-- Capital inicial: $1,000.00 | valor actual: $861.40 | P&L: $-138.60 (-13.86%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $462.24 (7) | en posiciones: $497.06 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.2 de 28 | corridas: 358
+- Capital inicial: $1,000.00 | valor actual: $864.37 | P&L: $-135.63 (-13.56%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $271.88 (4) | en posiciones: $591.76 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 713 colocadas, 323 llenadas, 303 tocadas sin llenarse (sorteo 30%), 80 expiradas
+- Ordenes virtuales: 715 colocadas, 326 llenadas, 305 tocadas sin llenarse (sorteo 30%), 80 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 87 | 98.87c | 100.00% | 95.8-100.0% | +1.13 pts | $+67.09 | 0.17 |
-| deportes_previo | 169 | 98.04c | 97.02% | 94.1-99.1% | -1.03 pts | $-137.99 | 0.24 |
+| deportes_previo | 170 | 98.04c | 96.31% | 93.3-98.7% | -1.73 pts | $-233.65 | 0.24 |
 | otros_cierre | 52 | 99.56c | 100.00% | 93.1-100.0% | +0.44 pts | $+15.78 | 0.31 |
 | post_fin_90_97 | 4 | 95.70c | 100.00% | 51.0-100.0% | +4.30 pts | $+6.48 | 0.65 |
-| TOTAL | 317 | 98.48c | 98.31% | 96.8-99.5% | -0.17 pts | $-40.70 | 0.25 |
+| TOTAL | 318 | 98.47c | 97.90% | 96.4-99.3% | -0.57 pts | $-136.36 | 0.25 |
 
 ## Peores casos
 
@@ -26,6 +26,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $-99.67 | 97.3c | 0.0 | deportes_previo | Spread: CF Cruz Azul (-3.5) |
 | $-98.93 | 97.3c | 0.0 | deportes_previo | Spread: Kuwait (-2.5) |
 | $-95.89 | 97.4c | 0.0 | deportes_previo | FC Schalke 04 vs. VfB Stuttgart: Neither team to score first? |
+| $-95.66 | 97.6c | 0.0 | deportes_previo | Angers SCO vs. Racing Club de Lens: O/U 6.5 |
 | $-91.92 | 95.0c | 0.0 | deportes_previo | Sudan vs. Senegal: O/U 5.5 |
 
 ## Posiciones abiertas
@@ -36,29 +37,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $35.36 | 99.8c | 98.1c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $93.04 | 99.8c | 99.5c | deportes_previo |  | Prairie View A&M Panthers vs. Iowa Hawkeyes |
-| $93.96 | 96.5c | 96.5c | post_fin_90_97 |  | Will the highest temperature in Dallas be between 74-75°F on November 28? |
-| $95.66 | 97.6c | 0.1c | deportes_previo |  | Angers SCO vs. Racing Club de Lens: O/U 6.5 |
+| $93.96 | 96.5c | 99.6c | post_fin_90_97 |  | Will the highest temperature in Dallas be between 74-75°F on November 28? |
+| $60.20 | 96.0c | 96.0c | deportes_previo |  | Spread: VfL Osnabrück (-2.5) |
+| $86.14 | 99.8c | 99.8c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
+| $44.02 | 99.7c | 99.7c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on November 28, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 18672 | abiertas: 3486 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 18739 | abiertas: 3470 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5136 | 98.80c | 99.01% | +0.20 pts | -0.07 a +0.47 | 51 |
-| clima_cierre | tocadas | 4786 | 98.83c | 98.93% | +0.11 pts | -0.18 a +0.39 | 51 |
-| cripto_cierre | todas | 2400 | 98.56c | 98.21% | -0.36 pts | -0.88 a +0.17 | 43 |
-| cripto_cierre | tocadas | 2182 | 98.63c | 98.03% | -0.60 pts | -1.17 a -0.02 | 43 |
-| deportes_previo | todas | 8768 | 98.05c | 97.33% | -0.72 pts | -1.06 a -0.39 | 239 |
-| deportes_previo | tocadas | 8546 | 98.09c | 97.28% | -0.81 pts | -1.15 a -0.47 | 237 |
-| otros_cierre | todas | 2068 | 98.93c | 97.82% | -1.10 pts | -1.73 a -0.48 | 45 |
-| otros_cierre | tocadas | 1909 | 98.88c | 97.64% | -1.24 pts | -1.92 a -0.56 | 45 |
-| post_fin_90_97 | todas | 300 | 94.05c | 92.33% | -1.72 pts | -4.70 a +1.27 | 23 |
-| post_fin_90_97 | tocadas | 255 | 94.15c | 90.98% | -3.16 pts | -6.64 a +0.31 | 23 |
-| TOTAL | todas | 18672 | 98.35c | 97.88% | -0.48 pts | -0.68 a -0.27 | 401 |
-| TOTAL | tocadas | 17678 | 98.38c | 97.77% | -0.62 pts | -0.83 a -0.40 | 399 |
+| clima_cierre | todas | 5145 | 98.80c | 99.01% | +0.20 pts | -0.06 a +0.47 | 51 |
+| clima_cierre | tocadas | 4794 | 98.83c | 98.94% | +0.11 pts | -0.18 a +0.40 | 51 |
+| cripto_cierre | todas | 2403 | 98.56c | 98.21% | -0.35 pts | -0.88 a +0.17 | 43 |
+| cripto_cierre | tocadas | 2185 | 98.63c | 98.03% | -0.59 pts | -1.17 a -0.02 | 43 |
+| deportes_previo | todas | 8811 | 98.05c | 97.30% | -0.74 pts | -1.08 a -0.41 | 242 |
+| deportes_previo | tocadas | 8589 | 98.09c | 97.26% | -0.83 pts | -1.17 a -0.49 | 240 |
+| otros_cierre | todas | 2079 | 98.93c | 97.84% | -1.10 pts | -1.72 a -0.48 | 45 |
+| otros_cierre | tocadas | 1920 | 98.89c | 97.66% | -1.23 pts | -1.90 a -0.56 | 45 |
+| post_fin_90_97 | todas | 301 | 94.05c | 92.36% | -1.70 pts | -4.67 a +1.28 | 23 |
+| post_fin_90_97 | tocadas | 256 | 94.15c | 91.02% | -3.13 pts | -6.60 a +0.33 | 23 |
+| TOTAL | todas | 18739 | 98.35c | 97.87% | -0.49 pts | -0.69 a -0.28 | 404 |
+| TOTAL | tocadas | 17744 | 98.38c | 97.76% | -0.62 pts | -0.84 a -0.41 | 402 |
 
 Peores casos del registro sombra:
 
@@ -75,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 317 operaciones cerradas en 15.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 318 operaciones cerradas en 15.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
