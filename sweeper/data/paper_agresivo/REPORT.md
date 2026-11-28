@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.2 de 28 | corridas: 355
-- Capital inicial: $1,000.00 | valor actual: $956.91 | P&L: $-43.09 (-4.31%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $410.25 (6) | en posiciones: $548.74 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.2 de 28 | corridas: 356
+- Capital inicial: $1,000.00 | valor actual: $939.61 | P&L: $-60.39 (-6.04%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $410.25 (7) | en posiciones: $548.74 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 706 colocadas, 322 llenadas, 300 tocadas sin llenarse (sorteo 30%), 78 expiradas
+- Ordenes virtuales: 709 colocadas, 322 llenadas, 300 tocadas sin llenarse (sorteo 30%), 80 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,11 +32,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $91.77 | 99.8c | 99.7c | otros_cierre | si | Pakistan military action against Afghanistan by November 15, 2026? |
+| $91.77 | 99.8c | 82.8c | otros_cierre | si | Pakistan military action against Afghanistan by November 15, 2026? |
 | $35.36 | 99.8c | 98.1c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $93.04 | 99.8c | 98.5c | deportes_previo |  | Prairie View A&M Panthers vs. Iowa Hawkeyes |
-| $95.66 | 97.6c | 98.7c | deportes_previo |  | Angers SCO vs. Racing Club de Lens: O/U 6.5 |
+| $95.66 | 97.6c | 96.9c | deportes_previo |  | Angers SCO vs. Racing Club de Lens: O/U 6.5 |
 | $71.55 | 99.9c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,400 on November 28? |
 | $55.24 | 99.7c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 28? |
 | $18.84 | 99.6c | 99.6c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on November 28? |
@@ -45,7 +45,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 18514 | abiertas: 3508 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 18519 | abiertas: 3567 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -53,14 +53,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 4786 | 98.83c | 98.93% | +0.11 pts | -0.18 a +0.39 | 51 |
 | cripto_cierre | todas | 2319 | 98.57c | 98.15% | -0.42 pts | -0.97 a +0.12 | 43 |
 | cripto_cierre | tocadas | 2105 | 98.64c | 97.96% | -0.68 pts | -1.28 a -0.08 | 43 |
-| deportes_previo | todas | 8704 | 98.05c | 97.36% | -0.68 pts | -1.02 a -0.35 | 234 |
-| deportes_previo | tocadas | 8483 | 98.09c | 97.32% | -0.77 pts | -1.11 a -0.43 | 232 |
+| deportes_previo | todas | 8709 | 98.05c | 97.36% | -0.68 pts | -1.02 a -0.35 | 234 |
+| deportes_previo | tocadas | 8488 | 98.09c | 97.32% | -0.77 pts | -1.11 a -0.43 | 232 |
 | otros_cierre | todas | 2057 | 98.92c | 97.81% | -1.11 pts | -1.74 a -0.48 | 45 |
 | otros_cierre | tocadas | 1898 | 98.88c | 97.63% | -1.25 pts | -1.93 a -0.57 | 45 |
 | post_fin_90_97 | todas | 298 | 94.05c | 92.62% | -1.43 pts | -4.37 a +1.51 | 22 |
 | post_fin_90_97 | tocadas | 253 | 94.15c | 91.30% | -2.84 pts | -6.27 a +0.59 | 22 |
-| TOTAL | todas | 18514 | 98.36c | 97.89% | -0.46 pts | -0.67 a -0.26 | 395 |
-| TOTAL | tocadas | 17525 | 98.39c | 97.78% | -0.60 pts | -0.82 a -0.39 | 393 |
+| TOTAL | todas | 18519 | 98.36c | 97.89% | -0.46 pts | -0.67 a -0.26 | 395 |
+| TOTAL | tocadas | 17530 | 98.38c | 97.78% | -0.60 pts | -0.82 a -0.39 | 393 |
 
 Peores casos del registro sombra:
 
