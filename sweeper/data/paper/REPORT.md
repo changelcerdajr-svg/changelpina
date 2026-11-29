@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.7 de 28 | corridas: 418
-- Capital inicial: $1,000.00 | valor actual: $1,014.02 | P&L: $+14.02 (+1.40%)
-- Efectivo libre: $406.88 | en ordenes abiertas: $448.45 (9) | en posiciones: $158.68 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.7 de 28 | corridas: 419
+- Capital inicial: $1,000.00 | valor actual: $1,014.17 | P&L: $+14.17 (+1.42%)
+- Efectivo libre: $406.58 | en ordenes abiertas: $448.75 (9) | en posiciones: $158.68 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 703 colocadas, 156 llenadas, 381 tocadas sin llenarse (sorteo 30%), 157 expiradas
+- Ordenes virtuales: 705 colocadas, 156 llenadas, 382 tocadas sin llenarse (sorteo 30%), 158 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,27 +31,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $49.61 | 98.6c | 98.6c | otros_cierre |  | Will US gas hit $3.76 (High) the week of November 23? |
-| $6.69 | 97.9c | 97.7c | deportes_previo |  | Spread: RC Deportivo A Coruña (-1.5) |
+| $6.69 | 97.9c | 99.6c | deportes_previo |  | Spread: RC Deportivo A Coruña (-1.5) |
 | $50.56 | 99.5c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6721 | abiertas: 458 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6730 | abiertas: 455 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1861 | 98.72c | 99.41% | +0.69 pts | +0.34 a +1.03 | 11 |
+| cripto_cierre | todas | 1862 | 98.72c | 99.41% | +0.69 pts | +0.34 a +1.03 | 11 |
 | cripto_cierre | tocadas | 1284 | 98.55c | 99.14% | +0.59 pts | +0.09 a +1.10 | 11 |
-| deportes_previo | todas | 3877 | 98.30c | 98.59% | +0.30 pts | -0.07 a +0.67 | 56 |
-| deportes_previo | tocadas | 3205 | 98.27c | 98.52% | +0.25 pts | -0.16 a +0.67 | 49 |
+| deportes_previo | todas | 3883 | 98.30c | 98.60% | +0.30 pts | -0.07 a +0.67 | 56 |
+| deportes_previo | tocadas | 3209 | 98.27c | 98.52% | +0.25 pts | -0.16 a +0.67 | 49 |
 | otros_cierre | todas | 854 | 98.87c | 99.41% | +0.55 pts | +0.03 a +1.06 | 5 |
 | otros_cierre | tocadas | 549 | 98.70c | 99.09% | +0.39 pts | -0.41 a +1.19 | 5 |
-| post_fin_95_97 | todas | 129 | 95.91c | 91.47% | -4.44 pts | -9.28 a +0.40 | 11 |
-| post_fin_95_97 | tocadas | 114 | 95.94c | 90.35% | -5.59 pts | -11.03 a -0.15 | 11 |
-| TOTAL | todas | 6721 | 98.44c | 98.79% | +0.35 pts | +0.09 a +0.61 | 83 |
-| TOTAL | tocadas | 5152 | 98.33c | 98.55% | +0.22 pts | -0.10 a +0.55 | 76 |
+| post_fin_95_97 | todas | 131 | 95.92c | 91.60% | -4.31 pts | -9.08 a +0.45 | 11 |
+| post_fin_95_97 | tocadas | 115 | 95.94c | 90.43% | -5.50 pts | -10.90 a -0.11 | 11 |
+| TOTAL | todas | 6730 | 98.44c | 98.79% | +0.35 pts | +0.09 a +0.61 | 83 |
+| TOTAL | tocadas | 5157 | 98.33c | 98.56% | +0.22 pts | -0.10 a +0.55 | 76 |
 
 Peores casos del registro sombra:
 
