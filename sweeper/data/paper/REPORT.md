@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.5 de 28 | corridas: 412
-- Capital inicial: $1,000.00 | valor actual: $1,010.62 | P&L: $+10.62 (+1.06%)
-- Efectivo libre: $405.21 | en ordenes abiertas: $453.72 (10) | en posiciones: $152.71 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.5 de 28 | corridas: 413
+- Capital inicial: $1,000.00 | valor actual: $1,011.10 | P&L: $+11.10 (+1.11%)
+- Efectivo libre: $405.21 | en ordenes abiertas: $403.48 (9) | en posiciones: $202.95 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 697 colocadas, 153 llenadas, 378 tocadas sin llenarse (sorteo 30%), 156 expiradas
+- Ordenes virtuales: 697 colocadas, 154 llenadas, 378 tocadas sin llenarse (sorteo 30%), 156 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $50.33 | 98.4c | 97.7c | deportes_previo |  | Çorum FK vs. Kocaelispor: O/U 6.5 |
-| $50.56 | 99.5c | 98.5c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
+| $50.33 | 98.4c | 98.5c | deportes_previo |  | Çorum FK vs. Kocaelispor: O/U 6.5 |
+| $50.23 | 97.0c | 97.0c | deportes_previo |  | Spread: ACF Fiorentina (-3.5) |
+| $50.56 | 99.5c | 98.6c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6690 | abiertas: 426 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6696 | abiertas: 427 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1857 | 98.72c | 99.41% | +0.68 pts | +0.33 a +1.03 | 11 |
-| cripto_cierre | tocadas | 1282 | 98.55c | 99.14% | +0.59 pts | +0.09 a +1.10 | 11 |
-| deportes_previo | todas | 3857 | 98.30c | 98.59% | +0.29 pts | -0.08 a +0.66 | 56 |
-| deportes_previo | tocadas | 3187 | 98.27c | 98.51% | +0.24 pts | -0.17 a +0.66 | 49 |
+| cripto_cierre | todas | 1858 | 98.72c | 99.41% | +0.68 pts | +0.33 a +1.03 | 11 |
+| cripto_cierre | tocadas | 1283 | 98.55c | 99.14% | +0.59 pts | +0.09 a +1.10 | 11 |
+| deportes_previo | todas | 3861 | 98.30c | 98.59% | +0.29 pts | -0.08 a +0.66 | 56 |
+| deportes_previo | tocadas | 3191 | 98.27c | 98.51% | +0.25 pts | -0.17 a +0.66 | 49 |
 | otros_cierre | todas | 852 | 98.87c | 99.41% | +0.55 pts | +0.03 a +1.06 | 5 |
 | otros_cierre | tocadas | 549 | 98.70c | 99.09% | +0.39 pts | -0.41 a +1.19 | 5 |
-| post_fin_95_97 | todas | 124 | 95.92c | 92.74% | -3.17 pts | -7.76 a +1.41 | 9 |
-| post_fin_95_97 | tocadas | 109 | 95.94c | 91.74% | -4.20 pts | -9.39 a +0.99 | 9 |
-| TOTAL | todas | 6690 | 98.44c | 98.81% | +0.37 pts | +0.11 a +0.63 | 81 |
-| TOTAL | tocadas | 5127 | 98.33c | 98.59% | +0.25 pts | -0.07 a +0.57 | 74 |
+| post_fin_95_97 | todas | 125 | 95.91c | 92.80% | -3.11 pts | -7.66 a +1.44 | 9 |
+| post_fin_95_97 | tocadas | 110 | 95.94c | 91.82% | -4.12 pts | -9.27 a +1.03 | 9 |
+| TOTAL | todas | 6696 | 98.44c | 98.81% | +0.37 pts | +0.11 a +0.63 | 81 |
+| TOTAL | tocadas | 5133 | 98.33c | 98.59% | +0.25 pts | -0.07 a +0.57 | 74 |
 
 Peores casos del registro sombra:
 

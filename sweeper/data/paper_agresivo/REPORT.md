@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.9 de 28 | corridas: 375
-- Capital inicial: $1,000.00 | valor actual: $884.94 | P&L: $-115.06 (-11.51%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $417.79 (7) | en posiciones: $469.80 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.9 de 28 | corridas: 376
+- Capital inicial: $1,000.00 | valor actual: $849.48 | P&L: $-150.52 (-15.05%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $350.04 (5) | en posiciones: $537.55 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 745 colocadas, 337 llenadas, 318 tocadas sin llenarse (sorteo 30%), 83 expiradas
+- Ordenes virtuales: 748 colocadas, 340 llenadas, 320 tocadas sin llenarse (sorteo 30%), 83 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,14 +37,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $35.36 | 99.8c | 98.1c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $86.14 | 99.8c | 99.1c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
-| $88.06 | 96.0c | 96.0c | deportes_previo |  | Spread: Pendikspor (-2.5) |
-| $81.19 | 98.7c | 98.7c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 6.5 |
+| $88.06 | 96.0c | 73.0c | deportes_previo |  | Spread: Pendikspor (-2.5) |
+| $81.19 | 98.7c | 81.3c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 6.5 |
+| $6.88 | 95.0c | 95.0c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 5.5 |
+| $53.43 | 99.2c | 99.2c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
+| $7.44 | 98.7c | 98.7c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 19858 | abiertas: 3272 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 19858 | abiertas: 3309 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
