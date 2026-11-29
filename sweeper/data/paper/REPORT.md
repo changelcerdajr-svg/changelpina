@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.0 de 28 | corridas: 424
-- Capital inicial: $1,000.00 | valor actual: $1,016.15 | P&L: $+16.15 (+1.62%)
-- Efectivo libre: $406.23 | en ordenes abiertas: $455.81 (9) | en posiciones: $153.08 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.0 de 28 | corridas: 425
+- Capital inicial: $1,000.00 | valor actual: $1,016.33 | P&L: $+16.33 (+1.63%)
+- Efectivo libre: $406.97 | en ordenes abiertas: $506.97 (10) | en posiciones: $102.57 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 714 colocadas, 158 llenadas, 388 tocadas sin llenarse (sorteo 30%), 159 expiradas
+- Ordenes virtuales: 717 colocadas, 158 llenadas, 389 tocadas sin llenarse (sorteo 30%), 160 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 44 | 99.01c | 100.00% | 92.0-100.0% | +0.99 pts | $+22.16 | 0.28 |
-| deportes_previo | 63 | 98.14c | 98.25% | 91.5-99.7% | +0.11 pts | $+3.03 | 0.32 |
+| deportes_previo | 64 | 98.13c | 98.28% | 91.7-99.7% | +0.16 pts | $+4.43 | 0.32 |
 | otros_cierre | 36 | 98.97c | 100.00% | 90.4-100.0% | +1.03 pts | $+19.24 | 0.38 |
 | post_fin_95_97 | 12 | 95.89c | 91.36% | 64.6-98.5% | -4.53 pts | $-29.32 | 0.33 |
-| TOTAL | 155 | 98.41c | 98.62% | 95.4-99.6% | +0.21 pts | $+15.11 | 0.32 |
+| TOTAL | 156 | 98.40c | 98.63% | 95.4-99.6% | +0.23 pts | $+16.52 | 0.32 |
 
 ## Peores casos
 
@@ -30,27 +30,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $50.51 | 97.3c | 99.7c | deportes_previo |  | Spread: Titans (-9.5) |
 | $50.75 | 99.6c | 99.5c | cripto_cierre |  | Will Ethereum reach $1,900 November 23-29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6874 | abiertas: 412 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6884 | abiertas: 408 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1916 | 98.73c | 99.43% | +0.69 pts | +0.36 a +1.03 | 11 |
-| cripto_cierre | tocadas | 1308 | 98.55c | 99.16% | +0.61 pts | +0.11 a +1.10 | 11 |
-| deportes_previo | todas | 3970 | 98.29c | 98.60% | +0.31 pts | -0.05 a +0.67 | 57 |
-| deportes_previo | tocadas | 3286 | 98.27c | 98.52% | +0.26 pts | -0.15 a +0.67 | 50 |
+| cripto_cierre | todas | 1918 | 98.73c | 99.43% | +0.69 pts | +0.36 a +1.03 | 11 |
+| cripto_cierre | tocadas | 1310 | 98.55c | 99.16% | +0.61 pts | +0.12 a +1.10 | 11 |
+| deportes_previo | todas | 3978 | 98.29c | 98.60% | +0.31 pts | -0.05 a +0.67 | 57 |
+| deportes_previo | tocadas | 3293 | 98.26c | 98.53% | +0.26 pts | -0.14 a +0.67 | 50 |
 | otros_cierre | todas | 854 | 98.87c | 99.41% | +0.55 pts | +0.03 a +1.06 | 5 |
 | otros_cierre | tocadas | 549 | 98.70c | 99.09% | +0.39 pts | -0.41 a +1.19 | 5 |
 | post_fin_95_97 | todas | 134 | 95.90c | 91.79% | -4.11 pts | -8.78 a +0.55 | 11 |
 | post_fin_95_97 | tocadas | 118 | 95.92c | 90.68% | -5.24 pts | -10.51 a +0.02 | 11 |
-| TOTAL | todas | 6874 | 98.44c | 98.80% | +0.36 pts | +0.10 a +0.61 | 84 |
-| TOTAL | tocadas | 5261 | 98.33c | 98.56% | +0.24 pts | -0.08 a +0.55 | 77 |
+| TOTAL | todas | 6884 | 98.44c | 98.80% | +0.36 pts | +0.11 a +0.62 | 84 |
+| TOTAL | tocadas | 5270 | 98.33c | 98.57% | +0.24 pts | -0.08 a +0.56 | 77 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 155 operaciones cerradas en 18.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 156 operaciones cerradas en 18.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
