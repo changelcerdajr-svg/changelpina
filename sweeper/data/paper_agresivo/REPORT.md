@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.9 de 28 | corridas: 377
-- Capital inicial: $1,000.00 | valor actual: $811.57 | P&L: $-188.43 (-18.84%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $350.04 (6) | en posiciones: $537.55 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.0 de 28 | corridas: 378
+- Capital inicial: $1,000.00 | valor actual: $782.49 | P&L: $-217.51 (-21.75%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $350.04 (7) | en posiciones: $537.55 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 750 colocadas, 340 llenadas, 321 tocadas sin llenarse (sorteo 30%), 83 expiradas
+- Ordenes virtuales: 753 colocadas, 340 llenadas, 323 tocadas sin llenarse (sorteo 30%), 83 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,7 +37,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $35.36 | 99.8c | 98.1c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $86.14 | 99.8c | 99.0c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
-| $88.06 | 96.0c | 31.8c | deportes_previo |  | Spread: Pendikspor (-2.5) |
+| $88.06 | 96.0c | 0.1c | deportes_previo |  | Spread: Pendikspor (-2.5) |
 | $81.19 | 98.7c | 81.3c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 6.5 |
 | $6.88 | 95.0c | 93.8c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 5.5 |
 | $53.43 | 99.2c | 99.2c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
@@ -47,22 +47,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 19879 | abiertas: 3367 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 19900 | abiertas: 3379 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 5364 | 98.80c | 98.99% | +0.19 pts | -0.07 a +0.46 | 54 |
 | clima_cierre | tocadas | 5003 | 98.83c | 98.92% | +0.09 pts | -0.19 a +0.38 | 54 |
-| cripto_cierre | todas | 2462 | 98.57c | 98.25% | -0.31 pts | -0.83 a +0.20 | 43 |
-| cripto_cierre | tocadas | 2235 | 98.63c | 98.08% | -0.56 pts | -1.12 a +0.01 | 43 |
-| deportes_previo | todas | 9606 | 98.04c | 97.28% | -0.76 pts | -1.09 a -0.44 | 266 |
-| deportes_previo | tocadas | 9376 | 98.08c | 97.26% | -0.82 pts | -1.14 a -0.49 | 261 |
+| cripto_cierre | todas | 2464 | 98.57c | 98.25% | -0.31 pts | -0.82 a +0.20 | 43 |
+| cripto_cierre | tocadas | 2237 | 98.63c | 98.08% | -0.55 pts | -1.12 a +0.01 | 43 |
+| deportes_previo | todas | 9625 | 98.04c | 97.28% | -0.76 pts | -1.08 a -0.44 | 266 |
+| deportes_previo | tocadas | 9395 | 98.08c | 97.27% | -0.81 pts | -1.14 a -0.48 | 261 |
 | otros_cierre | todas | 2099 | 98.93c | 97.86% | -1.07 pts | -1.69 a -0.46 | 45 |
 | otros_cierre | tocadas | 1936 | 98.88c | 97.68% | -1.21 pts | -1.87 a -0.54 | 45 |
 | post_fin_90_97 | todas | 348 | 94.07c | 91.38% | -2.69 pts | -5.61 a +0.23 | 30 |
 | post_fin_90_97 | tocadas | 297 | 94.14c | 89.90% | -4.24 pts | -7.64 a -0.85 | 30 |
-| TOTAL | todas | 19879 | 98.33c | 97.82% | -0.52 pts | -0.72 a -0.31 | 438 |
-| TOTAL | tocadas | 18847 | 98.36c | 97.73% | -0.64 pts | -0.85 a -0.43 | 433 |
+| TOTAL | todas | 19900 | 98.33c | 97.82% | -0.51 pts | -0.71 a -0.31 | 438 |
+| TOTAL | tocadas | 18868 | 98.36c | 97.73% | -0.63 pts | -0.85 a -0.42 | 433 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 331 operaciones cerradas en 15.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 331 operaciones cerradas en 16.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
