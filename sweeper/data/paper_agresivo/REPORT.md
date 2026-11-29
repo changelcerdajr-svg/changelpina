@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.7 de 28 | corridas: 371
-- Capital inicial: $1,000.00 | valor actual: $881.18 | P&L: $-118.82 (-11.88%)
-- Efectivo libre: $2.17 | en ordenes abiertas: $255.82 (3) | en posiciones: $618.65 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.7 de 28 | corridas: 372
+- Capital inicial: $1,000.00 | valor actual: $879.69 | P&L: $-120.31 (-12.03%)
+- Efectivo libre: $2.32 | en ordenes abiertas: $255.68 (3) | en posiciones: $618.65 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 733 colocadas, 335 llenadas, 313 tocadas sin llenarse (sorteo 30%), 82 expiradas
+- Ordenes virtuales: 734 colocadas, 335 llenadas, 314 tocadas sin llenarse (sorteo 30%), 82 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,29 +40,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $86.14 | 99.8c | 99.0c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
 | $44.02 | 99.7c | 99.5c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on November 28, 2026? |
 | $5.53 | 99.7c | 99.7c | otros_cierre |  | Will the next Grok model (4.8+) be released on November 28, 2026? |
-| $87.01 | 95.0c | 99.6c | deportes_previo |  | Suwon FC vs. Chungbuk Cheongju FC: O/U 0.5 |
-| $87.60 | 96.9c | 96.9c | deportes_previo |  | Spread: Tōkyō Verdy (-1.5) |
+| $87.01 | 95.0c | 99.5c | deportes_previo |  | Suwon FC vs. Chungbuk Cheongju FC: O/U 0.5 |
+| $87.60 | 96.9c | 95.3c | deportes_previo |  | Spread: Tōkyō Verdy (-1.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 19598 | abiertas: 3340 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 19672 | abiertas: 3345 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5269 | 98.80c | 98.99% | +0.20 pts | -0.07 a +0.46 | 53 |
-| clima_cierre | tocadas | 4913 | 98.83c | 98.92% | +0.10 pts | -0.19 a +0.38 | 53 |
+| clima_cierre | todas | 5299 | 98.80c | 99.00% | +0.20 pts | -0.07 a +0.47 | 53 |
+| clima_cierre | tocadas | 4942 | 98.83c | 98.93% | +0.10 pts | -0.18 a +0.39 | 53 |
 | cripto_cierre | todas | 2446 | 98.57c | 98.24% | -0.32 pts | -0.84 a +0.19 | 43 |
 | cripto_cierre | tocadas | 2225 | 98.63c | 98.07% | -0.56 pts | -1.13 a +0.00 | 43 |
-| deportes_previo | todas | 9453 | 98.04c | 97.28% | -0.76 pts | -1.09 a -0.44 | 262 |
-| deportes_previo | tocadas | 9223 | 98.08c | 97.26% | -0.82 pts | -1.15 a -0.49 | 257 |
-| otros_cierre | todas | 2082 | 98.93c | 97.84% | -1.09 pts | -1.71 a -0.47 | 45 |
-| otros_cierre | tocadas | 1923 | 98.89c | 97.66% | -1.23 pts | -1.90 a -0.55 | 45 |
+| deportes_previo | todas | 9493 | 98.04c | 97.28% | -0.76 pts | -1.09 a -0.44 | 263 |
+| deportes_previo | tocadas | 9263 | 98.08c | 97.26% | -0.81 pts | -1.14 a -0.49 | 258 |
+| otros_cierre | todas | 2086 | 98.93c | 97.84% | -1.08 pts | -1.70 a -0.46 | 45 |
+| otros_cierre | tocadas | 1926 | 98.88c | 97.66% | -1.22 pts | -1.89 a -0.55 | 45 |
 | post_fin_90_97 | todas | 348 | 94.07c | 91.38% | -2.69 pts | -5.61 a +0.23 | 30 |
 | post_fin_90_97 | tocadas | 297 | 94.14c | 89.90% | -4.24 pts | -7.64 a -0.85 | 30 |
-| TOTAL | todas | 19598 | 98.33c | 97.81% | -0.52 pts | -0.72 a -0.32 | 433 |
-| TOTAL | tocadas | 18581 | 98.36c | 97.72% | -0.64 pts | -0.85 a -0.43 | 428 |
+| TOTAL | todas | 19672 | 98.33c | 97.82% | -0.52 pts | -0.72 a -0.31 | 434 |
+| TOTAL | tocadas | 18653 | 98.36c | 97.72% | -0.64 pts | -0.85 a -0.43 | 429 |
 
 Peores casos del registro sombra:
 
