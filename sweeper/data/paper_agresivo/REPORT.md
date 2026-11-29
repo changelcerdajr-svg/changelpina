@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.3 de 28 | corridas: 386
-- Capital inicial: $1,000.00 | valor actual: $806.32 | P&L: $-193.68 (-19.37%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.3 de 28 | corridas: 387
+- Capital inicial: $1,000.00 | valor actual: $805.98 | P&L: $-194.02 (-19.40%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $116.55 (3) | en posiciones: $686.60 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
 - Ordenes virtuales: 767 colocadas, 348 llenadas, 332 tocadas sin llenarse (sorteo 30%), 84 expiradas
@@ -42,29 +42,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $12.51 | 93.0c | 93.0c | post_fin_90_97 |  | Will the highest temperature in San Francisco be between 62-63°F on November 29? |
 | $80.02 | 96.9c | 98.9c | deportes_previo |  | Spread: KAA Gent (-1.5) |
 | $80.02 | 98.0c | 99.2c | deportes_previo |  | Union Saint-Gilloise vs. KAA Gent: O/U 6.5 |
-| $80.04 | 95.4c | 100.0c | deportes_previo |  | Jagiellonia Bialystok vs. RKS Radomiak Radom: O/U 0.5 |
+| $80.04 | 95.4c | 99.6c | deportes_previo |  | Jagiellonia Bialystok vs. RKS Radomiak Radom: O/U 0.5 |
 | $80.04 | 97.9c | 97.9c | deportes_previo |  | Spread: Sporting CP (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 20327 | abiertas: 3327 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 20386 | abiertas: 3356 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5467 | 98.80c | 98.99% | +0.20 pts | -0.07 a +0.46 | 55 |
-| clima_cierre | tocadas | 5097 | 98.83c | 98.92% | +0.09 pts | -0.19 a +0.37 | 55 |
-| cripto_cierre | todas | 2546 | 98.57c | 98.31% | -0.26 pts | -0.75 a +0.24 | 43 |
-| cripto_cierre | tocadas | 2318 | 98.63c | 98.14% | -0.49 pts | -1.03 a +0.06 | 43 |
-| deportes_previo | todas | 9866 | 98.04c | 97.27% | -0.77 pts | -1.09 a -0.45 | 274 |
-| deportes_previo | tocadas | 9629 | 98.07c | 97.25% | -0.82 pts | -1.15 a -0.50 | 269 |
+| clima_cierre | todas | 5476 | 98.80c | 99.00% | +0.20 pts | -0.07 a +0.46 | 55 |
+| clima_cierre | tocadas | 5106 | 98.83c | 98.92% | +0.09 pts | -0.19 a +0.37 | 55 |
+| cripto_cierre | todas | 2547 | 98.57c | 98.31% | -0.26 pts | -0.75 a +0.24 | 43 |
+| cripto_cierre | tocadas | 2319 | 98.63c | 98.15% | -0.49 pts | -1.03 a +0.06 | 43 |
+| deportes_previo | todas | 9900 | 98.03c | 97.28% | -0.76 pts | -1.07 a -0.44 | 274 |
+| deportes_previo | tocadas | 9660 | 98.07c | 97.26% | -0.81 pts | -1.14 a -0.49 | 269 |
 | otros_cierre | todas | 2099 | 98.93c | 97.86% | -1.07 pts | -1.69 a -0.46 | 45 |
 | otros_cierre | tocadas | 1936 | 98.88c | 97.68% | -1.21 pts | -1.87 a -0.54 | 45 |
-| post_fin_90_97 | todas | 349 | 94.06c | 91.40% | -2.66 pts | -5.57 a +0.26 | 30 |
-| post_fin_90_97 | tocadas | 297 | 94.14c | 89.90% | -4.24 pts | -7.64 a -0.85 | 30 |
-| TOTAL | todas | 20327 | 98.33c | 97.82% | -0.51 pts | -0.71 a -0.31 | 447 |
-| TOTAL | tocadas | 19277 | 98.36c | 97.73% | -0.63 pts | -0.84 a -0.42 | 442 |
+| post_fin_90_97 | todas | 364 | 94.08c | 91.76% | -2.32 pts | -5.12 a +0.48 | 30 |
+| post_fin_90_97 | tocadas | 312 | 94.16c | 90.38% | -3.78 pts | -7.02 a -0.54 | 30 |
+| TOTAL | todas | 20386 | 98.33c | 97.83% | -0.50 pts | -0.70 a -0.30 | 447 |
+| TOTAL | tocadas | 19333 | 98.36c | 97.74% | -0.62 pts | -0.83 a -0.41 | 442 |
 
 Peores casos del registro sombra:
 
