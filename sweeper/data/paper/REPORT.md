@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.1 de 28 | corridas: 401
-- Capital inicial: $1,000.00 | valor actual: $1,006.60 | P&L: $+6.60 (+0.66%)
-- Efectivo libre: $404.15 | en ordenes abiertas: $450.56 (10) | en posiciones: $152.00 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.1 de 28 | corridas: 402
+- Capital inicial: $1,000.00 | valor actual: $1,008.69 | P&L: $+8.69 (+0.87%)
+- Efectivo libre: $405.98 | en ordenes abiertas: $500.99 (11) | en posiciones: $101.83 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 682 colocadas, 149 llenadas, 372 tocadas sin llenarse (sorteo 30%), 151 expiradas
+- Ordenes virtuales: 683 colocadas, 149 llenadas, 372 tocadas sin llenarse (sorteo 30%), 151 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -15,8 +15,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | 43 | 99.00c | 100.00% | 91.8-100.0% | +1.00 pts | $+21.91 | 0.27 |
 | deportes_previo | 59 | 98.16c | 98.19% | 91.0-99.7% | +0.03 pts | $+0.43 | 0.33 |
 | otros_cierre | 34 | 98.96c | 100.00% | 89.8-100.0% | +1.04 pts | $+18.44 | 0.38 |
-| post_fin_95_97 | 10 | 95.96c | 89.69% | 59.6-98.2% | -6.27 pts | $-34.07 | 0.39 |
-| TOTAL | 146 | 98.44c | 98.55% | 95.1-99.6% | +0.11 pts | $+6.71 | 0.33 |
+| post_fin_95_97 | 11 | 95.97c | 90.60% | 62.3-98.4% | -5.37 pts | $-31.98 | 0.36 |
+| TOTAL | 147 | 98.42c | 98.56% | 95.2-99.6% | +0.14 pts | $+8.80 | 0.33 |
 
 ## Peores casos
 
@@ -30,27 +30,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $50.17 | 96.0c | 96.0c | post_fin_95_97 |  | Spread: South Carolina (-13.5) |
 | $50.01 | 99.8c | 99.8c | otros_cierre |  | Will the next Gemini Flash-Lite model (3.6+) be released on November 28, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6516 | abiertas: 408 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6531 | abiertas: 402 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1812 | 98.72c | 99.39% | +0.67 pts | +0.31 a +1.03 | 11 |
 | cripto_cierre | tocadas | 1255 | 98.54c | 99.12% | +0.58 pts | +0.06 a +1.10 | 11 |
-| deportes_previo | todas | 3757 | 98.30c | 98.58% | +0.28 pts | -0.10 a +0.65 | 55 |
-| deportes_previo | tocadas | 3096 | 98.27c | 98.50% | +0.23 pts | -0.20 a +0.65 | 48 |
+| deportes_previo | todas | 3772 | 98.30c | 98.58% | +0.28 pts | -0.09 a +0.66 | 55 |
+| deportes_previo | tocadas | 3110 | 98.27c | 98.50% | +0.24 pts | -0.19 a +0.66 | 48 |
 | otros_cierre | todas | 837 | 98.86c | 99.40% | +0.54 pts | +0.02 a +1.07 | 5 |
 | otros_cierre | tocadas | 542 | 98.69c | 99.08% | +0.38 pts | -0.43 a +1.19 | 5 |
 | post_fin_95_97 | todas | 110 | 95.91c | 91.82% | -4.09 pts | -9.24 a +1.06 | 9 |
 | post_fin_95_97 | tocadas | 98 | 95.92c | 90.82% | -5.11 pts | -10.85 a +0.64 | 9 |
-| TOTAL | todas | 6516 | 98.45c | 98.80% | +0.35 pts | +0.08 a +0.61 | 80 |
-| TOTAL | tocadas | 4991 | 98.34c | 98.57% | +0.23 pts | -0.10 a +0.56 | 73 |
+| TOTAL | todas | 6531 | 98.45c | 98.80% | +0.35 pts | +0.09 a +0.61 | 80 |
+| TOTAL | tocadas | 5005 | 98.34c | 98.57% | +0.23 pts | -0.09 a +0.56 | 73 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 146 operaciones cerradas en 17.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 147 operaciones cerradas en 17.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
