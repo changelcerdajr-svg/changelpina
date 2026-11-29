@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.6 de 28 | corridas: 415
-- Capital inicial: $1,000.00 | valor actual: $1,011.59 | P&L: $+11.59 (+1.16%)
-- Efectivo libre: $405.00 | en ordenes abiertas: $397.00 (8) | en posiciones: $209.64 (5)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.6 de 28 | corridas: 416
+- Capital inicial: $1,000.00 | valor actual: $1,011.55 | P&L: $+11.55 (+1.15%)
+- Efectivo libre: $405.01 | en ordenes abiertas: $347.39 (7) | en posiciones: $259.25 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 699 colocadas, 155 llenadas, 379 tocadas sin llenarse (sorteo 30%), 157 expiradas
+- Ordenes virtuales: 700 colocadas, 156 llenadas, 380 tocadas sin llenarse (sorteo 30%), 157 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,14 +32,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $50.33 | 98.4c | 98.5c | deportes_previo |  | Çorum FK vs. Kocaelispor: O/U 6.5 |
 | $50.23 | 97.0c | 97.0c | deportes_previo |  | Spread: ACF Fiorentina (-3.5) |
-| $6.69 | 97.9c | 97.9c | deportes_previo |  | Spread: RC Deportivo A Coruña (-1.5) |
-| $50.56 | 99.5c | 99.6c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
+| $49.61 | 98.6c | 98.6c | otros_cierre |  | Will US gas hit $3.76 (High) the week of November 23? |
+| $6.69 | 97.9c | 97.7c | deportes_previo |  | Spread: RC Deportivo A Coruña (-1.5) |
+| $50.56 | 99.5c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6705 | abiertas: 446 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6705 | abiertas: 453 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
