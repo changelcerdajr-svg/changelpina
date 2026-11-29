@@ -2,22 +2,22 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.7 de 28 | corridas: 370
-- Capital inicial: $1,000.00 | valor actual: $875.95 | P&L: $-124.05 (-12.40%)
-- Efectivo libre: $1.71 | en ordenes abiertas: $255.30 (3) | en posiciones: $618.58 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 15.7 de 28 | corridas: 371
+- Capital inicial: $1,000.00 | valor actual: $881.18 | P&L: $-118.82 (-11.88%)
+- Efectivo libre: $2.17 | en ordenes abiertas: $255.82 (3) | en posiciones: $618.65 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 732 colocadas, 334 llenadas, 313 tocadas sin llenarse (sorteo 30%), 82 expiradas
+- Ordenes virtuales: 733 colocadas, 335 llenadas, 313 tocadas sin llenarse (sorteo 30%), 82 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
-| cripto_cierre | 88 | 98.86c | 100.00% | 95.8-100.0% | +1.14 pts | $+67.82 | 0.17 |
+| cripto_cierre | 89 | 98.86c | 100.00% | 95.9-100.0% | +1.14 pts | $+68.88 | 0.16 |
 | deportes_previo | 176 | 98.02c | 96.42% | 93.5-98.8% | -1.60 pts | $-222.43 | 0.24 |
 | otros_cierre | 52 | 99.56c | 100.00% | 93.1-100.0% | +0.44 pts | $+15.78 | 0.31 |
 | post_fin_90_97 | 4 | 95.70c | 100.00% | 51.0-100.0% | +4.30 pts | $+6.48 | 0.65 |
-| TOTAL | 325 | 98.45c | 97.94% | 96.4-99.3% | -0.51 pts | $-124.41 | 0.25 |
+| TOTAL | 326 | 98.45c | 97.95% | 96.5-99.3% | -0.50 pts | $-123.35 | 0.25 |
 
 ## Peores casos
 
@@ -40,29 +40,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $86.14 | 99.8c | 99.0c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
 | $44.02 | 99.7c | 99.5c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on November 28, 2026? |
 | $5.53 | 99.7c | 99.7c | otros_cierre |  | Will the next Grok model (4.8+) be released on November 28, 2026? |
-| $87.01 | 95.0c | 95.0c | deportes_previo |  | Suwon FC vs. Chungbuk Cheongju FC: O/U 0.5 |
-| $87.52 | 98.8c | 98.8c | cripto_cierre |  | Will Bitcoin reach $60,000 on November 28? |
+| $87.01 | 95.0c | 99.6c | deportes_previo |  | Suwon FC vs. Chungbuk Cheongju FC: O/U 0.5 |
+| $87.60 | 96.9c | 96.9c | deportes_previo |  | Spread: Tōkyō Verdy (-1.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 19483 | abiertas: 3384 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 19598 | abiertas: 3340 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5264 | 98.80c | 98.99% | +0.19 pts | -0.07 a +0.46 | 53 |
-| clima_cierre | tocadas | 4909 | 98.83c | 98.92% | +0.09 pts | -0.19 a +0.38 | 53 |
-| cripto_cierre | todas | 2413 | 98.56c | 98.22% | -0.34 pts | -0.87 a +0.18 | 43 |
-| cripto_cierre | tocadas | 2192 | 98.62c | 98.04% | -0.59 pts | -1.16 a -0.01 | 43 |
-| deportes_previo | todas | 9376 | 98.04c | 97.27% | -0.77 pts | -1.09 a -0.44 | 260 |
-| deportes_previo | tocadas | 9146 | 98.08c | 97.26% | -0.82 pts | -1.15 a -0.49 | 255 |
+| clima_cierre | todas | 5269 | 98.80c | 98.99% | +0.20 pts | -0.07 a +0.46 | 53 |
+| clima_cierre | tocadas | 4913 | 98.83c | 98.92% | +0.10 pts | -0.19 a +0.38 | 53 |
+| cripto_cierre | todas | 2446 | 98.57c | 98.24% | -0.32 pts | -0.84 a +0.19 | 43 |
+| cripto_cierre | tocadas | 2225 | 98.63c | 98.07% | -0.56 pts | -1.13 a +0.00 | 43 |
+| deportes_previo | todas | 9453 | 98.04c | 97.28% | -0.76 pts | -1.09 a -0.44 | 262 |
+| deportes_previo | tocadas | 9223 | 98.08c | 97.26% | -0.82 pts | -1.15 a -0.49 | 257 |
 | otros_cierre | todas | 2082 | 98.93c | 97.84% | -1.09 pts | -1.71 a -0.47 | 45 |
 | otros_cierre | tocadas | 1923 | 98.89c | 97.66% | -1.23 pts | -1.90 a -0.55 | 45 |
 | post_fin_90_97 | todas | 348 | 94.07c | 91.38% | -2.69 pts | -5.61 a +0.23 | 30 |
 | post_fin_90_97 | tocadas | 297 | 94.14c | 89.90% | -4.24 pts | -7.64 a -0.85 | 30 |
-| TOTAL | todas | 19483 | 98.33c | 97.81% | -0.52 pts | -0.73 a -0.32 | 431 |
-| TOTAL | tocadas | 18467 | 98.36c | 97.72% | -0.65 pts | -0.86 a -0.43 | 426 |
+| TOTAL | todas | 19598 | 98.33c | 97.81% | -0.52 pts | -0.72 a -0.32 | 433 |
+| TOTAL | tocadas | 18581 | 98.36c | 97.72% | -0.64 pts | -0.85 a -0.43 | 428 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 325 operaciones cerradas en 15.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 326 operaciones cerradas en 15.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

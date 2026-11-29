@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 1.7066,
+ "cash": 2.1737,
  "started": "2026-11-13T13:15:42Z",
  "orders": [
   {
@@ -46,25 +46,25 @@
    "liq": 16701
   },
   {
-   "oid": "7259654-1795928515",
-   "id": "7259654",
-   "q": "Spread: Tōkyō Verdy (-1.5)",
+   "oid": "7359042-1795932126",
+   "id": "7359042",
+   "q": "Spread: Gangwon FC (-2.5)",
    "cat": "deportes",
    "rule": "deportes_previo",
-   "event": "1443075",
+   "event": "1460802",
    "side": 1,
-   "token": "105769322124866562145992350271209294611869095387894804539604932212605332192940",
-   "px": 0.969,
+   "token": "13303777888394235215606544350498693224711675738341762727706377626875536585364",
+   "px": 0.973,
    "tick": 0.001,
-   "mid": 0.964,
-   "bid": 0.958,
-   "ask": 0.97,
-   "shares": 90.3976,
-   "cost": 87.5953,
-   "ts": 1795928515.785469,
-   "end_ts": 1795935600.0,
-   "hours": 1.97,
-   "liq": 1010
+   "mid": 0.9675,
+   "bid": 0.961,
+   "ask": 0.974,
+   "shares": 90.5635,
+   "cost": 88.1183,
+   "ts": 1795932126.943445,
+   "end_ts": 1795937400.0,
+   "hours": 1.46,
+   "liq": 3873
   }
  ],
  "positions": [
@@ -239,7 +239,9 @@
    "hours": 1.96,
    "liq": 848,
    "fill_ts": 1795928515.785469,
-   "mark": 0.95
+   "mark": 0.9955,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "6364966-1795924940",
@@ -262,30 +264,32 @@
    "hours": 0.94,
    "liq": 1451,
    "fill_ts": 1795928515.785469,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
   },
   {
-   "oid": "7411755-1795924940",
-   "id": "7411755",
-   "q": "Will Bitcoin reach $60,000 on November 28?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1471364",
+   "oid": "7259654-1795928515",
+   "id": "7259654",
+   "q": "Spread: Tōkyō Verdy (-1.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1443075",
    "side": 1,
-   "token": "79898703647733404076308283492180170831469864574730953189947412631500587082066",
-   "px": 0.988,
+   "token": "105769322124866562145992350271209294611869095387894804539604932212605332192940",
+   "px": 0.969,
    "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.98,
-   "ask": 0.989,
-   "shares": 88.5854,
-   "cost": 87.5224,
-   "ts": 1795924940.503163,
-   "end_ts": 1795928400.0,
-   "hours": 0.96,
-   "liq": 12894,
-   "fill_ts": 1795928515.785469,
-   "mark": 0.988
+   "mid": 0.964,
+   "bid": 0.958,
+   "ask": 0.97,
+   "shares": 90.3976,
+   "cost": 87.5953,
+   "ts": 1795928515.785469,
+   "end_ts": 1795935600.0,
+   "hours": 1.97,
+   "liq": 1010,
+   "fill_ts": 1795932126.943445,
+   "mark": 0.969
   }
  ],
  "closed": [
@@ -9924,6 +9928,34 @@
    "result": 1.0,
    "closed_ts": "2026-11-29T05:02:29Z",
    "days": 0.04
+  },
+  {
+   "oid": "7411755-1795924940",
+   "id": "7411755",
+   "q": "Will Bitcoin reach $60,000 on November 28?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1471364",
+   "side": 1,
+   "token": "79898703647733404076308283492180170831469864574730953189947412631500587082066",
+   "px": 0.988,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.98,
+   "ask": 0.989,
+   "shares": 88.5854,
+   "cost": 87.5224,
+   "ts": 1795924940.503163,
+   "end_ts": 1795928400.0,
+   "hours": 0.96,
+   "liq": 12894,
+   "fill_ts": 1795928515.785469,
+   "mark": 0.988,
+   "payout": 88.5854,
+   "pnl": 1.063,
+   "result": 1.0,
+   "closed_ts": "2026-11-29T06:02:14Z",
+   "days": 0.04
   }
  ],
  "runs": [
@@ -14736,12 +14768,25 @@
    "placed": 1,
    "shadow_open": 3384,
    "shadow_closed": 116
+  },
+  {
+   "ts": "2026-11-29T06:03:33Z",
+   "equity": 881.18,
+   "cash": 2.17,
+   "orders": 3,
+   "positions": 9,
+   "closed": 326,
+   "scanned": 20045,
+   "candidates": 1562,
+   "placed": 1,
+   "shadow_open": 3340,
+   "shadow_closed": 115
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 732,
-  "filled": 334,
+  "placed": 733,
+  "filled": 335,
   "expired": 82,
   "touched_not_filled": 313
  },
@@ -15147,32 +15192,6 @@
    "ts": 1795658493,
    "end_ts": 1795917600,
    "q": "Spread: Arizona State (-14.5)",
-   "touched": 1
-  },
-  {
-   "id": "7080145",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "46645183124242017472020031177421772748713126014159146308205655908582290602732",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795658493,
-   "end_ts": 1795917600,
-   "q": "Spread: Nevada (-17.5)",
-   "touched": 1
-  },
-  {
-   "id": "7080146",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "94897310292895423405411511115721792101351765439738450847874362026546978129097",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795658493,
-   "end_ts": 1795917600,
-   "q": "Spread: Nevada (-16.5)",
    "touched": 1
   },
   {
@@ -20465,58 +20484,6 @@
    "end_ts": 1795867200,
    "q": "Will the highest temperature in San Francisco be between 74-75°F on November 28?",
    "touched": 1
-  },
-  {
-   "id": "7366780",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "76563722425913819075799501679426337359471479751981131484091372122841124128571",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795759328,
-   "end_ts": 1795867200,
-   "q": "Will the highest temperature in Toronto be 4°C on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7366781",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "14395945073220178638627879146406841948448370161039332562593593498725768837448",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795759328,
-   "end_ts": 1795867200,
-   "q": "Will the highest temperature in Toronto be 5°C on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7366782",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "46769731993490235745857252325707652523986106105908728698435254637861442630800",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795759328,
-   "end_ts": 1795867200,
-   "q": "Will the highest temperature in Toronto be 6°C on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7366783",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "15851540936420718555624660388911672318754716546734570694701015591489805324458",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795759328,
-   "end_ts": 1795867200,
-   "q": "Will the highest temperature in Toronto be 7°C on November 28?",
-   "touched": 0
   },
   {
    "id": "7359069",
@@ -27240,19 +27207,6 @@
    "touched": 1
   },
   {
-   "id": "7401050",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "66145640823103215178927153723490349993988711880838129588594130944574952117434",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795824124,
-   "end_ts": 1795921200,
-   "q": "Oilers vs. Kraken: O/U 2.5",
-   "touched": 1
-  },
-  {
    "id": "7387196",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -27981,19 +27935,6 @@
    "touched": 0
   },
   {
-   "id": "7366787",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "107642330925640988924471986253668480407380951922269839125293277815920501344055",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795834964,
-   "end_ts": 1795867200,
-   "q": "Will the highest temperature in Toronto be 11°C or higher on November 28?",
-   "touched": 1
-  },
-  {
    "id": "7387419",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -28108,19 +28049,6 @@
    "ts": 1795834964,
    "end_ts": 1796072400,
    "q": "Will Apple (AAPL) close above $370 end of November?",
-   "touched": 1
-  },
-  {
-   "id": "7339635",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "91946463071728349819767391379355164344075234765522673197185319954059920010073",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795838517,
-   "end_ts": 1795914000,
-   "q": "AD San Carlos vs. LD Alajuelense: O/U 5.5",
    "touched": 1
   },
   {
@@ -28277,123 +28205,6 @@
    "ts": 1795842115,
    "end_ts": 1795871700,
    "q": "POFC Botev Vratsa vs. PFC Ludogorets 1945 Razgrad: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7339622",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17181774673281858925933126105192635510738842217692970109931473510716679484199",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Spread: AD San Carlos (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7339625",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "24769520489918402964899789087315146314671199543567198360858860234947315688770",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Spread: LD Alajuelense (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7339636",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "56817060027592906969642041925612219656122496970001074598799664637544420373240",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "AD San Carlos vs. LD Alajuelense: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7409853",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "49806253339202376123151269488038091783227369547731040022345523363698168575275",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Atlas FC vs. Deportivo Toluca FC: Neither team to score first?",
-   "touched": 1
-  },
-  {
-   "id": "7410368",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "49020377903181448356217617292219527050861636006727636672709068259406023767747",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Spread: Atlas FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7410369",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "31477882828532177357780966234412547408311815232182742202366728880051331131541",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Spread: Deportivo Toluca FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7410374",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "1354069589183268520075719515323616674827093228901977700088623623555427220653",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Atlas FC vs. Deportivo Toluca FC: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7410380",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "31094986931948213557744009328060333528516690381349189631216661437281926505130",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Atlas FC vs. Deportivo Toluca FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7410381",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "41566005488834717480385763366639910075831845995281895649231829775761717202941",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1795914000,
-   "q": "Atlas FC vs. Deportivo Toluca FC: O/U 7.5",
    "touched": 1
   },
   {
@@ -28576,32 +28387,6 @@
    "ts": 1795842115,
    "end_ts": 1795923000,
    "q": "Portland Timbers vs. FC Dallas: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7411749",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "52775392137164856161562282167213337955346019800860496957423655465077066797075",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795842115,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin reach $62,000 on November 28?",
-   "touched": 1
-  },
-  {
-   "id": "7411761",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "63323987577039538549606769579272168596644516230526825279260877120755215199921",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795842115,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $58,000 on November 28?",
    "touched": 1
   },
   {
@@ -38238,864 +38023,6 @@
    "touched": 1
   },
   {
-   "id": "7274902",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "76574187320997017901367115312340492968574790881512234535452003014178818606452",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795854600,
-   "q": "Spread: Isenmulang Kalteng FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7274914",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "45631945804060413869027985841237270914519808929118531088492882497889730571064",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795854600,
-   "q": "Isenmulang Kalteng FC vs. PSS Sleman: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7345275",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "96311262296806673783549401115862793970345300759030546347234761407009764112128",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: SD Ponferradina (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7345276",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "24158878895617894131512721923616177510959092757445269140192822731269691647814",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: CD Coria (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7345290",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "40906508391817164179461606632712670134528432469868070161042253953831452392267",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "CD Coria vs. SD Ponferradina: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7348723",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "86985565799913418223284593920801092511049716354169410229824553356640381691145",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: Sogndal Fotball (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7348725",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "60331560721555533736376982176199017951339639590390864521332202344883947452173",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: Sogndal Fotball (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7348737",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95414525768376868831425525592861660537005087841844473292510387738205405629675",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Bjarg vs. Sogndal Fotball: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7349245",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "63348868047423630771371785303023006207191785764414842469985774423427736274154",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: Enkopings SK (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7349247",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "41754336721828424889736807178355455126518577676236253403237826562829618959822",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: Enkopings SK (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7349249",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "79054178878571465085672130160988944891399161238236325282953777824163930923722",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: Enkopings SK (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7349261",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "84519960858270452659540462953212643709649665099291199864929006300681775107205",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Orebro SK vs. Enkopings SK: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7349262",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "109341020641114969196741300752082921790827429961693462547963855992344104203136",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Orebro SK vs. Enkopings SK: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7391417",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50253282524396923965998490487132141110261353915584646367159708909310477247853",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "Spread: Qizilqum Zarafshon (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7391446",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "87165746407807283225595514452867927843874972947264298905921874228736321437739",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "Qizilqum Zarafshon vs. Pakhtakor: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7391495",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44373388427466263043119389123997769702996622295833863653734601934991449231598",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "Spread: PFK Dinamo Samarqand (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7391499",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "91714461390655873851023953636660404784188355626710682139093306536474804906473",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "Spread: PFK Dinamo Samarqand (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7391503",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8082531805278345402548894633849926405343480594283939608219998515912314568880",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "Spread: PFK Dinamo Samarqand (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7391513",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "114232643747668456490949764192768296587254267559884100577213938900184843919261",
-   "px": 0.959,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "FK Neftchi Fargona vs. PFK Dinamo Samarqand: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7391525",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48213399702389854487068723146580570560037922194445411068639675930668794264612",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795864500,
-   "q": "FK Neftchi Fargona vs. PFK Dinamo Samarqand: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7394086",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "85165536311110263844445949990604399637878904559448602618402182038856681787427",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Spread: Rasisalai United (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7394096",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "16296504104176117834944049909179516709420970700082576540059278075211328689236",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795867200,
-   "q": "Rasisalai United vs. Buriram United: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7228374",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23376651429902462989630005876339893012655889900161598057615256226195204860106",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795872600,
-   "q": "AS Gubbio vs. Vado FC: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7228412",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "15544129948906006765667108996566663391154276393714224665385377823363949831143",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795872600,
-   "q": "Novara FC vs. Alcione Milano: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7230864",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67176588160140101384779828721648009281075637656327976849621304883814311827498",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795878000,
-   "q": "Gateshead FC leading at halftime?",
-   "touched": null
-  },
-  {
-   "id": "7204529",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "94096628250549290779036987218634487393197457159856984364830732130735250910912",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795882500,
-   "q": "1st Half Spread: Angers SCO (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7232463",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "70964790354400910041554108563753239441762803195539800358970389918181170441678",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795881600,
-   "q": "Hapoel Haifa FC vs. Ironi Tiberias: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7232486",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "52304457803987376731220631105261900539527893823395293707108742792582211227256",
-   "px": 0.963,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795879800,
-   "q": "Spread: Hapoel Ramat Gan Givatayim FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7232489",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "9909511167890285912811225639970112372399759514009723049616813669906300605772",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795879800,
-   "q": "Spread: Hapoel Ironi Kiryat Shmona FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7232500",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44218740335893968151348279704178738756199509856722895896375038726361429525408",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795879800,
-   "q": "Hapoel Ramat Gan Givatayim FC vs. Hapoel Ironi Kiryat Shmona FC: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7233232",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "80076866389055522180291564714855735728217748681761774700201110291237790143487",
-   "px": 0.954,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795885200,
-   "q": "Will the price of Ethereum be above $1,700 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7233259",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "52295859940608752502820271183315029612381320022535599012998682221513470876396",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795885200,
-   "q": "Will the price of Ethereum be between $1,700 and $1,800 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7233914",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105039398164883215058383829760941705571023561450372830525962082992063179598039",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: Cosenza Calcio (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7233936",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "109160271922042227452124572880362778628159091460826877386972677454834725693600",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "ASD Sorrento 1945 vs. Cosenza Calcio: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7233999",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "109736625930748275401618295582467725556280709774776631835902558655942191572456",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: AS Giana Erminio (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7234000",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75642512411624249902650908422929332385843924937453211353397201158246535915386",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: US Pergolettese Crema (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7234012",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "74393537010563291502214081196633777103401283553574406238591478196018770821779",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "US Pergolettese Crema vs. AS Giana Erminio: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7234043",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "19159572461299650902395022089738100293624295981999171991503670738035261159992",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: ACD Ospitaletto (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7234046",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "102996656328606469947437836777317744840253579492520758023065710886109517270026",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: Union Brescia (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7234056",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "92196176270142032293817228387670096767273872230533985799814044167597817746723",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "ACD Ospitaletto vs. Union Brescia: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7234057",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "32714828928682991103501660452145478374661984913698576674690985923100179248019",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "ACD Ospitaletto vs. Union Brescia: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7234081",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "2060563893032720243417725420107920375160002886861917889939204653207472860812",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: Calcio Desenzano (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7234082",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "85674163520844410139647673740033673603671702425515767289649429678320204431259",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "Spread: AC Lumezzane (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7234094",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "61989582548455352696004221036027038418259941421314755967819427876106360104067",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795883400,
-   "q": "AC Lumezzane vs. Calcio Desenzano: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7234330",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44496456237503776921334929017019572332622308874068231863065732515193324349609",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795885200,
-   "q": "Spread: Hapoel Petah Tikva FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7234332",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "92081994384400513719969688318037175218641176218811141494207017030608709891606",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795885200,
-   "q": "Spread: Hapoel Petah Tikva FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7234344",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44758331537979721862051807688903042569726643210532065642103477668714477033270",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795885200,
-   "q": "Maccabi Tel Aviv FC vs. Hapoel Petah Tikva FC: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7050645",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "87354470524752212383970332479312889406472458320471784138230436033887522737113",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795897800,
-   "q": "Spread: Georgia Tech (-16.5)",
-   "touched": null
-  },
-  {
-   "id": "7221214",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "81750444675830836686296965041226706930951502860410808529810838000905564414328",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795897800,
-   "q": "Vitória SC vs. CF Estrela da Amadora: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7249771",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "24438659759179086385963262475324983367107987745758482175811924084509204313609",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795890600,
-   "q": "Austria Lustenau vs. SK Rapid: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7249778",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "108562943441092976527046401762699665591680562304283849895680787168717975461994",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795890600,
-   "q": "Austria Lustenau vs. SK Rapid: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7266517",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "47897821124392053024931770119913088854171722859233902153377212332140448567939",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795895100,
-   "q": "Spread: Lommel SK (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7346105",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "26172374971097807253299275396496628603967967362847319869721897439483045602186",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795906800,
-   "q": "Fortaleza EC vs. Criciúma EC: O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7367119",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23655549398728859539719539501013912447273211776441782204916997077854969985282",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795901400,
-   "q": "Deportes Quindio vs. Boca Juniors de Cali: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7402289",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105511707957393190327127300640246878873330543913316303113568134237519805715199",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795903200,
-   "q": "Magic vs. Wizards: O/U 249.5",
-   "touched": null
-  },
-  {
-   "id": "7402259",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "9398191099467449555717500764755872623181689073454244891119692879742778823054",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Spread: Pacers (-19.5)",
-   "touched": null
-  },
-  {
-   "id": "7402278",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8634340490848723985257062008131377704233899009878991505422049782063529740417",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Spread: Pacers (-21.5)",
-   "touched": null
-  },
-  {
-   "id": "7402282",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "86801312476976901507274899122630569292771401512772351945653318803794394317860",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Pacers vs. Bulls: O/U 206.5",
-   "touched": null
-  },
-  {
-   "id": "7402283",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "66946470480624569453050099230044333730191584430821907559339583667000660169590",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Thunder vs. Bucks: O/U 198.5",
-   "touched": null
-  },
-  {
-   "id": "7402286",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "89429924389071241323249934583599286260903172751834484036530585713685691716464",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Spread: Bulls (-26.5)",
-   "touched": null
-  },
-  {
-   "id": "7402288",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "28608375842728054446482180243620530688097879417995540312194898666482182206508",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Spread: Thunder (-35.5)",
-   "touched": null
-  },
-  {
-   "id": "7402296",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "13251319821008705597040094349018395880116271358665860003849672273904059335338",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795914000,
-   "q": "Spread: Pacers (-23.5)",
-   "touched": null
-  },
-  {
-   "id": "7410474",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "30378354634040087272557439530941920912744681774161446659240254782360303194472",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795915800,
-   "q": "Los Angeles FC vs. St. Louis City SC: Neither team to score first?",
-   "touched": null
-  },
-  {
-   "id": "7411437",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48168466779670529108321442916158572452270412370411131522044490135438138216643",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795915800,
-   "q": "Spread: 76ers (-9.5)",
-   "touched": null
-  },
-  {
-   "id": "7411442",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "5289287858794738021923632177446784259660160719940093490732677419908576851496",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1795845722,
-   "end_ts": 1795915800,
-   "q": "76ers vs. Rockets: O/U 249.5",
-   "touched": null
-  },
-  {
-   "id": "7411443",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44716706185699284762045012003577899733547089126157605538934098393798913721680",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795915800,
-   "q": "Spread: Rockets (-36.5)",
-   "touched": null
-  },
-  {
    "id": "7250110",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -39106,7 +38033,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Jeonnam Dragons vs. Suwon Bluewings: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7253196",
@@ -39119,7 +38046,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Cheonan City FC vs. Daegu FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7253202",
@@ -39132,7 +38059,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Cheonan City FC vs. Daegu FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7269819",
@@ -39145,7 +38072,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Júbilo Iwata vs. Tochigi City FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7269949",
@@ -39158,7 +38085,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Spread: Yokohama FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7269999",
@@ -39171,7 +38098,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Vegalta Sendai vs. Montedio Yamagata: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7270087",
@@ -39184,7 +38111,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Spread: Kataller Toyama (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7270092",
@@ -39197,384 +38124,7 @@
    "ts": 1795845722,
    "end_ts": 1795928400,
    "q": "Shōnan Bellmāre vs. Kataller Toyama: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7411736",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "111414884430171494266332110501987159079586726131194545989634208690945475402226",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin reach $67,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411738",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "11842250034690764522237332840051712601740896588772621551112152172699305421401",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin reach $66,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411740",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "20047116124981804305830318527637997940706335505499006762096982068265186275767",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin reach $65,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411743",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "49694030161523330487486319571231495347697575230647264990083356768500728731395",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin reach $64,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411746",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "65745812253198091765095842977504130969966924637026618094698774751871754434702",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin reach $63,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411764",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "35352353274237115055206066098540419234170899930828316350348707889071241240695",
-   "px": 0.955,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $57,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411766",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "88374113804888675066437591386141236778254470905636170683761228524634431529036",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $56,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411768",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "82461327484878183237014321107463438870547737915470437136567921675546111750418",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $55,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411770",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "29176297552488186749682021862972675885515310782300666668625240192036136995176",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $54,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411772",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "25315159481499574296659270523797956296929344231235268420696834229452854114267",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $53,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411774",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "36440118888771024374992763162013660302766797003022060268251263173729702093954",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $52,000 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411786",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "31131496885370842310755160132423491143462209287499206430083708568778579776342",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum reach $1,950 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411788",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "114886654814651266129415702612672074427649146295193725640210144613856649038374",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum reach $1,900 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411790",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "60809878268099869488363398836972817730042691498742182929978390898327224274741",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum reach $1,850 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411792",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "81880507028123981737275825514179542876635270517920579781602845037287210540704",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum reach $1,800 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411794",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "105830785380674274457824788175230189348271942327005236463684433615283960729768",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum reach $1,750 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411801",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "24190042898703877999067932453653621760065587482538115453838413631164041329748",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum dip to $1,550 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411802",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "15958759845377673503297646580771521537845954769615594516905161896193556729448",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum dip to $1,500 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411803",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "35948747260863946655865628337109049651383106543018999705059651002583003826198",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum dip to $1,450 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411804",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "63239562180733485192648433081838319532443529587938128228643542607571711747322",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum dip to $1,400 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411805",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "2036581573197066526410289243177314483319312119097153564448478929725323301811",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Ethereum dip to $1,350 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411806",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "48135003686157781191126187593574462618305231127873007946777494288456157181018",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana reach $95 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411807",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "46863671793987657076392686657899024847781777380350826601059334866773366216290",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana reach $90 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411808",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "33652333788462684414886719637449286716186519184724873938425381562112683238063",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana reach $85 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411809",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "97765644022230177886259484062443748115828521346895107592465025940693548056088",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana reach $80 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411812",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "82228828411032615130756876515660058545026758234327238270874562335497209055781",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana dip to $65 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411813",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "86251930922040104405960561700554058959194991035929368417004633205688735767387",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana dip to $60 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411814",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "66939933701849051198757294732552804651073134084026288077977670667067194949003",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana dip to $55 on November 28?",
-   "touched": null
-  },
-  {
-   "id": "7411815",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "58281273760564702126006355407999779825205363093744905779326619676105990081844",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1795928400,
-   "q": "Will Solana dip to $50 on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7387446",
@@ -39587,7 +38137,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Istanbul be 16°C on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7387519",
@@ -39600,7 +38150,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Cape Town be 21°C on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7388642",
@@ -39613,7 +38163,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Atlanta be 55°F or below on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7388643",
@@ -39626,7 +38176,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Atlanta be between 56-57°F on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7388648",
@@ -39639,7 +38189,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Atlanta be between 66-67°F on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7388649",
@@ -39652,7 +38202,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Atlanta be between 68-69°F on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7388650",
@@ -39665,7 +38215,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Atlanta be between 70-71°F on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7389821",
@@ -39678,7 +38228,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Sao Paulo be 22°C or below on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7389844",
@@ -39691,7 +38241,7 @@
    "ts": 1795845722,
    "end_ts": 1795953600,
    "q": "Will the highest temperature in Toronto be 4°C on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6939109",
@@ -39704,7 +38254,7 @@
    "ts": 1795845722,
    "end_ts": 1795975200,
    "q": "Spread: Saints (-8.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7260562",
@@ -39717,7 +38267,7 @@
    "ts": 1795845722,
    "end_ts": 1795971600,
    "q": "Will the price of Bitcoin be above $62,000 on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7390619",
@@ -39730,7 +38280,7 @@
    "ts": 1795845722,
    "end_ts": 1795978800,
    "q": "Will it rain in New York, NY on November 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7289354",
@@ -39743,7 +38293,7 @@
    "ts": 1795845722,
    "end_ts": 1796014800,
    "q": "Will Ethereum reach $1,800 November 23-29?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7179195",
@@ -39756,7 +38306,7 @@
    "ts": 1795845722,
    "end_ts": 1796050800,
    "q": "Will \"The Further Mis-Adventures of Cliff Booth\" score at least 82 on the Rotten Tomatoes ",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436223",
@@ -39769,7 +38319,7 @@
    "ts": 1795845722,
    "end_ts": 1796072400,
    "q": "Will Microsoft (MSFT) close above $585 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436226",
@@ -39782,7 +38332,7 @@
    "ts": 1795845722,
    "end_ts": 1796072400,
    "q": "Will Microsoft (MSFT) close above $600 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436508",
@@ -39795,7 +38345,7 @@
    "ts": 1795845722,
    "end_ts": 1796072400,
    "q": "Will Netflix (NFLX) close above $90 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436610",
@@ -39808,7 +38358,7 @@
    "ts": 1795845722,
    "end_ts": 1796072400,
    "q": "Will Opendoor (OPEN) close above $5.00 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436683",
@@ -39821,7 +38371,7 @@
    "ts": 1795845722,
    "end_ts": 1796072400,
    "q": "Will SpaceX (SPCX) close above $90 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664429",
@@ -39834,7 +38384,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will OpenAI be the second-best Math AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664935",
@@ -39847,7 +38397,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will Google have the best Text-to-Video AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5166853",
@@ -39860,7 +38410,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5166995",
@@ -39873,7 +38423,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will Anthropic have the best AI model on LiveBench (Coding) at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6016735",
@@ -39886,7 +38436,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Danielle Smith out as Premier of Alberta by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171184",
@@ -39899,7 +38449,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $570 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171309",
@@ -39912,7 +38462,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Amazon.com, Inc. (AMZN) hit (HIGH) $288 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171509",
@@ -39925,7 +38475,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $330 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171644",
@@ -39938,7 +38488,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (HIGH) $720 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171652",
@@ -39951,7 +38501,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (HIGH) $700 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171775",
@@ -39964,7 +38514,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172201",
@@ -39977,7 +38527,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $4.50 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172204",
@@ -39990,7 +38540,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $4.00 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172233",
@@ -40003,7 +38553,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Opendoor Technologies Inc. (OPEN) hit (LOW) $0.50 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172293",
@@ -40016,7 +38566,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $36 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172314",
@@ -40029,7 +38579,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Airbnb, Inc. (ABNB) hit (LOW) $160 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172399",
@@ -40042,7 +38592,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $1,200 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172403",
@@ -40055,7 +38605,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $1,140 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172406",
@@ -40068,7 +38618,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $1,080 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172409",
@@ -40081,7 +38631,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $1,020 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172412",
@@ -40094,7 +38644,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $960 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6349546",
@@ -40107,7 +38657,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (LOW) $500 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6598497",
@@ -40120,7 +38670,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will there be exactly 5 ChatGPT outages in November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6605284",
@@ -40133,7 +38683,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will Anduril have the third highest private market valuation at the end of November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6655996",
@@ -40146,7 +38696,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield hit 5.03% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6685289",
@@ -40159,7 +38709,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Amazon.com, Inc. (AMZN) hit (HIGH) $312 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6910695",
@@ -40172,7 +38722,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6920164",
@@ -40185,7 +38735,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"Drummer Boy\" be at least $30M by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7152248",
@@ -40198,7 +38748,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Markwayne Mullin announced out as Secretary of Homeland Security by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7204324",
@@ -40211,7 +38761,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (LOW) $480 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7204327",
@@ -40224,7 +38774,7 @@
    "ts": 1795845722,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (LOW) $460 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7287464",
@@ -40237,7 +38787,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will there be at least 6200 measles cases in the U.S. by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7299935",
@@ -40250,7 +38800,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will Jensen Huang’s net worth be between $95B and $100B on November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7299936",
@@ -40263,7 +38813,7 @@
    "ts": 1795845722,
    "end_ts": 1796101140,
    "q": "Will Jensen Huang’s net worth be between $100B and $105B on November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7075663",
@@ -58736,6 +57286,929 @@
    "ts": 1795928515,
    "end_ts": 1796187540,
    "q": "Will \"Rob Lowe: The Outsider\" be the #2 global Netflix movie this week?",
+   "touched": null
+  },
+  {
+   "id": "7271056",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "24811976549905376722819391320958831732717400119033936999337882496582302791142",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795919400,
+   "q": "Texas State vs. Utah State",
+   "touched": null
+  },
+  {
+   "id": "7271082",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "78030631744487259970496803338991940547210486872197378935116059457229001874884",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795919400,
+   "q": "Spread: Utah State (-5.5)",
+   "touched": null
+  },
+  {
+   "id": "7271149",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "49278069969331159282554791433564062268491682144109006239816636046535901841235",
+   "px": 0.94,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795921200,
+   "q": "Oregon State vs. Fresno State: O/U 56.5",
+   "touched": null
+  },
+  {
+   "id": "7271150",
+   "rule": "post_fin_90_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "29697798378140103909936617196079952365486666244063920661500420768715438791297",
+   "px": 0.94,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795921200,
+   "q": "Oregon State vs. Fresno State: O/U 58.5",
+   "touched": null
+  },
+  {
+   "id": "7416781",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "59285740821355676831056784345417891508600435379596656220918416807998813493177",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795942800,
+   "q": "FK Termez Surkhon vs. Lokomotiv Tashkent: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7223288",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "69853828968181499350718781201256192829233585246164448357670424932359090345445",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795953600,
+   "q": "Everton FC vs. Liverpool FC: Everton FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7254017",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "75152587262740043372434414499640419799364275788806861031128790414350950078256",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795951800,
+   "q": "Barletta Calcio vs. Inter Milano U23: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7254078",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58680844778261302819144590654693488445816311591246071829947337762165152511756",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795951800,
+   "q": "Spread: FC Arzignano Valchiampo (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7269289",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "39564541816266632284509242536768315156593946538741838857611197860894197744247",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795948200,
+   "q": "Spread: Pendikspor (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7347382",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "10359848185601894881177230174419403313125644897554154608334544554690677817963",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795948200,
+   "q": "Çorum FK vs. Kocaelispor: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7367270",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "24103078983811649579583151627597394117031592577308783740776133180416952129906",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795953600,
+   "q": "Spread: Borneo Samarinda (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7371799",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "110250795950176256143087183233655951976923492075425039268888842446979134924531",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795953600,
+   "q": "Will \"I Play Rocky\" 2nd Weekend Box Office be less than 6.5m?",
+   "touched": null
+  },
+  {
+   "id": "7224051",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "47401268525365861221164016030956450574912853943854562327046634369617196894959",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795957200,
+   "q": "Valencia CF vs. CA Osasuna: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7224052",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "31430374373272106349670152680771685789796241713617114239866374902579150001175",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795957200,
+   "q": "Valencia CF vs. CA Osasuna: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7224053",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "22870139513835489424510917466106529465103144158503852236656938557166583626003",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795957200,
+   "q": "Valencia CF vs. CA Osasuna: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7229345",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109414414012493671007105402706795392384168803969522368388712101701244263377780",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795961100,
+   "q": "Crystal Palace FC vs. Hull City AFC: Hull City AFC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7257296",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "6625569065707981574981667743220061394296118604324605533750871915219641187457",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795955400,
+   "q": "Spread: St. Truidense VV (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7257309",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "97847430167699735769180019620757483076114944340752585611092273433540660072276",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795955400,
+   "q": "St. Truidense VV vs. KRC Genk: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7257510",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "16167120995708642810935888183288952142271918919292806524315994116484574827924",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795955400,
+   "q": "1. FC Magdeburg vs. FC Energie Cottbus: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7257546",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14112900173195757723402434002363904656742319723847621711640363806372398294674",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795955400,
+   "q": "SpVgg Greuther Fürth vs. DSC Arminia Bielefeld: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7257582",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "47828793899218782844385922423107303502451523597271272732558471794441777730245",
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795955400,
+   "q": "Spread: Eintracht Braunschweig (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7258435",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "75139969088497455446341792246655101297050703097870707175437359842576022066847",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795964400,
+   "q": "Will US gas hit $3.76 (High) the week of November 23?",
+   "touched": null
+  },
+  {
+   "id": "7266880",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "75813027005887692069990918140401512461429892634667759251501083003065831767896",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795964400,
+   "q": "Royal Excelsior Virton vs. FCV Dender EH: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7231425",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "47644411046559015902321341402843173898209598964036508102871415829246554115847",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795965300,
+   "q": "RC Deportivo A Coruña vs. FC Barcelona: RC Deportivo A Coruña O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7235254",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "12630171618758674987043156336987513102437852514975362757384775054263012645550",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795973400,
+   "q": "RC Celta de Vigo vs. Villarreal CF: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7261065",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "25523956326131830631606505014621296220340286270806202922406507378958566649803",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795969800,
+   "q": "AC Renate vs. US Folgore Caratese: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7239321",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "87506608156161392593091892477254807988975877155958288848886729663267719447971",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795981500,
+   "q": "Como 1907 vs. Juventus FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7277394",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "73579690469490725728497189247646350317892491437634052993601182667725402059526",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795977000,
+   "q": "Spread: FC Ingolstadt 04 (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7358005",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "108513759936808199451833494995412735301608136453567734737518349811142511964004",
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795977000,
+   "q": "Spread: Pisa SC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7358015",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "29314139635891999317568375710076791303263645690559052105859672153834133938553",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795977000,
+   "q": "SS Arezzo vs. Pisa SC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7358016",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "103796579443274668342565943398966977953909992974886049547161000180216714447929",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795977000,
+   "q": "SS Arezzo vs. Pisa SC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7369068",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "94889357515222214580085413637165882279791986253100829102057288080458593370651",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795978800,
+   "q": "EC Vitória vs. Santos FC: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7369647",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "76416583602611159741745482173967923896220312084054692211099353280990024624339",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795982400,
+   "q": "CS Huancayo vs. Club Universitario de Deportes: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7372239",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "60498049052081487626020600701418771601283730699852907651634324484784181887688",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1795976100,
+   "q": "Spread: Vålerenga Fotball (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7372241",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "78466131073554346189614218636522858445247826175941694346649684721164914637240",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795976100,
+   "q": "Spread: Vålerenga Fotball (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7372278",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58322169742283171845527622978306727789686756041168186110694657760897326337078",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795976100,
+   "q": "Viking FK vs. Vålerenga Fotball: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7379210",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "32286314304092343806604993400026109697257429719811277359259972394813999614783",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795982400,
+   "q": "Spread: Real Sporting de Gijón (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7379223",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "44571771761325301221111076177443717675119707712526994564498073881881103298389",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795982400,
+   "q": "UD Almería vs. Real Sporting de Gijón: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7381165",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "44096499033118022044472601020907526009238783396792231139314422009300666186408",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795980600,
+   "q": "Spread: UE Sant Andreu (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7390171",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "72736189128437606335200071756253504601164192749429355089860924634439184968731",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795982400,
+   "q": "CA Rosario Central vs. CA Barracas Central: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7428261",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "93641383300887200523729315356360721447305402555167354997780009409042063812218",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1795978800,
+   "q": "NEC vs. FC Twente: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7439892",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "67664902930305428373319671467725418565876971714269714023284752509547116351154",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796004000,
+   "q": "Spread: Timberwolves (-32.5)",
+   "touched": null
+  },
+  {
+   "id": "7440795",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "20936732483044242425098904747997943950451351289952123982319721676168899846171",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1796007600,
+   "q": "CF Cruz Azul vs. Club León FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7194780",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "27703747421027175529936989535515605174788404289807878120711158546121115688010",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1796014740,
+   "q": "Will 7+ ships transit the Strait of Hormuz on any day week of November 23?",
+   "touched": null
+  },
+  {
+   "id": "7441283",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "111872349261987073338951588822277247802999331042358615643955873469682317730465",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin reach $67,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441284",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "30704460713956231074788720990331393970476521431939461710133749386373118512490",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin reach $66,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441285",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "51850018368114920042724942530071035070996515745382774386692285788232011655068",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin reach $65,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441286",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "7975529108599022143857547764271173292078849598123019526317152310099212283773",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin reach $64,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441287",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "2779833242341181787282996579566892612918447220442162977744762362061802067034",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin reach $63,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441296",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "15130205907972026298370210860639584751593608497325137796715342811792900068566",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin dip to $54,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441297",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "79300036316784374303337651313288275043904815427544506888167595909937263377409",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin dip to $53,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441298",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "109432108897563657649758084547917926905863139073152580769608427263531258894921",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin dip to $52,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441299",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "44749977597312218141628301555073381182322994767464326026781670548992540827297",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum reach $1,950 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441300",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "29403870768817549477083731401451298213901203291007796439253456643577280180780",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum reach $1,900 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441301",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "88965202123024922742893477629375730996553502517553288007916480643058381451388",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum reach $1,850 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441302",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "82963538229376149928557379866423694680624655283993431432674527756632688623665",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum reach $1,800 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441308",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "111339788204782975441000226987568347697723036231743329096407321473269522952562",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum dip to $1,500 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441309",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "31779088321466039361561889195474436857163294858948107809434291062348849149744",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum dip to $1,450 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441310",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "69355885687724669899058302449108760183070389357083501227861341933904017922355",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum dip to $1,400 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7441311",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "82255756388884996168662207213779236873710328937539694734249582331923771625284",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796014800,
+   "q": "Will Ethereum dip to $1,350 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7412091",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "89099087057173582974985112404385717868108552202323368932284904530541594517974",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in London be 12°C on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414484",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1121717538931143221643911208701137346954529843965380469317100610865623728897",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in New York City be between 52-53°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414485",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1121717538931143221643911208701137346954529843965380469317100610865623729153",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in New York City be between 54-55°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414486",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1121717538931143221643911208701137346954529843965380469317100610865623729409",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in New York City be between 56-57°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414490",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1121717538931143221643911208701137346954529843965380469317100610865623730433",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in New York City be between 64-65°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414737",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "15650229703725855159180403758617641725434803256416132009033961155489763951914",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Atlanta be between 50-51°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414738",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "34786234645420465206771866049601795251041909593402387891661565866184858864078",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Atlanta be between 52-53°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414743",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "50197022216746596877319432704961390025453056151852961899921842156713393748655",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Atlanta be between 62-63°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414749",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "75118578823336672665364760563571229358885707227187657523115232153077610007395",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Miami be between 80-81°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7414774",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "90877135719327274405134583621274185131861908219588101591654219966481240152887",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796040000,
+   "q": "Will the highest temperature in Austin be between 60-61°F on November 30?",
+   "touched": null
+  },
+  {
+   "id": "6172390",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "88821973234025729723108375668280862984637275572900367818850589193703469656216",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1795932126,
+   "end_ts": 1796101199,
+   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $60 in November?",
    "touched": null
   }
  ]
