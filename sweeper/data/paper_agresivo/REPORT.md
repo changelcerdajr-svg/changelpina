@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.0 de 28 | corridas: 379
-- Capital inicial: $1,000.00 | valor actual: $782.49 | P&L: $-217.51 (-21.75%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.0 de 28 | corridas: 380
+- Capital inicial: $1,000.00 | valor actual: $781.94 | P&L: $-218.06 (-21.81%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $213.18 (5) | en posiciones: $674.42 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 754 colocadas, 342 llenadas, 324 tocadas sin llenarse (sorteo 30%), 83 expiradas
+- Ordenes virtuales: 755 colocadas, 342 llenadas, 325 tocadas sin llenarse (sorteo 30%), 83 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -41,15 +41,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $81.19 | 98.7c | 81.3c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 6.5 |
 | $6.88 | 95.0c | 93.8c | deportes_previo |  | Pendikspor vs. Igdir FK: O/U 5.5 |
 | $53.43 | 99.2c | 99.2c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
-| $78.25 | 97.9c | 97.9c | deportes_previo |  | Spread: Sunderland AFC (-2.5) |
-| $58.62 | 99.7c | 99.7c | deportes_previo |  | Spread: Sunderland AFC (-3.5) |
-| $7.44 | 98.7c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
+| $78.25 | 97.9c | 97.5c | deportes_previo |  | Spread: Sunderland AFC (-2.5) |
+| $58.62 | 99.7c | 99.3c | deportes_previo |  | Spread: Sunderland AFC (-3.5) |
+| $7.44 | 98.7c | 99.6c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 19912 | abiertas: 3379 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 19918 | abiertas: 3400 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -57,14 +57,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 5003 | 98.83c | 98.92% | +0.09 pts | -0.19 a +0.38 | 54 |
 | cripto_cierre | todas | 2465 | 98.56c | 98.26% | -0.31 pts | -0.82 a +0.20 | 43 |
 | cripto_cierre | tocadas | 2238 | 98.63c | 98.08% | -0.55 pts | -1.11 a +0.01 | 43 |
-| deportes_previo | todas | 9636 | 98.04c | 97.29% | -0.75 pts | -1.08 a -0.43 | 266 |
-| deportes_previo | tocadas | 9406 | 98.08c | 97.27% | -0.81 pts | -1.13 a -0.48 | 261 |
+| deportes_previo | todas | 9642 | 98.04c | 97.29% | -0.75 pts | -1.07 a -0.43 | 266 |
+| deportes_previo | tocadas | 9412 | 98.08c | 97.27% | -0.80 pts | -1.13 a -0.48 | 261 |
 | otros_cierre | todas | 2099 | 98.93c | 97.86% | -1.07 pts | -1.69 a -0.46 | 45 |
 | otros_cierre | tocadas | 1936 | 98.88c | 97.68% | -1.21 pts | -1.87 a -0.54 | 45 |
 | post_fin_90_97 | todas | 348 | 94.07c | 91.38% | -2.69 pts | -5.61 a +0.23 | 30 |
 | post_fin_90_97 | tocadas | 297 | 94.14c | 89.90% | -4.24 pts | -7.64 a -0.85 | 30 |
-| TOTAL | todas | 19912 | 98.33c | 97.82% | -0.51 pts | -0.71 a -0.31 | 438 |
-| TOTAL | tocadas | 18880 | 98.36c | 97.73% | -0.63 pts | -0.84 a -0.42 | 433 |
+| TOTAL | todas | 19918 | 98.33c | 97.82% | -0.51 pts | -0.71 a -0.31 | 438 |
+| TOTAL | tocadas | 18886 | 98.36c | 97.73% | -0.63 pts | -0.84 a -0.42 | 433 |
 
 Peores casos del registro sombra:
 

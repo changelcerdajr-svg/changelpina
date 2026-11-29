@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.6 de 28 | corridas: 416
-- Capital inicial: $1,000.00 | valor actual: $1,011.55 | P&L: $+11.55 (+1.15%)
-- Efectivo libre: $405.01 | en ordenes abiertas: $347.39 (7) | en posiciones: $259.25 (6)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 17.7 de 28 | corridas: 417
+- Capital inicial: $1,000.00 | valor actual: $1,013.13 | P&L: $+13.13 (+1.31%)
+- Efectivo libre: $406.24 | en ordenes abiertas: $397.94 (8) | en posiciones: $209.01 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 700 colocadas, 156 llenadas, 380 tocadas sin llenarse (sorteo 30%), 157 expiradas
+- Ordenes virtuales: 702 colocadas, 156 llenadas, 381 tocadas sin llenarse (sorteo 30%), 157 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 43 | 99.00c | 100.00% | 91.8-100.0% | +1.00 pts | $+21.91 | 0.27 |
-| deportes_previo | 60 | 98.16c | 98.19% | 91.1-99.7% | +0.03 pts | $+0.52 | 0.32 |
+| deportes_previo | 61 | 98.14c | 98.22% | 91.3-99.7% | +0.08 pts | $+2.07 | 0.32 |
 | otros_cierre | 35 | 98.98c | 100.00% | 90.1-100.0% | +1.02 pts | $+18.54 | 0.39 |
 | post_fin_95_97 | 12 | 95.89c | 91.36% | 64.6-98.5% | -4.53 pts | $-29.32 | 0.33 |
-| TOTAL | 150 | 98.41c | 98.58% | 95.3-99.6% | +0.17 pts | $+11.64 | 0.32 |
+| TOTAL | 151 | 98.40c | 98.59% | 95.3-99.6% | +0.19 pts | $+13.19 | 0.32 |
 
 ## Peores casos
 
@@ -31,29 +31,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $50.33 | 98.4c | 98.5c | deportes_previo |  | Çorum FK vs. Kocaelispor: O/U 6.5 |
-| $50.23 | 97.0c | 97.0c | deportes_previo |  | Spread: ACF Fiorentina (-3.5) |
 | $49.61 | 98.6c | 98.6c | otros_cierre |  | Will US gas hit $3.76 (High) the week of November 23? |
 | $6.69 | 97.9c | 97.7c | deportes_previo |  | Spread: RC Deportivo A Coruña (-1.5) |
-| $50.56 | 99.5c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
+| $50.56 | 99.5c | 99.6c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6705 | abiertas: 453 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6711 | abiertas: 456 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1858 | 98.72c | 99.41% | +0.68 pts | +0.33 a +1.03 | 11 |
+| cripto_cierre | todas | 1860 | 98.72c | 99.41% | +0.68 pts | +0.34 a +1.03 | 11 |
 | cripto_cierre | tocadas | 1283 | 98.55c | 99.14% | +0.59 pts | +0.09 a +1.10 | 11 |
-| deportes_previo | todas | 3867 | 98.30c | 98.59% | +0.29 pts | -0.07 a +0.66 | 56 |
-| deportes_previo | tocadas | 3197 | 98.27c | 98.51% | +0.25 pts | -0.17 a +0.66 | 49 |
-| otros_cierre | todas | 853 | 98.87c | 99.41% | +0.55 pts | +0.03 a +1.06 | 5 |
+| deportes_previo | todas | 3870 | 98.30c | 98.59% | +0.30 pts | -0.07 a +0.66 | 56 |
+| deportes_previo | tocadas | 3199 | 98.27c | 98.52% | +0.25 pts | -0.17 a +0.66 | 49 |
+| otros_cierre | todas | 854 | 98.87c | 99.41% | +0.55 pts | +0.03 a +1.06 | 5 |
 | otros_cierre | tocadas | 549 | 98.70c | 99.09% | +0.39 pts | -0.41 a +1.19 | 5 |
 | post_fin_95_97 | todas | 127 | 95.92c | 92.91% | -3.00 pts | -7.48 a +1.48 | 9 |
 | post_fin_95_97 | tocadas | 112 | 95.94c | 91.96% | -3.98 pts | -9.04 a +1.08 | 9 |
-| TOTAL | todas | 6705 | 98.44c | 98.81% | +0.37 pts | +0.12 a +0.63 | 81 |
-| TOTAL | tocadas | 5141 | 98.33c | 98.59% | +0.26 pts | -0.06 a +0.58 | 74 |
+| TOTAL | todas | 6711 | 98.44c | 98.82% | +0.37 pts | +0.12 a +0.63 | 81 |
+| TOTAL | tocadas | 5143 | 98.33c | 98.59% | +0.26 pts | -0.06 a +0.58 | 74 |
 
 Peores casos del registro sombra:
 
@@ -70,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 150 operaciones cerradas en 17.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 151 operaciones cerradas en 17.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
