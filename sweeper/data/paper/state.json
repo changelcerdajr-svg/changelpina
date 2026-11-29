@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 406.2447,
+ "cash": 406.8842,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -170,6 +170,27 @@
    "end_ts": 1795986000.0,
    "hours": 6.98,
    "liq": 8109
+  },
+  {
+   "oid": "6939389-1795964465",
+   "id": "6939389",
+   "q": "Spread: Titans (-9.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1348810",
+   "side": 1,
+   "token": "51315571974238997226086576269509859408312245350898363957706740325033171800627",
+   "px": 0.973,
+   "tick": 0.001,
+   "mid": 0.9735,
+   "bid": 0.97,
+   "ask": 0.977,
+   "shares": 51.9105,
+   "cost": 50.509,
+   "ts": 1795964465.366776,
+   "end_ts": 1795986300.0,
+   "hours": 6.07,
+   "liq": 20244
   }
  ],
  "positions": [
@@ -199,31 +220,6 @@
    "disputed": false
   },
   {
-   "oid": "7347380-1795910473",
-   "id": "7347380",
-   "q": "Çorum FK vs. Kocaelispor: O/U 6.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1458765",
-   "side": 1,
-   "token": "23413505927054148946602784154103613067554289652146794230251420197891850950465",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.984,
-   "bid": 0.971,
-   "ask": 0.997,
-   "shares": 51.1485,
-   "cost": 50.3301,
-   "ts": 1795910473.334522,
-   "end_ts": 1795948200.0,
-   "hours": 10.48,
-   "liq": 2235,
-   "fill_ts": 1795924007.386736,
-   "mark": 0.9845,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7260534-1795935673",
    "id": "7260534",
    "q": "Will the price of Bitcoin be between $54,000 and $56,000 on November 29?",
@@ -244,7 +240,7 @@
    "hours": 9.98,
    "liq": 41463,
    "fill_ts": 1795942867.757371,
-   "mark": 0.9955,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -4783,6 +4779,36 @@
    "result": 1.0,
    "closed_ts": "2026-11-29T14:01:13Z",
    "days": 0.13
+  },
+  {
+   "oid": "7347380-1795910473",
+   "id": "7347380",
+   "q": "Çorum FK vs. Kocaelispor: O/U 6.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1458765",
+   "side": 1,
+   "token": "23413505927054148946602784154103613067554289652146794230251420197891850950465",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.984,
+   "bid": 0.971,
+   "ask": 0.997,
+   "shares": 51.1485,
+   "cost": 50.3301,
+   "ts": 1795910473.334522,
+   "end_ts": 1795948200.0,
+   "hours": 10.48,
+   "liq": 2235,
+   "fill_ts": 1795924007.386736,
+   "mark": 0.9845,
+   "stuck": false,
+   "disputed": false,
+   "payout": 51.1485,
+   "pnl": 0.8184,
+   "result": 1.0,
+   "closed_ts": "2026-11-29T15:01:06Z",
+   "days": 0.47
   }
  ],
  "runs": [
@@ -10202,11 +10228,24 @@
    "placed": 2,
    "shadow_open": 456,
    "shadow_closed": 6
+  },
+  {
+   "ts": "2026-11-29T15:02:23Z",
+   "equity": 1014.02,
+   "cash": 406.88,
+   "orders": 9,
+   "positions": 4,
+   "closed": 152,
+   "scanned": 15042,
+   "candidates": 160,
+   "placed": 1,
+   "shadow_open": 458,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 702,
+  "placed": 703,
   "filled": 156,
   "expired": 157,
   "touched_not_filled": 381
@@ -10590,45 +10629,6 @@
    "touched": 0
   },
   {
-   "id": "7223260",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "84596071031560310484008577709558558249826582781879950807656658208655113449886",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795953600,
-   "q": "Spread: Everton FC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7223262",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "69190864402755039709356728196947146608003305594242989910326973339469867948420",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795953600,
-   "q": "Spread: Everton FC (-3.5)",
-   "touched": 0
-  },
-  {
-   "id": "7223274",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8251620931897714924459461332634789607806668269661269867991241697636514666488",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795845665,
-   "end_ts": 1795953600,
-   "q": "Everton FC vs. Liverpool FC: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7224038",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10679,19 +10679,6 @@
    "end_ts": 1795957200,
    "q": "Valencia CF vs. CA Osasuna: O/U 5.5",
    "touched": 0
-  },
-  {
-   "id": "7224059",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "51683245303816338862819199108363520668299143179168489861839081407718057905687",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795849266,
-   "end_ts": 1795957200,
-   "q": "Valencia CF vs. CA Osasuna: 1st Half O/U 3.5",
-   "touched": 1
   },
   {
    "id": "7228879",
@@ -10977,19 +10964,6 @@
    "ts": 1795860066,
    "end_ts": 1795965300,
    "q": "RC Deportivo A Coruña vs. FC Barcelona: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7347380",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23413505927054148946602784154103613067554289652146794230251420197891850950465",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795863668,
-   "end_ts": 1795948200,
-   "q": "Çorum FK vs. Kocaelispor: O/U 6.5",
    "touched": 1
   },
   {
@@ -12449,19 +12423,6 @@
    "touched": 1
   },
   {
-   "id": "7223275",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "103244398066623547555785769716228751923470039807579554772441320610832421812604",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1795892471,
-   "end_ts": 1795953600,
-   "q": "Everton FC vs. Liverpool FC: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7281712",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13164,45 +13125,6 @@
    "touched": 1
   },
   {
-   "id": "7271495",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 0,
-   "token": "86032566656779099322042894050730026955913551449781929371519696844700405596843",
-   "px": 0.963,
-   "tick": 0.001,
-   "ts": 1795921265,
-   "end_ts": 1795910400,
-   "q": "Spread: Indiana (-27.5)",
-   "touched": null
-  },
-  {
-   "id": "7271504",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 0,
-   "token": "23668106090435284434773437676244214852995437608341682792906766641378912922981",
-   "px": 0.95,
-   "tick": 0.001,
-   "ts": 1795921265,
-   "end_ts": 1795910400,
-   "q": "Spread: Indiana (-30.5)",
-   "touched": null
-  },
-  {
-   "id": "7411761",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "63323987577039538549606769579272168596644516230526825279260877120755215199921",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1795921265,
-   "end_ts": 1795928400,
-   "q": "Will Bitcoin dip to $58,000 on November 28?",
-   "touched": null
-  },
-  {
    "id": "7296475",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -13213,20 +13135,7 @@
    "ts": 1795921265,
    "end_ts": 1795953600,
    "q": "Will \"Paper Tiger\" 3rd Weekend Box Office be at least 6m?",
-   "touched": null
-  },
-  {
-   "id": "7347367",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "20038164426391057096696101028512070461881330668478615571537594328323425895023",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795921265,
-   "end_ts": 1795948200,
-   "q": "Spread: Kocaelispor (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7417349",
@@ -13239,7 +13148,7 @@
    "ts": 1795921265,
    "end_ts": 1795953600,
    "q": "Spread: Cardiff City FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7260552",
@@ -13252,7 +13161,7 @@
    "ts": 1795921265,
    "end_ts": 1795971600,
    "q": "Will the price of Bitcoin be above $52,000 on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7058060",
@@ -13265,7 +13174,7 @@
    "ts": 1795921265,
    "end_ts": 1795977000,
    "q": "Canisius Golden Griffins vs. UIC Flames",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7439238",
@@ -13278,7 +13187,7 @@
    "ts": 1795921265,
    "end_ts": 1796000820,
    "q": "Spread: CF Pachuca (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7050957",
@@ -16138,6 +16047,162 @@
    "ts": 1795960871,
    "end_ts": 1796067900,
    "q": "Cagliari Calcio vs. AC Milan: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7260558",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "89853652982806811096067278528847741830211736339680878526650377877458472146889",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795971600,
+   "q": "Will the price of Bitcoin be above $58,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7260559",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "92642728615221465322438424033545201480259347718153907018030317593407348364748",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795971600,
+   "q": "Will the price of Ethereum be between $1,500 and $1,600 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7260583",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "78222776490977784284258764783767108698825099214472258494807117751351266102873",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795971600,
+   "q": "Will the price of Solana be between $60 and $70 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7260584",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "11825163237113259277322730058607704717371384592466984432498051081469111286207",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795971600,
+   "q": "Will the price of Solana be above $70 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7260585",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "23488497794050770611754874489249477092559523713650535033639375904008163626961",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795971600,
+   "q": "Will the price of Solana be between $70 and $80 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7260608",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "65099642274979194947009903503803794717677594571082034234739973000657136413873",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795971600,
+   "q": "Will the price of XRP be between $0.90 and $1.00 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "7272654",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "83682631747002041316166983922403231245191318287583152106383757079639056806042",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795989600,
+   "q": "Club Guarani Asuncion leading at halftime?",
+   "touched": null
+  },
+  {
+   "id": "7272656",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "28142968895329255014967719753411079080072176077632833901085460323015585398658",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1795989600,
+   "q": "Sportivo Trinidense leading at halftime?",
+   "touched": null
+  },
+  {
+   "id": "7441294",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "18440360984361564376478417296452823802370766098848735872702171123412423397847",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1796014800,
+   "q": "Will Bitcoin dip to $56,000 on November 29?",
+   "touched": null
+  },
+  {
+   "id": "6468964",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "32529959653464660195320798586211661495398493378593052338882835883497294958390",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1796050800,
+   "q": "Will US gas hit $4.40 (High) in November?",
+   "touched": null
+  },
+  {
+   "id": "7128495",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "100605022973396507263213150092058329272820950260562396690646988821221343372327",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1796050800,
+   "q": "Will \"Focker-In-Law\" score at least 55 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7258757",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "89395822806475654523603994225974953646041812085342578483516517139797146859821",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1795964465,
+   "end_ts": 1796050800,
+   "q": "Will US gas hit $3.35 (Low) in November?",
    "touched": null
   }
  ]
