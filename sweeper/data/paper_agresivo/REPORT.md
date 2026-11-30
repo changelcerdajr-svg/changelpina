@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.0 de 28 | corridas: 405
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.0 de 28 | corridas: 406
 - Capital inicial: $1,000.00 | valor actual: $808.88 | P&L: $-191.12 (-19.11%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $386.95 (8) | en posiciones: $430.05 (6)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $364.36 (7) | en posiciones: $452.64 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 788 colocadas, 353 llenadas, 340 tocadas sin llenarse (sorteo 30%), 87 expiradas
+- Ordenes virtuales: 790 colocadas, 354 llenadas, 342 tocadas sin llenarse (sorteo 30%), 87 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,12 +40,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $80.86 | 99.3c | 91.3c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
 | $81.35 | 98.9c | 100.0c | deportes_previo |  | Persiku Kudus vs. PSMS Medan: O/U 0.5 |
+| $22.58 | 96.0c | 96.0c | deportes_previo |  | Spread: Punjab FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 21446 | abiertas: 2969 | abiertas mas de 7 dias despues de su fecha de fin: 9
+- Resueltas: 21460 | abiertas: 3010 | abiertas mas de 7 dias despues de su fecha de fin: 9
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -53,14 +54,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 5353 | 98.83c | 98.86% | +0.03 pts | -0.25 a +0.31 | 61 |
 | cripto_cierre | todas | 2658 | 98.56c | 98.31% | -0.26 pts | -0.74 a +0.23 | 45 |
 | cripto_cierre | tocadas | 2419 | 98.63c | 98.14% | -0.49 pts | -1.03 a +0.04 | 45 |
-| deportes_previo | todas | 10495 | 98.03c | 97.19% | -0.84 pts | -1.16 a -0.53 | 310 |
-| deportes_previo | tocadas | 10252 | 98.07c | 97.17% | -0.90 pts | -1.22 a -0.58 | 305 |
+| deportes_previo | todas | 10509 | 98.03c | 97.19% | -0.84 pts | -1.15 a -0.53 | 310 |
+| deportes_previo | tocadas | 10266 | 98.07c | 97.18% | -0.90 pts | -1.21 a -0.58 | 305 |
 | otros_cierre | todas | 2132 | 98.92c | 97.89% | -1.03 pts | -1.64 a -0.43 | 45 |
 | otros_cierre | tocadas | 1964 | 98.88c | 97.71% | -1.17 pts | -1.83 a -0.51 | 45 |
 | post_fin_90_97 | todas | 424 | 94.10c | 92.69% | -1.41 pts | -3.87 a +1.04 | 31 |
 | post_fin_90_97 | tocadas | 356 | 94.18c | 91.29% | -2.89 pts | -5.79 a +0.01 | 31 |
-| TOTAL | todas | 21446 | 98.31c | 97.78% | -0.54 pts | -0.73 a -0.34 | 492 |
-| TOTAL | tocadas | 20344 | 98.35c | 97.68% | -0.67 pts | -0.87 a -0.46 | 487 |
+| TOTAL | todas | 21460 | 98.31c | 97.78% | -0.54 pts | -0.73 a -0.34 | 492 |
+| TOTAL | tocadas | 20358 | 98.35c | 97.68% | -0.67 pts | -0.87 a -0.46 | 487 |
 
 Peores casos del registro sombra:
 
