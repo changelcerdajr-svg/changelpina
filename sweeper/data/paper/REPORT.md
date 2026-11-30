@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.7 de 28 | corridas: 446
-- Capital inicial: $1,000.00 | valor actual: $1,006.48 | P&L: $+6.48 (+0.65%)
-- Efectivo libre: $418.87 | en ordenes abiertas: $397.88 (8) | en posiciones: $202.36 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.8 de 28 | corridas: 447
+- Capital inicial: $1,000.00 | valor actual: $1,006.40 | P&L: $+6.40 (+0.64%)
+- Efectivo libre: $419.41 | en ordenes abiertas: $397.34 (8) | en posiciones: $202.36 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 736 colocadas, 164 llenadas, 397 tocadas sin llenarse (sorteo 30%), 167 expiradas
+- Ordenes virtuales: 737 colocadas, 164 llenadas, 397 tocadas sin llenarse (sorteo 30%), 168 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,7 +30,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $48.82 | 96.2c | 96.3c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
+| $48.82 | 96.2c | 96.2c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
 | $50.82 | 98.4c | 73.6c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
 | $50.90 | 98.9c | 99.4c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 30? |
 
@@ -38,20 +38,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7142 | abiertas: 892 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 7152 | abiertas: 948 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2016 | 98.73c | 99.36% | +0.63 pts | +0.28 a +0.98 | 13 |
 | cripto_cierre | tocadas | 1379 | 98.54c | 99.06% | +0.51 pts | +0.00 a +1.02 | 13 |
-| deportes_previo | todas | 4085 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.56 | 70 |
-| deportes_previo | tocadas | 3386 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.54 | 62 |
-| otros_cierre | todas | 887 | 98.86c | 99.32% | +0.46 pts | -0.08 a +1.00 | 6 |
-| otros_cierre | tocadas | 572 | 98.70c | 98.95% | +0.25 pts | -0.59 a +1.09 | 6 |
+| deportes_previo | todas | 4087 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.56 | 70 |
+| deportes_previo | tocadas | 3388 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.54 | 62 |
+| otros_cierre | todas | 895 | 98.86c | 99.33% | +0.47 pts | -0.07 a +1.00 | 6 |
+| otros_cierre | tocadas | 578 | 98.71c | 98.96% | +0.25 pts | -0.58 a +1.08 | 6 |
 | post_fin_95_97 | todas | 154 | 95.86c | 92.86% | -3.01 pts | -7.09 a +1.08 | 11 |
 | post_fin_95_97 | tocadas | 135 | 95.90c | 91.85% | -4.04 pts | -8.68 a +0.59 | 11 |
-| TOTAL | todas | 7142 | 98.43c | 98.71% | +0.28 pts | +0.03 a +0.54 | 100 |
-| TOTAL | tocadas | 5472 | 98.32c | 98.46% | +0.14 pts | -0.18 a +0.45 | 92 |
+| TOTAL | todas | 7152 | 98.43c | 98.71% | +0.28 pts | +0.03 a +0.54 | 100 |
+| TOTAL | tocadas | 5480 | 98.32c | 98.46% | +0.14 pts | -0.18 a +0.45 | 92 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 160 operaciones cerradas en 18.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 160 operaciones cerradas en 18.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

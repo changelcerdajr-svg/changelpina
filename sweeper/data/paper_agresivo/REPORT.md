@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.1 de 28 | corridas: 409
-- Capital inicial: $1,000.00 | valor actual: $815.97 | P&L: $-184.03 (-18.40%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.2 de 28 | corridas: 410
+- Capital inicial: $1,000.00 | valor actual: $816.18 | P&L: $-183.82 (-18.38%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $364.10 (7) | en posiciones: $454.37 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 797 colocadas, 357 llenadas, 346 tocadas sin llenarse (sorteo 30%), 87 expiradas
+- Ordenes virtuales: 800 colocadas, 357 llenadas, 346 tocadas sin llenarse (sorteo 30%), 90 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,7 +39,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $22.58 | 96.0c | 96.0c | deportes_previo |  | Spread: Punjab FC (-2.5) |
-| $23.83 | 98.4c | 97.9c | deportes_previo |  | Spread: FSK Bukovyna Chernivtsi (-1.5) |
+| $23.83 | 98.4c | 99.0c | deportes_previo |  | Spread: FSK Bukovyna Chernivtsi (-1.5) |
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $81.60 | 97.1c | 97.2c | deportes_previo |  | Spread: US Lecce (-2.5) |
 
@@ -47,22 +47,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 21521 | abiertas: 3277 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 21696 | abiertas: 3163 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5765 | 98.80c | 98.94% | +0.14 pts | -0.12 a +0.41 | 61 |
-| clima_cierre | tocadas | 5376 | 98.83c | 98.87% | +0.04 pts | -0.25 a +0.32 | 61 |
-| cripto_cierre | todas | 2662 | 98.56c | 98.31% | -0.25 pts | -0.74 a +0.23 | 45 |
-| cripto_cierre | tocadas | 2423 | 98.63c | 98.14% | -0.49 pts | -1.02 a +0.04 | 45 |
-| deportes_previo | todas | 10533 | 98.04c | 97.20% | -0.84 pts | -1.15 a -0.53 | 310 |
-| deportes_previo | tocadas | 10290 | 98.07c | 97.18% | -0.89 pts | -1.21 a -0.58 | 305 |
-| otros_cierre | todas | 2134 | 98.92c | 97.84% | -1.08 pts | -1.69 a -0.46 | 46 |
-| otros_cierre | tocadas | 1966 | 98.88c | 97.66% | -1.22 pts | -1.88 a -0.55 | 46 |
-| post_fin_90_97 | todas | 427 | 94.09c | 92.74% | -1.35 pts | -3.79 a +1.09 | 31 |
-| post_fin_90_97 | tocadas | 359 | 94.17c | 91.36% | -2.80 pts | -5.68 a +0.07 | 31 |
-| TOTAL | todas | 21521 | 98.31c | 97.78% | -0.54 pts | -0.73 a -0.34 | 493 |
-| TOTAL | tocadas | 20414 | 98.35c | 97.68% | -0.66 pts | -0.87 a -0.46 | 488 |
+| clima_cierre | todas | 5835 | 98.80c | 98.92% | +0.12 pts | -0.14 a +0.39 | 63 |
+| clima_cierre | tocadas | 5442 | 98.83c | 98.84% | +0.01 pts | -0.27 a +0.30 | 63 |
+| cripto_cierre | todas | 2664 | 98.56c | 98.31% | -0.25 pts | -0.74 a +0.23 | 45 |
+| cripto_cierre | tocadas | 2425 | 98.63c | 98.14% | -0.49 pts | -1.02 a +0.05 | 45 |
+| deportes_previo | todas | 10573 | 98.04c | 97.20% | -0.84 pts | -1.14 a -0.53 | 311 |
+| deportes_previo | tocadas | 10330 | 98.07c | 97.18% | -0.89 pts | -1.20 a -0.58 | 306 |
+| otros_cierre | todas | 2196 | 98.92c | 97.91% | -1.01 pts | -1.61 a -0.42 | 46 |
+| otros_cierre | tocadas | 2022 | 98.87c | 97.73% | -1.15 pts | -1.79 a -0.50 | 46 |
+| post_fin_90_97 | todas | 428 | 94.09c | 92.76% | -1.34 pts | -3.77 a +1.10 | 31 |
+| post_fin_90_97 | tocadas | 360 | 94.17c | 91.39% | -2.78 pts | -5.65 a +0.08 | 31 |
+| TOTAL | todas | 21696 | 98.32c | 97.78% | -0.53 pts | -0.73 a -0.34 | 496 |
+| TOTAL | tocadas | 20579 | 98.35c | 97.69% | -0.66 pts | -0.86 a -0.46 | 491 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 349 operaciones cerradas en 17.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 349 operaciones cerradas en 17.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

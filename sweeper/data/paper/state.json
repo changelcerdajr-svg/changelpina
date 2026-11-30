@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 418.8673,
+ "cash": 419.414,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7288584-1796014871",
-   "id": "7288584",
-   "q": "Will the price of Bitcoin be less than $54,000 on November 30?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1448499",
-   "side": 1,
-   "token": "15835642197324116621672869546000399204409620747457770322786147593706087462484",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.994,
-   "bid": 0.991,
-   "ask": 0.997,
-   "shares": 51.1739,
-   "cost": 50.8668,
-   "ts": 1796014871.243551,
-   "end_ts": 1796058000.0,
-   "hours": 11.98,
-   "liq": 37854
-  },
   {
    "oid": "7288585-1796018471",
    "id": "7288585",
@@ -170,6 +149,27 @@
    "end_ts": 1796083200.0,
    "hours": 7.98,
    "liq": 17446
+  },
+  {
+   "oid": "7390988-1796058076",
+   "id": "7390988",
+   "q": "Google (GOOGL) Up or Down on November 30?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1468077",
+   "side": 0,
+   "token": "45146320863651993091268670393762196067517362778592708535165449577407707035940",
+   "px": 0.986,
+   "tick": 0.001,
+   "mid": 0.986,
+   "bid": 0.974,
+   "ask": 0.998,
+   "shares": 51.0346,
+   "cost": 50.3201,
+   "ts": 1796058076.587229,
+   "end_ts": 1796072400.0,
+   "hours": 3.98,
+   "liq": 17104
   }
  ],
  "positions": [
@@ -269,7 +269,7 @@
    "hours": -4.04,
    "liq": 1261,
    "fill_ts": 1796032874.196184,
-   "mark": 0.963,
+   "mark": 0.9615,
    "stuck": false,
    "disputed": false
   }
@@ -10824,13 +10824,26 @@
    "placed": 2,
    "shadow_open": 892,
    "shadow_closed": 6
+  },
+  {
+   "ts": "2026-11-30T17:02:12Z",
+   "equity": 1006.4,
+   "cash": 419.41,
+   "orders": 8,
+   "positions": 4,
+   "closed": 160,
+   "scanned": 10764,
+   "candidates": 436,
+   "placed": 1,
+   "shadow_open": 948,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 736,
+  "placed": 737,
   "filled": 164,
-  "expired": 167,
+  "expired": 168,
   "touched_not_filled": 397
  },
  "shadow": [
@@ -10900,19 +10913,6 @@
    "touched": 0
   },
   {
-   "id": "7330421",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "17535287427146301469669571406718906575598612171617819554209492149894718484978",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795755666,
-   "end_ts": 1795841940,
-   "q": "Will the Fear & Greed Index be between 45 and 55 on November 27?",
-   "touched": 1
-  },
-  {
    "id": "7330420",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -10936,32 +10936,6 @@
    "ts": 1795809673,
    "end_ts": 1795841940,
    "q": "Will the Fear & Greed Index be 24 or below on November 27?",
-   "touched": 1
-  },
-  {
-   "id": "7353523",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "38950300869586865193325987277600542168551403260567102470070247210951946626176",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795827664,
-   "end_ts": 1795870800,
-   "q": "FK Zemun vs. FK Radnicki 1923 Kragujevac: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7353524",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "28779663082106431132118274213765083693683710876776429456769376248381568436308",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1795838468,
-   "end_ts": 1795870800,
-   "q": "FK Zemun vs. FK Radnicki 1923 Kragujevac: O/U 7.5",
    "touched": 1
   },
   {
@@ -11992,19 +11966,6 @@
    "touched": 1
   },
   {
-   "id": "6468964",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "32529959653464660195320798586211661495398493378593052338882835883497294958390",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $4.40 (High) in November?",
-   "touched": 1
-  },
-  {
    "id": "7128495",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12016,32 +11977,6 @@
    "end_ts": 1796050800,
    "q": "Will \"Focker-In-Law\" score at least 55 on the Rotten Tomatoes Tomatometer?",
    "touched": 0
-  },
-  {
-   "id": "7258757",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "89395822806475654523603994225974953646041812085342578483516517139797146859821",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $3.35 (Low) in November?",
-   "touched": 1
-  },
-  {
-   "id": "6468963",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "73910682349160156078600895056513813778599313432191531373427864728309240385803",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795968065,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $4.45 (High) in November?",
-   "touched": 1
   },
   {
    "id": "5154688",
@@ -12993,19 +12928,6 @@
    "touched": 0
   },
   {
-   "id": "6468968",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "19145755755806419988155539788420835279905988607508658003205431237386025519391",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795982464,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $4.20 (High) in November?",
-   "touched": 0
-  },
-  {
    "id": "7152905",
    "rule": "post_fin_95_97",
    "cat": "otros",
@@ -13017,19 +12939,6 @@
    "end_ts": 1795953600,
    "q": "Will \"Focker-In-Law\" 5-Day Opening Weekend Box Office be less than 40m?",
    "touched": 1
-  },
-  {
-   "id": "7128501",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "70998113151685215090250629788540859673431495822372309292412272004805588493441",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795986065,
-   "end_ts": 1796050800,
-   "q": "Will \"The Further Mis-Adventures of Cliff Booth\" score at least 85 on the Rotten Tomatoes ",
-   "touched": 0
   },
   {
    "id": "5154713",
@@ -13682,19 +13591,6 @@
    "touched": 1
   },
   {
-   "id": "7120777",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "69801138690014879888979565740114491936192034775119704686548697923912111346781",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1796011268,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $3.50 (Low) in November?",
-   "touched": 1
-  },
-  {
    "id": "7452217",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -13708,19 +13604,6 @@
    "touched": 1
   },
   {
-   "id": "7071889",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "12812407294411091029452341553518930840013182091055308892106732211684568413293",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796014871,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $3.85 (High) in November?",
-   "touched": null
-  },
-  {
    "id": "7288624",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -13731,7 +13614,7 @@
    "ts": 1796014871,
    "end_ts": 1796058000,
    "q": "Will the price of Bitcoin be above $70,000 on November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7394505",
@@ -13744,7 +13627,7 @@
    "ts": 1796014871,
    "end_ts": 1796054400,
    "q": "Göztepe SK vs. Trabzonspor: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7292099",
@@ -13757,7 +13640,7 @@
    "ts": 1796014871,
    "end_ts": 1796067900,
    "q": "Spread: AS Ostiamare (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7339410",
@@ -13770,7 +13653,7 @@
    "ts": 1796014871,
    "end_ts": 1796061600,
    "q": "Korona Kielce vs. KS Cracovia Krakow: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7393035",
@@ -13783,7 +13666,7 @@
    "ts": 1796014871,
    "end_ts": 1796061600,
    "q": "Universitatea Craiova CS vs. Dinamo 1948: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "2692556",
@@ -13796,7 +13679,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will MSCI downgrade Indonesia to Frontier Market status by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3501951",
@@ -13809,7 +13692,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Strait of Hormuz traffic returns to normal by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3592180",
@@ -13822,7 +13705,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Next Google Gemini Flash-Lite Model (3.6+) released by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "3670574",
@@ -13835,7 +13718,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Grok 5 be released by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3752062",
@@ -13848,7 +13731,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Heidi Overton be confirmed as FDA Commissioner by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4178238",
@@ -13861,7 +13744,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Next Gemini Flash Model (3.9+) released by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664280",
@@ -13874,7 +13757,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic have the best AI Agent at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664281",
@@ -13887,7 +13770,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will OpenAI have the best AI Agent at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664286",
@@ -13900,7 +13783,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google have the best AI Agent at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664313",
@@ -13913,7 +13796,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic be the second-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664314",
@@ -13926,7 +13809,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will OpenAI be the second-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664315",
@@ -13939,7 +13822,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Z.ai be the second-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664316",
@@ -13952,7 +13835,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will SpaceXAI be the second-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664318",
@@ -13965,7 +13848,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba be the second-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664355",
@@ -13978,7 +13861,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic be the third-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664358",
@@ -13991,7 +13874,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will SpaceXAI be the third-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664362",
@@ -14004,7 +13887,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google be the third-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664363",
@@ -14017,7 +13900,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Moonshot be the third-best AI Agent Lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664390",
@@ -14030,7 +13913,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic have the best Math AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664391",
@@ -14043,7 +13926,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google have the best Math AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664393",
@@ -14056,7 +13939,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba have the best Math AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664426",
@@ -14069,7 +13952,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google be the second-best Math AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664495",
@@ -14082,7 +13965,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba have the best Chinese AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664496",
@@ -14095,7 +13978,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Moonshot have the best Chinese AI model at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664498",
@@ -14108,7 +13991,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Z.ai have the best Chinese AI model at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664499",
@@ -14121,7 +14004,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Xiaomi have the best Chinese AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664504",
@@ -14134,7 +14017,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Tencent have the best Chinese AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664521",
@@ -14147,7 +14030,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Moonshot be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664522",
@@ -14160,7 +14043,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Baidu be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664523",
@@ -14173,7 +14056,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Z.ai be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664524",
@@ -14186,7 +14069,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Xiaomi be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664525",
@@ -14199,7 +14082,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will DeepSeek be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664526",
@@ -14212,7 +14095,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will ByteDance be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664527",
@@ -14225,7 +14108,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will MiniMax be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664529",
@@ -14238,7 +14121,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Tencent be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664530",
@@ -14251,7 +14134,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will StepFun be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664545",
@@ -14264,7 +14147,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664547",
@@ -14277,7 +14160,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Baidu be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664549",
@@ -14290,7 +14173,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Xiaomi be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664550",
@@ -14303,7 +14186,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will DeepSeek be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664551",
@@ -14316,7 +14199,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will ByteDance be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664552",
@@ -14329,7 +14212,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will MiniMax be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664554",
@@ -14342,7 +14225,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Tencent be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664555",
@@ -14355,7 +14238,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will StepFun be the third-best Chinese AI company at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664627",
@@ -14368,7 +14251,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic have the best Code Arena | WebDev AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664637",
@@ -14381,7 +14264,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba be the third-best Code Arena | WebDev AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664660",
@@ -14394,7 +14277,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic have the best AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664662",
@@ -14407,7 +14290,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google have the best AI model at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664665",
@@ -14420,7 +14303,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will OpenAI have the best AI model at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664703",
@@ -14433,7 +14316,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Xiaomi be the second-best AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664709",
@@ -14446,7 +14329,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Thinky be the second-best AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664722",
@@ -14459,7 +14342,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic be the third-best AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664727",
@@ -14472,7 +14355,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google be the third-best AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664730",
@@ -14485,7 +14368,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba be the third-best AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664765",
@@ -14498,7 +14381,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic have the #1 AI model at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664767",
@@ -14511,7 +14394,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google have the #1 AI model at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664800",
@@ -14524,7 +14407,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Z.ai be the #2 AI lab at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4664914",
@@ -14537,7 +14420,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will SpaceXAI have the best Text-to-Image AI at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4913661",
@@ -14550,7 +14433,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Variational launch a token by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5166833",
@@ -14563,7 +14446,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the Ornn B200 Index be between $8.00 and $8.50 on November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5166845",
@@ -14576,7 +14459,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the Ornn H200 Index be between $5.50 and $6.00 on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5166849",
@@ -14589,7 +14472,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the Ornn RTX 5090 Index be between $0.55 and $0.60 on November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5167062",
@@ -14602,7 +14485,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google have the best AI model on LiveBench (Overall) at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5167093",
@@ -14615,7 +14498,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic’s valuation be between $500B and $750B at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5167098",
@@ -14628,7 +14511,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic’s valuation be between $1.75T and $2.00T at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5167099",
@@ -14641,7 +14524,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic’s valuation be between $2.00T and $2.25T at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5176725",
@@ -14654,7 +14537,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Google have the best Code Arena | WebDev AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5180553",
@@ -14667,7 +14550,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Friedrich Merz out as Chancellor of Germany before November 30, 2026",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5180567",
@@ -14680,7 +14563,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "US-Canada diplomatic agreement to lower tariffs by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5204931",
@@ -14693,7 +14576,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the next Google Gemini Pro model be released by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5211896",
@@ -14706,7 +14589,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Pete Hegseth out as Secretary of Defense by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5238399",
@@ -14719,7 +14602,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 0 US aircraft carriers in CENTCOM on November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5238400",
@@ -14732,7 +14615,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 1 US aircraft carrier in CENTCOM on November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5238401",
@@ -14745,7 +14628,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 2 US aircraft carriers in CENTCOM on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5238402",
@@ -14758,7 +14641,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 3 US aircraft carriers in CENTCOM on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5340150",
@@ -14771,7 +14654,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the WHO declare a PHEIC for plague by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5377049",
@@ -14784,7 +14667,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Yemeni forces enter Sanaa by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5401113",
@@ -14797,7 +14680,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Houthis enter Aden by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5401115",
@@ -14810,7 +14693,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Perim Island no longer under Houthi control by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5407575",
@@ -14823,7 +14706,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Predict.fun launch a token by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5522522",
@@ -14836,7 +14719,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Panama Canal effectively closed by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5652759",
@@ -14849,7 +14732,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Bab el-Mandeb Strait effectively closed by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5951661",
@@ -14862,7 +14745,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Anthropic commits shares to Trump Accounts by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5959789",
@@ -14875,7 +14758,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alibaba (including Alibaba-ATH) have the best Image-to-Video AI at the end of Novembe",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5959790",
@@ -14888,7 +14771,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will ByteDance have the best Image-to-Video AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5959791",
@@ -14901,7 +14784,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will SpaceXAI have the best Image-to-Video AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5959867",
@@ -14914,7 +14797,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Pruna have the best Image-to-Video AI at the end of November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5998043",
@@ -14927,7 +14810,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"You Can See Everything\" be between $75M and $100M by No",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5998044",
@@ -14940,7 +14823,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"You Can See Everything\" be between $100M and $125M by N",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6017072",
@@ -14953,7 +14836,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "France accuses foreign country of provoking unrest by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6018064",
@@ -14966,7 +14849,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Houthis capture Taiz city by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6171146",
@@ -14979,7 +14862,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Apple (AAPL) hit (HIGH) $384 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6171165",
@@ -14992,7 +14875,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Apple (AAPL) hit (LOW) $312 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171167",
@@ -15005,7 +14888,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Apple (AAPL) hit (LOW) $304 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171169",
@@ -15018,7 +14901,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Apple (AAPL) hit (LOW) $296 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171213",
@@ -15031,7 +14914,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Microsoft Corporation (MSFT) hit (LOW) $435 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171484",
@@ -15044,7 +14927,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $370 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171500",
@@ -15057,7 +14940,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $340 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171634",
@@ -15070,7 +14953,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171733",
@@ -15083,7 +14966,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (LOW) $520 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6171842",
@@ -15096,7 +14979,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Tesla, Inc. (TSLA) hit (LOW) $270 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171914",
@@ -15109,7 +14992,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $248 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171921",
@@ -15122,7 +15005,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $240 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6171930",
@@ -15135,7 +15018,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $232 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171937",
@@ -15148,7 +15031,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $224 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6171943",
@@ -15161,7 +15044,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $216 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172675",
@@ -15174,7 +15057,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172677",
@@ -15187,7 +15070,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,400 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172678",
@@ -15200,7 +15083,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,300 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172679",
@@ -15213,7 +15096,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,200 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172696",
@@ -15226,7 +15109,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,300 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172731",
@@ -15239,7 +15122,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $62 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172732",
@@ -15252,7 +15135,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $60 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172733",
@@ -15265,7 +15148,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $58 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172734",
@@ -15278,7 +15161,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $56 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172735",
@@ -15291,7 +15174,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $54 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172748",
@@ -15304,7 +15187,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $140 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172749",
@@ -15317,7 +15200,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $130 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172750",
@@ -15330,7 +15213,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172751",
@@ -15343,7 +15226,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172755",
@@ -15356,7 +15239,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $70 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172758",
@@ -15369,7 +15252,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $40 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6207377",
@@ -15382,7 +15265,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6207379",
@@ -15395,7 +15278,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $115 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6207381",
@@ -15408,7 +15291,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $125 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6207382",
@@ -15421,7 +15304,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $75 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6310248",
@@ -15434,7 +15317,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will South Korea ETF (EWY) hit (HIGH) $168 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6343890",
@@ -15447,7 +15330,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Flávio Bolsonaro return to Brazil by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6349546",
@@ -15460,7 +15343,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Meta Platforms, Inc. (META) hit (LOW) $500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352044",
@@ -15473,7 +15356,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $250k committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352045",
@@ -15486,7 +15369,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $500k committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352046",
@@ -15499,7 +15382,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $750k committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352047",
@@ -15512,7 +15395,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $1M committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352048",
@@ -15525,7 +15408,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $2M committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352049",
@@ -15538,7 +15421,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $3M committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352054",
@@ -15551,7 +15434,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $20M committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352055",
@@ -15564,7 +15447,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $25M committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6352057",
@@ -15577,7 +15460,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Over $40M committed to the over.computer public sale?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6364504",
@@ -15590,7 +15473,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Trump declares a national emergency by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6364934",
@@ -15603,7 +15486,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be no next Gemini Flash-Lite model (3.6+) release by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6391294",
@@ -15616,7 +15499,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Alphabet Inc. (GOOGL) hit (LOW) $230 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6401310",
@@ -15629,7 +15512,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Major airlines suspend Ben Gurion flights by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6403110",
@@ -15642,7 +15525,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be exactly 1 North Korea test in November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6403113",
@@ -15655,7 +15538,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 4 or more North Korea tests in November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6439717",
@@ -15668,7 +15551,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Nothing Ever Happens: November",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440114",
@@ -15681,7 +15564,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Volodymyr Zelenskyy by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440116",
@@ -15694,7 +15577,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Mohammed bin Salman by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440119",
@@ -15707,7 +15590,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Andy Burnham by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440120",
@@ -15720,7 +15603,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Luiz Inácio Lula da Silva by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440121",
@@ -15733,7 +15616,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Giorgia Meloni by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440123",
@@ -15746,7 +15629,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Benjamin Netanyahu by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440124",
@@ -15759,7 +15642,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Joseph Aoun by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440125",
@@ -15772,7 +15655,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Miguel Díaz-Canel by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440128",
@@ -15785,7 +15668,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Dario Amodei by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440129",
@@ -15798,7 +15681,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump meet with Javier Milei by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440132",
@@ -15811,7 +15694,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Nicolás Maduro by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440133",
@@ -15824,7 +15707,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Reza Pahlavi by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440134",
@@ -15837,7 +15720,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Kim Jong Un by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440139",
@@ -15850,7 +15733,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Yoon Suk Yeol by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440147",
@@ -15863,7 +15746,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Masoud Pezeshkian by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440148",
@@ -15876,7 +15759,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Luiz Inácio Lula da Silva by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6440151",
@@ -15889,7 +15772,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Mojtaba Khamenei by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440152",
@@ -15902,7 +15785,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Miguel Díaz-Canel by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507377",
@@ -15915,7 +15798,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $82,500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507409",
@@ -15928,7 +15811,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,800 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507410",
@@ -15941,7 +15824,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,700 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507412",
@@ -15954,7 +15837,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,600 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507414",
@@ -15967,7 +15850,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507426",
@@ -15980,7 +15863,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum dip to $1,500 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507427",
@@ -15993,7 +15876,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum dip to $1,400 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507428",
@@ -16006,7 +15889,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum dip to $1,300 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507435",
@@ -16019,7 +15902,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana reach $120 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507436",
@@ -16032,7 +15915,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana reach $110 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507437",
@@ -16045,7 +15928,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana reach $100 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507441",
@@ -16058,7 +15941,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana dip to $60 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507442",
@@ -16071,7 +15954,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana dip to $50 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507443",
@@ -16084,7 +15967,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana dip to $40 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507444",
@@ -16097,7 +15980,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana dip to $30 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507452",
@@ -16110,7 +15993,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP reach $2.00 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507453",
@@ -16123,7 +16006,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP reach $1.80 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507454",
@@ -16136,7 +16019,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP reach $1.60 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507455",
@@ -16149,7 +16032,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP reach $1.40 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507458",
@@ -16162,7 +16045,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP dip to $0.80 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507459",
@@ -16175,7 +16058,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP dip to $0.60 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6507460",
@@ -16188,7 +16071,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP dip to $0.40 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507463",
@@ -16201,7 +16084,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Dogecoin reach $0.15 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507464",
@@ -16214,7 +16097,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Dogecoin reach $0.10 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6507465",
@@ -16227,7 +16110,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Dogecoin dip to $0.05 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6510869",
@@ -16240,7 +16123,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $108 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6510870",
@@ -16253,7 +16136,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $104 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6510871",
@@ -16266,7 +16149,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $100 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6510872",
@@ -16279,7 +16162,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $96 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6510873",
@@ -16292,7 +16175,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $92 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6510893",
@@ -16305,7 +16188,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will BNB reach $900 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6510894",
@@ -16318,7 +16201,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will BNB reach $800 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6510899",
@@ -16331,7 +16214,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will BNB dip to $300 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6588018",
@@ -16344,7 +16227,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will the Bitcoin Volatility Index dip to 35 by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6588020",
@@ -16357,7 +16240,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will the Bitcoin Volatility Index dip to 30 by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6588820",
@@ -16370,7 +16253,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6594168",
@@ -16383,7 +16266,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Apple be the largest company in the world by market cap on November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6594190",
@@ -16396,7 +16279,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Alphabet be the third-largest company in the world by market cap on November 30, 2026",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6594271",
@@ -16409,7 +16292,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 2-year Treasury yield hit 4.92% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6594272",
@@ -16422,7 +16305,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 2-year Treasury yield hit 4.97% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6595330",
@@ -16435,7 +16318,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Elon Musk’s net worth be between $600B and $700B on November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6598320",
@@ -16448,7 +16331,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will GitHub's longest critical incident in November 2026 be between 6 and 12 hours?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6598322",
@@ -16461,7 +16344,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will GitHub's longest critical incident in November 2026 be at least 12 hours?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6598408",
@@ -16474,7 +16357,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Claude go down 5-7 times in November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6598414",
@@ -16487,7 +16370,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Claude go down 8-10 times in November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6598492",
@@ -16500,7 +16383,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be exactly 4 ChatGPT outages in November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6598497",
@@ -16513,7 +16396,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be exactly 5 ChatGPT outages in November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6598499",
@@ -16526,7 +16409,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be exactly 6 ChatGPT outages in November 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6598504",
@@ -16539,7 +16422,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 7 or more ChatGPT outages in November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6600816",
@@ -16552,7 +16435,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic's valuation hit (HIGH) $1.825T by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6600817",
@@ -16565,7 +16448,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic's valuation hit (HIGH) $1.75T by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6600818",
@@ -16578,7 +16461,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic's valuation hit (HIGH) $1.6T by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6600819",
@@ -16591,7 +16474,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Anthropic's valuation hit (HIGH) $1.575T by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6605452",
@@ -16604,7 +16487,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will ByteDance have the second highest private market valuation at the end of November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6617827",
@@ -16617,7 +16500,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be between 0 and 4 average daily transits of the Strait of Hormuz on November 3",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6617828",
@@ -16630,7 +16513,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be between 5 and 9 average daily transits of the Strait of Hormuz on November 3",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6617829",
@@ -16643,7 +16526,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be between 10 and 14 average daily transits of the Strait of Hormuz on November",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6617830",
@@ -16656,7 +16539,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be between 15 and 19 average daily transits of the Strait of Hormuz on November",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6617831",
@@ -16669,7 +16552,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be between 20 and 24 average daily transits of the Strait of Hormuz on November",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6617832",
@@ -16682,7 +16565,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be between 25 and 29 average daily transits of the Strait of Hormuz on November",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6617833",
@@ -16695,7 +16578,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be 30 or more average daily transits of the Strait of Hormuz on November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6655564",
@@ -16708,7 +16591,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the next Meta Muse Spark model be released on November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6655565",
@@ -16721,7 +16604,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will there be no next Meta Muse Spark model release by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6655742",
@@ -16734,7 +16617,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 2-year Treasury yield dip below 4.38% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6655982",
@@ -16747,7 +16630,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield dip below 4.59% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6655983",
@@ -16760,7 +16643,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield dip below 4.56% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6655987",
@@ -16773,7 +16656,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield dip below 4.47% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6655995",
@@ -16786,7 +16669,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield hit 4.99% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6655996",
@@ -16799,7 +16682,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield hit 5.03% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6655997",
@@ -16812,7 +16695,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield hit 5.07% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6655998",
@@ -16825,7 +16708,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 5-year Treasury yield hit 5.12% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6656055",
@@ -16838,7 +16721,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 30-year Treasury yield hit 5.49% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6656057",
@@ -16851,7 +16734,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 30-year Treasury yield hit 5.53% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6656065",
@@ -16864,7 +16747,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield dip below 4.67% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656069",
@@ -16877,7 +16760,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield hit 5.17% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656071",
@@ -16890,7 +16773,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield dip below 4.61% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656072",
@@ -16903,7 +16786,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield hit 5.21% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656073",
@@ -16916,7 +16799,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield hit 5.25% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656075",
@@ -16929,7 +16812,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield hit 5.29% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656076",
@@ -16942,7 +16825,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the 10-year Treasury yield hit 5.33% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6685293",
@@ -16955,7 +16838,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $208 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6685525",
@@ -16968,7 +16851,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6685533",
@@ -16981,7 +16864,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $65 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6685643",
@@ -16994,7 +16877,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $88 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6721565",
@@ -17007,7 +16890,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $77,500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6721566",
@@ -17020,7 +16903,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $80,000 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6721888",
@@ -17033,7 +16916,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,300 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6721890",
@@ -17046,7 +16929,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,400 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6722265",
@@ -17059,7 +16942,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $200 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6722493",
@@ -17072,7 +16955,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Hyperliquid reach $84 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6723100",
@@ -17085,7 +16968,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Marco Rubio out as Secretary of State by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6753574",
@@ -17098,7 +16981,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will XRP reach $1.20 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6753891",
@@ -17111,7 +16994,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $192 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6770014",
@@ -17124,7 +17007,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Aleksandar Vučić arrested by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6875789",
@@ -17137,7 +17020,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will BNB reach $700 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6909887",
@@ -17150,7 +17033,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,200 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6909888",
@@ -17163,7 +17046,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Solana reach $90 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6910695",
@@ -17176,7 +17059,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6920151",
@@ -17189,7 +17072,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"The Cat in the Hat\" be between $55M and $65M by Novembe",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6920162",
@@ -17202,7 +17085,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"Drummer Boy\" be between $22M and $26M by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6940083",
@@ -17215,7 +17098,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $75,000 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6941762",
@@ -17228,7 +17111,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,100 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6975335",
@@ -17241,7 +17124,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Kimberly Powell announced resignation or removal by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6977083",
@@ -17254,7 +17137,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Jensen Huang be arrested by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6991214",
@@ -17267,7 +17150,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $72,500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6991224",
@@ -17280,7 +17163,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,100 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991520",
@@ -17293,7 +17176,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6991521",
@@ -17306,7 +17189,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $52 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6993354",
@@ -17319,7 +17202,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Another NVIDIA board member announced resignation or removal by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7018707",
@@ -17332,7 +17215,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $70,000 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7018717",
@@ -17345,7 +17228,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $2,000 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7019067",
@@ -17358,7 +17241,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $50 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7023737",
@@ -17371,7 +17254,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "FAA outage attributed to a foreign actor?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7023859",
@@ -17384,7 +17267,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "FAA outage attributed to hack?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7023926",
@@ -17397,7 +17280,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "FAA outage attributed to an AI sandbox escape?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7023982",
@@ -17410,7 +17293,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will it be confirmed that accidental damage to a cable, line or other physical equipment c",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7023985",
@@ -17423,7 +17306,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will it be confirmed that a problem with the FAA's SMART air traffic management system cau",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7024893",
@@ -17436,7 +17319,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "FAA outage attributed to AI?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7026666",
@@ -17449,7 +17332,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Sean Duffy announced out as Secretary of Transportation by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7029439",
@@ -17462,7 +17345,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the next Gemini Carbon model (4.1+) be released on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7043499",
@@ -17475,7 +17358,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin reach $67,500 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7043500",
@@ -17488,7 +17371,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin dip to $52,500 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7043509",
@@ -17501,7 +17384,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum reach $1,900 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7043969",
@@ -17514,7 +17397,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will BNB dip to $200 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7074445",
@@ -17527,7 +17410,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin dip to $50,000 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7121859",
@@ -17540,7 +17423,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will any other model be the best AI model on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7121902",
@@ -17553,7 +17436,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum dip to $1,200 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7122646",
@@ -17566,7 +17449,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,900 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7122647",
@@ -17579,7 +17462,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (HIGH) $48 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7122649",
@@ -17592,7 +17475,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Silver (XAGUSD) hit (LOW) $36 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7150898",
@@ -17605,7 +17488,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (LOW) $104 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7150975",
@@ -17618,7 +17501,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,200 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7175576",
@@ -17631,7 +17514,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the St. Johns River at Cocoa peak below 18.30 ft by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7175577",
@@ -17644,7 +17527,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the St. Johns River at Cocoa peak at 18.30 to 18.49 ft by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7175579",
@@ -17657,7 +17540,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the St. Johns River at Cocoa peak at 18.70 to 18.99 ft by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7175580",
@@ -17670,7 +17553,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the St. Johns River at Cocoa peak at 19.00 ft or more by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7176939",
@@ -17683,7 +17566,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin dip to $47,500 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7177234",
@@ -17696,7 +17579,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,100 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7203830",
@@ -17709,7 +17592,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Bitcoin dip to $45,000 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7203832",
@@ -17722,7 +17605,7 @@
    "ts": 1796014871,
    "end_ts": 1796101200,
    "q": "Will Ethereum dip to $1,100 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7204331",
@@ -17735,7 +17618,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (LOW) $88 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7204376",
@@ -17748,7 +17631,7 @@
    "ts": 1796014871,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,000 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7254823",
@@ -17761,7 +17644,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will Jynxzi finish GTA VI by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7254828",
@@ -17774,7 +17657,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will ohnePixel finish GTA VI by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7299946",
@@ -17787,7 +17670,7 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the USS George Washington arrive in Yokosuka, Japan by November 30, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5154689",
@@ -22428,6 +22311,864 @@
    "ts": 1796054473,
    "end_ts": 1796154300,
    "q": "Bradford City AFC vs. Milton Keynes Dons FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "6436252",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "27263125242419595090892066726296542525307559983680592841400953325112754641082",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Amazon (AMZN) close above $220 end of November?",
+   "touched": null
+  },
+  {
+   "id": "6436291",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "82838459819473844080168705618892517134659726648174000026610903365423149267330",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Google (GOOGL) close above $230 end of November?",
+   "touched": null
+  },
+  {
+   "id": "6436294",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "3810941677730680723868184533837275985719752993807878694877124404464355711046",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Google (GOOGL) close above $240 end of November?",
+   "touched": null
+  },
+  {
+   "id": "6436371",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "85574837701315505763000460472828362096198239980015471012278457910396864277434",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Meta (META) close above $680 end of November?",
+   "touched": null
+  },
+  {
+   "id": "6436426",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "64158346615766555136195050081099969444404390244155721223985708427893186531941",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Tesla (TSLA) close above $450 end of November?",
+   "touched": null
+  },
+  {
+   "id": "6436567",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "56697547218481233979237761831570196336637378330896797725791793246744009795560",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Palantir (PLTR) close above $196 end of November?",
+   "touched": null
+  },
+  {
+   "id": "6436643",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "104790691919734331368688769995283880781716863362097567219640774703260699422510",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Micron (MU) close above $840 end of November?",
+   "touched": null
+  },
+  {
+   "id": "7390992",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "31653395751571103394789882850783018770615618462672987874481109679285689995818",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796072400,
+   "q": "Will Apple (AAPL) close above $360 on November 30?",
+   "touched": null
+  },
+  {
+   "id": "6171661",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "74588495406887718910897516853646043601935940332920051083381092095030546981120",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101199,
+   "q": "Will Meta Platforms, Inc. (META) hit (HIGH) $680 in November?",
+   "touched": null
+  },
+  {
+   "id": "6603716",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "106508182339456388612986568213160587984409204895583805754800275581035392651156",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101140,
+   "q": "Will OpenAI's valuation hit (HIGH) $1.66T by November 30?",
+   "touched": null
+  },
+  {
+   "id": "6722273",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "109417440416897915375610118876428269745268563595742142561334037980252738775398",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101199,
+   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $132 in November?",
+   "touched": null
+  },
+  {
+   "id": "6722274",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "31355371205534106683167564067205394666969378736509769955917031139094213495166",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101199,
+   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $126 in November?",
+   "touched": null
+  },
+  {
+   "id": "6753890",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "75322060096639004788936229848379308217264736501407279444959825747825575762644",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101199,
+   "q": "Will Netflix, Inc. (NFLX) hit (HIGH) $65 in November?",
+   "touched": null
+  },
+  {
+   "id": "7150973",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "22129387680332735201704070459729010646816079431606579508034181514246914953767",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101199,
+   "q": "Will Gold (XAUUSD) hit (HIGH) $3,800 in November?",
+   "touched": null
+  },
+  {
+   "id": "7204372",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1254099539736489606652470578411381224000910928616957313087404797930210515917",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101199,
+   "q": "Will South Korea ETF (EWY) hit (LOW) $122 in November?",
+   "touched": null
+  },
+  {
+   "id": "7468896",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "104715913807703493264018632924814988726089571022558913542376944518881676587936",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796101200,
+   "q": "Will Bitcoin reach $62,000 on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7473565",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58412243752788214616314864610826629642918993265104044603663408039926974975814",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796119200,
+   "q": "Spread: Cong An Ha Noi FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7473618",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "110836563927309320017892823490562432167628160797583944928073708394512411219180",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796119200,
+   "q": "Vissel Kobe vs. Newcastle United Jets: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7314277",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "23510444993639404552758720623362473279103664086632321659784982219895531605856",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be less than $50,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314278",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "93119029147154289747926996864033465940828514150872436974365427270725949377406",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $1,200 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314280",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "111085815968598205439698298812667297118832523167986001727420879888596098316265",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $1,300 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314281",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "106676618687655288564072645625685498654832221691418315175265935137816733268909",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314282",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "100976023361320044790805750680543974693446987065808503834846738129244814241720",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $1,400 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314283",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "12280954451860655944387879813649796050714619055698611065264912228748685862651",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $1,500 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314295",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "109545169792593519400279210298934000782434691983119874947597725922116660935368",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $1,800 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314298",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "69584375259764703683575397799658900989206436424248041755802887006378474251273",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be between $62,000 and $64,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314299",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "108595492108187055158762051678508533900614466120694410276231740218364694607739",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $1,900 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314302",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "104080925398164187384742560573336517712469390317854890046894121089790960045354",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be between $64,000 and $66,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314303",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "94207299377730948071640605352949579194372360024120846139387892183369294102536",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $2,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314305",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "31164760366420856087075588402510901191663173720581118227886335243408024282988",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be above $2,100 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314307",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "87887665700251196873151523261839164179791092443536269735930941552579963093452",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be between $66,000 and $68,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314310",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "80081694940348145940422097082884063414159956163394428407162506137434158797222",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be greater than $68,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314338",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "12713313488071784215712502157077623782210950823174785933918294964553297687573",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be above $50,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314340",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "74987286357246927817560555800402835309690963858517488549054259606973744200847",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be above $52,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314343",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "47847582947310384142368433790213578395509145079906407264838687348614341029599",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be less than $1,200 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314344",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "86779983507945545231397279820286496085522117886239611997508727367011696857099",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be above $54,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314347",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "79311684579837424763151739778246718778639824764964946121072317403363265927256",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be between $1,200 and $1,300 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314351",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "83904783014610414301204808123554946102544503256035898936450065115358593623051",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be between $1,300 and $1,400 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314355",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "22615079523716791138639185830811434779945808508354354705830228642075760212595",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314363",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "23238001748928282189817484654953878892101813571315369318594599125337797213219",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be above $64,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314367",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "60215397901010562285601065190611913043519617497836543053404370741541027418934",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be above $66,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314373",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "27867867282974414255728022452318421942138378784464983403124528055741250698138",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be between $1,900 and $2,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314376",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "99462294857497292577186382590476956986801456611705989034637754894812773225035",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be between $2,000 and $2,100 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314379",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "10188667065464409975797882137530357758763939298776513430414494764222678872354",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Ethereum be greater than $2,100 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314393",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "88972645454740720605216943967463953961381963360828034563579538828152828191714",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $45 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314396",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "106893093767441339527043878960752903377861963913476958834189157405698234986357",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $50 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314399",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "107875983014597501750448781672547574053325893492592012273831406922951813214540",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $55 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314403",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "35725907816723620867965729373194060123963324910773420319711157348760795085616",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $60 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314419",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "113948704824429699346571686865310743812509031217627362016046564055585580698744",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $80 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314423",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "32369058745179626378557155210080089372675511933195661221622286247020726525616",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $85 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314426",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "17715491912561457537630068409855244347743357431721377163960137285737098756566",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $90 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314429",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "3732466752670020537815928303006400812915971927702780951532734021776224185767",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of Solana be above $95 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314442",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "112404292023235033300450677872614330939075130488985100455896237621351058344441",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $0.40 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314444",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "49205944767193959588616799096313314514629847185093761430237661242748106230212",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $0.50 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314446",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "37613693117548639486743036118506085502349610165071773406209123057725303634432",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $0.60 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314448",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "91454850734530688287511206587226733324643470469145005478876939133051541165906",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $0.70 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314451",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "97062900469710371482678633974967074691640154579557015657050910926988708296982",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $0.80 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314461",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "52531932357439935584639702285557252146949118266142339673579400275099466170281",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $1.10 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314464",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "11254666346671601425326606960702978051627672839724553074545492438198540613538",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $1.20 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314467",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "61048774084842086141768314440573288960614230417984208091792444291195349444892",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $1.30 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314469",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "65630413830829441561427392362329561219923241999150200215789978851913598489175",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796144400,
+   "q": "Will the price of XRP be above $1.40 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7340025",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "114768792250137905388505809151675172318726973007461545647375998821684620502304",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796142600,
+   "q": "PFC CSKA Sofia leading at halftime?",
+   "touched": null
+  },
+  {
+   "id": "7340433",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58660482392318577839917602743960155757191031893950798337983061467742788566657",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796155200,
+   "q": "Reading FC vs. Doncaster Rovers FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7340555",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "9054489986206805865933549847138643530163934772969097539705019931438227778138",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796154300,
+   "q": "Notts County FC vs. AFC Wimbledon: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7340817",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "60523174540114114664764565213756789248794765111887386409139318089595811717392",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796154300,
+   "q": "Bradford City AFC vs. Milton Keynes Dons FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7340855",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "67689713154979926203335395095349764821836881034605621332091675839381136456229",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796058076,
+   "end_ts": 1796151600,
+   "q": "Leyton Orient FC vs. Peterborough United FC: O/U 8.5",
    "touched": null
   }
  ]
