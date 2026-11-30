@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 413.5146,
+ "cash": 416.8967,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -109,27 +109,6 @@
    "liq": 5490
   },
   {
-   "oid": "6468963-1796032874",
-   "id": "6468963",
-   "q": "Will US gas hit $4.45 (High) in November?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1288801",
-   "side": 1,
-   "token": "73910682349160156078600895056513813778599313432191531373427864728309240385803",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.991,
-   "ask": 0.999,
-   "shares": 50.4164,
-   "cost": 50.1643,
-   "ts": 1796032874.196184,
-   "end_ts": 1796050800.0,
-   "hours": 4.98,
-   "liq": 1204
-  },
-  {
    "oid": "7288587-1796032874",
    "id": "7288587",
    "q": "Will the price of Ethereum be above $1,400 on November 30?",
@@ -149,6 +128,27 @@
    "end_ts": 1796058000.0,
    "hours": 6.98,
    "liq": 34334
+  },
+  {
+   "oid": "6468967-1796043674",
+   "id": "6468967",
+   "q": "Will US gas hit $4.25 (High) in November?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1288801",
+   "side": 1,
+   "token": "30479148161887298520965260110287375608045065492381761432407121114787618209521",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.992,
+   "ask": 0.999,
+   "shares": 47.0173,
+   "cost": 46.7822,
+   "ts": 1796043674.43346,
+   "end_ts": 1796050800.0,
+   "hours": 1.98,
+   "liq": 1043
   }
  ],
  "positions": [
@@ -198,7 +198,7 @@
    "hours": 19.2,
    "liq": 3896,
    "fill_ts": 1796007664.618452,
-   "mark": 0.5005,
+   "mark": 0.5,
    "stuck": false,
    "disputed": false
   },
@@ -248,7 +248,7 @@
    "hours": 9.98,
    "liq": 40354,
    "fill_ts": 1796025682.441125,
-   "mark": 0.984,
+   "mark": 0.987,
    "stuck": false,
    "disputed": false
   },
@@ -10733,14 +10733,27 @@
    "placed": 0,
    "shadow_open": 776,
    "shadow_closed": 2
+  },
+  {
+   "ts": "2026-11-30T13:02:01Z",
+   "equity": 989.33,
+   "cash": 416.9,
+   "orders": 7,
+   "positions": 5,
+   "closed": 159,
+   "scanned": 9424,
+   "candidates": 426,
+   "placed": 1,
+   "shadow_open": 790,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 731,
+  "placed": 732,
   "filled": 164,
   "expired": 166,
-  "touched_not_filled": 394
+  "touched_not_filled": 395
  },
  "shadow": [
   {
@@ -13253,32 +13266,6 @@
    "touched": 1
   },
   {
-   "id": "6938826",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 1,
-   "token": "61807889892971230821503764177633664757576218531845607999695424029395348452871",
-   "px": 0.955,
-   "tick": 0.001,
-   "ts": 1796000465,
-   "end_ts": 1795975200,
-   "q": "Spread: Raiders (-14.5)",
-   "touched": null
-  },
-  {
-   "id": "7351886",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "65475495787961580493914934153748603016334862064415864077556593946162800263590",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796000465,
-   "end_ts": 1796014800,
-   "q": "Will Bitcoin dip to $58,000 November 23-29?",
-   "touched": null
-  },
-  {
    "id": "7461720",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13289,7 +13276,7 @@
    "ts": 1796000465,
    "end_ts": 1796027400,
    "q": "Will Persiku Kudus win on 2026-11-30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7288626",
@@ -13302,7 +13289,7 @@
    "ts": 1796000465,
    "end_ts": 1796058000,
    "q": "Will the price of Bitcoin be above $72,000 on November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7267403",
@@ -13315,7 +13302,7 @@
    "ts": 1796000465,
    "end_ts": 1796068800,
    "q": "1st Half Spread: Getafe CF (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6938946",
@@ -20829,6 +20816,214 @@
    "ts": 1796040075,
    "end_ts": 1796144400,
    "q": "Norfolk State Spartans vs. Iowa State Cyclones (W)",
+   "touched": null
+  },
+  {
+   "id": "7288663",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "54241064628463173694835132334734063339005997015068497354360283789229009552005",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796058000,
+   "q": "Will the price of XRP be between $0.80 and $0.90 on November 30?",
+   "touched": null
+  },
+  {
+   "id": "6436153",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "39938317752572257273141956678081338704173239471182550447719918124437156627977",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796072400,
+   "q": "Will Apple (AAPL) close above $340 end of November?",
+   "touched": null
+  },
+  {
+   "id": "7381925",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90962244974210414967944812023539366273669982502104039440727364324988525175172",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796067000,
+   "q": "US Catanzaro 1929 vs. US Avellino 1912: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7391036",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "91545804848133029265769491325358425000687459675430872292738492678465928454689",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796072400,
+   "q": "Will NVIDIA (NVDA) close above $160 on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7391039",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "11868985763116601945416364068355430704738709877109495289045605459000545819803",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796072400,
+   "q": "S&P 500 (SPX) Opens Up or Down on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7085560",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109409458236590858398658541920185854803151176890207944043159030811588506114794",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796081400,
+   "q": "Rider Broncs vs. Connecticut Huskies",
+   "touched": null
+  },
+  {
+   "id": "5959788",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "10057864294815413241824783319690532639659584579580525784076905194771620547630",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101140,
+   "q": "Will Google have the best Image-to-Video AI at the end of November 2026?",
+   "touched": null
+  },
+  {
+   "id": "6171403",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "38225766998136047414600180251838796124720145858025774536548465539486533834149",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101199,
+   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $208 in November?",
+   "touched": null
+  },
+  {
+   "id": "6172066",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "62857037355662194429934889887892856582217037026987241889007706951995502051480",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101199,
+   "q": "Will Netflix, Inc. (NFLX) hit (LOW) $50 in November?",
+   "touched": null
+  },
+  {
+   "id": "6172692",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "64492423661132547324202842973043549916657706235715745569787390020000522938463",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101199,
+   "q": "Will Gold (XAUUSD) hit (LOW) $3,400 in November?",
+   "touched": null
+  },
+  {
+   "id": "6424268",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "22694977118913181025767849274883312320462562535206074704924166891102688099408",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101140,
+   "q": "Will the Houthis successfully target shipping by November 30, 2026?",
+   "touched": null
+  },
+  {
+   "id": "6991488",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "89539308871805683757674735978237831937231180531311871825648774229982699893561",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101199,
+   "q": "Will NVIDIA (NVDA) hit (HIGH) $176 in November?",
+   "touched": null
+  },
+  {
+   "id": "7204329",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "68273720359201967588615833186538912941294916744905683062895015296405285598372",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101199,
+   "q": "Will NVIDIA (NVDA) hit (LOW) $96 in November?",
+   "touched": null
+  },
+  {
+   "id": "7281106",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "64269621902011746315521303813746565694463130248079690871239769127089062349979",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101200,
+   "q": "Will Microstrategy announce a Bitcoin purchase November 24-30?",
+   "touched": null
+  },
+  {
+   "id": "7281281",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "65558143066898014110394506796530970577624105476640989373344237971042490638025",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101200,
+   "q": "Will Microstrategy announce selling any Bitcoin November 24-30?",
+   "touched": null
+  },
+  {
+   "id": "7299937",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "114698638342526441215095977182867178177508912841241893205519998678680840640641",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796043674,
+   "end_ts": 1796101140,
+   "q": "Will Jensen Huang’s net worth be between $105B and $110B on November 30?",
    "touched": null
   }
  ]
