@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.8 de 28 | corridas: 400
-- Capital inicial: $1,000.00 | valor actual: $812.04 | P&L: $-187.96 (-18.80%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.8 de 28 | corridas: 401
+- Capital inicial: $1,000.00 | valor actual: $810.32 | P&L: $-189.68 (-18.97%)
 - Efectivo libre: $2.37 | en ordenes abiertas: $284.81 (5) | en posiciones: $528.70 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
 - Ordenes virtuales: 781 colocadas, 353 llenadas, 336 tocadas sin llenarse (sorteo 30%), 87 expiradas
@@ -40,29 +40,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $86.14 | 99.8c | 100.0c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $12.51 | 93.0c | 93.0c | post_fin_90_97 |  | Will the highest temperature in San Francisco be between 62-63°F on November 29? |
-| $80.86 | 99.3c | 97.5c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
-| $81.35 | 98.9c | 98.9c | deportes_previo |  | Persiku Kudus vs. PSMS Medan: O/U 0.5 |
+| $80.86 | 99.3c | 97.2c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
+| $81.35 | 98.9c | 97.1c | deportes_previo |  | Persiku Kudus vs. PSMS Medan: O/U 0.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 21279 | abiertas: 2924 | abiertas mas de 7 dias despues de su fecha de fin: 9
+- Resueltas: 21314 | abiertas: 2912 | abiertas mas de 7 dias despues de su fecha de fin: 9
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5703 | 98.80c | 98.95% | +0.15 pts | -0.11 a +0.41 | 60 |
-| clima_cierre | tocadas | 5323 | 98.83c | 98.87% | +0.04 pts | -0.24 a +0.33 | 60 |
+| clima_cierre | todas | 5707 | 98.80c | 98.95% | +0.15 pts | -0.11 a +0.42 | 60 |
+| clima_cierre | tocadas | 5327 | 98.83c | 98.87% | +0.05 pts | -0.24 a +0.33 | 60 |
 | cripto_cierre | todas | 2652 | 98.57c | 98.38% | -0.19 pts | -0.67 a +0.29 | 43 |
 | cripto_cierre | tocadas | 2413 | 98.64c | 98.22% | -0.42 pts | -0.94 a +0.10 | 43 |
-| deportes_previo | todas | 10375 | 98.03c | 97.18% | -0.86 pts | -1.17 a -0.54 | 308 |
-| deportes_previo | tocadas | 10133 | 98.07c | 97.16% | -0.91 pts | -1.23 a -0.59 | 303 |
-| otros_cierre | todas | 2125 | 98.92c | 97.88% | -1.04 pts | -1.65 a -0.43 | 45 |
-| otros_cierre | tocadas | 1960 | 98.88c | 97.70% | -1.17 pts | -1.83 a -0.51 | 45 |
+| deportes_previo | todas | 10405 | 98.03c | 97.17% | -0.86 pts | -1.17 a -0.55 | 309 |
+| deportes_previo | tocadas | 10163 | 98.07c | 97.16% | -0.91 pts | -1.23 a -0.60 | 304 |
+| otros_cierre | todas | 2126 | 98.92c | 97.88% | -1.04 pts | -1.65 a -0.43 | 45 |
+| otros_cierre | tocadas | 1961 | 98.88c | 97.71% | -1.17 pts | -1.83 a -0.51 | 45 |
 | post_fin_90_97 | todas | 424 | 94.10c | 92.69% | -1.41 pts | -3.87 a +1.04 | 31 |
 | post_fin_90_97 | tocadas | 356 | 94.18c | 91.29% | -2.89 pts | -5.79 a +0.01 | 31 |
-| TOTAL | todas | 21279 | 98.31c | 97.78% | -0.53 pts | -0.73 a -0.34 | 487 |
-| TOTAL | tocadas | 20185 | 98.35c | 97.69% | -0.66 pts | -0.87 a -0.46 | 482 |
+| TOTAL | todas | 21314 | 98.31c | 97.78% | -0.53 pts | -0.73 a -0.34 | 488 |
+| TOTAL | tocadas | 20220 | 98.35c | 97.69% | -0.66 pts | -0.87 a -0.46 | 483 |
 
 Peores casos del registro sombra:
 

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.4 de 28 | corridas: 437
-- Capital inicial: $1,000.00 | valor actual: $1,008.17 | P&L: $+8.17 (+0.82%)
-- Efectivo libre: $409.15 | en ordenes abiertas: $404.11 (8) | en posiciones: $204.38 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.5 de 28 | corridas: 438
+- Capital inicial: $1,000.00 | valor actual: $1,007.16 | P&L: $+7.16 (+0.72%)
+- Efectivo libre: $411.14 | en ordenes abiertas: $402.12 (8) | en posiciones: $204.38 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 728 colocadas, 163 llenadas, 394 tocadas sin llenarse (sorteo 30%), 163 expiradas
+- Ordenes virtuales: 729 colocadas, 163 llenadas, 394 tocadas sin llenarse (sorteo 30%), 164 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,15 +30,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $50.85 | 97.2c | 97.5c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
-| $50.82 | 98.4c | 80.0c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
-| $50.90 | 98.9c | 98.9c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 30? |
+| $50.85 | 97.2c | 97.2c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
+| $50.82 | 98.4c | 79.5c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
+| $50.90 | 98.9c | 97.8c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7096 | abiertas: 710 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 7102 | abiertas: 728 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -46,12 +46,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 1372 | 98.55c | 99.05% | +0.51 pts | -0.01 a +1.02 | 13 |
 | deportes_previo | todas | 4078 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.55 | 70 |
 | deportes_previo | tocadas | 3379 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.53 | 62 |
-| otros_cierre | todas | 878 | 98.86c | 99.43% | +0.57 pts | +0.07 a +1.07 | 5 |
-| otros_cierre | tocadas | 566 | 98.71c | 99.12% | +0.41 pts | -0.36 a +1.19 | 5 |
-| post_fin_95_97 | todas | 134 | 95.90c | 91.79% | -4.11 pts | -8.78 a +0.55 | 11 |
-| post_fin_95_97 | tocadas | 118 | 95.92c | 90.68% | -5.24 pts | -10.51 a +0.02 | 11 |
-| TOTAL | todas | 7096 | 98.44c | 98.72% | +0.28 pts | +0.02 a +0.53 | 99 |
-| TOTAL | tocadas | 5435 | 98.33c | 98.46% | +0.13 pts | -0.18 a +0.45 | 91 |
+| otros_cierre | todas | 880 | 98.86c | 99.43% | +0.57 pts | +0.07 a +1.07 | 5 |
+| otros_cierre | tocadas | 567 | 98.70c | 99.12% | +0.42 pts | -0.36 a +1.19 | 5 |
+| post_fin_95_97 | todas | 138 | 95.89c | 92.03% | -3.86 pts | -8.39 a +0.68 | 11 |
+| post_fin_95_97 | tocadas | 120 | 95.92c | 90.83% | -5.09 pts | -10.27 a +0.10 | 11 |
+| TOTAL | todas | 7102 | 98.44c | 98.72% | +0.28 pts | +0.03 a +0.54 | 99 |
+| TOTAL | tocadas | 5438 | 98.33c | 98.46% | +0.14 pts | -0.18 a +0.45 | 91 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 159 operaciones cerradas en 18.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 159 operaciones cerradas en 18.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
