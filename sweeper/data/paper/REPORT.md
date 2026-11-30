@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.7 de 28 | corridas: 443
-- Capital inicial: $1,000.00 | valor actual: $991.52 | P&L: $-8.48 (-0.85%)
-- Efectivo libre: $416.90 | en ordenes abiertas: $347.54 (7) | en posiciones: $253.20 (5)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.7 de 28 | corridas: 444
+- Capital inicial: $1,000.00 | valor actual: $1,005.50 | P&L: $+5.50 (+0.55%)
+- Efectivo libre: $419.10 | en ordenes abiertas: $397.65 (8) | en posiciones: $202.36 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 732 colocadas, 164 llenadas, 395 tocadas sin llenarse (sorteo 30%), 166 expiradas
+- Ordenes virtuales: 734 colocadas, 164 llenadas, 395 tocadas sin llenarse (sorteo 30%), 167 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 46 | 99.01c | 100.00% | 92.3-100.0% | +0.99 pts | $+23.09 | 0.28 |
-| deportes_previo | 64 | 98.13c | 98.28% | 91.7-99.7% | +0.16 pts | $+4.43 | 0.32 |
+| deportes_previo | 65 | 98.11c | 98.31% | 91.8-99.7% | +0.20 pts | $+5.90 | 0.32 |
 | otros_cierre | 37 | 98.99c | 100.00% | 90.6-100.0% | +1.01 pts | $+19.44 | 0.38 |
 | post_fin_95_97 | 12 | 95.89c | 91.36% | 64.6-98.5% | -4.53 pts | $-29.32 | 0.33 |
-| TOTAL | 159 | 98.42c | 98.65% | 95.5-99.7% | +0.24 pts | $+17.64 | 0.32 |
+| TOTAL | 160 | 98.41c | 98.66% | 95.6-99.7% | +0.25 pts | $+19.11 | 0.32 |
 
 ## Peores casos
 
@@ -30,29 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $48.82 | 96.2c | 96.1c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
-| $50.85 | 97.2c | 91.3c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
-| $50.82 | 98.4c | 54.4c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
-| $50.90 | 98.9c | 98.6c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 30? |
+| $48.82 | 96.2c | 96.3c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
+| $50.82 | 98.4c | 73.2c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
+| $50.90 | 98.9c | 97.9c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7116 | abiertas: 808 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 7128 | abiertas: 846 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2012 | 98.73c | 99.35% | +0.63 pts | +0.28 a +0.98 | 13 |
-| cripto_cierre | tocadas | 1377 | 98.54c | 99.06% | +0.51 pts | +0.00 a +1.02 | 13 |
-| deportes_previo | todas | 4078 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.55 | 70 |
-| deportes_previo | tocadas | 3379 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.53 | 62 |
+| cripto_cierre | todas | 2015 | 98.72c | 99.35% | +0.63 pts | +0.28 a +0.98 | 13 |
+| cripto_cierre | tocadas | 1379 | 98.54c | 99.06% | +0.51 pts | +0.00 a +1.02 | 13 |
+| deportes_previo | todas | 4082 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.56 | 70 |
+| deportes_previo | tocadas | 3383 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.54 | 62 |
 | otros_cierre | todas | 885 | 98.86c | 99.44% | +0.57 pts | +0.08 a +1.07 | 5 |
 | otros_cierre | tocadas | 570 | 98.70c | 99.12% | +0.42 pts | -0.35 a +1.19 | 5 |
-| post_fin_95_97 | todas | 141 | 95.88c | 92.20% | -3.69 pts | -8.13 a +0.76 | 11 |
-| post_fin_95_97 | tocadas | 123 | 95.91c | 91.06% | -4.86 pts | -9.92 a +0.20 | 11 |
-| TOTAL | todas | 7116 | 98.44c | 98.72% | +0.29 pts | +0.03 a +0.54 | 99 |
-| TOTAL | tocadas | 5449 | 98.33c | 98.47% | +0.14 pts | -0.18 a +0.46 | 91 |
+| post_fin_95_97 | todas | 146 | 95.87c | 92.47% | -3.40 pts | -7.70 a +0.90 | 11 |
+| post_fin_95_97 | tocadas | 128 | 95.89c | 91.41% | -4.49 pts | -9.36 a +0.39 | 11 |
+| TOTAL | todas | 7128 | 98.43c | 98.72% | +0.29 pts | +0.04 a +0.54 | 99 |
+| TOTAL | tocadas | 5460 | 98.32c | 98.47% | +0.15 pts | -0.17 a +0.46 | 91 |
 
 Peores casos del registro sombra:
 
@@ -69,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 159 operaciones cerradas en 18.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 160 operaciones cerradas en 18.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
