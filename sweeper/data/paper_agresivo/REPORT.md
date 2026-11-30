@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.2 de 28 | corridas: 411
-- Capital inicial: $1,000.00 | valor actual: $817.13 | P&L: $-182.87 (-18.29%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $268.31 (5) | en posiciones: $551.10 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.2 de 28 | corridas: 412
+- Capital inicial: $1,000.00 | valor actual: $816.79 | P&L: $-183.21 (-18.32%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $189.17 (4) | en posiciones: $630.25 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 803 colocadas, 359 llenadas, 347 tocadas sin llenarse (sorteo 30%), 92 expiradas
+- Ordenes virtuales: 805 colocadas, 360 llenadas, 349 tocadas sin llenarse (sorteo 30%), 92 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -42,18 +42,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $81.60 | 97.1c | 97.2c | deportes_previo |  | Spread: US Lecce (-2.5) |
 | $37.70 | 99.3c | 99.3c | deportes_previo |  | Spread: US Lecce (-3.5) |
-| $81.62 | 98.4c | 98.4c | deportes_previo |  | Spread: US Grosseto (-2.5) |
+| $81.62 | 98.4c | 98.0c | deportes_previo |  | Spread: US Grosseto (-2.5) |
+| $79.14 | 95.0c | 95.0c | deportes_previo |  | Spread: Latina Calcio (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 21796 | abiertas: 3142 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 21801 | abiertas: 3194 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5837 | 98.80c | 98.92% | +0.12 pts | -0.14 a +0.39 | 63 |
-| clima_cierre | tocadas | 5443 | 98.83c | 98.84% | +0.01 pts | -0.27 a +0.30 | 63 |
+| clima_cierre | todas | 5842 | 98.80c | 98.92% | +0.12 pts | -0.14 a +0.39 | 63 |
+| clima_cierre | tocadas | 5447 | 98.83c | 98.84% | +0.02 pts | -0.27 a +0.30 | 63 |
 | cripto_cierre | todas | 2737 | 98.57c | 98.36% | -0.21 pts | -0.69 a +0.26 | 45 |
 | cripto_cierre | tocadas | 2496 | 98.64c | 98.20% | -0.44 pts | -0.96 a +0.07 | 45 |
 | deportes_previo | todas | 10591 | 98.04c | 97.21% | -0.83 pts | -1.14 a -0.52 | 311 |
@@ -62,8 +63,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 2028 | 98.87c | 97.68% | -1.19 pts | -1.84 a -0.54 | 47 |
 | post_fin_90_97 | todas | 429 | 94.09c | 92.77% | -1.32 pts | -3.74 a +1.11 | 31 |
 | post_fin_90_97 | tocadas | 361 | 94.17c | 91.41% | -2.76 pts | -5.62 a +0.10 | 31 |
-| TOTAL | todas | 21796 | 98.32c | 97.79% | -0.53 pts | -0.72 a -0.34 | 497 |
-| TOTAL | tocadas | 20676 | 98.35c | 97.69% | -0.66 pts | -0.86 a -0.46 | 492 |
+| TOTAL | todas | 21801 | 98.32c | 97.79% | -0.53 pts | -0.72 a -0.34 | 497 |
+| TOTAL | tocadas | 20680 | 98.35c | 97.69% | -0.66 pts | -0.86 a -0.46 | 492 |
 
 Peores casos del registro sombra:
 
