@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.1 de 28 | corridas: 408
-- Capital inicial: $1,000.00 | valor actual: $815.89 | P&L: $-184.11 (-18.41%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $422.62 (8) | en posiciones: $395.85 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.1 de 28 | corridas: 409
+- Capital inicial: $1,000.00 | valor actual: $815.97 | P&L: $-184.03 (-18.40%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $364.10 (7) | en posiciones: $454.37 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 796 colocadas, 356 llenadas, 345 tocadas sin llenarse (sorteo 30%), 87 expiradas
+- Ordenes virtuales: 797 colocadas, 357 llenadas, 346 tocadas sin llenarse (sorteo 30%), 87 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,13 +40,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $22.58 | 96.0c | 96.0c | deportes_previo |  | Spread: Punjab FC (-2.5) |
 | $23.83 | 98.4c | 97.9c | deportes_previo |  | Spread: FSK Bukovyna Chernivtsi (-1.5) |
-| $81.60 | 97.1c | 97.1c | deportes_previo |  | Spread: US Lecce (-2.5) |
+| $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
+| $81.60 | 97.1c | 97.2c | deportes_previo |  | Spread: US Lecce (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 21520 | abiertas: 3213 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 21521 | abiertas: 3277 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -56,12 +57,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 2423 | 98.63c | 98.14% | -0.49 pts | -1.02 a +0.04 | 45 |
 | deportes_previo | todas | 10533 | 98.04c | 97.20% | -0.84 pts | -1.15 a -0.53 | 310 |
 | deportes_previo | tocadas | 10290 | 98.07c | 97.18% | -0.89 pts | -1.21 a -0.58 | 305 |
-| otros_cierre | todas | 2133 | 98.92c | 97.89% | -1.03 pts | -1.64 a -0.43 | 45 |
-| otros_cierre | tocadas | 1965 | 98.88c | 97.71% | -1.17 pts | -1.82 a -0.51 | 45 |
+| otros_cierre | todas | 2134 | 98.92c | 97.84% | -1.08 pts | -1.69 a -0.46 | 46 |
+| otros_cierre | tocadas | 1966 | 98.88c | 97.66% | -1.22 pts | -1.88 a -0.55 | 46 |
 | post_fin_90_97 | todas | 427 | 94.09c | 92.74% | -1.35 pts | -3.79 a +1.09 | 31 |
 | post_fin_90_97 | tocadas | 359 | 94.17c | 91.36% | -2.80 pts | -5.68 a +0.07 | 31 |
-| TOTAL | todas | 21520 | 98.31c | 97.78% | -0.53 pts | -0.73 a -0.34 | 492 |
-| TOTAL | tocadas | 20413 | 98.35c | 97.69% | -0.66 pts | -0.86 a -0.46 | 487 |
+| TOTAL | todas | 21521 | 98.31c | 97.78% | -0.54 pts | -0.73 a -0.34 | 493 |
+| TOTAL | tocadas | 20414 | 98.35c | 97.68% | -0.66 pts | -0.87 a -0.46 | 488 |
 
 Peores casos del registro sombra:
 
