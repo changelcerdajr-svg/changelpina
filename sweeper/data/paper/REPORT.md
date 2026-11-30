@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.9 de 28 | corridas: 449
-- Capital inicial: $1,000.00 | valor actual: $1,019.53 | P&L: $+19.53 (+1.95%)
-- Efectivo libre: $413.56 | en ordenes abiertas: $403.66 (9) | en posiciones: $202.45 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.9 de 28 | corridas: 450
+- Capital inicial: $1,000.00 | valor actual: $1,018.62 | P&L: $+18.62 (+1.86%)
+- Efectivo libre: $413.61 | en ordenes abiertas: $403.62 (9) | en posiciones: $202.45 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 742 colocadas, 165 llenadas, 399 tocadas sin llenarse (sorteo 30%), 169 expiradas
+- Ordenes virtuales: 743 colocadas, 165 llenadas, 400 tocadas sin llenarse (sorteo 30%), 169 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,28 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $48.82 | 96.2c | 95.1c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
+| $48.82 | 96.2c | 95.0c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
 | $50.82 | 98.4c | 99.4c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
-| $50.99 | 98.1c | 98.1c | cripto_cierre |  | Will Bitcoin dip to $55,000 in November? |
+| $50.99 | 98.1c | 96.5c | cripto_cierre |  | Will Bitcoin dip to $55,000 in November? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7218 | abiertas: 953 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 7233 | abiertas: 962 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2074 | 98.73c | 99.37% | +0.64 pts | +0.30 a +0.98 | 13 |
 | cripto_cierre | tocadas | 1408 | 98.55c | 99.08% | +0.53 pts | +0.03 a +1.03 | 13 |
-| deportes_previo | todas | 4087 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.56 | 70 |
-| deportes_previo | tocadas | 3388 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.54 | 62 |
-| otros_cierre | todas | 903 | 98.87c | 99.22% | +0.36 pts | -0.22 a +0.93 | 7 |
-| otros_cierre | tocadas | 584 | 98.71c | 98.80% | +0.09 pts | -0.80 a +0.97 | 7 |
+| deportes_previo | todas | 4094 | 98.29c | 98.49% | +0.20 pts | -0.16 a +0.56 | 70 |
+| deportes_previo | tocadas | 3390 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.54 | 62 |
+| otros_cierre | todas | 911 | 98.87c | 99.23% | +0.36 pts | -0.21 a +0.93 | 7 |
+| otros_cierre | tocadas | 586 | 98.72c | 98.81% | +0.09 pts | -0.79 a +0.97 | 7 |
 | post_fin_95_97 | todas | 154 | 95.86c | 92.86% | -3.01 pts | -7.09 a +1.08 | 11 |
 | post_fin_95_97 | tocadas | 135 | 95.90c | 91.85% | -4.04 pts | -8.68 a +0.59 | 11 |
-| TOTAL | todas | 7218 | 98.44c | 98.71% | +0.27 pts | +0.02 a +0.53 | 101 |
-| TOTAL | tocadas | 5515 | 98.32c | 98.45% | +0.13 pts | -0.19 a +0.44 | 93 |
+| TOTAL | todas | 7233 | 98.44c | 98.71% | +0.28 pts | +0.02 a +0.53 | 101 |
+| TOTAL | tocadas | 5519 | 98.33c | 98.45% | +0.13 pts | -0.19 a +0.44 | 93 |
 
 Peores casos del registro sombra:
 
