@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.4 de 28 | corridas: 436
-- Capital inicial: $1,000.00 | valor actual: $1,018.02 | P&L: $+18.02 (+1.80%)
-- Efectivo libre: $407.42 | en ordenes abiertas: $456.74 (9) | en posiciones: $153.48 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.4 de 28 | corridas: 437
+- Capital inicial: $1,000.00 | valor actual: $1,008.17 | P&L: $+8.17 (+0.82%)
+- Efectivo libre: $409.15 | en ordenes abiertas: $404.11 (8) | en posiciones: $204.38 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 727 colocadas, 162 llenadas, 393 tocadas sin llenarse (sorteo 30%), 163 expiradas
+- Ordenes virtuales: 728 colocadas, 163 llenadas, 394 tocadas sin llenarse (sorteo 30%), 163 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $50.85 | 97.2c | 99.0c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
-| $50.82 | 98.4c | 97.5c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
+| $50.85 | 97.2c | 97.5c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
+| $50.82 | 98.4c | 80.0c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
+| $50.90 | 98.9c | 98.9c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on November 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7075 | abiertas: 707 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 7096 | abiertas: 710 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2005 | 98.73c | 99.35% | +0.62 pts | +0.27 a +0.97 | 13 |
-| cripto_cierre | tocadas | 1371 | 98.55c | 99.05% | +0.50 pts | -0.01 a +1.02 | 13 |
-| deportes_previo | todas | 4064 | 98.29c | 98.63% | +0.34 pts | -0.01 a +0.70 | 57 |
-| deportes_previo | tocadas | 3366 | 98.26c | 98.56% | +0.30 pts | -0.10 a +0.70 | 50 |
-| otros_cierre | todas | 872 | 98.86c | 99.43% | +0.56 pts | +0.06 a +1.07 | 5 |
-| otros_cierre | tocadas | 564 | 98.70c | 99.11% | +0.41 pts | -0.37 a +1.19 | 5 |
+| cripto_cierre | todas | 2006 | 98.73c | 99.35% | +0.62 pts | +0.27 a +0.97 | 13 |
+| cripto_cierre | tocadas | 1372 | 98.55c | 99.05% | +0.51 pts | -0.01 a +1.02 | 13 |
+| deportes_previo | todas | 4078 | 98.29c | 98.48% | +0.19 pts | -0.17 a +0.55 | 70 |
+| deportes_previo | tocadas | 3379 | 98.26c | 98.39% | +0.13 pts | -0.28 a +0.53 | 62 |
+| otros_cierre | todas | 878 | 98.86c | 99.43% | +0.57 pts | +0.07 a +1.07 | 5 |
+| otros_cierre | tocadas | 566 | 98.71c | 99.12% | +0.41 pts | -0.36 a +1.19 | 5 |
 | post_fin_95_97 | todas | 134 | 95.90c | 91.79% | -4.11 pts | -8.78 a +0.55 | 11 |
 | post_fin_95_97 | tocadas | 118 | 95.92c | 90.68% | -5.24 pts | -10.51 a +0.02 | 11 |
-| TOTAL | todas | 7075 | 98.44c | 98.81% | +0.37 pts | +0.12 a +0.62 | 86 |
-| TOTAL | tocadas | 5419 | 98.33c | 98.57% | +0.24 pts | -0.07 a +0.55 | 79 |
+| TOTAL | todas | 7096 | 98.44c | 98.72% | +0.28 pts | +0.02 a +0.53 | 99 |
+| TOTAL | tocadas | 5435 | 98.33c | 98.46% | +0.13 pts | -0.18 a +0.45 | 91 |
 
 Peores casos del registro sombra:
 
