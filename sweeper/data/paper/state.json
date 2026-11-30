@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 414.1736,
+ "cash": 411.7689,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7288587-1796032874",
-   "id": "7288587",
-   "q": "Will the price of Ethereum be above $1,400 on November 30?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1448500",
-   "side": 0,
-   "token": "14631531419004320537918234967445172235667550912286117918706422384350981623281",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.99,
-   "ask": 1,
-   "shares": 48.8667,
-   "cost": 48.6224,
-   "ts": 1796032874.196184,
-   "end_ts": 1796058000.0,
-   "hours": 6.98,
-   "liq": 34334
-  },
   {
    "oid": "6468967-1796043674",
    "id": "6468967",
@@ -212,6 +191,27 @@
    "end_ts": 1796101200.0,
    "hours": 7.98,
    "liq": 49398
+  },
+  {
+   "oid": "7459500-1796079673",
+   "id": "7459500",
+   "q": "Ethereum Up or Down - November 30, 4:00PM-8:00PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1480596",
+   "side": 0,
+   "token": "11303478182370649913084213054593568159258680991590980193010180674503251791328",
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.9715,
+   "bid": 0.964,
+   "ask": 0.979,
+   "shares": 52.551,
+   "cost": 51.0271,
+   "ts": 1796079673.586332,
+   "end_ts": 1796086800.0,
+   "hours": 1.98,
+   "liq": 4111
   }
  ],
  "positions": [
@@ -286,7 +286,7 @@
    "hours": 10.98,
    "liq": 89275,
    "fill_ts": 1796065276.043457,
-   "mark": 0.995,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   }
@@ -10979,13 +10979,26 @@
    "placed": 0,
    "shadow_open": 951,
    "shadow_closed": 31
+  },
+  {
+   "ts": "2026-11-30T23:01:43Z",
+   "equity": 1020.54,
+   "cash": 411.77,
+   "orders": 10,
+   "positions": 3,
+   "closed": 162,
+   "scanned": 10723,
+   "candidates": 269,
+   "placed": 1,
+   "shadow_open": 946,
+   "shadow_closed": 15
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 745,
+  "placed": 746,
   "filled": 165,
-  "expired": 169,
+  "expired": 170,
   "touched_not_filled": 401
  },
  "shadow": [
@@ -11182,32 +11195,6 @@
    "ts": 1795867270,
    "end_ts": 1795953600,
    "q": "Will \"Hexed\" 5-Day Opening Weekend Box Office be between 48m and 52m?",
-   "touched": 0
-  },
-  {
-   "id": "7152909",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "23935000325521099051944526601155441139847506640917785060755658174675764864377",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1795867270,
-   "end_ts": 1795953600,
-   "q": "Will \"Focker-In-Law\" 5-Day Opening Weekend Box Office be between 45m and 50m?",
-   "touched": 0
-  },
-  {
-   "id": "7152911",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "950168664966378067542084146623948740947605864537095165887941186915810885407",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795867270,
-   "end_ts": 1795953600,
-   "q": "Will \"Focker-In-Law\" 5-Day Opening Weekend Box Office be between 50m and 55m?",
    "touched": 0
   },
   {
@@ -11848,71 +11835,6 @@
    "touched": 1
   },
   {
-   "id": "7266600",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "55373026610989599366041329921809367735194672627073537181675498264421806523622",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1795960871,
-   "end_ts": 1796068800,
-   "q": "Spread: Getafe CF (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7266601",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "54619869913666903318746623406564185251659229634371199878664545866375453147016",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1795960871,
-   "end_ts": 1796068800,
-   "q": "Spread: RCD Espanyol de Barcelona (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7266612",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "113663725982442286119495662348168162833165487161525954442009301512362960224433",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795960871,
-   "end_ts": 1796068800,
-   "q": "RCD Espanyol de Barcelona vs. Getafe CF: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7266613",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "18244978958412457266081504286879369028434623977227000384553159954257618627111",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795960871,
-   "end_ts": 1796068800,
-   "q": "RCD Espanyol de Barcelona vs. Getafe CF: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7266621",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "37932816021069859342901119938957583000878283134831284655258209985104535617975",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1795960871,
-   "end_ts": 1796068800,
-   "q": "RCD Espanyol de Barcelona vs. Getafe CF: 1st Half O/U 3.5",
-   "touched": 0
-  },
-  {
    "id": "7272654",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -12082,19 +12004,6 @@
    "touched": 0
   },
   {
-   "id": "7152905",
-   "rule": "post_fin_95_97",
-   "cat": "otros",
-   "side": 0,
-   "token": "108941959143507609803084119930020851821897997564836015496894560265104780684409",
-   "px": 0.95,
-   "tick": 0.001,
-   "ts": 1795986065,
-   "end_ts": 1795953600,
-   "q": "Will \"Focker-In-Law\" 5-Day Opening Weekend Box Office be less than 40m?",
-   "touched": 1
-  },
-  {
    "id": "5154713",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12160,19 +12069,6 @@
    "touched": 1
   },
   {
-   "id": "7267403",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "68456042497332118619155447931753201981227380162735076511914127964478918312066",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796000465,
-   "end_ts": 1796068800,
-   "q": "1st Half Spread: Getafe CF (-1.5)",
-   "touched": 1
-  },
-  {
    "id": "7454497",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -12184,19 +12080,6 @@
    "end_ts": 1796083200,
    "q": "Blue Jackets vs. Penguins: O/U 2.5",
    "touched": 1
-  },
-  {
-   "id": "7266614",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "19422018647202919531821505205572150096318897096961721506646369706489106640646",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796007664,
-   "end_ts": 1796068800,
-   "q": "RCD Espanyol de Barcelona vs. Getafe CF: O/U 7.5",
-   "touched": 0
   },
   {
    "id": "7283658",
@@ -18244,19 +18127,6 @@
    "touched": 1
   },
   {
-   "id": "6468967",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "30479148161887298520965260110287375608045065492381761432407121114787618209521",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796032874,
-   "end_ts": 1796050800,
-   "q": "Will US gas hit $4.25 (High) in November?",
-   "touched": null
-  },
-  {
    "id": "5154709",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18267,59 +18137,7 @@
    "ts": 1796032874,
    "end_ts": 1796058000,
    "q": "Will Meta’s market capitalization be between $2.00T and $2.25T at the end of November 2026",
-   "touched": null
-  },
-  {
-   "id": "7339397",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "20746025586744979853588704657145402871662204906956768437980114084845533428155",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796032874,
-   "end_ts": 1796061600,
-   "q": "Spread: Korona Kielce (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "6436394",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "24643460167932462255232618632356944810464790950521696029384338171715329980467",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796032874,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $350 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436398",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "107886771323610649636639622290121645063512104719799136627185704496082923993169",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796032874,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $370 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436401",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "69836530403050606379068974482877992923798903458786210413679679530182598899756",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796032874,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $380 end of November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5166834",
@@ -18332,7 +18150,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will the Ornn B200 Index be between $8.50 and $9.00 on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5959244",
@@ -18345,7 +18163,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will Pruna have the best Image Edit AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172747",
@@ -18358,7 +18176,7 @@
    "ts": 1796032874,
    "end_ts": 1796101199,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6403111",
@@ -18371,7 +18189,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will there be exactly 2 North Korea tests in November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6403112",
@@ -18384,7 +18202,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will there be exactly 3 North Korea tests in November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440142",
@@ -18397,7 +18215,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will Trump speak to Ursula von der Leyen by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6594199",
@@ -18410,7 +18228,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will Apple be the second-largest company in the world by market cap on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6603721",
@@ -18423,7 +18241,7 @@
    "ts": 1796032874,
    "end_ts": 1796101140,
    "q": "Will OpenAI's valuation hit (HIGH) $1.4T by November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7266602",
@@ -23350,6 +23168,136 @@
    "ts": 1796076072,
    "end_ts": 1796175000,
    "q": "América de Cali vs. Millonarios FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7459500",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "11303478182370649913084213054593568159258680991590980193010180674503251791328",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796086800,
+   "q": "Ethereum Up or Down - November 30, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "6595332",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "109180610600324160229205027186687393973623339760586716767992658208576078441597",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796101140,
+   "q": "Will Elon Musk’s net worth be between $800B and $900B on November 30?",
+   "touched": null
+  },
+  {
+   "id": "6598485",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "66057499032709980350987281462510815945803342500516534873394159464833381357200",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796101140,
+   "q": "Will there be fewer than 3 ChatGPT outages in November 2026?",
+   "touched": null
+  },
+  {
+   "id": "7468981",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "42891871719689631962269909167729649068676308862144289697269532413090850066426",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796101200,
+   "q": "Will XRP dip to $0.90 on November 30?",
+   "touched": null
+  },
+  {
+   "id": "7473534",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "36078765159142607312796584547592326507624759108052133695063867254213850551069",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796119200,
+   "q": "FC Pohang Steelers vs. Shanghai Port FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7477224",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "104851845761635663129277108132443440035148068978805672068768446946077993857437",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796126400,
+   "q": "Will Imisli FK win on 2026-12-01?",
+   "touched": null
+  },
+  {
+   "id": "7476324",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "17787124690217691920733659976807437403088191025483729081501518522616766190013",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796137200,
+   "q": "Will the US national average gas price be between $3.5000 and $3.5099 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7477648",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "107173451333220846278589325773371913641161264659812959211769637086364199490302",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796171400,
+   "q": "Sharks vs. Devils: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7477968",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "79046196635780163731849072138338565205945658671645067991120403118736613334769",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796180400,
+   "q": "Golden Knights vs. Kings: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7477988",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "27048987460592015675095510702438477547244557266106196296335090062451420384136",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796079673,
+   "end_ts": 1796180400,
+   "q": "Wild vs. Ducks: O/U 2.5",
    "touched": null
   }
  ]

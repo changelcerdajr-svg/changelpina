@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 19.0 de 28 | corridas: 452
-- Capital inicial: $1,000.00 | valor actual: $1,020.46 | P&L: $+20.46 (+2.05%)
-- Efectivo libre: $414.17 | en ordenes abiertas: $454.70 (10) | en posiciones: $151.63 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 19.0 de 28 | corridas: 453
+- Capital inicial: $1,000.00 | valor actual: $1,020.54 | P&L: $+20.54 (+2.05%)
+- Efectivo libre: $411.77 | en ordenes abiertas: $457.10 (10) | en posiciones: $151.63 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 745 colocadas, 165 llenadas, 401 tocadas sin llenarse (sorteo 30%), 169 expiradas
+- Ordenes virtuales: 746 colocadas, 165 llenadas, 401 tocadas sin llenarse (sorteo 30%), 170 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,26 +31,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $48.82 | 96.2c | 94.9c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
-| $50.99 | 98.1c | 99.5c | cripto_cierre |  | Will Bitcoin dip to $55,000 in November? |
+| $50.99 | 98.1c | 99.7c | cripto_cierre |  | Will Bitcoin dip to $55,000 in November? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7272 | abiertas: 951 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 7287 | abiertas: 946 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2076 | 98.73c | 99.37% | +0.64 pts | +0.30 a +0.98 | 13 |
 | cripto_cierre | tocadas | 1410 | 98.55c | 99.08% | +0.53 pts | +0.03 a +1.03 | 13 |
-| deportes_previo | todas | 4117 | 98.29c | 98.47% | +0.18 pts | -0.18 a +0.54 | 71 |
-| deportes_previo | tocadas | 3401 | 98.26c | 98.37% | +0.11 pts | -0.30 a +0.52 | 63 |
-| otros_cierre | todas | 925 | 98.88c | 99.24% | +0.37 pts | -0.19 a +0.93 | 7 |
-| otros_cierre | tocadas | 593 | 98.72c | 98.82% | +0.10 pts | -0.77 a +0.97 | 7 |
-| post_fin_95_97 | todas | 154 | 95.86c | 92.86% | -3.01 pts | -7.09 a +1.08 | 11 |
-| post_fin_95_97 | tocadas | 135 | 95.90c | 91.85% | -4.04 pts | -8.68 a +0.59 | 11 |
-| TOTAL | todas | 7272 | 98.44c | 98.71% | +0.27 pts | +0.02 a +0.52 | 102 |
-| TOTAL | tocadas | 5539 | 98.33c | 98.44% | +0.11 pts | -0.20 a +0.43 | 94 |
+| deportes_previo | todas | 4125 | 98.29c | 98.47% | +0.18 pts | -0.18 a +0.55 | 71 |
+| deportes_previo | tocadas | 3407 | 98.26c | 98.37% | +0.11 pts | -0.30 a +0.52 | 63 |
+| otros_cierre | todas | 931 | 98.88c | 99.25% | +0.37 pts | -0.19 a +0.93 | 7 |
+| otros_cierre | tocadas | 596 | 98.72c | 98.83% | +0.10 pts | -0.77 a +0.97 | 7 |
+| post_fin_95_97 | todas | 155 | 95.86c | 92.90% | -2.95 pts | -7.01 a +1.10 | 11 |
+| post_fin_95_97 | tocadas | 136 | 95.89c | 91.91% | -3.98 pts | -8.58 a +0.62 | 11 |
+| TOTAL | todas | 7287 | 98.44c | 98.71% | +0.27 pts | +0.02 a +0.52 | 102 |
+| TOTAL | tocadas | 5549 | 98.32c | 98.44% | +0.12 pts | -0.20 a +0.43 | 94 |
 
 Peores casos del registro sombra:
 

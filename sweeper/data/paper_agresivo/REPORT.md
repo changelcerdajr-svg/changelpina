@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.4 de 28 | corridas: 415
-- Capital inicial: $1,000.00 | valor actual: $756.07 | P&L: $-243.93 (-24.39%)
-- Efectivo libre: $2.75 | en ordenes abiertas: $334.47 (6) | en posiciones: $487.11 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.4 de 28 | corridas: 416
+- Capital inicial: $1,000.00 | valor actual: $756.76 | P&L: $-243.24 (-24.32%)
+- Efectivo libre: $2.34 | en ordenes abiertas: $334.89 (6) | en posiciones: $487.11 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 813 colocadas, 362 llenadas, 353 tocadas sin llenarse (sorteo 30%), 92 expiradas
+- Ordenes virtuales: 816 colocadas, 362 llenadas, 356 tocadas sin llenarse (sorteo 30%), 92 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,7 +35,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $91.77 | 99.8c | 99.7c | otros_cierre | si | Pakistan military action against Afghanistan by November 15, 2026? |
-| $35.36 | 99.8c | 97.9c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
+| $35.36 | 99.8c | 99.9c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
@@ -46,22 +46,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 22044 | abiertas: 3128 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 22077 | abiertas: 3126 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5881 | 98.80c | 98.93% | +0.13 pts | -0.13 a +0.39 | 63 |
-| clima_cierre | tocadas | 5484 | 98.83c | 98.85% | +0.02 pts | -0.26 a +0.30 | 63 |
+| clima_cierre | todas | 5900 | 98.80c | 98.92% | +0.12 pts | -0.14 a +0.38 | 64 |
+| clima_cierre | tocadas | 5501 | 98.83c | 98.84% | +0.01 pts | -0.27 a +0.29 | 64 |
 | cripto_cierre | todas | 2748 | 98.57c | 98.36% | -0.21 pts | -0.68 a +0.26 | 45 |
 | cripto_cierre | tocadas | 2506 | 98.64c | 98.20% | -0.44 pts | -0.95 a +0.08 | 45 |
-| deportes_previo | todas | 10702 | 98.04c | 97.22% | -0.82 pts | -1.12 a -0.51 | 312 |
-| deportes_previo | tocadas | 10453 | 98.08c | 97.21% | -0.87 pts | -1.18 a -0.56 | 307 |
-| otros_cierre | todas | 2266 | 98.93c | 97.93% | -1.01 pts | -1.59 a -0.42 | 47 |
-| otros_cierre | tocadas | 2081 | 98.89c | 97.74% | -1.14 pts | -1.78 a -0.51 | 47 |
-| post_fin_90_97 | todas | 447 | 94.06c | 93.06% | -1.00 pts | -3.33 a +1.34 | 31 |
-| post_fin_90_97 | tocadas | 378 | 94.13c | 91.80% | -2.34 pts | -5.07 a +0.40 | 31 |
-| TOTAL | todas | 22044 | 98.32c | 97.81% | -0.51 pts | -0.70 a -0.32 | 498 |
-| TOTAL | tocadas | 20902 | 98.35c | 97.71% | -0.64 pts | -0.84 a -0.44 | 493 |
+| deportes_previo | todas | 10709 | 98.04c | 97.23% | -0.81 pts | -1.12 a -0.51 | 312 |
+| deportes_previo | tocadas | 10460 | 98.08c | 97.21% | -0.87 pts | -1.18 a -0.56 | 307 |
+| otros_cierre | todas | 2271 | 98.93c | 97.93% | -1.00 pts | -1.58 a -0.42 | 47 |
+| otros_cierre | tocadas | 2086 | 98.89c | 97.75% | -1.14 pts | -1.77 a -0.51 | 47 |
+| post_fin_90_97 | todas | 449 | 94.05c | 93.10% | -0.95 pts | -3.28 a +1.37 | 31 |
+| post_fin_90_97 | tocadas | 380 | 94.12c | 91.84% | -2.28 pts | -5.00 a +0.45 | 31 |
+| TOTAL | todas | 22077 | 98.32c | 97.81% | -0.51 pts | -0.70 a -0.32 | 499 |
+| TOTAL | tocadas | 20933 | 98.35c | 97.71% | -0.64 pts | -0.84 a -0.44 | 494 |
 
 Peores casos del registro sombra:
 
