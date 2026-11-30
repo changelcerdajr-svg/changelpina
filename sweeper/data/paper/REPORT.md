@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.0 de 28 | corridas: 427
-- Capital inicial: $1,000.00 | valor actual: $1,016.38 | P&L: $+16.38 (+1.64%)
-- Efectivo libre: $406.94 | en ordenes abiertas: $456.72 (9) | en posiciones: $152.86 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.1 de 28 | corridas: 428
+- Capital inicial: $1,000.00 | valor actual: $1,016.51 | P&L: $+16.51 (+1.65%)
+- Efectivo libre: $406.94 | en ordenes abiertas: $405.90 (8) | en posiciones: $203.68 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
-- Ordenes virtuales: 719 colocadas, 159 llenadas, 390 tocadas sin llenarse (sorteo 30%), 161 expiradas
+- Ordenes virtuales: 719 colocadas, 160 llenadas, 390 tocadas sin llenarse (sorteo 30%), 161 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
-| $50.29 | 99.6c | 99.7c | otros_cierre |  | Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide? |
-| $50.75 | 99.6c | 99.5c | cripto_cierre |  | Will Ethereum reach $1,900 November 23-29? |
+| $50.29 | 99.6c | 99.8c | otros_cierre |  | Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide? |
+| $50.75 | 99.6c | 99.7c | cripto_cierre |  | Will Ethereum reach $1,900 November 23-29? |
+| $50.82 | 98.6c | 98.6c | cripto_cierre |  | Will Ethereum dip to $1,500 November 23-29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6910 | abiertas: 388 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6928 | abiertas: 374 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1920 | 98.73c | 99.32% | +0.59 pts | +0.23 a +0.96 | 13 |
 | cripto_cierre | tocadas | 1312 | 98.55c | 99.01% | +0.46 pts | -0.08 a +0.99 | 13 |
-| deportes_previo | todas | 4002 | 98.29c | 98.61% | +0.32 pts | -0.04 a +0.68 | 57 |
-| deportes_previo | tocadas | 3310 | 98.26c | 98.53% | +0.27 pts | -0.13 a +0.68 | 50 |
+| deportes_previo | todas | 4020 | 98.29c | 98.62% | +0.33 pts | -0.03 a +0.69 | 57 |
+| deportes_previo | tocadas | 3328 | 98.26c | 98.54% | +0.28 pts | -0.12 a +0.68 | 50 |
 | otros_cierre | todas | 854 | 98.87c | 99.41% | +0.55 pts | +0.03 a +1.06 | 5 |
 | otros_cierre | tocadas | 549 | 98.70c | 99.09% | +0.39 pts | -0.41 a +1.19 | 5 |
 | post_fin_95_97 | todas | 134 | 95.90c | 91.79% | -4.11 pts | -8.78 a +0.55 | 11 |
 | post_fin_95_97 | tocadas | 118 | 95.92c | 90.68% | -5.24 pts | -10.51 a +0.02 | 11 |
-| TOTAL | todas | 6910 | 98.44c | 98.78% | +0.34 pts | +0.08 a +0.60 | 86 |
-| TOTAL | tocadas | 5289 | 98.33c | 98.53% | +0.21 pts | -0.11 a +0.53 | 79 |
+| TOTAL | todas | 6928 | 98.44c | 98.78% | +0.34 pts | +0.09 a +0.60 | 86 |
+| TOTAL | tocadas | 5307 | 98.33c | 98.54% | +0.21 pts | -0.11 a +0.53 | 79 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 156 operaciones cerradas en 18.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 156 operaciones cerradas en 18.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
