@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.7 de 28 | corridas: 397
-- Capital inicial: $1,000.00 | valor actual: $807.56 | P&L: $-192.44 (-19.24%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $284.81 (5) | en posiciones: $528.27 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.7 de 28 | corridas: 398
+- Capital inicial: $1,000.00 | valor actual: $808.63 | P&L: $-191.37 (-19.14%)
+- Efectivo libre: $1.01 | en ordenes abiertas: $365.68 (6) | en posiciones: $447.46 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 779 colocadas, 351 llenadas, 336 tocadas sin llenarse (sorteo 30%), 87 expiradas
+- Ordenes virtuales: 780 colocadas, 351 llenadas, 336 tocadas sin llenarse (sorteo 30%), 87 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 91 | 98.87c | 100.00% | 95.9-100.0% | +1.13 pts | $+69.22 | 0.16 |
-| deportes_previo | 188 | 97.98c | 96.03% | 93.2-98.5% | -1.95 pts | $-289.90 | 0.24 |
+| deportes_previo | 189 | 97.98c | 96.05% | 93.2-98.5% | -1.93 pts | $-288.83 | 0.24 |
 | otros_cierre | 54 | 99.56c | 100.00% | 93.4-100.0% | +0.44 pts | $+15.93 | 0.31 |
 | post_fin_90_97 | 5 | 96.02c | 100.00% | 56.6-100.0% | +3.98 pts | $+9.89 | 0.63 |
-| TOTAL | 343 | 98.41c | 97.68% | 96.2-99.2% | -0.73 pts | $-186.92 | 0.25 |
+| TOTAL | 344 | 98.41c | 97.69% | 96.2-99.2% | -0.72 pts | $-185.85 | 0.25 |
 
 ## Peores casos
 
@@ -40,29 +40,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $86.14 | 99.8c | 100.0c | otros_cierre |  | Will Jess Wilson be the next Premier of Victoria? |
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $12.51 | 93.0c | 93.0c | post_fin_90_97 |  | Will the highest temperature in San Francisco be between 62-63°F on November 29? |
-| $80.81 | 98.7c | 98.7c | deportes_previo |  | Spread: CF Pachuca (-2.5) |
 | $80.98 | 97.9c | 94.0c | deportes_previo |  | Spread: Club León FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 21009 | abiertas: 3080 | abiertas mas de 7 dias despues de su fecha de fin: 9
+- Resueltas: 21074 | abiertas: 3060 | abiertas mas de 7 dias despues de su fecha de fin: 9
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5641 | 98.80c | 98.94% | +0.14 pts | -0.13 a +0.41 | 60 |
-| clima_cierre | tocadas | 5262 | 98.83c | 98.86% | +0.03 pts | -0.25 a +0.32 | 60 |
-| cripto_cierre | todas | 2565 | 98.55c | 98.32% | -0.23 pts | -0.72 a +0.26 | 43 |
-| cripto_cierre | tocadas | 2332 | 98.62c | 98.16% | -0.47 pts | -1.01 a +0.07 | 43 |
-| deportes_previo | todas | 10269 | 98.03c | 97.28% | -0.75 pts | -1.07 a -0.44 | 284 |
-| deportes_previo | tocadas | 10028 | 98.07c | 97.26% | -0.81 pts | -1.13 a -0.49 | 279 |
-| otros_cierre | todas | 2115 | 98.92c | 97.87% | -1.05 pts | -1.66 a -0.44 | 45 |
-| otros_cierre | tocadas | 1951 | 98.88c | 97.69% | -1.19 pts | -1.85 a -0.52 | 45 |
+| clima_cierre | todas | 5647 | 98.80c | 98.94% | +0.14 pts | -0.13 a +0.41 | 60 |
+| clima_cierre | tocadas | 5267 | 98.83c | 98.86% | +0.03 pts | -0.25 a +0.32 | 60 |
+| cripto_cierre | todas | 2619 | 98.56c | 98.36% | -0.20 pts | -0.68 a +0.29 | 43 |
+| cripto_cierre | tocadas | 2380 | 98.62c | 98.19% | -0.43 pts | -0.96 a +0.10 | 43 |
+| deportes_previo | todas | 10271 | 98.03c | 97.28% | -0.75 pts | -1.07 a -0.44 | 284 |
+| deportes_previo | tocadas | 10030 | 98.07c | 97.26% | -0.81 pts | -1.12 a -0.49 | 279 |
+| otros_cierre | todas | 2118 | 98.92c | 97.88% | -1.05 pts | -1.66 a -0.43 | 45 |
+| otros_cierre | tocadas | 1954 | 98.88c | 97.70% | -1.18 pts | -1.84 a -0.52 | 45 |
 | post_fin_90_97 | todas | 419 | 94.09c | 92.60% | -1.49 pts | -3.97 a +1.00 | 31 |
 | post_fin_90_97 | tocadas | 352 | 94.17c | 91.19% | -2.98 pts | -5.91 a -0.05 | 31 |
-| TOTAL | todas | 21009 | 98.31c | 97.82% | -0.49 pts | -0.69 a -0.30 | 463 |
-| TOTAL | tocadas | 19925 | 98.35c | 97.72% | -0.62 pts | -0.83 a -0.42 | 458 |
+| TOTAL | todas | 21074 | 98.31c | 97.82% | -0.49 pts | -0.68 a -0.29 | 463 |
+| TOTAL | tocadas | 19983 | 98.35c | 97.73% | -0.62 pts | -0.82 a -0.41 | 458 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 343 operaciones cerradas en 16.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 344 operaciones cerradas en 16.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
