@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.6 de 28 | corridas: 395
-- Capital inicial: $1,000.00 | valor actual: $807.65 | P&L: $-192.35 (-19.24%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 16.6 de 28 | corridas: 396
+- Capital inicial: $1,000.00 | valor actual: $807.56 | P&L: $-192.44 (-19.24%)
 - Efectivo libre: $0.40 | en ordenes abiertas: $284.41 (6) | en posiciones: $528.27 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
 - Ordenes virtuales: 777 colocadas, 351 llenadas, 336 tocadas sin llenarse (sorteo 30%), 84 expiradas
@@ -41,28 +41,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $12.51 | 93.0c | 93.0c | post_fin_90_97 |  | Will the highest temperature in San Francisco be between 62-63°F on November 29? |
 | $80.81 | 98.7c | 98.7c | deportes_previo |  | Spread: CF Pachuca (-2.5) |
-| $80.98 | 97.9c | 94.2c | deportes_previo |  | Spread: Club León FC (-2.5) |
+| $80.98 | 97.9c | 94.0c | deportes_previo |  | Spread: Club León FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 20863 | abiertas: 3165 | abiertas mas de 7 dias despues de su fecha de fin: 9
+- Resueltas: 20923 | abiertas: 3124 | abiertas mas de 7 dias despues de su fecha de fin: 9
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5639 | 98.80c | 98.94% | +0.14 pts | -0.13 a +0.40 | 60 |
-| clima_cierre | tocadas | 5260 | 98.83c | 98.86% | +0.03 pts | -0.26 a +0.32 | 60 |
-| cripto_cierre | todas | 2561 | 98.56c | 98.32% | -0.24 pts | -0.73 a +0.26 | 43 |
-| cripto_cierre | tocadas | 2328 | 98.63c | 98.15% | -0.47 pts | -1.01 a +0.07 | 43 |
-| deportes_previo | todas | 10157 | 98.03c | 97.29% | -0.75 pts | -1.06 a -0.43 | 280 |
-| deportes_previo | tocadas | 9916 | 98.07c | 97.27% | -0.80 pts | -1.12 a -0.48 | 275 |
-| otros_cierre | todas | 2112 | 98.92c | 97.87% | -1.05 pts | -1.67 a -0.44 | 45 |
-| otros_cierre | tocadas | 1948 | 98.88c | 97.69% | -1.19 pts | -1.85 a -0.53 | 45 |
-| post_fin_90_97 | todas | 394 | 94.11c | 92.13% | -1.98 pts | -4.61 a +0.65 | 31 |
-| post_fin_90_97 | tocadas | 332 | 94.19c | 90.66% | -3.53 pts | -6.62 a -0.43 | 31 |
-| TOTAL | todas | 20863 | 98.32c | 97.82% | -0.50 pts | -0.69 a -0.30 | 459 |
-| TOTAL | tocadas | 19784 | 98.35c | 97.73% | -0.63 pts | -0.83 a -0.42 | 454 |
+| clima_cierre | todas | 5641 | 98.80c | 98.94% | +0.14 pts | -0.13 a +0.41 | 60 |
+| clima_cierre | tocadas | 5262 | 98.83c | 98.86% | +0.03 pts | -0.25 a +0.32 | 60 |
+| cripto_cierre | todas | 2565 | 98.55c | 98.32% | -0.23 pts | -0.72 a +0.26 | 43 |
+| cripto_cierre | tocadas | 2332 | 98.62c | 98.16% | -0.47 pts | -1.01 a +0.07 | 43 |
+| deportes_previo | todas | 10196 | 98.04c | 97.29% | -0.75 pts | -1.06 a -0.43 | 281 |
+| deportes_previo | tocadas | 9955 | 98.07c | 97.27% | -0.80 pts | -1.12 a -0.48 | 276 |
+| otros_cierre | todas | 2114 | 98.92c | 97.87% | -1.05 pts | -1.66 a -0.44 | 45 |
+| otros_cierre | tocadas | 1950 | 98.88c | 97.69% | -1.19 pts | -1.85 a -0.52 | 45 |
+| post_fin_90_97 | todas | 407 | 94.09c | 92.38% | -1.71 pts | -4.26 a +0.85 | 31 |
+| post_fin_90_97 | tocadas | 340 | 94.17c | 90.88% | -3.29 pts | -6.32 a -0.26 | 31 |
+| TOTAL | todas | 20923 | 98.32c | 97.82% | -0.49 pts | -0.69 a -0.30 | 460 |
+| TOTAL | tocadas | 19839 | 98.35c | 97.73% | -0.62 pts | -0.83 a -0.42 | 455 |
 
 Peores casos del registro sombra:
 
