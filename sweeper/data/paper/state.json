@@ -248,7 +248,9 @@
    "hours": 19.2,
    "liq": 3896,
    "fill_ts": 1796007664.618452,
-   "mark": 0.984
+   "mark": 0.9845,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7461720-1796004066",
@@ -271,7 +273,9 @@
    "hours": 6.48,
    "liq": 1749,
    "fill_ts": 1796007664.618452,
-   "mark": 0.972
+   "mark": 0.9605,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -10539,6 +10543,19 @@
    "placed": 1,
    "shadow_open": 382,
    "shadow_closed": 17
+  },
+  {
+   "ts": "2026-11-30T03:30:06Z",
+   "equity": 1016.5,
+   "cash": 406.89,
+   "orders": 7,
+   "positions": 5,
+   "closed": 157,
+   "scanned": 8356,
+   "candidates": 165,
+   "placed": 0,
+   "shadow_open": 380,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
@@ -13111,84 +13128,6 @@
    "touched": 0
   },
   {
-   "id": "7260558",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "89853652982806811096067278528847741830211736339680878526650377877458472146889",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1795971600,
-   "q": "Will the price of Bitcoin be above $58,000 on November 29?",
-   "touched": null
-  },
-  {
-   "id": "7260559",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "92642728615221465322438424033545201480259347718153907018030317593407348364748",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1795971600,
-   "q": "Will the price of Ethereum be between $1,500 and $1,600 on November 29?",
-   "touched": null
-  },
-  {
-   "id": "7260583",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "78222776490977784284258764783767108698825099214472258494807117751351266102873",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1795971600,
-   "q": "Will the price of Solana be between $60 and $70 on November 29?",
-   "touched": null
-  },
-  {
-   "id": "7260584",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "11825163237113259277322730058607704717371384592466984432498051081469111286207",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1795971600,
-   "q": "Will the price of Solana be above $70 on November 29?",
-   "touched": null
-  },
-  {
-   "id": "7260585",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "23488497794050770611754874489249477092559523713650535033639375904008163626961",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1795971600,
-   "q": "Will the price of Solana be between $70 and $80 on November 29?",
-   "touched": null
-  },
-  {
-   "id": "7260608",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "65099642274979194947009903503803794717677594571082034234739973000657136413873",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1795964465,
-   "end_ts": 1795971600,
-   "q": "Will the price of XRP be between $0.90 and $1.00 on November 29?",
-   "touched": null
-  },
-  {
    "id": "7272654",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13199,7 +13138,7 @@
    "ts": 1795964465,
    "end_ts": 1795989600,
    "q": "Club Guarani Asuncion leading at halftime?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7272656",
@@ -13212,7 +13151,7 @@
    "ts": 1795964465,
    "end_ts": 1795989600,
    "q": "Sportivo Trinidense leading at halftime?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7441294",
@@ -13225,7 +13164,7 @@
    "ts": 1795964465,
    "end_ts": 1796014800,
    "q": "Will Bitcoin dip to $56,000 on November 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6468964",
@@ -13238,7 +13177,7 @@
    "ts": 1795964465,
    "end_ts": 1796050800,
    "q": "Will US gas hit $4.40 (High) in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7128495",
@@ -13251,7 +13190,7 @@
    "ts": 1795964465,
    "end_ts": 1796050800,
    "q": "Will \"Focker-In-Law\" score at least 55 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7258757",
@@ -13264,7 +13203,7 @@
    "ts": 1795964465,
    "end_ts": 1796050800,
    "q": "Will US gas hit $3.35 (Low) in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7260539",
@@ -15513,6 +15452,58 @@
    "ts": 1796007664,
    "end_ts": 1796085000,
    "q": "Flyers vs. Maple Leafs: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "6938821",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "54954794138419000566911944963547166616912872231708786703128516690175343470725",
+   "px": 0.962,
+   "tick": 0.001,
+   "ts": 1796009379,
+   "end_ts": 1795975200,
+   "q": "Spread: Raiders (-7.5)",
+   "touched": null
+  },
+  {
+   "id": "6938844",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "86860695376774061629632368756217506411307095427237114995728339703154361884782",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796009379,
+   "end_ts": 1795975200,
+   "q": "Spread: Browns (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "6938971",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "113023268235142013701793017959418100658241009655158751079445349214139550914546",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796009379,
+   "end_ts": 1795975200,
+   "q": "4Q Spread: Raiders (-7.5)",
+   "touched": null
+  },
+  {
+   "id": "7440534",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "713393668540931793076937345006270423840929837074680918852606039327128944640",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796009379,
+   "end_ts": 1796009400,
+   "q": "Hyperliquid Up or Down - November 29, 10:15PM-10:30PM ET",
    "touched": null
   }
  ]

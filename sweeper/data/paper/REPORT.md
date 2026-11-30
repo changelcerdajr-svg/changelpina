@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.2 de 28 | corridas: 431
-- Capital inicial: $1,000.00 | valor actual: $1,017.08 | P&L: $+17.08 (+1.71%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 18.2 de 28 | corridas: 432
+- Capital inicial: $1,000.00 | valor actual: $1,016.50 | P&L: $+16.50 (+1.65%)
 - Efectivo libre: $406.89 | en ordenes abiertas: $354.77 (7) | en posiciones: $255.05 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.82 en 1 posiciones
 - Ordenes virtuales: 722 colocadas, 162 llenadas, 392 tocadas sin llenarse (sorteo 30%), 161 expiradas
@@ -32,27 +32,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.82 | 98.5c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $50.75 | 99.6c | 99.7c | cripto_cierre |  | Will Ethereum reach $1,900 November 23-29? |
 | $50.82 | 98.6c | 99.4c | cripto_cierre |  | Will Ethereum dip to $1,500 November 23-29? |
-| $50.85 | 97.2c | 97.2c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
-| $50.82 | 98.4c | 98.4c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
+| $50.85 | 97.2c | 96.0c | deportes_previo |  | Will Persiku Kudus win on 2026-11-30? |
+| $50.82 | 98.4c | 98.5c | deportes_previo |  | Southwestern Adventist Knights vs. Texas A&M-Corpus Christi Islanders |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6970 | abiertas: 382 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 6976 | abiertas: 380 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1921 | 98.73c | 99.32% | +0.59 pts | +0.23 a +0.96 | 13 |
-| cripto_cierre | tocadas | 1313 | 98.55c | 99.01% | +0.46 pts | -0.08 a +0.99 | 13 |
+| cripto_cierre | todas | 1927 | 98.73c | 99.33% | +0.60 pts | +0.23 a +0.96 | 13 |
+| cripto_cierre | tocadas | 1317 | 98.55c | 99.01% | +0.46 pts | -0.07 a +1.00 | 13 |
 | deportes_previo | todas | 4050 | 98.29c | 98.63% | +0.34 pts | -0.02 a +0.70 | 57 |
 | deportes_previo | tocadas | 3354 | 98.26c | 98.55% | +0.29 pts | -0.11 a +0.69 | 50 |
 | otros_cierre | todas | 865 | 98.87c | 99.42% | +0.56 pts | +0.05 a +1.06 | 5 |
 | otros_cierre | tocadas | 560 | 98.70c | 99.11% | +0.40 pts | -0.38 a +1.19 | 5 |
 | post_fin_95_97 | todas | 134 | 95.90c | 91.79% | -4.11 pts | -8.78 a +0.55 | 11 |
 | post_fin_95_97 | tocadas | 118 | 95.92c | 90.68% | -5.24 pts | -10.51 a +0.02 | 11 |
-| TOTAL | todas | 6970 | 98.44c | 98.79% | +0.35 pts | +0.10 a +0.61 | 86 |
-| TOTAL | tocadas | 5345 | 98.33c | 98.55% | +0.22 pts | -0.10 a +0.54 | 79 |
+| TOTAL | todas | 6976 | 98.44c | 98.79% | +0.35 pts | +0.10 a +0.61 | 86 |
+| TOTAL | tocadas | 5349 | 98.33c | 98.55% | +0.22 pts | -0.09 a +0.54 | 79 |
 
 Peores casos del registro sombra:
 
