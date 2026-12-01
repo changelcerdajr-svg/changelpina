@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 411.1983,
+ "cash": 412.0847,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "6638928-1796112072",
-   "id": "6638928",
-   "q": "Will ISM Manufacturing PMI be at least 59.0 in November?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1308523",
-   "side": 1,
-   "token": "65949395411085884129734188644419571388613028628280990732812471125348435539137",
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.986,
-   "ask": 0.993,
-   "shares": 51.726,
-   "cost": 51.157,
-   "ts": 1796112072.972828,
-   "end_ts": 1796137200.0,
-   "hours": 6.98,
-   "liq": 1332
-  },
   {
    "oid": "7314287-1796140872",
    "id": "7314287",
@@ -170,34 +149,51 @@
    "end_ts": 1796158800.0,
    "hours": 0.98,
    "liq": 1960
+  },
+  {
+   "oid": "7492614-1796158877",
+   "id": "7492614",
+   "q": "Spread: Trail Blazers (-27.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1407274",
+   "side": 1,
+   "token": "81324677488762694570588159143874046862281359610396341837316682407470065688945",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.974,
+   "bid": 0.961,
+   "ask": 0.987,
+   "shares": 52.6864,
+   "cost": 51.3166,
+   "ts": 1796158877.071757,
+   "end_ts": 1796184000.0,
+   "hours": 6.98,
+   "liq": 17010
+  },
+  {
+   "oid": "7029440-1796158877",
+   "id": "7029440",
+   "q": "Will the next Gemini Carbon model (4.1+) be released on December 1, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1383747",
+   "side": 1,
+   "token": "49386985563862433665552778171771948278306243709479747149698776081307365938328",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.992,
+   "ask": 0.999,
+   "shares": 51.5744,
+   "cost": 51.3166,
+   "ts": 1796158877.071757,
+   "end_ts": 1796187540.0,
+   "hours": 7.96,
+   "liq": 4617
   }
  ],
  "positions": [
-  {
-   "oid": "7338325-1796119273",
-   "id": "7338325",
-   "q": "Spread: Finland (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1457143",
-   "side": 1,
-   "token": "95416276372341363695798085795770376587144412205335029936489118351553251388492",
-   "px": 0.977,
-   "tick": 0.001,
-   "mid": 0.977,
-   "bid": 0.97,
-   "ask": 0.984,
-   "shares": 52.3626,
-   "cost": 51.1583,
-   "ts": 1796119273.9742,
-   "end_ts": 1796142600.0,
-   "hours": 6.48,
-   "liq": 1420,
-   "fill_ts": 1796126475.895557,
-   "mark": 0.9885,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7320924-1796122871",
    "id": "7320924",
@@ -269,7 +265,7 @@
    "hours": 9.96,
    "liq": 1508,
    "fill_ts": 1796137273.098427,
-   "mark": 0.959,
+   "mark": 0.979,
    "stuck": false,
    "disputed": false
   },
@@ -294,7 +290,7 @@
    "hours": 7.96,
    "liq": 3292,
    "fill_ts": 1796148072.189668,
-   "mark": 0.977,
+   "mark": 0.9895,
    "stuck": false,
    "disputed": false
   }
@@ -5263,6 +5259,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-01T18:01:14Z",
    "days": 0.33
+  },
+  {
+   "oid": "7338325-1796119273",
+   "id": "7338325",
+   "q": "Spread: Finland (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1457143",
+   "side": 1,
+   "token": "95416276372341363695798085795770376587144412205335029936489118351553251388492",
+   "px": 0.977,
+   "tick": 0.001,
+   "mid": 0.977,
+   "bid": 0.97,
+   "ask": 0.984,
+   "shares": 52.3626,
+   "cost": 51.1583,
+   "ts": 1796119273.9742,
+   "end_ts": 1796142600.0,
+   "hours": 6.48,
+   "liq": 1420,
+   "fill_ts": 1796126475.895557,
+   "mark": 0.9885,
+   "stuck": false,
+   "disputed": false,
+   "payout": 52.3626,
+   "pnl": 1.2043,
+   "result": 1.0,
+   "closed_ts": "2026-12-01T21:01:19Z",
+   "days": 0.38
   }
  ],
  "runs": [
@@ -11436,13 +11462,26 @@
    "placed": 1,
    "shadow_open": 614,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-01T21:02:17Z",
+   "equity": 1026.33,
+   "cash": 412.08,
+   "orders": 9,
+   "positions": 4,
+   "closed": 168,
+   "scanned": 13788,
+   "candidates": 192,
+   "placed": 2,
+   "shadow_open": 609,
+   "shadow_closed": 23
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 782,
+  "placed": 784,
   "filled": 172,
-  "expired": 179,
+  "expired": 180,
   "touched_not_filled": 423
  },
  "shadow": [
@@ -12149,19 +12188,6 @@
    "touched": 0
   },
   {
-   "id": "6605452",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "28579580079054146189668687827616300128721622503002131042456820218583071670821",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796014871,
-   "end_ts": 1796101140,
-   "q": "Will ByteDance have the second highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
    "id": "6617827",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12370,19 +12396,6 @@
    "touched": 1
   },
   {
-   "id": "6605396",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "21153929298920408162049429099724937667344134196346657858393835615964436486416",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796018471,
-   "end_ts": 1796101140,
-   "q": "Will Databricks have the third highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
    "id": "6605445",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12393,19 +12406,6 @@
    "ts": 1796018471,
    "end_ts": 1796101140,
    "q": "Will Anduril have the second highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "6605455",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "3354948974024952988347667378634128330749610973497540290852490471354180865752",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796018471,
-   "end_ts": 1796101140,
-   "q": "Will Canva have the second highest private market valuation at the end of November?",
    "touched": 0
   },
   {
@@ -12474,19 +12474,6 @@
    "touched": 0
   },
   {
-   "id": "6605449",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "78506733201216075351864752101817192042324016237216762254078607855922901941362",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796022070,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic have the second highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
    "id": "6440135",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12511,32 +12498,6 @@
    "end_ts": 1796101140,
    "q": "Will Trump speak to Andy Burnham by November 30?",
    "touched": 0
-  },
-  {
-   "id": "6605183",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "77079194989070646086445510835704417401257985983540746723324643711917675891692",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796029276,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic have the highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605205",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "98683370033814884665621903772955737705947491793631612903805150873551855689698",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796029276,
-   "end_ts": 1796101140,
-   "q": "Will OpenAI have the highest private market valuation at the end of November?",
-   "touched": 1
   },
   {
    "id": "5166834",
@@ -12640,32 +12601,6 @@
    "ts": 1796036475,
    "end_ts": 1796142600,
    "q": "Will PFC CSKA Sofia win on 2026-12-01?",
-   "touched": 1
-  },
-  {
-   "id": "6605468",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "69818506020399383785573979994298894106098254505391721319891536531201852675172",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796040075,
-   "end_ts": 1796101140,
-   "q": "Will OpenAI have the second highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "7110709",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50946539864215047598782300157055027839950405855926853300482057667070817776877",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796040075,
-   "end_ts": 1796144400,
-   "q": "Norfolk State Spartans vs. Iowa State Cyclones (W)",
    "touched": 1
   },
   {
@@ -12773,19 +12708,6 @@
    "touched": 1
   },
   {
-   "id": "7312230",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75962439552834779111855796437787789415955806019124279330578837244895640126197",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796050874,
-   "end_ts": 1796137200,
-   "q": "Will Ukraine win on 2026-12-01?",
-   "touched": 1
-  },
-  {
    "id": "7340854",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -12875,19 +12797,6 @@
    "end_ts": 1796101140,
    "q": "Will a 7.0+ earthquake occur worldwide by November 30?",
    "touched": 1
-  },
-  {
-   "id": "6605405",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "79557435887300818331231905922107245356336444889744801441049482159078207836419",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796054473,
-   "end_ts": 1796101140,
-   "q": "Will Perplexity have the third highest private market valuation at the end of November?",
-   "touched": 0
   },
   {
    "id": "7340023",
@@ -13761,19 +13670,6 @@
    "touched": 1
   },
   {
-   "id": "7478854",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "96033843824300639840987153676470206563958924875595442685035429280130789986365",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796144400,
-   "q": "VfB Stuttgart vs. SG Dynamo Dresden: O/U 0.5",
-   "touched": 0
-  },
-  {
    "id": "7322345",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14084,32 +13980,6 @@
    "end_ts": 1796151600,
    "q": "Spread: Peterborough United FC (-3.5)",
    "touched": 1
-  },
-  {
-   "id": "7478845",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "73966397006977189252134260571135501492000084376958070360617944751489855972304",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796097668,
-   "end_ts": 1796144400,
-   "q": "Spread: SG Dynamo Dresden (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7478866",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "61173519908218415980657091619415814240288947348880853527454972997269528016199",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796097668,
-   "end_ts": 1796144400,
-   "q": "VfB Stuttgart vs. SG Dynamo Dresden: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7478888",
@@ -14434,97 +14304,6 @@
    "ts": 1796097668,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"My Family\" during his GTC Washington, D.C. keynote?",
-   "touched": 1
-  },
-  {
-   "id": "7338251",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "109668975175285302186474019956031799580766260774935731884344970315173286565415",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796144400,
-   "q": "Spread: Poland (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7338295",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "68141482909379907900666381820388155367054681767906724273455503079636390435704",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796144400,
-   "q": "Spread: Portugal (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7338307",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "47203822443056194863692299149271534317632366937125975120832796531535867405410",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796144400,
-   "q": "Portugal vs. Iceland: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7338325",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95416276372341363695798085795770376587144412205335029936489118351553251388492",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796142600,
-   "q": "Spread: Finland (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7338400",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "61054076580343764798744867907657698345441770888172921478683739558624133374978",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796137200,
-   "q": "Ukraine vs. England: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7478847",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17964846277518274452976258103276501810971822255010971635511548472853436985297",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796144400,
-   "q": "Spread: SG Dynamo Dresden (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7478849",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "31386651906379842774909560957041240403544316487893199862436868613230966741560",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796144400,
-   "q": "Spread: SG Dynamo Dresden (-3.5)",
    "touched": 1
   },
   {
@@ -15451,19 +15230,6 @@
    "touched": 0
   },
   {
-   "id": "7338294",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "58882883378411910712783532462973984910721237352420898318469224019084810993687",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796104870,
-   "end_ts": 1796144400,
-   "q": "Spread: Iceland (-2.5)",
-   "touched": 1
-  },
-  {
    "id": "7322040",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15984,19 +15750,6 @@
    "touched": 1
   },
   {
-   "id": "7338263",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "64072915224913224489908407664409934519446765297119455640308533030965054564852",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796112072,
-   "end_ts": 1796144400,
-   "q": "Poland vs. Ireland: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7478902",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16127,19 +15880,6 @@
    "touched": 1
   },
   {
-   "id": "7314371",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "74727962093118484315346200550126561528898042659812134540704056307935853102032",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115669,
-   "end_ts": 1796144400,
-   "q": "Will the price of Bitcoin be above $68,000 on December 1?",
-   "touched": null
-  },
-  {
    "id": "7320899",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16150,7 +15890,7 @@
    "ts": 1796115669,
    "end_ts": 1796147100,
    "q": "Maccabi Petah Tikva FC vs. Hapoel Petah Tikva FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7320924",
@@ -16163,7 +15903,7 @@
    "ts": 1796115669,
    "end_ts": 1796146200,
    "q": "Spread: Ironi Tiberias (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338219",
@@ -16176,7 +15916,7 @@
    "ts": 1796115669,
    "end_ts": 1796148000,
    "q": "Spread: Switzerland (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338167",
@@ -16189,7 +15929,7 @@
    "ts": 1796115669,
    "end_ts": 1796153100,
    "q": "Scotland vs. Sweden: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7342155",
@@ -16202,7 +15942,7 @@
    "ts": 1796115669,
    "end_ts": 1796154300,
    "q": "Grimsby Town FC vs. Colchester United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7399055",
@@ -16215,7 +15955,7 @@
    "ts": 1796115669,
    "end_ts": 1796187540,
    "q": "Next Claude Opus (5.6+) released by December 1, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494359",
@@ -16228,7 +15968,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Bitcoin reach $68,000 on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7494361",
@@ -16241,7 +15981,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Bitcoin reach $67,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494388",
@@ -16254,7 +15994,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Bitcoin dip to $57,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494390",
@@ -16267,7 +16007,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Bitcoin dip to $56,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494414",
@@ -16280,7 +16020,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Ethereum reach $2,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494416",
@@ -16293,7 +16033,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Ethereum reach $1,950 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494418",
@@ -16306,7 +16046,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Ethereum reach $1,850 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494427",
@@ -16319,7 +16059,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Ethereum dip to $1,450 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494431",
@@ -16332,7 +16072,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Ethereum dip to $1,400 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494435",
@@ -16345,7 +16085,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Ethereum dip to $1,350 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494479",
@@ -16358,7 +16098,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Solana reach $95 on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7494483",
@@ -16371,7 +16111,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Solana reach $90 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494487",
@@ -16384,7 +16124,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Solana reach $85 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494508",
@@ -16397,7 +16137,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Solana dip to $60 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494511",
@@ -16410,7 +16150,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Solana dip to $55 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7494515",
@@ -16423,7 +16163,7 @@
    "ts": 1796115669,
    "end_ts": 1796187600,
    "q": "Will Solana dip to $50 on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7478954",
@@ -16436,7 +16176,7 @@
    "ts": 1796115669,
    "end_ts": 1796213700,
    "q": "Port FC vs. Kashima Antlers: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168556",
@@ -19426,6 +19166,240 @@
    "ts": 1796155272,
    "end_ts": 1796257800,
    "q": "CR Flamengo vs. Associação Chapecoense de Futebol: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7330843",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "10829607028671253380308009451155907603990054488389771057703099003778561618684",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796187540,
+   "q": "Will \"The Trials of Karen Read: Limited Series\" be the top US Netflix show this week?",
+   "touched": null
+  },
+  {
+   "id": "7503480",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "32064649123471552859874732848390294699214024441093268133433879657538785406498",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796223600,
+   "q": "Will the US national average gas price be between $3.4800 and $3.4899 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350084",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "57686928211861535662526824535352101751227522334207068113575092463851787934663",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be above $48,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350197",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "65233319255579032763840746781692365739868711720934947152328382754196238141920",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be between $0.80 and $0.90 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7510819",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "40774671676912629131695355039758500709413803869159795979125126711068049311613",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796230800,
+   "q": "Spread: 1. FC Kaiserslautern (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7321624",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "4393027532669194124037116567289911348794351080593573750603394019823841742632",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796241600,
+   "q": "Sestao River Club vs. Villarreal CF: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7428800",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "8639331462742731085864200654018218376561858612080299972401494509261322188263",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796242500,
+   "q": "UD Leiria vs. Sporting CP B: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7428802",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "112039891011927974715323819456973278317648369135953509890073672680880024604409",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796242500,
+   "q": "UD Leiria vs. Sporting CP B: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7437532",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "41088625507922626710467841051662096828037118332817004278969603230495914434113",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796240700,
+   "q": "Spread: Aberdeen FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7453856",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109214287459613378232153912896568458417191513362261748375209781462450698634309",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796241600,
+   "q": "Spread: US Cremonese (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7448441",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "51939397322064468441055719944412539100507204124539404204131197358481179334999",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "Cruzeiro EC vs. SC Internacional: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7448579",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "100408520383766794600464584522714202470280447105379098190738146920078806818961",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "CR Vasco da Gama vs. EC Vitória: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7448628",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "75991898037649327619388602078720666095417728020955133786337593334236676968430",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "CA Paranaense vs. São Paulo FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7448719",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "66734744769873858544442560098493629766576761409054926101849831905761076772688",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "EC Bahia vs. CA Mineiro: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7448767",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "89080606993316127373981176404708615987596596733992020025404565769406360619175",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "Santos FC vs. Botafogo FR: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7448768",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "95491169990399360984454900965539377099678497291820854262567155756855055548795",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "Santos FC vs. Botafogo FR: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7448865",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "83182450764921407472980240355490552138220543119780867031525508763667156003641",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796257800,
+   "q": "Grêmio FBPA vs. Mirassol FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7449287",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "49730027075626215133741837207024120363416033774541852780496414547509756928146",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796158877,
+   "end_ts": 1796261400,
+   "q": "Atlético Nacional vs. Independiente Santa Fe: O/U 6.5",
    "touched": null
   }
  ]

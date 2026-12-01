@@ -1,28 +1,28 @@
 {
  "capital0": 1000.0,
- "cash": 2.6069,
+ "cash": 1.0737,
  "started": "2026-11-13T13:15:42Z",
  "orders": [
   {
-   "oid": "7474203-1796155321",
-   "id": "7474203",
-   "q": "Will Apple (AAPL) close above $355 on December 1?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1483833",
+   "oid": "7487712-1796158937",
+   "id": "7487712",
+   "q": "BNB Up or Down - December 1, 4:00PM-4:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1486402",
    "side": 1,
-   "token": "61909236404755854510142843128374654803358569799904038609654588267519939637160",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.992,
-   "bid": 0.985,
-   "ask": 0.999,
-   "shares": 82.6477,
-   "cost": 82.4824,
-   "ts": 1796155321.700268,
-   "end_ts": 1796158800.0,
-   "hours": 0.97,
-   "liq": 2555
+   "token": "869444781633299865932069331060261009619130705246915674422766343843320168449",
+   "px": 0.96,
+   "tick": 0.01,
+   "mid": 0.96,
+   "bid": 0.95,
+   "ask": 0.97,
+   "shares": 87.5163,
+   "cost": 84.0156,
+   "ts": 1796158937.561087,
+   "end_ts": 1796159100.0,
+   "hours": 0.05,
+   "liq": 1168
   }
  ],
  "positions": [
@@ -222,7 +222,9 @@
    "hours": 1.97,
    "liq": 6524,
    "fill_ts": 1796155321.700268,
-   "mark": 0.95
+   "mark": 0.95,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7110454-1796151709",
@@ -245,7 +247,9 @@
    "hours": 3.97,
    "liq": 35514,
    "fill_ts": 1796155321.700268,
-   "mark": 0.996
+   "mark": 0.985,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7147759-1796151709",
@@ -268,7 +272,9 @@
    "hours": 9.95,
    "liq": 1330,
    "fill_ts": 1796155321.700268,
-   "mark": 0.998
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -17177,14 +17183,27 @@
    "placed": 1,
    "shadow_open": 2252,
    "shadow_closed": 46
+  },
+  {
+   "ts": "2026-12-01T21:03:36Z",
+   "equity": 840.16,
+   "cash": 1.07,
+   "orders": 1,
+   "positions": 10,
+   "closed": 378,
+   "scanned": 18124,
+   "candidates": 903,
+   "placed": 1,
+   "shadow_open": 2232,
+   "shadow_closed": 85
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 870,
+  "placed": 871,
   "filled": 388,
   "expired": 99,
-  "touched_not_filled": 382
+  "touched_not_filled": 383
  },
  "shadow": [
   {
@@ -18111,110 +18130,6 @@
    "touched": 1
   },
   {
-   "id": "6605183",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "77079194989070646086445510835704417401257985983540746723324643711917675891692",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic have the highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605205",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "98683370033814884665621903772955737705947491793631612903805150873551855689698",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will OpenAI have the highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605288",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "71807446016591957842245479654682634506500798347124238995714172534725836541870",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "6605296",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "80948412803467839094884484019427002340518925910017109779756053357017313838676",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Canva have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "6605396",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "21153929298920408162049429099724937667344134196346657858393835615964436486416",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Databricks have the third highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605401",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "109937160832534660922030418207520314296052731188041883755371636496311861887408",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Neuralink have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "6605404",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "109605633621017646907185225352217127977759096975048242563946510435840904112563",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will OpenAI have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "6605405",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "79557435887300818331231905922107245356336444889744801441049482159078207836419",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Perplexity have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
    "id": "6605445",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18225,45 +18140,6 @@
    "ts": 1795842115,
    "end_ts": 1796101140,
    "q": "Will Anduril have the second highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "6605449",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "78506733201216075351864752101817192042324016237216762254078607855922901941362",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic have the second highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605452",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "28579580079054146189668687827616300128721622503002131042456820218583071670821",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will ByteDance have the second highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605455",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "3354948974024952988347667378634128330749610973497540290852490471354180865752",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Canva have the second highest private market valuation at the end of November?",
    "touched": 0
   },
   {
@@ -18290,19 +18166,6 @@
    "ts": 1795842115,
    "end_ts": 1796101140,
    "q": "Will Neuralink have the second highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "6605468",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "69818506020399383785573979994298894106098254505391721319891536531201852675172",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will OpenAI have the second highest private market valuation at the end of November?",
    "touched": 1
   },
   {
@@ -18774,19 +18637,6 @@
    "touched": 1
   },
   {
-   "id": "6605284",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "35222535604499976976376673111499448563753289803791417935480377657232552543123",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795845722,
-   "end_ts": 1796101140,
-   "q": "Will Anduril have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
    "id": "6920164",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18992,32 +18842,6 @@
    "ts": 1795878146,
    "end_ts": 1796101140,
    "q": "Major airlines suspend Ben Gurion flights by November 30, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "6605292",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "112277679696343808154579175052620726354016795121953089462487270866310539753316",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1795878146,
-   "end_ts": 1796101140,
-   "q": "Will ByteDance have the third highest private market valuation at the end of November?",
-   "touched": 1
-  },
-  {
-   "id": "7312230",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75962439552834779111855796437787789415955806019124279330578837244895640126197",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795878146,
-   "end_ts": 1796137200,
-   "q": "Will Ukraine win on 2026-12-01?",
    "touched": 1
   },
   {
@@ -23545,19 +23369,6 @@
    "touched": 0
   },
   {
-   "id": "7446808",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "94493151852756860047213548181811474710884936785222245215318138027779047290936",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1795993315,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Houston, TX on November 30?",
-   "touched": 1
-  },
-  {
    "id": "7350186",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -23633,19 +23444,6 @@
    "ts": 1795996902,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Houston be between 76-77°F on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7110709",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50946539864215047598782300157055027839950405855926853300482057667070817776877",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795996902,
-   "end_ts": 1796144400,
-   "q": "Norfolk State Spartans vs. Iowa State Cyclones (W)",
    "touched": 1
   },
   {
@@ -26054,123 +25852,6 @@
    "touched": 1
   },
   {
-   "id": "7446805",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "2568082575438747260239421455939217556373061299714958663923340748208300890615",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in New York, NY on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446809",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "52455212991954042911584781573187337352095829921466848028002462678199616107011",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Dallas, TX on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446810",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "61038454172237395716499314442718000889949097296508391938475979957223222936043",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Philadelphia, PA on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446811",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "19687085240769979907574018170586887431718321842307716368839044066517083949571",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Denver, CO on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446812",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "44588332832790844798182451674458800693589442454592891464423705621444855494351",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Washington, DC on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446813",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "96674190330109676287910632889230694731464465096666916582060402024739218660009",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Atlanta, GA on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446816",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "53401432006409613641114763959062413095241107615990819524987021404936693509487",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Boston, MA on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446817",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "107327554326356071831521592085973158173777666563688482317434745217380726916958",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in New Orleans, LA on November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7446818",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "88583956950501853541661001824561078452722200495959931846130932701616375062395",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796043721,
-   "end_ts": 1796151600,
-   "q": "Will it rain in San Francisco, CA on November 30?",
-   "touched": 1
-  },
-  {
    "id": "7340431",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -26844,19 +26525,6 @@
    "ts": 1796050928,
    "end_ts": 1796151600,
    "q": "Leyton Orient FC vs. Peterborough United FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7446806",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "104343903115370222851782470976385547711606050408950763402149904351900295421633",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796151600,
-   "q": "Will it rain in Los Angeles, CA on November 30?",
    "touched": 1
   },
   {
@@ -29447,19 +29115,6 @@
    "touched": 1
   },
   {
-   "id": "7478896",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "89804573846559097688087816441406807789200823512596193145150403017978055238858",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796065320,
-   "end_ts": 1796144400,
-   "q": "Holstein Kiel vs. 1. FC Köln: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "7342117",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -30240,708 +29895,6 @@
    "touched": 1
   },
   {
-   "id": "7470996",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "111551647434654437719187699026840228800971796196309326342656206022168996856626",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "Moussa Diabaté: Points O/U 19.5",
-   "touched": null
-  },
-  {
-   "id": "7475563",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "69196187080506229234953521304812356968032292517354132161122178370274435878071",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Wizards (-14.5)",
-   "touched": null
-  },
-  {
-   "id": "7475593",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "16608803700978419253832275126394372084903801070334506034236284758297006474575",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Hornets (-17.5)",
-   "touched": null
-  },
-  {
-   "id": "7475595",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "108084565855898111246670271589573073306782409216427039178332024159054330300303",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Nuggets (-14.5)",
-   "touched": null
-  },
-  {
-   "id": "7475618",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "77472679778147210613396301031191716430391742442991614082862007738846230130617",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Wizards (-16.5)",
-   "touched": null
-  },
-  {
-   "id": "7475620",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "37628462375531738816760856017580047939958837738265763751150815016003678342241",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Pistons (-17.5)",
-   "touched": null
-  },
-  {
-   "id": "7475633",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "13748526271687785153118950069855267595197949893793591798555619741065272974403",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Hornets (-19.5)",
-   "touched": null
-  },
-  {
-   "id": "7475647",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "103727198159643202133473641400068765851024249139340695766434975827338549977393",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "1H Spread: Nuggets (-16.5)",
-   "touched": null
-  },
-  {
-   "id": "7477352",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "10298636323143670132651131894818635525687763365163039602038774420858401751569",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796083200,
-   "q": "Grayson Allen: Assists O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7399556",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "78932253018267053930506760562406758266314304476849601350706135332351645226933",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796087700,
-   "q": "Counter-Strike: Falcons Force vs OLDBOYS- - Map 2 Winner",
-   "touched": null
-  },
-  {
-   "id": "7399576",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "48662747660735668902378234992052904134038630585464316997604551312022564931830",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796084100,
-   "q": "Counter-Strike: Spirit Academy Green vs Diamant Esports - Map 2 Winner",
-   "touched": null
-  },
-  {
-   "id": "7456383",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75903118784314965740731349671943668125729240602359803472166489132767245468643",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796090400,
-   "q": "Spread: Arizona State Sun Devils (-45.5)",
-   "touched": null
-  },
-  {
-   "id": "7466432",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "63893830026832867317281765474893290668402089196019129349588744347100235566267",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796085000,
-   "q": "Thunder vs. Nets: O/U 199.5",
-   "touched": null
-  },
-  {
-   "id": "7466604",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "65031706963330246241024650763255058693333671860740915972474621732366845733485",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796087700,
-   "q": "Counter-Strike: eSuba vs Y23 (BO3) - ESEA Advanced Europe Playoffs",
-   "touched": null
-  },
-  {
-   "id": "7469133",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "85894825995725925088486650243395428471828647213126470791427878170790022790430",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796086800,
-   "q": "Spurs vs. Bucks: O/U 201.5",
-   "touched": null
-  },
-  {
-   "id": "7469892",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "59214774956360417556868006715306653617348858080659015464765123694930880790356",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Pelicans vs. Kings: O/U 204.5",
-   "touched": null
-  },
-  {
-   "id": "7469896",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "88635318054858206041001191718983834917640893389480761442712025430524302431340",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Pelicans vs. Kings: O/U 202.5",
-   "touched": null
-  },
-  {
-   "id": "7470292",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "80568729434302181441360693087182567934011706885602929723448623917998862259271",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: Points O/U 9.5",
-   "touched": null
-  },
-  {
-   "id": "7470295",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "76333011876197745805958058909064515518688814082365550639668807557111899212463",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Rebounds O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7470306",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17870587777383026926472868164479376848585105948216990289517939179942182133421",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796085000,
-   "q": "Tari Eason: Points O/U 19.5",
-   "touched": null
-  },
-  {
-   "id": "7470307",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48848902424872763769993692080393855265964709073425288378056867958353130795409",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: Rebounds O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7470336",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "12983152329317081490430752576240733504280495180631631470592128014514524178004",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796085000,
-   "q": "Austin Reaves: Rebounds O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7470376",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "106816336139844495564310803418664083970884345221633586325423549353834578442940",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Assists O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7470379",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "92415301325853966218982092027306938475442112118571480491070094854700360922195",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7470382",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50053427574794491407059335966709005783973520814528142152678691165095925088117",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7470385",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "86252769048886288919746640909276616329408867134792415605795322118445408953408",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7470388",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "101200466766950411431331289059345751155505531995881187066093724932371450936692",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7470391",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "633369207280070546344953516077161031731926999113729907108712825896376081605",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7470394",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "36354264066856251814319146315405047945183132240417217841185945996666851188761",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7470406",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "13603207605796672529805556579320401646143801291691864082364609977233812291529",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: Steals O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7470409",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17112555087198418700636845787113326380572295520702462232477067750233018629253",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: Steals O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7470412",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "21900217405254525008052325620355477040567480944417579174097843576386203740954",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: Steals O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7470505",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95719356908573081601964158966708780927679940157719147291147847567296353957797",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796085000,
-   "q": "Jake LaRavia: Points O/U 14.5",
-   "touched": null
-  },
-  {
-   "id": "7470626",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "53375919182345612049175389266350201373982665115862152465238865326385289194375",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Rebounds O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7470630",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "64983418450185331967778415984784695522153795211627199767519561926353959479558",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Rebounds O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7470634",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "27143066820093848747857184405944651539916800452310137457520628009095812560984",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Rebounds O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7470650",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "30550644374880275175954420363879780901570330955197387351819647580411415806805",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Yves Missi: Rebounds O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7470662",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "89263325128727600012556885042378778047839473167315654458698834218831971257110",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Yves Missi: Rebounds O/U 11.5",
-   "touched": null
-  },
-  {
-   "id": "7470702",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "36006151062420879976058717501608467556465450064676848715641966804480988843481",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Steals O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7470706",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "100091951323480299684724397350192712215308405425136236537435376136496691380891",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Steals O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7470710",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "61140490797611595662126826420728437220468523586587707719411895247264003241769",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Steals O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7470726",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "29474959352005042071619407093252850801827586414228116318989278578786384355152",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Yves Missi: Blocks O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7470730",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "61988312532640682104036739091926216949380640272717918062049676528155351272655",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Yves Missi: Blocks O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7470734",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "45978841414158183362931032808656808198876454130201200309125931831572005556016",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Yves Missi: Blocks O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7470802",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "27295119718895860717749737401966820121291497973945460398683459989146985701508",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: Points O/U 29.5",
-   "touched": null
-  },
-  {
-   "id": "7470806",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "47568444094515691441653813380198558479092237747901994898080639046654178333708",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7470810",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "73059717949108733865112274393786048836918454648006069114890352640367303108727",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Trey Murphy III: 3-Pointers Made O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7471035",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "74234873902858495721006272148866575295489147844546462606207490810118596596979",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: 3-Pointers Made O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7471037",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "45253979533733655442972343424577007190062609603519229449895354725001723364783",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: 3-Pointers Made O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7471039",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "29497112575014293721756227673539677342021801295460623623666260737188060269835",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: 3-Pointers Made O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7471307",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8074785376461701450389504124246448055477076126797748479513072577046300596585",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: 3-Pointers Made O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "5167096",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "40614145059160948155139270982772531966634189827090530145423778644156391759889",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be between $1.25T and $1.50T at the end of November 2026?",
-   "touched": null
-  },
-  {
-   "id": "6172228",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "11085404959497989467229388439617559878098317588550293603570928532170674098748",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796101199,
-   "q": "Will Opendoor Technologies Inc. (OPEN) hit (LOW) $1.00 in November?",
-   "touched": null
-  },
-  {
-   "id": "6594197",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "90222658905859036532054597620739948766811423622106778259279990717049711674297",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796101140,
-   "q": "Will Microsoft be the second-largest company in the world by market cap on November 30, 20",
-   "touched": null
-  },
-  {
    "id": "7445555",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -30952,7 +29905,7 @@
    "ts": 1796072520,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Denver be between 48-49°F on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7445556",
@@ -30965,46 +29918,7 @@
    "ts": 1796072520,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Denver be between 50-51°F on December 1?",
-   "touched": null
-  },
-  {
-   "id": "6646158",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "32937692999047721982590467075078324064564078834445006380944061888446602561683",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796137200,
-   "q": "Will JOLTS Job Openings be between 7.7M and 7.8M in October?",
-   "touched": null
-  },
-  {
-   "id": "7478854",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "96033843824300639840987153676470206563958924875595442685035429280130789986365",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796144400,
-   "q": "VfB Stuttgart vs. SG Dynamo Dresden: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7478888",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "82363093444215038582045513665534671078348408935016097543186921139968314403142",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796144400,
-   "q": "Spread: Holstein Kiel (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7322345",
@@ -31017,7 +29931,7 @@
    "ts": 1796072520,
    "end_ts": 1796149800,
    "q": "SD Huesca vs. Girona FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340455",
@@ -31030,7 +29944,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Bromley FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340561",
@@ -31043,7 +29957,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Notts County FC vs. AFC Wimbledon: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340580",
@@ -31056,7 +29970,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Leicester City FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340635",
@@ -31069,7 +29983,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Burton Albion FC vs. Wigan Athletic FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340803",
@@ -31082,7 +29996,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Milton Keynes Dons FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340823",
@@ -31095,7 +30009,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Bradford City AFC vs. Milton Keynes Dons FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341798",
@@ -31108,7 +30022,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "York City FC vs. Shrewsbury Town FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341823",
@@ -31121,7 +30035,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Newport County AFC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341835",
@@ -31134,7 +30048,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Newport County AFC vs. Walsall FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341884",
@@ -31147,7 +30061,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Barnet FC vs. Rotherham United FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341918",
@@ -31160,7 +30074,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Cheltenham Town FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7342004",
@@ -31173,7 +30087,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Chesterfield FC vs. Exeter City FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7342028",
@@ -31186,7 +30100,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Crewe Alexandra FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7342029",
@@ -31199,7 +30113,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Accrington Stanley FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7342067",
@@ -31212,7 +30126,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Spread: Fleetwood Town FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7342155",
@@ -31225,7 +30139,7 @@
    "ts": 1796072520,
    "end_ts": 1796154300,
    "q": "Grimsby Town FC vs. Colchester United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7110361",
@@ -31238,7 +30152,7 @@
    "ts": 1796072520,
    "end_ts": 1796180400,
    "q": "Norfolk State Spartans vs. Seattle Redhawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7110369",
@@ -31251,7 +30165,7 @@
    "ts": 1796072520,
    "end_ts": 1796173200,
    "q": "Northern Iowa Panthers vs. Kansas Jayhawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418630",
@@ -31264,7 +30178,7 @@
    "ts": 1796072520,
    "end_ts": 1796175000,
    "q": "América de Cali vs. Millonarios FC: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418631",
@@ -31277,7 +30191,7 @@
    "ts": 1796072520,
    "end_ts": 1796175000,
    "q": "América de Cali vs. Millonarios FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418633",
@@ -31290,7 +30204,7 @@
    "ts": 1796072520,
    "end_ts": 1796175000,
    "q": "América de Cali vs. Millonarios FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418636",
@@ -31303,7 +30217,7 @@
    "ts": 1796072520,
    "end_ts": 1796175000,
    "q": "América de Cali vs. Millonarios FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469313",
@@ -31316,7 +30230,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Hong Kong be 24°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469323",
@@ -31329,7 +30243,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Shanghai be 19°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469514",
@@ -31342,7 +30256,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Paris be -1°C or below on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469516",
@@ -31355,7 +30269,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Paris be 1°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469546",
@@ -31368,7 +30282,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Jeddah be 27°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469600",
@@ -31381,7 +30295,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Qingdao be 14°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469608",
@@ -31394,7 +30308,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Qingdao be 18°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469647",
@@ -31407,7 +30321,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 31°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471092",
@@ -31420,7 +30334,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Dallas be between 68-69°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471130",
@@ -31433,7 +30347,7 @@
    "ts": 1796072520,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Chicago be between 60-61°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7324493",
@@ -31446,7 +30360,7 @@
    "ts": 1796072520,
    "end_ts": 1796239800,
    "q": "Liverpool FC vs. Sunderland AFC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7324651",
@@ -31459,7 +30373,7 @@
    "ts": 1796072520,
    "end_ts": 1796239800,
    "q": "Manchester City FC vs. Leeds United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7326601",
@@ -31472,7 +30386,7 @@
    "ts": 1796072520,
    "end_ts": 1796242500,
    "q": "Newcastle United FC vs. Manchester United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7326935",
@@ -31485,7 +30399,7 @@
    "ts": 1796072520,
    "end_ts": 1796243400,
    "q": "Spread: Club Atlético de Madrid (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7470069",
@@ -46461,6 +45375,851 @@
    "ts": 1796155321,
    "end_ts": 1796413500,
    "q": "Bologna FC 1909 vs. AS Roma: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7474281",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "79169239906699399491939907031548258174920533296907312233335364889345761842372",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796162400,
+   "q": "Gold (XAUUSD) Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7487712",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "869444781633299865932069331060261009619130705246915674422766343843320168449",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796159100,
+   "q": "BNB Up or Down - December 1, 4:00PM-4:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7487716",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "453046108862583096217895108168313291030724305790199175598860959014308544513",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796159100,
+   "q": "Solana Up or Down - December 1, 4:00PM-4:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7487725",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "540186274698258609916927658148581245313475715260812604752640199398361399297",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796159100,
+   "q": "Dogecoin Up or Down - December 1, 4:00PM-4:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7487740",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "789323896820427362005190083439937333048557328030330956527168215822901444609",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796159100,
+   "q": "Ethereum Up or Down - December 1, 4:00PM-4:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7492116",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "69923466467761789173468030435406681265152027244700730181858249878221128001449",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Jarrett Allen: Points O/U 24.5",
+   "touched": null
+  },
+  {
+   "id": "7493249",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "24709014591678890265977047399481948114229091840137207237846392478053677589270",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Map Handicap: BAKS (-1.5) vs Spectre Esports (+1.5)",
+   "touched": null
+  },
+  {
+   "id": "7496129",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "3418776655865303466361756026681191858132350820876017928519565921116178005525",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Taylor Hendricks: Points O/U 19.5",
+   "touched": null
+  },
+  {
+   "id": "7496566",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "18428370118911088734839670831842673515406905838200490442364983833960527669570",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Jaylon Tyson: Assists O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7496798",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "48329887625461992474742825153662454276338232658607045016363468100042986403714",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Jaylon Tyson: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7496822",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "22030445522105655537851663412137614015192230393445420064913192064137677912349",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Peyton Watson: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7498921",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "33556797193401606168464123594361765024386862630836987262863747179090668677505",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796169600,
+   "q": "Kelly Oubre Jr.: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7477976",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "80066621020442513292548787575774099023483356836637061375733528955197206344552",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796180400,
+   "q": "Spread: Ducks (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7481149",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "99107772251875686249766207271816828306307661541287755459087998418990314211108",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796180400,
+   "q": "Spread: Warriors (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "7481553",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "84522870212044104603229899854118911892195069333407784575498652255671199964086",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796173200,
+   "q": "Spread: Knicks (-35.5)",
+   "touched": null
+  },
+  {
+   "id": "7487858",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109049379909204355316473538341153574627254545191716706756738291226167535483046",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796175000,
+   "q": "Spread: Rockets (-32.5)",
+   "touched": null
+  },
+  {
+   "id": "7494210",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "37694352902313815835276051191178638884123802971987644060844059506506380430192",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796176800,
+   "q": "Dillon Brooks: Assists O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7495791",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "9771546739503976468612099898721244415497375800276429429863109515398533856771",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796176800,
+   "q": "Devin Booker: Rebounds O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7495800",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "31339988377083637787039790167879825003016004752024476293737807060611923747807",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796176800,
+   "q": "Brook Lopez: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7495803",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "108744782547029406783753499789504082849539767566976994366055937165340854780300",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796176800,
+   "q": "Derrick Jones Jr.: 3-Pointers Made O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7494420",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "782769565637090765945127433008457087532816192808914964385737710462729977857",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796187600,
+   "q": "Will Ethereum reach $1,750 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7503314",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "27915114546867745780398925056756536258832395380696301880818358728894937654845",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796184000,
+   "q": "Jonathan Kuminga: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7505002",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "100744772669259710387456439071763384155370598760299101303266588942647595290703",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796187540,
+   "q": "Will ohnePixel finish GTA VI by December 1?",
+   "touched": null
+  },
+  {
+   "id": "7469662",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "62096192400164816024823457939348779780799266028396563372276403970854709205511",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Hong Kong be 21°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469663",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "78783471143347294270234685931180796055802921251782965936991342647219864657858",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Hong Kong be 22°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7472582",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "104311580950776459885473105231502260582237752465081318603520665453792703995623",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Los Angeles be between 70-71°F on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7510819",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "40774671676912629131695355039758500709413803869159795979125126711068049311613",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796230800,
+   "q": "Spread: 1. FC Kaiserslautern (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7321550",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "5921754181396392242170039860563385544015292206735710639899049829759591620274",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796241600,
+   "q": "Arosa SC vs. RC Celta de Vigo: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7321624",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "4393027532669194124037116567289911348794351080593573750603394019823841742632",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796241600,
+   "q": "Sestao River Club vs. Villarreal CF: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7321693",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "68587738108469259671116733901804836869751226987214209853865810575727075808798",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796238000,
+   "q": "Spread: Real Valladolid CF (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7321791",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "108050014540973274912379322455814074983660420112216047742965208295766895886061",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796238000,
+   "q": "CD Eldense vs. CD Tenerife: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7326540",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "19866937246338122665920508326630428029816580203495355743993498245989844276452",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796242500,
+   "q": "AFC Bournemouth vs. Brighton & Hove Albion FC: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7327858",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "17533641710048207048610332974221785157742940756882253847443701666540161959574",
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796242500,
+   "q": "Newcastle United FC vs. Manchester United FC: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7327901",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "62061935386369041449453963897570078438674517565390467133984481669435218953199",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796242500,
+   "q": "AFC Bournemouth vs. Brighton & Hove Albion FC: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7328026",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "7858428579238137856719686119519841539027788114479353125489458693348822097919",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796242500,
+   "q": "1st Half Spread: Brentford FC (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7328043",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "93489142401227807196548596675432848975250207151484475617078754036852347386713",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796243400,
+   "q": "1st Half Spread: Club Atlético de Madrid (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7437441",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "96490483810486468321948153806948480486563802089447340509071102393740689511014",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796240700,
+   "q": "Falkirk FC vs. Motherwell FC: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7453856",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109214287459613378232153912896568458417191513362261748375209781462450698634309",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796241600,
+   "q": "Spread: US Cremonese (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7335345",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "67114689395081066571345586936949714799359009291781377650855968539121474968926",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796252400,
+   "q": "Spread: CA Platense (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7448705",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "78007561581544518620663601857402228058764013797620748162475665260986635328609",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796257800,
+   "q": "Spread: CA Mineiro (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7449287",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "49730027075626215133741837207024120363416033774541852780496414547509756928146",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796261400,
+   "q": "Atlético Nacional vs. Independiente Santa Fe: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7449290",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "49310616246838807165113423301334411703260349694118493488033846568617431942861",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796261400,
+   "q": "Atlético Nacional vs. Independiente Santa Fe: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7449293",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "21261896228304820284035394179537665185984147970387639943673494049644498238953",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796261400,
+   "q": "Atlético Nacional vs. Independiente Santa Fe: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7495204",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "979712808047247623617053624553108274238936750626146821714284720939214045697",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Lucknow be 22°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495265",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "949208215721715528674694975826905757316582737680196665279132195517817161729",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Shanghai be 24°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495280",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1258133516003723466723080873987506671750624931891580149157562329437090873601",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Milan be 2°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495281",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1258133516003723466723080873987506671750624931891580149157562329437090873857",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Milan be 3°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495282",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1258133516003723466723080873987506671750624931891580149157562329437090874113",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Milan be 4°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495308",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1252830437872173403065623029301267548849411258367120306027016488975060697601",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Taipei be 27°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495366",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1044073443663778857947678479529460076345886873761942431534730509661522362369",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Chengdu be 14°C or below on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495520",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "955501503293421743022691021628210964202252065106499239249049742095914369025",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the lowest temperature in Seoul (Incheon) be -2°C or below on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495551",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1061026827586164816378049099374550312702879656573743115337687131142058150145",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Karachi be 33°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495563",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1108745836978620603345677678094773815314080910449008820863093536975354855681",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Manila be 27°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495565",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1108745836978620603345677678094773815314080910449008820863093536975354855937",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Manila be 28°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495573",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1108745836978620603345677678094773815314080910449008820863093536975354857729",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Manila be 35°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495630",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "951830462970700865969727511533554285301460636328552538310710970546814716161",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the lowest temperature in Shanghai be 18°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7498477",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1253116437748037898020122021922728348409332340812566548846811216953531696897",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Dallas be between 74-75°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7379459",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "76875577943495526942353877141200959324195500440637217148590847347879674985787",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796414400,
+   "q": "Deportivo Alavés vs. RCD Espanyol de Barcelona: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7405011",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "46917863125286175308418931404442324942421065258943656158134507742871240170153",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will Apple (AAPL) close at >$380 on the final day of trading of the week of Nov 30 – Dec 4",
+   "touched": null
+  },
+  {
+   "id": "7405075",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "41410177691322273636157014596247833006135841975017839752257212257042448279671",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will Amazon (AMZN) finish week of November 30 above $225?",
+   "touched": null
+  },
+  {
+   "id": "7405087",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "88780049514136833579121188432621067105576634734929366981503319088595398612119",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will Amazon (AMZN) finish week of November 30 above $240?",
+   "touched": null
+  },
+  {
+   "id": "7405124",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "30930194700017641522281615717506518720532862315918054465536773168645705615189",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will Google (GOOGL) close at $260-$265 on the final day of trading of the week of Nov 30 –",
+   "touched": null
+  },
+  {
+   "id": "7405300",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "56755783900478732015045178359901493418493534466028726324309864589503939486094",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will NVIDIA (NVDA) finish week of November 30 above $135?",
+   "touched": null
+  },
+  {
+   "id": "7405352",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "114323072712983019207935229737244259588794726647320304316328833995395150934128",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will Netflix (NFLX) close at $90-$100 on the final day of trading of the week of Nov 30 – ",
+   "touched": null
+  },
+  {
+   "id": "7405691",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "107629673771093935478348681710762601176587899329818950452134376234693197467895",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796158937,
+   "end_ts": 1796418000,
+   "q": "Will South Korea ETF (EWY) hit (LOW) $130 Week of November 30 2026?",
    "touched": null
   }
  ]

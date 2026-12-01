@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.3 de 28 | corridas: 438
-- Capital inicial: $1,000.00 | valor actual: $841.14 | P&L: $-158.86 (-15.89%)
-- Efectivo libre: $2.61 | en ordenes abiertas: $82.48 (1) | en posiciones: $761.67 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.3 de 28 | corridas: 439
+- Capital inicial: $1,000.00 | valor actual: $840.16 | P&L: $-159.84 (-15.98%)
+- Efectivo libre: $1.07 | en ordenes abiertas: $84.02 (1) | en posiciones: $761.67 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 870 colocadas, 388 llenadas, 382 tocadas sin llenarse (sorteo 30%), 99 expiradas
+- Ordenes virtuales: 871 colocadas, 388 llenadas, 383 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,31 +40,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $84.56 | 95.0c | 95.0c | deportes_previo |  | Will SC Genemuiden win on 2026-12-01? |
 | $84.68 | 96.9c | 91.5c | deportes_previo |  | Spread: Wales (-1.5) |
 | $84.56 | 97.9c | 97.0c | cripto_cierre |  | Microsoft (MSFT) Up or Down on December 1? |
-| $84.66 | 99.6c | 99.6c | deportes_previo |  | Vassar Brewers vs. Bryant Bulldogs |
+| $84.66 | 99.6c | 98.5c | deportes_previo |  | Vassar Brewers vs. Bryant Bulldogs |
 | $84.68 | 98.9c | 98.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $84.68 | 96.4c | 97.0c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
-| $26.10 | 99.8c | 99.8c | otros_cierre |  | Will Adin Ross finish GTA VI by December 1? |
+| $26.10 | 99.8c | 99.6c | otros_cierre |  | Will Adin Ross finish GTA VI by December 1? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 24033 | abiertas: 2252 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 24118 | abiertas: 2232 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6244 | 98.80c | 98.94% | +0.14 pts | -0.11 a +0.40 | 66 |
-| clima_cierre | tocadas | 5820 | 98.83c | 98.87% | +0.04 pts | -0.23 a +0.31 | 66 |
+| clima_cierre | todas | 6255 | 98.80c | 98.94% | +0.14 pts | -0.11 a +0.40 | 66 |
+| clima_cierre | tocadas | 5831 | 98.83c | 98.87% | +0.04 pts | -0.23 a +0.31 | 66 |
 | cripto_cierre | todas | 2974 | 98.56c | 98.42% | -0.14 pts | -0.59 a +0.30 | 47 |
 | cripto_cierre | tocadas | 2691 | 98.62c | 98.25% | -0.37 pts | -0.86 a +0.12 | 47 |
-| deportes_previo | todas | 11035 | 98.05c | 97.20% | -0.84 pts | -1.15 a -0.54 | 327 |
-| deportes_previo | tocadas | 10774 | 98.09c | 97.18% | -0.90 pts | -1.21 a -0.60 | 322 |
-| otros_cierre | todas | 3289 | 99.02c | 98.57% | -0.44 pts | -0.85 a -0.04 | 47 |
-| otros_cierre | tocadas | 2842 | 98.93c | 98.35% | -0.59 pts | -1.05 a -0.12 | 47 |
+| deportes_previo | todas | 11091 | 98.05c | 97.21% | -0.84 pts | -1.14 a -0.54 | 328 |
+| deportes_previo | tocadas | 10829 | 98.09c | 97.19% | -0.90 pts | -1.21 a -0.60 | 323 |
+| otros_cierre | todas | 3307 | 99.02c | 98.55% | -0.47 pts | -0.87 a -0.06 | 48 |
+| otros_cierre | tocadas | 2853 | 98.93c | 98.32% | -0.61 pts | -1.08 a -0.14 | 48 |
 | post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
 | post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 24033 | 98.36c | 97.92% | -0.44 pts | -0.61 a -0.26 | 518 |
-| TOTAL | tocadas | 22545 | 98.37c | 97.81% | -0.57 pts | -0.75 a -0.38 | 513 |
+| TOTAL | todas | 24118 | 98.36c | 97.92% | -0.44 pts | -0.62 a -0.26 | 520 |
+| TOTAL | tocadas | 22622 | 98.38c | 97.81% | -0.57 pts | -0.76 a -0.38 | 515 |
 
 Peores casos del registro sombra:
 
