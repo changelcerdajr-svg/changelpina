@@ -107,27 +107,6 @@
    "end_ts": 1796108400.0,
    "hours": 0.04,
    "liq": 681
-  },
-  {
-   "oid": "7476359-1796137319",
-   "id": "7476359",
-   "q": "BNB Up or Down - December 1, 10:00AM-10:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1484300",
-   "side": 1,
-   "token": "783803571979989923366176932059094491695984426490030978792354451393997701121",
-   "px": 0.97,
-   "tick": 0.01,
-   "mid": 0.96,
-   "bid": 0.94,
-   "ask": 0.98,
-   "shares": 35.7921,
-   "cost": 34.7183,
-   "ts": 1796137319.635988,
-   "end_ts": 1796137500.0,
-   "hours": 0.05,
-   "liq": 868
   }
  ],
  "positions": [
@@ -302,7 +281,9 @@
    "hours": 0.97,
    "liq": 661,
    "fill_ts": 1796137319.635988,
-   "mark": 0.999
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7487059-1796133712",
@@ -325,7 +306,32 @@
    "hours": 1.3,
    "liq": 8366,
    "fill_ts": 1796137319.635988,
-   "mark": 0.999
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7476359-1796137319",
+   "id": "7476359",
+   "q": "BNB Up or Down - December 1, 10:00AM-10:05AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1484300",
+   "side": 1,
+   "token": "783803571979989923366176932059094491695984426490030978792354451393997701121",
+   "px": 0.97,
+   "tick": 0.01,
+   "mid": 0.96,
+   "bid": 0.94,
+   "ask": 0.98,
+   "shares": 35.7921,
+   "cost": 34.7183,
+   "ts": 1796137319.635988,
+   "end_ts": 1796137500.0,
+   "hours": 0.05,
+   "liq": 868,
+   "fill_ts": 1796140937.239271,
+   "mark": 0.97
   }
  ],
  "closed": [
@@ -16931,12 +16937,25 @@
    "placed": 1,
    "shadow_open": 2413,
    "shadow_closed": 31
+  },
+  {
+   "ts": "2026-12-01T16:03:50Z",
+   "equity": 835.52,
+   "cash": 0.0,
+   "orders": 5,
+   "positions": 9,
+   "closed": 370,
+   "scanned": 16698,
+   "candidates": 914,
+   "placed": 0,
+   "shadow_open": 2201,
+   "shadow_closed": 264
   }
  ],
  "halted": false,
  "stats": {
   "placed": 854,
-  "filled": 378,
+  "filled": 379,
   "expired": 94,
   "touched_not_filled": 376
  },
@@ -17540,97 +17559,6 @@
    "touched": 1
   },
   {
-   "id": "5167092",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "90314635354631046260916093359974114483743118012428991107816572594818893827533",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be less than $500B at the end of November 2026?",
-   "touched": 0
-  },
-  {
-   "id": "5167093",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "33720605480713501776672459473946904947128659701332212611452778008803177313869",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be between $500B and $750B at the end of November 2026?",
-   "touched": 1
-  },
-  {
-   "id": "5167094",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "67772728779819156504571297111632360254108360630530539210935412615969579009134",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be between $750B and $1.00T at the end of November 2026?",
-   "touched": 1
-  },
-  {
-   "id": "5167097",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "50816646969334047787944558127910426882613295642588587599086809766782581424957",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be between $1.50T and $1.75T at the end of November 2026?",
-   "touched": 1
-  },
-  {
-   "id": "5167098",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "44508696345414122800091962027367405129237904625965515515307406841885206216450",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be between $1.75T and $2.00T at the end of November 2026?",
-   "touched": 1
-  },
-  {
-   "id": "5167099",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "102666639727900176966135805102972690707281326755220371112755403254694711738612",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be between $2.00T and $2.25T at the end of November 2026?",
-   "touched": 1
-  },
-  {
-   "id": "5167100",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "113889528088198790565044311776940623200793647767333566638746816279758578835499",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic’s valuation be at least $2.25T at the end of November 2026?",
-   "touched": 1
-  },
-  {
    "id": "5180567",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -17642,19 +17570,6 @@
    "end_ts": 1796101140,
    "q": "US-Canada diplomatic agreement to lower tariffs by November 30?",
    "touched": 0
-  },
-  {
-   "id": "5238378",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "94022315586241041458927965964666687948200923787096588571721667844954505668060",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will the USS George H.W. Bush be in CENTCOM on November 30, 2026?",
-   "touched": 1
   },
   {
    "id": "5238399",
@@ -18073,19 +17988,6 @@
    "touched": 1
   },
   {
-   "id": "6600816",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "66666121210771095495438750362242335776767513193875623702408300925329456411461",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic's valuation hit (HIGH) $1.825T by November 30?",
-   "touched": 1
-  },
-  {
    "id": "6600817",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18096,19 +17998,6 @@
    "ts": 1795842115,
    "end_ts": 1796101140,
    "q": "Will Anthropic's valuation hit (HIGH) $1.75T by November 30?",
-   "touched": 1
-  },
-  {
-   "id": "6600818",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "85000833853172248961128784633774813612795025498615796863102126604120655250904",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795842115,
-   "end_ts": 1796101140,
-   "q": "Will Anthropic's valuation hit (HIGH) $1.6T by November 30?",
    "touched": 1
   },
   {
@@ -19269,331 +19158,6 @@
    "touched": 1
   },
   {
-   "id": "7282350",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "47408712834926302419286875674672091570673318902880440374134494469101426787373",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will DeepSeek have the highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282351",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "102806838816630708431066119844183048384462499727773340177647023948696441252788",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Tencent have the highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282352",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "107587002624105357996476266097624811678364980167108397482822051167838587393887",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will OpenAI have the highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282354",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "437599449011798714342406160783189053969951604467314356437478420574991081939",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Z.ai have the highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282356",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "77302085024406418427306622620236871865506398912873323787144429341212270262816",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Xiaomi have the highest OpenRouter market share the week of November 23?",
-   "touched": 0
-  },
-  {
-   "id": "7282358",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "22670447678039505644647688888827184716661618632527774213395598178343625337614",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Nvidia have the highest OpenRouter market share the week of November 23?",
-   "touched": 0
-  },
-  {
-   "id": "7282360",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "87197408896327788309434010711864296444611323218045696249852058363516214673305",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Google have the highest OpenRouter market share the week of November 23?",
-   "touched": 0
-  },
-  {
-   "id": "7282362",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "74135320101314179833264937768571450287399632864680793717863626848075039330334",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Anthropic have the highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282363",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "19538001153422207530599522712407417249529484296057107889397274268434089530435",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will DeepSeek have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282365",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "28471605515432786048222360436013378271223659158524491414723014677167521280049",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will MiniMax have the highest OpenRouter market share the week of November 23?",
-   "touched": 0
-  },
-  {
-   "id": "7282366",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "70743526876403751719732733851565449009455915167032810443607505346922676364746",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Tencent have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282367",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "93134488124807625726581658907739842373586872402620125848757979015240765619256",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Google have the third highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282368",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "49838782348619964496968445879227314484765711430416256318775203516733365154969",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Meta have the highest OpenRouter market share the week of November 23?",
-   "touched": 0
-  },
-  {
-   "id": "7282370",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1672008860161177807815456943343978898470976539636914464183719124236011365815",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Qwen have the highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282372",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "69441750024129921639565767599498286216088825639117763977686554998662180883010",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Z.ai have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282374",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "18726769208728069833752835192567068638523178332777467997017350829183377877451",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will xAI have the highest OpenRouter market share the week of November 23?",
-   "touched": 0
-  },
-  {
-   "id": "7282375",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "8193946197521451061758889693888097511761241952257836803794229234739114064638",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Xiaomi have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282378",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "3936994772556565445187872029697908921127125528438044872721135506458173722461",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Nvidia have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282379",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "17336352027455514732735845856593841122089007535867207676064867200562360689439",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Qwen have the third highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282382",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "66609781778032631637104096311767134550701369698377821436540181833751915529537",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Google have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282385",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "108567286969606971521873751918109454415274860494081602451477758463468405344208",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Anthropic have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282386",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "112771245242280633009397810412038128935536871688191569700422101914381065824728",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will MiniMax have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282389",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "60661239358698623153094957245548389686032352610564702655005310258416836913356",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Meta have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282390",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "57652671394186176727634356389668172792670048044054534872301745471947481977726",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will Qwen have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7282391",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "93948104947731407107275504410907397733882774959010750592973688695825533922944",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795885324,
-   "end_ts": 1796144400,
-   "q": "Will xAI have the second highest OpenRouter market share the week of November 23?",
-   "touched": 1
-  },
-  {
    "id": "7314277",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -20748,19 +20312,6 @@
    "ts": 1795914109,
    "end_ts": 1796101140,
    "q": "Will the Ornn RTX 5090 Index be between $0.55 and $0.60 on November 30, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7282357",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84252021843932902829031498598352121421055535774746521774397465401743736194066",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795914109,
-   "end_ts": 1796144400,
-   "q": "Will OpenAI have the third highest OpenRouter market share the week of November 23?",
    "touched": 1
   },
   {
@@ -22116,32 +21667,6 @@
    "touched": 1
   },
   {
-   "id": "7441763",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "35110465458606118372941505800477026550748406807087362525243602867061315695296",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 10°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7441768",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "11751173060402567041823163286421662852316108986606755391789894555975624153119",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 15°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7441797",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -22324,58 +21849,6 @@
    "touched": 1
   },
   {
-   "id": "7441832",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "31407554054864046536498219661468375159220088913295187807212428495517312370172",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Tokyo be 16°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7441833",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "86820722510339438140633069149378216279229045629542107392005692762536143328505",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Tokyo be 17°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7441838",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "33403364640660446439385528317223637680816687118745982830747177102407518393749",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Tokyo be 22°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7441839",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "73120309569789085367027381700814817823426041636939867562328458694602859016834",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Tokyo be 23°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7441853",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -22490,32 +21963,6 @@
    "ts": 1795953708,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Chengdu be 23°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7442028",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "13704928859666847922525617817917776829626066645720934550205466081082973355355",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Busan be 18°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7442032",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "48440242869309167722522388586864346647289557931451743126334214876652511077062",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Busan be 22°C on December 1?",
    "touched": 1
   },
   {
@@ -22699,19 +22146,6 @@
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Manila be 27°C or below on December 1?",
    "touched": 1
-  },
-  {
-   "id": "7442250",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "105456423649552548915671528129347952247686701623800205734917360692531566507523",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795953708,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Tokyo be 15°C or higher on December 1?",
-   "touched": 0
   },
   {
    "id": "7442260",
@@ -22935,19 +22369,6 @@
    "touched": 1
   },
   {
-   "id": "7442240",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "104220086852178930458525553575190125921613828457360706588393695178226561718178",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1795957334,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Tokyo be 7°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7442253",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -23036,19 +22457,6 @@
    "ts": 1795958942,
    "end_ts": 1796014740,
    "q": "Will 22+ ships transit the Strait of Hormuz week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7441769",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "93718463938434482615496255971607341255781793997784505984422826337997800532750",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1795958942,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 16°C on December 1?",
    "touched": 1
   },
   {
@@ -23377,19 +22785,6 @@
    "touched": 1
   },
   {
-   "id": "7441762",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "33893316951190250741059989400242064990565498134128536966018437508950792013206",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1795968120,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 9°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7441803",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -23413,19 +22808,6 @@
    "ts": 1795968120,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Tel Aviv be 20°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7442026",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "38939270340685010665197633482765858873396709302069940134268458954015821545218",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1795968120,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Busan be 17°C on December 1?",
    "touched": 1
   },
   {
@@ -24700,19 +24082,6 @@
    "ts": 1795978927,
    "end_ts": 1796230800,
    "q": "Will the price of Bitcoin be between $54,000 and $56,000 on December 2?",
-   "touched": 1
-  },
-  {
-   "id": "7441767",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "69438434996277054412880117023951030837739554046845193455491662360012251612940",
-   "px": 0.967,
-   "tick": 0.001,
-   "ts": 1795982515,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 14°C on December 1?",
    "touched": 1
   },
   {
@@ -26198,19 +25567,6 @@
    "touched": 1
   },
   {
-   "id": "7441834",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "26961274494066588330599156814279708509372300145061807914815479875846780631588",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1795993315,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Tokyo be 18°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7441895",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -27121,19 +26477,6 @@
    "touched": 1
   },
   {
-   "id": "7442122",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "14790373584542874160747484258947069690893440257794623477027211266244523937147",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796014916,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 0°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7442132",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -27524,19 +26867,6 @@
    "touched": 1
   },
   {
-   "id": "7442246",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "53548433327463021048284959627511297284227511290811863060353156392801965448939",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796022115,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Tokyo be 12°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7444279",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -27794,19 +27124,6 @@
    "ts": 1796025703,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Cape Town be 21°C on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7442238",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "91892778254395068394441615995524987214918428720648274652993862530408906676723",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796025703,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Tokyo be 5°C or below on December 1?",
    "touched": 1
   },
   {
@@ -28418,19 +27735,6 @@
    "ts": 1796040128,
    "end_ts": 1796101140,
    "q": "Will Neuralink's valuation hit (LOW) $51.5B by November 30?",
-   "touched": 1
-  },
-  {
-   "id": "7441764",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "2046088592898970268899065097665722972694103657465172911969592668149989104203",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796040128,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 11°C on December 1?",
    "touched": 1
   },
   {
@@ -29448,19 +28752,6 @@
    "touched": 0
   },
   {
-   "id": "7442249",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "6962437833283623511444364854705233600875699524839504550300847334873845285303",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796047313,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Tokyo be 14°C on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7442274",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -29864,994 +29155,6 @@
    "touched": 1
   },
   {
-   "id": "7414752",
-   "rule": "post_fin_90_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "101807339900423214374410993940328127619636231314149480240240655091657367418406",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796040000,
-   "q": "Will the highest temperature in Miami be between 86-87°F on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7414777",
-   "rule": "post_fin_90_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "23668008053610291458649486758368936657653160844692192084996393376130846894017",
-   "px": 0.94,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796040000,
-   "q": "Will the highest temperature in Austin be between 66-67°F on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7415778",
-   "rule": "post_fin_90_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "105247166258408003008135252332319627262717730331753508639126993084274535931149",
-   "px": 0.92,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796040000,
-   "q": "Will the highest temperature in Mexico City be 20°C on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7339334",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67301835297230706625285944747863983256893258450878370376279977872249253154886",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796061600,
-   "q": "Academica de Coimbra vs. SCU Torreense: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7397971",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "79771470642258612459844607318446854706894543329520241893360739238022394403481",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796061600,
-   "q": "Odense BK vs. FC Nordsjælland: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "6436129",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "81887549920994738705955655226635112087163070342454896850846919210578140071405",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $280 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436133",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "48371479236654133191537487515426408152809230647143040636023631276109214189543",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $290 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436190",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "109870558815111781499823437988022906025970358947547347507474447165270020269197",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $465 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436202",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "55683559507409746167044447572138343196153448786880739351905085499727467420801",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $510 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436206",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "80286326152000147447464408713454309865912904560451090684364269236686682314053",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $525 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436211",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "37814410758311151207933058939521072599939232757417702099864243401280415520144",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $540 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436236",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "92345635637315551962518610522751701765337119496135547989894045457512821627234",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $180 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436238",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "43656208521367887041361166154109711556274033324073592835695665325584603371781",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $190 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436243",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "75349499962356504164277940194834187700624500380024450702749345359473071089569",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $200 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436247",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "11228969143540110576418797745811132703615008583162495238405115858553094764585",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $210 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436264",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "50607288082628290749770691633861232795910056925804057714135512957598421564612",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $250 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436272",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "25803645939868328632806615755697076273470476826170659008126759421286444393173",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $270 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436276",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "109926042598780523919544567869298243197931256187047355378669580444823776302451",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $280 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436288",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "84276622451730033998095593003057462848754756435163218274289574697356395094670",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $220 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436291",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "82838459819473844080168705618892517134659726648174000026610903365423149267330",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $230 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436294",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "3810941677730680723868184533837275985719752993807878694877124404464355711046",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $240 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436298",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "98986264552524326805580794606000018305147470239351100607694316288906108797190",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $250 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436302",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "3722187557613817303564297979395955035743035211968958648999527997830311224880",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $260 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436306",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "69890050234791465066685061121876674230436198102078607180302262246176121627760",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $270 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436318",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "108857535973497395728177887937665070042651306878871574459076090908186600332104",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $300 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436325",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "105161498144244063127865011387831440883156314296805570702767611111476136255132",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $320 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436328",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1975976221291511770005309062987535574972586570508736610615561759561874550713",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $330 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436341",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "35124139622402142295846264255498018631246159319232362305153528303260714284413",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $520 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436344",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "19674741343530456819790324212210585936370775836174906772137330948832762865230",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $540 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436351",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "34422564856537582898059138179003957552759342073898518975742963894167618289881",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $580 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436354",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "103457169140282185953420082739472386636329927052534617992815133318553477042605",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $600 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436367",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "72722063271173075778225355571708867395390165032619683358088607488685131460051",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $660 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436371",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "85574837701315505763000460472828362096198239980015471012278457910396864277434",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $680 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436375",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "57094129048974142633141240298525802225903431843717467266748300048712187158242",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $700 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436419",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "42057658619153724507521622435261118719808466406897988007779584051875645089502",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $430 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436424",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "70333805562619132257658810419452272155421545968582590559416551409392477904003",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $440 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436446",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "16589716740200375330196972540873986900605612102239175250095290396574318595554",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will NVIDIA (NVDA) close above $160 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436492",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "96707182730700972167241697960205105664470871963596675308496197413679141254553",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Netflix (NFLX) close above $10 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436495",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "38389246241180328961110278242307528989980986669492586844236553308099699811420",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Netflix (NFLX) close above $20 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436496",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "15514855997389933235758061078756431576367029244389108764728520583189033176904",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Netflix (NFLX) close above $30 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436499",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "57600333964574162405404130837763909440452903099252387246415852400829261011973",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Netflix (NFLX) close above $40 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436501",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "114595917241417443888557313754416733781193131740704349039350215338132573916614",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Netflix (NFLX) close above $50 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436505",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "63161816869227039016008490347802449899039008657905333224256601657479688319576",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Netflix (NFLX) close above $70 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436547",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "101833628600520718631926889934106899582253010864359022982479196394707515110907",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $178 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436551",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "38310282305009621120933355220349633027869717080164539063509856042636412591892",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $182 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436553",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "110317255687731077276164184975683643829441039648005751809679760654165502972093",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $184 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436556",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "40095815341411319433131816457634483564486366963387815614830114916129514007303",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $186 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436558",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "8467079431035863468437336599083554041708226964791957976524840255110579099028",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $188 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436559",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "498337428072391191994977943338019263828882979488280435170180575004585013435",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $190 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436561",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "90042375840250791810112748189546042431081992692034584030082689376959258407147",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $192 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436563",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "94598865999383755497430894618690031916941787318756618467148394524170643424312",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $194 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436567",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "56697547218481233979237761831570196336637378330896797725791793246744009795560",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $196 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436627",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "82689945025832214747094048272041094553654383916755722381422540517971217661540",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Micron (MU) close above $760 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436631",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "98175310402731140716927446009046996286282917109387778498235634596150902078086",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Micron (MU) close above $780 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436635",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "91917054261604905444091523587610535147150778484710240894105585758184300166031",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Micron (MU) close above $800 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436639",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "546310114210758451361033603594278379450011843032625692349776186163269209053",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Micron (MU) close above $820 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436643",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "104790691919734331368688769995283880781716863362097567219640774703260699422510",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Micron (MU) close above $840 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436647",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "6475148897175921947184202940966680695885816245412116724510456133210227048600",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Micron (MU) close above $860 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436703",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "60074985993026613158815670179304283233409861334976229018740707566332626576635",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will SpaceX (SPCX) close above $150 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436705",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "48097252621563792168669254954472786354978335337904885775845330854676194321448",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will SpaceX (SPCX) close above $160 end of November?",
-   "touched": null
-  },
-  {
-   "id": "7267430",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "25068880017216953950902885137582722966860884166778899438604153282758386017488",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796067900,
-   "q": "Cagliari Calcio vs. AC Milan: 1st Half O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7267442",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "86697745790475668988699773199107265401115887457397257465961446043286933002643",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796067900,
-   "q": "Cagliari Calcio vs. AC Milan: AC Milan O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7390988",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "45146320863651993091268670393762196067517362778592708535165449577407707035940",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Google (GOOGL) Up or Down on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7390993",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "21999144248091219336427553086682993577599716308231625602944060163677640871742",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $365 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7390994",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "24436205534621444561940332569083646717283878796112919453557950415121043534582",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $370 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7390996",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "52112955674469653386901150359168112801527280582094057317379970998825459441944",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $480 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7390999",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "45307265773445394664228890982051981332524351451331746215388115015200891947599",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $510 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391000",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "33752783086613767662559980296224286267584236347901301348887380788695984742573",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Microsoft (MSFT) close above $520 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391002",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "86630631126445070380384601169953617663771301613883234770305163428127164939252",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $240 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391004",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "85420077851069602528478753629832613057832597085432594427304214624463118452075",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $245 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391005",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "61923698462326397203049762753648707048753690956021364354266766965417037046414",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Amazon (AMZN) close above $250 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391009",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "25560351974562258042959058735982843463837206557895693181902632851566387219345",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $270 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391016",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "92494347313291815088970412745993102302273183960432596214722650432252252905947",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $610 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391024",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "53172193151411478958119623965403122058482743857488346537548743858905807712824",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $370 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391025",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "87230282774654255397353767529814154380374188023328882516391912728430351244082",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $380 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391045",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "60090336178903243669615211357127356106451120695606582499504067166760452815188",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796072400,
-   "q": "EWY (EWY) Up or Down on November 30?",
-   "touched": null
-  },
-  {
    "id": "7215806",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -30862,98 +29165,7 @@
    "ts": 1796050928,
    "end_ts": 1796083200,
    "q": "Will Okta (OKTA) Q3 cRPO growth be 15.5% or more?",
-   "touched": null
-  },
-  {
-   "id": "7472019",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "24065760979101995162203574281538801867549353650455651955848953224194286354448",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796083200,
-   "q": "Brandon Miller: Assists O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7472022",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "111072125674709629925848665062719052926982493144928754892297245622753939320669",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796083200,
-   "q": "Sion James: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7472242",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "107116420066096951954404057157550347300764025092860235426836406876506250321651",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796083200,
-   "q": "Christian Braun: Points O/U 24.5",
-   "touched": null
-  },
-  {
-   "id": "7472943",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "90978638928972281171115764294800760986875515861049278032970115348551951373022",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796083200,
-   "q": "Nikola Jokić: 3-Pointers Made O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7468157",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "3365269117346313570272447693346123129043080941938183940185850244523092666133",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796085000,
-   "q": "Lakers vs. Rockets: O/U 249.5",
-   "touched": null
-  },
-  {
-   "id": "7469137",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "108231759892542688780164420619880966776259409704925692298512252245206970681194",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796086800,
-   "q": "Spurs vs. Bucks: O/U 199.5",
-   "touched": null
-  },
-  {
-   "id": "7470812",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "77907018468725136492890816580975829760809559391039055204886481044391742931002",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796085000,
-   "q": "Marcus Smart: 3-Pointers Made O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5166856",
@@ -30966,7 +29178,7 @@
    "ts": 1796050928,
    "end_ts": 1796101140,
    "q": "Will the Ornn A100 Index be between $0.75 and $1.00 on November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5166857",
@@ -30979,930 +29191,7 @@
    "ts": 1796050928,
    "end_ts": 1796101140,
    "q": "Will the Ornn A100 Index be between $1.00 and $1.25 on November 30, 2026?",
-   "touched": null
-  },
-  {
-   "id": "6171150",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "94668918447577295375894267952103558127314156525986608142277039651151630451184",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Apple (AAPL) hit (HIGH) $368 in November?",
-   "touched": null
-  },
-  {
-   "id": "6171367",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "21346338989417255026961924302571597441149691241530462285082140070774442649973",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $232 in November?",
-   "touched": null
-  },
-  {
-   "id": "6171551",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "77684329795572013353366703148125138406847854166700377869792557672320098749169",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Alphabet Inc. (GOOGL) hit (LOW) $260 in November?",
-   "touched": null
-  },
-  {
-   "id": "6171726",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "44536805286535237146066185797490173788470352986393354430931998443076548508070",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Meta Platforms, Inc. (META) hit (LOW) $540 in November?",
-   "touched": null
-  },
-  {
-   "id": "6171825",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "12789690434914472250326073344017473023942806957186893545122627731565642529106",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $330 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172055",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "11698439814396435701287645812182235113437707427164719754034178349822137553649",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Netflix, Inc. (NFLX) hit (LOW) $55 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172416",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "102411596730418929396106566337072923576191958178027092620674661206265569458722",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $900 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172434",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "81248386167564471404191398889798486058310874851328206864680991510793592797919",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $540 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172437",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "68717052080226406913935088438095330138882484946804195617128061900219088483791",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $480 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172523",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "81264379438448758968139281924783461533657861273560696228037064022708405386780",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $175 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172526",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "83823740863108353276533020168746607301168753141038669181452295966061840735829",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $170 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172527",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "31397009098663006458611110291319274060969558965148587841992247810498312712043",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $165 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172528",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "112065680298528292802721979587123871395957657907687943050712137528111916404449",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $160 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172529",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "57124527362763538470494949949977358814400491493054950658217003476247400890469",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $155 in November?",
-   "touched": null
-  },
-  {
-   "id": "6172530",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "86412998621962153434798065362727567208567860489002482229869840301688174262209",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $150 in November?",
-   "touched": null
-  },
-  {
-   "id": "6425696",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "107952702118043974014262759790603592106267332410306466296595225006474705515540",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $110 in November?",
-   "touched": null
-  },
-  {
-   "id": "6588779",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "102766881541987867493225622161335614679005116017828287331147179124610179611981",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in November?",
-   "touched": null
-  },
-  {
-   "id": "6588782",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "39110748894066557283288356503796025636566000059764469503745499073968726937007",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $320 in November?",
-   "touched": null
-  },
-  {
-   "id": "6588786",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "31713254365199260732474803787015142842249555016358726375302109080331324107365",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $186 in November?",
-   "touched": null
-  },
-  {
-   "id": "6588787",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "523711048344567658024613792262057304698463557945590378559400861877591104121",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $192 in November?",
-   "touched": null
-  },
-  {
-   "id": "6588806",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "16754052353272664121152055242884467403963129646854221865103651206451214253156",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $158 in November?",
-   "touched": null
-  },
-  {
-   "id": "6645236",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "15759481048701154657756692357951417497472166495795411743482752109814768360860",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $180 in November?",
-   "touched": null
-  },
-  {
-   "id": "6645238",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "13831936827972166350226489062665451833856616387994344224533234607763048673688",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $138 in November?",
-   "touched": null
-  },
-  {
-   "id": "6685283",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "37043963578429888655767792272510531223341497137490106007705280252108610094039",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Apple (AAPL) hit (LOW) $336 in November?",
-   "touched": null
-  },
-  {
-   "id": "6685286",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "50593214821747638673699215279428272210110697089619295833666729921882396749190",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Apple (AAPL) hit (LOW) $328 in November?",
-   "touched": null
-  },
-  {
-   "id": "6685311",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "89920373007260440078648817763120805471538764038257828249919653083172954177352",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $840 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722252",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "8408788238827196211590403920723009392951406035724340240837976610189753200236",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $555 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722273",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "109417440416897915375610118876428269745268563595742142561334037980252738775398",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $132 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722274",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "31355371205534106683167564067205394666969378736509769955917031139094213495166",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $126 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722296",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "7720751597491086523099031937059176801060880404804709293809432013819322237979",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $420 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722298",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "93656238151745386821761848753066038728762666370007747383136808050918522949831",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $360 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722320",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "70703039680746520625155067118962808888123414817065590660517142957373073932177",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $105 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722323",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "17417582078532045718560288823032560956144045066312050380432385806167870592689",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $100 in November?",
-   "touched": null
-  },
-  {
-   "id": "6722326",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "51234346738096953961530652985461359875703392130162453971269523084782110246474",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $95 in November?",
-   "touched": null
-  },
-  {
-   "id": "6753890",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75322060096639004788936229848379308217264736501407279444959825747825575762644",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Netflix, Inc. (NFLX) hit (HIGH) $65 in November?",
-   "touched": null
-  },
-  {
-   "id": "6941706",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "47354402922482965699090575030940854684714546797289058460450789715049411339173",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in November?",
-   "touched": null
-  },
-  {
-   "id": "7019035",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "35259212426877150195585129264768626819955485965388264387246429504926335509780",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $300 in November?",
-   "touched": null
-  },
-  {
-   "id": "7019044",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84584406330958240078824840576561994269065495798753288823231015366638478049825",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $80 in November?",
-   "touched": null
-  },
-  {
-   "id": "7019045",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "101649529156548677208940495408317583061581662788846616277110118794037548470194",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $64 in November?",
-   "touched": null
-  },
-  {
-   "id": "7097748",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "99232736639783670803191276923680936622524704021929627404200790215711861572725",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $75 in November?",
-   "touched": null
-  },
-  {
-   "id": "7097751",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84156902156274659859089430011082211559911266743561809386583592279025956034981",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $45 in November?",
-   "touched": null
-  },
-  {
-   "id": "7097754",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "115148687542143478394132822316811252156663373511639938337739713678758400174202",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Coinbase Global, Inc. (COIN) hit (LOW) $90 in November?",
-   "touched": null
-  },
-  {
-   "id": "7122625",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "98601711950250256772554465649737896008215594502459244022802819166904899855487",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $40 in November?",
-   "touched": null
-  },
-  {
-   "id": "7177195",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "55704865278860477802964718651276142331988015089459469866996731522615174426979",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $525 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204320",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "82173971025179485928577632087107622502998516592441673362280821946247516819743",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Alphabet Inc. (GOOGL) hit (LOW) $220 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204333",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "62567284936057116914138204387926393642387836889975674441952541955761601753902",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $114 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204351",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "44558818267511067470660245214412990204892313518939005079396368797132875225654",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $35 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204372",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1254099539736489606652470578411381224000910928616957313087404797930210515917",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $122 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204375",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "91003036278368490095972382334388545750836215160979918242108704644543378841216",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $120 in November?",
-   "touched": null
-  },
-  {
-   "id": "7234298",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "103067775748974126552578204866860634575353058168353816875229214259675781904659",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Meta Platforms, Inc. (META) hit (LOW) $560 in November?",
-   "touched": null
-  },
-  {
-   "id": "7234299",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "76693149108231818005586930959059017154297882636192528838635353072686813287493",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $345 in November?",
-   "touched": null
-  },
-  {
-   "id": "7234302",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "26282550427863856150488345382536489803047655300280079003854347152293405949633",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $144 in November?",
-   "touched": null
-  },
-  {
-   "id": "7234316",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "66155119797929430619867224165117670601414353541966767764736724326027787282910",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $118 in November?",
-   "touched": null
-  },
-  {
-   "id": "7234318",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "3742626499147100902385725903770661092398128983844666791494463598040736938795",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $116 in November?",
-   "touched": null
-  },
-  {
-   "id": "7289129",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "95460383963497032065680360280543118185659933831198874062265181163244112543016",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will NVIDIA (NVDA) hit (LOW) $136 in November?",
-   "touched": null
-  },
-  {
-   "id": "7319212",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "114868530455880168333380873737833044057891364227875797481686911179804658406287",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will NVIDIA (NVDA) hit (HIGH) $160 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351165",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "43470286811753122552176452065896994704255861121146260961406926259743336249432",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $240 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351169",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "9468476687929754384285066294396656943264157720337849523589508423492981286853",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Meta Platforms, Inc. (META) hit (LOW) $580 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351170",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "18837790255763268261421139252156524861611846918071058399965908359100166991969",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $360 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351198",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "13239687855857265139941718468415862413641929862587083441271240398108287586581",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $156 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351204",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "28399044479965190454391238389025897614157794477493888202856298800038063123868",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $240 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351206",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "99381646809845136503037163457655815243640420977147411172322275209747994318604",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $120 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351209",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "46410520520247961719455627710058985356949658205615799599058415355398777362220",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $115 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351313",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "55579144360054933794904722313987416253015324626754749573247283852737485247201",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $124 in November?",
-   "touched": null
-  },
-  {
-   "id": "7351321",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "10378106818886843927091474462071675973451866850465532822334357811822104860336",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $114 in November?",
-   "touched": null
-  },
-  {
-   "id": "7375058",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "81298357577016271116267105167982241452107252516591660706236287105377283029225",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $600 in November?",
-   "touched": null
-  },
-  {
-   "id": "7375061",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "101239077944619514558667162480422089445807717673103395035334086003265643779558",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (LOW) $125 in November?",
-   "touched": null
-  },
-  {
-   "id": "7375063",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "97929640124218097187854321166439913117943785200858614561723190040581846650543",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $128 in November?",
-   "touched": null
-  },
-  {
-   "id": "7375064",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "29676083662377989940741965250699952335468394584343091874706693253128980290272",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $126 in November?",
-   "touched": null
-  },
-  {
-   "id": "7398136",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "9492632899987216981305217454654038435161700071097368978785710860798514607472",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $132 in November?",
-   "touched": null
-  },
-  {
-   "id": "7398139",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "63782322565801639928507880040190457753404360198219893500443125874521242580941",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $130 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7441757",
@@ -31915,20 +29204,7 @@
    "ts": 1796050928,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Paris be 6°C on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7441765",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "8550693642765854399654319066003657068409730706147934751386611497758626767959",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796050928,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 12°C on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7442109",
@@ -31941,7 +29217,7 @@
    "ts": 1796050928,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Jeddah be 29°C on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7442176",
@@ -31954,7 +29230,7 @@
    "ts": 1796050928,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Qingdao be 13°C on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7445549",
@@ -31967,7 +29243,7 @@
    "ts": 1796050928,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Seattle be between 56-57°F on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340024",
@@ -31980,7 +29256,7 @@
    "ts": 1796050928,
    "end_ts": 1796142600,
    "q": "FC Dunav Ruse vs. PFC CSKA Sofia: Draw at halftime?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340025",
@@ -31993,7 +29269,7 @@
    "ts": 1796050928,
    "end_ts": 1796142600,
    "q": "PFC CSKA Sofia leading at halftime?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340505",
@@ -32006,7 +29282,7 @@
    "ts": 1796050928,
    "end_ts": 1796154300,
    "q": "Blackpool FC vs. Luton Town FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340853",
@@ -32019,7 +29295,7 @@
    "ts": 1796050928,
    "end_ts": 1796151600,
    "q": "Leyton Orient FC vs. Peterborough United FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340854",
@@ -32032,7 +29308,7 @@
    "ts": 1796050928,
    "end_ts": 1796151600,
    "q": "Leyton Orient FC vs. Peterborough United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7446806",
@@ -32045,7 +29321,7 @@
    "ts": 1796050928,
    "end_ts": 1796151600,
    "q": "Will it rain in Los Angeles, CA on November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7446815",
@@ -32058,7 +29334,7 @@
    "ts": 1796050928,
    "end_ts": 1796151600,
    "q": "Will it rain in Seattle, WA on November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7110442",
@@ -32071,7 +29347,7 @@
    "ts": 1796050928,
    "end_ts": 1796169600,
    "q": "Mississippi Valley State Delta Devils vs. Michigan Wolverines",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469237",
@@ -32084,7 +29360,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Seoul (Incheon) be 15°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469390",
@@ -32097,7 +29373,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Chongqing be 24°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469435",
@@ -32110,7 +29386,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Chengdu be 25°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469457",
@@ -32123,7 +29399,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Moscow be 0°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469474",
@@ -32136,7 +29412,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Busan be 17°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469515",
@@ -32149,7 +29425,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Paris be 0°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469582",
@@ -32162,7 +29438,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Guangzhou be 26°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469633",
@@ -32175,7 +29451,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Karachi be 34°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472799",
@@ -32188,7 +29464,7 @@
    "ts": 1796050928,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Buenos Aires be 25°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7324510",
@@ -32201,7 +29477,7 @@
    "ts": 1796050928,
    "end_ts": 1796239800,
    "q": "Liverpool FC vs. Sunderland AFC: Sunderland AFC O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7324544",
@@ -32214,7 +29490,7 @@
    "ts": 1796050928,
    "end_ts": 1796239800,
    "q": "Chelsea FC vs. Crystal Palace FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7448857",
@@ -32227,345 +29503,7 @@
    "ts": 1796050928,
    "end_ts": 1796257800,
    "q": "Grêmio FBPA vs. Mirassol FC: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7263884",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "86993658653864833663051821796860862542781708696024531601614033575960736639556",
-   "px": 0.951,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796059800,
-   "q": "1st Half Spread: US Lecce (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7288592",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "3806943193618462122131263908042243972945122722434740430057984745341371741362",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796058000,
-   "q": "Will the price of Bitcoin be between $60,000 and $62,000 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7425337",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "67794297440836854047555420446332044973441669167636915351073794111359832195168",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796058000,
-   "q": "Solana Up or Down on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7425340",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "62321578725756830272197176757310136442597599641909020568336160491364899485583",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796058000,
-   "q": "Bitcoin Up or Down on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7425350",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "46233604499668604182461603618296269383478593906160622110025477184165082735863",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796058000,
-   "q": "Ethereum Up or Down on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7476164",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "88849344519391795393330494584902341295925829952166559006026120556205776081315",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796063700,
-   "q": "Map 3 Rounds Handicap: NIP (-3.5) vs Natus Vincere (+3.5)",
-   "touched": null
-  },
-  {
-   "id": "7476225",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "30065718500235332026512418717541976446648875192230558956193524525680509226217",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796063700,
-   "q": "Map 3 Total Rounds: Over/Under 18.5",
-   "touched": null
-  },
-  {
-   "id": "7266627",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "13428544146344896420648891636274671181529538018262828721379609861932433105165",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796068800,
-   "q": "RCD Espanyol de Barcelona vs. Getafe CF: RCD Espanyol de Barcelona O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7292097",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "7819164063580250426222447624840575759314943509116315397113691495262473550064",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796052958,
-   "end_ts": 1796067900,
-   "q": "Spread: AS Ostiamare (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7390992",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "31653395751571103394789882850783018770615618462672987874481109679285689995818",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796052958,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $360 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391010",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "80812987747282170922146078672046286815081371801295496775314912516098573603972",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $275 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391020",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1401368833463506467048161572840078965211107605213642561614121393598599988644",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796072400,
-   "q": "Will Meta (META) close above $650 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7459687",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "100711039668674251562262130549161105728414961152614635349464281414602443320502",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796052958,
-   "end_ts": 1796067900,
-   "q": "Dota 2: Troll Division vs Legends Gaming (BO3) - Esports Pro Circuit  Group B",
-   "touched": null
-  },
-  {
-   "id": "7469989",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "57157414884371587779761499002444243403680067074437849381953298965820939521772",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796085000,
-   "q": "Isaiah Hartenstein: Points O/U 19.5",
-   "touched": null
-  },
-  {
-   "id": "7470080",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "11704188583561161213543824930690746981993994485916530083075767655875084763921",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796085000,
-   "q": "Egor Demin: Points O/U 24.5",
-   "touched": null
-  },
-  {
-   "id": "7472249",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "7705050827429581176193837326266344288484049598115820335225705870558738086907",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796083200,
-   "q": "Isaiah Joe: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7085865",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "33088139504384436598527606590253353973383064485617707959654973398586820761099",
-   "px": 0.966,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796090400,
-   "q": "Southern Jaguars vs. Oregon State Beavers (W)",
-   "touched": null
-  },
-  {
-   "id": "7470787",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "84461686707871164189952445121187699555232342085696824840387354193258009003632",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796094000,
-   "q": "Herbert Jones: Points O/U 19.5",
-   "touched": null
-  },
-  {
-   "id": "7475662",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "25211177921859089768489925849837153485704517446799648511807754043939165563662",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796086800,
-   "q": "Victor Wembanyama: Assists O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "4664520",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "20885123856235067672623633288891961455647834330072480649733800282240467164432",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796052958,
-   "end_ts": 1796101140,
-   "q": "Will Alibaba be the second-best Chinese AI company at the end of November 2026?",
-   "touched": null
-  },
-  {
-   "id": "6805451",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "11679551239756481750886783181736522306878925113408158713958869428698892633020",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $152 in November?",
-   "touched": null
-  },
-  {
-   "id": "7177231",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "16912011046191074321427432912096469537506681504349016616522962106563066923518",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796101199,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $145 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204316",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84573292665928153416810645944850291556431814816956065350916791821752437812999",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796101199,
-   "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in November?",
-   "touched": null
-  },
-  {
-   "id": "7398133",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "103783506631617564509309076663088314655945890791974155165366626954155861709039",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $134 in November?",
-   "touched": null
-  },
-  {
-   "id": "7468896",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "104715913807703493264018632924814988726089571022558913542376944518881676587936",
-   "px": 0.958,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796101200,
-   "q": "Will Bitcoin reach $62,000 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7442244",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "31818119206256800387799982991440209277654118899327372035164956975402265602187",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796126400,
-   "q": "Will the lowest temperature in Tokyo be 10°C on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7442259",
@@ -32578,33 +29516,7 @@
    "ts": 1796052958,
    "end_ts": 1796126400,
    "q": "Will the lowest temperature in Hong Kong be 22°C on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7473618",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "110836563927309320017892823490562432167628160797583944928073708394512411219180",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796119200,
-   "q": "Vissel Kobe vs. Newcastle United Jets: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7473625",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "70557793059003390191257799799515677204030877517736342428341019488405039599789",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796052958,
-   "end_ts": 1796119200,
-   "q": "Vissel Kobe vs. Newcastle United Jets: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314298",
@@ -32617,7 +29529,7 @@
    "ts": 1796052958,
    "end_ts": 1796144400,
    "q": "Will the price of Bitcoin be between $62,000 and $64,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314360",
@@ -32630,7 +29542,7 @@
    "ts": 1796052958,
    "end_ts": 1796144400,
    "q": "Will the price of Bitcoin be above $62,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340023",
@@ -32643,7 +29555,7 @@
    "ts": 1796052958,
    "end_ts": 1796142600,
    "q": "FC Dunav Ruse leading at halftime?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7292565",
@@ -32656,7 +29568,7 @@
    "ts": 1796052958,
    "end_ts": 1796155200,
    "q": "Coventry City FC vs. Ipswich Town FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340432",
@@ -32669,7 +29581,7 @@
    "ts": 1796052958,
    "end_ts": 1796155200,
    "q": "Reading FC vs. Doncaster Rovers FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340468",
@@ -32682,7 +29594,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Plymouth Argyle FC vs. Bromley FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340469",
@@ -32695,7 +29607,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Plymouth Argyle FC vs. Bromley FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340506",
@@ -32708,7 +29620,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Blackpool FC vs. Luton Town FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340553",
@@ -32721,7 +29633,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Notts County FC vs. AFC Wimbledon: O/U 5.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7340554",
@@ -32734,7 +29646,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Notts County FC vs. AFC Wimbledon: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340592",
@@ -32747,7 +29659,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Cambridge United FC vs. Leicester City FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7340614",
@@ -32760,7 +29672,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Spread: Burton Albion FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340628",
@@ -32773,7 +29685,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Burton Albion FC vs. Wigan Athletic FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340702",
@@ -32786,7 +29698,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Mansfield Town FC vs. Stockport County FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340703",
@@ -32799,7 +29711,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Mansfield Town FC vs. Stockport County FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340779",
@@ -32812,7 +29724,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Oxford United FC vs. Sheffield Wednesday FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340780",
@@ -32825,7 +29737,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Oxford United FC vs. Sheffield Wednesday FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340816",
@@ -32838,7 +29750,7 @@
    "ts": 1796052958,
    "end_ts": 1796154300,
    "q": "Bradford City AFC vs. Milton Keynes Dons FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340855",
@@ -32851,7 +29763,7 @@
    "ts": 1796052958,
    "end_ts": 1796151600,
    "q": "Leyton Orient FC vs. Peterborough United FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300517",
@@ -32864,7 +29776,7 @@
    "ts": 1796052958,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Million\" or \"Billion\" or \"Trillion\" 30+ times during his GTC Washin",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7300518",
@@ -32877,7 +29789,7 @@
    "ts": 1796052958,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Apology\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300522",
@@ -32890,7 +29802,7 @@
    "ts": 1796052958,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Blackwell\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300525",
@@ -32903,7 +29815,7 @@
    "ts": 1796052958,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Affair\" or \"Spy\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300526",
@@ -32916,7 +29828,7 @@
    "ts": 1796052958,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"My Family\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469322",
@@ -32929,7 +29841,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Shanghai be 18°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469324",
@@ -32942,7 +29854,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Shanghai be 20°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469329",
@@ -32955,7 +29867,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Shanghai be 25°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469333",
@@ -32968,7 +29880,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Singapore be 29°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469334",
@@ -32981,7 +29893,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Singapore be 30°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469447",
@@ -32994,7 +29906,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Shenzhen be 31°C or higher on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469456",
@@ -33007,7 +29919,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Moscow be -1°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469472",
@@ -33020,7 +29932,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Busan be 15°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469484",
@@ -33033,7 +29945,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Amsterdam be 5°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469485",
@@ -33046,7 +29958,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Amsterdam be 6°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469486",
@@ -33059,7 +29971,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Amsterdam be 7°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469490",
@@ -33072,7 +29984,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Amsterdam be 11°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469495",
@@ -33085,7 +29997,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Helsinki be 4°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469619",
@@ -33098,7 +30010,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Karachi be 26°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469621",
@@ -33111,7 +30023,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Karachi be 27°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469623",
@@ -33124,7 +30036,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Karachi be 28°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469631",
@@ -33137,7 +30049,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Karachi be 32°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469632",
@@ -33150,7 +30062,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Karachi be 33°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469641",
@@ -33163,7 +30075,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 28°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469643",
@@ -33176,7 +30088,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 29°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469645",
@@ -33189,7 +30101,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 30°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469654",
@@ -33202,7 +30114,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 35°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469655",
@@ -33215,7 +30127,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 36°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469658",
@@ -33228,7 +30140,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Hong Kong be 18°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469664",
@@ -33241,7 +30153,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Hong Kong be 23°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469668",
@@ -33254,7 +30166,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Hong Kong be 26°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472793",
@@ -33267,7 +30179,7 @@
    "ts": 1796052958,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Buenos Aires be 19°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7448620",
@@ -33280,319 +30192,7 @@
    "ts": 1796052958,
    "end_ts": 1796257800,
    "q": "CA Paranaense vs. São Paulo FC: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7288612",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "17172559083799039346220950120877629113904924024560070651821889646063888616506",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796058000,
-   "q": "Will the price of Bitcoin be above $58,000 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7288614",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "98250425154583012992341953009811077435451288462874063857923781666305106982914",
-   "px": 0.968,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796058000,
-   "q": "Will the price of Bitcoin be above $60,000 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7288615",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "31951196584435542730518167204996764060209481809292978891153490382118421552389",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796058000,
-   "q": "Will the price of Ethereum be between $1,600 and $1,700 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7447892",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "28862132511847406012964701212282193933767640464686125490246458555184682645534",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796058000,
-   "q": "XRP Up or Down - November 30, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7447894",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "80736581267283410161156724679551671849790940293842729013319293272961854236351",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796058000,
-   "q": "Ethereum Up or Down - November 30, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7447903",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "18621319276227960096896068161905174101847355294945836345279146455763979882680",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796058000,
-   "q": "Bitcoin Up or Down - November 30, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7474174",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "106543314441517994644820746051832993711392460826940420122268622726448289953702",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796065200,
-   "q": "Valorant: Xipto Esports vs GODX (BO3) - VCT Pacific Kickoff: Thailand Closed Qualifier 1 P",
-   "touched": null
-  },
-  {
-   "id": "6436161",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "23399839448294389476537917055586236210987424656466039050866288592874044734401",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $360 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436416",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "94126949858178306341537086490552782361262255714630165487224780354110569509885",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Will Tesla (TSLA) close above $420 end of November?",
-   "touched": null
-  },
-  {
-   "id": "6436549",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "16918909694081893720933262261651785789951352437823675084521115631052180481426",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Will Palantir (PLTR) close above $180 end of November?",
-   "touched": null
-  },
-  {
-   "id": "7391011",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "103985205412471198118167178643906144413772871988236767562782111300501891635568",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Will Google (GOOGL) close above $280 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391015",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "96180050256062553246365310233817222002600715969667061283844746188368272978580",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Rocket Lab (RKLB) Up or Down on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391034",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "75640935142478424103342566708832672644985480646829932836988890196156066546125",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Will NVIDIA (NVDA) close above $155 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391038",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "4739018833588271870283966359273873120531530331269716791460006077007299062916",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796072400,
-   "q": "Micron (MU) Up or Down on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7459686",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75022664554946899776648791149863765584743945887911882922067832132169151369233",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796067900,
-   "q": "Dota 2: Troll Division vs Legends Gaming - Game 2 Winner",
-   "touched": null
-  },
-  {
-   "id": "6685513",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "15469726596978220899938049312572444971205252958276137965151147410206361152258",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $156 in November?",
-   "touched": null
-  },
-  {
-   "id": "6874984",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "110822926175746467720708496385280269635244481444396447495115758781774952123082",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $154 in November?",
-   "touched": null
-  },
-  {
-   "id": "7043840",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "14530316977165018989779101432687520662777845289276783681077615123623217028985",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $780 in November?",
-   "touched": null
-  },
-  {
-   "id": "7204354",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "88546320340858571303643000943142452451208420319092352998171085445468679019280",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $300 in November?",
-   "touched": null
-  },
-  {
-   "id": "7234293",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "98795985506156792331133346370095587963625924934703768961236276004665481919416",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will Apple (AAPL) hit (LOW) $344 in November?",
-   "touched": null
-  },
-  {
-   "id": "7375049",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "82092885706934551935829575176436628507143762767253532507438433535306277432366",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $375 in November?",
-   "touched": null
-  },
-  {
-   "id": "7375051",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "38772624332522103395063661432061570904985831977098302987043965724275714656949",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796101199,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $162 in November?",
-   "touched": null
-  },
-  {
-   "id": "7473148",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "28967708470731934341426847566198581588897142019417856183679929964471116426450",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796119200,
-   "q": "Will Newcastle United Jets win on 2026-12-01?",
-   "touched": null
-  },
-  {
-   "id": "7473565",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "58412243752788214616314864610826629642918993265104044603663408039926974975814",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796054503,
-   "end_ts": 1796119200,
-   "q": "Spread: Cong An Ha Noi FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7441378",
@@ -33605,20 +30205,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Warsaw be 2°C on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7441766",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "41775534985519901065237655208219817176773211609693010598887297108796497386064",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796054503,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Seoul (Incheon) be 13°C on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7442273",
@@ -33631,7 +30218,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the lowest temperature in Shanghai be 12°C on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7442333",
@@ -33644,7 +30231,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the lowest temperature in Chengdu be 12°C on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7442334",
@@ -33657,7 +30244,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the lowest temperature in Chengdu be 13°C on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7442335",
@@ -33670,7 +30257,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the lowest temperature in Chengdu be 14°C on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7442336",
@@ -33683,7 +30270,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the lowest temperature in Chengdu be 15°C or higher on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7445543",
@@ -33696,7 +30283,7 @@
    "ts": 1796054503,
    "end_ts": 1796126400,
    "q": "Will the highest temperature in Seattle be between 44-45°F on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7476329",
@@ -33709,7 +30296,7 @@
    "ts": 1796054503,
    "end_ts": 1796137200,
    "q": "Will the US national average gas price be $3.5300+ on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7292564",
@@ -33722,7 +30309,7 @@
    "ts": 1796054503,
    "end_ts": 1796155200,
    "q": "Coventry City FC vs. Ipswich Town FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340433",
@@ -33735,7 +30322,7 @@
    "ts": 1796054503,
    "end_ts": 1796155200,
    "q": "Reading FC vs. Doncaster Rovers FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340507",
@@ -33748,7 +30335,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Blackpool FC vs. Luton Town FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340555",
@@ -33761,7 +30348,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Notts County FC vs. AFC Wimbledon: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340593",
@@ -33774,7 +30361,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Cambridge United FC vs. Leicester City FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340666",
@@ -33787,7 +30374,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Barnsley FC vs. Wycombe Wanderers FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340667",
@@ -33800,7 +30387,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Barnsley FC vs. Wycombe Wanderers FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340688",
@@ -33813,7 +30400,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Spread: Mansfield Town FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340743",
@@ -33826,7 +30413,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Huddersfield Town AFC vs. Stevenage FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340817",
@@ -33839,7 +30426,7 @@
    "ts": 1796054503,
    "end_ts": 1796154300,
    "q": "Bradford City AFC vs. Milton Keynes Dons FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300516",
@@ -33852,7 +30439,7 @@
    "ts": 1796054503,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"AI\" 30+ times during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300521",
@@ -33865,7 +30452,7 @@
    "ts": 1796054503,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"SI\" or \"Super Intelligence\" during his GTC Washington, D.C. keynote",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300524",
@@ -33878,7 +30465,7 @@
    "ts": 1796054503,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Colette\" or \"Kress\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469262",
@@ -33891,7 +30478,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Lucknow be 20°C or below on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469265",
@@ -33904,7 +30491,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Lucknow be 21°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469267",
@@ -33917,7 +30504,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Lucknow be 22°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469268",
@@ -33930,7 +30517,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Lucknow be 23°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469335",
@@ -33943,7 +30530,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Singapore be 31°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469338",
@@ -33956,7 +30543,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Singapore be 34°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469388",
@@ -33969,7 +30556,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Chongqing be 23°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469508",
@@ -33982,7 +30569,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Helsinki be 10°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469576",
@@ -33995,7 +30582,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Guangzhou be 23°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469590",
@@ -34008,7 +30595,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Guangzhou be 31°C or higher on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469653",
@@ -34021,7 +30608,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Manila be 34°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469666",
@@ -34034,7 +30621,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Hong Kong be 25°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469671",
@@ -34047,7 +30634,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Shanghai be 11°C or below on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471098",
@@ -34060,7 +30647,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Dallas be between 80-81°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471114",
@@ -34073,7 +30660,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Miami be between 78-79°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471119",
@@ -34086,7 +30673,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Miami be between 88-89°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472800",
@@ -34099,7 +30686,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Buenos Aires be 26°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472801",
@@ -34112,7 +30699,7 @@
    "ts": 1796054503,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Buenos Aires be 27°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7136560",
@@ -34125,7 +30712,7 @@
    "ts": 1796054503,
    "end_ts": 1796227200,
    "q": "Bellarmine Knights vs. Cincinnati Bearcats (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6436309",
@@ -48308,6 +44895,682 @@
    "ts": 1796137319,
    "end_ts": 1796342400,
    "q": "Coppin State Eagles vs. VCU Rams",
+   "touched": null
+  },
+  {
+   "id": "7314290",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "25485806176245247990542947069497688217391913200891672897388118439199859886093",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be between $58,000 and $60,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7314356",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "57187889026738731064248081980009088587955039575865528993997097072931786538073",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796144400,
+   "q": "Will the price of Bitcoin be above $60,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7454528",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "67834456646267580070442867027294242241495997190488130451489313705933330086254",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796144400,
+   "q": "XRP Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7292582",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90574775310234855493292392669601400189522474469223722224692062990203966923862",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796155200,
+   "q": "Coventry City FC vs. Ipswich Town FC: Coventry City FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7341966",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "20346055410848542596051093071481106496384932851392198858011609475151096517339",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796140937,
+   "end_ts": 1796154300,
+   "q": "Crawley Town FC vs. Port Vale FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7342103",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "84665473951543591773513511949551168298867135950861350068204495083603488886957",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796140937,
+   "end_ts": 1796154300,
+   "q": "Spread: Oldham Athletic AFC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7342116",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "8530111746293895429220655538402080217494276824708298072453806788842925499128",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796154300,
+   "q": "Oldham Athletic AFC vs. Bristol Rovers FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7367035",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "98029093569545868320408741192367627880601785472247880468322703508147051031350",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796154300,
+   "q": "Accrington Stanley FC vs. Crewe Alexandra FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7481100",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "98825694901342989173981154933619878388779883986464335172035354775351879095878",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796140937,
+   "end_ts": 1796169600,
+   "q": "Pacers vs. Cavaliers: O/U 210.5",
+   "touched": null
+  },
+  {
+   "id": "7485379",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "79933492776839240795605267206698915855993811966058974688344493291361385164458",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796169600,
+   "q": "Florida State Seminoles vs. Tennessee Volunteers: O/U 123.5",
+   "touched": null
+  },
+  {
+   "id": "7491631",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "85533620702396007894480753824194443860991371755196349898730268610882378210715",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796176800,
+   "q": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 180.5",
+   "touched": null
+  },
+  {
+   "id": "7495039",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "103083048739535190669481956764699609612705089369909843179988191743245260467707",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796176800,
+   "q": "Miles Bridges: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7495789",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "54450014956951139358378966474246117491519112570898319243313072622141872814315",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796176800,
+   "q": "Collin Gillespie: Rebounds O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7498826",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "73784360557391820898952296257537106362914783837708940017685050005526907551308",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796184000,
+   "q": "Rudy Gobert: Points O/U 19.5",
+   "touched": null
+  },
+  {
+   "id": "7500005",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109463290106819602281185950180287812123700588466430579387968151128549232150365",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796184000,
+   "q": "Ja Morant: Rebounds O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7500009",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1092609332473809973740529383987385316179579508764249851526454165536158267248",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796184000,
+   "q": "Sidy Cissoko: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7500069",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "113449380650267746545876069179583482869826220049943427941227288190190139123943",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796176800,
+   "q": "Oso Ighodaro: Assists O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7494419",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "553076880252422084926606126442614404656579621395684433802354113940341915649",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796187600,
+   "q": "Will Ethereum reach $1,800 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7469354",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "40532039835297964478618562813846786986367859546948085958226615444382548392579",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Madrid be 7°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469421",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "43011975202279074457067418706621182072114431760210347115341251259962841274277",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Wuhan be 24°C or higher on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469459",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "41920144901893140208122939836512736608821727542757677365129683079092071028606",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Istanbul be 3°C or below on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469575",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "13988567987822267916248826883994461306162702773071141216124637622826512979717",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Guangzhou be 22°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469677",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "63037091632847170208374638008766974543040608055540645743979206645503995628097",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Shanghai be 16°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469678",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "91974313395511896711929147924180891292200464011334803708799278775802756822232",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Shanghai be 17°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469679",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "115592005241741699664758661673957406255334597770280929413629515577936625978163",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Shanghai be 18°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469680",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "53642656705729583891263973021206058425628413272822642358275201136450948339538",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Shanghai be 19°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469743",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "22421077707966790015023705513626687747939284043513862370817505344900824635601",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Chengdu be 15°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7469744",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "87462355244386790210873620754358950983201774624698949431794160381867362335498",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in Chengdu be 16°C or higher on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7471097",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "44202188878473005210570242809707893465761765135740363485622252148336331758537",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Dallas be between 78-79°F on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7471165",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "7186668537625532418120692852255581856367705067844226408632740239087000408662",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the lowest temperature in New York City be between 44-45°F on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7472572",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "73676246153316521920999766496905580686300997886392598930065092348733317312047",
+   "px": 0.968,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Denver be between 60-61°F on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7472789",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "101134495696416306875920062160271173401982994222390130665906713636260135881092",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796212800,
+   "q": "Will the highest temperature in Sao Paulo be 34°C on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7501383",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "4771704546386605450010981315356144457344575125769220870928784119924539749982",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796140937,
+   "end_ts": 1796230800,
+   "q": "Dota 2: Team Yandex vs HULIGANI (BO3) - DreamLeague Group Stage",
+   "touched": null
+  },
+  {
+   "id": "7326533",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "61475510977924039584273729907534425825502616345102601789618622600824141828355",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796242500,
+   "q": "AFC Bournemouth vs. Brighton & Hove Albion FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7453854",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "10258287120087999117616867669872271464527354981960163891488818653797867599493",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796241600,
+   "q": "Spread: US Cremonese (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7500905",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "626229336989164478842831554659509903564311108703402555660232093409354973185",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796245200,
+   "q": "Will Microsoft (MSFT) close above $510 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7495171",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1349242667530757823326103561250245186212093889621445595647064392785190715905",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Seoul (Incheon) be 8°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495237",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1339816800253964212373624547496637968145711399809801839890120386635269931521",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Tokyo be 16°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495244",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1339816800253964212373624547496637968145711399809801839890120386635269933313",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Tokyo be 23°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495289",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1258133516003723466723080873987506671750624931891580149157562329437090875905",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Milan be 11°C or higher on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495331",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1344654945406040911240824957951689893949428951643012600251889026890263955713",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Chongqing be 24°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495436",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1105039048039329883573797747922213973550120159786029449776103458992574956545",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Amsterdam be 7°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495442",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1105039048039329883573797747922213973550120159786029449776103458992574958081",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Amsterdam be 13°C or higher on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495447",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1018962956806353602205724306940136261994669901965094472982904222954645619713",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Helsinki be 4°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495452",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1018962956806353602205724306940136261994669901965094472982904222954645620993",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Helsinki be 9°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495453",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1018962956806353602205724306940136261994669901965094472982904222954645621249",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Helsinki be 10°C or higher on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7498463",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1253116437748037898020122021922728348409332340812566548846811216953531695361",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Dallas be between 62-63°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7498479",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1253116437748037898020122021922728348409332340812566548846811216953531697409",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Dallas be between 78-79°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7498526",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1044084523206238558979592787825278407920527156094644660622924282331387658497",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Houston be between 72-73°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499794",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1133326074370862785182636419564729687177433710844320640681038254678969681153",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Sao Paulo be 19°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499822",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "910144731480292063406400822587890610278244537975285320845365625953615610625",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796140937,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Toronto be 10°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7399057",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "24919190132934732965754164908391199677723007160276572826691526978682444433767",
+   "px": 0.97,
+   "tick": 0.01,
+   "ts": 1796140937,
+   "end_ts": 1796360340,
+   "q": "Next Claude Opus (5.6+) released by December 3, 2026?",
    "touched": null
   }
  ]
