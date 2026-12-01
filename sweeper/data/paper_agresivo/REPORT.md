@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.0 de 28 | corridas: 432
-- Capital inicial: $1,000.00 | valor actual: $835.30 | P&L: $-164.70 (-16.47%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $449.46 (8) | en posiciones: $389.63 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.1 de 28 | corridas: 433
+- Capital inicial: $1,000.00 | valor actual: $835.48 | P&L: $-164.52 (-16.45%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $352.37 (6) | en posiciones: $486.72 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 853 colocadas, 376 llenadas, 375 tocadas sin llenarse (sorteo 30%), 94 expiradas
+- Ordenes virtuales: 854 colocadas, 378 llenadas, 376 tocadas sin llenarse (sorteo 30%), 94 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,28 +39,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $31.41 | 98.6c | 98.6c | deportes_previo |  | Spread: Buriram United (-3.5) |
 | $83.85 | 95.0c | 95.0c | deportes_previo |  | Spread: Kyoto Sanga FC (-2.5) |
 | $83.53 | 99.2c | 99.5c | otros_cierre |  | Will ISM Manufacturing PMI be below 52.0 in November? |
-| $48.81 | 98.4c | 98.4c | otros_cierre |  | Will ISM Manufacturing PMI be between 52.0 and 52.9 in November? |
+| $48.81 | 98.4c | 98.7c | otros_cierre |  | Will ISM Manufacturing PMI be between 52.0 and 52.9 in November? |
+| $82.37 | 99.9c | 99.9c | otros_cierre |  | Will the US national average gas price be less than $3.4900 on December 1? |
+| $14.72 | 99.9c | 99.9c | deportes_previo |  | Dota 2: Red John vs Troll Division (BO3) - Esports Pro Circuit  Group B |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 23445 | abiertas: 2388 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 23476 | abiertas: 2413 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 6117 | 98.80c | 98.94% | +0.14 pts | -0.12 a +0.39 | 65 |
 | clima_cierre | tocadas | 5707 | 98.83c | 98.86% | +0.03 pts | -0.24 a +0.30 | 65 |
-| cripto_cierre | todas | 2875 | 98.57c | 98.43% | -0.13 pts | -0.58 a +0.32 | 45 |
-| cripto_cierre | tocadas | 2593 | 98.63c | 98.26% | -0.37 pts | -0.86 a +0.13 | 45 |
-| deportes_previo | todas | 10943 | 98.05c | 97.19% | -0.86 pts | -1.16 a -0.55 | 326 |
-| deportes_previo | tocadas | 10686 | 98.08c | 97.17% | -0.91 pts | -1.22 a -0.61 | 321 |
-| otros_cierre | todas | 3023 | 99.00c | 98.45% | -0.56 pts | -0.99 a -0.12 | 47 |
-| otros_cierre | tocadas | 2593 | 98.91c | 98.19% | -0.72 pts | -1.23 a -0.21 | 47 |
-| post_fin_90_97 | todas | 487 | 94.00c | 93.63% | -0.36 pts | -2.52 a +1.79 | 31 |
-| post_fin_90_97 | tocadas | 415 | 94.07c | 92.53% | -1.54 pts | -4.05 a +0.97 | 31 |
-| TOTAL | todas | 23445 | 98.35c | 97.89% | -0.46 pts | -0.64 a -0.28 | 514 |
-| TOTAL | tocadas | 21994 | 98.36c | 97.77% | -0.59 pts | -0.78 a -0.40 | 509 |
+| cripto_cierre | todas | 2878 | 98.57c | 98.44% | -0.13 pts | -0.58 a +0.32 | 45 |
+| cripto_cierre | tocadas | 2596 | 98.63c | 98.27% | -0.36 pts | -0.86 a +0.13 | 45 |
+| deportes_previo | todas | 10957 | 98.05c | 97.19% | -0.85 pts | -1.15 a -0.55 | 326 |
+| deportes_previo | tocadas | 10700 | 98.08c | 97.17% | -0.91 pts | -1.22 a -0.60 | 321 |
+| otros_cierre | todas | 3036 | 99.00c | 98.45% | -0.55 pts | -0.98 a -0.11 | 47 |
+| otros_cierre | tocadas | 2606 | 98.91c | 98.20% | -0.71 pts | -1.22 a -0.20 | 47 |
+| post_fin_90_97 | todas | 488 | 94.00c | 93.65% | -0.35 pts | -2.50 a +1.79 | 31 |
+| post_fin_90_97 | tocadas | 416 | 94.07c | 92.55% | -1.52 pts | -4.02 a +0.98 | 31 |
+| TOTAL | todas | 23476 | 98.34c | 97.89% | -0.46 pts | -0.64 a -0.27 | 514 |
+| TOTAL | tocadas | 22025 | 98.36c | 97.77% | -0.59 pts | -0.78 a -0.40 | 509 |
 
 Peores casos del registro sombra:
 
@@ -77,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 370 operaciones cerradas en 18.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 370 operaciones cerradas en 18.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
