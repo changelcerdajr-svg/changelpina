@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.4 de 28 | corridas: 416
-- Capital inicial: $1,000.00 | valor actual: $756.76 | P&L: $-243.24 (-24.32%)
-- Efectivo libre: $2.34 | en ordenes abiertas: $334.89 (6) | en posiciones: $487.11 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.4 de 28 | corridas: 417
+- Capital inicial: $1,000.00 | valor actual: $826.76 | P&L: $-173.24 (-17.32%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $416.10 (7) | en posiciones: $413.73 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 816 colocadas, 362 llenadas, 356 tocadas sin llenarse (sorteo 30%), 92 expiradas
+- Ordenes virtuales: 819 colocadas, 364 llenadas, 356 tocadas sin llenarse (sorteo 30%), 92 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 93 | 98.87c | 100.00% | 96.0-100.0% | +1.13 pts | $+71.05 | 0.16 |
-| deportes_previo | 196 | 97.99c | 96.16% | 93.5-98.6% | -1.83 pts | $-281.59 | 0.24 |
+| deportes_previo | 198 | 97.98c | 96.20% | 93.5-98.6% | -1.78 pts | $-276.10 | 0.24 |
 | otros_cierre | 55 | 99.56c | 100.00% | 93.5-100.0% | +0.44 pts | $+16.11 | 0.34 |
 | post_fin_90_97 | 6 | 95.87c | 100.00% | 61.0-100.0% | +4.13 pts | $+10.83 | 0.63 |
-| TOTAL | 355 | 98.42c | 97.75% | 96.4-99.2% | -0.66 pts | $-175.66 | 0.25 |
+| TOTAL | 357 | 98.41c | 97.77% | 96.4-99.2% | -0.64 pts | $-170.17 | 0.25 |
 
 ## Peores casos
 
@@ -35,33 +35,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $91.77 | 99.8c | 99.7c | otros_cierre | si | Pakistan military action against Afghanistan by November 15, 2026? |
-| $35.36 | 99.8c | 99.9c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
+| $35.36 | 99.8c | 96.4c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $53.43 | 99.2c | 98.4c | otros_cierre |  | Will "Hershey" 5-Day Opening Weekend Box Office be between 5m and 6m? |
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
-| $81.62 | 98.4c | 99.5c | deportes_previo |  | Spread: US Grosseto (-2.5) |
-| $79.14 | 95.0c | 15.0c | deportes_previo |  | Spread: Latina Calcio (-3.5) |
+| $11.70 | 96.5c | 96.5c | deportes_previo |  | Southeast Missouri State Redhawks vs. Wichita State Shockers |
+| $75.68 | 99.6c | 99.6c | cripto_cierre |  | Dogecoin Up or Down - November 30, 4:00PM-8:00PM ET |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 22077 | abiertas: 3126 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 22176 | abiertas: 3049 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 5900 | 98.80c | 98.92% | +0.12 pts | -0.14 a +0.38 | 64 |
-| clima_cierre | tocadas | 5501 | 98.83c | 98.84% | +0.01 pts | -0.27 a +0.29 | 64 |
-| cripto_cierre | todas | 2748 | 98.57c | 98.36% | -0.21 pts | -0.68 a +0.26 | 45 |
-| cripto_cierre | tocadas | 2506 | 98.64c | 98.20% | -0.44 pts | -0.95 a +0.08 | 45 |
-| deportes_previo | todas | 10709 | 98.04c | 97.23% | -0.81 pts | -1.12 a -0.51 | 312 |
-| deportes_previo | tocadas | 10460 | 98.08c | 97.21% | -0.87 pts | -1.18 a -0.56 | 307 |
-| otros_cierre | todas | 2271 | 98.93c | 97.93% | -1.00 pts | -1.58 a -0.42 | 47 |
-| otros_cierre | tocadas | 2086 | 98.89c | 97.75% | -1.14 pts | -1.77 a -0.51 | 47 |
-| post_fin_90_97 | todas | 449 | 94.05c | 93.10% | -0.95 pts | -3.28 a +1.37 | 31 |
-| post_fin_90_97 | tocadas | 380 | 94.12c | 91.84% | -2.28 pts | -5.00 a +0.45 | 31 |
-| TOTAL | todas | 22077 | 98.32c | 97.81% | -0.51 pts | -0.70 a -0.32 | 499 |
-| TOTAL | tocadas | 20933 | 98.35c | 97.71% | -0.64 pts | -0.84 a -0.44 | 494 |
+| clima_cierre | todas | 5940 | 98.80c | 98.92% | +0.13 pts | -0.13 a +0.39 | 64 |
+| clima_cierre | tocadas | 5540 | 98.83c | 98.84% | +0.02 pts | -0.26 a +0.30 | 64 |
+| cripto_cierre | todas | 2749 | 98.57c | 98.36% | -0.21 pts | -0.68 a +0.26 | 45 |
+| cripto_cierre | tocadas | 2507 | 98.64c | 98.21% | -0.43 pts | -0.95 a +0.08 | 45 |
+| deportes_previo | todas | 10751 | 98.04c | 97.24% | -0.80 pts | -1.11 a -0.50 | 312 |
+| deportes_previo | tocadas | 10500 | 98.08c | 97.22% | -0.86 pts | -1.17 a -0.55 | 307 |
+| otros_cierre | todas | 2283 | 98.93c | 97.94% | -0.99 pts | -1.57 a -0.41 | 47 |
+| otros_cierre | tocadas | 2098 | 98.88c | 97.76% | -1.12 pts | -1.75 a -0.49 | 47 |
+| post_fin_90_97 | todas | 453 | 94.03c | 93.16% | -0.88 pts | -3.18 a +1.43 | 31 |
+| post_fin_90_97 | tocadas | 384 | 94.10c | 91.93% | -2.17 pts | -4.87 a +0.52 | 31 |
+| TOTAL | todas | 22176 | 98.32c | 97.82% | -0.50 pts | -0.69 a -0.31 | 499 |
+| TOTAL | tocadas | 21029 | 98.35c | 97.72% | -0.63 pts | -0.83 a -0.43 | 494 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 355 operaciones cerradas en 17.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 357 operaciones cerradas en 17.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
