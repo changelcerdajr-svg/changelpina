@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 411.9549,
+ "cash": 411.4257,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -149,34 +149,30 @@
    "end_ts": 1796169540.0,
    "hours": 7.96,
    "liq": 3292
+  },
+  {
+   "oid": "7474203-1796144473",
+   "id": "7474203",
+   "q": "Will Apple (AAPL) close above $355 on December 1?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1483833",
+   "side": 1,
+   "token": "61909236404755854510142843128374654803358569799904038609654588267519939637160",
+   "px": 0.987,
+   "tick": 0.001,
+   "mid": 0.9875,
+   "bid": 0.985,
+   "ask": 0.99,
+   "shares": 51.954,
+   "cost": 51.2786,
+   "ts": 1796144473.166286,
+   "end_ts": 1796158800.0,
+   "hours": 3.98,
+   "liq": 2792
   }
  ],
  "positions": [
-  {
-   "oid": "7194780-1796029276",
-   "id": "7194780",
-   "q": "Will 7+ ships transit the Strait of Hormuz on any day week of November 23?",
-   "cat": "otros",
-   "rule": "post_fin_95_97",
-   "event": "1430707",
-   "side": 1,
-   "token": "27703747421027175529936989535515605174788404289807878120711158546121115688010",
-   "px": 0.962,
-   "tick": 0.001,
-   "mid": 0.9625,
-   "bid": 0.954,
-   "ask": 0.971,
-   "shares": 50.7494,
-   "cost": 48.8209,
-   "ts": 1796029276.039582,
-   "end_ts": 1796014740.0,
-   "hours": -4.04,
-   "liq": 1261,
-   "fill_ts": 1796032874.196184,
-   "mark": 0.978,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7314284-1796115669",
    "id": "7314284",
@@ -223,7 +219,7 @@
    "hours": 6.48,
    "liq": 1420,
    "fill_ts": 1796126475.895557,
-   "mark": 0.981,
+   "mark": 0.9885,
    "stuck": false,
    "disputed": false
   },
@@ -248,7 +244,7 @@
    "hours": 6.48,
    "liq": 1912,
    "fill_ts": 1796126475.895557,
-   "mark": 0.979,
+   "mark": 0.9795,
    "stuck": false,
    "disputed": false
   },
@@ -298,7 +294,7 @@
    "hours": 9.96,
    "liq": 1508,
    "fill_ts": 1796137273.098427,
-   "mark": 0.9515,
+   "mark": 0.9845,
    "stuck": false,
    "disputed": false
   }
@@ -5207,6 +5203,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-01T14:01:11Z",
    "days": 0.17
+  },
+  {
+   "oid": "7194780-1796029276",
+   "id": "7194780",
+   "q": "Will 7+ ships transit the Strait of Hormuz on any day week of November 23?",
+   "cat": "otros",
+   "rule": "post_fin_95_97",
+   "event": "1430707",
+   "side": 1,
+   "token": "27703747421027175529936989535515605174788404289807878120711158546121115688010",
+   "px": 0.962,
+   "tick": 0.001,
+   "mid": 0.9625,
+   "bid": 0.954,
+   "ask": 0.971,
+   "shares": 50.7494,
+   "cost": 48.8209,
+   "ts": 1796029276.039582,
+   "end_ts": 1796014740.0,
+   "hours": -4.04,
+   "liq": 1261,
+   "fill_ts": 1796032874.196184,
+   "mark": 0.978,
+   "stuck": false,
+   "disputed": false,
+   "payout": 50.7494,
+   "pnl": 1.9285,
+   "result": 1.0,
+   "closed_ts": "2026-12-01T17:01:16Z",
+   "days": 1.29
   }
  ],
  "runs": [
@@ -11328,11 +11354,24 @@
    "placed": 3,
    "shadow_open": 604,
    "shadow_closed": 14
+  },
+  {
+   "ts": "2026-12-01T17:01:48Z",
+   "equity": 1025.57,
+   "cash": 411.43,
+   "orders": 8,
+   "positions": 5,
+   "closed": 166,
+   "scanned": 11066,
+   "candidates": 212,
+   "placed": 1,
+   "shadow_open": 645,
+   "shadow_closed": 23
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 775,
+  "placed": 776,
   "filled": 171,
   "expired": 177,
   "touched_not_filled": 420
@@ -11612,58 +11651,6 @@
    "touched": 1
   },
   {
-   "id": "7194781",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "114416873870928213201155582525023978580648570551071529128686491406118218976661",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1795928465,
-   "end_ts": 1796014740,
-   "q": "Will 8+ ships transit the Strait of Hormuz on any day week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7194808",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "95996962623580493176628622795567088904638345329059468129137597043307318580638",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1795928465,
-   "end_ts": 1796014740,
-   "q": "Will 26+ ships transit the Strait of Hormuz week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7194809",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "86934176674100244243733117297019390921228070923254865205565791166099322779246",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1795928465,
-   "end_ts": 1796014740,
-   "q": "Will 28+ ships transit the Strait of Hormuz week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7194807",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "32213798059580886037120156142929612385336132442021382649849455988051781796405",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1795932065,
-   "end_ts": 1796014740,
-   "q": "Will 24+ ships transit the Strait of Hormuz week of November 23?",
-   "touched": 1
-  },
-  {
    "id": "7266943",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -11687,32 +11674,6 @@
    "ts": 1795935673,
    "end_ts": 1795960800,
    "q": "FK Septemvri Sofia vs. PFC Levski Sofia: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7194776",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "45064189315270804152016303706058143070535575349625330645872091416481682214869",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1795935673,
-   "end_ts": 1796014740,
-   "q": "Will 3+ ships transit the Strait of Hormuz on any day week of November 23?",
-   "touched": 1
-  },
-  {
-   "id": "7194810",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "112510081617506650584679995191378198818644032004262797746229000091681470025563",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1795946465,
-   "end_ts": 1796014740,
-   "q": "Will 30+ ships transit the Strait of Hormuz week of November 23?",
    "touched": 1
   },
   {
@@ -12587,19 +12548,6 @@
    "touched": 1
   },
   {
-   "id": "7194780",
-   "rule": "post_fin_95_97",
-   "cat": "otros",
-   "side": 1,
-   "token": "27703747421027175529936989535515605174788404289807878120711158546121115688010",
-   "px": 0.958,
-   "tick": 0.001,
-   "ts": 1796025682,
-   "end_ts": 1796014740,
-   "q": "Will 7+ ships transit the Strait of Hormuz on any day week of November 23?",
-   "touched": 1
-  },
-  {
    "id": "6440135",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12834,19 +12782,6 @@
    "touched": 0
   },
   {
-   "id": "7473438",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48614066202321516016236736885435798540167636070418234769922621448766755091252",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796047273,
-   "end_ts": 1796127300,
-   "q": "Beijing Guoan vs. Ratchaburi FC: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7292551",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13039,19 +12974,6 @@
    "ts": 1796054473,
    "end_ts": 1796101140,
    "q": "Will Perplexity have the third highest private market valuation at the end of November?",
-   "touched": 0
-  },
-  {
-   "id": "7473391",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23986290792005420521262566556871312633424461905389842366077167462740300733507",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796054473,
-   "end_ts": 1796127300,
-   "q": "Buriram United vs. Kyoto Sanga FC: O/U 6.5",
    "touched": 0
   },
   {
@@ -13913,84 +13835,6 @@
    "touched": 1
   },
   {
-   "id": "7473392",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "58776170345103919044022470190531752264281090321265264960738955581688005322250",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796061673,
-   "end_ts": 1796127300,
-   "q": "Buriram United vs. Kyoto Sanga FC: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7473393",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "111462708678179344919121290495577345009019043934704448081400412629098829221239",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796061673,
-   "end_ts": 1796127300,
-   "q": "Buriram United vs. Kyoto Sanga FC: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7473424",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "108674738392113729547097621310468884000746039569742310449354635238527077459603",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796061673,
-   "end_ts": 1796127300,
-   "q": "Spread: Ratchaburi FC (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7473439",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67767933859608844958573583187031105285851836787147461041399414898359892908040",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796061673,
-   "end_ts": 1796127300,
-   "q": "Beijing Guoan vs. Ratchaburi FC: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7473473",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "71881277159868168617543814072550540023027070478349388970948499389190273234652",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796061673,
-   "end_ts": 1796127300,
-   "q": "Spread: Daejeon Citizen FC (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7473487",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "93361730658202309120352920055748626331923469875706967861180265680338031891881",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796061673,
-   "end_ts": 1796127300,
-   "q": "Johor Darul Ta'zim vs. Daejeon Citizen FC: O/U 7.5",
-   "touched": 0
-  },
-  {
    "id": "7314369",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -14836,19 +14680,6 @@
    "touched": 1
   },
   {
-   "id": "7477224",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "104851845761635663129277108132443440035148068978805672068768446946077993857437",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796079673,
-   "end_ts": 1796126400,
-   "q": "Will Imisli FK win on 2026-12-01?",
-   "touched": 1
-  },
-  {
    "id": "7476324",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -15210,32 +15041,6 @@
    "ts": 1796094068,
    "end_ts": 1796167200,
    "q": "Spread: AD Cali (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7473426",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "19612955889045422654410844231489104687971590028153865676862132171687694422709",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796097668,
-   "end_ts": 1796127300,
-   "q": "Spread: Ratchaburi FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7473475",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "6230356332108294206463533981819730941670934339383844254445556008804768147116",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796097668,
-   "end_ts": 1796127300,
-   "q": "Spread: Daejeon Citizen FC (-3.5)",
    "touched": 1
   },
   {
@@ -15720,71 +15525,6 @@
    "touched": 1
   },
   {
-   "id": "7473379",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "78820932013983933034624438865896488970834625233370200858610920628514469171973",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796127300,
-   "q": "Spread: Buriram United (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7473380",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "63406597885972429685436266655040164397225111838750103730228616966602183862453",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796127300,
-   "q": "Spread: Kyoto Sanga FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7473488",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "3486972581167215589942368246175629309152940014707734875731834856049393449705",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796127300,
-   "q": "Johor Darul Ta'zim vs. Daejeon Citizen FC: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7477857",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "113348086409091880363114533931207911478086452740184527581384412101104657425713",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796126400,
-   "q": "Spread: Imisli FK (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7477861",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "90781114761349377846450355894100161584085076893795992058293421849682558482008",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796101268,
-   "end_ts": 1796126400,
-   "q": "Spread: Imisli FK (-3.5)",
-   "touched": null
-  },
-  {
    "id": "7338251",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15795,7 +15535,7 @@
    "ts": 1796101268,
    "end_ts": 1796144400,
    "q": "Spread: Poland (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338295",
@@ -15808,7 +15548,7 @@
    "ts": 1796101268,
    "end_ts": 1796144400,
    "q": "Spread: Portugal (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338307",
@@ -15821,7 +15561,7 @@
    "ts": 1796101268,
    "end_ts": 1796144400,
    "q": "Portugal vs. Iceland: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338325",
@@ -15834,7 +15574,7 @@
    "ts": 1796101268,
    "end_ts": 1796142600,
    "q": "Spread: Finland (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338355",
@@ -15847,7 +15587,7 @@
    "ts": 1796101268,
    "end_ts": 1796137200,
    "q": "Spread: Slovenia (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338365",
@@ -15860,7 +15600,7 @@
    "ts": 1796101268,
    "end_ts": 1796137200,
    "q": "Slovenia vs. Netherlands: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338400",
@@ -15873,7 +15613,7 @@
    "ts": 1796101268,
    "end_ts": 1796137200,
    "q": "Ukraine vs. England: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477853",
@@ -15886,7 +15626,7 @@
    "ts": 1796101268,
    "end_ts": 1796137200,
    "q": "Turan Tovuz vs. FK Kapaz: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7478847",
@@ -15899,7 +15639,7 @@
    "ts": 1796101268,
    "end_ts": 1796144400,
    "q": "Spread: SG Dynamo Dresden (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7478849",
@@ -15912,7 +15652,7 @@
    "ts": 1796101268,
    "end_ts": 1796144400,
    "q": "Spread: SG Dynamo Dresden (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7478890",
@@ -15925,7 +15665,7 @@
    "ts": 1796101268,
    "end_ts": 1796144400,
    "q": "Spread: Holstein Kiel (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168338",
@@ -15938,7 +15678,7 @@
    "ts": 1796101268,
    "end_ts": 1796155200,
    "q": "Spread: TOP Oss (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168340",
@@ -15951,7 +15691,7 @@
    "ts": 1796101268,
    "end_ts": 1796155200,
    "q": "Spread: TOP Oss (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168342",
@@ -15964,7 +15704,7 @@
    "ts": 1796101268,
    "end_ts": 1796155200,
    "q": "Spread: TOP Oss (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168347",
@@ -15977,7 +15717,7 @@
    "ts": 1796101268,
    "end_ts": 1796155200,
    "q": "Go Ahead Eagles vs. TOP Oss: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168384",
@@ -15990,7 +15730,7 @@
    "ts": 1796101268,
    "end_ts": 1796151600,
    "q": "Almere City FC vs. VV Sint Bavo: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168474",
@@ -16003,7 +15743,7 @@
    "ts": 1796101268,
    "end_ts": 1796151600,
    "q": "NAC Breda vs. SC Genemuiden: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168517",
@@ -16016,7 +15756,7 @@
    "ts": 1796101268,
    "end_ts": 1796151600,
    "q": "Willem II Tilburg vs. SBV Excelsior: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168542",
@@ -16029,7 +15769,7 @@
    "ts": 1796101268,
    "end_ts": 1796147100,
    "q": "Spread: RKC Waalwijk (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7168548",
@@ -16042,7 +15782,7 @@
    "ts": 1796101268,
    "end_ts": 1796147100,
    "q": "RKC Waalwijk vs. SC Cambuur-Leeuwarden: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7320809",
@@ -16055,7 +15795,7 @@
    "ts": 1796101268,
    "end_ts": 1796148000,
    "q": "Spread: Hapoel Ironi Kiryat Shmona FC (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7320851",
@@ -16068,7 +15808,7 @@
    "ts": 1796101268,
    "end_ts": 1796147100,
    "q": "Spread: Hapoel Haifa FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7320925",
@@ -16081,7 +15821,7 @@
    "ts": 1796101268,
    "end_ts": 1796146200,
    "q": "Spread: Hapoel Ramat Gan Givatayim FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7320936",
@@ -16094,7 +15834,7 @@
    "ts": 1796101268,
    "end_ts": 1796146200,
    "q": "Ironi Tiberias vs. Hapoel Ramat Gan Givatayim FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7322061",
@@ -16107,7 +15847,7 @@
    "ts": 1796101268,
    "end_ts": 1796155200,
    "q": "Spread: CD Extremadura (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7322219",
@@ -16120,7 +15860,7 @@
    "ts": 1796101268,
    "end_ts": 1796151600,
    "q": "Spread: SD Ponferradina (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7322231",
@@ -16133,7 +15873,7 @@
    "ts": 1796101268,
    "end_ts": 1796151600,
    "q": "SD Ponferradina vs. FC Andorra: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7322257",
@@ -16146,7 +15886,7 @@
    "ts": 1796101268,
    "end_ts": 1796151600,
    "q": "Spread: UD Las Palmas (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7322435",
@@ -16159,7 +15899,7 @@
    "ts": 1796101268,
    "end_ts": 1796148000,
    "q": "Antequera CF vs. Levante UD: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338199",
@@ -16172,7 +15912,7 @@
    "ts": 1796101268,
    "end_ts": 1796152500,
    "q": "Wales vs. Norway: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338218",
@@ -16185,7 +15925,7 @@
    "ts": 1796101268,
    "end_ts": 1796148000,
    "q": "Spread: Austria (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7338231",
@@ -16198,7 +15938,7 @@
    "ts": 1796101268,
    "end_ts": 1796148000,
    "q": "Switzerland vs. Austria: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340420",
@@ -16211,7 +15951,7 @@
    "ts": 1796101268,
    "end_ts": 1796155200,
    "q": "Spread: Doncaster Rovers FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340457",
@@ -16224,7 +15964,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Bromley FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340543",
@@ -16237,7 +15977,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: AFC Wimbledon (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340616",
@@ -16250,7 +15990,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Burton Albion FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340617",
@@ -16263,7 +16003,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Wigan Athletic FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340653",
@@ -16276,7 +16016,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Barnsley FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340654",
@@ -16289,7 +16029,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Wycombe Wanderers FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340728",
@@ -16302,7 +16042,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Stevenage FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7340804",
@@ -16315,7 +16055,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Bradford City AFC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341750",
@@ -16328,7 +16068,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Swindon Town FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341761",
@@ -16341,7 +16081,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Gillingham FC vs. Swindon Town FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341785",
@@ -16354,7 +16094,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Shrewsbury Town FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341787",
@@ -16367,7 +16107,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Shrewsbury Town FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341824",
@@ -16380,7 +16120,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Walsall FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341873",
@@ -16393,7 +16133,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Rotherham United FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7341919",
@@ -16406,7 +16146,7 @@
    "ts": 1796101268,
    "end_ts": 1796154300,
    "q": "Spread: Rochdale AFC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7419045",
@@ -16419,7 +16159,7 @@
    "ts": 1796101268,
    "end_ts": 1796159700,
    "q": "Spread: Club Guabirá (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418607",
@@ -16432,7 +16172,7 @@
    "ts": 1796101268,
    "end_ts": 1796175000,
    "q": "Spread: América de Cali (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418609",
@@ -16445,7 +16185,7 @@
    "ts": 1796101268,
    "end_ts": 1796175000,
    "q": "Spread: Millonarios FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418701",
@@ -16458,7 +16198,7 @@
    "ts": 1796101268,
    "end_ts": 1796167200,
    "q": "Spread: CA Bucaramanga (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4852047",
@@ -16471,7 +16211,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will the lowest St. Louis river level be -3.00 to -1.01 ft by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4852048",
@@ -16484,7 +16224,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will the lowest St. Louis river level be -1.00 to 0.99 ft by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4852050",
@@ -16497,7 +16237,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will the lowest St. Louis river level be 3.00 ft or more by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4852058",
@@ -16510,7 +16250,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will the lowest Baton Rouge river level be 5.00 to 5.99 ft by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4852059",
@@ -16523,7 +16263,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will the lowest Baton Rouge river level be 6.00 ft or more by November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7029440",
@@ -16536,7 +16276,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will the next Gemini Carbon model (4.1+) be released on December 1, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7110361",
@@ -16549,7 +16289,7 @@
    "ts": 1796101268,
    "end_ts": 1796180400,
    "q": "Norfolk State Spartans vs. Seattle Redhawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7147759",
@@ -16562,7 +16302,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will Adin Ross finish GTA VI by December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330833",
@@ -16575,7 +16315,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Body: Season 1\" be the top US Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330837",
@@ -16588,7 +16328,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Body: Season 1\" be the top global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330847",
@@ -16601,7 +16341,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Trials of Karen Read: Limited Series\" be the top global Netflix show this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330849",
@@ -16614,7 +16354,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Hunting Wives: Season 2\" be the top global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330864",
@@ -16627,7 +16367,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Steps\" be the top US Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330881",
@@ -16640,7 +16380,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Mosquito Bowl\" be the top US Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330909",
@@ -16653,7 +16393,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Steps\" be the top global Netflix movie this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330910",
@@ -16666,7 +16406,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Dr. Seuss' The Grinch\" be the top global Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330915",
@@ -16679,7 +16419,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Mosquito Bowl\" be the top global Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330926",
@@ -16692,7 +16432,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Body: Season 1\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330929",
@@ -16705,7 +16445,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Black Doves: Season 2\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330933",
@@ -16718,7 +16458,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Hunting Wives: Season 2\" be the #2 US Netflix show this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330936",
@@ -16731,7 +16471,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Taken: Natalee Holloway: Season 1\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330945",
@@ -16744,7 +16484,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Guarding Stars\" be the #2 US Netflix movie this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330946",
@@ -16757,7 +16497,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Trials of Karen Read: Limited Series\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330965",
@@ -16770,7 +16510,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Salish's 12 Games of Christmas: Season 1\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7330972",
@@ -16783,7 +16523,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Guarding Stars\" be the #2 global Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330974",
@@ -16796,7 +16536,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Mosquito Bowl\" be the #2 US Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330978",
@@ -16809,7 +16549,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"Steps\" be the #2 global Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7330989",
@@ -16822,7 +16562,7 @@
    "ts": 1796101268,
    "end_ts": 1796187540,
    "q": "Will \"The Mosquito Bowl\" be the #2 global Netflix movie this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7494421",
@@ -16835,7 +16575,7 @@
    "ts": 1796101268,
    "end_ts": 1796187600,
    "q": "Will Ethereum reach $1,700 on December 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7473431",
@@ -19188,6 +18928,838 @@
    "ts": 1796140872,
    "end_ts": 1796242500,
    "q": "AFC Bournemouth vs. Brighton & Hove Albion FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7474179",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "14399323686971981445607788508101949706913461258098478011640246889994977804457",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Microsoft (MSFT) Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474203",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "61909236404755854510142843128374654803358569799904038609654588267519939637160",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Will Apple (AAPL) close above $355 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474219",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "79518225845005008292580562207799073924233520553175191459865363821155937757942",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Palantir (PLTR) Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474227",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "76646948614931287292797093218389708681264309109523322826920510910123713042975",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Will Meta (META) close above $620 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474234",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "113973233930483879343281850967665543405869829027203714002575302003463610360951",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Will Tesla (TSLA) close above $400 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474242",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "103183878602670526924498953026552209115062206153470600203758347182236965526968",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Robinhood (HOOD) Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474243",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "109655350186511086698403621788106306826050614612013468270983267333579675269805",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Will NVIDIA (NVDA) close above $140 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7474245",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "47107017329226557979821271409484988805567397867693272575425510995594463523104",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796158800,
+   "q": "Will NVIDIA (NVDA) close above $150 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7477668",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "59074359596087555280428644265698924023574042159290587308938543507591407475350",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796169600,
+   "q": "Spread: Canucks (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7481166",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "104172313163183885631863906927964621226256097336111573125570725608664256417577",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796171400,
+   "q": "Spread: Heat (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "7487315",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "26237583908296679232838617137199481831194629346810671400876703364444434497606",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796169600,
+   "q": "Spread: 76ers (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "7494368",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "772392331794110404395664100438293599307868677229191718055730443605155774465",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796187600,
+   "q": "Will Bitcoin reach $64,000 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7350040",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "102555518190799843344421585104283263341399095123817649954441314862838836382814",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be less than $50,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350042",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "77740781282256344628360039802881247701976726997667976737743132602566018292629",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be above $1,200 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350045",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "31664416351257943892443260652337936371698716883051167896038705616919015942040",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be above $1,300 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350046",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "30063495136982974424030054551150798872605775395354029132570978753393974102321",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350048",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "84715097178765758579071033077871766752630284323695115503276575025904959547352",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be above $1,400 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350049",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "61389957353320242538903118319928288121447079030508883876710242177994552375793",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be between $54,000 and $56,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350051",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "81377057056194164148170055117762189364183757050858708041087118606531192133848",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be above $1,500 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350063",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "76996980558828550657907929255153366856167202492889758335164594915193134390419",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be above $1,900 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350064",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "8843093351277846120974618918482678610042408919531190473717272351030265729729",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be between $64,000 and $66,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350066",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "85924365041959067997052083907458757278661195764635220333703463336296398388066",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be above $2,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350067",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "33016989147620212604545937315625821261814333039773548669998545102044017296517",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be between $66,000 and $68,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350087",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "104035243625397947092999493128778110710629642424562148320476250864182480805384",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be above $50,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350095",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "88746954738563291332161031941095529072113806988840323659686898689582013319761",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be above $54,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350097",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "307188258624910611220823037933624027266261869787543121750827953635608295103",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be between $1,300 and $1,400 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350099",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "90428590325548818425148752358099805900314096880957821807038690777530254074830",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be above $56,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350101",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "74119953699523783093232173915235590203695846625510660333648256420678544672492",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350114",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "97465132576967536426541208716346412808954270278717512568040940147788543208664",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be above $64,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350118",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "21726624685705051055750299637205401508616361060601996099001981337199740219974",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Bitcoin be above $66,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350120",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "104002961251183688794464792927507877269777086080262247822551030071849039504342",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be between $1,900 and $2,000 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350124",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "108388127424507342922118196631711364912652582428953856422580595059489900089186",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Ethereum be between $2,000 and $2,100 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350142",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "97568891574290780718930420730066575873901659962334364924852070408413021288438",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $45 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350145",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "73024944255883964706067642450486033147399213383442063095505743132410669751345",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $50 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350147",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "99532922537400011809002717116466953126788294991080453074051144125247209697804",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $55 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350149",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "53953017614791472958750836956099513901892916193819814567438412813323140369128",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $60 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350152",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "55105282426836485319719214545935372658415557336086035693605816056353974748628",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $65 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350156",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "83606525451770744763880984514283894368639316849717523737053297263933312730516",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be between $30 and $40 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350160",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "106509840583495190606680190102478084751612386825165955081693577850055384105312",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $80 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350163",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "31156336907625673745944056624011162791148339614998339598950924328379955136335",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $85 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350166",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "83098567956756659853039546268248704661652850223407422115665578156310153839330",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $90 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350169",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "52527449209399520534045026803681318588204398630276509473289409587827148518527",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of Solana be above $95 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350181",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "106240120854533298640304282650567479674415098677337462269512683749564514706777",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $0.40 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350183",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "104571431915608821822471403328334694660926789490774333943395755053667341907424",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $0.50 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350184",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "106688065588546838067397811707480093194612433019679819411146355126476225617521",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $0.60 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350185",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "64959967752208270750952063137374785245980207258434088012600417976032446165354",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $0.70 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350186",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "84609471766004085666072527930490446206332725691053708635395989678360534572201",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $0.80 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350189",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "5150201380191190560769388342956458860007491011288059927946188899797396187193",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be between $0.50 and $0.60 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350192",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "256633661244730628507677051158979882920520069213571005938429074085459860691",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $1.10 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350195",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "110908229359732647414881512775432971375619167537669489730530195865304276823593",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $1.20 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350198",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "30065600090541063207348285338784264407687470425410792906299914019071364900192",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $1.30 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350201",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "63872350729615808629541336407983921774752365044667006281681573809755492562389",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be above $1.40 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350206",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "14244723194514815557634135949882476568780783383846560529764958713100854373406",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be between $1.20 and $1.30 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350208",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "93061104800785561576860923224963445719467386961930399312688081032454424730316",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be between $1.30 and $1.40 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7350210",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "76524073658974219268381296629356407127667800808825671227665808652528998164478",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796230800,
+   "q": "Will the price of XRP be greater than $1.40 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7453854",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "10258287120087999117616867669872271464527354981960163891488818653797867599493",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796241600,
+   "q": "Spread: US Cremonese (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7453863",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "40860052104037087723470524857520617729193493761839263219510731090634074249470",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796241600,
+   "q": "Como 1907 vs. US Cremonese: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7453870",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "7274943539751914038605004552226909929194869125164280376081886714669307940135",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796241600,
+   "q": "Como 1907 vs. US Cremonese: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7136271",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "78450346811815116883781275500214857548311394834978415527494373798137692116808",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796252400,
+   "q": "Piedmont Lions vs. Western Carolina Catamounts",
+   "touched": null
+  },
+  {
+   "id": "7326426",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "91570238610767994574356679018038052821065355206871532105030883268609047531881",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796242500,
+   "q": "Brentford FC vs. Arsenal FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7326477",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "71665744265931313471169032152767052789643414057221183223789686667756488935025",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796242500,
+   "q": "Aston Villa FC vs. Everton FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7326532",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "67888937219411790846374691527276995343809006301660692027492792167636910662522",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796242500,
+   "q": "AFC Bournemouth vs. Brighton & Hove Albion FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7326603",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "43075524927243888703278353033486588534043281367317061494792060921597767145334",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796242500,
+   "q": "Newcastle United FC vs. Manchester United FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7428798",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "59790161265348730720757242523703592219518457186698667085983925867089728520580",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796144473,
+   "end_ts": 1796242500,
+   "q": "UD Leiria vs. Sporting CP B: O/U 6.5",
    "touched": null
   }
  ]
