@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 409.1316,
+ "cash": 408.8879,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "6468967-1796043674",
-   "id": "6468967",
-   "q": "Will US gas hit $4.25 (High) in November?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1288801",
-   "side": 1,
-   "token": "30479148161887298520965260110287375608045065492381761432407121114787618209521",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.9955,
-   "bid": 0.992,
-   "ask": 0.999,
-   "shares": 47.0173,
-   "cost": 46.7822,
-   "ts": 1796043674.43346,
-   "end_ts": 1796050800.0,
-   "hours": 1.98,
-   "liq": 1043
-  },
   {
    "oid": "5154692-1796050874",
    "id": "5154692",
@@ -212,6 +191,27 @@
    "end_ts": 1796119200.0,
    "hours": 8.98,
    "liq": 1846
+  },
+  {
+   "oid": "2692556-1796090463",
+   "id": "2692556",
+   "q": "Will MSCI downgrade Indonesia to Frontier Market status by November 30?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "637105",
+   "side": 1,
+   "token": "82401848746733243692663956165480440672160257834949612938840532655426619741968",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.998,
+   "ask": 0.999,
+   "shares": 47.1202,
+   "cost": 47.0259,
+   "ts": 1796090463.936812,
+   "end_ts": 1796101140.0,
+   "hours": 2.97,
+   "liq": 1485
   }
  ],
  "positions": [
@@ -261,7 +261,7 @@
    "hours": -4.04,
    "liq": 1261,
    "fill_ts": 1796032874.196184,
-   "mark": 0.949,
+   "mark": 0.9515,
    "stuck": false,
    "disputed": false
   },
@@ -286,7 +286,7 @@
    "hours": 10.98,
    "liq": 89275,
    "fill_ts": 1796065276.043457,
-   "mark": 0.997,
+   "mark": 0.998,
    "stuck": false,
    "disputed": false
   }
@@ -11018,13 +11018,26 @@
    "placed": 2,
    "shadow_open": 914,
    "shadow_closed": 29
+  },
+  {
+   "ts": "2026-12-01T02:01:37Z",
+   "equity": 1020.75,
+   "cash": 408.89,
+   "orders": 10,
+   "positions": 3,
+   "closed": 162,
+   "scanned": 9461,
+   "candidates": 252,
+   "placed": 1,
+   "shadow_open": 914,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 751,
+  "placed": 752,
   "filled": 165,
-  "expired": 170,
+  "expired": 171,
   "touched_not_filled": 406
  },
  "shadow": [
@@ -18062,71 +18075,6 @@
    "touched": 1
   },
   {
-   "id": "7288663",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "54241064628463173694835132334734063339005997015068497354360283789229009552005",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1796043674,
-   "end_ts": 1796058000,
-   "q": "Will the price of XRP be between $0.80 and $0.90 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "6436153",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "39938317752572257273141956678081338704173239471182550447719918124437156627977",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796043674,
-   "end_ts": 1796072400,
-   "q": "Will Apple (AAPL) close above $340 end of November?",
-   "touched": null
-  },
-  {
-   "id": "7381925",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "90962244974210414967944812023539366273669982502104039440727364324988525175172",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796043674,
-   "end_ts": 1796067000,
-   "q": "US Catanzaro 1929 vs. US Avellino 1912: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7391036",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "91545804848133029265769491325358425000687459675430872292738492678465928454689",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1796043674,
-   "end_ts": 1796072400,
-   "q": "Will NVIDIA (NVDA) close above $160 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7391039",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "11868985763116601945416364068355430704738709877109495289045605459000545819803",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796043674,
-   "end_ts": 1796072400,
-   "q": "S&P 500 (SPX) Opens Up or Down on November 30?",
-   "touched": null
-  },
-  {
    "id": "7085560",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18137,7 +18085,7 @@
    "ts": 1796043674,
    "end_ts": 1796081400,
    "q": "Rider Broncs vs. Connecticut Huskies",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5959788",
@@ -18150,7 +18098,7 @@
    "ts": 1796043674,
    "end_ts": 1796101140,
    "q": "Will Google have the best Image-to-Video AI at the end of November 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6171403",
@@ -18163,7 +18111,7 @@
    "ts": 1796043674,
    "end_ts": 1796101199,
    "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $208 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6172066",
@@ -18176,7 +18124,7 @@
    "ts": 1796043674,
    "end_ts": 1796101199,
    "q": "Will Netflix, Inc. (NFLX) hit (LOW) $50 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6172692",
@@ -18189,7 +18137,7 @@
    "ts": 1796043674,
    "end_ts": 1796101199,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,400 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6424268",
@@ -18202,7 +18150,7 @@
    "ts": 1796043674,
    "end_ts": 1796101140,
    "q": "Will the Houthis successfully target shipping by November 30, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991488",
@@ -18215,7 +18163,7 @@
    "ts": 1796043674,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $176 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7204329",
@@ -18228,7 +18176,7 @@
    "ts": 1796043674,
    "end_ts": 1796101199,
    "q": "Will NVIDIA (NVDA) hit (LOW) $96 in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7281106",
@@ -18241,7 +18189,7 @@
    "ts": 1796043674,
    "end_ts": 1796101200,
    "q": "Will Microstrategy announce a Bitcoin purchase November 24-30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7281281",
@@ -18254,7 +18202,7 @@
    "ts": 1796043674,
    "end_ts": 1796101200,
    "q": "Will Microstrategy announce selling any Bitcoin November 24-30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7299937",
@@ -18267,7 +18215,7 @@
    "ts": 1796043674,
    "end_ts": 1796101140,
    "q": "Will Jensen Huang’s net worth be between $105B and $110B on November 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7128504",
@@ -22908,6 +22856,71 @@
    "ts": 1796086870,
    "end_ts": 1796169600,
    "q": "Albany Great Danes vs. Penn State Nittany Lions",
+   "touched": null
+  },
+  {
+   "id": "6440108",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "103645258422564476255794330006332502492283351657046584163921414609855581926455",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796090463,
+   "end_ts": 1796101140,
+   "q": "Will at least 10 ships transit the Strait of Hormuz on any day by November 30, 2026?",
+   "touched": null
+  },
+  {
+   "id": "6510904",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "106559029180915109983304697672326079310424235673007075516586796572235685860394",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796090463,
+   "end_ts": 1796101200,
+   "q": "Will Chainlink reach $14 in November?",
+   "touched": null
+  },
+  {
+   "id": "7233749",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "87934736303957683206753371383708045172697680149959208444175133313406686468627",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796090463,
+   "end_ts": 1796101200,
+   "q": "Will Ethereum dip to $1,600 in November?",
+   "touched": null
+  },
+  {
+   "id": "7110375",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "66914362939481078793145357510015043246400019669546658066106639806284349835592",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796090463,
+   "end_ts": 1796173200,
+   "q": "North Alabama Lions vs. DePaul Blue Demons",
+   "touched": null
+  },
+  {
+   "id": "7418605",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "24321712160980078466896618773531958066510283647718619739355280803347751812116",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796090463,
+   "end_ts": 1796175000,
+   "q": "Spread: Millonarios FC (-2.5)",
    "touched": null
   }
  ]

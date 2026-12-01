@@ -2,22 +2,22 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.5 de 28 | corridas: 418
-- Capital inicial: $1,000.00 | valor actual: $828.81 | P&L: $-171.19 (-17.12%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $377.76 (6) | en posiciones: $452.81 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.5 de 28 | corridas: 419
+- Capital inicial: $1,000.00 | valor actual: $829.16 | P&L: $-170.84 (-17.08%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $460.77 (8) | en posiciones: $370.13 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $214.40 en 3 posiciones
-- Ordenes virtuales: 823 colocadas, 367 llenadas, 358 tocadas sin llenarse (sorteo 30%), 92 expiradas
+- Ordenes virtuales: 827 colocadas, 367 llenadas, 360 tocadas sin llenarse (sorteo 30%), 92 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
-| cripto_cierre | 94 | 98.88c | 100.00% | 96.1-100.0% | +1.12 pts | $+71.36 | 0.16 |
+| cripto_cierre | 95 | 98.89c | 100.00% | 96.1-100.0% | +1.11 pts | $+71.69 | 0.16 |
 | deportes_previo | 198 | 97.98c | 96.20% | 93.5-98.6% | -1.78 pts | $-276.10 | 0.24 |
 | otros_cierre | 56 | 99.56c | 100.00% | 93.6-100.0% | +0.44 pts | $+16.54 | 0.36 |
 | post_fin_90_97 | 6 | 95.87c | 100.00% | 61.0-100.0% | +4.13 pts | $+10.83 | 0.63 |
-| TOTAL | 359 | 98.41c | 97.78% | 96.4-99.2% | -0.63 pts | $-169.43 | 0.25 |
+| TOTAL | 360 | 98.41c | 97.78% | 96.4-99.2% | -0.63 pts | $-169.10 | 0.25 |
 
 ## Peores casos
 
@@ -35,19 +35,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $91.77 | 99.8c | 99.7c | otros_cierre | si | Pakistan military action against Afghanistan by November 15, 2026? |
-| $35.36 | 99.8c | 98.1c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
+| $35.36 | 99.8c | 98.2c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $4.5m and $5.5m at auction? |
 | $87.27 | 99.8c | 98.3c | otros_cierre | si | Will Mark Rothko's “Untitled” sell for between $3.5m and $4.5m at auction? |
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $54.68 | 98.9c | 98.9c | deportes_previo |  | Southern Indiana Screaming Eagles vs. Michigan Wolverines (W) |
 | $11.70 | 96.5c | 98.6c | deportes_previo |  | Southeast Missouri State Redhawks vs. Wichita State Shockers |
-| $82.68 | 99.6c | 99.6c | cripto_cierre |  | Bitcoin Up or Down - November 30, 4:00PM-8:00PM ET |
 | $30.82 | 98.1c | 98.1c | deportes_previo |  | 1Q Spread: Panthers (-10.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 22222 | abiertas: 3022 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 22222 | abiertas: 3044 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -79,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 359 operaciones cerradas en 17.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 360 operaciones cerradas en 17.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
