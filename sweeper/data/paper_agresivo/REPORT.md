@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.8 de 28 | corridas: 427
-- Capital inicial: $1,000.00 | valor actual: $835.30 | P&L: $-164.70 (-16.47%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $724.44 (11) | en posiciones: $112.23 (2)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.9 de 28 | corridas: 428
+- Capital inicial: $1,000.00 | valor actual: $835.16 | P&L: $-164.84 (-16.48%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $640.91 (10) | en posiciones: $195.76 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 841 colocadas, 371 llenadas, 366 tocadas sin llenarse (sorteo 30%), 93 expiradas
+- Ordenes virtuales: 845 colocadas, 372 llenadas, 370 tocadas sin llenarse (sorteo 30%), 93 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,28 +35,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
-| $53.71 | 95.7c | 93.2c | deportes_previo |  | Will Newcastle United Jets win on 2026-12-01? |
+| $53.71 | 95.7c | 93.0c | deportes_previo |  | Will Newcastle United Jets win on 2026-12-01? |
+| $83.53 | 99.2c | 99.2c | otros_cierre |  | Will ISM Manufacturing PMI be below 52.0 in November? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 23323 | abiertas: 2325 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 23366 | abiertas: 2320 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6084 | 98.80c | 98.95% | +0.15 pts | -0.10 a +0.41 | 64 |
-| clima_cierre | tocadas | 5675 | 98.83c | 98.87% | +0.04 pts | -0.23 a +0.32 | 64 |
-| cripto_cierre | todas | 2868 | 98.57c | 98.43% | -0.14 pts | -0.59 a +0.31 | 45 |
-| cripto_cierre | tocadas | 2587 | 98.63c | 98.26% | -0.37 pts | -0.87 a +0.13 | 45 |
-| deportes_previo | todas | 10878 | 98.04c | 97.21% | -0.83 pts | -1.14 a -0.53 | 319 |
-| deportes_previo | tocadas | 10621 | 98.08c | 97.19% | -0.89 pts | -1.20 a -0.58 | 314 |
-| otros_cierre | todas | 3006 | 99.00c | 98.44% | -0.57 pts | -1.01 a -0.12 | 47 |
-| otros_cierre | tocadas | 2576 | 98.91c | 98.18% | -0.74 pts | -1.25 a -0.22 | 47 |
+| clima_cierre | todas | 6105 | 98.80c | 98.94% | +0.14 pts | -0.12 a +0.39 | 65 |
+| clima_cierre | tocadas | 5696 | 98.83c | 98.86% | +0.03 pts | -0.24 a +0.30 | 65 |
+| cripto_cierre | todas | 2870 | 98.57c | 98.43% | -0.14 pts | -0.59 a +0.31 | 45 |
+| cripto_cierre | tocadas | 2589 | 98.63c | 98.26% | -0.37 pts | -0.87 a +0.13 | 45 |
+| deportes_previo | todas | 10892 | 98.04c | 97.19% | -0.86 pts | -1.16 a -0.55 | 325 |
+| deportes_previo | tocadas | 10635 | 98.08c | 97.17% | -0.92 pts | -1.23 a -0.61 | 320 |
+| otros_cierre | todas | 3012 | 99.00c | 98.44% | -0.56 pts | -1.00 a -0.12 | 47 |
+| otros_cierre | tocadas | 2582 | 98.91c | 98.18% | -0.73 pts | -1.24 a -0.22 | 47 |
 | post_fin_90_97 | todas | 487 | 94.00c | 93.63% | -0.36 pts | -2.52 a +1.79 | 31 |
 | post_fin_90_97 | tocadas | 415 | 94.07c | 92.53% | -1.54 pts | -4.05 a +0.97 | 31 |
-| TOTAL | todas | 23323 | 98.34c | 97.90% | -0.45 pts | -0.63 a -0.27 | 506 |
-| TOTAL | tocadas | 21874 | 98.36c | 97.78% | -0.58 pts | -0.77 a -0.39 | 501 |
+| TOTAL | todas | 23366 | 98.35c | 97.88% | -0.46 pts | -0.64 a -0.28 | 513 |
+| TOTAL | tocadas | 21917 | 98.36c | 97.77% | -0.60 pts | -0.79 a -0.40 | 508 |
 
 Peores casos del registro sombra:
 
@@ -73,4 +74,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 369 operaciones cerradas en 17.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 369 operaciones cerradas en 17.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
