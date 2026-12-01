@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 19.6 de 28 | corridas: 468
-- Capital inicial: $1,000.00 | valor actual: $1,023.09 | P&L: $+23.09 (+2.31%)
-- Efectivo libre: $408.66 | en ordenes abiertas: $360.29 (8) | en posiciones: $253.32 (5)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 19.7 de 28 | corridas: 469
+- Capital inicial: $1,000.00 | valor actual: $1,023.89 | P&L: $+23.89 (+2.39%)
+- Efectivo libre: $409.12 | en ordenes abiertas: $411.69 (9) | en posiciones: $202.29 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 768 colocadas, 169 llenadas, 416 tocadas sin llenarse (sorteo 30%), 175 expiradas
+- Ordenes virtuales: 771 colocadas, 169 llenadas, 417 tocadas sin llenarse (sorteo 30%), 176 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 48 | 98.99c | 100.00% | 92.6-100.0% | +1.01 pts | $+24.64 | 0.29 |
-| deportes_previo | 66 | 98.12c | 98.34% | 91.9-99.7% | +0.22 pts | $+6.73 | 0.33 |
+| deportes_previo | 67 | 98.12c | 98.37% | 92.0-99.7% | +0.24 pts | $+7.56 | 0.33 |
 | otros_cierre | 38 | 98.97c | 100.00% | 90.8-100.0% | +1.03 pts | $+20.23 | 0.72 |
 | post_fin_95_97 | 12 | 95.89c | 91.36% | 64.6-98.5% | -4.53 pts | $-29.32 | 0.33 |
-| TOTAL | 164 | 98.41c | 98.69% | 95.7-99.7% | +0.28 pts | $+22.28 | 0.41 |
+| TOTAL | 165 | 98.41c | 98.70% | 95.7-99.7% | +0.29 pts | $+23.11 | 0.40 |
 
 ## Peores casos
 
@@ -30,7 +30,6 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $48.82 | 96.2c | 97.8c | post_fin_95_97 |  | Will 7+ ships transit the Strait of Hormuz on any day week of November 23? |
-| $51.03 | 98.4c | 98.4c | deportes_previo |  | FC Pohang Steelers vs. Shanghai Port FC: O/U 7.5 |
 | $51.16 | 97.7c | 97.7c | deportes_previo |  | Spread: Finland (-2.5) |
 | $51.16 | 99.5c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 1? |
 | $51.15 | 97.9c | 97.9c | deportes_previo |  | Spread: Ironi Tiberias (-3.5) |
@@ -39,20 +38,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7945 | abiertas: 573 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7957 | abiertas: 580 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2191 | 98.73c | 99.32% | +0.59 pts | +0.24 a +0.93 | 15 |
+| cripto_cierre | todas | 2192 | 98.73c | 99.32% | +0.59 pts | +0.24 a +0.93 | 15 |
 | cripto_cierre | tocadas | 1479 | 98.54c | 98.99% | +0.45 pts | -0.06 a +0.96 | 15 |
-| deportes_previo | todas | 4184 | 98.29c | 98.46% | +0.17 pts | -0.19 a +0.53 | 73 |
-| deportes_previo | tocadas | 3454 | 98.26c | 98.35% | +0.09 pts | -0.32 a +0.50 | 65 |
-| otros_cierre | todas | 1415 | 98.90c | 99.51% | +0.60 pts | +0.23 a +0.97 | 7 |
-| otros_cierre | tocadas | 888 | 98.72c | 99.21% | +0.49 pts | -0.10 a +1.07 | 7 |
+| deportes_previo | todas | 4194 | 98.29c | 98.46% | +0.17 pts | -0.19 a +0.53 | 73 |
+| deportes_previo | tocadas | 3457 | 98.26c | 98.35% | +0.09 pts | -0.32 a +0.50 | 65 |
+| otros_cierre | todas | 1416 | 98.90c | 99.51% | +0.60 pts | +0.23 a +0.97 | 7 |
+| otros_cierre | tocadas | 889 | 98.72c | 99.21% | +0.49 pts | -0.09 a +1.07 | 7 |
 | post_fin_95_97 | todas | 155 | 95.86c | 92.90% | -2.95 pts | -7.01 a +1.10 | 11 |
 | post_fin_95_97 | tocadas | 136 | 95.89c | 91.91% | -3.98 pts | -8.58 a +0.62 | 11 |
-| TOTAL | todas | 7945 | 98.47c | 98.77% | +0.30 pts | +0.06 a +0.54 | 106 |
-| TOTAL | tocadas | 5957 | 98.34c | 98.49% | +0.15 pts | -0.16 a +0.45 | 98 |
+| TOTAL | todas | 7957 | 98.47c | 98.77% | +0.30 pts | +0.07 a +0.54 | 106 |
+| TOTAL | tocadas | 5961 | 98.34c | 98.49% | +0.15 pts | -0.15 a +0.45 | 98 |
 
 Peores casos del registro sombra:
 
@@ -69,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 164 operaciones cerradas en 19.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 165 operaciones cerradas en 19.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
