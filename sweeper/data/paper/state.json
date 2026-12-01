@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 408.7759,
+ "cash": 408.66,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7459496-1796083277",
-   "id": "7459496",
-   "q": "XRP Up or Down - November 30, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1480592",
-   "side": 0,
-   "token": "51312565690161166561554988194603774895565275788475571558420700245007247847962",
-   "px": 0.978,
-   "tick": 0.001,
-   "mid": 0.978,
-   "bid": 0.966,
-   "ask": 0.99,
-   "shares": 52.1828,
-   "cost": 51.0347,
-   "ts": 1796083277.844725,
-   "end_ts": 1796086800.0,
-   "hours": 0.98,
-   "liq": 1048
-  },
   {
    "oid": "2692556-1796090463",
    "id": "2692556",
@@ -170,6 +149,27 @@
    "end_ts": 1796169540.0,
    "hours": 11.96,
    "liq": 3431
+  },
+  {
+   "oid": "7314287-1796130071",
+   "id": "7314287",
+   "q": "Will the price of Bitcoin be between $56,000 and $58,000 on December 1?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1453815",
+   "side": 1,
+   "token": "29064577335746093968018881621400208401360326244812261037124917782346021522113",
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.979,
+   "ask": 0.988,
+   "shares": 52.0352,
+   "cost": 51.1506,
+   "ts": 1796130071.996085,
+   "end_ts": 1796144400.0,
+   "hours": 3.98,
+   "liq": 24824
   }
  ],
  "positions": [
@@ -269,7 +269,9 @@
    "hours": 6.48,
    "liq": 1420,
    "fill_ts": 1796126475.895557,
-   "mark": 0.977
+   "mark": 0.977,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7320924-1796122871",
@@ -292,7 +294,9 @@
    "hours": 6.48,
    "liq": 1912,
    "fill_ts": 1796126475.895557,
-   "mark": 0.979
+   "mark": 0.979,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11238,13 +11242,26 @@
    "placed": 2,
    "shadow_open": 576,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-01T13:01:44Z",
+   "equity": 1023.09,
+   "cash": 408.66,
+   "orders": 8,
+   "positions": 5,
+   "closed": 164,
+   "scanned": 11162,
+   "candidates": 217,
+   "placed": 1,
+   "shadow_open": 573,
+   "shadow_closed": 8
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 767,
+  "placed": 768,
   "filled": 169,
-  "expired": 174,
+  "expired": 175,
   "touched_not_filled": 416
  },
  "shadow": [
@@ -11884,19 +11901,6 @@
    "end_ts": 1796101140,
    "q": "Will there be 1 US aircraft carrier in CENTCOM on November 30, 2026?",
    "touched": 0
-  },
-  {
-   "id": "5238401",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "51099907744480080888777546740826774974025821248726040087594222514233130375656",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796014871,
-   "end_ts": 1796101140,
-   "q": "Will there be 2 US aircraft carriers in CENTCOM on November 30, 2026?",
-   "touched": 1
   },
   {
    "id": "5238402",
@@ -15097,97 +15101,6 @@
    "touched": 1
   },
   {
-   "id": "7459496",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "51312565690161166561554988194603774895565275788475571558420700245007247847962",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796086800,
-   "q": "XRP Up or Down - November 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7459497",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "20793955864539906812539277808952858823081277673338608755741027690338429293175",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796086800,
-   "q": "Bitcoin Up or Down - November 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7459499",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "98612298306037584122422892300248486311235942924129489831897553933669868890802",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796086800,
-   "q": "Solana Up or Down - November 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "6910918",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "48834501160002728456905790007251009443172912378971235052195769877275235500497",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796101200,
-   "q": "Will Hyperliquid reach $76 in November?",
-   "touched": null
-  },
-  {
-   "id": "7350617",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "23159557012291462045541653594313475998237953011544638996400950855141050629171",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796101200,
-   "q": "Will Bitcoin dip to $57,500 in November?",
-   "touched": null
-  },
-  {
-   "id": "7468912",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "56767959335851513850976188064382985440352690399802248835343689303364533699601",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796101200,
-   "q": "Will Bitcoin dip to $57,000 on November 30?",
-   "touched": null
-  },
-  {
-   "id": "7468939",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "29466999871250774955763695618320795650763271341324942366813406113713199278003",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796083277,
-   "end_ts": 1796101200,
-   "q": "Will Ethereum dip to $1,600 on November 30?",
-   "touched": null
-  },
-  {
    "id": "6638920",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -15198,7 +15111,7 @@
    "ts": 1796083277,
    "end_ts": 1796137200,
    "q": "Will ISM Manufacturing PMI be between 52.0 and 52.9 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7314348",
@@ -15211,7 +15124,7 @@
    "ts": 1796083277,
    "end_ts": 1796144400,
    "q": "Will the price of Bitcoin be above $56,000 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7478854",
@@ -15224,7 +15137,7 @@
    "ts": 1796083277,
    "end_ts": 1796144400,
    "q": "VfB Stuttgart vs. SG Dynamo Dresden: O/U 0.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7322345",
@@ -15237,7 +15150,7 @@
    "ts": 1796083277,
    "end_ts": 1796149800,
    "q": "SD Huesca vs. Girona FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7424155",
@@ -15250,7 +15163,7 @@
    "ts": 1796083277,
    "end_ts": 1796155200,
    "q": "Spread: Genoa CFC (-1.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7110454",
@@ -15263,7 +15176,7 @@
    "ts": 1796083277,
    "end_ts": 1796166000,
    "q": "Vassar Brewers vs. Bryant Bulldogs",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300516",
@@ -15276,7 +15189,7 @@
    "ts": 1796083277,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"AI\" 30+ times during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300517",
@@ -15289,7 +15202,7 @@
    "ts": 1796083277,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Million\" or \"Billion\" or \"Trillion\" 30+ times during his GTC Washin",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300518",
@@ -15302,7 +15215,7 @@
    "ts": 1796083277,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Apology\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300522",
@@ -15315,7 +15228,7 @@
    "ts": 1796083277,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Blackwell\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7300524",
@@ -15328,7 +15241,7 @@
    "ts": 1796083277,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Colette\" or \"Kress\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7300525",
@@ -15341,7 +15254,7 @@
    "ts": 1796083277,
    "end_ts": 1796169540,
    "q": "Will Jensen Huang say \"Affair\" or \"Spy\" during his GTC Washington, D.C. keynote?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7110374",
@@ -15354,7 +15267,7 @@
    "ts": 1796083277,
    "end_ts": 1796171400,
    "q": "Wagner Seahawks vs. Marquette Golden Eagles",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7418630",
@@ -15367,7 +15280,7 @@
    "ts": 1796083277,
    "end_ts": 1796175000,
    "q": "América de Cali vs. Millonarios FC: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7048173",
@@ -15380,7 +15293,7 @@
    "ts": 1796086870,
    "end_ts": 1796101140,
    "q": "Will the 7-day average ship traffic through the Malacca Strait be 180+ on November 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6638927",
@@ -15393,7 +15306,7 @@
    "ts": 1796086870,
    "end_ts": 1796137200,
    "q": "Will ISM Manufacturing PMI be between 58.0 and 58.9 in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7484754",
@@ -15406,7 +15319,7 @@
    "ts": 1796086870,
    "end_ts": 1796154300,
    "q": "FC Bayern München vs. Hertha BSC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7110362",
@@ -15419,7 +15332,7 @@
    "ts": 1796086870,
    "end_ts": 1796169600,
    "q": "Albany Great Danes vs. Penn State Nittany Lions",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6440108",
@@ -18734,6 +18647,71 @@
    "ts": 1796126475,
    "end_ts": 1796234400,
    "q": "Real Sociedad de Fútbol vs. Real Madrid CF: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7454532",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "62915779703814519239961298693955185055877711202972578774026129608915566341749",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796130071,
+   "end_ts": 1796144400,
+   "q": "Ethereum Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7322190",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "47216494511502954155561523523837732851071764474691055316155508616954646898949",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796130071,
+   "end_ts": 1796155200,
+   "q": "RS Gimnástica de Torrelavega vs. Deportivo Alavés: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7340805",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "16854154244518714159996332696338344077179958654151192171121619161778902390142",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796130071,
+   "end_ts": 1796154300,
+   "q": "Spread: Milton Keynes Dons FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7341836",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "38913986057131604448418580572554799318974637397192239475054109642629198071562",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796130071,
+   "end_ts": 1796154300,
+   "q": "Newport County AFC vs. Walsall FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7341931",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "15438320799279405252020320311719948597768413952552653996500338952048991428673",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796130071,
+   "end_ts": 1796154300,
+   "q": "Cheltenham Town FC vs. Rochdale AFC: O/U 7.5",
    "touched": null
   }
  ]
