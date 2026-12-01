@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.9 de 28 | corridas: 429
-- Capital inicial: $1,000.00 | valor actual: $838.50 | P&L: $-161.50 (-16.15%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $557.40 (9) | en posiciones: $279.28 (4)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 17.9 de 28 | corridas: 430
+- Capital inicial: $1,000.00 | valor actual: $838.54 | P&L: $-161.46 (-16.15%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $477.18 (7) | en posiciones: $359.50 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 848 colocadas, 373 llenadas, 373 tocadas sin llenarse (sorteo 30%), 93 expiradas
+- Ordenes virtuales: 848 colocadas, 375 llenadas, 373 tocadas sin llenarse (sorteo 30%), 93 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,28 +37,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $53.71 | 95.7c | 99.0c | deportes_previo |  | Will Newcastle United Jets win on 2026-12-01? |
 | $83.52 | 99.8c | 99.8c | deportes_previo |  | Spread: Imisli FK (-1.5) |
+| $31.41 | 98.6c | 98.6c | deportes_previo |  | Spread: Buriram United (-3.5) |
 | $83.53 | 99.2c | 99.2c | otros_cierre |  | Will ISM Manufacturing PMI be below 52.0 in November? |
+| $48.81 | 98.4c | 98.4c | otros_cierre |  | Will ISM Manufacturing PMI be between 52.0 and 52.9 in November? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 23375 | abiertas: 2342 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 23412 | abiertas: 2344 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6112 | 98.80c | 98.94% | +0.14 pts | -0.12 a +0.39 | 65 |
-| clima_cierre | tocadas | 5702 | 98.83c | 98.86% | +0.03 pts | -0.24 a +0.30 | 65 |
+| clima_cierre | todas | 6117 | 98.80c | 98.94% | +0.14 pts | -0.12 a +0.39 | 65 |
+| clima_cierre | tocadas | 5707 | 98.83c | 98.86% | +0.03 pts | -0.24 a +0.30 | 65 |
 | cripto_cierre | todas | 2871 | 98.57c | 98.43% | -0.14 pts | -0.59 a +0.31 | 45 |
 | cripto_cierre | tocadas | 2590 | 98.63c | 98.26% | -0.37 pts | -0.87 a +0.13 | 45 |
-| deportes_previo | todas | 10892 | 98.04c | 97.19% | -0.86 pts | -1.16 a -0.55 | 325 |
-| deportes_previo | tocadas | 10635 | 98.08c | 97.17% | -0.92 pts | -1.23 a -0.61 | 320 |
-| otros_cierre | todas | 3013 | 99.00c | 98.44% | -0.56 pts | -1.00 a -0.12 | 47 |
-| otros_cierre | tocadas | 2583 | 98.91c | 98.18% | -0.73 pts | -1.24 a -0.22 | 47 |
+| deportes_previo | todas | 10920 | 98.05c | 97.19% | -0.85 pts | -1.16 a -0.55 | 325 |
+| deportes_previo | tocadas | 10663 | 98.08c | 97.17% | -0.91 pts | -1.22 a -0.60 | 320 |
+| otros_cierre | todas | 3017 | 99.00c | 98.44% | -0.56 pts | -1.00 a -0.12 | 47 |
+| otros_cierre | tocadas | 2587 | 98.91c | 98.18% | -0.73 pts | -1.24 a -0.21 | 47 |
 | post_fin_90_97 | todas | 487 | 94.00c | 93.63% | -0.36 pts | -2.52 a +1.79 | 31 |
 | post_fin_90_97 | tocadas | 415 | 94.07c | 92.53% | -1.54 pts | -4.05 a +0.97 | 31 |
-| TOTAL | todas | 23375 | 98.35c | 97.88% | -0.46 pts | -0.64 a -0.28 | 513 |
-| TOTAL | tocadas | 21925 | 98.36c | 97.77% | -0.60 pts | -0.79 a -0.40 | 508 |
+| TOTAL | todas | 23412 | 98.35c | 97.89% | -0.46 pts | -0.64 a -0.28 | 513 |
+| TOTAL | tocadas | 21962 | 98.36c | 97.77% | -0.59 pts | -0.78 a -0.40 | 508 |
 
 Peores casos del registro sombra:
 
