@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.2 de 28 | corridas: 436
-- Capital inicial: $1,000.00 | valor actual: $846.76 | P&L: $-153.24 (-15.32%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $619.11 (8) | en posiciones: $227.64 (3)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.2 de 28 | corridas: 437
+- Capital inicial: $1,000.00 | valor actual: $846.58 | P&L: $-153.42 (-15.34%)
+- Efectivo libre: $0.43 | en ordenes abiertas: $279.98 (4) | en posiciones: $566.34 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 866 colocadas, 381 llenadas, 379 tocadas sin llenarse (sorteo 30%), 98 expiradas
+- Ordenes virtuales: 869 colocadas, 385 llenadas, 381 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,29 +35,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
-| $84.56 | 97.8c | 97.8c | deportes_previo |  | Spread: SD Huesca (-2.5) |
-| $84.56 | 97.9c | 97.9c | cripto_cierre |  | Microsoft (MSFT) Up or Down on December 1? |
+| $84.68 | 94.0c | 94.0c | post_fin_90_97 |  | Will the highest temperature in Dallas be between 68-69°F on December 1? |
+| $84.56 | 97.8c | 97.9c | deportes_previo |  | Spread: SD Huesca (-2.5) |
+| $84.68 | 96.9c | 96.9c | deportes_previo |  | Spread: Wales (-1.5) |
+| $84.56 | 97.9c | 97.7c | cripto_cierre |  | Microsoft (MSFT) Up or Down on December 1? |
+| $84.68 | 98.9c | 98.9c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $84.68 | 96.4c | 96.4c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 23976 | abiertas: 2166 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 23987 | abiertas: 2208 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6232 | 98.80c | 98.94% | +0.14 pts | -0.11 a +0.40 | 66 |
-| clima_cierre | tocadas | 5809 | 98.83c | 98.86% | +0.03 pts | -0.24 a +0.31 | 66 |
+| clima_cierre | todas | 6240 | 98.80c | 98.94% | +0.14 pts | -0.11 a +0.40 | 66 |
+| clima_cierre | tocadas | 5816 | 98.83c | 98.87% | +0.04 pts | -0.23 a +0.31 | 66 |
 | cripto_cierre | todas | 2969 | 98.56c | 98.48% | -0.08 pts | -0.52 a +0.36 | 45 |
 | cripto_cierre | tocadas | 2686 | 98.62c | 98.32% | -0.30 pts | -0.78 a +0.18 | 45 |
 | deportes_previo | todas | 11018 | 98.05c | 97.20% | -0.85 pts | -1.15 a -0.55 | 327 |
 | deportes_previo | tocadas | 10757 | 98.08c | 97.18% | -0.91 pts | -1.21 a -0.60 | 322 |
-| otros_cierre | todas | 3266 | 99.01c | 98.56% | -0.45 pts | -0.86 a -0.05 | 47 |
-| otros_cierre | tocadas | 2823 | 98.93c | 98.34% | -0.59 pts | -1.06 a -0.13 | 47 |
+| otros_cierre | todas | 3269 | 99.01c | 98.56% | -0.45 pts | -0.86 a -0.05 | 47 |
+| otros_cierre | tocadas | 2825 | 98.93c | 98.34% | -0.59 pts | -1.06 a -0.13 | 47 |
 | post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
 | post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 23976 | 98.36c | 97.93% | -0.43 pts | -0.61 a -0.25 | 516 |
-| TOTAL | tocadas | 22493 | 98.37c | 97.81% | -0.56 pts | -0.75 a -0.37 | 511 |
+| TOTAL | todas | 23987 | 98.36c | 97.93% | -0.43 pts | -0.61 a -0.25 | 516 |
+| TOTAL | tocadas | 22502 | 98.37c | 97.81% | -0.56 pts | -0.75 a -0.37 | 511 |
 
 Peores casos del registro sombra:
 
