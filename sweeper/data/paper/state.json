@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 408.8786,
+ "cash": 408.8223,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -86,27 +86,6 @@
    "end_ts": 1796126400.0,
    "hours": 6.98,
    "liq": 1935
-  },
-  {
-   "oid": "7473379-1796104870",
-   "id": "7473379",
-   "q": "Spread: Buriram United (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1483597",
-   "side": 1,
-   "token": "78820932013983933034624438865896488970834625233370200858610920628514469171973",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 51.9264,
-   "cost": 51.0956,
-   "ts": 1796104870.981393,
-   "end_ts": 1796127300.0,
-   "hours": 6.23,
-   "liq": 3010
   },
   {
    "oid": "7314280-1796104870",
@@ -212,6 +191,27 @@
    "end_ts": 1796142600.0,
    "hours": 6.48,
    "liq": 1420
+  },
+  {
+   "oid": "7320924-1796122871",
+   "id": "7320924",
+   "q": "Spread: Ironi Tiberias (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1454263",
+   "side": 1,
+   "token": "17823551922546963843253230801909879220023669560714257134395653333147602941688",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.979,
+   "bid": 0.975,
+   "ask": 0.983,
+   "shares": 52.2492,
+   "cost": 51.1519,
+   "ts": 1796122871.315567,
+   "end_ts": 1796146200.0,
+   "hours": 6.48,
+   "liq": 1912
   }
  ],
  "positions": [
@@ -236,7 +236,7 @@
    "hours": -4.04,
    "liq": 1261,
    "fill_ts": 1796032874.196184,
-   "mark": 0.9795,
+   "mark": 0.977,
    "stuck": false,
    "disputed": false
   },
@@ -261,7 +261,9 @@
    "hours": 9.98,
    "liq": 3530,
    "fill_ts": 1796119273.9742,
-   "mark": 0.984
+   "mark": 0.984,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7314284-1796115669",
@@ -284,7 +286,9 @@
    "hours": 7.98,
    "liq": 30655,
    "fill_ts": 1796119273.9742,
-   "mark": 0.995
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11204,14 +11208,27 @@
    "placed": 1,
    "shadow_open": 564,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-01T11:01:37Z",
+   "equity": 1023.04,
+   "cash": 408.82,
+   "orders": 10,
+   "positions": 3,
+   "closed": 164,
+   "scanned": 9601,
+   "candidates": 215,
+   "placed": 1,
+   "shadow_open": 569,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 764,
+  "placed": 765,
   "filled": 167,
   "expired": 174,
-  "touched_not_filled": 413
+  "touched_not_filled": 414
  },
  "shadow": [
   {
@@ -12344,19 +12361,6 @@
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"Drummer Boy\" be between $22M and $26M by November 30?",
    "touched": 0
-  },
-  {
-   "id": "7254828",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "102587347978105471744223397328099285223440683111085080748107417097610780183005",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796014871,
-   "end_ts": 1796101140,
-   "q": "Will ohnePixel finish GTA VI by November 30?",
-   "touched": 1
   },
   {
    "id": "7299946",
@@ -18544,6 +18548,84 @@
    "ts": 1796119273,
    "end_ts": 1796227200,
    "q": "Bellarmine Knights vs. Cincinnati Bearcats (W)",
+   "touched": null
+  },
+  {
+   "id": "7454517",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "27629545649147887438318255991477625629382131620993303533683690430419462143272",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796122871,
+   "end_ts": 1796144400,
+   "q": "Solana Up or Down on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7320826",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "60611597675971328222902099225164448964628789096067667566042811899181161424067",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796122871,
+   "end_ts": 1796148000,
+   "q": "Hapoel Ironi Kiryat Shmona FC vs. Maccabi Tel Aviv FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7320850",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "103278953778546189307880322301254448554226183321406267708783186750759080876108",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796122871,
+   "end_ts": 1796147100,
+   "q": "Spread: Hapoel Jerusalem FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7419013",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "19231900916808945889711086993522930019534576008915501315880532639854128369004",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796122871,
+   "end_ts": 1796167800,
+   "q": "Bamin Real Potosí vs. FC Universitario: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7494504",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "777340778645263327948151352088743629489541561179101800307438673629758357505",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796122871,
+   "end_ts": 1796187600,
+   "q": "Will Solana dip to $65 on December 1?",
+   "touched": null
+  },
+  {
+   "id": "7479001",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "87749927805098143154943107460090478258814101006507748919635932532404513788716",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796122871,
+   "end_ts": 1796205600,
+   "q": "Jeonbuk FC vs. Gamba Osaka: O/U 8.5",
    "touched": null
   }
  ]
