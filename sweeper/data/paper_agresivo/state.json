@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": -0.0,
+ "cash": 0.0973,
  "started": "2026-11-13T13:15:42Z",
  "orders": [
   {
@@ -109,48 +109,6 @@
    "liq": 23731
   },
   {
-   "oid": "7478999-1796198504",
-   "id": "7478999",
-   "q": "Jeonbuk FC vs. Gamba Osaka: O/U 6.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1484955",
-   "side": 1,
-   "token": "9392355657076529472483198510907251803893466139293325347327298907440604915695",
-   "px": 0.978,
-   "tick": 0.001,
-   "mid": 0.972,
-   "bid": 0.965,
-   "ask": 0.979,
-   "shares": 81.1974,
-   "cost": 79.4111,
-   "ts": 1796198504.145031,
-   "end_ts": 1796205600.0,
-   "hours": 1.97,
-   "liq": 4273
-  },
-  {
-   "oid": "7500478-1796198504",
-   "id": "7500478",
-   "q": "Spread: The Cong - Viettel FC (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1489437",
-   "side": 1,
-   "token": "11671542431082344128829287584260117166151416291821727290370173538528437958116",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.98,
-   "bid": 0.975,
-   "ask": 0.985,
-   "shares": 87.9875,
-   "cost": 86.5797,
-   "ts": 1796198504.145031,
-   "end_ts": 1796205600.0,
-   "hours": 1.97,
-   "liq": 2411
-  },
-  {
    "oid": "7500481-1796198504",
    "id": "7500481",
    "q": "Spread: Persib Bandung (-3.5)",
@@ -170,6 +128,27 @@
    "end_ts": 1796205600.0,
    "hours": 1.97,
    "liq": 2857
+  },
+  {
+   "oid": "3013084-1796202117",
+   "id": "3013084",
+   "q": "Spread: FK Livyi Bereh (-1.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "728106",
+   "side": 1,
+   "token": "30786702746965229394354859016081790731412969463673964086888341952704245777012",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.97,
+   "bid": 0.965,
+   "ask": 0.975,
+   "shares": 88.7909,
+   "cost": 86.4824,
+   "ts": 1796202117.529941,
+   "end_ts": 1796209200.0,
+   "hours": 1.97,
+   "liq": 3817
   }
  ],
  "positions": [
@@ -244,7 +223,7 @@
    "hours": 5.94,
    "liq": 2117,
    "fill_ts": 1796151709.933739,
-   "mark": 0.9655,
+   "mark": 0.9665,
    "stuck": false,
    "disputed": false
   },
@@ -269,7 +248,9 @@
    "hours": 2.97,
    "liq": 2591,
    "fill_ts": 1796198504.145031,
-   "mark": 0.983
+   "mark": 0.971,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7478988-1796194905",
@@ -292,7 +273,32 @@
    "hours": 2.97,
    "liq": 3063,
    "fill_ts": 1796198504.145031,
-   "mark": 0.986
+   "mark": 0.9845,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7478999-1796198504",
+   "id": "7478999",
+   "q": "Jeonbuk FC vs. Gamba Osaka: O/U 6.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1484955",
+   "side": 1,
+   "token": "9392355657076529472483198510907251803893466139293325347327298907440604915695",
+   "px": 0.978,
+   "tick": 0.001,
+   "mid": 0.972,
+   "bid": 0.965,
+   "ask": 0.979,
+   "shares": 81.1974,
+   "cost": 79.4111,
+   "ts": 1796198504.145031,
+   "end_ts": 1796205600.0,
+   "hours": 1.97,
+   "liq": 4273,
+   "fill_ts": 1796202117.529941,
+   "mark": 0.978
   }
  ],
  "closed": [
@@ -17698,14 +17704,27 @@
    "placed": 3,
    "shadow_open": 1976,
    "shadow_closed": 102
+  },
+  {
+   "ts": "2026-12-02T09:03:08Z",
+   "equity": 864.82,
+   "cash": 0.1,
+   "orders": 7,
+   "positions": 6,
+   "closed": 389,
+   "scanned": 15467,
+   "candidates": 807,
+   "placed": 1,
+   "shadow_open": 1956,
+   "shadow_closed": 49
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 890,
-  "filled": 394,
+  "placed": 891,
+  "filled": 395,
   "expired": 99,
-  "touched_not_filled": 389
+  "touched_not_filled": 390
  },
  "shadow": [
   {
@@ -23741,19 +23760,6 @@
    "touched": 1
   },
   {
-   "id": "7445557",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "113406861528612344569458055655222053409965466974297570968903893777595182163020",
-   "px": 0.967,
-   "tick": 0.001,
-   "ts": 1796068913,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Denver be between 52-53°F on December 1?",
-   "touched": 1
-  },
-  {
    "id": "7469311",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -23946,32 +23952,6 @@
    "ts": 1796068913,
    "end_ts": 1796328000,
    "q": "Tottenham Hotspur FC vs. Fulham FC: 1st Half O/U 3.5",
-   "touched": 1
-  },
-  {
-   "id": "7445555",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "13725375637680860525809349330912440605963006767027453860046487334276431049522",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Denver be between 48-49°F on December 1?",
-   "touched": 1
-  },
-  {
-   "id": "7445556",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "73864163383593868167685706682177908135152621432125237566135937581471998058711",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796072520,
-   "end_ts": 1796126400,
-   "q": "Will the highest temperature in Denver be between 50-51°F on December 1?",
    "touched": 1
   },
   {
@@ -25756,292 +25736,6 @@
    "touched": 1
   },
   {
-   "id": "7476814",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "10122772084332734993357601482475722961678097237809967145989692192519199728654",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796126400,
-   "q": "Counter-Strike: Nemiga vs MIBR - Map 2 Winner",
-   "touched": null
-  },
-  {
-   "id": "7476815",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "10764565426934447976733419576475509952830168520703639693626428647909792823093",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796126400,
-   "q": "Counter-Strike: Nemiga vs MIBR (BO3) - PGL Major Singapore Stage 2",
-   "touched": null
-  },
-  {
-   "id": "7476817",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "84688466795185239917946134899065327389391803022166241654945347212060611135862",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796126400,
-   "q": "Map Handicap: NEMI (-1.5) vs MIBR (+1.5)",
-   "touched": null
-  },
-  {
-   "id": "7498677",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "31134156646446242921856768824931841347960573645719735446821552773225197549624",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796126400,
-   "q": "Map 2 Total Rounds: Over/Under 27.5",
-   "touched": null
-  },
-  {
-   "id": "7338151",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "106474467790393025147044409056142379712919259207986812410378385927186686231213",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796112120,
-   "end_ts": 1796153100,
-   "q": "Spread: Scotland (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7481137",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "15489432457134865527429387422841062191443478069721921233801986173800944487340",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796112120,
-   "end_ts": 1796173200,
-   "q": "Spread: Bulls (-12.5)",
-   "touched": null
-  },
-  {
-   "id": "7399055",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "27207350674182307739613009988413941628985917893397247673386333550893479169926",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187540,
-   "q": "Next Claude Opus (5.6+) released by December 1, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7494359",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "760126723625796087346208238051726822141942844943579455084199885345558364161",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Bitcoin reach $68,000 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494361",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "472772953193466982532806349022487913499417841322852243926777138496319520769",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Bitcoin reach $67,000 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494363",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "473613093384450638467289915308822527575220661974312316580417830377779888129",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Bitcoin reach $66,000 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494414",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "503220339999180817558329600621924800317946669438158805936648287600821403649",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum reach $2,000 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494416",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "537287739595812376920496691017165909096066405654252226018520498364693348353",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum reach $1,950 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494417",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "685059389734839153919038405687264253915673781446862463613969994737122279425",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum reach $1,900 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494418",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "867487107034559956712279166669359752931760067353296079929167655805221076993",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum reach $1,850 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494424",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "651865947681434475180342505999219906369049570714188326809502490406277873665",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum dip to $1,550 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494425",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "714596666709097131998438244550635906677724549182490706936192413837652131841",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum dip to $1,500 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494479",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "677652949580539263525469691614917654517966584517179309909558532849331601409",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Solana reach $95 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494483",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "588684988479493459538190778419838343088303084738832040107810695672296898561",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Solana reach $90 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494487",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "815069223121958990660693739159500100148714167440238342059976792604529393665",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Solana reach $85 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494508",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "729509902173266827400100282381133474587709232928084546478010111224054808577",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Solana dip to $60 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494511",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "625291530801848032078670295992324794766961637308772380396334567329693171713",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Solana dip to $55 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494515",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "812864796164670014632681365867359092514426227511459718939129070523705720833",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796112120,
-   "end_ts": 1796187600,
-   "q": "Will Solana dip to $50 on December 1?",
-   "touched": null
-  },
-  {
    "id": "7469034",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -26052,7 +25746,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Warsaw be -4°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469455",
@@ -26065,7 +25759,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Moscow be -2°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469465",
@@ -26078,7 +25772,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Istanbul be 9°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469531",
@@ -26091,7 +25785,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Kuala Lumpur be 35°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469561",
@@ -26104,7 +25798,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Cape Town be 20°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7470976",
@@ -26117,7 +25811,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in New York City be between 42-43°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7470981",
@@ -26130,7 +25824,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in New York City be between 52-53°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471129",
@@ -26143,7 +25837,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Chicago be between 58-59°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471139",
@@ -26156,7 +25850,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Austin be between 72-73°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471144",
@@ -26169,7 +25863,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Austin be between 82-83°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472812",
@@ -26182,7 +25876,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Toronto be 11°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472813",
@@ -26195,7 +25889,7 @@
    "ts": 1796112120,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Toronto be 12°C or higher on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7478947",
@@ -26208,7 +25902,7 @@
    "ts": 1796112120,
    "end_ts": 1796213700,
    "q": "Port FC vs. Kashima Antlers: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7478954",
@@ -26221,7 +25915,7 @@
    "ts": 1796112120,
    "end_ts": 1796213700,
    "q": "Port FC vs. Kashima Antlers: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7437456",
@@ -26234,319 +25928,7 @@
    "ts": 1796112120,
    "end_ts": 1796240700,
    "q": "Spread: Dundee United FC (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7320899",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "113321036448945113632707198695033069687161603991950050999889935957508610869274",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796147100,
-   "q": "Maccabi Petah Tikva FC vs. Hapoel Petah Tikva FC: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7338230",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "16284504886307835912341809801191723152687439680016717215456953076773544136784",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796115699,
-   "end_ts": 1796148000,
-   "q": "Switzerland vs. Austria: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7338250",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "52832001218054629699294142569076326563346262630699090672631743711119854929972",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796115699,
-   "end_ts": 1796144400,
-   "q": "Spread: Ireland (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7338306",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "88865666745971727848130587193791018410815550649143280750682505282021456572327",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796115699,
-   "end_ts": 1796144400,
-   "q": "Portugal vs. Iceland: O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7454532",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "62915779703814519239961298693955185055877711202972578774026129608915566341749",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796115699,
-   "end_ts": 1796144400,
-   "q": "Ethereum Up or Down on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7168465",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "40121352737989428857870885751322917596252417754793865731640427350387333942069",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796151600,
-   "q": "Spread: SC Genemuiden (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7338167",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "112665433202447711102770868340089449257512966491076872291520156395267024696296",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796153100,
-   "q": "Scotland vs. Sweden: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7419019",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "70470525366446772215398747298627752598333060967255555711962229110385563753324",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796115699,
-   "end_ts": 1796167800,
-   "q": "Bamin Real Potosí vs. FC Universitario: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7495786",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "46245214273797084154235050118679116814571595807600246405327436362655095314010",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796169600,
-   "q": "Jaylen Wells: Rebounds O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7404121",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "3259771668174148186712509656669386437483540088050145364966610025317175181248",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187540,
-   "q": "Will the next Claude Opus model (5.6+) be released on December 1, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7494388",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "542356270161361660560055793447566345297819326365349693283882594044785721345",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Bitcoin dip to $57,000 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494423",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "473783635986081186967954142848708175705659435616775802985733047237319065601",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum dip to $1,600 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494427",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "594646409556974618972142335231806506159194867599880807663412308896097763329",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum dip to $1,450 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494431",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "560115476327636105959065620479229310385182526551736019907189365643656822785",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum dip to $1,400 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494435",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "869372235768533569933314742490946778356139521214563457599024187587860365313",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum dip to $1,350 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494492",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "636756964507321599505411267323898056662267348525504506365172635173465882625",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Solana reach $80 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494504",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "777340778645263327948151352088743629489541561179101800307438673629758357505",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will Solana dip to $65 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494554",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "603187461542351285207868054602404602474815633322987566851947997665127563265",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP reach $1.20 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494557",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "682100382262390521874140054323056819441408618299756012407771945920421167105",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP reach $1.15 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494561",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "793730950151136450243831295644254899399447119426068603653729546203167719425",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP reach $1.10 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494564",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "801475077489157986177913249597503454572299021483747548831516299115225939969",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP reach $1.05 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494576",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "704970352215219412634573890003386949829307331700424025649120919813967839233",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP dip to $0.85 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494578",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "770093469554810250526838783717025385659770360887125032196667566812156657665",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP dip to $0.80 on December 1?",
-   "touched": null
-  },
-  {
-   "id": "7494581",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "572385910372540083105888089932423653751769372396224309537069701673078751233",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796115699,
-   "end_ts": 1796187600,
-   "q": "Will XRP dip to $0.75 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469420",
@@ -26559,7 +25941,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Wuhan be 23°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469467",
@@ -26572,7 +25954,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Istanbul be 11°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469468",
@@ -26585,7 +25967,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Istanbul be 12°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469542",
@@ -26598,7 +25980,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the lowest temperature in Seoul (Incheon) be -1°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469568",
@@ -26611,7 +25993,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Cape Town be 27°C or higher on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7469609",
@@ -26624,7 +26006,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Qingdao be 19°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471123",
@@ -26637,7 +26019,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Chicago be between 46-47°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7471138",
@@ -26650,7 +26032,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Austin be between 70-71°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472554",
@@ -26663,7 +26045,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Seattle be 37°F or below on December 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7472555",
@@ -26676,7 +26058,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Seattle be between 38-39°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472578",
@@ -26689,7 +26071,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Los Angeles be between 62-63°F on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472781",
@@ -26702,7 +26084,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Sao Paulo be 26°C or below on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7472783",
@@ -26715,7 +26097,7 @@
    "ts": 1796115699,
    "end_ts": 1796212800,
    "q": "Will the highest temperature in Sao Paulo be 28°C on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350052",
@@ -26728,7 +26110,7 @@
    "ts": 1796115699,
    "end_ts": 1796230800,
    "q": "Will the price of Bitcoin be between $56,000 and $58,000 on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350054",
@@ -26741,7 +26123,7 @@
    "ts": 1796115699,
    "end_ts": 1796230800,
    "q": "Will the price of Ethereum be above $1,600 on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7437465",
@@ -26754,7 +26136,7 @@
    "ts": 1796115699,
    "end_ts": 1796240700,
    "q": "Rangers FC vs. Dundee United FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7473743",
@@ -26767,7 +26149,7 @@
    "ts": 1796115699,
    "end_ts": 1796238000,
    "q": "Will it rain in San Francisco, CA on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7476321",
@@ -43394,6 +42776,383 @@
    "ts": 1796198504,
    "end_ts": 1796421600,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,400 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7502799",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "54545205693328265631071938603369921457471245319878356854389596925359092530825",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796212800,
+   "q": "Spread: Safa (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7503482",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "75802695896086423208666214587059874464827591768298089196285379157391163330460",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796223600,
+   "q": "Will the US national average gas price be between $3.4900 and $3.4999 on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7193547",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "2102245991774527551797310811984014836252454483382961164865693293885375989694",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796233500,
+   "q": "SC Heerenveen vs. De Treffers: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7510822",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "87379949398582709383994075423055479054094210370857922166164937575103810217353",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796202117,
+   "end_ts": 1796230800,
+   "q": "Spread: SC Freiburg (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7321667",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "104106813641322823313688738800722371438712349712048818897864326636622670767879",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796238000,
+   "q": "CD Mirandés vs. CD Leganés: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7136173",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "31292147874928305061536038197482617499065113412742433412546438070987274632865",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796202117,
+   "end_ts": 1796256000,
+   "q": "American Eagles vs. Maryland Terrapins",
+   "touched": null
+  },
+  {
+   "id": "7525214",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "82355273700655770138642551275476617069373771534914586253115012580861207930832",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796256000,
+   "q": "Spread: Nuggets (-30.5)",
+   "touched": null
+  },
+  {
+   "id": "7448625",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "91526026585727609359547864331940922825348540723221598050206344561037748640330",
+   "px": 0.959,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796257800,
+   "q": "CA Paranaense vs. São Paulo FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7520739",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "76874680867058218112549296092164009642622226853657360781933185783399658302806",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796202117,
+   "end_ts": 1796257800,
+   "q": "Hornets vs. Celtics: O/U 179.5",
+   "touched": null
+  },
+  {
+   "id": "7520859",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "21878545941986879917643284133835314943877860059349743179764006671462905386225",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796257800,
+   "q": "Hornets vs. Celtics: O/U 177.5",
+   "touched": null
+  },
+  {
+   "id": "7520868",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "80429829914912177940691330405836046654506536312297205139545335283415596928285",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796257800,
+   "q": "Spread: Hornets (-11.5)",
+   "touched": null
+  },
+  {
+   "id": "7520892",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "55834636590563330363494159449307115766074817925334585863526792399314582900981",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796257800,
+   "q": "Spread: Hornets (-13.5)",
+   "touched": null
+  },
+  {
+   "id": "7495385",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "966275514497505973305608238078192735465500797680801293866610998739088704257",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Shenzhen be 27°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495417",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1132706704332977604668205547727724030401891061636981132508666796487888340737",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Istanbul be 12°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495418",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1132706704332977604668205547727724030401891061636981132508666796487888340993",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Istanbul be 13°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7495419",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1132706704332977604668205547727724030401891061636981132508666796487888341249",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Istanbul be 14°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7498515",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1001424185205177253974711829548478559269807700841051600650670739806952096001",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Austin be between 72-73°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499593",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1097128282665786959053994522755621423736266174037830710842030594989001540097",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Los Angeles be between 60-61°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499594",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1097128282665786959053994522755621423736266174037830710842030594989001540353",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Los Angeles be between 62-63°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499598",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1097128282665786959053994522755621423736266174037830710842030594989001541377",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Los Angeles be between 70-71°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499599",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1097128282665786959053994522755621423736266174037830710842030594989001541633",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Los Angeles be between 72-73°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499606",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1153328704732508829263212411005520533148249715039968772607390124076655707137",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in San Francisco be between 52-53°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499612",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1153328704732508829263212411005520533148249715039968772607390124076655708673",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in San Francisco be 64°F or higher on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7499795",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1133326074370862785182636419564729687177433710844320640681038254678969681409",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Sao Paulo be 20°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7430276",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "64731487810662194762910971462525379951535376785680189501510412284244416594152",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796202117,
+   "end_ts": 1796301900,
+   "q": "Al Wahda FC (UAE) vs. Al Wasl FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7430288",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "89688878225657001175602869089723444313143347889568541466395759837699381522296",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796301900,
+   "q": "Al Wahda FC (UAE) vs. Al Wasl FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7500560",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "759033755931217139683359103619430011937746219795823984738799033628053471233",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796324400,
+   "q": "Will it rain in Boston, MA on December 2?",
+   "touched": null
+  },
+  {
+   "id": "7405329",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "23462734723772712502938222725891426924795705655119857608486194016929517318877",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796202117,
+   "end_ts": 1796418000,
+   "q": "Will NVIDIA (NVDA) finish week of November 30 above $175?",
+   "touched": null
+  },
+  {
+   "id": "7405722",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "115270617545757680999755623292502570918928911584662715031392550024972051489948",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796202117,
+   "end_ts": 1796421600,
+   "q": "Will Silver (XAGUSD) hit (HIGH) $50 Week of November 30 2026?",
    "touched": null
   }
  ]
