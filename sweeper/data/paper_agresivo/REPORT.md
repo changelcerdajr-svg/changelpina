@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.0 de 28 | corridas: 457
-- Capital inicial: $1,000.00 | valor actual: $872.53 | P&L: $-127.47 (-12.75%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $562.31 (8) | en posiciones: $311.21 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.1 de 28 | corridas: 458
+- Capital inicial: $1,000.00 | valor actual: $872.19 | P&L: $-127.81 (-12.78%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $432.45 (8) | en posiciones: $441.08 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 906 colocadas, 399 llenadas, 397 tocadas sin llenarse (sorteo 30%), 102 expiradas
+- Ordenes virtuales: 911 colocadas, 401 llenadas, 400 tocadas sin llenarse (sorteo 30%), 102 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,31 +36,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $84.68 | 98.9c | 96.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 97.9c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 96.4c | 97.5c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $7.77 | 99.8c | 99.8c | deportes_previo |  | Spread: Safa (-2.5) |
 | $65.79 | 97.5c | 97.5c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 2? |
-| $9.78 | 99.7c | 99.7c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
+| $79.48 | 96.2c | 96.2c | deportes_previo |  | Spread: FC Baník Ostrava (-1.5) |
+| $50.38 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 2? |
+| $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 25107 | abiertas: 2045 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 25144 | abiertas: 2220 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 6498 | 98.80c | 98.95% | +0.16 pts | -0.09 a +0.40 | 68 |
 | clima_cierre | tocadas | 6061 | 98.83c | 98.88% | +0.05 pts | -0.21 a +0.32 | 68 |
-| cripto_cierre | todas | 3054 | 98.56c | 98.46% | -0.10 pts | -0.53 a +0.34 | 47 |
-| cripto_cierre | tocadas | 2761 | 98.62c | 98.30% | -0.32 pts | -0.80 a +0.16 | 47 |
-| deportes_previo | todas | 11581 | 98.06c | 97.23% | -0.83 pts | -1.12 a -0.53 | 342 |
-| deportes_previo | tocadas | 11310 | 98.09c | 97.21% | -0.88 pts | -1.18 a -0.59 | 337 |
-| otros_cierre | todas | 3483 | 99.02c | 98.62% | -0.40 pts | -0.79 a -0.02 | 48 |
-| otros_cierre | tocadas | 2991 | 98.94c | 98.40% | -0.54 pts | -0.99 a -0.09 | 48 |
-| post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
-| post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 25107 | 98.36c | 97.95% | -0.41 pts | -0.59 a -0.24 | 536 |
-| TOTAL | tocadas | 23541 | 98.38c | 97.83% | -0.54 pts | -0.73 a -0.36 | 531 |
+| cripto_cierre | todas | 3060 | 98.56c | 98.46% | -0.09 pts | -0.53 a +0.34 | 47 |
+| cripto_cierre | tocadas | 2767 | 98.62c | 98.30% | -0.32 pts | -0.79 a +0.16 | 47 |
+| deportes_previo | todas | 11608 | 98.06c | 97.23% | -0.82 pts | -1.11 a -0.53 | 342 |
+| deportes_previo | tocadas | 11337 | 98.09c | 97.21% | -0.88 pts | -1.18 a -0.58 | 337 |
+| otros_cierre | todas | 3484 | 99.02c | 98.62% | -0.40 pts | -0.79 a -0.02 | 48 |
+| otros_cierre | tocadas | 2992 | 98.94c | 98.40% | -0.54 pts | -0.99 a -0.09 | 48 |
+| post_fin_90_97 | todas | 494 | 94.00c | 93.72% | -0.27 pts | -2.40 a +1.85 | 31 |
+| post_fin_90_97 | tocadas | 421 | 94.07c | 92.64% | -1.43 pts | -3.90 a +1.04 | 31 |
+| TOTAL | todas | 25144 | 98.36c | 97.95% | -0.41 pts | -0.58 a -0.24 | 536 |
+| TOTAL | tocadas | 23578 | 98.38c | 97.84% | -0.54 pts | -0.72 a -0.36 | 531 |
 
 Peores casos del registro sombra:
 
@@ -77,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 393 operaciones cerradas en 19.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 393 operaciones cerradas en 19.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
