@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.2 de 28 | corridas: 461
-- Capital inicial: $1,000.00 | valor actual: $873.32 | P&L: $-126.68 (-12.67%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $332.75 (4) | en posiciones: $542.92 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.2 de 28 | corridas: 462
+- Capital inicial: $1,000.00 | valor actual: $879.56 | P&L: $-120.44 (-12.04%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $245.42 (3) | en posiciones: $630.25 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 917 colocadas, 407 llenadas, 402 tocadas sin llenarse (sorteo 30%), 104 expiradas
+- Ordenes virtuales: 917 colocadas, 408 llenadas, 402 tocadas sin llenarse (sorteo 30%), 104 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,35 +36,36 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $84.68 | 98.9c | 98.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 91.5c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 96.4c | 97.5c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $79.48 | 96.2c | 99.4c | deportes_previo |  | Spread: FC Baník Ostrava (-1.5) |
 | $87.22 | 99.4c | 99.4c | deportes_previo |  | Spread: FC Baník Ostrava (-2.5) |
 | $7.74 | 97.2c | 97.4c | deportes_previo |  | FC Slovan Liberec vs. FC Baník Ostrava: O/U 6.5 |
 | $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
-| $38.97 | 95.0c | 95.0c | deportes_previo |  | Spread: Cádiz CF (-2.5) |
+| $38.97 | 95.0c | 99.8c | deportes_previo |  | Spread: Cádiz CF (-2.5) |
 | $44.72 | 99.8c | 99.8c | deportes_previo |  | Spread: Maccabi Haifa FC (-3.5) |
-| $47.14 | 99.8c | 99.8c | cripto_cierre |  | Google (GOOGL) Up or Down on December 2? |
+| $47.14 | 99.8c | 97.7c | cripto_cierre |  | Google (GOOGL) Up or Down on December 2? |
+| $87.33 | 98.8c | 98.8c | cripto_cierre |  | Gold (XAUUSD) Up or Down on December 2? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 25397 | abiertas: 2217 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 25446 | abiertas: 2242 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6609 | 98.79c | 98.96% | +0.16 pts | -0.08 a +0.41 | 69 |
-| clima_cierre | tocadas | 6163 | 98.82c | 98.88% | +0.06 pts | -0.20 a +0.32 | 69 |
-| cripto_cierre | todas | 3146 | 98.56c | 98.51% | -0.05 pts | -0.47 a +0.37 | 47 |
-| cripto_cierre | tocadas | 2851 | 98.61c | 98.35% | -0.26 pts | -0.73 a +0.20 | 47 |
-| deportes_previo | todas | 11648 | 98.06c | 97.24% | -0.81 pts | -1.10 a -0.52 | 342 |
-| deportes_previo | tocadas | 11377 | 98.09c | 97.22% | -0.87 pts | -1.16 a -0.57 | 337 |
-| otros_cierre | todas | 3500 | 99.03c | 98.63% | -0.40 pts | -0.78 a -0.02 | 48 |
-| otros_cierre | tocadas | 3007 | 98.94c | 98.40% | -0.54 pts | -0.98 a -0.09 | 48 |
-| post_fin_90_97 | todas | 494 | 94.00c | 93.72% | -0.27 pts | -2.40 a +1.85 | 31 |
-| post_fin_90_97 | tocadas | 421 | 94.07c | 92.64% | -1.43 pts | -3.90 a +1.04 | 31 |
-| TOTAL | todas | 25397 | 98.36c | 97.97% | -0.40 pts | -0.57 a -0.23 | 537 |
-| TOTAL | tocadas | 23819 | 98.38c | 97.85% | -0.52 pts | -0.70 a -0.34 | 532 |
+| clima_cierre | todas | 6621 | 98.79c | 98.96% | +0.16 pts | -0.08 a +0.41 | 69 |
+| clima_cierre | tocadas | 6171 | 98.82c | 98.88% | +0.06 pts | -0.20 a +0.32 | 69 |
+| cripto_cierre | todas | 3152 | 98.55c | 98.51% | -0.04 pts | -0.46 a +0.38 | 47 |
+| cripto_cierre | tocadas | 2857 | 98.61c | 98.35% | -0.25 pts | -0.72 a +0.21 | 47 |
+| deportes_previo | todas | 11675 | 98.06c | 97.25% | -0.81 pts | -1.10 a -0.52 | 342 |
+| deportes_previo | tocadas | 11404 | 98.09c | 97.23% | -0.86 pts | -1.16 a -0.57 | 337 |
+| otros_cierre | todas | 3501 | 99.03c | 98.63% | -0.40 pts | -0.78 a -0.01 | 48 |
+| otros_cierre | tocadas | 3008 | 98.94c | 98.40% | -0.54 pts | -0.98 a -0.09 | 48 |
+| post_fin_90_97 | todas | 497 | 93.99c | 93.76% | -0.23 pts | -2.34 a +1.88 | 31 |
+| post_fin_90_97 | tocadas | 424 | 94.05c | 92.69% | -1.36 pts | -3.82 a +1.09 | 31 |
+| TOTAL | todas | 25446 | 98.36c | 97.97% | -0.39 pts | -0.56 a -0.22 | 537 |
+| TOTAL | tocadas | 23864 | 98.38c | 97.86% | -0.52 pts | -0.70 a -0.34 | 532 |
 
 Peores casos del registro sombra:
 
