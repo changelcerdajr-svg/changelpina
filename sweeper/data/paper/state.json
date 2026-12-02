@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 412.0955,
+ "cash": 412.063,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7478939-1796184069",
-   "id": "7478939",
-   "q": "Spread: Port FC (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1484954",
-   "side": 1,
-   "token": "42921938276333375328761393904677629005467646552264331010004149551765364806441",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.984,
-   "bid": 0.977,
-   "ask": 0.991,
-   "shares": 52.159,
-   "cost": 51.3244,
-   "ts": 1796184069.967384,
-   "end_ts": 1796213700.0,
-   "hours": 8.23,
-   "liq": 1016
-  },
   {
    "oid": "7494129-1796186098",
    "id": "7494129",
@@ -88,27 +67,6 @@
    "liq": 41447
   },
   {
-   "oid": "7350051-1796202072",
-   "id": "7350051",
-   "q": "Will the price of Ethereum be above $1,500 on December 2?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1459217",
-   "side": 0,
-   "token": "81377057056194164148170055117762189364183757050858708041087118606531192133848",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 51.4294,
-   "cost": 51.3265,
-   "ts": 1796202072.87069,
-   "end_ts": 1796230800.0,
-   "hours": 7.98,
-   "liq": 41239
-  },
-  {
    "oid": "5705070-1796205671",
    "id": "5705070",
    "q": "Spread: FC Baník Ostrava (-2.5)",
@@ -149,6 +107,48 @@
    "end_ts": 1796230801.0,
    "hours": 6.98,
    "liq": 1711
+  },
+  {
+   "oid": "7350051-1796209273",
+   "id": "7350051",
+   "q": "Will the price of Ethereum be above $1,500 on December 2?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1459217",
+   "side": 0,
+   "token": "81377057056194164148170055117762189364183757050858708041087118606531192133848",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.9965,
+   "bid": 0.996,
+   "ask": 0.997,
+   "shares": 51.5479,
+   "cost": 51.3417,
+   "ts": 1796209273.165896,
+   "end_ts": 1796230800.0,
+   "hours": 5.98,
+   "liq": 42075
+  },
+  {
+   "oid": "7321991-1796209273",
+   "id": "7321991",
+   "q": "Spread: AD Ceuta FC (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1454376",
+   "side": 1,
+   "token": "25779722975254325522988244033327377089962441416455503499923754743312469970433",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.9795,
+   "bid": 0.975,
+   "ask": 0.984,
+   "shares": 52.443,
+   "cost": 51.3417,
+   "ts": 1796209273.165896,
+   "end_ts": 1796232600.0,
+   "hours": 6.48,
+   "liq": 2012
   }
  ],
  "positions": [
@@ -198,7 +198,7 @@
    "hours": 9.96,
    "liq": 1508,
    "fill_ts": 1796137273.098427,
-   "mark": 0.9795,
+   "mark": 0.9855,
    "stuck": false,
    "disputed": false
   },
@@ -223,7 +223,7 @@
    "hours": 7.96,
    "liq": 3292,
    "fill_ts": 1796148072.189668,
-   "mark": 0.9745,
+   "mark": 0.978,
    "stuck": false,
    "disputed": false
   },
@@ -273,7 +273,9 @@
    "hours": 7.98,
    "liq": 1000,
    "fill_ts": 1796205671.238851,
-   "mark": 0.995
+   "mark": 0.99,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7505886-1796194870",
@@ -296,7 +298,9 @@
    "hours": 7.98,
    "liq": 1313,
    "fill_ts": 1796205671.238851,
-   "mark": 0.97
+   "mark": 0.972,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11691,14 +11695,27 @@
    "placed": 2,
    "shadow_open": 469,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-02T11:01:39Z",
+   "equity": 1026.83,
+   "cash": 412.06,
+   "orders": 7,
+   "positions": 6,
+   "closed": 169,
+   "scanned": 9518,
+   "candidates": 266,
+   "placed": 2,
+   "shadow_open": 471,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 800,
+  "placed": 802,
   "filled": 175,
   "expired": 186,
-  "touched_not_filled": 432
+  "touched_not_filled": 434
  },
  "shadow": [
   {
@@ -14897,7 +14914,7 @@
    "ts": 1796162477,
    "end_ts": 1796230800,
    "q": "Will MGS Panserraïkós win on 2026-12-02?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7136161",
@@ -14910,20 +14927,7 @@
    "ts": 1796162477,
    "end_ts": 1796259600,
    "q": "Central Arkansas Bears vs. Houston Cougars",
-   "touched": null
-  },
-  {
-   "id": "7494420",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "782769565637090765945127433008457087532816192808914964385737710462729977857",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1796166071,
-   "end_ts": 1796187600,
-   "q": "Will Ethereum reach $1,750 on December 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7487732",
@@ -17796,6 +17800,45 @@
    "ts": 1796205671,
    "end_ts": 1796266800,
    "q": "Spread: Houston Dynamo (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7450185",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "79250877167631556650939285981423317283117088232921093651205204370755468447037",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796209273,
+   "end_ts": 1796238000,
+   "q": "Spread: Club Blooming (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7496358",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "60105015172852218576535962498803648814649399567122193865680386256142689062590",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796209273,
+   "end_ts": 1796252400,
+   "q": "Spread: CSD Tristan Suarez (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7529466",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "88357528536412716520805620554827329165297008406690378250785538053040929651028",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796209273,
+   "end_ts": 1796292000,
+   "q": "Will Tai Po FC win on 2026-12-03?",
    "touched": null
   }
  ]
