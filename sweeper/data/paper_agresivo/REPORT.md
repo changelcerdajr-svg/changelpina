@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.5 de 28 | corridas: 443
-- Capital inicial: $1,000.00 | valor actual: $860.02 | P&L: $-139.98 (-14.00%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.5 de 28 | corridas: 444
+- Capital inicial: $1,000.00 | valor actual: $858.09 | P&L: $-141.91 (-14.19%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $353.04 (6) | en posiciones: $508.09 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 881 colocadas, 390 llenadas, 386 tocadas sin llenarse (sorteo 30%), 99 expiradas
@@ -37,7 +37,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $84.68 | 94.0c | 94.0c | post_fin_90_97 |  | Will the highest temperature in Dallas be between 68-69°F on December 1? |
 | $84.66 | 99.6c | 98.9c | deportes_previo |  | Vassar Brewers vs. Bryant Bulldogs |
-| $84.68 | 98.9c | 98.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $84.68 | 98.9c | 96.0c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $84.68 | 96.4c | 96.5c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $84.78 | 99.0c | 99.0c | deportes_previo |  | Wagner Seahawks vs. Marquette Golden Eagles |
 | $26.10 | 99.8c | 99.6c | otros_cierre |  | Will Adin Ross finish GTA VI by December 1? |
@@ -46,22 +46,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 24409 | abiertas: 2136 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 24415 | abiertas: 2163 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 6356 | 98.80c | 98.93% | +0.13 pts | -0.12 a +0.38 | 68 |
 | clima_cierre | tocadas | 5926 | 98.83c | 98.85% | +0.03 pts | -0.24 a +0.29 | 68 |
-| cripto_cierre | todas | 2988 | 98.56c | 98.43% | -0.13 pts | -0.57 a +0.31 | 47 |
-| cripto_cierre | tocadas | 2703 | 98.62c | 98.26% | -0.36 pts | -0.84 a +0.13 | 47 |
-| deportes_previo | todas | 11214 | 98.05c | 97.22% | -0.83 pts | -1.13 a -0.53 | 330 |
-| deportes_previo | tocadas | 10946 | 98.09c | 97.20% | -0.89 pts | -1.19 a -0.59 | 325 |
-| otros_cierre | todas | 3360 | 99.02c | 98.57% | -0.45 pts | -0.85 a -0.05 | 48 |
-| otros_cierre | tocadas | 2893 | 98.93c | 98.34% | -0.59 pts | -1.06 a -0.13 | 48 |
+| cripto_cierre | todas | 2989 | 98.56c | 98.43% | -0.13 pts | -0.57 a +0.31 | 47 |
+| cripto_cierre | tocadas | 2704 | 98.62c | 98.26% | -0.36 pts | -0.84 a +0.13 | 47 |
+| deportes_previo | todas | 11218 | 98.05c | 97.22% | -0.83 pts | -1.13 a -0.53 | 330 |
+| deportes_previo | tocadas | 10950 | 98.09c | 97.20% | -0.89 pts | -1.19 a -0.59 | 325 |
+| otros_cierre | todas | 3361 | 99.02c | 98.57% | -0.45 pts | -0.85 a -0.05 | 48 |
+| otros_cierre | tocadas | 2894 | 98.94c | 98.34% | -0.59 pts | -1.06 a -0.13 | 48 |
 | post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
 | post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 24409 | 98.36c | 97.93% | -0.43 pts | -0.61 a -0.26 | 524 |
-| TOTAL | tocadas | 22886 | 98.38c | 97.81% | -0.56 pts | -0.75 a -0.38 | 519 |
+| TOTAL | todas | 24415 | 98.36c | 97.93% | -0.43 pts | -0.61 a -0.25 | 524 |
+| TOTAL | tocadas | 22892 | 98.38c | 97.81% | -0.56 pts | -0.75 a -0.38 | 519 |
 
 Peores casos del registro sombra:
 

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.1 de 28 | corridas: 480
-- Capital inicial: $1,000.00 | valor actual: $1,026.66 | P&L: $+26.66 (+2.67%)
-- Efectivo libre: $412.91 | en ordenes abiertas: $512.44 (10) | en posiciones: $102.25 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.2 de 28 | corridas: 481
+- Capital inicial: $1,000.00 | valor actual: $1,026.49 | P&L: $+26.49 (+2.65%)
+- Efectivo libre: $412.81 | en ordenes abiertas: $512.54 (10) | en posiciones: $102.25 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 787 colocadas, 172 llenadas, 425 tocadas sin llenarse (sorteo 30%), 180 expiradas
+- Ordenes virtuales: 788 colocadas, 172 llenadas, 426 tocadas sin llenarse (sorteo 30%), 180 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,7 +29,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 98.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $7.39 | 98.8c | 96.0c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $47.19 | 98.6c | 98.0c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
 | $47.67 | 98.4c | 97.2c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 
@@ -37,20 +37,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8298 | abiertas: 462 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8305 | abiertas: 464 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2276 | 98.73c | 99.34% | +0.61 pts | +0.28 a +0.94 | 15 |
-| cripto_cierre | tocadas | 1524 | 98.54c | 99.02% | +0.48 pts | -0.02 a +0.97 | 15 |
-| deportes_previo | todas | 4387 | 98.29c | 98.42% | +0.13 pts | -0.23 a +0.49 | 78 |
-| deportes_previo | tocadas | 3607 | 98.25c | 98.28% | +0.03 pts | -0.38 a +0.44 | 70 |
+| cripto_cierre | todas | 2278 | 98.73c | 99.34% | +0.61 pts | +0.28 a +0.94 | 15 |
+| cripto_cierre | tocadas | 1525 | 98.54c | 99.02% | +0.48 pts | -0.01 a +0.97 | 15 |
+| deportes_previo | todas | 4392 | 98.29c | 98.42% | +0.13 pts | -0.23 a +0.49 | 78 |
+| deportes_previo | tocadas | 3612 | 98.25c | 98.28% | +0.03 pts | -0.38 a +0.44 | 70 |
 | otros_cierre | todas | 1479 | 98.91c | 99.46% | +0.55 pts | +0.18 a +0.93 | 8 |
 | otros_cierre | tocadas | 929 | 98.72c | 99.14% | +0.42 pts | -0.18 a +1.01 | 8 |
 | post_fin_95_97 | todas | 156 | 95.86c | 92.95% | -2.91 pts | -6.94 a +1.12 | 11 |
 | post_fin_95_97 | tocadas | 137 | 95.89c | 91.97% | -3.92 pts | -8.49 a +0.65 | 11 |
-| TOTAL | todas | 8298 | 98.47c | 98.75% | +0.28 pts | +0.05 a +0.51 | 112 |
-| TOTAL | tocadas | 6197 | 98.34c | 98.45% | +0.11 pts | -0.19 a +0.41 | 104 |
+| TOTAL | todas | 8305 | 98.47c | 98.75% | +0.28 pts | +0.05 a +0.51 | 112 |
+| TOTAL | tocadas | 6203 | 98.34c | 98.45% | +0.11 pts | -0.19 a +0.41 | 104 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 169 operaciones cerradas en 20.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 169 operaciones cerradas en 20.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
