@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.8 de 28 | corridas: 452
-- Capital inicial: $1,000.00 | valor actual: $864.82 | P&L: $-135.18 (-13.52%)
-- Efectivo libre: $0.10 | en ordenes abiertas: $467.15 (7) | en posiciones: $401.03 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.9 de 28 | corridas: 453
+- Capital inicial: $1,000.00 | valor actual: $788.06 | P&L: $-211.94 (-21.19%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $467.25 (8) | en posiciones: $401.03 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 891 colocadas, 395 llenadas, 390 tocadas sin llenarse (sorteo 30%), 99 expiradas
+- Ordenes virtuales: 893 colocadas, 395 llenadas, 391 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,22 +35,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
-| $84.68 | 98.9c | 95.9c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 96.7c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
-| $85.94 | 98.3c | 97.1c | deportes_previo |  | Spread: Jeonbuk FC (-3.5) |
+| $84.68 | 98.9c | 96.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $84.68 | 96.4c | 96.6c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $85.94 | 98.3c | 53.4c | deportes_previo |  | Spread: Jeonbuk FC (-3.5) |
 | $7.81 | 98.6c | 98.5c | deportes_previo |  | Spread: Gamba Osaka (-3.5) |
-| $79.41 | 97.8c | 97.8c | deportes_previo |  | Jeonbuk FC vs. Gamba Osaka: O/U 6.5 |
+| $79.41 | 97.8c | 50.0c | deportes_previo |  | Jeonbuk FC vs. Gamba Osaka: O/U 6.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 25000 | abiertas: 1956 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 25019 | abiertas: 1982 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6472 | 98.80c | 98.95% | +0.15 pts | -0.09 a +0.40 | 68 |
-| clima_cierre | tocadas | 6035 | 98.83c | 98.87% | +0.05 pts | -0.22 a +0.31 | 68 |
+| clima_cierre | todas | 6491 | 98.80c | 98.95% | +0.16 pts | -0.09 a +0.40 | 68 |
+| clima_cierre | tocadas | 6054 | 98.83c | 98.88% | +0.05 pts | -0.21 a +0.31 | 68 |
 | cripto_cierre | todas | 3051 | 98.56c | 98.46% | -0.10 pts | -0.53 a +0.33 | 47 |
 | cripto_cierre | tocadas | 2758 | 98.62c | 98.30% | -0.33 pts | -0.80 a +0.15 | 47 |
 | deportes_previo | todas | 11506 | 98.05c | 97.23% | -0.82 pts | -1.12 a -0.53 | 340 |
@@ -59,8 +59,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 2988 | 98.94c | 98.39% | -0.54 pts | -0.99 a -0.10 | 48 |
 | post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
 | post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 25000 | 98.36c | 97.95% | -0.41 pts | -0.59 a -0.24 | 534 |
-| TOTAL | tocadas | 23436 | 98.38c | 97.83% | -0.55 pts | -0.73 a -0.36 | 529 |
+| TOTAL | todas | 25019 | 98.36c | 97.95% | -0.41 pts | -0.59 a -0.24 | 534 |
+| TOTAL | tocadas | 23455 | 98.38c | 97.83% | -0.54 pts | -0.73 a -0.36 | 529 |
 
 Peores casos del registro sombra:
 
@@ -77,4 +77,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 389 operaciones cerradas en 18.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 389 operaciones cerradas en 18.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
