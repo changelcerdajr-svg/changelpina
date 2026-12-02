@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.0 de 28 | corridas: 501
-- Capital inicial: $1,000.00 | valor actual: $1,028.50 | P&L: $+28.50 (+2.85%)
-- Efectivo libre: $418.33 | en ordenes abiertas: $359.46 (7) | en posiciones: $251.80 (6)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.0 de 28 | corridas: 502
+- Capital inicial: $1,000.00 | valor actual: $1,028.36 | P&L: $+28.36 (+2.84%)
+- Efectivo libre: $418.24 | en ordenes abiertas: $359.56 (7) | en posiciones: $251.80 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 813 colocadas, 178 llenadas, 440 tocadas sin llenarse (sorteo 30%), 188 expiradas
+- Ordenes virtuales: 814 colocadas, 178 llenadas, 440 tocadas sin llenarse (sorteo 30%), 189 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,9 +29,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 98.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $7.39 | 98.8c | 97.3c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $47.19 | 98.6c | 98.0c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 97.7c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $47.67 | 98.4c | 97.5c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 | $51.32 | 99.5c | 99.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $46.88 | 98.7c | 98.4c | deportes_previo |  | Spread: CA Nacional Potosí (-3.5) |
 | $51.34 | 98.9c | 99.0c | deportes_previo |  | Spread: Independiente Santa Fe (-2.5) |
@@ -40,20 +40,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8597 | abiertas: 502 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8645 | abiertas: 458 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2405 | 98.73c | 99.38% | +0.65 pts | +0.33 a +0.96 | 15 |
 | cripto_cierre | tocadas | 1608 | 98.54c | 99.07% | +0.53 pts | +0.06 a +1.00 | 15 |
-| deportes_previo | todas | 4494 | 98.28c | 98.43% | +0.15 pts | -0.20 a +0.50 | 80 |
-| deportes_previo | tocadas | 3698 | 98.25c | 98.30% | +0.04 pts | -0.36 a +0.45 | 72 |
+| deportes_previo | todas | 4542 | 98.29c | 98.45% | +0.16 pts | -0.18 a +0.51 | 80 |
+| deportes_previo | tocadas | 3740 | 98.25c | 98.32% | +0.06 pts | -0.33 a +0.46 | 72 |
 | otros_cierre | todas | 1541 | 98.92c | 99.48% | +0.56 pts | +0.20 a +0.92 | 8 |
 | otros_cierre | tocadas | 962 | 98.73c | 99.17% | +0.44 pts | -0.14 a +1.01 | 8 |
 | post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
 | post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
-| TOTAL | todas | 8597 | 98.48c | 98.78% | +0.31 pts | +0.08 a +0.53 | 114 |
-| TOTAL | tocadas | 6406 | 98.35c | 98.49% | +0.14 pts | -0.15 a +0.43 | 106 |
+| TOTAL | todas | 8645 | 98.48c | 98.79% | +0.31 pts | +0.09 a +0.54 | 114 |
+| TOTAL | tocadas | 6448 | 98.35c | 98.50% | +0.15 pts | -0.14 a +0.44 | 106 |
 
 Peores casos del registro sombra:
 
