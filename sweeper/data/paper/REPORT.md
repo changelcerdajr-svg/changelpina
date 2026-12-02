@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.3 de 28 | corridas: 486
-- Capital inicial: $1,000.00 | valor actual: $1,026.46 | P&L: $+26.46 (+2.65%)
-- Efectivo libre: $412.53 | en ordenes abiertas: $512.81 (10) | en posiciones: $102.25 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.4 de 28 | corridas: 487
+- Capital inicial: $1,000.00 | valor actual: $1,026.51 | P&L: $+26.51 (+2.65%)
+- Efectivo libre: $412.24 | en ordenes abiertas: $513.11 (10) | en posiciones: $102.25 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 792 colocadas, 172 llenadas, 428 tocadas sin llenarse (sorteo 30%), 182 expiradas
+- Ordenes virtuales: 795 colocadas, 172 llenadas, 429 tocadas sin llenarse (sorteo 30%), 184 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,28 +29,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 96.0c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $47.19 | 98.6c | 98.0c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 97.2c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $7.39 | 98.8c | 95.9c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $47.19 | 98.6c | 97.9c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
+| $47.67 | 98.4c | 97.3c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8422 | abiertas: 495 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8427 | abiertas: 510 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2313 | 98.73c | 99.35% | +0.62 pts | +0.30 a +0.95 | 15 |
 | cripto_cierre | tocadas | 1554 | 98.54c | 99.03% | +0.50 pts | +0.01 a +0.98 | 15 |
-| deportes_previo | todas | 4437 | 98.29c | 98.43% | +0.15 pts | -0.21 a +0.50 | 78 |
-| deportes_previo | tocadas | 3648 | 98.25c | 98.30% | +0.05 pts | -0.36 a +0.45 | 70 |
+| deportes_previo | todas | 4441 | 98.29c | 98.44% | +0.15 pts | -0.20 a +0.50 | 78 |
+| deportes_previo | tocadas | 3652 | 98.25c | 98.30% | +0.05 pts | -0.35 a +0.45 | 70 |
 | otros_cierre | todas | 1516 | 98.91c | 99.47% | +0.56 pts | +0.19 a +0.92 | 8 |
 | otros_cierre | tocadas | 947 | 98.73c | 99.16% | +0.42 pts | -0.16 a +1.01 | 8 |
-| post_fin_95_97 | todas | 156 | 95.86c | 92.95% | -2.91 pts | -6.94 a +1.12 | 11 |
-| post_fin_95_97 | tocadas | 137 | 95.89c | 91.97% | -3.92 pts | -8.49 a +0.65 | 11 |
-| TOTAL | todas | 8422 | 98.48c | 98.77% | +0.30 pts | +0.07 a +0.52 | 112 |
-| TOTAL | tocadas | 6286 | 98.34c | 98.47% | +0.13 pts | -0.17 a +0.42 | 104 |
+| post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
+| post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
+| TOTAL | todas | 8427 | 98.48c | 98.77% | +0.30 pts | +0.07 a +0.53 | 112 |
+| TOTAL | tocadas | 6291 | 98.34c | 98.47% | +0.13 pts | -0.16 a +0.43 | 104 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 169 operaciones cerradas en 20.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 169 operaciones cerradas en 20.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
