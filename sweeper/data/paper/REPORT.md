@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.7 de 28 | corridas: 496
-- Capital inicial: $1,000.00 | valor actual: $1,004.29 | P&L: $+4.29 (+0.43%)
-- Efectivo libre: $416.53 | en ordenes abiertas: $303.51 (6) | en posiciones: $307.55 (7)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.8 de 28 | corridas: 497
+- Capital inicial: $1,000.00 | valor actual: $1,026.48 | P&L: $+26.48 (+2.65%)
+- Efectivo libre: $416.55 | en ordenes abiertas: $303.50 (6) | en posiciones: $307.55 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 804 colocadas, 176 llenadas, 436 tocadas sin llenarse (sorteo 30%), 186 expiradas
+- Ordenes virtuales: 805 colocadas, 176 llenadas, 436 tocadas sin llenarse (sorteo 30%), 187 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,9 +29,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 88.9c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $47.19 | 98.6c | 63.0c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 87.2c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $7.39 | 98.8c | 98.1c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $47.19 | 98.6c | 97.9c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
+| $47.67 | 98.4c | 97.1c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 | $51.32 | 99.5c | 99.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $51.33 | 97.0c | 97.2c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
 | $51.33 | 99.7c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $52,000 and $54,000 on December 2? |
@@ -41,20 +41,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8497 | abiertas: 514 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8508 | abiertas: 558 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2336 | 98.72c | 99.36% | +0.64 pts | +0.31 a +0.96 | 15 |
+| cripto_cierre | todas | 2343 | 98.72c | 99.36% | +0.64 pts | +0.32 a +0.96 | 15 |
 | cripto_cierre | tocadas | 1565 | 98.53c | 99.04% | +0.51 pts | +0.03 a +0.99 | 15 |
-| deportes_previo | todas | 4470 | 98.28c | 98.42% | +0.14 pts | -0.21 a +0.49 | 80 |
-| deportes_previo | tocadas | 3675 | 98.25c | 98.29% | +0.03 pts | -0.37 a +0.44 | 72 |
+| deportes_previo | todas | 4474 | 98.28c | 98.42% | +0.14 pts | -0.21 a +0.49 | 80 |
+| deportes_previo | tocadas | 3679 | 98.25c | 98.29% | +0.04 pts | -0.37 a +0.44 | 72 |
 | otros_cierre | todas | 1534 | 98.92c | 99.48% | +0.56 pts | +0.20 a +0.92 | 8 |
 | otros_cierre | tocadas | 958 | 98.73c | 99.16% | +0.43 pts | -0.15 a +1.01 | 8 |
 | post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
 | post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
-| TOTAL | todas | 8497 | 98.47c | 98.77% | +0.30 pts | +0.07 a +0.52 | 114 |
-| TOTAL | tocadas | 6336 | 98.34c | 98.47% | +0.13 pts | -0.17 a +0.42 | 106 |
+| TOTAL | todas | 8508 | 98.47c | 98.77% | +0.30 pts | +0.07 a +0.53 | 114 |
+| TOTAL | tocadas | 6340 | 98.34c | 98.47% | +0.13 pts | -0.17 a +0.42 | 106 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +71,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 169 operaciones cerradas en 20.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 169 operaciones cerradas en 20.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
