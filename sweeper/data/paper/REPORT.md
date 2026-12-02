@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.1 de 28 | corridas: 479
-- Capital inicial: $1,000.00 | valor actual: $1,026.73 | P&L: $+26.73 (+2.67%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 20.1 de 28 | corridas: 480
+- Capital inicial: $1,000.00 | valor actual: $1,026.66 | P&L: $+26.66 (+2.67%)
 - Efectivo libre: $412.91 | en ordenes abiertas: $512.44 (10) | en posiciones: $102.25 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 787 colocadas, 172 llenadas, 425 tocadas sin llenarse (sorteo 30%), 180 expiradas
@@ -31,26 +31,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $7.39 | 98.8c | 98.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $47.19 | 98.6c | 98.0c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 97.3c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $47.67 | 98.4c | 97.2c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8279 | abiertas: 464 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8298 | abiertas: 462 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2275 | 98.73c | 99.34% | +0.61 pts | +0.28 a +0.94 | 15 |
+| cripto_cierre | todas | 2276 | 98.73c | 99.34% | +0.61 pts | +0.28 a +0.94 | 15 |
 | cripto_cierre | tocadas | 1524 | 98.54c | 99.02% | +0.48 pts | -0.02 a +0.97 | 15 |
-| deportes_previo | todas | 4369 | 98.29c | 98.46% | +0.17 pts | -0.18 a +0.52 | 76 |
-| deportes_previo | tocadas | 3590 | 98.25c | 98.33% | +0.07 pts | -0.33 a +0.48 | 68 |
+| deportes_previo | todas | 4387 | 98.29c | 98.42% | +0.13 pts | -0.23 a +0.49 | 78 |
+| deportes_previo | tocadas | 3607 | 98.25c | 98.28% | +0.03 pts | -0.38 a +0.44 | 70 |
 | otros_cierre | todas | 1479 | 98.91c | 99.46% | +0.55 pts | +0.18 a +0.93 | 8 |
 | otros_cierre | tocadas | 929 | 98.72c | 99.14% | +0.42 pts | -0.18 a +1.01 | 8 |
 | post_fin_95_97 | todas | 156 | 95.86c | 92.95% | -2.91 pts | -6.94 a +1.12 | 11 |
 | post_fin_95_97 | tocadas | 137 | 95.89c | 91.97% | -3.92 pts | -8.49 a +0.65 | 11 |
-| TOTAL | todas | 8279 | 98.47c | 98.77% | +0.30 pts | +0.07 a +0.53 | 110 |
-| TOTAL | tocadas | 6180 | 98.34c | 98.48% | +0.14 pts | -0.16 a +0.43 | 102 |
+| TOTAL | todas | 8298 | 98.47c | 98.75% | +0.28 pts | +0.05 a +0.51 | 112 |
+| TOTAL | tocadas | 6197 | 98.34c | 98.45% | +0.11 pts | -0.19 a +0.41 | 104 |
 
 Peores casos del registro sombra:
 
