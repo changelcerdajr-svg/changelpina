@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.6 de 28 | corridas: 446
-- Capital inicial: $1,000.00 | valor actual: $858.89 | P&L: $-141.11 (-14.11%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $345.17 (5) | en posiciones: $516.31 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.6 de 28 | corridas: 447
+- Capital inicial: $1,000.00 | valor actual: $859.10 | P&L: $-140.90 (-14.09%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $430.80 (6) | en posiciones: $431.52 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 882 colocadas, 392 llenadas, 386 tocadas sin llenarse (sorteo 30%), 99 expiradas
+- Ordenes virtuales: 883 colocadas, 392 llenadas, 386 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 99 | 98.84c | 100.00% | 96.3-100.0% | +1.16 pts | $+78.28 | 0.16 |
-| deportes_previo | 211 | 97.94c | 96.39% | 93.9-98.7% | -1.56 pts | $-254.16 | 0.23 |
+| deportes_previo | 212 | 97.95c | 96.41% | 94.0-98.7% | -1.54 pts | $-253.30 | 0.23 |
 | otros_cierre | 63 | 99.56c | 100.00% | 94.3-100.0% | +0.44 pts | $+18.58 | 0.99 |
 | post_fin_90_97 | 6 | 95.87c | 100.00% | 61.0-100.0% | +4.13 pts | $+10.83 | 0.63 |
-| TOTAL | 384 | 98.39c | 97.91% | 96.6-99.3% | -0.49 pts | $-138.53 | 0.35 |
+| TOTAL | 385 | 98.40c | 97.91% | 96.6-99.3% | -0.48 pts | $-137.67 | 0.35 |
 
 ## Peores casos
 
@@ -38,16 +38,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $84.68 | 94.0c | 94.0c | post_fin_90_97 |  | Will the highest temperature in Dallas be between 68-69°F on December 1? |
 | $84.68 | 98.9c | 96.0c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $84.68 | 96.4c | 96.5c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
-| $84.78 | 99.0c | 99.0c | deportes_previo |  | Wagner Seahawks vs. Marquette Golden Eagles |
 | $7.88 | 97.1c | 95.4c | deportes_previo |  | Hofstra Pride vs. Saint Mary's Gaels |
 | $26.10 | 99.8c | 99.6c | otros_cierre |  | Will Adin Ross finish GTA VI by December 1? |
-| $85.00 | 99.7c | 99.7c | otros_cierre |  | Will Alanzoka finish GTA VI by December 1? |
+| $85.00 | 99.7c | 99.0c | otros_cierre |  | Will Alanzoka finish GTA VI by December 1? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 24661 | abiertas: 2061 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 24668 | abiertas: 2119 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -55,14 +54,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 5958 | 98.83c | 98.86% | +0.03 pts | -0.24 a +0.30 | 68 |
 | cripto_cierre | todas | 3005 | 98.55c | 98.44% | -0.12 pts | -0.56 a +0.32 | 47 |
 | cripto_cierre | tocadas | 2718 | 98.61c | 98.27% | -0.34 pts | -0.83 a +0.14 | 47 |
-| deportes_previo | todas | 11336 | 98.05c | 97.23% | -0.81 pts | -1.11 a -0.52 | 332 |
-| deportes_previo | tocadas | 11068 | 98.08c | 97.21% | -0.87 pts | -1.17 a -0.57 | 327 |
+| deportes_previo | todas | 11343 | 98.05c | 97.24% | -0.81 pts | -1.11 a -0.52 | 332 |
+| deportes_previo | tocadas | 11075 | 98.08c | 97.21% | -0.87 pts | -1.17 a -0.57 | 327 |
 | otros_cierre | todas | 3441 | 99.03c | 98.61% | -0.42 pts | -0.81 a -0.03 | 48 |
 | otros_cierre | tocadas | 2956 | 98.94c | 98.38% | -0.57 pts | -1.02 a -0.11 | 48 |
 | post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
 | post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 24661 | 98.36c | 97.94% | -0.42 pts | -0.59 a -0.24 | 526 |
-| TOTAL | tocadas | 23118 | 98.38c | 97.83% | -0.55 pts | -0.73 a -0.36 | 521 |
+| TOTAL | todas | 24668 | 98.36c | 97.94% | -0.42 pts | -0.59 a -0.24 | 526 |
+| TOTAL | tocadas | 23125 | 98.38c | 97.83% | -0.55 pts | -0.73 a -0.36 | 521 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 384 operaciones cerradas en 18.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 385 operaciones cerradas en 18.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
