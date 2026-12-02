@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.9 de 28 | corridas: 454
-- Capital inicial: $1,000.00 | valor actual: $788.15 | P&L: $-211.85 (-21.18%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 18.9 de 28 | corridas: 455
+- Capital inicial: $1,000.00 | valor actual: $788.06 | P&L: $-211.94 (-21.19%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $423.97 (6) | en posiciones: $444.30 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 894 colocadas, 397 llenadas, 392 tocadas sin llenarse (sorteo 30%), 99 expiradas
+- Ordenes virtuales: 895 colocadas, 397 llenadas, 393 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,7 +36,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $58.52 | 99.7c | 99.7c | otros_cierre |  | Will OpenAI’s valuation be between $900B and $1.00T at the end of November 2026? |
 | $84.68 | 98.9c | 96.2c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 96.7c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 96.4c | 96.6c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $85.94 | 98.3c | 53.4c | deportes_previo |  | Spread: Jeonbuk FC (-3.5) |
 | $7.81 | 98.6c | 98.5c | deportes_previo |  | Spread: Gamba Osaka (-3.5) |
 | $79.41 | 97.8c | 50.0c | deportes_previo |  | Jeonbuk FC vs. Gamba Osaka: O/U 6.5 |
@@ -47,22 +47,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 25063 | abiertas: 1951 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 25082 | abiertas: 1976 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6492 | 98.80c | 98.95% | +0.16 pts | -0.09 a +0.40 | 68 |
-| clima_cierre | tocadas | 6055 | 98.83c | 98.88% | +0.05 pts | -0.21 a +0.31 | 68 |
+| clima_cierre | todas | 6498 | 98.80c | 98.95% | +0.16 pts | -0.09 a +0.40 | 68 |
+| clima_cierre | tocadas | 6061 | 98.83c | 98.88% | +0.05 pts | -0.21 a +0.32 | 68 |
 | cripto_cierre | todas | 3054 | 98.56c | 98.46% | -0.10 pts | -0.53 a +0.34 | 47 |
 | cripto_cierre | tocadas | 2761 | 98.62c | 98.30% | -0.32 pts | -0.80 a +0.16 | 47 |
-| deportes_previo | todas | 11543 | 98.05c | 97.23% | -0.83 pts | -1.12 a -0.53 | 341 |
-| deportes_previo | tocadas | 11273 | 98.09c | 97.21% | -0.88 pts | -1.18 a -0.59 | 336 |
+| deportes_previo | todas | 11556 | 98.05c | 97.23% | -0.82 pts | -1.12 a -0.53 | 341 |
+| deportes_previo | tocadas | 11285 | 98.09c | 97.21% | -0.88 pts | -1.18 a -0.58 | 336 |
 | otros_cierre | todas | 3483 | 99.02c | 98.62% | -0.40 pts | -0.79 a -0.02 | 48 |
 | otros_cierre | tocadas | 2991 | 98.94c | 98.40% | -0.54 pts | -0.99 a -0.09 | 48 |
 | post_fin_90_97 | todas | 491 | 94.00c | 93.69% | -0.31 pts | -2.45 a +1.82 | 31 |
 | post_fin_90_97 | tocadas | 418 | 94.07c | 92.58% | -1.48 pts | -3.97 a +1.01 | 31 |
-| TOTAL | todas | 25063 | 98.36c | 97.95% | -0.41 pts | -0.59 a -0.24 | 535 |
-| TOTAL | tocadas | 23498 | 98.38c | 97.83% | -0.54 pts | -0.73 a -0.36 | 530 |
+| TOTAL | todas | 25082 | 98.36c | 97.95% | -0.41 pts | -0.58 a -0.24 | 535 |
+| TOTAL | tocadas | 23516 | 98.38c | 97.84% | -0.54 pts | -0.73 a -0.36 | 530 |
 
 Peores casos del registro sombra:
 

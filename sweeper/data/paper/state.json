@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 412.063,
+ "cash": 412.0739,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -46,27 +46,6 @@
    "liq": 1657
   },
   {
-   "oid": "7350049-1796202072",
-   "id": "7350049",
-   "q": "Will the price of Bitcoin be between $54,000 and $56,000 on December 2?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1459218",
-   "side": 1,
-   "token": "61389957353320242538903118319928288121447079030508883876710242177994552375793",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.9955,
-   "bid": 0.994,
-   "ask": 0.997,
-   "shares": 51.5844,
-   "cost": 51.3265,
-   "ts": 1796202072.87069,
-   "end_ts": 1796230800.0,
-   "hours": 7.98,
-   "liq": 41447
-  },
-  {
    "oid": "5705070-1796205671",
    "id": "5705070",
    "q": "Spread: FC Baník Ostrava (-2.5)",
@@ -109,27 +88,6 @@
    "liq": 1711
   },
   {
-   "oid": "7350051-1796209273",
-   "id": "7350051",
-   "q": "Will the price of Ethereum be above $1,500 on December 2?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1459217",
-   "side": 0,
-   "token": "81377057056194164148170055117762189364183757050858708041087118606531192133848",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.9965,
-   "bid": 0.996,
-   "ask": 0.997,
-   "shares": 51.5479,
-   "cost": 51.3417,
-   "ts": 1796209273.165896,
-   "end_ts": 1796230800.0,
-   "hours": 5.98,
-   "liq": 42075
-  },
-  {
    "oid": "7321991-1796209273",
    "id": "7321991",
    "q": "Spread: AD Ceuta FC (-3.5)",
@@ -149,6 +107,27 @@
    "end_ts": 1796232600.0,
    "hours": 6.48,
    "liq": 2012
+  },
+  {
+   "oid": "7350051-1796212870",
+   "id": "7350051",
+   "q": "Will the price of Ethereum be above $1,500 on December 2?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1459217",
+   "side": 0,
+   "token": "81377057056194164148170055117762189364183757050858708041087118606531192133848",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.997,
+   "ask": 1,
+   "shares": 51.4337,
+   "cost": 51.3308,
+   "ts": 1796212870.507793,
+   "end_ts": 1796230800.0,
+   "hours": 4.98,
+   "liq": 39287
   }
  ],
  "positions": [
@@ -223,7 +202,7 @@
    "hours": 7.96,
    "liq": 3292,
    "fill_ts": 1796148072.189668,
-   "mark": 0.978,
+   "mark": 0.9735,
    "stuck": false,
    "disputed": false
   },
@@ -301,6 +280,29 @@
    "mark": 0.972,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7350049-1796202072",
+   "id": "7350049",
+   "q": "Will the price of Bitcoin be between $54,000 and $56,000 on December 2?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1459218",
+   "side": 1,
+   "token": "61389957353320242538903118319928288121447079030508883876710242177994552375793",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.994,
+   "ask": 0.997,
+   "shares": 51.5844,
+   "cost": 51.3265,
+   "ts": 1796202072.87069,
+   "end_ts": 1796230800.0,
+   "hours": 7.98,
+   "liq": 41447,
+   "fill_ts": 1796212870.507793,
+   "mark": 0.995
   }
  ],
  "closed": [
@@ -11708,14 +11710,27 @@
    "placed": 2,
    "shadow_open": 471,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-02T12:01:53Z",
+   "equity": 1026.62,
+   "cash": 412.07,
+   "orders": 6,
+   "positions": 7,
+   "closed": 169,
+   "scanned": 11015,
+   "candidates": 244,
+   "placed": 1,
+   "shadow_open": 475,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 802,
-  "filled": 175,
+  "placed": 803,
+  "filled": 176,
   "expired": 186,
-  "touched_not_filled": 434
+  "touched_not_filled": 435
  },
  "shadow": [
   {
@@ -17839,6 +17854,58 @@
    "ts": 1796209273,
    "end_ts": 1796292000,
    "q": "Will Tai Po FC win on 2026-12-03?",
+   "touched": null
+  },
+  {
+   "id": "7321881",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "3103267897069992274028166793529672140540186316260850729869579682071555313260",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796212870,
+   "end_ts": 1796238000,
+   "q": "Spread: Real Sporting de Gijón (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7321891",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "23953805918531513004049514940683797708797836726274608775383248877862117574283",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796212870,
+   "end_ts": 1796238000,
+   "q": "CE Sabadell FC vs. Real Sporting de Gijón: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7324583",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "114005611628533621612621241627763676753018491198987662948732801716313375383070",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796212870,
+   "end_ts": 1796239800,
+   "q": "Spread: Nottingham Forest FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7165936",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "27045361779151957802525452299975219795420407761758867970310051206316752606488",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796212870,
+   "end_ts": 1796317200,
+   "q": "Texas Southern Tigers vs. Houston Cougars (W)",
    "touched": null
   }
  ]
