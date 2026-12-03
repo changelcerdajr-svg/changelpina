@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.8 de 28 | corridas: 476
-- Capital inicial: $1,000.00 | valor actual: $873.39 | P&L: $-126.61 (-12.66%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $532.87 (9) | en posiciones: $357.53 (5)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.8 de 28 | corridas: 477
+- Capital inicial: $1,000.00 | valor actual: $868.27 | P&L: $-131.73 (-13.17%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $532.87 (8) | en posiciones: $357.53 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 949 colocadas, 417 llenadas, 417 tocadas sin llenarse (sorteo 30%), 106 expiradas
+- Ordenes virtuales: 951 colocadas, 417 llenadas, 420 tocadas sin llenarse (sorteo 30%), 106 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,31 +35,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $84.68 | 98.9c | 99.4c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 98.6c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 96.4c | 98.0c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
-| $89.20 | 99.6c | 81.3c | deportes_previo |  | Counter-Strike: Overtake vs Elusive - Map 2 Winner |
-| $89.20 | 99.7c | 96.5c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
+| $89.20 | 99.6c | 93.8c | deportes_previo |  | Counter-Strike: Overtake vs Elusive - Map 2 Winner |
+| $89.20 | 99.7c | 78.8c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 26304 | abiertas: 2056 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 26322 | abiertas: 2076 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6858 | 98.79c | 98.96% | +0.17 pts | -0.07 a +0.41 | 71 |
-| clima_cierre | tocadas | 6393 | 98.82c | 98.89% | +0.07 pts | -0.19 a +0.32 | 71 |
-| cripto_cierre | todas | 3212 | 98.55c | 98.54% | -0.01 pts | -0.42 a +0.40 | 47 |
-| cripto_cierre | tocadas | 2908 | 98.61c | 98.38% | -0.23 pts | -0.68 a +0.23 | 47 |
-| deportes_previo | todas | 12212 | 98.06c | 97.26% | -0.79 pts | -1.08 a -0.51 | 355 |
-| deportes_previo | tocadas | 11922 | 98.09c | 97.24% | -0.85 pts | -1.14 a -0.57 | 350 |
+| clima_cierre | todas | 6864 | 98.79c | 98.97% | +0.17 pts | -0.07 a +0.41 | 71 |
+| clima_cierre | tocadas | 6399 | 98.82c | 98.89% | +0.07 pts | -0.19 a +0.33 | 71 |
+| cripto_cierre | todas | 3213 | 98.55c | 98.54% | -0.01 pts | -0.42 a +0.40 | 47 |
+| cripto_cierre | tocadas | 2909 | 98.61c | 98.38% | -0.23 pts | -0.68 a +0.23 | 47 |
+| deportes_previo | todas | 12223 | 98.06c | 97.27% | -0.79 pts | -1.07 a -0.51 | 355 |
+| deportes_previo | tocadas | 11933 | 98.09c | 97.24% | -0.85 pts | -1.14 a -0.56 | 350 |
 | otros_cierre | todas | 3525 | 99.03c | 98.64% | -0.39 pts | -0.77 a -0.01 | 48 |
 | otros_cierre | tocadas | 3030 | 98.94c | 98.42% | -0.52 pts | -0.97 a -0.08 | 48 |
 | post_fin_90_97 | todas | 497 | 93.99c | 93.76% | -0.23 pts | -2.34 a +1.88 | 31 |
 | post_fin_90_97 | tocadas | 424 | 94.05c | 92.69% | -1.36 pts | -3.82 a +1.09 | 31 |
-| TOTAL | todas | 26304 | 98.36c | 97.98% | -0.38 pts | -0.55 a -0.21 | 552 |
-| TOTAL | tocadas | 24677 | 98.38c | 97.87% | -0.51 pts | -0.69 a -0.33 | 547 |
+| TOTAL | todas | 26322 | 98.36c | 97.98% | -0.38 pts | -0.55 a -0.21 | 552 |
+| TOTAL | tocadas | 24695 | 98.38c | 97.87% | -0.51 pts | -0.68 a -0.33 | 547 |
 
 Peores casos del registro sombra:
 
