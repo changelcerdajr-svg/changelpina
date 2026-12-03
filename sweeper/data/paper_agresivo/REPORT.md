@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.4 de 28 | corridas: 466
-- Capital inicial: $1,000.00 | valor actual: $884.35 | P&L: $-115.65 (-11.56%)
-- Efectivo libre: $0.39 | en ordenes abiertas: $489.35 (7) | en posiciones: $392.23 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.4 de 28 | corridas: 467
+- Capital inicial: $1,000.00 | valor actual: $885.67 | P&L: $-114.33 (-11.43%)
+- Efectivo libre: $0.26 | en ordenes abiertas: $316.30 (5) | en posiciones: $565.41 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 930 colocadas, 411 llenadas, 408 tocadas sin llenarse (sorteo 30%), 104 expiradas
+- Ordenes virtuales: 931 colocadas, 413 llenadas, 409 tocadas sin llenarse (sorteo 30%), 104 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,34 +34,36 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $84.68 | 98.9c | 97.9c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 97.7c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 98.9c | 98.7c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $84.68 | 96.4c | 98.6c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
 | $87.33 | 98.8c | 100.0c | cripto_cierre |  | Gold (XAUUSD) Up or Down on December 2? |
 | $87.90 | 95.6c | 96.9c | deportes_previo |  | Spread: CA Nacional Potosí (-2.5) |
-| $5.45 | 98.3c | 98.3c | deportes_previo |  | Spread: Once Caldas (-3.5) |
-| $32.43 | 99.6c | 99.6c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 2, 2026? |
+| $5.45 | 98.3c | 95.2c | deportes_previo |  | Spread: Once Caldas (-3.5) |
+| $84.74 | 97.6c | 97.6c | deportes_previo |  | Western Michigan Broncos vs. Wisconsin Badgers (W) |
+| $88.44 | 99.2c | 99.2c | cripto_cierre |  | Solana Up or Down - December 2, 4:00PM-8:00PM ET |
+| $32.43 | 99.6c | 99.8c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 2, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 25694 | abiertas: 2179 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 25795 | abiertas: 2135 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6685 | 98.80c | 98.97% | +0.17 pts | -0.07 a +0.41 | 69 |
-| clima_cierre | tocadas | 6231 | 98.82c | 98.89% | +0.07 pts | -0.19 a +0.33 | 69 |
-| cripto_cierre | todas | 3162 | 98.55c | 98.51% | -0.03 pts | -0.45 a +0.39 | 47 |
-| cripto_cierre | tocadas | 2865 | 98.60c | 98.36% | -0.24 pts | -0.71 a +0.22 | 47 |
-| deportes_previo | todas | 11836 | 98.06c | 97.24% | -0.82 pts | -1.11 a -0.53 | 348 |
-| deportes_previo | tocadas | 11553 | 98.09c | 97.21% | -0.88 pts | -1.17 a -0.59 | 343 |
-| otros_cierre | todas | 3514 | 99.03c | 98.63% | -0.39 pts | -0.78 a -0.01 | 48 |
-| otros_cierre | tocadas | 3019 | 98.94c | 98.41% | -0.53 pts | -0.97 a -0.09 | 48 |
+| clima_cierre | todas | 6729 | 98.80c | 98.96% | +0.16 pts | -0.08 a +0.41 | 70 |
+| clima_cierre | tocadas | 6270 | 98.82c | 98.88% | +0.06 pts | -0.20 a +0.32 | 70 |
+| cripto_cierre | todas | 3164 | 98.54c | 98.51% | -0.03 pts | -0.45 a +0.39 | 47 |
+| cripto_cierre | tocadas | 2867 | 98.60c | 98.36% | -0.24 pts | -0.70 a +0.22 | 47 |
+| deportes_previo | todas | 11888 | 98.06c | 97.22% | -0.83 pts | -1.12 a -0.54 | 351 |
+| deportes_previo | tocadas | 11603 | 98.09c | 97.20% | -0.89 pts | -1.19 a -0.60 | 346 |
+| otros_cierre | todas | 3517 | 99.03c | 98.64% | -0.39 pts | -0.77 a -0.01 | 48 |
+| otros_cierre | tocadas | 3022 | 98.94c | 98.41% | -0.53 pts | -0.97 a -0.08 | 48 |
 | post_fin_90_97 | todas | 497 | 93.99c | 93.76% | -0.23 pts | -2.34 a +1.88 | 31 |
 | post_fin_90_97 | tocadas | 424 | 94.05c | 92.69% | -1.36 pts | -3.82 a +1.09 | 31 |
-| TOTAL | todas | 25694 | 98.36c | 97.97% | -0.39 pts | -0.56 a -0.23 | 543 |
-| TOTAL | tocadas | 24092 | 98.38c | 97.85% | -0.52 pts | -0.70 a -0.34 | 538 |
+| TOTAL | todas | 25795 | 98.36c | 97.96% | -0.40 pts | -0.57 a -0.23 | 547 |
+| TOTAL | tocadas | 24186 | 98.38c | 97.85% | -0.53 pts | -0.71 a -0.35 | 542 |
 
 Peores casos del registro sombra:
 
