@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.6 de 28 | corridas: 518
-- Capital inicial: $1,000.00 | valor actual: $1,033.32 | P&L: $+33.32 (+3.33%)
-- Efectivo libre: $414.83 | en ordenes abiertas: $309.65 (6) | en posiciones: $308.20 (7)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.7 de 28 | corridas: 519
+- Capital inicial: $1,000.00 | valor actual: $1,033.23 | P&L: $+33.23 (+3.32%)
+- Efectivo libre: $414.83 | en ordenes abiertas: $257.98 (5) | en posiciones: $359.86 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 835 colocadas, 183 llenadas, 451 tocadas sin llenarse (sorteo 30%), 195 expiradas
+- Ordenes virtuales: 835 colocadas, 184 llenadas, 451 tocadas sin llenarse (sorteo 30%), 195 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,32 +29,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 99.3c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $7.39 | 98.8c | 99.5c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $47.19 | 98.6c | 99.9c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 99.2c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $47.67 | 98.4c | 99.1c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 | $51.32 | 99.5c | 99.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $51.41 | 99.0c | 98.7c | deportes_previo |  | Spread: Kuching City FC (-3.5) |
 | $51.61 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 3? |
-| $51.61 | 99.1c | 99.1c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 3? |
+| $51.61 | 99.1c | 99.2c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 3? |
+| $51.67 | 98.9c | 98.9c | cripto_cierre |  | Will the price of Bitcoin be between $58,000 and $60,000 on December 3? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8939 | abiertas: 363 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8942 | abiertas: 384 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2465 | 98.72c | 99.39% | +0.67 pts | +0.36 a +0.97 | 15 |
 | cripto_cierre | tocadas | 1652 | 98.54c | 99.09% | +0.56 pts | +0.10 a +1.01 | 15 |
-| deportes_previo | todas | 4772 | 98.29c | 98.42% | +0.13 pts | -0.21 a +0.47 | 85 |
-| deportes_previo | tocadas | 3937 | 98.26c | 98.27% | +0.01 pts | -0.38 a +0.41 | 77 |
+| deportes_previo | todas | 4775 | 98.29c | 98.42% | +0.13 pts | -0.21 a +0.47 | 85 |
+| deportes_previo | tocadas | 3940 | 98.26c | 98.27% | +0.02 pts | -0.38 a +0.41 | 77 |
 | otros_cierre | todas | 1545 | 98.92c | 99.48% | +0.57 pts | +0.21 a +0.93 | 8 |
 | otros_cierre | tocadas | 964 | 98.73c | 99.17% | +0.44 pts | -0.13 a +1.01 | 8 |
 | post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
 | post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
-| TOTAL | todas | 8939 | 98.48c | 98.78% | +0.30 pts | +0.08 a +0.52 | 119 |
-| TOTAL | tocadas | 6691 | 98.35c | 98.48% | +0.13 pts | -0.16 a +0.42 | 111 |
+| TOTAL | todas | 8942 | 98.48c | 98.78% | +0.30 pts | +0.08 a +0.52 | 119 |
+| TOTAL | tocadas | 6694 | 98.35c | 98.48% | +0.13 pts | -0.16 a +0.42 | 111 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +72,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 176 operaciones cerradas en 21.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 176 operaciones cerradas en 21.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
