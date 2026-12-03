@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 415.0492,
+ "cash": 415.0773,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -109,27 +109,6 @@
    "liq": 1058
   },
   {
-   "oid": "7533560-1796292073",
-   "id": "7533560",
-   "q": "Spread: PFC Ludogorets 1945 Razgrad (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1495279",
-   "side": 1,
-   "token": "69013865743396380231635832045223390817045249464446639622526138470168536802601",
-   "px": 0.977,
-   "tick": 0.001,
-   "mid": 0.977,
-   "bid": 0.97,
-   "ask": 0.984,
-   "shares": 52.8239,
-   "cost": 51.609,
-   "ts": 1796292073.032343,
-   "end_ts": 1796315400.0,
-   "hours": 6.48,
-   "liq": 2653
-  },
-  {
    "oid": "7372217-1796292073",
    "id": "7372217",
    "q": "Will the price of Ethereum be above $1,200 on December 3?",
@@ -170,6 +149,27 @@
    "end_ts": 1796317200.0,
    "hours": 6.98,
    "liq": 26479
+  },
+  {
+   "oid": "7466643-1796295673",
+   "id": "7466643",
+   "q": "Spread: Al Diraiyah Saudi Club (-1.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1481399",
+   "side": 1,
+   "token": "66136601195702537968870534827125188640778104641373641944593470238818705014236",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.9795,
+   "bid": 0.975,
+   "ask": 0.984,
+   "shares": 52.6873,
+   "cost": 51.5809,
+   "ts": 1796295673.783189,
+   "end_ts": 1796319000.0,
+   "hours": 6.48,
+   "liq": 3627
   }
  ],
  "positions": [
@@ -219,7 +219,7 @@
    "hours": 9.96,
    "liq": 1508,
    "fill_ts": 1796137273.098427,
-   "mark": 0.9865,
+   "mark": 0.9835,
    "stuck": false,
    "disputed": false
   },
@@ -244,7 +244,7 @@
    "hours": 7.96,
    "liq": 3292,
    "fill_ts": 1796148072.189668,
-   "mark": 0.9825,
+   "mark": 0.9835,
    "stuck": false,
    "disputed": false
   },
@@ -294,7 +294,7 @@
    "hours": 6.23,
    "liq": 1991,
    "fill_ts": 1796281271.406773,
-   "mark": 0.9855,
+   "mark": 0.9765,
    "stuck": false,
    "disputed": false
   }
@@ -12224,14 +12224,27 @@
    "placed": 3,
    "shadow_open": 329,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-03T11:01:55Z",
+   "equity": 1031.62,
+   "cash": 415.08,
+   "orders": 8,
+   "positions": 5,
+   "closed": 176,
+   "scanned": 7867,
+   "candidates": 108,
+   "placed": 1,
+   "shadow_open": 337,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 833,
+  "placed": 834,
   "filled": 181,
   "expired": 194,
-  "touched_not_filled": 450
+  "touched_not_filled": 451
  },
  "shadow": [
   {
@@ -14419,32 +14432,6 @@
    "touched": 1
   },
   {
-   "id": "7525288",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "793261987328030876804309023969986667850008432365100138742091836404403273729",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796248875,
-   "end_ts": 1796274000,
-   "q": "Will Ethereum reach $1,750 on December 2?",
-   "touched": null
-  },
-  {
-   "id": "7525348",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "500960142145647676911173886237235607272675926104567655921204337805765902337",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796248875,
-   "end_ts": 1796274000,
-   "q": "Will XRP reach $1.00 on December 2?",
-   "touched": null
-  },
-  {
    "id": "7372228",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -14455,7 +14442,7 @@
    "ts": 1796248875,
    "end_ts": 1796317200,
    "q": "Will the price of Bitcoin be between $62,000 and $64,000 on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7537437",
@@ -14468,33 +14455,7 @@
    "ts": 1796248875,
    "end_ts": 1796346000,
    "q": "Sabres vs. Flames: O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7515436",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "769775730786077019109070591032802324682818547828357292233043118791902363649",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796252468,
-   "end_ts": 1796259600,
-   "q": "Solana Up or Down - December 2, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7525311",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "596499367952512737555957581194006902840915403131528981709528495570162810881",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796252468,
-   "end_ts": 1796274000,
-   "q": "Will Solana reach $75 on December 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7515466",
@@ -16509,6 +16470,162 @@
    "ts": 1796292073,
    "end_ts": 1796388000,
    "q": "NEOM SC vs. Al Kholood Saudi Club: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7528723",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "765226832077773985585176000121987960867874405573279496623352792819785793537",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796302800,
+   "q": "Solana Up or Down - December 3, 4:00AM-8:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7372252",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "82512191855966682586707681708028515974280826863213816330979683606398684784295",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796317200,
+   "q": "Will the price of Bitcoin be above $58,000 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7372291",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "20999418325184825516400981644725776181149026927498619488390988773825111493173",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796317200,
+   "q": "Will the price of Solana be above $70 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7505837",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "663817827059502971354681847996103513687737806408108907518527547183835643905",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796317200,
+   "q": "Ethereum Up or Down on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7466659",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "50332179646377623242258103638782917808377354595978964885294249921952776548607",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796319000,
+   "q": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7165992",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "11071015275893745267654742771703087549713294063934698741146454140479463252520",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796342400,
+   "q": "TCU Horned Frogs vs. Memphis Tigers (W)",
+   "touched": null
+  },
+  {
+   "id": "7551987",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "22905598262790283936337436578836763682889491416776503040141894407450067733419",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796346000,
+   "q": "Spread: Bulls (-23.5)",
+   "touched": null
+  },
+  {
+   "id": "7537417",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "81665306087902590820944663289487751305948116433113642195278064352100346253389",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796353200,
+   "q": "Utah vs. Golden Knights: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7551640",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "703297006038147257560634995185016410089547073986543194547965533757879877633",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796353200,
+   "q": "CF Monterrey vs. CD Guadalajara: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7552176",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "607882089714576807013113511794362626512521794355179166249994452682007379969",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796360400,
+   "q": "Will Bitcoin reach $61,000 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7491300",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "44935041445822154607330539910501936011006668655593444236760732479727127765889",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796397300,
+   "q": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7491301",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "10136726130569238041584344710584118943742216488982175844243246835878909301519",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796295673,
+   "end_ts": 1796397300,
+   "q": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club: O/U 8.5",
    "touched": null
   }
  ]
