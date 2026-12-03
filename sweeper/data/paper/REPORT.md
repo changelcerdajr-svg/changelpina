@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.1 de 28 | corridas: 504
-- Capital inicial: $1,000.00 | valor actual: $1,028.77 | P&L: $+28.77 (+2.88%)
-- Efectivo libre: $418.14 | en ordenes abiertas: $359.66 (7) | en posiciones: $251.80 (6)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.1 de 28 | corridas: 505
+- Capital inicial: $1,000.00 | valor actual: $1,028.45 | P&L: $+28.45 (+2.85%)
+- Efectivo libre: $418.15 | en ordenes abiertas: $359.65 (7) | en posiciones: $251.80 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 815 colocadas, 178 llenadas, 440 tocadas sin llenarse (sorteo 30%), 190 expiradas
+- Ordenes virtuales: 816 colocadas, 178 llenadas, 441 tocadas sin llenarse (sorteo 30%), 190 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,31 +29,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 98.7c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $47.19 | 98.6c | 97.5c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
+| $7.39 | 98.8c | 97.7c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $47.19 | 98.6c | 97.2c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
 | $47.67 | 98.4c | 97.8c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 | $51.32 | 99.5c | 99.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $46.88 | 98.7c | 99.2c | deportes_previo |  | Spread: CA Nacional Potosí (-3.5) |
-| $51.34 | 98.9c | 99.0c | deportes_previo |  | Spread: Independiente Santa Fe (-2.5) |
+| $51.34 | 98.9c | 98.9c | deportes_previo |  | Spread: Independiente Santa Fe (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8743 | abiertas: 369 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8758 | abiertas: 360 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2405 | 98.73c | 99.38% | +0.65 pts | +0.33 a +0.96 | 15 |
 | cripto_cierre | tocadas | 1608 | 98.54c | 99.07% | +0.53 pts | +0.06 a +1.00 | 15 |
-| deportes_previo | todas | 4640 | 98.28c | 98.39% | +0.11 pts | -0.24 a +0.46 | 84 |
-| deportes_previo | tocadas | 3827 | 98.25c | 98.25% | -0.00 pts | -0.40 a +0.40 | 76 |
+| deportes_previo | todas | 4655 | 98.28c | 98.40% | +0.12 pts | -0.23 a +0.46 | 84 |
+| deportes_previo | tocadas | 3842 | 98.25c | 98.26% | +0.01 pts | -0.39 a +0.40 | 76 |
 | otros_cierre | todas | 1541 | 98.92c | 99.48% | +0.56 pts | +0.20 a +0.92 | 8 |
 | otros_cierre | tocadas | 962 | 98.73c | 99.17% | +0.44 pts | -0.14 a +1.01 | 8 |
 | post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
 | post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
-| TOTAL | todas | 8743 | 98.48c | 98.76% | +0.28 pts | +0.06 a +0.51 | 118 |
-| TOTAL | tocadas | 6535 | 98.34c | 98.45% | +0.11 pts | -0.18 a +0.40 | 110 |
+| TOTAL | todas | 8758 | 98.47c | 98.76% | +0.29 pts | +0.06 a +0.51 | 118 |
+| TOTAL | tocadas | 6550 | 98.34c | 98.46% | +0.12 pts | -0.18 a +0.41 | 110 |
 
 Peores casos del registro sombra:
 
