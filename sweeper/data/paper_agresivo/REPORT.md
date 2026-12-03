@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 20.0 de 28 | corridas: 482
-- Capital inicial: $1,000.00 | valor actual: $870.68 | P&L: $-129.32 (-12.93%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 20.1 de 28 | corridas: 483
+- Capital inicial: $1,000.00 | valor actual: $870.81 | P&L: $-129.19 (-12.92%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $441.93 (7) | en posiciones: $448.83 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 960 colocadas, 420 llenadas, 426 tocadas sin llenarse (sorteo 30%), 107 expiradas
@@ -34,7 +34,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $84.68 | 98.9c | 99.5c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $84.68 | 98.9c | 99.6c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $84.68 | 96.4c | 99.8c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
 | $89.20 | 99.7c | 99.9c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
@@ -46,7 +46,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 26444 | abiertas: 2225 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 26444 | abiertas: 2347 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -78,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 413 operaciones cerradas en 20.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 413 operaciones cerradas en 20.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
