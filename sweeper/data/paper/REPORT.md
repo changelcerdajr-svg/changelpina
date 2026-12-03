@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.5 de 28 | corridas: 516
-- Capital inicial: $1,000.00 | valor actual: $1,031.62 | P&L: $+31.62 (+3.16%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 21.6 de 28 | corridas: 517
+- Capital inicial: $1,000.00 | valor actual: $1,033.08 | P&L: $+33.08 (+3.31%)
 - Efectivo libre: $415.08 | en ordenes abiertas: $412.62 (8) | en posiciones: $204.98 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 834 colocadas, 181 llenadas, 451 tocadas sin llenarse (sorteo 30%), 194 expiradas
@@ -30,16 +30,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $7.39 | 98.8c | 99.3c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $47.19 | 98.6c | 98.4c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 98.4c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $47.19 | 98.6c | 99.7c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
+| $47.67 | 98.4c | 99.0c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 | $51.32 | 99.5c | 99.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $51.41 | 99.0c | 97.7c | deportes_previo |  | Spread: Kuching City FC (-3.5) |
+| $51.41 | 99.0c | 98.7c | deportes_previo |  | Spread: Kuching City FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8935 | abiertas: 337 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8935 | abiertas: 348 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -69,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 176 operaciones cerradas en 21.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 176 operaciones cerradas en 21.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

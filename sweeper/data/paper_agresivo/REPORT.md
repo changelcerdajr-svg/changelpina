@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.9 de 28 | corridas: 479
-- Capital inicial: $1,000.00 | valor actual: $891.89 | P&L: $-108.11 (-10.81%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.9 de 28 | corridas: 480
+- Capital inicial: $1,000.00 | valor actual: $870.11 | P&L: $-129.89 (-12.99%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $484.02 (8) | en posiciones: $406.73 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 955 colocadas, 419 llenadas, 421 tocadas sin llenarse (sorteo 30%), 107 expiradas
+- Ordenes virtuales: 957 colocadas, 419 llenadas, 423 tocadas sin llenarse (sorteo 30%), 107 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,22 +35,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $84.68 | 98.9c | 99.3c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 98.0c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 96.4c | 99.4c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
-| $89.20 | 99.7c | 99.0c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
+| $89.20 | 99.7c | 99.8c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
 | $86.83 | 98.5c | 98.5c | deportes_previo |  | Spread: AGMK FC (-3.5) |
-| $51.58 | 98.8c | 98.8c | deportes_previo |  | Spread: FC Andijon (-3.5) |
+| $51.58 | 98.8c | 53.6c | deportes_previo |  | Spread: FC Andijon (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 26389 | abiertas: 2060 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 26393 | abiertas: 2152 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6885 | 98.79c | 98.97% | +0.18 pts | -0.06 a +0.41 | 71 |
-| clima_cierre | tocadas | 6417 | 98.82c | 98.89% | +0.07 pts | -0.18 a +0.33 | 71 |
+| clima_cierre | todas | 6889 | 98.79c | 98.95% | +0.16 pts | -0.08 a +0.40 | 72 |
+| clima_cierre | tocadas | 6421 | 98.82c | 98.88% | +0.06 pts | -0.20 a +0.31 | 72 |
 | cripto_cierre | todas | 3215 | 98.55c | 98.54% | -0.01 pts | -0.42 a +0.40 | 47 |
 | cripto_cierre | tocadas | 2911 | 98.61c | 98.39% | -0.22 pts | -0.68 a +0.23 | 47 |
 | deportes_previo | todas | 12266 | 98.06c | 97.27% | -0.79 pts | -1.07 a -0.51 | 356 |
@@ -59,8 +59,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 3031 | 98.94c | 98.42% | -0.52 pts | -0.97 a -0.08 | 48 |
 | post_fin_90_97 | todas | 497 | 93.99c | 93.76% | -0.23 pts | -2.34 a +1.88 | 31 |
 | post_fin_90_97 | tocadas | 424 | 94.05c | 92.69% | -1.36 pts | -3.82 a +1.09 | 31 |
-| TOTAL | todas | 26389 | 98.36c | 97.98% | -0.38 pts | -0.54 a -0.21 | 553 |
-| TOTAL | tocadas | 24757 | 98.38c | 97.87% | -0.51 pts | -0.68 a -0.33 | 548 |
+| TOTAL | todas | 26393 | 98.36c | 97.98% | -0.38 pts | -0.55 a -0.21 | 554 |
+| TOTAL | tocadas | 24761 | 98.38c | 97.87% | -0.51 pts | -0.69 a -0.33 | 549 |
 
 Peores casos del registro sombra:
 
