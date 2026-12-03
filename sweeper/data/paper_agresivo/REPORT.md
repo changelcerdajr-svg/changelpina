@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.7 de 28 | corridas: 472
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.7 de 28 | corridas: 473
 - Capital inicial: $1,000.00 | valor actual: $892.01 | P&L: $-107.99 (-10.80%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $574.84 (8) | en posiciones: $315.13 (6)
+- Efectivo libre: $1.97 | en ordenes abiertas: $394.46 (6) | en posiciones: $493.54 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 942 colocadas, 415 llenadas, 413 tocadas sin llenarse (sorteo 30%), 106 expiradas
+- Ordenes virtuales: 944 colocadas, 417 llenadas, 415 tocadas sin llenarse (sorteo 30%), 106 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,27 +40,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $32.43 | 99.6c | 99.2c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 2, 2026? |
 | $88.53 | 99.7c | 99.7c | otros_cierre |  | Next Grok Model (4.8+) released by December 2, 2026? |
 | $15.04 | 99.8c | 99.8c | cripto_cierre |  | Will Ethereum reach $1,750 on December 2? |
+| $89.20 | 99.6c | 99.6c | deportes_previo |  | Counter-Strike: Overtake vs Elusive - Map 2 Winner |
+| $89.20 | 99.7c | 99.7c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 26138 | abiertas: 2060 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 26148 | abiertas: 2071 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6788 | 98.79c | 98.95% | +0.16 pts | -0.08 a +0.40 | 71 |
-| clima_cierre | tocadas | 6325 | 98.82c | 98.88% | +0.05 pts | -0.20 a +0.31 | 71 |
+| clima_cierre | todas | 6791 | 98.79c | 98.95% | +0.16 pts | -0.08 a +0.40 | 71 |
+| clima_cierre | tocadas | 6327 | 98.82c | 98.88% | +0.06 pts | -0.20 a +0.31 | 71 |
 | cripto_cierre | todas | 3177 | 98.54c | 98.52% | -0.02 pts | -0.44 a +0.40 | 47 |
 | cripto_cierre | tocadas | 2875 | 98.60c | 98.37% | -0.24 pts | -0.70 a +0.22 | 47 |
-| deportes_previo | todas | 12154 | 98.06c | 97.26% | -0.80 pts | -1.08 a -0.51 | 354 |
-| deportes_previo | tocadas | 11866 | 98.09c | 97.24% | -0.86 pts | -1.15 a -0.57 | 349 |
+| deportes_previo | todas | 12161 | 98.06c | 97.26% | -0.80 pts | -1.08 a -0.51 | 354 |
+| deportes_previo | tocadas | 11873 | 98.09c | 97.24% | -0.86 pts | -1.15 a -0.57 | 349 |
 | otros_cierre | todas | 3522 | 99.03c | 98.64% | -0.39 pts | -0.77 a -0.01 | 48 |
 | otros_cierre | tocadas | 3027 | 98.94c | 98.41% | -0.53 pts | -0.97 a -0.08 | 48 |
 | post_fin_90_97 | todas | 497 | 93.99c | 93.76% | -0.23 pts | -2.34 a +1.88 | 31 |
 | post_fin_90_97 | tocadas | 424 | 94.05c | 92.69% | -1.36 pts | -3.82 a +1.09 | 31 |
-| TOTAL | todas | 26138 | 98.36c | 97.97% | -0.39 pts | -0.56 a -0.22 | 551 |
-| TOTAL | tocadas | 24517 | 98.38c | 97.86% | -0.52 pts | -0.70 a -0.34 | 546 |
+| TOTAL | todas | 26148 | 98.36c | 97.97% | -0.39 pts | -0.56 a -0.22 | 551 |
+| TOTAL | tocadas | 24526 | 98.38c | 97.86% | -0.52 pts | -0.69 a -0.34 | 546 |
 
 Peores casos del registro sombra:
 
