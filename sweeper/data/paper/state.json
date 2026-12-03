@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 414.8341,
+ "cash": 311.4187,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -86,6 +86,48 @@
    "end_ts": 1796319000.0,
    "hours": 6.48,
    "liq": 3627
+  },
+  {
+   "oid": "7495296-1796313670",
+   "id": "7495296",
+   "q": "Will the highest temperature in Madrid be 10°C on December 3?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1488110",
+   "side": 0,
+   "token": "1150602130980523710956967952558626311784028200968226959266323993536803898624",
+   "px": 0.966,
+   "tick": 0.001,
+   "mid": 0.966,
+   "bid": 0.953,
+   "ask": 0.979,
+   "shares": 53.5276,
+   "cost": 51.7077,
+   "ts": 1796313670.701567,
+   "end_ts": 1796299200.0,
+   "hours": -4.02,
+   "liq": 1024
+  },
+  {
+   "oid": "7498496-1796313670",
+   "id": "7498496",
+   "q": "Will the highest temperature in Miami be between 82-83°F on December 3?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1488561",
+   "side": 1,
+   "token": "1328403756814440035427876812019910925241649938004763745150354457792885031937",
+   "px": 0.966,
+   "tick": 0.001,
+   "mid": 0.9665,
+   "bid": 0.958,
+   "ask": 0.975,
+   "shares": 53.5276,
+   "cost": 51.7077,
+   "ts": 1796313670.701567,
+   "end_ts": 1796299200.0,
+   "hours": -4.02,
+   "liq": 1013
   }
  ],
  "positions": [
@@ -160,7 +202,7 @@
    "hours": 7.96,
    "liq": 3292,
    "fill_ts": 1796148072.189668,
-   "mark": 0.991,
+   "mark": 0.9905,
    "stuck": false,
    "disputed": false
   },
@@ -235,7 +277,7 @@
    "hours": 6.98,
    "liq": 28496,
    "fill_ts": 1796302869.425263,
-   "mark": 0.996,
+   "mark": 0.9995,
    "stuck": false,
    "disputed": false
   },
@@ -285,7 +327,7 @@
    "hours": 3.98,
    "liq": 42214,
    "fill_ts": 1796306473.921786,
-   "mark": 0.9985,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   },
@@ -310,7 +352,9 @@
    "hours": 6.65,
    "liq": 5147,
    "fill_ts": 1796310072.404469,
-   "mark": 0.984
+   "mark": 0.984,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -12303,11 +12347,24 @@
    "placed": 0,
    "shadow_open": 404,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-03T16:02:04Z",
+   "equity": 1034.15,
+   "cash": 311.42,
+   "orders": 6,
+   "positions": 9,
+   "closed": 176,
+   "scanned": 11137,
+   "candidates": 167,
+   "placed": 2,
+   "shadow_open": 425,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 835,
+  "placed": 837,
   "filled": 185,
   "expired": 195,
   "touched_not_filled": 451
@@ -14706,19 +14763,6 @@
    "touched": 0
   },
   {
-   "id": "7525312",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "842200981949529580106179909687089909246425942640831730378619714899305037825",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796270467,
-   "end_ts": 1796274000,
-   "q": "Will Solana dip to $70 on December 2?",
-   "touched": null
-  },
-  {
    "id": "7461987",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14729,7 +14773,7 @@
    "ts": 1796270467,
    "end_ts": 1796302800,
    "q": "Al-Shamal vs. Al Arabi Doha SC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7536325",
@@ -14742,7 +14786,7 @@
    "ts": 1796270467,
    "end_ts": 1796300100,
    "q": "Phnom Penh Crown FC vs. Gangwon FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7375513",
@@ -14755,7 +14799,7 @@
    "ts": 1796270467,
    "end_ts": 1796311500,
    "q": "Spread: Al Ain FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7430760",
@@ -14768,7 +14812,7 @@
    "ts": 1796270467,
    "end_ts": 1796311800,
    "q": "Al Ahli Doha SC vs. Al Sadd SC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7536069",
@@ -14781,7 +14825,7 @@
    "ts": 1796270467,
    "end_ts": 1796310000,
    "q": "Will the US national average gas price be between $3.4900 and $3.4999 on December 3?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7536073",
@@ -14794,7 +14838,7 @@
    "ts": 1796270467,
    "end_ts": 1796310000,
    "q": "Will the US national average gas price be between $3.5100 and $3.5199 on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7536074",
@@ -14807,7 +14851,7 @@
    "ts": 1796270467,
    "end_ts": 1796310000,
    "q": "Will the US national average gas price be $3.5200+ on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7220080",
@@ -14820,7 +14864,7 @@
    "ts": 1796270467,
    "end_ts": 1796319900,
    "q": "FC Emmen vs. FC Utrecht: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7461226",
@@ -14833,7 +14877,7 @@
    "ts": 1796270467,
    "end_ts": 1796316300,
    "q": "Spread: Budapest Honved FC (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7466647",
@@ -14846,7 +14890,7 @@
    "ts": 1796270467,
    "end_ts": 1796319000,
    "q": "Spread: Al Diraiyah Saudi Club (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7533572",
@@ -14859,7 +14903,7 @@
    "ts": 1796270467,
    "end_ts": 1796315400,
    "q": "PFC Levski Sofia vs. PFC Ludogorets 1945 Razgrad: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7321310",
@@ -14872,7 +14916,7 @@
    "ts": 1796270467,
    "end_ts": 1796328000,
    "q": "SD Amorebieta vs. CA Osasuna: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7321311",
@@ -14885,7 +14929,7 @@
    "ts": 1796270467,
    "end_ts": 1796328000,
    "q": "SD Amorebieta vs. CA Osasuna: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7321373",
@@ -14898,7 +14942,7 @@
    "ts": 1796270467,
    "end_ts": 1796328000,
    "q": "Spread: CD Coria (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7321428",
@@ -14911,7 +14955,7 @@
    "ts": 1796270467,
    "end_ts": 1796328000,
    "q": "Spread: Real Jaén CF (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477164",
@@ -14924,7 +14968,7 @@
    "ts": 1796270467,
    "end_ts": 1796328000,
    "q": "Spread: US Sassuolo Calcio (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7165967",
@@ -14937,7 +14981,7 @@
    "ts": 1796270467,
    "end_ts": 1796338800,
    "q": "Penn Quakers vs. Maryland Eastern Shore Hawks (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7482146",
@@ -14950,7 +14994,7 @@
    "ts": 1796270467,
    "end_ts": 1796338800,
    "q": "Liverpool Montevideo vs. CA Penarol Montevideo: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7537487",
@@ -14963,7 +15007,7 @@
    "ts": 1796270467,
    "end_ts": 1796342400,
    "q": "Sharks vs. Rangers: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7430269",
@@ -17563,6 +17607,292 @@
    "ts": 1796310072,
    "end_ts": 1796412600,
    "q": "Pisa SC vs. UC Sampdoria: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7495296",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 0,
+   "token": "1150602130980523710956967952558626311784028200968226959266323993536803898624",
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Madrid be 10°C on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7498496",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1328403756814440035427876812019910925241649938004763745150354457792885031937",
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796299200,
+   "q": "Will the highest temperature in Miami be between 82-83°F on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7531729",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "654306005792464002362349643137876814830752551000001826974452138609362337792",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796317200,
+   "q": "XRP Up or Down - December 3, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7531732",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "571329196881319723682739498106739907295858927739565215751394852020894564352",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796317200,
+   "q": "Solana Up or Down - December 3, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7531756",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "796483021232899421554165945431375647184128006181033521165166663232728858624",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796317200,
+   "q": "Bitcoin Up or Down - December 3, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7531757",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "697071110164560046511223957771980808275752461737462584589042158223430254592",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796317200,
+   "q": "Ethereum Up or Down - December 3, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7552197",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "711128802835354335467480140414979093915569995665600473337242159050357997569",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796360400,
+   "q": "Will Ethereum dip to $1,450 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7399373",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "88170396601748823253413232786035495565320860879099376880784863605567820145674",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796397900,
+   "q": "Al-Nasr Dubai CSC vs. Shabab Al Ahli Dubai: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7491284",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "61981671425075558889634392501263357381188911087794092531052226521746606384401",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796397300,
+   "q": "Spread: Al Faisaly Saudi Club (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7502562",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "55071632852549645857961487216071462142743253845509706551322769514904267142065",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796400000,
+   "q": "FK Pardubice vs. SK Slavia Praha: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7418397",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "102504763146374179961816148508159258290252876877501266593292248101397803255782",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796407200,
+   "q": "Leixoes SC vs. CD Feirense: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7421110",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "66948233784659244003381859381685373456480495831417835066660884892903932732111",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796405400,
+   "q": "FC Energie Cottbus vs. VfL Osnabrück: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7461678",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "105231565262692705163445548074452540748363323202630931692780238716717506047824",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796409000,
+   "q": "SCR Altach vs. FC Salzburg: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7487593",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "108638119410150446493256040553616914764061218353483705938864499053961712217417",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796410800,
+   "q": "Montpellier HSC vs. FC Nantes: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7487630",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "99966666487005433022780542514014122190259584556494709479687647303453847996847",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796410800,
+   "q": "Grenoble Foot 38 vs. En Avant Guingamp: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7379460",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90326146167057142580899089499351965543031055248044094296172314803621079824212",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796414400,
+   "q": "Deportivo Alavés vs. RCD Espanyol de Barcelona: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7379461",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90597096163148999477314230290306415388888406014386816553038412897706076493552",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796414400,
+   "q": "Deportivo Alavés vs. RCD Espanyol de Barcelona: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7389698",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "93475896842261094512470572420225711557797891227377036618620666556466451607917",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796415300,
+   "q": "Sporting CP vs. CS Marítimo: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7389705",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "35963391086264391732875187592274721399643615720485502215450945594281775915366",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796415300,
+   "q": "Sporting CP vs. CS Marítimo: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7389706",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "53817432000916101744995991290059639200991350819170886880816154155652756141886",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796415300,
+   "q": "Sporting CP vs. CS Marítimo: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7443621",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "100229071561245174695319438218346553912955967646046960507269862157712497203594",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796412600,
+   "q": "Zaglebie Lubin vs. Wisla Krakow: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7490370",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "110309579693976567767342270777007422179590262868226469327270829164425844457031",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796313670,
+   "end_ts": 1796412600,
+   "q": "Pisa SC vs. UC Sampdoria: O/U 8.5",
    "touched": null
   }
  ]
