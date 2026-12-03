@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.7 de 28 | corridas: 475
-- Capital inicial: $1,000.00 | valor actual: $871.96 | P&L: $-128.04 (-12.80%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $411.51 (7) | en posiciones: $478.49 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 19.8 de 28 | corridas: 476
+- Capital inicial: $1,000.00 | valor actual: $873.39 | P&L: $-126.61 (-12.66%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $532.87 (9) | en posiciones: $357.53 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 946 colocadas, 417 llenadas, 416 tocadas sin llenarse (sorteo 30%), 106 expiradas
+- Ordenes virtuales: 949 colocadas, 417 llenadas, 417 tocadas sin llenarse (sorteo 30%), 106 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -15,9 +15,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 106 | 98.85c | 100.00% | 96.5-100.0% | +1.15 pts | $+82.31 | 0.15 |
 | deportes_previo | 226 | 97.93c | 96.55% | 94.3-98.8% | -1.38 pts | $-235.55 | 0.23 |
-| otros_cierre | 66 | 99.57c | 100.00% | 94.5-100.0% | +0.43 pts | $+19.07 | 0.99 |
+| otros_cierre | 68 | 99.57c | 100.00% | 94.7-100.0% | +0.43 pts | $+19.46 | 0.97 |
 | post_fin_90_97 | 7 | 95.40c | 100.00% | 64.6-100.0% | +4.60 pts | $+16.23 | 0.62 |
-| TOTAL | 410 | 98.38c | 98.01% | 96.8-99.3% | -0.37 pts | $-110.00 | 0.35 |
+| TOTAL | 412 | 98.38c | 98.02% | 96.9-99.3% | -0.36 pts | $-109.60 | 0.35 |
 
 ## Peores casos
 
@@ -37,31 +37,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $84.68 | 98.9c | 99.4c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $84.68 | 96.4c | 98.6c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $9.78 | 99.7c | 99.4c | otros_cierre |  | Will MrBeast's next video get 100 million or more views on day 4? |
-| $32.43 | 99.6c | 99.2c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 2, 2026? |
-| $88.53 | 99.7c | 99.7c | otros_cierre |  | Next Grok Model (4.8+) released by December 2, 2026? |
-| $89.20 | 99.6c | 98.9c | deportes_previo |  | Counter-Strike: Overtake vs Elusive - Map 2 Winner |
-| $89.20 | 99.7c | 77.9c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
+| $89.20 | 99.6c | 81.3c | deportes_previo |  | Counter-Strike: Overtake vs Elusive - Map 2 Winner |
+| $89.20 | 99.7c | 96.5c | deportes_previo |  | Counter-Strike: LAG Gaming vs Detonate - Map 1 Winner |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 26254 | abiertas: 2057 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 26304 | abiertas: 2056 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 6829 | 98.79c | 98.96% | +0.17 pts | -0.07 a +0.41 | 71 |
-| clima_cierre | tocadas | 6365 | 98.82c | 98.88% | +0.06 pts | -0.19 a +0.32 | 71 |
-| cripto_cierre | todas | 3203 | 98.55c | 98.53% | -0.01 pts | -0.43 a +0.40 | 47 |
-| cripto_cierre | tocadas | 2899 | 98.61c | 98.38% | -0.23 pts | -0.68 a +0.23 | 47 |
-| deportes_previo | todas | 12203 | 98.06c | 97.27% | -0.79 pts | -1.07 a -0.50 | 354 |
-| deportes_previo | tocadas | 11914 | 98.09c | 97.25% | -0.85 pts | -1.14 a -0.56 | 349 |
-| otros_cierre | todas | 3522 | 99.03c | 98.64% | -0.39 pts | -0.77 a -0.01 | 48 |
-| otros_cierre | tocadas | 3027 | 98.94c | 98.41% | -0.53 pts | -0.97 a -0.08 | 48 |
+| clima_cierre | todas | 6858 | 98.79c | 98.96% | +0.17 pts | -0.07 a +0.41 | 71 |
+| clima_cierre | tocadas | 6393 | 98.82c | 98.89% | +0.07 pts | -0.19 a +0.32 | 71 |
+| cripto_cierre | todas | 3212 | 98.55c | 98.54% | -0.01 pts | -0.42 a +0.40 | 47 |
+| cripto_cierre | tocadas | 2908 | 98.61c | 98.38% | -0.23 pts | -0.68 a +0.23 | 47 |
+| deportes_previo | todas | 12212 | 98.06c | 97.26% | -0.79 pts | -1.08 a -0.51 | 355 |
+| deportes_previo | tocadas | 11922 | 98.09c | 97.24% | -0.85 pts | -1.14 a -0.57 | 350 |
+| otros_cierre | todas | 3525 | 99.03c | 98.64% | -0.39 pts | -0.77 a -0.01 | 48 |
+| otros_cierre | tocadas | 3030 | 98.94c | 98.42% | -0.52 pts | -0.97 a -0.08 | 48 |
 | post_fin_90_97 | todas | 497 | 93.99c | 93.76% | -0.23 pts | -2.34 a +1.88 | 31 |
 | post_fin_90_97 | tocadas | 424 | 94.05c | 92.69% | -1.36 pts | -3.82 a +1.09 | 31 |
-| TOTAL | todas | 26254 | 98.36c | 97.98% | -0.38 pts | -0.55 a -0.21 | 551 |
-| TOTAL | tocadas | 24629 | 98.38c | 97.87% | -0.51 pts | -0.69 a -0.33 | 546 |
+| TOTAL | todas | 26304 | 98.36c | 97.98% | -0.38 pts | -0.55 a -0.21 | 552 |
+| TOTAL | tocadas | 24677 | 98.38c | 97.87% | -0.51 pts | -0.69 a -0.33 | 547 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +76,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 410 operaciones cerradas en 19.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 412 operaciones cerradas en 19.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
