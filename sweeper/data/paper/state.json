@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 312.529,
+ "cash": 312.2964,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7536069-1796284868",
-   "id": "7536069",
-   "q": "Will the US national average gas price be between $3.4900 and $3.4999 on December 3?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1495599",
-   "side": 1,
-   "token": "110010684415981319880127260860387080958137356079431592540167631686866134159245",
-   "px": 0.991,
-   "tick": 0.001,
-   "mid": 0.991,
-   "bid": 0.989,
-   "ask": 0.993,
-   "shares": 52.0831,
-   "cost": 51.6144,
-   "ts": 1796284868.556727,
-   "end_ts": 1796310000.0,
-   "hours": 6.98,
-   "liq": 1058
-  },
   {
    "oid": "7495296-1796313670",
    "id": "7495296",
@@ -86,27 +65,6 @@
    "end_ts": 1796331600.0,
    "hours": 2.98,
    "liq": 3954
-  },
-  {
-   "oid": "7531869-1796320873",
-   "id": "7531869",
-   "q": "EWY (EWY) Up or Down on December 3?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1495122",
-   "side": 0,
-   "token": "572340594938618799324109118209994349346163080994627464873938727321701711872",
-   "px": 0.98,
-   "tick": 0.001,
-   "mid": 0.9805,
-   "bid": 0.971,
-   "ask": 0.99,
-   "shares": 52.8194,
-   "cost": 51.763,
-   "ts": 1796320873.618207,
-   "end_ts": 1796331600.0,
-   "hours": 2.98,
-   "liq": 2141
   },
   {
    "oid": "7531892-1796320873",
@@ -212,6 +170,48 @@
    "end_ts": 1796346900.0,
    "hours": 6.23,
    "liq": 2703
+  },
+  {
+   "oid": "7531768-1796328071",
+   "id": "7531768",
+   "q": "Amazon (AMZN) Up or Down on December 3?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1495083",
+   "side": 1,
+   "token": "889013356533055432078734596253793192330242931906374679047224258048456392705",
+   "px": 0.986,
+   "tick": 0.001,
+   "mid": 0.9865,
+   "bid": 0.983,
+   "ask": 0.99,
+   "shares": 52.5406,
+   "cost": 51.805,
+   "ts": 1796328071.8834,
+   "end_ts": 1796331600.0,
+   "hours": 0.98,
+   "liq": 1897
+  },
+  {
+   "oid": "7531803-1796328071",
+   "id": "7531803",
+   "q": "Will Amazon (AMZN) close above $265 on December 3?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1495092",
+   "side": 1,
+   "token": "788240109467194593476099494672282599667355902288161824618895359834551484417",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.97,
+   "ask": 0.999,
+   "shares": 52.6473,
+   "cost": 51.805,
+   "ts": 1796328071.8834,
+   "end_ts": 1796331600.0,
+   "hours": 0.98,
+   "liq": 2367
   }
  ],
  "positions": [
@@ -12533,14 +12533,27 @@
    "placed": 1,
    "shadow_open": 393,
    "shadow_closed": 12
+  },
+  {
+   "ts": "2026-12-03T20:01:48Z",
+   "equity": 1036.1,
+   "cash": 312.3,
+   "orders": 10,
+   "positions": 5,
+   "closed": 181,
+   "scanned": 11652,
+   "candidates": 109,
+   "placed": 2,
+   "shadow_open": 392,
+   "shadow_closed": 11
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 845,
+  "placed": 847,
   "filled": 186,
-  "expired": 197,
-  "touched_not_filled": 452
+  "expired": 198,
+  "touched_not_filled": 453
  },
  "shadow": [
   {
@@ -13584,45 +13597,6 @@
    "touched": 1
   },
   {
-   "id": "7375524",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "65762682558997652073913933309761188733868525876821074750532605255380817169200",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796234472,
-   "end_ts": 1796311500,
-   "q": "Al Jazira (UAE) vs. Al Ain FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7375525",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "2177546199937560611636795915689013270353476276213907889949531284211097084019",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796234472,
-   "end_ts": 1796311500,
-   "q": "Al Jazira (UAE) vs. Al Ain FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7375526",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "47921439884443223129470603268041332492330582748662527460798661646332853678093",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796234472,
-   "end_ts": 1796311500,
-   "q": "Al Jazira (UAE) vs. Al Ain FC: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7393207",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13883,45 +13857,6 @@
    "touched": 0
   },
   {
-   "id": "7538186",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "940718131103178158131345325296804966948366762429863954747719944227596009473",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796263277,
-   "end_ts": 1796317201,
-   "q": "Will MrBeast's next video get less than 104 million views on day 5?",
-   "touched": 1
-  },
-  {
-   "id": "7538190",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "940718131103178158131345325296804966948366762429863954747719944227596010497",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796263277,
-   "end_ts": 1796317201,
-   "q": "Will MrBeast's next video get between 107 and 108 million views on day 5?",
-   "touched": 1
-  },
-  {
-   "id": "7538191",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "940718131103178158131345325296804966948366762429863954747719944227596010753",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796263277,
-   "end_ts": 1796317201,
-   "q": "Will MrBeast's next video get 108 million or more views on day 5?",
-   "touched": 1
-  },
-  {
    "id": "7468601",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13985,32 +13920,6 @@
    "end_ts": 1796346900,
    "q": "Patrick Mahomes: 2+ Touchdowns",
    "touched": 0
-  },
-  {
-   "id": "7375513",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "74554097748239430571405985358696773157714825145293682062775782170208407516838",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1796270467,
-   "end_ts": 1796311500,
-   "q": "Spread: Al Ain FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7430760",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "7206665278075253604970007239315787188351092802332795548591614895567537873475",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796270467,
-   "end_ts": 1796311800,
-   "q": "Al Ahli Doha SC vs. Al Sadd SC: O/U 0.5",
-   "touched": 1
   },
   {
    "id": "7220080",
@@ -14166,45 +14075,6 @@
    "ts": 1796270467,
    "end_ts": 1796342400,
    "q": "Sharks vs. Rangers: O/U 2.5",
-   "touched": 1
-  },
-  {
-   "id": "7375512",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "4096414536642519474928939164464111328328408541029028981820203711388734984125",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796274069,
-   "end_ts": 1796311500,
-   "q": "Spread: Al Jazira (UAE) (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7430752",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "3535946838432753859799526263693979099213876685341166811942461928555418092035",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796274069,
-   "end_ts": 1796311800,
-   "q": "Spread: Al Ahli Doha SC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7430768",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105338449433567472886714244333037144005407438482962293913706456131845870198224",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796274069,
-   "end_ts": 1796311800,
-   "q": "Al Ahli Doha SC vs. Al Sadd SC: O/U 8.5",
    "touched": 1
   },
   {
@@ -15037,7 +14907,7 @@
    "ts": 1796284868,
    "end_ts": 1796388000,
    "q": "NEOM SC vs. Al Kholood Saudi Club: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7321502",
@@ -17650,6 +17520,136 @@
    "ts": 1796324475,
    "end_ts": 1796410800,
    "q": "Spread: FC Sochaux-Montbéliard (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7531768",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "889013356533055432078734596253793192330242931906374679047224258048456392705",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796331600,
+   "q": "Amazon (AMZN) Up or Down on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7531803",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "788240109467194593476099494672282599667355902288161824618895359834551484417",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796331600,
+   "q": "Will Amazon (AMZN) close above $265 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7531891",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "484973866151184164122818090453891533911600156516654337324555869863693778944",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796335200,
+   "q": "Gold (XAUUSD) Up or Down on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7537964",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "575473120693018903821120386445585067379881336689817954237632558888610955265",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796331600,
+   "q": "Solana Up or Down - December 3, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7537992",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "819641194411814785494331856000988103827441381303628927220258885554151620609",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796331600,
+   "q": "Bitcoin Up or Down - December 3, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7537994",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "695636715951301135674477760088847494535481443461650244572961643171032334337",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796331600,
+   "q": "Ethereum Up or Down - December 3, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7552192",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "839829762554788052046268505491463242607570290999611747264172436364174819329",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796360400,
+   "q": "Will Ethereum reach $1,700 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7552253",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "627804790810792353556335716414904618801834073381648606291364671511163043841",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796360400,
+   "q": "Will XRP reach $0.95 on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7397587",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "38152302817734137649911612485492213705913386287432063653496178365517548667713",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796403600,
+   "q": "Will the price of Solana be above $75 on December 4?",
+   "touched": null
+  },
+  {
+   "id": "7380189",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "95245805554825838261023094515540230602782103400077278281178611749523849776593",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796328071,
+   "end_ts": 1796412600,
+   "q": "FC Bayern München vs. SC Paderborn 07: Neither team to score first?",
    "touched": null
   }
  ]
