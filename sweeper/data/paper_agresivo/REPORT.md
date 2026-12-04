@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.1 de 28 | corridas: 507
-- Capital inicial: $1,000.00 | valor actual: $916.12 | P&L: $-83.88 (-8.39%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $426.42 (6) | en posiciones: $493.90 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.1 de 28 | corridas: 508
+- Capital inicial: $1,000.00 | valor actual: $916.31 | P&L: $-83.69 (-8.37%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $410.39 (5) | en posiciones: $509.93 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1011 colocadas, 444 llenadas, 443 tocadas sin llenarse (sorteo 30%), 118 expiradas
+- Ordenes virtuales: 1011 colocadas, 445 llenadas, 443 tocadas sin llenarse (sorteo 30%), 118 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,29 +39,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $88.85 | 99.0c | 93.3c | otros_cierre |  | Will the US add between 50k and 75k jobs in November? |
 | $91.21 | 99.1c | 99.9c | otros_cierre |  | Will the US national average gas price be less than $3.4800 on December 4? |
 | $86.24 | 99.8c | 98.8c | otros_cierre |  | Will the US national average gas price be between $3.4800 and $3.4899 on Decembe |
+| $16.03 | 96.5c | 96.5c | deportes_previo |  | Will FK Kryvbas Kryvyi Rih win on 2026-12-04? |
 | $91.02 | 99.4c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 4? |
-| $13.65 | 97.5c | 97.5c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
+| $13.65 | 97.5c | 98.9c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 27451 | abiertas: 3090 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 27484 | abiertas: 3095 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 7229 | 98.80c | 98.95% | +0.15 pts | -0.08 a +0.39 | 76 |
 | clima_cierre | tocadas | 6748 | 98.82c | 98.87% | +0.05 pts | -0.20 a +0.30 | 76 |
-| cripto_cierre | todas | 3386 | 98.53c | 98.35% | -0.19 pts | -0.61 a +0.24 | 56 |
-| cripto_cierre | tocadas | 3069 | 98.60c | 98.18% | -0.42 pts | -0.89 a +0.05 | 56 |
-| deportes_previo | todas | 12736 | 98.05c | 97.26% | -0.79 pts | -1.07 a -0.51 | 370 |
-| deportes_previo | tocadas | 12431 | 98.09c | 97.24% | -0.85 pts | -1.14 a -0.57 | 365 |
-| otros_cierre | todas | 3602 | 99.02c | 98.67% | -0.35 pts | -0.72 a +0.02 | 48 |
-| otros_cierre | tocadas | 3103 | 98.93c | 98.45% | -0.48 pts | -0.91 a -0.05 | 48 |
-| post_fin_90_97 | todas | 498 | 93.99c | 93.78% | -0.22 pts | -2.32 a +1.89 | 31 |
-| post_fin_90_97 | tocadas | 425 | 94.06c | 92.71% | -1.35 pts | -3.80 a +1.10 | 31 |
-| TOTAL | todas | 27451 | 98.36c | 97.96% | -0.40 pts | -0.56 a -0.24 | 581 |
-| TOTAL | tocadas | 25776 | 98.38c | 97.85% | -0.53 pts | -0.70 a -0.35 | 576 |
+| cripto_cierre | todas | 3389 | 98.53c | 98.35% | -0.18 pts | -0.61 a +0.24 | 56 |
+| cripto_cierre | tocadas | 3072 | 98.59c | 98.18% | -0.42 pts | -0.89 a +0.05 | 56 |
+| deportes_previo | todas | 12750 | 98.06c | 97.27% | -0.79 pts | -1.07 a -0.51 | 370 |
+| deportes_previo | tocadas | 12442 | 98.09c | 97.24% | -0.85 pts | -1.13 a -0.57 | 365 |
+| otros_cierre | todas | 3616 | 99.02c | 98.67% | -0.34 pts | -0.72 a +0.03 | 48 |
+| otros_cierre | tocadas | 3117 | 98.93c | 98.46% | -0.47 pts | -0.90 a -0.04 | 48 |
+| post_fin_90_97 | todas | 500 | 93.99c | 93.80% | -0.19 pts | -2.29 a +1.90 | 31 |
+| post_fin_90_97 | tocadas | 427 | 94.06c | 92.74% | -1.32 pts | -3.76 a +1.12 | 31 |
+| TOTAL | todas | 27484 | 98.36c | 97.96% | -0.40 pts | -0.56 a -0.23 | 581 |
+| TOTAL | tocadas | 25806 | 98.38c | 97.85% | -0.53 pts | -0.70 a -0.35 | 576 |
 
 Peores casos del registro sombra:
 
