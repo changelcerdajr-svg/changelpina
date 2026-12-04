@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.7 de 28 | corridas: 545
-- Capital inicial: $1,000.00 | valor actual: $1,033.21 | P&L: $+33.21 (+3.32%)
-- Efectivo libre: $366.37 | en ordenes abiertas: $310.89 (6) | en posiciones: $361.53 (7)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.7 de 28 | corridas: 546
+- Capital inicial: $1,000.00 | valor actual: $1,035.70 | P&L: $+35.70 (+3.57%)
+- Efectivo libre: $262.80 | en ordenes abiertas: $362.70 (7) | en posiciones: $413.30 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 872 colocadas, 193 llenadas, 469 tocadas sin llenarse (sorteo 30%), 204 expiradas
+- Ordenes virtuales: 874 colocadas, 194 llenadas, 469 tocadas sin llenarse (sorteo 30%), 204 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,17 +31,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $51.91 | 99.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 4? |
-| $51.83 | 97.1c | 98.9c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
+| $51.83 | 97.1c | 99.1c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
 | $51.08 | 98.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $58,000 and $60,000 on December 4? |
-| $51.87 | 97.9c | 94.1c | deportes_previo |  | Spread: Korona Kielce (-3.5) |
-| $51.70 | 97.5c | 97.3c | deportes_previo |  | Spread: SCR Altach (-2.5) |
+| $51.87 | 97.9c | 98.2c | deportes_previo |  | Spread: Korona Kielce (-3.5) |
+| $51.70 | 97.5c | 97.8c | deportes_previo |  | Spread: SCR Altach (-2.5) |
 | $51.81 | 98.5c | 98.5c | otros_cierre |  | Will NVIDIA (NVDA) hit (HIGH) $176 Week of November 30 2026? |
+| $51.76 | 98.6c | 98.6c | deportes_previo |  | Will Netflix (NFLX) finish week of November 30 above $10? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9278 | abiertas: 645 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 9278 | abiertas: 673 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
