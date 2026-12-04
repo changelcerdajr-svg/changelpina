@@ -2,22 +2,22 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.4 de 28 | corridas: 515
-- Capital inicial: $1,000.00 | valor actual: $925.94 | P&L: $-74.06 (-7.41%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $487.92 (6) | en posiciones: $438.88 (5)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.4 de 28 | corridas: 516
+- Capital inicial: $1,000.00 | valor actual: $928.22 | P&L: $-71.78 (-7.18%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $520.60 (7) | en posiciones: $408.49 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1031 colocadas, 454 llenadas, 451 tocadas sin llenarse (sorteo 30%), 120 expiradas
+- Ordenes virtuales: 1035 colocadas, 455 llenadas, 453 tocadas sin llenarse (sorteo 30%), 120 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
-| cripto_cierre | 114 | 98.85c | 100.00% | 96.7-100.0% | +1.15 pts | $+87.40 | 0.15 |
+| cripto_cierre | 115 | 98.84c | 100.00% | 96.8-100.0% | +1.16 pts | $+89.68 | 0.15 |
 | deportes_previo | 244 | 97.95c | 96.81% | 94.7-98.9% | -1.14 pts | $-211.61 | 0.23 |
 | otros_cierre | 79 | 99.49c | 100.00% | 95.4-100.0% | +0.51 pts | $+26.84 | 0.93 |
 | post_fin_90_97 | 7 | 95.40c | 100.00% | 64.6-100.0% | +4.60 pts | $+16.23 | 0.62 |
-| TOTAL | 449 | 98.40c | 98.18% | 97.1-99.4% | -0.22 pts | $-73.20 | 0.35 |
+| TOTAL | 450 | 98.40c | 98.18% | 97.1-99.4% | -0.21 pts | $-70.92 | 0.35 |
 
 ## Peores casos
 
@@ -37,14 +37,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
 | $92.45 | 99.0c | 98.9c | deportes_previo |  | Spread: Wimborne Town FC (-1.5) |
 | $92.45 | 96.8c | 96.8c | deportes_previo |  | Wimborne Town FC vs. Bradford City AFC: O/U 6.5 |
-| $71.35 | 96.9c | 96.9c | cripto_cierre |  | Ethereum Up or Down - December 4, 4:00PM-4:05PM ET |
 | $92.47 | 98.9c | 98.9c | otros_cierre |  | Will Gold (XAUUSD) hit (HIGH) $4,000 Week of November 30 2026? |
+| $40.96 | 99.5c | 99.5c | otros_cierre |  | Manchester City punishment announced by December 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 28233 | abiertas: 2906 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 28247 | abiertas: 2924 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -52,14 +52,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 6900 | 98.83c | 98.88% | +0.06 pts | -0.19 a +0.30 | 77 |
 | cripto_cierre | todas | 3487 | 98.53c | 98.25% | -0.28 pts | -0.71 a +0.15 | 61 |
 | cripto_cierre | tocadas | 3167 | 98.59c | 98.07% | -0.52 pts | -0.99 a -0.05 | 61 |
-| deportes_previo | todas | 12973 | 98.07c | 97.28% | -0.79 pts | -1.06 a -0.51 | 374 |
-| deportes_previo | tocadas | 12656 | 98.10c | 97.25% | -0.85 pts | -1.13 a -0.57 | 369 |
+| deportes_previo | todas | 12987 | 98.07c | 97.28% | -0.79 pts | -1.07 a -0.52 | 375 |
+| deportes_previo | tocadas | 12670 | 98.10c | 97.25% | -0.86 pts | -1.13 a -0.58 | 370 |
 | otros_cierre | todas | 3876 | 99.01c | 98.71% | -0.30 pts | -0.65 a +0.06 | 50 |
 | otros_cierre | tocadas | 3377 | 98.93c | 98.52% | -0.41 pts | -0.81 a -0.00 | 50 |
 | post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
 | post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
-| TOTAL | todas | 28233 | 98.37c | 97.98% | -0.40 pts | -0.56 a -0.24 | 593 |
-| TOTAL | tocadas | 26529 | 98.39c | 97.86% | -0.53 pts | -0.70 a -0.35 | 588 |
+| TOTAL | todas | 28247 | 98.37c | 97.97% | -0.40 pts | -0.56 a -0.24 | 594 |
+| TOTAL | tocadas | 26543 | 98.39c | 97.86% | -0.53 pts | -0.70 a -0.36 | 589 |
 
 Peores casos del registro sombra:
 
@@ -76,4 +76,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 449 operaciones cerradas en 21.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 450 operaciones cerradas en 21.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
