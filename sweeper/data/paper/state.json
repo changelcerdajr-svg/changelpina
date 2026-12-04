@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 417.0935,
+ "cash": 417.9222,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -23,27 +23,6 @@
    "end_ts": 1796396400.0,
    "hours": 7.98,
    "liq": 1059
-  },
-  {
-   "oid": "7397529-1796367672",
-   "id": "7397529",
-   "q": "Will the price of Bitcoin be between $58,000 and $60,000 on December 4?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1468887",
-   "side": 1,
-   "token": "72579450353950752818340971020427624848433514424906902883017254901567351647896",
-   "px": 0.986,
-   "tick": 0.001,
-   "mid": 0.986,
-   "bid": 0.982,
-   "ask": 0.99,
-   "shares": 52.6504,
-   "cost": 51.9133,
-   "ts": 1796367672.512734,
-   "end_ts": 1796403600.0,
-   "hours": 9.98,
-   "liq": 39677
   },
   {
    "oid": "7405011-1796371267",
@@ -191,6 +170,27 @@
    "end_ts": 1796409000.0,
    "hours": 6.48,
    "liq": 4479
+  },
+  {
+   "oid": "7397529-1796389274",
+   "id": "7397529",
+   "q": "Will the price of Bitcoin be between $58,000 and $60,000 on December 4?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1468887",
+   "side": 1,
+   "token": "72579450353950752818340971020427624848433514424906902883017254901567351647896",
+   "px": 0.988,
+   "tick": 0.001,
+   "mid": 0.9885,
+   "bid": 0.988,
+   "ask": 0.989,
+   "shares": 51.7051,
+   "cost": 51.0846,
+   "ts": 1796389274.107258,
+   "end_ts": 1796403600.0,
+   "hours": 3.98,
+   "liq": 37773
   }
  ],
  "positions": [
@@ -240,7 +240,7 @@
    "hours": 9.98,
    "liq": 37481,
    "fill_ts": 1796371267.155463,
-   "mark": 0.997,
+   "mark": 0.9995,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +265,7 @@
    "hours": 6.98,
    "liq": 37366,
    "fill_ts": 1796382072.29781,
-   "mark": 0.9755,
+   "mark": 0.9605,
    "stuck": false,
    "disputed": false
   }
@@ -12833,14 +12833,27 @@
    "placed": 1,
    "shadow_open": 560,
    "shadow_closed": 3
+  },
+  {
+   "ts": "2026-12-04T13:01:52Z",
+   "equity": 1033.32,
+   "cash": 417.92,
+   "orders": 9,
+   "positions": 3,
+   "closed": 186,
+   "scanned": 15077,
+   "candidates": 310,
+   "placed": 1,
+   "shadow_open": 579,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 869,
+  "placed": 870,
   "filled": 189,
   "expired": 204,
-  "touched_not_filled": 467
+  "touched_not_filled": 468
  },
  "shadow": [
   {
@@ -15470,45 +15483,6 @@
    "touched": 1
   },
   {
-   "id": "7543114",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "901713244255360844382346606720380102117282177590599278635263933176575164416",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796342473,
-   "end_ts": 1796360340,
-   "q": "Will Trump say \"Melania\" or \"First Lady\" during the National Christmas Tree Lighting?",
-   "touched": null
-  },
-  {
-   "id": "7543119",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "873837355955370329312397762662795856594860117785320994887700077370153107457",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796342473,
-   "end_ts": 1796360340,
-   "q": "Will Trump say \"Ballroom\" during the National Christmas Tree Lighting?",
-   "touched": null
-  },
-  {
-   "id": "7543121",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "599656507121663220264335972208025898312110179292447477201114179086764212225",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796342473,
-   "end_ts": 1796360340,
-   "q": "Will Trump say \"Job\" 3+ times during the National Christmas Tree Lighting?",
-   "touched": null
-  },
-  {
    "id": "7487723",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15519,7 +15493,7 @@
    "ts": 1796342473,
    "end_ts": 1796410800,
    "q": "FC Annecy vs. Stade Lavallois Mayenne FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7487735",
@@ -15532,7 +15506,7 @@
    "ts": 1796342473,
    "end_ts": 1796410800,
    "q": "FC Annecy vs. Stade Lavallois Mayenne FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7402727",
@@ -15545,7 +15519,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Nicole Kidman - ADÉLA\" be the #1 song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7402730",
@@ -15558,7 +15532,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7402863",
@@ -15571,7 +15545,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"BbY WOW - KAROL G, Judeline, rusowsky\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402864",
@@ -15584,7 +15558,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Stop The Wedding! - Ashe\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402869",
@@ -15597,7 +15571,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Nicole Kidman - ADÉLA\" be the #2 song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7402872",
@@ -15610,7 +15584,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402873",
@@ -15623,7 +15597,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402874",
@@ -15636,7 +15610,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402876",
@@ -15649,7 +15623,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402885",
@@ -15662,7 +15636,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Nicole Kidman - ADÉLA\" be the #2 US song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7402887",
@@ -15675,7 +15649,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402891",
@@ -15688,7 +15662,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"stupid song - Olivia Rodrigo\" be the #2 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402901",
@@ -15701,7 +15675,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #2 US song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7402903",
@@ -15714,7 +15688,7 @@
    "ts": 1796342473,
    "end_ts": 1796428740,
    "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #2 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405719",
@@ -15727,7 +15701,7 @@
    "ts": 1796342473,
    "end_ts": 1796421600,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,450 Week of November 30 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405720",
@@ -15740,7 +15714,7 @@
    "ts": 1796342473,
    "end_ts": 1796421600,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,400 Week of November 30 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405721",
@@ -15753,7 +15727,7 @@
    "ts": 1796342473,
    "end_ts": 1796421600,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,350 Week of November 30 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7405733",
@@ -15766,7 +15740,7 @@
    "ts": 1796342473,
    "end_ts": 1796421600,
    "q": "Will Silver (XAGUSD) hit (LOW) $39 Week of November 30 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7413978",
@@ -15779,7 +15753,7 @@
    "ts": 1796342473,
    "end_ts": 1796428800,
    "q": "Spread: 76ers (-26.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7413979",
@@ -15792,7 +15766,7 @@
    "ts": 1796342473,
    "end_ts": 1796437800,
    "q": "Spread: Mavericks (-17.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7465648",
@@ -15805,7 +15779,7 @@
    "ts": 1796342473,
    "end_ts": 1796436000,
    "q": "Spread: North Dakota State (-14.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7560833",
@@ -15818,7 +15792,7 @@
    "ts": 1796342473,
    "end_ts": 1796439600,
    "q": "Kraken vs. Ducks: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7423381",
@@ -15831,7 +15805,7 @@
    "ts": 1796342473,
    "end_ts": 1796443200,
    "q": "Spread: JEF United Ichihara Chiba (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7423395",
@@ -15844,7 +15818,7 @@
    "ts": 1796342473,
    "end_ts": 1796443200,
    "q": "JEF United Ichihara Chiba vs. Kashima Antlers: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7423396",
@@ -15857,7 +15831,7 @@
    "ts": 1796342473,
    "end_ts": 1796443200,
    "q": "JEF United Ichihara Chiba vs. Kashima Antlers: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7423397",
@@ -15870,7 +15844,7 @@
    "ts": 1796342473,
    "end_ts": 1796443200,
    "q": "JEF United Ichihara Chiba vs. Kashima Antlers: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7488660",
@@ -20121,6 +20095,292 @@
    "ts": 1796385668,
    "end_ts": 1796486400,
    "q": "Rams Başakşehir FK vs. Fenerbahçe SK: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7528225",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "50139080573351447268935786188930702192171069569008991840744955539014112824336",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796418000,
+   "q": "Envigado FC vs. Real Cartagena FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7570224",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "658934614888165679616222001885007725811543093515594723810782473321491464193",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796446800,
+   "q": "Will Bitcoin dip to $44,000 on December 4?",
+   "touched": null
+  },
+  {
+   "id": "7515496",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "38530423943005224095979720405142702849800587874265333190752910602333109179561",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796475600,
+   "q": "USL Dunkerque vs. Red Star FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7519716",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "111178919915970302899391767936713017884816876225890387009934407797507337765103",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796472900,
+   "q": "Al Fayha Saudi Club vs. Al Fateh Saudi Club: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7574404",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "657207788002071643616062285023318050051519821143858257266237424723237535744",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796473800,
+   "q": "Middlesbrough FC vs. Derby County FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7574411",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "506770974453997633016438760069268101822288031816061606372385806858334502913",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796473800,
+   "q": "Middlesbrough FC vs. Derby County FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7574412",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "622581711237145476686243182310770498998702515140048856091745145194637426689",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796473800,
+   "q": "Middlesbrough FC vs. Derby County FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7462278",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "37923520553832924646501027009655854609921151280941802214925404923930693573354",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796479200,
+   "q": "Olimpija Ljubljana vs. FC Koper: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7218345",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "2456504598633144657312581208347216143462625548209790348530804630055681013550",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796497200,
+   "q": "North Carolina Central Eagles vs. High Point Panthers (W)",
+   "touched": null
+  },
+  {
+   "id": "7398383",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "42319571731701934211113822164626427458546459750683376414368355799518189325952",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796491800,
+   "q": "Nottingham Forest FC vs. Brighton & Hove Albion FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7398770",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "4194156040135194376356715726520183393809127990532419229980206680509323225167",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796491800,
+   "q": "Villarreal CF vs. Real Sociedad de Fútbol: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7462413",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "11163174002627508171650216442817783870398245614748898910391746172963795632410",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796488200,
+   "q": "LKP Motor Lublin vs. KKS Lech Poznan: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7462906",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "60681598440481228664722991921744912658656818353872441816740219390295604406209",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "FC Thun vs. FC Luzern: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7462914",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "66411376751484986850218416693151010017155842203782923359669569781587034148091",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "FC Thun vs. FC Luzern: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7462943",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "45641777720579324278173040210686037750663538088640425547921829459760161354524",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "FC Vaduz vs. Young Boys Bern: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7462951",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "62942924750215306570986032627148840977281677936042327502093727065277276949602",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "FC Vaduz vs. Young Boys Bern: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7520104",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "100616219441725832864673426181621234398391467268913571757729134166976382616856",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796491800,
+   "q": "St Mirren FC vs. Heart of Midlothian FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7534252",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "32777681685436225891250271292127357995997173927067694437599066917847872331296",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "Spread: FK Mladá Boleslav (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7534266",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "8911987280153133266802113857355741848747820780387528362748804577721854067866",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "AC Sparta Praha vs. FK Mladá Boleslav: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7534267",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "86021281360281339367552509531569469515110311471089527116232016577525548699611",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "AC Sparta Praha vs. FK Mladá Boleslav: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7538159",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "25392344269504954241672192959992987549361128017528051777727302013491136818163",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "Vålerenga Fotball vs. Rosenborg BK: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7538167",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "103957547702563779818768264368726155660580104992876990235373880092516724973667",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796389274,
+   "end_ts": 1796490000,
+   "q": "Vålerenga Fotball vs. Rosenborg BK: O/U 8.5",
    "touched": null
   }
  ]
