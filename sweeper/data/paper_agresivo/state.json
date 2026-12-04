@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": -0.0,
+ "cash": 0.0,
  "started": "2026-11-13T13:15:42Z",
  "orders": [
-  {
-   "oid": "7528716-1796295715",
-   "id": "7528716",
-   "q": "XRP Up or Down - December 3, 4:00AM-8:00AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1494220",
-   "side": 1,
-   "token": "676019330476982775326022763274038534057528091851172229127137826306577661953",
-   "px": 0.96,
-   "tick": 0.01,
-   "mid": 0.96,
-   "bid": 0.95,
-   "ask": 0.97,
-   "shares": 13.654,
-   "cost": 13.1078,
-   "ts": 1796295715.956483,
-   "end_ts": 1796302800.0,
-   "hours": 1.97,
-   "liq": 2960
-  },
   {
    "oid": "7536069-1796306510",
    "id": "7536069",
@@ -128,6 +107,48 @@
    "end_ts": 1796339100.0,
    "hours": 0.05,
    "liq": 1712
+  },
+  {
+   "oid": "7537402-1796346128",
+   "id": "7537402",
+   "q": "Spread: Kings (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1325763",
+   "side": 1,
+   "token": "114765179339407066463216645125540169202323120712218235471784312954961736896481",
+   "px": 0.95,
+   "tick": 0.01,
+   "mid": 0.95,
+   "bid": 0.94,
+   "ask": 0.96,
+   "shares": 95.1825,
+   "cost": 90.4234,
+   "ts": 1796346128.747543,
+   "end_ts": 1796353200.0,
+   "hours": 1.96,
+   "liq": 9749
+  },
+  {
+   "oid": "7537407-1796346128",
+   "id": "7537407",
+   "q": "Wild vs. Kings: O/U 2.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1325763",
+   "side": 0,
+   "token": "106764980391567392833412621710285239438321843473059690426298044331458356470038",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.9675,
+   "bid": 0.955,
+   "ask": 0.98,
+   "shares": 13.6143,
+   "cost": 13.3284,
+   "ts": 1796346128.747543,
+   "end_ts": 1796353200.0,
+   "hours": 1.96,
+   "liq": 18356
   }
  ],
  "positions": [
@@ -152,7 +173,7 @@
    "hours": 5.94,
    "liq": 1672,
    "fill_ts": 1796151709.933739,
-   "mark": 0.996,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -177,32 +198,7 @@
    "hours": 5.94,
    "liq": 2117,
    "fill_ts": 1796151709.933739,
-   "mark": 0.9895,
-   "stuck": false,
-   "disputed": false
-  },
-  {
-   "oid": "7220034-1796317340",
-   "id": "7220034",
-   "q": "Spread: RKAV Volendam (-1.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1435895",
-   "side": 1,
-   "token": "111284636936711312018707350267153148161944859828748332553739194853102403404338",
-   "px": 0.96,
-   "tick": 0.01,
-   "mid": 0.96,
-   "bid": 0.95,
-   "ask": 0.97,
-   "shares": 90.644,
-   "cost": 87.0183,
-   "ts": 1796317340.784329,
-   "end_ts": 1796324400.0,
-   "hours": 1.96,
-   "liq": 2701,
-   "fill_ts": 1796324533.997019,
-   "mark": 0.9625,
+   "mark": 0.992,
    "stuck": false,
    "disputed": false
   },
@@ -12921,6 +12917,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-03T23:01:56Z",
    "days": 0.75
+  },
+  {
+   "oid": "7220034-1796317340",
+   "id": "7220034",
+   "q": "Spread: RKAV Volendam (-1.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1435895",
+   "side": 1,
+   "token": "111284636936711312018707350267153148161944859828748332553739194853102403404338",
+   "px": 0.96,
+   "tick": 0.01,
+   "mid": 0.96,
+   "bid": 0.95,
+   "ask": 0.97,
+   "shares": 90.644,
+   "cost": 87.0183,
+   "ts": 1796317340.784329,
+   "end_ts": 1796324400.0,
+   "hours": 1.96,
+   "liq": 2701,
+   "fill_ts": 1796324533.997019,
+   "mark": 0.9625,
+   "stuck": false,
+   "disputed": false,
+   "payout": 90.644,
+   "pnl": 3.6257,
+   "result": 1.0,
+   "closed_ts": "2026-12-04T01:02:11Z",
+   "days": 0.25
   }
  ],
  "runs": [
@@ -19319,13 +19345,26 @@
    "placed": 0,
    "shadow_open": 2560,
    "shadow_closed": 50
+  },
+  {
+   "ts": "2026-12-04T01:03:23Z",
+   "equity": 904.23,
+   "cash": 0.0,
+   "orders": 7,
+   "positions": 6,
+   "closed": 426,
+   "scanned": 25511,
+   "candidates": 1112,
+   "placed": 2,
+   "shadow_open": 2579,
+   "shadow_closed": 31
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 979,
+  "placed": 981,
   "filled": 432,
-  "expired": 112,
+  "expired": 113,
   "touched_not_filled": 429
  },
  "shadow": [
@@ -20526,19 +20565,6 @@
    "touched": 1
   },
   {
-   "id": "7199065",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "54733137792830973457855741605278775656626393850879639349025117612877693072501",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796133712,
-   "end_ts": 1796328000,
-   "q": "Will FC Den Bosch win on 2026-12-03?",
-   "touched": 1
-  },
-  {
    "id": "6937526",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -20679,19 +20705,6 @@
    "ts": 1796140937,
    "end_ts": 1796360340,
    "q": "Next Claude Opus (5.6+) released by December 3, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7495147",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126636519949401931969762841085710567600541126310057034892266572908624611329",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796144509,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in London be 13°C on December 3?",
    "touched": 1
   },
   {
@@ -21537,19 +21550,6 @@
    "ts": 1796148145,
    "end_ts": 1796403600,
    "q": "Will the price of XRP be between $1.30 and $1.40 on December 4?",
-   "touched": 1
-  },
-  {
-   "id": "7495143",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126636519949401931969762841085710567600541126310057034892266572908624610305",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1796151709,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in London be 9°C on December 3?",
    "touched": 1
   },
   {
@@ -22736,19 +22736,6 @@
    "touched": 1
   },
   {
-   "id": "7495141",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126636519949401931969762841085710567600541126310057034892266572908624609793",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796173326,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in London be 7°C on December 3?",
-   "touched": 1
-  },
-  {
    "id": "7498489",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -22889,19 +22876,6 @@
    "ts": 1796173326,
    "end_ts": 1796432400,
    "q": "Spread: San Diego State (-5.5)",
-   "touched": 1
-  },
-  {
-   "id": "7495140",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126636519949401931969762841085710567600541126310057034892266572908624609537",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796176914,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in London be 6°C on December 3?",
    "touched": 1
   },
   {
@@ -23059,19 +23033,6 @@
    "end_ts": 1796436000,
    "q": "Spread: North Dakota State (-13.5)",
    "touched": 1
-  },
-  {
-   "id": "7495142",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126636519949401931969762841085710567600541126310057034892266572908624610049",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796180500,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in London be 8°C on December 3?",
-   "touched": 0
   },
   {
    "id": "7495615",
@@ -24384,19 +24345,6 @@
    "ts": 1796216513,
    "end_ts": 1796475600,
    "q": "Will Ironi Tiberias win on 2026-12-05?",
-   "touched": 1
-  },
-  {
-   "id": "7495488",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1153342544976683993409429699058731687243705923980989644553346118742108539137",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796220106,
-   "end_ts": 1796299200,
-   "q": "Will the lowest temperature in London be 13°C on December 3?",
    "touched": 1
   },
   {
@@ -30315,32 +30263,6 @@
    "touched": 1
   },
   {
-   "id": "7220006",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "1369186555913026419044137884175680394264552720778504956182466311324578535749",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796245315,
-   "end_ts": 1796328000,
-   "q": "AFC Ajax vs. FC Den Bosch: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7537487",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "12100921525104887523754694947452376573426494044394931298124469430815344390873",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796245315,
-   "end_ts": 1796342400,
-   "q": "Sharks vs. Rangers: O/U 2.5",
-   "touched": 0
-  },
-  {
    "id": "7537455",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -31069,19 +30991,6 @@
    "touched": 1
   },
   {
-   "id": "7495486",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1153342544976683993409429699058731687243705923980989644553346118742108538881",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796252497,
-   "end_ts": 1796299200,
-   "q": "Will the lowest temperature in London be 12°C on December 3?",
-   "touched": 1
-  },
-  {
    "id": "7499846",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -31498,149 +31407,6 @@
    "touched": 1
   },
   {
-   "id": "7515437",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "900495867594866211194236761431691018209115282917608400826739494172433055745",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796259600,
-   "q": "XRP Up or Down - December 2, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7515466",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "860804045940002597645243552623669697601250605110291786596508557670751404033",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796259600,
-   "q": "Ethereum Up or Down - December 2, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7515468",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "606918201156238452251392396730338944151951891434333083727970953884856221697",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796259600,
-   "q": "Bitcoin Up or Down - December 2, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7515103",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "48798226595861908400532671137644168967703054242414346511246877327132862523688",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796268600,
-   "q": "Spread: Washington Huskies (-9.5)",
-   "touched": null
-  },
-  {
-   "id": "7525289",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "864114633282448915773267940510291854916269535485562054305000097701414567937",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796274000,
-   "q": "Will Ethereum reach $1,700 on December 2?",
-   "touched": null
-  },
-  {
-   "id": "7526547",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "31804763637291430055645161912790920097825091214172664784430798744378110859990",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796271300,
-   "q": "Map Handicap: C9 (-1.5) vs YFP Gaming (+1.5)",
-   "touched": null
-  },
-  {
-   "id": "7527131",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "16986536628427392462162827386328057158899880302209162339368955525434385252758",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796268600,
-   "q": "Rudy Gobert: Points O/U 19.5",
-   "touched": null
-  },
-  {
-   "id": "7527701",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "24330012572385936348253619128350264238548092172027763694146881354067765580991",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796268600,
-   "q": "Brandon Ingram: 3-Pointers Made O/U 1.5",
-   "touched": null
-  },
-  {
-   "id": "7537037",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "64524085462738977527884576614784297093067618311244818045040657396602131907046",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796268600,
-   "q": "Rui Hachimura: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7495176",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1349242667530757823326103561250245186212093889621445595647064392785190717185",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796256112,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 13°C on December 3?",
-   "touched": null
-  },
-  {
-   "id": "7495450",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1018962956806353602205724306940136261994669901965094472982904222954645620480",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in Helsinki be 7°C on December 3?",
-   "touched": null
-  },
-  {
    "id": "7495613",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -31651,7 +31417,7 @@
    "ts": 1796256112,
    "end_ts": 1796299200,
    "q": "Will the lowest temperature in Hong Kong be 22°C on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7499845",
@@ -31664,7 +31430,7 @@
    "ts": 1796256112,
    "end_ts": 1796299200,
    "q": "Will the highest temperature in Panama City be 27°C on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7499847",
@@ -31677,33 +31443,7 @@
    "ts": 1796256112,
    "end_ts": 1796299200,
    "q": "Will the highest temperature in Panama City be 29°C on December 3?",
-   "touched": null
-  },
-  {
-   "id": "7529699",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "48999246429285900119775270876116437788837232467499659008398565254857832197186",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796256112,
-   "end_ts": 1796292000,
-   "q": "Lion City Sailors FC vs. Tai Po FC: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7226788",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "49806328595679302392543397255722863672556210651316162082948979956965515714702",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796256112,
-   "end_ts": 1796328000,
-   "q": "FC Den Bosch leading at halftime?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314339",
@@ -31716,7 +31456,7 @@
    "ts": 1796256112,
    "end_ts": 1796346900,
    "q": "Spread: Chiefs (-20.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314342",
@@ -31729,7 +31469,7 @@
    "ts": 1796256112,
    "end_ts": 1796346900,
    "q": "Spread: Chiefs (-21.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314390",
@@ -31742,7 +31482,7 @@
    "ts": 1796256112,
    "end_ts": 1796346900,
    "q": "Spread: Rams (-19.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314392",
@@ -31755,7 +31495,7 @@
    "ts": 1796256112,
    "end_ts": 1796346900,
    "q": "Spread: Rams (-20.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314395",
@@ -31768,7 +31508,7 @@
    "ts": 1796256112,
    "end_ts": 1796346900,
    "q": "Spread: Rams (-21.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7314602",
@@ -31781,7 +31521,7 @@
    "ts": 1796256112,
    "end_ts": 1796346900,
    "q": "Chiefs vs. Rams: O/U 64.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525776",
@@ -31794,7 +31534,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Tel Aviv be 15°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525790",
@@ -31807,7 +31547,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Tokyo be 18°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525837",
@@ -31820,7 +31560,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Milan be 11°C or higher on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525876",
@@ -31833,7 +31573,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Taipei be 26°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525919",
@@ -31846,7 +31586,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Chongqing be 25°C or higher on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525949",
@@ -31859,7 +31599,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Wuhan be 18°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525958",
@@ -31872,7 +31612,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Wuhan be 25°C or higher on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525971",
@@ -31885,7 +31625,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Chengdu be 21°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7526089",
@@ -31898,7 +31638,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Jeddah be 27°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7526151",
@@ -31911,7 +31651,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Qingdao be 15°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7526197",
@@ -31924,7 +31664,7 @@
    "ts": 1796256112,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Manila be 35°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7379445",
@@ -31937,7 +31677,7 @@
    "ts": 1796256112,
    "end_ts": 1796414400,
    "q": "Spread: RCD Espanyol de Barcelona (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7530573",
@@ -31950,7 +31690,7 @@
    "ts": 1796256112,
    "end_ts": 1796410800,
    "q": "Will it rain in Denver, CO on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7530574",
@@ -31963,7 +31703,7 @@
    "ts": 1796256112,
    "end_ts": 1796410800,
    "q": "Will it rain in Atlanta, GA on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402732",
@@ -31976,7 +31716,7 @@
    "ts": 1796256112,
    "end_ts": 1796428740,
    "q": "Will \"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard\"",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402877",
@@ -31989,7 +31729,7 @@
    "ts": 1796256112,
    "end_ts": 1796428740,
    "q": "Will \"Flower In A Hurricane - Tame Impala, SZA, King Gizzard   & the Lizard Wizard\" be the",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7402899",
@@ -32002,7 +31742,7 @@
    "ts": 1796256112,
    "end_ts": 1796428740,
    "q": "Will \"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard\"",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5670287",
@@ -32015,7 +31755,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Lewis Hamilton finish third in the 2026 F1 Drivers' Championship?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5689458",
@@ -32028,7 +31768,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will George Russell finish fifth in the 2026 F1 Drivers' Championship?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7218037",
@@ -32041,7 +31781,7 @@
    "ts": 1796256112,
    "end_ts": 1796513400,
    "q": "Montana Grizzlies vs. Utah State Aggies",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350038",
@@ -32054,7 +31794,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Akshay Bhatia win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350041",
@@ -32067,7 +31807,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Keegan Bradley win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350044",
@@ -32080,7 +31820,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Jacob Bridgeman win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350047",
@@ -32093,7 +31833,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Sam Burns win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350050",
@@ -32106,7 +31846,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Matt Fitzpatrick win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350053",
@@ -32119,7 +31859,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Rickie Fowler win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350056",
@@ -32132,7 +31872,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Ryan Gerard win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350059",
@@ -32145,7 +31885,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Chris Gotterup win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350065",
@@ -32158,7 +31898,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Si Woo Kim win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350068",
@@ -32171,7 +31911,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Tom Kim win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350071",
@@ -32184,7 +31924,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Robert MacIntyre win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350072",
@@ -32197,7 +31937,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Hideki Matsuyama win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350077",
@@ -32210,7 +31950,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Sepp Straka win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350079",
@@ -32223,7 +31963,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Justin Thomas win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350081",
@@ -32236,72 +31976,7 @@
    "ts": 1796256112,
    "end_ts": 1796515200,
    "q": "Will Tiger Woods win the 2026 Hero World Challenge?",
-   "touched": null
-  },
-  {
-   "id": "7181800",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "30770290700073932680011862391131008120155543825747322871285606034856794784049",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796259715,
-   "end_ts": 1796273940,
-   "q": "Next Grok Model (4.8+) released by December 2, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7519837",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "22775510751219297638636096724029969704217448742060212010176152062249366932948",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796259715,
-   "end_ts": 1796271300,
-   "q": "Valorant: YFP Gaming vs Cloud9 (BO3) - VCT Americas Kickoff: North America Qualifier Playo",
-   "touched": null
-  },
-  {
-   "id": "7495156",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "952132855743893603615017365165368963002001604170381921474167533731168912897",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796259715,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in Paris be 9°C on December 3?",
-   "touched": null
-  },
-  {
-   "id": "7495175",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1349242667530757823326103561250245186212093889621445595647064392785190716928",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796259715,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 12°C on December 3?",
-   "touched": null
-  },
-  {
-   "id": "7495236",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1339816800253964212373624547496637968145711399809801839890120386635269931265",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796259715,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in Tokyo be 15°C on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7495250",
@@ -32314,20 +31989,7 @@
    "ts": 1796259715,
    "end_ts": 1796299200,
    "q": "Will the highest temperature in Hong Kong be 27°C on December 3?",
-   "touched": null
-  },
-  {
-   "id": "7495533",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "951940109516153611069325651933580582620070334592375369807861307289483871745",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796259715,
-   "end_ts": 1796299200,
-   "q": "Will the highest temperature in Qingdao be 13°C on December 3?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7498532",
@@ -32340,33 +32002,7 @@
    "ts": 1796259715,
    "end_ts": 1796299200,
    "q": "Will the highest temperature in Houston be between 84-85°F on December 3?",
-   "touched": null
-  },
-  {
-   "id": "7461226",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "24806060005261760419664121012148170983493330544260619761351227798503536773096",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796259715,
-   "end_ts": 1796316300,
-   "q": "Spread: Budapest Honved FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7321428",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17729414201465886542705538767731292297984603424583661308340908467678580643418",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796259715,
-   "end_ts": 1796328000,
-   "q": "Spread: Real Jaén CF (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7165992",
@@ -32379,7 +32015,7 @@
    "ts": 1796259715,
    "end_ts": 1796342400,
    "q": "TCU Horned Frogs vs. Memphis Tigers (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525700",
@@ -32392,7 +32028,7 @@
    "ts": 1796259715,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in London be 10°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525715",
@@ -32405,7 +32041,7 @@
    "ts": 1796259715,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Paris be 11°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525736",
@@ -32418,7 +32054,7 @@
    "ts": 1796259715,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Ankara be 9°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525781",
@@ -32431,7 +32067,7 @@
    "ts": 1796259715,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Tel Aviv be 20°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525962",
@@ -32444,7 +32080,7 @@
    "ts": 1796259715,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Chengdu be 14°C on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7529185",
@@ -32457,7 +32093,7 @@
    "ts": 1796259715,
    "end_ts": 1796385600,
    "q": "Will the highest temperature in Los Angeles be between 68-69°F on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7520154",
@@ -32470,7 +32106,7 @@
    "ts": 1796259715,
    "end_ts": 1796482800,
    "q": "Celtic FC vs. St Johnstone FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350076",
@@ -32483,7 +32119,7 @@
    "ts": 1796259715,
    "end_ts": 1796515200,
    "q": "Will J.J. Spaun win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525277",
@@ -52607,6 +52243,656 @@
    "ts": 1796342506,
    "end_ts": 1796601540,
    "q": "Will there be 1 earthquake of 6.5 or above magnitude worldwide?",
+   "touched": null
+  },
+  {
+   "id": "7554760",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1552099816801549128779056470127115978654718778997179731785361551313204303900",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796353200,
+   "q": "Ace Bailey: Points O/U 29.5",
+   "touched": null
+  },
+  {
+   "id": "7557881",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "72898167434962240045884549471308324363828898363143377857125399228835052414647",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796353200,
+   "q": "Jazz vs. Trail Blazers: Overtime?",
+   "touched": null
+  },
+  {
+   "id": "7562826",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "83890085415301522070731504211563270564002138465025970640562613796685741651514",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796353200,
+   "q": "Ace Bailey: Assists O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7546575",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "81578642888171356299232971218379963570628141531127417418711260195082636650046",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796357700,
+   "q": "Map Handicap: SHIN (-1.5) vs BORRACHEIROS (+1.5)",
+   "touched": null
+  },
+  {
+   "id": "7525714",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1263531291582011948911544850701154257654147255402185494060390307110502533121",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796385600,
+   "q": "Will the highest temperature in Paris be 10°C on December 4?",
+   "touched": null
+  },
+  {
+   "id": "7529210",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1086449320331404806590098241510885734625661540497201949617850729171039291649",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796385600,
+   "q": "Will the highest temperature in Mexico City be 25°C on December 4?",
+   "touched": null
+  },
+  {
+   "id": "6937529",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "35333613667357774013559818451335699511993737065333167159582526136031949212852",
+   "px": 0.97,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796391000,
+   "q": "Will the US add between 50k and 75k jobs in November?",
+   "touched": null
+  },
+  {
+   "id": "7418383",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "87054700195290674831754021869512449389135807145651581057544274418953099791588",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796407200,
+   "q": "Spread: Leixoes SC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7487690",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "22204730462073271403079627602767836352473200572380461146004079013359644675720",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796410800,
+   "q": "Spread: Stade Lavallois Mayenne FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7488660",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "43425493072187578783643118910208864637000685325601161648743903130333043043445",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796403600,
+   "q": "Wieczysta Krakow vs. Korona Kielce: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7530578",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "687129798501665148089899486024087230612329119991598994490379540407036936192",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796410800,
+   "q": "Will it rain in New Orleans, LA on December 3?",
+   "touched": null
+  },
+  {
+   "id": "7401456",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "52674090794010950837102916729459895465795575374826852602328745282914740750092",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796412600,
+   "q": "Audace Cerignola vs. ASD Sorrento 1945: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7565613",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "478430268720421197796920925193972856382888651924060261464886392038149324801",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796414400,
+   "q": "Spread: Sheffield United FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7413502",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "27773657971323013056588332670585639402496384929426382255233176564318977627882",
+   "px": 0.97,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796437800,
+   "q": "Spread: Spurs (-32.5)",
+   "touched": null
+  },
+  {
+   "id": "7465647",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "67481984242471364479949189992602541810893547470586192570595683874555596993018",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796436000,
+   "q": "Spread: North Dakota State (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "7423204",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "112235359000866471137591861789373101379053151371947412989980163175771619860683",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796450400,
+   "q": "V-Varen Nagasaki vs. Shimizu S-Pulse: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7423291",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "4532451310567688374978181903829435726002672363617453957908688285634329857054",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Spread: Tōkyō Verdy (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7423292",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "110799615132497548824159238074919108039933698514209060204513637070805410222630",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Spread: Kyōto Sanga FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7423306",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "48654777226584196071042769669057183142508030680918238670262931942320379482127",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Tōkyō Verdy vs. Kyōto Sanga FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7423307",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "16678069131062847261393205902608854784010796135836587612833099960891113202956",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Tōkyō Verdy vs. Kyōto Sanga FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7423352",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109164318149042433986993050229274682117035611897520973854305495262325653297208",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Urawa Red Diamonds vs. Nagoya Grampus: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7518933",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "18276441958180606794122199495032765106895062995049219365168113178086234721691",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Jeju SK FC vs. Bucheon FC 1995: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7518934",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "37835883988022882217569200613282902418275882300140883861501082043428290365707",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Jeju SK FC vs. Bucheon FC 1995: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7518935",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "28983027076140421873083148125172767119214363366223667669661690463488680890679",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Jeju SK FC vs. Bucheon FC 1995: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7518994",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90765199226510638941564636485279826050090753984080649379343624989268516545276",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Gimcheon Sangmu FC vs. Pohang Steelers FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7518996",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "18084304577384760361078162635539337551333012578732454663579983196328393974069",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "Gimcheon Sangmu FC vs. Pohang Steelers FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7519032",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "9721991892086122697701286034437072084945435351940849858045665341821914302598",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "FC Anyang vs. Gwangju FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7519033",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "43165197433168893223915570680707831431229991437825540903343619762393013540481",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796446800,
+   "q": "FC Anyang vs. Gwangju FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7391109",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "65124136899877982996980739349025768354194734605637927208850112860042908032928",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796473800,
+   "q": "Chelsea FC vs. Liverpool FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7503163",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "38191795334498618345335856493540353960229841215350701110693039294379468837286",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796473800,
+   "q": "Middlesbrough FC vs. Derby County FC: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7552491",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1285927979741904325682323359302759323426535983894056154700926855914778002177",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in London be 8°C on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7552718",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1253165792552250099227767008443608065430667019017263585211585439118334625537",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in Chengdu be 23°C on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7552764",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1119051674237680472339769051739831954121223003848194080497021759924377487873",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in Istanbul be 12°C or higher on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7554426",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1198234164128014526203110602503987749562486924973667638353376728323740141569",
+   "px": 0.965,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in Dallas be between 82-83°F on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7555552",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1227096722248064601896905971095465395703428724134934425708847687347055100673",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in Sao Paulo be 15°C on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7555553",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1227096722248064601896905971095465395703428724134934425708847687347055100929",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in Sao Paulo be 16°C on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7555554",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1227096722248064601896905971095465395703428724134934425708847687347055101185",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in Sao Paulo be 17°C on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7555620",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "999502052121356153212553489821778140918103485037564961814302481642652960001",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796472000,
+   "q": "Will the highest temperature in San Francisco be between 56-57°F on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7394882",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "106830294986552522739484827189754101056376922012955406677320260958063085321027",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796481000,
+   "q": "FC Augsburg vs. 1. FC Köln: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7394933",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "13270515846242798819723318468980166713457978533549582101852209331908452108058",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796481000,
+   "q": "SC Freiburg vs. TSG 1899 Hoffenheim: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7394983",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "70450716901548024846425635811047604422425682329254603378173420513189048619921",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796481000,
+   "q": "1. FC Union Berlin vs. Hamburger SV: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7396345",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "91180115945367520813665351666588525379792903263130358862274500206100550871673",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796482800,
+   "q": "Manchester United FC vs. Coventry City FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7396400",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "9290259031062552171696044174352579742977136033226789340683612498283856927768",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796482800,
+   "q": "Leeds United FC vs. Ipswich Town FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7396451",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "61746591932082714174265166767178823669303575192850335611948048338265765433444",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796482800,
+   "q": "AFC Bournemouth vs. Hull City AFC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7396543",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "89871996157702390870724051209320079028775464645968414818513165225110802001216",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796482800,
+   "q": "Aston Villa FC vs. Crystal Palace FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7398382",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "72200723861668322345973260298593981435548284071227058392714434052215444420976",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796491800,
+   "q": "Nottingham Forest FC vs. Brighton & Hove Albion FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7398580",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "81747922305255752031570465536207426348587967051130106273241439554252172005145",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796491800,
+   "q": "Eintracht Frankfurt vs. SV Werder Bremen: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7402511",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "25079694019956450213893286757913474041611625022473558472283537631825332170239",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796500800,
+   "q": "Brentford FC vs. Manchester City FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7491753",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1232270965683806911883400080017121445922036936529685510206585229944163401985",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796346128,
+   "end_ts": 1796558400,
+   "q": "Will \"Above the Below\" Opening Weekend Box Office be between 1m and 2m?",
+   "touched": null
+  },
+  {
+   "id": "4227920",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "86812007434466651520208920113050943000243326247067885370117601156450006916346",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796346128,
+   "end_ts": 1796601540,
+   "q": "Will Hayden Eligon II be the 2026 Big Ten Receiving Yards Leader?",
    "touched": null
   }
  ]

@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.1 de 28 | corridas: 529
-- Capital inicial: $1,000.00 | valor actual: $1,036.15 | P&L: $+36.15 (+3.62%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.1 de 28 | corridas: 530
+- Capital inicial: $1,000.00 | valor actual: $1,036.20 | P&L: $+36.20 (+3.62%)
 - Efectivo libre: $363.88 | en ordenes abiertas: $414.32 (8) | en posiciones: $257.04 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 851 colocadas, 187 llenadas, 457 tocadas sin llenarse (sorteo 30%), 199 expiradas
@@ -29,9 +29,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $7.39 | 98.8c | 99.6c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
+| $7.39 | 98.8c | 99.7c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
 | $47.19 | 98.6c | 99.9c | otros_cierre |  | Will Jensen Huang say "Blackwell" during his GTC Washington, D.C. keynote? |
-| $47.67 | 98.4c | 99.4c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
+| $47.67 | 98.4c | 99.5c | otros_cierre |  | Will Jensen Huang say "Colette" or "Kress" during his GTC Washington, D.C. keyno |
 | $51.32 | 99.5c | 99.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $51.71 | 96.6c | 96.6c | post_fin_95_97 |  | Will the highest temperature in Miami be between 82-83°F on December 3? |
 | $51.76 | 99.6c | 99.7c | cripto_cierre |  | Will Bitcoin reach $64,000 on December 3? |
@@ -40,20 +40,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9133 | abiertas: 375 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 9148 | abiertas: 372 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2553 | 98.73c | 99.33% | +0.61 pts | +0.29 a +0.92 | 17 |
 | cripto_cierre | tocadas | 1707 | 98.54c | 99.00% | +0.46 pts | -0.01 a +0.93 | 17 |
-| deportes_previo | todas | 4866 | 98.29c | 98.39% | +0.10 pts | -0.25 a +0.44 | 88 |
-| deportes_previo | tocadas | 4025 | 98.26c | 98.24% | -0.02 pts | -0.42 a +0.37 | 80 |
+| deportes_previo | todas | 4881 | 98.29c | 98.39% | +0.10 pts | -0.24 a +0.44 | 88 |
+| deportes_previo | tocadas | 4040 | 98.26c | 98.24% | -0.02 pts | -0.41 a +0.37 | 80 |
 | otros_cierre | todas | 1557 | 98.92c | 99.49% | +0.57 pts | +0.21 a +0.92 | 8 |
 | otros_cierre | tocadas | 970 | 98.73c | 99.18% | +0.44 pts | -0.13 a +1.01 | 8 |
 | post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
 | post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
-| TOTAL | todas | 9133 | 98.48c | 98.75% | +0.27 pts | +0.05 a +0.49 | 124 |
-| TOTAL | tocadas | 6840 | 98.35c | 98.44% | +0.09 pts | -0.20 a +0.37 | 116 |
+| TOTAL | todas | 9148 | 98.48c | 98.75% | +0.27 pts | +0.05 a +0.49 | 124 |
+| TOTAL | tocadas | 6855 | 98.35c | 98.44% | +0.09 pts | -0.20 a +0.37 | 116 |
 
 Peores casos del registro sombra:
 
