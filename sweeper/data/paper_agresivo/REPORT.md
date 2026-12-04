@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 20.5 de 28 | corridas: 493
-- Capital inicial: $1,000.00 | valor actual: $904.23 | P&L: $-95.77 (-9.58%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 20.5 de 28 | corridas: 494
+- Capital inicial: $1,000.00 | valor actual: $904.54 | P&L: $-95.46 (-9.55%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $417.25 (7) | en posiciones: $484.97 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 981 colocadas, 432 llenadas, 429 tocadas sin llenarse (sorteo 30%), 113 expiradas
+- Ordenes virtuales: 982 colocadas, 432 llenadas, 430 tocadas sin llenarse (sorteo 30%), 113 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,7 +35,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $84.68 | 98.9c | 99.7c | otros_cierre |  | Will Jensen Huang say "Million" or "Billion" or "Trillion" 30+ times during his  |
-| $84.68 | 96.4c | 99.2c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
+| $84.68 | 96.4c | 99.6c | otros_cierre |  | Will Jensen Huang say "Apology" during his GTC Washington, D.C. keynote? |
 | $90.16 | 98.9c | 98.8c | deportes_previo |  | Maine Black Bears vs. Michigan State Spartans (W) |
 | $61.53 | 99.6c | 99.3c | deportes_previo |  | St. Francis (IL) Fighting Saints vs. Fordham Rams |
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
@@ -45,22 +45,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 26968 | abiertas: 2579 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 26974 | abiertas: 2603 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7105 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.40 | 74 |
-| clima_cierre | tocadas | 6630 | 98.82c | 98.88% | +0.06 pts | -0.19 a +0.31 | 74 |
+| clima_cierre | todas | 7106 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.40 | 74 |
+| clima_cierre | tocadas | 6631 | 98.82c | 98.88% | +0.06 pts | -0.19 a +0.31 | 74 |
 | cripto_cierre | todas | 3314 | 98.54c | 98.49% | -0.05 pts | -0.46 a +0.36 | 50 |
 | cripto_cierre | tocadas | 3006 | 98.60c | 98.34% | -0.27 pts | -0.72 a +0.19 | 50 |
-| deportes_previo | todas | 12491 | 98.06c | 97.25% | -0.81 pts | -1.09 a -0.53 | 365 |
-| deportes_previo | tocadas | 12193 | 98.09c | 97.22% | -0.87 pts | -1.16 a -0.59 | 360 |
-| otros_cierre | todas | 3560 | 99.03c | 98.65% | -0.38 pts | -0.75 a -0.00 | 48 |
-| otros_cierre | tocadas | 3065 | 98.94c | 98.43% | -0.51 pts | -0.95 a -0.07 | 48 |
+| deportes_previo | todas | 12495 | 98.06c | 97.25% | -0.81 pts | -1.09 a -0.53 | 365 |
+| deportes_previo | tocadas | 12197 | 98.09c | 97.22% | -0.87 pts | -1.16 a -0.59 | 360 |
+| otros_cierre | todas | 3561 | 99.03c | 98.65% | -0.38 pts | -0.75 a +0.00 | 48 |
+| otros_cierre | tocadas | 3066 | 98.94c | 98.43% | -0.51 pts | -0.95 a -0.07 | 48 |
 | post_fin_90_97 | todas | 498 | 93.99c | 93.78% | -0.22 pts | -2.32 a +1.89 | 31 |
 | post_fin_90_97 | tocadas | 425 | 94.06c | 92.71% | -1.35 pts | -3.80 a +1.10 | 31 |
-| TOTAL | todas | 26968 | 98.36c | 97.97% | -0.39 pts | -0.56 a -0.23 | 568 |
-| TOTAL | tocadas | 25319 | 98.38c | 97.86% | -0.52 pts | -0.70 a -0.35 | 563 |
+| TOTAL | todas | 26974 | 98.36c | 97.97% | -0.39 pts | -0.56 a -0.23 | 568 |
+| TOTAL | tocadas | 25325 | 98.38c | 97.86% | -0.52 pts | -0.70 a -0.34 | 563 |
 
 Peores casos del registro sombra:
 
