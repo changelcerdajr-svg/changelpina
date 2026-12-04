@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.6 de 28 | corridas: 542
-- Capital inicial: $1,000.00 | valor actual: $1,033.32 | P&L: $+33.32 (+3.33%)
-- Efectivo libre: $417.92 | en ordenes abiertas: $465.81 (9) | en posiciones: $155.07 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.7 de 28 | corridas: 543
+- Capital inicial: $1,000.00 | valor actual: $1,033.82 | P&L: $+33.82 (+3.38%)
+- Efectivo libre: $417.92 | en ordenes abiertas: $414.72 (8) | en posiciones: $206.16 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 870 colocadas, 189 llenadas, 468 tocadas sin llenarse (sorteo 30%), 204 expiradas
+- Ordenes virtuales: 870 colocadas, 190 llenadas, 468 tocadas sin llenarse (sorteo 30%), 204 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,13 +31,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $51.91 | 99.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 4? |
-| $51.83 | 97.1c | 96.0c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
+| $51.83 | 97.1c | 97.0c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
+| $51.08 | 98.8c | 98.8c | cripto_cierre |  | Will the price of Bitcoin be between $58,000 and $60,000 on December 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9278 | abiertas: 579 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 9278 | abiertas: 604 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -67,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 186 operaciones cerradas en 22.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 186 operaciones cerradas en 22.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
