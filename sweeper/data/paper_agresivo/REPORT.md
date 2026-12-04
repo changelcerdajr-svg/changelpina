@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.3 de 28 | corridas: 513
-- Capital inicial: $1,000.00 | valor actual: $914.61 | P&L: $-85.39 (-8.54%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $539.70 (7) | en posiciones: $385.90 (5)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.3 de 28 | corridas: 514
+- Capital inicial: $1,000.00 | valor actual: $924.74 | P&L: $-75.26 (-7.53%)
+- Efectivo libre: $2.97 | en ordenes abiertas: $425.60 (5) | en posiciones: $497.04 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1026 colocadas, 450 llenadas, 450 tocadas sin llenarse (sorteo 30%), 119 expiradas
+- Ordenes virtuales: 1028 colocadas, 452 llenadas, 451 tocadas sin llenarse (sorteo 30%), 120 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,31 +35,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $92.45 | 99.0c | 88.0c | deportes_previo |  | Spread: Wimborne Town FC (-1.5) |
+| $92.45 | 99.0c | 98.9c | deportes_previo |  | Spread: Wimborne Town FC (-1.5) |
 | $92.45 | 96.8c | 96.8c | deportes_previo |  | Wimborne Town FC vs. Bradford City AFC: O/U 6.5 |
 | $92.45 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) hit (HIGH) $372 Week of November 30 2026? |
 | $18.40 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) finish week of November 30 above $365? |
+| $74.36 | 99.8c | 99.8c | otros_cierre |  | Will Microsoft (MSFT) finish week of November 30 above $460? |
+| $36.77 | 97.8c | 97.8c | cripto_cierre |  | Amazon (AMZN) Up or Down on December 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 27813 | abiertas: 3226 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 27852 | abiertas: 3242 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 7365 | 98.80c | 98.97% | +0.17 pts | -0.06 a +0.40 | 76 |
 | clima_cierre | tocadas | 6875 | 98.83c | 98.89% | +0.07 pts | -0.18 a +0.31 | 76 |
-| cripto_cierre | todas | 3479 | 98.53c | 98.25% | -0.28 pts | -0.72 a +0.15 | 61 |
-| cripto_cierre | tocadas | 3159 | 98.59c | 98.07% | -0.52 pts | -1.00 a -0.05 | 61 |
-| deportes_previo | todas | 12841 | 98.06c | 97.26% | -0.80 pts | -1.08 a -0.52 | 373 |
-| deportes_previo | tocadas | 12529 | 98.10c | 97.23% | -0.86 pts | -1.14 a -0.58 | 368 |
-| otros_cierre | todas | 3627 | 99.01c | 98.68% | -0.34 pts | -0.71 a +0.03 | 48 |
-| otros_cierre | tocadas | 3128 | 98.93c | 98.47% | -0.46 pts | -0.89 a -0.04 | 48 |
-| post_fin_90_97 | todas | 501 | 94.00c | 93.81% | -0.19 pts | -2.28 a +1.91 | 31 |
-| post_fin_90_97 | tocadas | 428 | 94.06c | 92.76% | -1.31 pts | -3.74 a +1.13 | 31 |
-| TOTAL | todas | 27813 | 98.37c | 97.96% | -0.41 pts | -0.57 a -0.24 | 589 |
-| TOTAL | tocadas | 26119 | 98.38c | 97.85% | -0.54 pts | -0.71 a -0.36 | 584 |
+| cripto_cierre | todas | 3486 | 98.53c | 98.25% | -0.28 pts | -0.71 a +0.15 | 61 |
+| cripto_cierre | tocadas | 3166 | 98.59c | 98.07% | -0.52 pts | -1.00 a -0.05 | 61 |
+| deportes_previo | todas | 12871 | 98.06c | 97.26% | -0.80 pts | -1.08 a -0.53 | 374 |
+| deportes_previo | tocadas | 12555 | 98.10c | 97.23% | -0.87 pts | -1.15 a -0.58 | 369 |
+| otros_cierre | todas | 3628 | 99.01c | 98.68% | -0.34 pts | -0.71 a +0.03 | 48 |
+| otros_cierre | tocadas | 3129 | 98.93c | 98.47% | -0.46 pts | -0.89 a -0.03 | 48 |
+| post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
+| post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
+| TOTAL | todas | 27852 | 98.37c | 97.96% | -0.41 pts | -0.57 a -0.25 | 590 |
+| TOTAL | tocadas | 26154 | 98.38c | 97.85% | -0.54 pts | -0.71 a -0.36 | 585 |
 
 Peores casos del registro sombra:
 
