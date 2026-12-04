@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 316.3578,
+ "cash": 316.5767,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7560214-1796367672",
-   "id": "7560214",
-   "q": "Will the US national average gas price be less than $3.4800 on December 4?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1500947",
-   "side": 1,
-   "token": "1112943755548711756745368929202015510982822292373548799517961621348162732033",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.9835,
-   "bid": 0.975,
-   "ask": 0.992,
-   "shares": 52.8111,
-   "cost": 51.9133,
-   "ts": 1796367672.512734,
-   "end_ts": 1796396400.0,
-   "hours": 7.98,
-   "liq": 1059
-  },
   {
    "oid": "7405011-1796371267",
    "id": "7405011",
@@ -191,6 +170,27 @@
    "end_ts": 1796418000.0,
    "hours": 1.98,
    "liq": 1580
+  },
+  {
+   "oid": "7404978-1796414464",
+   "id": "7404978",
+   "q": "Will Apple (AAPL) hit (HIGH) $372 Week of November 30 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1470352",
+   "side": 1,
+   "token": "828021833410411870507150669823854485127937207174899969469756930854316614625",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.985,
+   "bid": 0.971,
+   "ask": 0.999,
+   "shares": 52.4817,
+   "cost": 51.6944,
+   "ts": 1796414464.800568,
+   "end_ts": 1796418000.0,
+   "hours": 0.98,
+   "liq": 2448
   }
  ],
  "positions": [
@@ -315,7 +315,7 @@
    "hours": 6.05,
    "liq": 2312,
    "fill_ts": 1796400068.693192,
-   "mark": 0.9825,
+   "mark": 0.983,
    "stuck": false,
    "disputed": false
   }
@@ -13077,13 +13077,26 @@
    "placed": 3,
    "shadow_open": 733,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-04T20:01:45Z",
+   "equity": 1036.13,
+   "cash": 316.58,
+   "orders": 9,
+   "positions": 5,
+   "closed": 189,
+   "scanned": 14950,
+   "candidates": 355,
+   "placed": 1,
+   "shadow_open": 746,
+   "shadow_closed": 19
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 880,
+  "placed": 881,
   "filled": 194,
-  "expired": 204,
+  "expired": 205,
   "touched_not_filled": 473
  },
  "shadow": [
@@ -13283,19 +13296,6 @@
    "touched": 0
   },
   {
-   "id": "7337256",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "11153315809660338088930282088891410025200331032864210235791689917986695810397",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796036475,
-   "end_ts": 1796101140,
-   "q": "Military action against Crimean Bridge by November 30?",
-   "touched": 0
-  },
-  {
    "id": "6424268",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -13424,71 +13424,6 @@
    "end_ts": 1796360340,
    "q": "Will a 6.0+ magnitude earthquake occur in United States this month?",
    "touched": 0
-  },
-  {
-   "id": "7491300",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44935041445822154607330539910501936011006668655593444236760732479727127765889",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796295673,
-   "end_ts": 1796397300,
-   "q": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7491301",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "10136726130569238041584344710584118943742216488982175844243246835878909301519",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796295673,
-   "end_ts": 1796397300,
-   "q": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7491293",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "94732881427857866257428382566159260298074882364514720406258785189782868588015",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796299272,
-   "end_ts": 1796397300,
-   "q": "Al Ahli Saudi Club vs. Al Faisaly Saudi Club: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7502560",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "83815928898396350888487111842917236894680910725917093478103626352692538834488",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796299272,
-   "end_ts": 1796400000,
-   "q": "FK Pardubice vs. SK Slavia Praha: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7502561",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "55627849188812543029782563826567828713718978103396277388140570428227698115590",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796299272,
-   "end_ts": 1796400000,
-   "q": "FK Pardubice vs. SK Slavia Praha: O/U 7.5",
-   "touched": 1
   },
   {
    "id": "7421060",
@@ -13631,19 +13566,6 @@
    "ts": 1796302869,
    "end_ts": 1796403600,
    "q": "Galatasaray SK vs. Çaykur Rizespor: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7491286",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "21490368527359495109745417745664908408620784527942330246552181017618383902724",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796306473,
-   "end_ts": 1796397300,
-   "q": "Spread: Al Faisaly Saudi Club (-2.5)",
    "touched": 1
   },
   {
@@ -14115,45 +14037,6 @@
    "touched": 1
   },
   {
-   "id": "7399373",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "88170396601748823253413232786035495565320860879099376880784863605567820145674",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796313670,
-   "end_ts": 1796397900,
-   "q": "Al-Nasr Dubai CSC vs. Shabab Al Ahli Dubai: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7491284",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "61981671425075558889634392501263357381188911087794092531052226521746606384401",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796313670,
-   "end_ts": 1796397300,
-   "q": "Spread: Al Faisaly Saudi Club (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7502562",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "55071632852549645857961487216071462142743253845509706551322769514904267142065",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796313670,
-   "end_ts": 1796400000,
-   "q": "FK Pardubice vs. SK Slavia Praha: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7418397",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14307,58 +14190,6 @@
    "ts": 1796313670,
    "end_ts": 1796412600,
    "q": "Pisa SC vs. UC Sampdoria: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7338837",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "80400388614540645012497474234077475715273927338003378113736013738096550740041",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796317283,
-   "end_ts": 1796400000,
-   "q": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7338838",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "25119010203496875283991395217065008486199394092299358222218767731976292678863",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796317283,
-   "end_ts": 1796400000,
-   "q": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7399374",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "96703100287791097219509482253230505368921986779657371028388305428199722381378",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796317283,
-   "end_ts": 1796397900,
-   "q": "Al-Nasr Dubai CSC vs. Shabab Al Ahli Dubai: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7502546",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "3243015638826824259750544211561824821755658137166601932625071371759263964106",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796317283,
-   "end_ts": 1796400000,
-   "q": "Spread: FK Pardubice (-2.5)",
    "touched": 1
   },
   {
@@ -14801,19 +14632,6 @@
    "ts": 1796335265,
    "end_ts": 1796414400,
    "q": "Sheffield United FC vs. West Ham United FC: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7338818",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "103198595227148427535374809428859873487718660702160815260432976636104135022769",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796338872,
-   "end_ts": 1796400000,
-   "q": "Spread: FK Kryvbas Kryvyi Rih (-1.5)",
    "touched": 0
   },
   {
@@ -15623,45 +15441,6 @@
    "touched": 0
   },
   {
-   "id": "7338820",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "42774613720784058352419294415588380918009831743826731889649910459329060799669",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796400000,
-   "q": "Spread: FK Kryvbas Kryvyi Rih (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7338823",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "6340619103918140535241398653962781590342956451238994666230822769351033401460",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796400000,
-   "q": "Spread: FK Kryvbas Kryvyi Rih (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7338830",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "41196673679983775795885602761643080120827302438482340391491999592271768565090",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796400000,
-   "q": "FK Shakhtar Donetsk vs. FK Kryvbas Kryvyi Rih: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "7488646",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15685,19 +15464,6 @@
    "ts": 1796360468,
    "end_ts": 1796403600,
    "q": "Spread: Korona Kielce (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7491288",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50413699591521959584437837463176425738360631536472825952540654979217214713766",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796397300,
-   "q": "Spread: Al Faisaly Saudi Club (-3.5)",
    "touched": 1
   },
   {
@@ -16660,7 +16426,7 @@
    "ts": 1796367672,
    "end_ts": 1796410800,
    "q": "Spread: Grenoble Foot 38 (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7379987",
@@ -16673,7 +16439,7 @@
    "ts": 1796367672,
    "end_ts": 1796413500,
    "q": "1st Half Spread: Bologna FC 1909 (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7401443",
@@ -16686,7 +16452,7 @@
    "ts": 1796367672,
    "end_ts": 1796412600,
    "q": "Spread: ASD Sorrento 1945 (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405734",
@@ -16699,7 +16465,7 @@
    "ts": 1796367672,
    "end_ts": 1796421600,
    "q": "Will Silver (XAGUSD) hit (LOW) $38 Week of November 30 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7570352",
@@ -16712,7 +16478,7 @@
    "ts": 1796367672,
    "end_ts": 1796428800,
    "q": "Kentavious Caldwell-Pope: Points O/U 14.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7423305",
@@ -16725,7 +16491,7 @@
    "ts": 1796367672,
    "end_ts": 1796446800,
    "q": "Tōkyō Verdy vs. Kyōto Sanga FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7423351",
@@ -16738,7 +16504,7 @@
    "ts": 1796367672,
    "end_ts": 1796446800,
    "q": "Urawa Red Diamonds vs. Nagoya Grampus: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7570238",
@@ -16751,7 +16517,7 @@
    "ts": 1796367672,
    "end_ts": 1796446800,
    "q": "Will Ethereum dip to $1,250 on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7391095",
@@ -16764,7 +16530,7 @@
    "ts": 1796367672,
    "end_ts": 1796473800,
    "q": "Spread: Chelsea FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7391108",
@@ -16777,7 +16543,7 @@
    "ts": 1796367672,
    "end_ts": 1796473800,
    "q": "Chelsea FC vs. Liverpool FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7391109",
@@ -16790,7 +16556,7 @@
    "ts": 1796367672,
    "end_ts": 1796473800,
    "q": "Chelsea FC vs. Liverpool FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7391743",
@@ -16803,7 +16569,7 @@
    "ts": 1796367672,
    "end_ts": 1796475600,
    "q": "Spread: Real Racing Club (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7391744",
@@ -16816,7 +16582,7 @@
    "ts": 1796367672,
    "end_ts": 1796475600,
    "q": "Spread: RC Deportivo A Coruña (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7391756",
@@ -16829,7 +16595,7 @@
    "ts": 1796367672,
    "end_ts": 1796475600,
    "q": "Real Racing Club vs. RC Deportivo A Coruña: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7420989",
@@ -16842,7 +16608,7 @@
    "ts": 1796367672,
    "end_ts": 1796472000,
    "q": "1. FC Nürnberg vs. VfL Bochum: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7461868",
@@ -16855,7 +16621,7 @@
    "ts": 1796367672,
    "end_ts": 1796468400,
    "q": "CD Tondela vs. FC Penafiel: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7461869",
@@ -16868,7 +16634,7 @@
    "ts": 1796367672,
    "end_ts": 1796468400,
    "q": "CD Tondela vs. FC Penafiel: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7461870",
@@ -16881,7 +16647,7 @@
    "ts": 1796367672,
    "end_ts": 1796468400,
    "q": "CD Tondela vs. FC Penafiel: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7490600",
@@ -16894,7 +16660,7 @@
    "ts": 1796367672,
    "end_ts": 1796468400,
    "q": "FC Porto B vs. Academica de Coimbra: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7490601",
@@ -16907,7 +16673,7 @@
    "ts": 1796367672,
    "end_ts": 1796468400,
    "q": "FC Porto B vs. Academica de Coimbra: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7380614",
@@ -22614,6 +22380,422 @@
    "ts": 1796410866,
    "end_ts": 1796499900,
    "q": "AS Saint-Étienne vs. AS Nancy-Lorraine: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7405108",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "79717296059550284774019272957571292720142865197361308220409213366614014074955",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $248 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7405335",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "57855717847643924154694834978721739428157135740214456658408126278588692642833",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will NVIDIA (NVDA) hit (LOW) $132 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7405691",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "107629673771093935478348681710762601176587899329818950452134376234693197467895",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will South Korea ETF (EWY) hit (LOW) $130 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7478696",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "9284149183067850605474890830774278861344650652547986689390019847062226943620",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will Alphabet Inc. (GOOGL) hit (LOW) $280 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7478733",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "47592112400910502549352945360797541159492304428852929884955960392805162110622",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will South Korea ETF (EWY) hit (LOW) $144 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7478741",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "42586072433140689662606927177098419714629868158916173376156035305164062324716",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will South Korea ETF (EWY) hit (LOW) $143 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7510665",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "114767464800254157021362204429023594775650422792619897553037181823270204529023",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Will Microsoft Corporation (MSFT) hit (LOW) $442.50 Week of November 30 2026?",
+   "touched": null
+  },
+  {
+   "id": "7557700",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "630414405651077759347211287625711858879995161417952919719383844000949600257",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Amazon (AMZN) Up or Down on December 4?",
+   "touched": null
+  },
+  {
+   "id": "7557791",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "848032519950554893733998994001152178602783451344709067814253870762726260736",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796421600,
+   "q": "Gold (XAUUSD) Up or Down on December 4?",
+   "touched": null
+  },
+  {
+   "id": "7561398",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "850768574898317759677547204144824132813056835164234594935867360126502436865",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Solana Up or Down - December 4, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7561399",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "712654515902859297303755010889324907372876497318132962557827622883888726017",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "XRP Up or Down - December 4, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7561424",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "696749713746626610724667821961495176986916427712901721950672021692339978241",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796418000,
+   "q": "Bitcoin Up or Down - December 4, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7080086",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "108429207317920075732430667313811930820429784341416687881988741173929107361325",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796446799,
+   "q": "Will Massey vs. Tabiti go the distance?",
+   "touched": null
+  },
+  {
+   "id": "7080087",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "93019750513726863530306633822927426272802386318401304331140145374907863435520",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796446799,
+   "q": "Will Massey vs. Tabiti be won by decision?",
+   "touched": null
+  },
+  {
+   "id": "7521339",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "686035195376923442120011523593304612709410266921383041937225404705404878848",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796446740,
+   "q": "Will Donald Trump publicly insult someone on December 4, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7570215",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "518681441393900876055989015800704682159093292036083159899392184626744131585",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796446800,
+   "q": "Will Bitcoin reach $53,000 on December 4?",
+   "touched": null
+  },
+  {
+   "id": "7238488",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "36114343389010337073038605497662324566130931662483503078898198312416172909494",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796482800,
+   "q": "Rochdale AFC vs. Newport County AFC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7425172",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "115550457970373051643055260944257735622604480110745962809676446521884565918196",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796490000,
+   "q": "Will the price of Solana be between $40 and $50 on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7425174",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "59998675581468431200908579938138835174702484717623427167437987068919405050541",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796490000,
+   "q": "Will the price of Solana be above $70 on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7401672",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "46222139281499631363225224168568581250009684871140539171229492613971058617141",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796499900,
+   "q": "RC Strasbourg Alsace vs. FC Lorient: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7438309",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "41789331064656400481656445583883710770529923437460438586214401363690763891756",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796494500,
+   "q": "Nyiregyhaza Spartacus FC vs. MTK Budapest: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7451863",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "9791150944269288546998971965172823696542802522587148912801381673730214525045",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796499000,
+   "q": "Hannover 96 vs. Hertha BSC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7462376",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14934561416426868145098923007079721388663271999848503337530329877911641992123",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796498100,
+   "q": "GKS Katowice vs. Legia Warszawa: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7462876",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "8023342412460404151975939449879633396309395435087049188736465250265926295623",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796499000,
+   "q": "FC Zurich vs. FC Lugano: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7515420",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "71254018401613787856995245802691684309653964692005441250829317634123106425104",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796499900,
+   "q": "AS Saint-Étienne vs. AS Nancy-Lorraine: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7515421",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "35268043223865128335737351902603099088250630431331884235754503271670722716481",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796499900,
+   "q": "AS Saint-Étienne vs. AS Nancy-Lorraine: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7543803",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "821748792523236421543351635878452811759014387259774493422711364361230745601",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796500800,
+   "q": "CD Tenerife vs. CD Eldense: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7543804",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "636364104005656149601881703932287621712204714443114029667283919169522761729",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796500800,
+   "q": "CD Tenerife vs. CD Eldense: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7415820",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "55969485043131079052411508297665500945232382960773065852050635910755745744886",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796502600,
+   "q": "Spread: FC Arouca (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7415833",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "8501983443405676412562639871812355151032727867774315089189467902565591192127",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796502600,
+   "q": "SC Braga vs. FC Arouca: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7415834",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "52294495016120156054887911201942447154317960497098482438092507961861244755794",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796502600,
+   "q": "SC Braga vs. FC Arouca: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7415835",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "16265994011164573793309485950075575078164563738342074391020925452668105064162",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796414464,
+   "end_ts": 1796502600,
+   "q": "SC Braga vs. FC Arouca: O/U 8.5",
    "touched": null
   }
  ]

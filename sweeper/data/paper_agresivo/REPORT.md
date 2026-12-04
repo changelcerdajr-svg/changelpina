@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.2 de 28 | corridas: 512
-- Capital inicial: $1,000.00 | valor actual: $924.48 | P&L: $-75.52 (-7.55%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $633.93 (9) | en posiciones: $291.09 (4)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.3 de 28 | corridas: 513
+- Capital inicial: $1,000.00 | valor actual: $914.61 | P&L: $-85.39 (-8.54%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $539.70 (7) | en posiciones: $385.90 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1023 colocadas, 448 llenadas, 448 tocadas sin llenarse (sorteo 30%), 118 expiradas
+- Ordenes virtuales: 1026 colocadas, 450 llenadas, 450 tocadas sin llenarse (sorteo 30%), 119 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 113 | 98.86c | 100.00% | 96.7-100.0% | +1.14 pts | $+86.57 | 0.15 |
-| deportes_previo | 243 | 97.96c | 96.81% | 94.7-98.9% | -1.15 pts | $-212.19 | 0.23 |
+| deportes_previo | 244 | 97.95c | 96.81% | 94.7-98.9% | -1.14 pts | $-211.61 | 0.23 |
 | otros_cierre | 76 | 99.48c | 100.00% | 95.2-100.0% | +0.52 pts | $+26.47 | 0.97 |
 | post_fin_90_97 | 7 | 95.40c | 100.00% | 64.6-100.0% | +4.60 pts | $+16.23 | 0.62 |
-| TOTAL | 444 | 98.39c | 98.17% | 97.1-99.4% | -0.23 pts | $-74.98 | 0.35 |
+| TOTAL | 445 | 98.39c | 98.17% | 97.1-99.4% | -0.23 pts | $-74.40 | 0.35 |
 
 ## Peores casos
 
@@ -35,30 +35,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $16.03 | 96.5c | 97.9c | deportes_previo |  | Will FK Kryvbas Kryvyi Rih win on 2026-12-04? |
-| $92.45 | 99.0c | 99.0c | deportes_previo |  | Spread: Wimborne Town FC (-1.5) |
+| $92.45 | 99.0c | 88.0c | deportes_previo |  | Spread: Wimborne Town FC (-1.5) |
 | $92.45 | 96.8c | 96.8c | deportes_previo |  | Wimborne Town FC vs. Bradford City AFC: O/U 6.5 |
+| $92.45 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) hit (HIGH) $372 Week of November 30 2026? |
+| $18.40 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) finish week of November 30 above $365? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 27751 | abiertas: 3210 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 27813 | abiertas: 3226 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7343 | 98.80c | 98.97% | +0.17 pts | -0.06 a +0.40 | 76 |
-| clima_cierre | tocadas | 6853 | 98.83c | 98.89% | +0.07 pts | -0.18 a +0.31 | 76 |
-| cripto_cierre | todas | 3477 | 98.53c | 98.25% | -0.29 pts | -0.72 a +0.15 | 61 |
-| cripto_cierre | tocadas | 3157 | 98.59c | 98.07% | -0.53 pts | -1.00 a -0.05 | 61 |
-| deportes_previo | todas | 12805 | 98.06c | 97.28% | -0.78 pts | -1.06 a -0.51 | 370 |
-| deportes_previo | tocadas | 12494 | 98.09c | 97.25% | -0.84 pts | -1.13 a -0.56 | 365 |
-| otros_cierre | todas | 3625 | 99.01c | 98.68% | -0.34 pts | -0.71 a +0.03 | 48 |
-| otros_cierre | tocadas | 3126 | 98.93c | 98.46% | -0.47 pts | -0.90 a -0.04 | 48 |
+| clima_cierre | todas | 7365 | 98.80c | 98.97% | +0.17 pts | -0.06 a +0.40 | 76 |
+| clima_cierre | tocadas | 6875 | 98.83c | 98.89% | +0.07 pts | -0.18 a +0.31 | 76 |
+| cripto_cierre | todas | 3479 | 98.53c | 98.25% | -0.28 pts | -0.72 a +0.15 | 61 |
+| cripto_cierre | tocadas | 3159 | 98.59c | 98.07% | -0.52 pts | -1.00 a -0.05 | 61 |
+| deportes_previo | todas | 12841 | 98.06c | 97.26% | -0.80 pts | -1.08 a -0.52 | 373 |
+| deportes_previo | tocadas | 12529 | 98.10c | 97.23% | -0.86 pts | -1.14 a -0.58 | 368 |
+| otros_cierre | todas | 3627 | 99.01c | 98.68% | -0.34 pts | -0.71 a +0.03 | 48 |
+| otros_cierre | tocadas | 3128 | 98.93c | 98.47% | -0.46 pts | -0.89 a -0.04 | 48 |
 | post_fin_90_97 | todas | 501 | 94.00c | 93.81% | -0.19 pts | -2.28 a +1.91 | 31 |
 | post_fin_90_97 | tocadas | 428 | 94.06c | 92.76% | -1.31 pts | -3.74 a +1.13 | 31 |
-| TOTAL | todas | 27751 | 98.37c | 97.97% | -0.40 pts | -0.56 a -0.24 | 586 |
-| TOTAL | tocadas | 26058 | 98.38c | 97.85% | -0.53 pts | -0.70 a -0.36 | 581 |
+| TOTAL | todas | 27813 | 98.37c | 97.96% | -0.41 pts | -0.57 a -0.24 | 589 |
+| TOTAL | tocadas | 26119 | 98.38c | 97.85% | -0.54 pts | -0.71 a -0.36 | 584 |
 
 Peores casos del registro sombra:
 
@@ -75,4 +76,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 444 operaciones cerradas en 21.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 445 operaciones cerradas en 21.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
