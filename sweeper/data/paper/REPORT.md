@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.2 de 28 | corridas: 532
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.2 de 28 | corridas: 533
 - Capital inicial: $1,000.00 | valor actual: $1,036.20 | P&L: $+36.20 (+3.62%)
 - Efectivo libre: $363.87 | en ordenes abiertas: $414.33 (8) | en posiciones: $257.04 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -40,33 +40,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9157 | abiertas: 377 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 9173 | abiertas: 365 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2553 | 98.73c | 99.33% | +0.61 pts | +0.29 a +0.92 | 17 |
-| cripto_cierre | tocadas | 1707 | 98.54c | 99.00% | +0.46 pts | -0.01 a +0.93 | 17 |
-| deportes_previo | todas | 4890 | 98.29c | 98.37% | +0.08 pts | -0.26 a +0.43 | 89 |
-| deportes_previo | tocadas | 4049 | 98.26c | 98.22% | -0.04 pts | -0.43 a +0.35 | 81 |
+| cripto_cierre | todas | 2559 | 98.73c | 99.18% | +0.45 pts | +0.10 a +0.80 | 21 |
+| cripto_cierre | tocadas | 1712 | 98.54c | 98.77% | +0.23 pts | -0.29 a +0.75 | 21 |
+| deportes_previo | todas | 4900 | 98.29c | 98.38% | +0.09 pts | -0.26 a +0.43 | 89 |
+| deportes_previo | tocadas | 4058 | 98.26c | 98.23% | -0.03 pts | -0.43 a +0.36 | 81 |
 | otros_cierre | todas | 1557 | 98.92c | 99.49% | +0.57 pts | +0.21 a +0.92 | 8 |
 | otros_cierre | tocadas | 970 | 98.73c | 99.18% | +0.44 pts | -0.13 a +1.01 | 8 |
 | post_fin_95_97 | todas | 157 | 95.86c | 92.99% | -2.87 pts | -6.88 a +1.14 | 11 |
 | post_fin_95_97 | tocadas | 138 | 95.89c | 92.03% | -3.86 pts | -8.40 a +0.67 | 11 |
-| TOTAL | todas | 9157 | 98.48c | 98.74% | +0.26 pts | +0.04 a +0.48 | 125 |
-| TOTAL | tocadas | 6864 | 98.35c | 98.43% | +0.08 pts | -0.21 a +0.36 | 117 |
+| TOTAL | todas | 9173 | 98.48c | 98.70% | +0.22 pts | -0.01 a +0.45 | 129 |
+| TOTAL | tocadas | 6878 | 98.35c | 98.37% | +0.02 pts | -0.27 a +0.31 | 121 |
 
 Peores casos del registro sombra:
 
 - 99.7c -> pago 0.0 | deportes_previo | tocada | SC Paderborn 07 vs. FC Schalke 04: O/U 8.5
 - 99.4c -> pago 0.0 | otros_cierre | tocada | Will Paul Cézanne's “Arlequin” sell for between $110m and $120m at auction?
 - 99.4c -> pago 0.0 | deportes_previo | tocada | Spread: Preston North End FC (-3.5)
+- 99.3c -> pago 0.0 | cripto_cierre | tocada | Will Bitcoin dip to $52,000 on December 3?
 - 99.2c -> pago 0.0 | deportes_previo | tocada | FC UTA Arad vs. Universitatea Craiova CS: O/U 7.5
 - 99.1c -> pago 0.0 | cripto_cierre | tocada | Will Bitcoin dip to $69,000 on November 12?
 - 99.1c -> pago 0.0 | otros_cierre | tocada | Will Microsoft (MSFT) close above $500 on November 19?
 - 99.0c -> pago 0.0 | deportes_previo | tocada | SC Paderborn 07 vs. FC Schalke 04: O/U 7.5
 - 99.0c -> pago 0.0 | deportes_previo | tocada | CD Atlético Paso vs. Sevilla FC: O/U 8.5
 - 99.0c -> pago 0.0 | deportes_previo | tocada | Anthropic vs OpenAI - greater valuation growth November 2026
-- 98.9c -> pago 0.0 | otros_cierre | tocada | Will Google (GOOGL) close above $275 on November 19?
 
 ## Veredicto
 
