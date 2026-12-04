@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.4 de 28 | corridas: 516
-- Capital inicial: $1,000.00 | valor actual: $928.22 | P&L: $-71.78 (-7.18%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.4 de 28 | corridas: 517
+- Capital inicial: $1,000.00 | valor actual: $928.12 | P&L: $-71.88 (-7.19%)
 - Efectivo libre: $-0.00 | en ordenes abiertas: $520.60 (7) | en posiciones: $408.49 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1035 colocadas, 455 llenadas, 453 tocadas sin llenarse (sorteo 30%), 120 expiradas
+- Ordenes virtuales: 1038 colocadas, 455 llenadas, 456 tocadas sin llenarse (sorteo 30%), 120 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,28 +38,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $92.45 | 99.0c | 98.9c | deportes_previo |  | Spread: Wimborne Town FC (-1.5) |
 | $92.45 | 96.8c | 96.8c | deportes_previo |  | Wimborne Town FC vs. Bradford City AFC: O/U 6.5 |
 | $92.47 | 98.9c | 98.9c | otros_cierre |  | Will Gold (XAUUSD) hit (HIGH) $4,000 Week of November 30 2026? |
-| $40.96 | 99.5c | 99.5c | otros_cierre |  | Manchester City punishment announced by December 4? |
+| $40.96 | 99.5c | 99.2c | otros_cierre |  | Manchester City punishment announced by December 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 28247 | abiertas: 2924 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 28334 | abiertas: 2866 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7395 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.39 | 77 |
-| clima_cierre | tocadas | 6900 | 98.83c | 98.88% | +0.06 pts | -0.19 a +0.30 | 77 |
+| clima_cierre | todas | 7418 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.39 | 77 |
+| clima_cierre | tocadas | 6923 | 98.83c | 98.89% | +0.06 pts | -0.18 a +0.31 | 77 |
 | cripto_cierre | todas | 3487 | 98.53c | 98.25% | -0.28 pts | -0.71 a +0.15 | 61 |
 | cripto_cierre | tocadas | 3167 | 98.59c | 98.07% | -0.52 pts | -0.99 a -0.05 | 61 |
-| deportes_previo | todas | 12987 | 98.07c | 97.28% | -0.79 pts | -1.07 a -0.52 | 375 |
-| deportes_previo | tocadas | 12670 | 98.10c | 97.25% | -0.86 pts | -1.13 a -0.58 | 370 |
-| otros_cierre | todas | 3876 | 99.01c | 98.71% | -0.30 pts | -0.65 a +0.06 | 50 |
-| otros_cierre | tocadas | 3377 | 98.93c | 98.52% | -0.41 pts | -0.81 a -0.00 | 50 |
+| deportes_previo | todas | 13018 | 98.07c | 97.27% | -0.80 pts | -1.08 a -0.53 | 377 |
+| deportes_previo | tocadas | 12699 | 98.11c | 97.25% | -0.86 pts | -1.14 a -0.58 | 371 |
+| otros_cierre | todas | 3909 | 99.01c | 98.72% | -0.29 pts | -0.64 a +0.06 | 50 |
+| otros_cierre | tocadas | 3399 | 98.93c | 98.53% | -0.40 pts | -0.81 a +0.00 | 50 |
 | post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
 | post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
-| TOTAL | todas | 28247 | 98.37c | 97.97% | -0.40 pts | -0.56 a -0.24 | 594 |
-| TOTAL | tocadas | 26543 | 98.39c | 97.86% | -0.53 pts | -0.70 a -0.36 | 589 |
+| TOTAL | todas | 28334 | 98.38c | 97.97% | -0.40 pts | -0.57 a -0.24 | 596 |
+| TOTAL | tocadas | 26617 | 98.39c | 97.86% | -0.53 pts | -0.70 a -0.36 | 590 |
 
 Peores casos del registro sombra:
 
