@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.5 de 28 | corridas: 540
-- Capital inicial: $1,000.00 | valor actual: $1,037.51 | P&L: $+37.51 (+3.75%)
-- Efectivo libre: $416.92 | en ordenes abiertas: $466.81 (9) | en posiciones: $155.07 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 22.6 de 28 | corridas: 541
+- Capital inicial: $1,000.00 | valor actual: $1,033.99 | P&L: $+33.99 (+3.40%)
+- Efectivo libre: $417.09 | en ordenes abiertas: $466.64 (9) | en posiciones: $155.07 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 868 colocadas, 189 llenadas, 466 tocadas sin llenarse (sorteo 30%), 204 expiradas
+- Ordenes virtuales: 869 colocadas, 189 llenadas, 467 tocadas sin llenarse (sorteo 30%), 204 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,28 +29,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.32 | 99.5c | 97.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
+| $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $51.91 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 4? |
-| $51.83 | 97.1c | 97.1c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
+| $51.83 | 97.1c | 97.5c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9272 | abiertas: 523 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 9275 | abiertas: 560 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2604 | 98.72c | 99.19% | +0.47 pts | +0.13 a +0.82 | 21 |
 | cripto_cierre | tocadas | 1749 | 98.53c | 98.80% | +0.27 pts | -0.24 a +0.78 | 21 |
-| deportes_previo | todas | 4916 | 98.29c | 98.38% | +0.09 pts | -0.25 a +0.43 | 89 |
-| deportes_previo | tocadas | 4070 | 98.26c | 98.23% | -0.03 pts | -0.42 a +0.36 | 81 |
+| deportes_previo | todas | 4919 | 98.29c | 98.38% | +0.09 pts | -0.25 a +0.43 | 89 |
+| deportes_previo | tocadas | 4071 | 98.26c | 98.23% | -0.03 pts | -0.42 a +0.36 | 81 |
 | otros_cierre | todas | 1592 | 98.91c | 99.50% | +0.59 pts | +0.24 a +0.94 | 8 |
 | otros_cierre | tocadas | 991 | 98.72c | 99.19% | +0.47 pts | -0.09 a +1.03 | 8 |
 | post_fin_95_97 | todas | 160 | 95.88c | 93.12% | -2.75 pts | -6.69 a +1.18 | 11 |
 | post_fin_95_97 | tocadas | 140 | 95.90c | 92.14% | -3.76 pts | -8.23 a +0.71 | 11 |
-| TOTAL | todas | 9272 | 98.48c | 98.71% | +0.23 pts | +0.01 a +0.46 | 129 |
-| TOTAL | tocadas | 6950 | 98.35c | 98.39% | +0.04 pts | -0.25 a +0.33 | 121 |
+| TOTAL | todas | 9275 | 98.48c | 98.71% | +0.23 pts | +0.01 a +0.46 | 129 |
+| TOTAL | tocadas | 6951 | 98.35c | 98.39% | +0.04 pts | -0.25 a +0.33 | 121 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 186 operaciones cerradas en 22.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 186 operaciones cerradas en 22.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
