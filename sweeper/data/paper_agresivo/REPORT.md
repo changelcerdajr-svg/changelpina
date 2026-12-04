@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.1 de 28 | corridas: 509
-- Capital inicial: $1,000.00 | valor actual: $922.84 | P&L: $-77.16 (-7.72%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $534.62 (7) | en posiciones: $388.32 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.2 de 28 | corridas: 510
+- Capital inicial: $1,000.00 | valor actual: $922.94 | P&L: $-77.06 (-7.71%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $442.34 (6) | en posiciones: $480.60 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1013 colocadas, 445 llenadas, 443 tocadas sin llenarse (sorteo 30%), 118 expiradas
+- Ordenes virtuales: 1014 colocadas, 446 llenadas, 444 tocadas sin llenarse (sorteo 30%), 118 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,30 +37,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
 | $91.21 | 99.1c | 99.9c | otros_cierre |  | Will the US national average gas price be less than $3.4800 on December 4? |
 | $86.24 | 99.8c | 98.8c | otros_cierre |  | Will the US national average gas price be between $3.4800 and $3.4899 on Decembe |
-| $16.03 | 96.5c | 97.2c | deportes_previo |  | Will FK Kryvbas Kryvyi Rih win on 2026-12-04? |
+| $16.03 | 96.5c | 97.9c | deportes_previo |  | Will FK Kryvbas Kryvyi Rih win on 2026-12-04? |
 | $91.02 | 99.4c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 4? |
 | $13.65 | 97.5c | 99.1c | cripto_cierre |  | Will the price of Bitcoin be between $56,000 and $58,000 on December 4? |
+| $92.28 | 99.8c | 99.8c | deportes_previo |  | Map 3 Rounds Handicap: Spirit (-3.5) vs FUT Esports (+3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 27517 | abiertas: 3146 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 27635 | abiertas: 3123 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7261 | 98.80c | 98.95% | +0.16 pts | -0.08 a +0.39 | 76 |
-| clima_cierre | tocadas | 6775 | 98.82c | 98.88% | +0.05 pts | -0.20 a +0.30 | 76 |
-| cripto_cierre | todas | 3389 | 98.53c | 98.35% | -0.18 pts | -0.61 a +0.24 | 56 |
-| cripto_cierre | tocadas | 3072 | 98.59c | 98.18% | -0.42 pts | -0.89 a +0.05 | 56 |
-| deportes_previo | todas | 12750 | 98.06c | 97.27% | -0.79 pts | -1.07 a -0.51 | 370 |
-| deportes_previo | tocadas | 12442 | 98.09c | 97.24% | -0.85 pts | -1.13 a -0.57 | 365 |
-| otros_cierre | todas | 3617 | 99.02c | 98.67% | -0.34 pts | -0.71 a +0.03 | 48 |
-| otros_cierre | tocadas | 3118 | 98.93c | 98.46% | -0.47 pts | -0.90 a -0.04 | 48 |
-| post_fin_90_97 | todas | 500 | 93.99c | 93.80% | -0.19 pts | -2.29 a +1.90 | 31 |
-| post_fin_90_97 | tocadas | 427 | 94.06c | 92.74% | -1.32 pts | -3.76 a +1.12 | 31 |
-| TOTAL | todas | 27517 | 98.36c | 97.97% | -0.40 pts | -0.56 a -0.23 | 581 |
-| TOTAL | tocadas | 25834 | 98.38c | 97.85% | -0.52 pts | -0.70 a -0.35 | 576 |
+| clima_cierre | todas | 7341 | 98.80c | 98.96% | +0.17 pts | -0.06 a +0.40 | 76 |
+| clima_cierre | tocadas | 6853 | 98.83c | 98.89% | +0.07 pts | -0.18 a +0.31 | 76 |
+| cripto_cierre | todas | 3396 | 98.53c | 98.35% | -0.18 pts | -0.61 a +0.24 | 56 |
+| cripto_cierre | tocadas | 3077 | 98.60c | 98.18% | -0.42 pts | -0.88 a +0.05 | 56 |
+| deportes_previo | todas | 12778 | 98.06c | 97.27% | -0.79 pts | -1.06 a -0.51 | 370 |
+| deportes_previo | tocadas | 12469 | 98.09c | 97.25% | -0.85 pts | -1.13 a -0.57 | 365 |
+| otros_cierre | todas | 3619 | 99.02c | 98.67% | -0.34 pts | -0.71 a +0.03 | 48 |
+| otros_cierre | tocadas | 3120 | 98.93c | 98.46% | -0.47 pts | -0.90 a -0.04 | 48 |
+| post_fin_90_97 | todas | 501 | 94.00c | 93.81% | -0.19 pts | -2.28 a +1.91 | 31 |
+| post_fin_90_97 | tocadas | 428 | 94.06c | 92.76% | -1.31 pts | -3.74 a +1.13 | 31 |
+| TOTAL | todas | 27635 | 98.36c | 97.98% | -0.39 pts | -0.55 a -0.23 | 581 |
+| TOTAL | tocadas | 25947 | 98.38c | 97.86% | -0.52 pts | -0.69 a -0.34 | 576 |
 
 Peores casos del registro sombra:
 
@@ -77,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 439 operaciones cerradas en 21.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 439 operaciones cerradas en 21.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
