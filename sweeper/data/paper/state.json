@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 422.2526,
+ "cash": 422.2116,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -23,27 +23,6 @@
    "end_ts": 1796533200.0,
    "hours": 20.98,
    "liq": 7754
-  },
-  {
-   "oid": "7397047-1796464867",
-   "id": "7397047",
-   "q": "Spread: AJ Auxerre (-1.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1468814",
-   "side": 1,
-   "token": "1311371589306904077975718807468395323452702951444294960094402914113681693177",
-   "px": 0.971,
-   "tick": 0.001,
-   "mid": 0.971,
-   "bid": 0.968,
-   "ask": 0.974,
-   "shares": 53.5953,
-   "cost": 52.0411,
-   "ts": 1796464867.865038,
-   "end_ts": 1796487300.0,
-   "hours": 6.23,
-   "liq": 13131
   },
   {
    "oid": "7433815-1796464867",
@@ -170,6 +149,27 @@
    "end_ts": 1796558400.0,
    "hours": 21.98,
    "liq": 4913
+  },
+  {
+   "oid": "7415822-1796480799",
+   "id": "7415822",
+   "q": "Spread: FC Arouca (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1472435",
+   "side": 1,
+   "token": "35667091522392533709109975639419333466691473272870012347587604527603180782121",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 52.2388,
+   "cost": 52.0821,
+   "ts": 1796480799.335382,
+   "end_ts": 1796502600.0,
+   "hours": 6.06,
+   "liq": 4041
   }
  ],
  "positions": [
@@ -219,7 +219,7 @@
    "hours": 9.98,
    "liq": 37197,
    "fill_ts": 1796468466.610239,
-   "mark": 0.9955,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -269,7 +269,7 @@
    "hours": 4.98,
    "liq": 33099,
    "fill_ts": 1796475664.213221,
-   "mark": 0.9555,
+   "mark": 0.9845,
    "stuck": false,
    "disputed": false
   }
@@ -13452,14 +13452,27 @@
    "placed": 2,
    "shadow_open": 686,
    "shadow_closed": 2
+  },
+  {
+   "ts": "2026-12-05T14:28:07Z",
+   "equity": 1041.64,
+   "cash": 422.21,
+   "orders": 8,
+   "positions": 4,
+   "closed": 194,
+   "scanned": 17781,
+   "candidates": 127,
+   "placed": 1,
+   "shadow_open": 682,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 913,
+  "placed": 914,
   "filled": 198,
   "expired": 220,
-  "touched_not_filled": 487
+  "touched_not_filled": 488
  },
  "shadow": [
   {
@@ -13799,58 +13812,6 @@
    "end_ts": 1796446740,
    "q": "Will NVIDIA close below its pre-Jensen return closing low by December 4, 2026?",
    "touched": 1
-  },
-  {
-   "id": "7503498",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "4252750099767758166109856248954260081006234559948937847974648831800932754502",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796466600,
-   "q": "Spread: Gaziantep FK (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7503517",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17468799391372256910915287314068734149432537239750745462868493141327757823169",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796466600,
-   "q": "Konyaspor vs. Gaziantep FK: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7503518",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "43270078087854045970478152519597465196313712424183349751069942041068252999700",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796466600,
-   "q": "Konyaspor vs. Gaziantep FK: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7503520",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "81422203355758559624823478734232333146096580090121558760248758248186212578466",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796466600,
-   "q": "Konyaspor vs. Gaziantep FK: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7391095",
@@ -18650,32 +18611,6 @@
    "touched": 0
   },
   {
-   "id": "7271206",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 1,
-   "token": "59387496873203414753789059612815998882718977661401518542948458153946580936503",
-   "px": 0.957,
-   "tick": 0.001,
-   "ts": 1796436063,
-   "end_ts": 1796425200,
-   "q": "Jacksonville State vs. Liberty: O/U 59.5",
-   "touched": null
-  },
-  {
-   "id": "7433088",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "63199296819963986104784477816117781675110574374602677868580846407930097078522",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796436063,
-   "end_ts": 1796446740,
-   "q": "Will Trump say \"Tomahawk\" during his Reagan National Defense Forum keynote?",
-   "touched": null
-  },
-  {
    "id": "7282291",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18686,7 +18621,7 @@
    "ts": 1796436063,
    "end_ts": 1796468400,
    "q": "Spread: FK Obolon Kyiv (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7282308",
@@ -18699,7 +18634,7 @@
    "ts": 1796436063,
    "end_ts": 1796468400,
    "q": "FK Karpaty Lviv vs. FK Obolon Kyiv: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7397486",
@@ -18712,7 +18647,7 @@
    "ts": 1796436063,
    "end_ts": 1796482800,
    "q": "1st Half Spread: Ipswich Town FC (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398762",
@@ -18725,7 +18660,7 @@
    "ts": 1796436063,
    "end_ts": 1796491800,
    "q": "Villarreal CF vs. Real Sociedad de Fútbol: O/U 0.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7399355",
@@ -18738,7 +18673,7 @@
    "ts": 1796436063,
    "end_ts": 1796491800,
    "q": "Eintracht Frankfurt vs. SV Werder Bremen: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7403062",
@@ -18751,7 +18686,7 @@
    "ts": 1796436063,
    "end_ts": 1796499900,
    "q": "AS Monaco FC vs. Angers SCO: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7289438",
@@ -18764,7 +18699,7 @@
    "ts": 1796436063,
    "end_ts": 1796522400,
    "q": "Wellington Phoenix FC vs. Adelaide United FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7289439",
@@ -18777,7 +18712,7 @@
    "ts": 1796436063,
    "end_ts": 1796522400,
    "q": "Wellington Phoenix FC vs. Adelaide United FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7593700",
@@ -18790,7 +18725,7 @@
    "ts": 1796436063,
    "end_ts": 1796517000,
    "q": "Spread: Columbus Crew (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7593712",
@@ -18803,7 +18738,7 @@
    "ts": 1796436063,
    "end_ts": 1796517000,
    "q": "New England Revolution vs. Columbus Crew: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7465607",
@@ -22378,6 +22313,32 @@
    "ts": 1796479262,
    "end_ts": 1796586300,
    "q": "AC Milan vs. Parma Calcio 1913: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7558448",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "902948140162843266136509259457836291643216950404585691394905604900702388225",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796480799,
+   "end_ts": 1796515200,
+   "q": "Spread: América de Cali (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7596162",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "755715182964911625662010394779798054043334295368376281346158047927451254785",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796480799,
+   "end_ts": 1796533200,
+   "q": "Will XRP reach $0.90 on December 5?",
    "touched": null
   }
  ]
