@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.8 de 28 | corridas: 527
-- Capital inicial: $1,000.00 | valor actual: $935.92 | P&L: $-64.08 (-6.41%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.8 de 28 | corridas: 528
+- Capital inicial: $1,000.00 | valor actual: $935.81 | P&L: $-64.19 (-6.42%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $808.91 (11) | en posiciones: $127.78 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1066 colocadas, 462 llenadas, 470 tocadas sin llenarse (sorteo 30%), 123 expiradas
+- Ordenes virtuales: 1068 colocadas, 462 llenadas, 472 tocadas sin llenarse (sorteo 30%), 123 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,28 +35,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $37.62 | 98.2c | 98.2c | deportes_previo |  | Spread: Persijap Jepara (-2.5) |
+| $37.62 | 98.2c | 97.9c | deportes_previo |  | Spread: Persijap Jepara (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 28824 | abiertas: 2990 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 28870 | abiertas: 3031 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7566 | 98.81c | 98.97% | +0.16 pts | -0.06 a +0.39 | 78 |
-| clima_cierre | tocadas | 7062 | 98.83c | 98.90% | +0.07 pts | -0.18 a +0.31 | 78 |
-| cripto_cierre | todas | 3511 | 98.53c | 98.18% | -0.35 pts | -0.79 a +0.09 | 64 |
-| cripto_cierre | tocadas | 3186 | 98.59c | 97.99% | -0.60 pts | -1.08 a -0.12 | 64 |
-| deportes_previo | todas | 13288 | 98.07c | 97.32% | -0.74 pts | -1.01 a -0.48 | 377 |
-| deportes_previo | tocadas | 12958 | 98.10c | 97.30% | -0.80 pts | -1.08 a -0.53 | 371 |
-| otros_cierre | todas | 3957 | 99.00c | 98.74% | -0.26 pts | -0.61 a +0.08 | 50 |
-| otros_cierre | tocadas | 3445 | 98.92c | 98.55% | -0.37 pts | -0.77 a +0.03 | 50 |
+| clima_cierre | todas | 7569 | 98.80c | 98.97% | +0.16 pts | -0.06 a +0.39 | 78 |
+| clima_cierre | tocadas | 7065 | 98.83c | 98.90% | +0.07 pts | -0.18 a +0.31 | 78 |
+| cripto_cierre | todas | 3518 | 98.53c | 98.10% | -0.43 pts | -0.88 a +0.02 | 67 |
+| cripto_cierre | tocadas | 3193 | 98.59c | 97.90% | -0.69 pts | -1.19 a -0.20 | 67 |
+| deportes_previo | todas | 13323 | 98.07c | 97.33% | -0.74 pts | -1.01 a -0.47 | 377 |
+| deportes_previo | tocadas | 12989 | 98.11c | 97.31% | -0.80 pts | -1.07 a -0.52 | 371 |
+| otros_cierre | todas | 3958 | 99.00c | 98.74% | -0.26 pts | -0.61 a +0.09 | 50 |
+| otros_cierre | tocadas | 3446 | 98.92c | 98.55% | -0.37 pts | -0.77 a +0.03 | 50 |
 | post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
 | post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
-| TOTAL | todas | 28824 | 98.37c | 97.99% | -0.38 pts | -0.54 a -0.22 | 600 |
-| TOTAL | tocadas | 27080 | 98.39c | 97.89% | -0.50 pts | -0.67 a -0.34 | 594 |
+| TOTAL | todas | 28870 | 98.37c | 97.99% | -0.39 pts | -0.55 a -0.23 | 603 |
+| TOTAL | tocadas | 27122 | 98.39c | 97.88% | -0.51 pts | -0.68 a -0.34 | 597 |
 
 Peores casos del registro sombra:
 
