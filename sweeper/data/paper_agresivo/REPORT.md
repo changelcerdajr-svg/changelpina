@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.6 de 28 | corridas: 521
-- Capital inicial: $1,000.00 | valor actual: $933.54 | P&L: $-66.46 (-6.65%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $579.77 (8) | en posiciones: $354.60 (5)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.6 de 28 | corridas: 522
+- Capital inicial: $1,000.00 | valor actual: $932.65 | P&L: $-67.35 (-6.74%)
+- Efectivo libre: $1.28 | en ordenes abiertas: $671.87 (9) | en posiciones: $261.31 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1055 colocadas, 460 llenadas, 465 tocadas sin llenarse (sorteo 30%), 122 expiradas
+- Ordenes virtuales: 1058 colocadas, 460 llenadas, 467 tocadas sin llenarse (sorteo 30%), 122 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -15,9 +15,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 115 | 98.84c | 100.00% | 96.8-100.0% | +1.16 pts | $+89.68 | 0.15 |
 | deportes_previo | 247 | 97.96c | 96.86% | 94.8-98.9% | -1.11 pts | $-207.53 | 0.23 |
-| otros_cierre | 81 | 99.48c | 100.00% | 95.5-100.0% | +0.52 pts | $+28.04 | 0.91 |
+| otros_cierre | 82 | 99.49c | 100.00% | 95.5-100.0% | +0.51 pts | $+28.13 | 0.90 |
 | post_fin_90_97 | 7 | 95.40c | 100.00% | 64.6-100.0% | +4.60 pts | $+16.23 | 0.62 |
-| TOTAL | 455 | 98.40c | 98.21% | 97.2-99.4% | -0.20 pts | $-65.63 | 0.35 |
+| TOTAL | 456 | 98.41c | 98.21% | 97.2-99.4% | -0.19 pts | $-65.54 | 0.34 |
 
 ## Peores casos
 
@@ -35,31 +35,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $93.34 | 98.9c | 98.9c | deportes_previo |  | Spread: JEF United Ichihara Chiba (-2.5) |
-| $36.85 | 98.0c | 98.0c | deportes_previo |  | JEF United Ichihara Chiba vs. Kashima Antlers: O/U 6.5 |
+| $93.34 | 98.9c | 97.9c | deportes_previo |  | Spread: JEF United Ichihara Chiba (-2.5) |
+| $36.85 | 98.0c | 97.9c | deportes_previo |  | JEF United Ichihara Chiba vs. Kashima Antlers: O/U 6.5 |
 | $40.96 | 99.5c | 99.4c | otros_cierre |  | Manchester City punishment announced by December 4? |
-| $93.29 | 99.9c | 99.9c | otros_cierre |  | Will Trump say "Dictator" during his Reagan National Defense Forum keynote? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 28512 | abiertas: 2898 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 28576 | abiertas: 2903 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7475 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.38 | 78 |
-| clima_cierre | tocadas | 6975 | 98.83c | 98.88% | +0.06 pts | -0.19 a +0.30 | 78 |
-| cripto_cierre | todas | 3490 | 98.53c | 98.25% | -0.28 pts | -0.71 a +0.15 | 61 |
+| clima_cierre | todas | 7490 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.39 | 78 |
+| clima_cierre | tocadas | 6990 | 98.83c | 98.88% | +0.06 pts | -0.19 a +0.30 | 78 |
+| cripto_cierre | todas | 3492 | 98.53c | 98.25% | -0.28 pts | -0.71 a +0.16 | 61 |
 | cripto_cierre | tocadas | 3167 | 98.59c | 98.07% | -0.52 pts | -0.99 a -0.05 | 61 |
-| deportes_previo | todas | 13110 | 98.07c | 97.29% | -0.78 pts | -1.05 a -0.51 | 377 |
-| deportes_previo | tocadas | 12787 | 98.10c | 97.27% | -0.84 pts | -1.12 a -0.56 | 371 |
-| otros_cierre | todas | 3935 | 99.00c | 98.73% | -0.27 pts | -0.62 a +0.07 | 50 |
-| otros_cierre | tocadas | 3425 | 98.92c | 98.54% | -0.38 pts | -0.78 a +0.02 | 50 |
+| deportes_previo | todas | 13144 | 98.07c | 97.30% | -0.78 pts | -1.05 a -0.50 | 377 |
+| deportes_previo | tocadas | 12820 | 98.11c | 97.27% | -0.83 pts | -1.11 a -0.56 | 371 |
+| otros_cierre | todas | 3948 | 99.00c | 98.73% | -0.27 pts | -0.61 a +0.08 | 50 |
+| otros_cierre | tocadas | 3436 | 98.92c | 98.54% | -0.37 pts | -0.77 a +0.03 | 50 |
 | post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
 | post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
-| TOTAL | todas | 28512 | 98.37c | 97.98% | -0.39 pts | -0.55 a -0.23 | 597 |
-| TOTAL | tocadas | 26783 | 98.39c | 97.87% | -0.52 pts | -0.69 a -0.35 | 591 |
+| TOTAL | todas | 28576 | 98.37c | 97.99% | -0.39 pts | -0.55 a -0.23 | 597 |
+| TOTAL | tocadas | 26842 | 98.39c | 97.88% | -0.51 pts | -0.68 a -0.34 | 591 |
 
 Peores casos del registro sombra:
 
@@ -76,4 +75,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 455 operaciones cerradas en 21.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 456 operaciones cerradas en 21.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
