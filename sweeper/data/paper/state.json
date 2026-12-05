@@ -1,71 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 320.2451,
+ "cash": 423.4874,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7560215-1796382072",
-   "id": "7560215",
-   "q": "Will the US national average gas price be between $3.4800 and $3.4899 on December 4?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1500947",
-   "side": 1,
-   "token": "1112943755548711756745368929202015510982822292373548799517961621348162732289",
-   "px": 0.988,
-   "tick": 0.001,
-   "mid": 0.988,
-   "bid": 0.977,
-   "ask": 0.999,
-   "shares": 52.4676,
-   "cost": 51.8379,
-   "ts": 1796382072.29781,
-   "end_ts": 1796396400.0,
-   "hours": 3.98,
-   "liq": 1056
-  },
-  {
-   "oid": "7527651-1796396470",
-   "id": "7527651",
-   "q": "Will the highest temperature in New York City be between 54-55°F on December 4?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1493914",
-   "side": 1,
-   "token": "1158453093850811667789447830174189969714461627991092377601536583451862369281",
-   "px": 0.955,
-   "tick": 0.001,
-   "mid": 0.955,
-   "bid": 0.95,
-   "ask": 0.96,
-   "shares": 54.0947,
-   "cost": 51.6605,
-   "ts": 1796396470.73513,
-   "end_ts": 1796385600.0,
-   "hours": -3.02,
-   "liq": 1175
-  },
-  {
-   "oid": "7527918-1796400068",
-   "id": "7527918",
-   "q": "Will the highest temperature in Chicago be between 60-61°F on December 4?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1493928",
-   "side": 1,
-   "token": "1260502403456828164317360170683740677214174935880966038770181576634576930305",
-   "px": 0.96,
-   "tick": 0.01,
-   "mid": 0.96,
-   "bid": 0.95,
-   "ask": 0.97,
-   "shares": 53.9427,
-   "cost": 51.785,
-   "ts": 1796400068.693192,
-   "end_ts": 1796385600.0,
-   "hours": -4.02,
-   "liq": 1224
-  },
   {
    "oid": "7557716-1796410866",
    "id": "7557716",
@@ -275,6 +212,27 @@
    "end_ts": 1796446799.999,
    "hours": 6.44,
    "liq": 1403
+  },
+  {
+   "oid": "7389625-1796428870",
+   "id": "7389625",
+   "q": "Will Trump's approval rating be between 38.0 and 38.4 on December 4, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1467586",
+   "side": 0,
+   "token": "33754965075757250127672614685342748888058567211422882605361623787660397715483",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.99,
+   "ask": 1,
+   "shares": 52.3026,
+   "cost": 52.0411,
+   "ts": 1796428870.02477,
+   "end_ts": 1796446740.0,
+   "hours": 4.96,
+   "liq": 2153
   }
  ],
  "positions": [
@@ -13274,13 +13232,26 @@
    "placed": 0,
    "shadow_open": 656,
    "shadow_closed": 61
+  },
+  {
+   "ts": "2026-12-05T00:01:48Z",
+   "equity": 1040.82,
+   "cash": 423.49,
+   "orders": 11,
+   "positions": 1,
+   "closed": 194,
+   "scanned": 12882,
+   "candidates": 258,
+   "placed": 1,
+   "shadow_open": 633,
+   "shadow_closed": 30
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 889,
+  "placed": 890,
   "filled": 195,
-  "expired": 207,
+  "expired": 210,
   "touched_not_filled": 474
  },
  "shadow": [
@@ -13610,58 +13581,6 @@
    "touched": 0
   },
   {
-   "id": "7443620",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "83099405255147651964039686324354017108482010830836181256392005546749669430396",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796310072,
-   "end_ts": 1796412600,
-   "q": "Zaglebie Lubin vs. Wisla Krakow: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7490355",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "93451636623003944228045285929665036066051416250702674681828457995106020574296",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796310072,
-   "end_ts": 1796412600,
-   "q": "Spread: UC Sampdoria (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7490368",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "51120399369855085969647634497745112865343965204533617025216976139344872619366",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796310072,
-   "end_ts": 1796412600,
-   "q": "Pisa SC vs. UC Sampdoria: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7490369",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "44971887290490909861861400837010331700756534272735994415179857327525664077775",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796310072,
-   "end_ts": 1796412600,
-   "q": "Pisa SC vs. UC Sampdoria: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7389698",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13698,45 +13617,6 @@
    "ts": 1796313670,
    "end_ts": 1796415300,
    "q": "Sporting CP vs. CS Marítimo: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7443621",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "100229071561245174695319438218346553912955967646046960507269862157712497203594",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796313670,
-   "end_ts": 1796412600,
-   "q": "Zaglebie Lubin vs. Wisla Krakow: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7490370",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "110309579693976567767342270777007422179590262868226469327270829164425844457031",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796313670,
-   "end_ts": 1796412600,
-   "q": "Pisa SC vs. UC Sampdoria: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7443622",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "11918801083663002399363244631505402231442014032173400360188559471196561662914",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796317283,
-   "end_ts": 1796412600,
-   "q": "Zaglebie Lubin vs. Wisla Krakow: O/U 8.5",
    "touched": 1
   },
   {
@@ -14091,19 +13971,6 @@
    "touched": 0
   },
   {
-   "id": "7238546",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95181311804630917871522036301841214654710403412061858148557482019408280714517",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796346094,
-   "end_ts": 1796412600,
-   "q": "Spread: Wimborne Town FC (-1.5)",
-   "touched": 0
-  },
-  {
    "id": "7423306",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14364,97 +14231,6 @@
    "touched": 0
   },
   {
-   "id": "7238514",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "30950248945369282281605323913016090841556316656896489328196577473574379625752",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796413500,
-   "q": "Spread: Milton Keynes Dons FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7401483",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "107273507155723648245762960745000360396704887783541258024024940527209293805747",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796412600,
-   "q": "Spread: Vis Pesaro 1898 (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7413527",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "36104157843474965369063335966782659456785805201059569561225553204415748167305",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796410800,
-   "q": "Spread: Vitesse Arnhem (-3.5)",
-   "touched": 0
-  },
-  {
-   "id": "7413528",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "658168645098243127863141582340309147242462968990902119607297132801810417873",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796410800,
-   "q": "Spread: VVV Venlo (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7413540",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "53714393539139645804941755815731179474080333145539940317586429955511146795587",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796410800,
-   "q": "Vitesse Arnhem vs. VVV Venlo: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7417411",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1058691569621116586673588343717021150855027066667782079766859312091425954678",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796413500,
-   "q": "Spread: Woking FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7443609",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "89850855182034005562896221591213519535886093659683783013880151222900996671232",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796360468,
-   "end_ts": 1796412600,
-   "q": "Spread: Wisla Krakow (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "7389693",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14689,58 +14465,6 @@
    "touched": 0
   },
   {
-   "id": "7238513",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "69381475369172144989619288301490167995188677147949411016046393326807969427360",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796413500,
-   "q": "Spread: Wycombe Wanderers FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7401496",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "36520397973037212045522556285486113440836789834638698442800518073946977791656",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796412600,
-   "q": "US Livorno 1915 vs. Vis Pesaro 1898: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7401522",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "82538027138521727348467365242057727994847987096494995299303963409847527559832",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796412600,
-   "q": "Spread: AC Lumezzane (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7490357",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23780715232424556756985034146403684609673101999204937140948991736021656087651",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796364011,
-   "end_ts": 1796412600,
-   "q": "Spread: UC Sampdoria (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "7405723",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -14882,19 +14606,6 @@
    "end_ts": 1796466600,
    "q": "Konyaspor vs. Gaziantep FK: O/U 8.5",
    "touched": 0
-  },
-  {
-   "id": "7401443",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "21641331777058444231847201824217835980011814454638524444107329029509971181566",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796367672,
-   "end_ts": 1796412600,
-   "q": "Spread: ASD Sorrento 1945 (-2.5)",
-   "touched": 1
   },
   {
    "id": "7405734",
@@ -15116,32 +14827,6 @@
    "end_ts": 1796468400,
    "q": "FC Porto B vs. Academica de Coimbra: O/U 7.5",
    "touched": 0
-  },
-  {
-   "id": "7417423",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "108616010462872026441906977906796360330861567711875320946546342815477477162604",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796371267,
-   "end_ts": 1796413500,
-   "q": "Wealdstone FC vs. Woking FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7417424",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "97681493505785771320683488758839205774040405581784482880344950063820180563464",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796371267,
-   "end_ts": 1796413500,
-   "q": "Wealdstone FC vs. Woking FC: O/U 8.5",
-   "touched": 1
   },
   {
    "id": "7405724",
@@ -16106,19 +15791,6 @@
    "touched": 1
   },
   {
-   "id": "7238526",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "18690852614910985297607775271887762602068714361050549276122291609403295218425",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796378467,
-   "end_ts": 1796413500,
-   "q": "Wycombe Wanderers FC vs. Milton Keynes Dons FC: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7402875",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -16379,71 +16051,6 @@
    "touched": 0
   },
   {
-   "id": "7567541",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1139346371633525555867299049698178156695065446421771937077979533811841499905",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1796382072,
-   "end_ts": 1796403601,
-   "q": "Will MrBeast's next video get between 110 and 111 million views on day 6?",
-   "touched": null
-  },
-  {
-   "id": "7413679",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "112045728635250736856593017098461346893897025418339996811566412043958753797581",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796382072,
-   "end_ts": 1796410800,
-   "q": "Spread: Jong AZ Alkmaar (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7413758",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "76156892154721552735761381695774531409977579407214472483722685786839311339102",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796382072,
-   "end_ts": 1796410800,
-   "q": "Spread: MVV Maastricht (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7413778",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "85934792511514935507590958453220186541953849426784430104459448387776430919718",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796382072,
-   "end_ts": 1796410800,
-   "q": "MVV Maastricht vs. FC Dordrecht: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7405169",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "69203844022527838506579522782226596024301484505945590065692327300724608013705",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1796382072,
-   "end_ts": 1796418000,
-   "q": "Will Alphabet Inc. (GOOGL) hit (LOW) $255 Week of November 30 2026?",
-   "touched": null
-  },
-  {
    "id": "7338795",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16454,7 +16061,7 @@
    "ts": 1796382072,
    "end_ts": 1796468400,
    "q": "FK LNZ Cherkasy vs. FK Kolos Kovalivka: O/U 5.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7488623",
@@ -16467,7 +16074,7 @@
    "ts": 1796382072,
    "end_ts": 1796478300,
    "q": "KS Cracovia Krakow vs. Widzew Lodz: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7503455",
@@ -16480,7 +16087,7 @@
    "ts": 1796382072,
    "end_ts": 1796475600,
    "q": "Spread: Alanyaspor (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7517932",
@@ -16493,7 +16100,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Cesena FC vs. Carrarese Calcio: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7517933",
@@ -16506,7 +16113,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Cesena FC vs. Carrarese Calcio: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7517934",
@@ -16519,7 +16126,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Cesena FC vs. Carrarese Calcio: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7517969",
@@ -16532,7 +16139,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Mantova 1911 vs. Ascoli Calcio 1898 FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7517970",
@@ -16545,7 +16152,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Mantova 1911 vs. Ascoli Calcio 1898 FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7517971",
@@ -16558,7 +16165,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Mantova 1911 vs. Ascoli Calcio 1898 FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7517991",
@@ -16571,7 +16178,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Spread: SS Arezzo (-1.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7517993",
@@ -16584,7 +16191,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Spread: SS Arezzo (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7518006",
@@ -16597,7 +16204,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Modena FC 2018 vs. SS Arezzo: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7518007",
@@ -16610,7 +16217,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Modena FC 2018 vs. SS Arezzo: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7518008",
@@ -16623,7 +16230,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "Modena FC 2018 vs. SS Arezzo: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7534302",
@@ -16636,7 +16243,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "SK Sigma Olomouc vs. SK Artis Brno: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7534303",
@@ -16649,7 +16256,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "SK Sigma Olomouc vs. SK Artis Brno: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7534304",
@@ -16662,7 +16269,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "SK Sigma Olomouc vs. SK Artis Brno: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7534340",
@@ -16675,7 +16282,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "FC Slovan Liberec vs. FC Zbrojovka Brno: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7534386",
@@ -16688,7 +16295,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "1. FC Slovácko vs. FK Jablonec: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7534387",
@@ -16701,7 +16308,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "1. FC Slovácko vs. FK Jablonec: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7534388",
@@ -16714,7 +16321,7 @@
    "ts": 1796382072,
    "end_ts": 1796479200,
    "q": "1. FC Slovácko vs. FK Jablonec: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7396876",
@@ -16727,7 +16334,7 @@
    "ts": 1796382072,
    "end_ts": 1796483700,
    "q": "Rayo Vallecano de Madrid vs. Levante UD: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7396877",
@@ -16740,7 +16347,7 @@
    "ts": 1796382072,
    "end_ts": 1796483700,
    "q": "Rayo Vallecano de Madrid vs. Levante UD: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7397062",
@@ -16753,7 +16360,7 @@
    "ts": 1796382072,
    "end_ts": 1796487300,
    "q": "Lille OSC vs. AJ Auxerre: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7398212",
@@ -16766,7 +16373,7 @@
    "ts": 1796382072,
    "end_ts": 1796490000,
    "q": "Spread: Frosinone Calcio (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398214",
@@ -16779,7 +16386,7 @@
    "ts": 1796382072,
    "end_ts": 1796490000,
    "q": "Spread: Frosinone Calcio (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7398220",
@@ -16792,7 +16399,7 @@
    "ts": 1796382072,
    "end_ts": 1796490000,
    "q": "Frosinone Calcio vs. FC Internazionale Milano: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398228",
@@ -16805,7 +16412,7 @@
    "ts": 1796382072,
    "end_ts": 1796490000,
    "q": "Frosinone Calcio vs. FC Internazionale Milano: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7399045",
@@ -16818,7 +16425,7 @@
    "ts": 1796382072,
    "end_ts": 1796490000,
    "q": "Frosinone Calcio vs. FC Internazionale Milano: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7415919",
@@ -16831,7 +16438,7 @@
    "ts": 1796382072,
    "end_ts": 1796484600,
    "q": "Spread: CD Nacional (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7415929",
@@ -16844,7 +16451,7 @@
    "ts": 1796382072,
    "end_ts": 1796484600,
    "q": "CD Nacional vs. Sport Lisboa e Benfica: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7415936",
@@ -16857,7 +16464,7 @@
    "ts": 1796382072,
    "end_ts": 1796484600,
    "q": "CD Nacional vs. Sport Lisboa e Benfica: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7415937",
@@ -16870,7 +16477,7 @@
    "ts": 1796382072,
    "end_ts": 1796484600,
    "q": "CD Nacional vs. Sport Lisboa e Benfica: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7430190",
@@ -16883,33 +16490,7 @@
    "ts": 1796382072,
    "end_ts": 1796484300,
    "q": "Al Dhafra SSC vs. Baniyas Club: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7238563",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "17890873903304281229083967070414856461710046762664501799192433383678516068699",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796385668,
-   "end_ts": 1796412600,
-   "q": "Wimborne Town FC vs. Bradford City AFC: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7401533",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "43777935028016532220962428427085071467636275315768724385177708378749692627889",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796385668,
-   "end_ts": 1796412600,
-   "q": "Pro Vercelli 1892 vs. AC Lumezzane: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405731",
@@ -16922,7 +16503,7 @@
    "ts": 1796385668,
    "end_ts": 1796421600,
    "q": "Will Silver (XAGUSD) hit (LOW) $41 Week of November 30 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7502188",
@@ -16935,7 +16516,7 @@
    "ts": 1796385668,
    "end_ts": 1796434200,
    "q": "Spread: CS Huancayo (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7542108",
@@ -16948,7 +16529,7 @@
    "ts": 1796385668,
    "end_ts": 1796446799,
    "q": "Max Mcintyre vs. Francis Waitai",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7570236",
@@ -16961,7 +16542,7 @@
    "ts": 1796385668,
    "end_ts": 1796446800,
    "q": "Will Ethereum dip to $1,350 on December 4?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7282306",
@@ -16974,7 +16555,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "FK Karpaty Lviv vs. FK Obolon Kyiv: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7282307",
@@ -16987,7 +16568,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "FK Karpaty Lviv vs. FK Obolon Kyiv: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7338744",
@@ -17000,7 +16581,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "Spread: FK Epitsentr Dunaivtsi (-1.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7338759",
@@ -17013,7 +16594,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "FK Polissia vs. FK Epitsentr Dunaivtsi: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7338760",
@@ -17026,7 +16607,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "FK Polissia vs. FK Epitsentr Dunaivtsi: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7338796",
@@ -17039,7 +16620,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "FK LNZ Cherkasy vs. FK Kolos Kovalivka: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7461855",
@@ -17052,7 +16633,7 @@
    "ts": 1796385668,
    "end_ts": 1796468400,
    "q": "Spread: FC Penafiel (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7397049",
@@ -17065,7 +16646,7 @@
    "ts": 1796385668,
    "end_ts": 1796487300,
    "q": "Spread: AJ Auxerre (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7397063",
@@ -17078,7 +16659,7 @@
    "ts": 1796385668,
    "end_ts": 1796487300,
    "q": "Lille OSC vs. AJ Auxerre: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7397064",
@@ -17091,7 +16672,7 @@
    "ts": 1796385668,
    "end_ts": 1796487300,
    "q": "Lille OSC vs. AJ Auxerre: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398369",
@@ -17104,7 +16685,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Spread: Nottingham Forest FC (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7398370",
@@ -17117,7 +16698,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Spread: Brighton & Hove Albion FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398381",
@@ -17130,7 +16711,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Nottingham Forest FC vs. Brighton & Hove Albion FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398382",
@@ -17143,7 +16724,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Nottingham Forest FC vs. Brighton & Hove Albion FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7398563",
@@ -17156,7 +16737,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Spread: SV Werder Bremen (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398579",
@@ -17169,7 +16750,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Eintracht Frankfurt vs. SV Werder Bremen: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398580",
@@ -17182,7 +16763,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Eintracht Frankfurt vs. SV Werder Bremen: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398757",
@@ -17195,7 +16776,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Spread: Real Sociedad de Fútbol (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398769",
@@ -17208,7 +16789,7 @@
    "ts": 1796385668,
    "end_ts": 1796491800,
    "q": "Villarreal CF vs. Real Sociedad de Fútbol: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7461640",
@@ -17221,7 +16802,7 @@
    "ts": 1796385668,
    "end_ts": 1796486400,
    "q": "TSV Hartberg vs. Grazer AK 1902: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7461641",
@@ -17234,7 +16815,7 @@
    "ts": 1796385668,
    "end_ts": 1796486400,
    "q": "TSV Hartberg vs. Grazer AK 1902: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7462412",
@@ -17247,7 +16828,7 @@
    "ts": 1796385668,
    "end_ts": 1796488200,
    "q": "LKP Motor Lublin vs. KKS Lech Poznan: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477291",
@@ -17260,7 +16841,7 @@
    "ts": 1796385668,
    "end_ts": 1796484600,
    "q": "PFC CSKA Sofia vs. FK Septemvri Sofia: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477292",
@@ -17273,7 +16854,7 @@
    "ts": 1796385668,
    "end_ts": 1796484600,
    "q": "PFC CSKA Sofia vs. FK Septemvri Sofia: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7510237",
@@ -17286,7 +16867,7 @@
    "ts": 1796385668,
    "end_ts": 1796486400,
    "q": "Aarhus GF vs. Randers FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7514177",
@@ -17299,7 +16880,7 @@
    "ts": 1796385668,
    "end_ts": 1796483700,
    "q": "CE Sabadell FC vs. SD Eibar: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7514178",
@@ -17312,7 +16893,7 @@
    "ts": 1796385668,
    "end_ts": 1796483700,
    "q": "CE Sabadell FC vs. SD Eibar: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7514179",
@@ -17325,7 +16906,7 @@
    "ts": 1796385668,
    "end_ts": 1796483700,
    "q": "CE Sabadell FC vs. SD Eibar: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7517895",
@@ -17338,7 +16919,7 @@
    "ts": 1796385668,
    "end_ts": 1796487300,
    "q": "Calcio Padova vs. L.R. Vicenza: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7517896",
@@ -17351,7 +16932,7 @@
    "ts": 1796385668,
    "end_ts": 1796487300,
    "q": "Calcio Padova vs. L.R. Vicenza: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7517897",
@@ -17364,7 +16945,7 @@
    "ts": 1796385668,
    "end_ts": 1796487300,
    "q": "Calcio Padova vs. L.R. Vicenza: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7533312",
@@ -17377,7 +16958,7 @@
    "ts": 1796385668,
    "end_ts": 1796490000,
    "q": "MŠK Žilina vs. FC Spartak Trnava: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7536223",
@@ -17390,7 +16971,7 @@
    "ts": 1796385668,
    "end_ts": 1796486400,
    "q": "Rams Başakşehir FK vs. Fenerbahçe SK: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7536224",
@@ -17403,7 +16984,7 @@
    "ts": 1796385668,
    "end_ts": 1796486400,
    "q": "Rams Başakşehir FK vs. Fenerbahçe SK: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7528225",
@@ -21810,6 +21391,97 @@
    "ts": 1796425266,
    "end_ts": 1796517000,
    "q": "Cade Cunningham: Assists O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7566034",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "644877528980443775082147171180374689430911718378045319743049258513484218369",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796432400,
+   "q": "Ethereum Up or Down - December 4, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7566036",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "739646418391219978099704987635468950640413864637421194622938473287301201921",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796432400,
+   "q": "Bitcoin Up or Down - December 4, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7389625",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "33754965075757250127672614685342748888058567211422882605361623787660397715483",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796446740,
+   "q": "Will Trump's approval rating be between 38.0 and 38.4 on December 4, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7425126",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "30194030861940996512105426022546144660610834137589433082440566597305987062222",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796490000,
+   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7425154",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "77036063111391490398409675631885331958354302664664797981394323138220442750815",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796490000,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7582827",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "785114465137042396007163517102433403030407934184028482963577024751530409985",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796497200,
+   "q": "AZ vs. PSV: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7350041",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "82721093639823811308132942384697021500473866093444664080500829816607033613067",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796428870,
+   "end_ts": 1796515200,
+   "q": "Will Keegan Bradley win the 2026 Hero World Challenge?",
    "touched": null
   }
  ]
