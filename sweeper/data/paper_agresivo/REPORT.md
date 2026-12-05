@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.8 de 28 | corridas: 528
-- Capital inicial: $1,000.00 | valor actual: $935.81 | P&L: $-64.19 (-6.42%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $808.91 (11) | en posiciones: $127.78 (2)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.9 de 28 | corridas: 529
+- Capital inicial: $1,000.00 | valor actual: $935.46 | P&L: $-64.54 (-6.45%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $673.18 (9) | en posiciones: $263.51 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1068 colocadas, 462 llenadas, 472 tocadas sin llenarse (sorteo 30%), 123 expiradas
+- Ordenes virtuales: 1068 colocadas, 464 llenadas, 472 tocadas sin llenarse (sorteo 30%), 123 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,18 +35,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $37.62 | 98.2c | 97.9c | deportes_previo |  | Spread: Persijap Jepara (-2.5) |
+| $37.62 | 98.2c | 97.0c | deportes_previo |  | Spread: Persijap Jepara (-2.5) |
+| $93.55 | 97.7c | 97.7c | deportes_previo |  | Spread: Gaziantep FK (-2.5) |
+| $42.18 | 99.7c | 99.7c | clima_cierre |  | Stetson Hatters vs. Miami Hurricanes |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 28870 | abiertas: 3031 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 28888 | abiertas: 3061 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7569 | 98.80c | 98.97% | +0.16 pts | -0.06 a +0.39 | 78 |
-| clima_cierre | tocadas | 7065 | 98.83c | 98.90% | +0.07 pts | -0.18 a +0.31 | 78 |
+| clima_cierre | todas | 7587 | 98.81c | 98.97% | +0.17 pts | -0.06 a +0.39 | 78 |
+| clima_cierre | tocadas | 7083 | 98.83c | 98.90% | +0.07 pts | -0.17 a +0.31 | 78 |
 | cripto_cierre | todas | 3518 | 98.53c | 98.10% | -0.43 pts | -0.88 a +0.02 | 67 |
 | cripto_cierre | tocadas | 3193 | 98.59c | 97.90% | -0.69 pts | -1.19 a -0.20 | 67 |
 | deportes_previo | todas | 13323 | 98.07c | 97.33% | -0.74 pts | -1.01 a -0.47 | 377 |
@@ -55,8 +57,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 3446 | 98.92c | 98.55% | -0.37 pts | -0.77 a +0.03 | 50 |
 | post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
 | post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
-| TOTAL | todas | 28870 | 98.37c | 97.99% | -0.39 pts | -0.55 a -0.23 | 603 |
-| TOTAL | tocadas | 27122 | 98.39c | 97.88% | -0.51 pts | -0.68 a -0.34 | 597 |
+| TOTAL | todas | 28888 | 98.38c | 97.99% | -0.39 pts | -0.55 a -0.23 | 603 |
+| TOTAL | tocadas | 27140 | 98.39c | 97.88% | -0.51 pts | -0.68 a -0.34 | 597 |
 
 Peores casos del registro sombra:
 
@@ -73,4 +75,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 460 operaciones cerradas en 21.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 460 operaciones cerradas en 21.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
