@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.0 de 28 | corridas: 580
-- Capital inicial: $1,000.00 | valor actual: $1,043.02 | P&L: $+43.02 (+4.30%)
-- Efectivo libre: $424.03 | en ordenes abiertas: $520.75 (10) | en posiciones: $103.37 (2)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.0 de 28 | corridas: 581
+- Capital inicial: $1,000.00 | valor actual: $1,043.15 | P&L: $+43.15 (+4.31%)
+- Efectivo libre: $424.01 | en ordenes abiertas: $468.63 (9) | en posiciones: $155.52 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 927 colocadas, 199 llenadas, 496 tocadas sin llenarse (sorteo 30%), 222 expiradas
+- Ordenes virtuales: 928 colocadas, 200 llenadas, 497 tocadas sin llenarse (sorteo 30%), 222 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,26 +30,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.04 | 99.6c | 99.5c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 5, 2026? |
+| $52.04 | 99.6c | 99.7c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 5, 2026? |
+| $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10210 | abiertas: 367 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10231 | abiertas: 364 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2790 | 98.71c | 98.96% | +0.25 pts | -0.13 a +0.62 | 29 |
 | cripto_cierre | tocadas | 1889 | 98.53c | 98.46% | -0.07 pts | -0.62 a +0.48 | 29 |
-| deportes_previo | todas | 5517 | 98.31c | 98.45% | +0.14 pts | -0.18 a +0.46 | 95 |
-| deportes_previo | tocadas | 4503 | 98.27c | 98.29% | +0.02 pts | -0.34 a +0.39 | 86 |
+| deportes_previo | todas | 5538 | 98.31c | 98.46% | +0.14 pts | -0.17 a +0.46 | 95 |
+| deportes_previo | tocadas | 4517 | 98.27c | 98.30% | +0.03 pts | -0.34 a +0.39 | 86 |
 | otros_cierre | todas | 1731 | 98.90c | 99.54% | +0.63 pts | +0.31 a +0.96 | 8 |
 | otros_cierre | tocadas | 1090 | 98.72c | 99.27% | +0.55 pts | +0.04 a +1.05 | 8 |
 | post_fin_95_97 | todas | 172 | 95.87c | 93.60% | -2.27 pts | -5.94 a +1.40 | 11 |
 | post_fin_95_97 | tocadas | 148 | 95.91c | 92.57% | -3.34 pts | -7.58 a +0.90 | 11 |
-| TOTAL | todas | 10210 | 98.48c | 98.69% | +0.21 pts | -0.00 a +0.43 | 143 |
-| TOTAL | tocadas | 7630 | 98.35c | 98.36% | +0.01 pts | -0.27 a +0.29 | 134 |
+| TOTAL | todas | 10231 | 98.48c | 98.70% | +0.22 pts | -0.00 a +0.43 | 143 |
+| TOTAL | tocadas | 7644 | 98.35c | 98.36% | +0.01 pts | -0.27 a +0.29 | 134 |
 
 Peores casos del registro sombra:
 

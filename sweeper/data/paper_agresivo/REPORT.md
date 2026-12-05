@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.4 de 28 | corridas: 543
-- Capital inicial: $1,000.00 | valor actual: $899.55 | P&L: $-100.45 (-10.05%)
-- Efectivo libre: $3.95 | en ordenes abiertas: $331.50 (4) | en posiciones: $605.01 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.4 de 28 | corridas: 544
+- Capital inicial: $1,000.00 | valor actual: $896.86 | P&L: $-103.14 (-10.31%)
+- Efectivo libre: $3.95 | en ordenes abiertas: $241.86 (3) | en posiciones: $694.64 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1094 colocadas, 473 llenadas, 486 tocadas sin llenarse (sorteo 30%), 131 expiradas
+- Ordenes virtuales: 1094 colocadas, 474 llenadas, 486 tocadas sin llenarse (sorteo 30%), 131 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,30 +40,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $91.20 | 95.0c | 95.0c | deportes_previo |  | Spread: GKS Katowice (-2.5) |
 | $89.11 | 97.9c | 99.2c | deportes_previo |  | Spread: SD Aucas (-3.5) |
 | $42.18 | 99.7c | 99.5c | clima_cierre |  | Stetson Hatters vs. Miami Hurricanes |
-| $78.48 | 99.0c | 66.1c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
-| $29.55 | 97.9c | 97.3c | clima_cierre |  | Maple Leafs vs. Hurricanes: O/U 2.5 |
+| $89.63 | 96.7c | 96.7c | deportes_previo |  | Texas State Bobcats vs. Houston Cougars |
+| $78.48 | 99.0c | 62.6c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
+| $29.55 | 97.9c | 97.4c | clima_cierre |  | Maple Leafs vs. Hurricanes: O/U 2.5 |
 | $66.29 | 99.7c | 98.5c | otros_cierre |  | Google Year in Search 2026 released by December 5? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 29908 | abiertas: 2795 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 29981 | abiertas: 2752 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7764 | 98.81c | 98.96% | +0.15 pts | -0.08 a +0.37 | 81 |
-| clima_cierre | tocadas | 7257 | 98.83c | 98.88% | +0.05 pts | -0.19 a +0.29 | 81 |
-| cripto_cierre | todas | 3651 | 98.52c | 97.75% | -0.77 pts | -1.25 a -0.29 | 82 |
-| cripto_cierre | tocadas | 3314 | 98.59c | 97.53% | -1.06 pts | -1.59 a -0.54 | 82 |
-| deportes_previo | todas | 13933 | 98.07c | 97.34% | -0.73 pts | -0.99 a -0.47 | 392 |
-| deportes_previo | tocadas | 13574 | 98.11c | 97.33% | -0.78 pts | -1.05 a -0.51 | 384 |
-| otros_cierre | todas | 4055 | 99.00c | 98.74% | -0.26 pts | -0.60 a +0.08 | 51 |
-| otros_cierre | tocadas | 3541 | 98.93c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
-| post_fin_90_97 | todas | 505 | 94.00c | 93.86% | -0.14 pts | -2.22 a +1.93 | 31 |
+| clima_cierre | todas | 7788 | 98.81c | 98.95% | +0.14 pts | -0.09 a +0.36 | 82 |
+| clima_cierre | tocadas | 7279 | 98.83c | 98.87% | +0.04 pts | -0.20 a +0.28 | 82 |
+| cripto_cierre | todas | 3658 | 98.52c | 97.76% | -0.76 pts | -1.24 a -0.29 | 82 |
+| cripto_cierre | tocadas | 3321 | 98.59c | 97.53% | -1.06 pts | -1.58 a -0.53 | 82 |
+| deportes_previo | todas | 13973 | 98.07c | 97.35% | -0.72 pts | -0.99 a -0.46 | 392 |
+| deportes_previo | tocadas | 13611 | 98.11c | 97.34% | -0.77 pts | -1.04 a -0.51 | 384 |
+| otros_cierre | todas | 4056 | 99.00c | 98.74% | -0.26 pts | -0.60 a +0.08 | 51 |
+| otros_cierre | tocadas | 3542 | 98.93c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
+| post_fin_90_97 | todas | 506 | 94.00c | 93.87% | -0.13 pts | -2.20 a +1.94 | 31 |
 | post_fin_90_97 | tocadas | 432 | 94.07c | 92.82% | -1.25 pts | -3.66 a +1.17 | 31 |
-| TOTAL | todas | 29908 | 98.38c | 97.94% | -0.43 pts | -0.59 a -0.27 | 637 |
-| TOTAL | tocadas | 28118 | 98.39c | 97.84% | -0.55 pts | -0.72 a -0.39 | 629 |
+| TOTAL | todas | 29981 | 98.38c | 97.94% | -0.43 pts | -0.59 a -0.27 | 638 |
+| TOTAL | tocadas | 28185 | 98.39c | 97.84% | -0.55 pts | -0.72 a -0.39 | 630 |
 
 Peores casos del registro sombra:
 
