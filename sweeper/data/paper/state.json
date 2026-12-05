@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 423.8207,
+ "cash": 424.0343,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7433815-1796464867",
-   "id": "7433815",
-   "q": "Will the next Claude Sonnet model (5.6+) be released on December 5, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1475440",
-   "side": 1,
-   "token": "57561942740129165681649865689149225873494826961691628366484407999906315475522",
-   "px": 0.991,
-   "tick": 0.001,
-   "mid": 0.991,
-   "bid": 0.986,
-   "ask": 0.996,
-   "shares": 52.5137,
-   "cost": 52.0411,
-   "ts": 1796464867.865038,
-   "end_ts": 1796533140.0,
-   "hours": 18.96,
-   "liq": 1372
-  },
   {
    "oid": "7425124-1796472064",
    "id": "7425124",
@@ -191,6 +170,48 @@
    "end_ts": 1796533200.0,
    "hours": 6.98,
    "liq": 39432
+  },
+  {
+   "oid": "7338708-1796509247",
+   "id": "7338708",
+   "q": "Spread: FK Kharkiv (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1457183",
+   "side": 1,
+   "token": "85938885694026263990214316801793991164495679432311029796194572849860216877177",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.9825,
+   "bid": 0.975,
+   "ask": 0.99,
+   "shares": 53.1068,
+   "cost": 52.1508,
+   "ts": 1796509247.532754,
+   "end_ts": 1796554800.0,
+   "hours": 12.65,
+   "liq": 1667
+  },
+  {
+   "oid": "7311891-1796509247",
+   "id": "7311891",
+   "q": "Will \"Violent Night 2\" Opening Weekend Box Office be between 10m and 12m?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1453297",
+   "side": 1,
+   "token": "105006772899786349708154688746715193126020402571797516976648188828407453526155",
+   "px": 0.993,
+   "tick": 0.001,
+   "mid": 0.993,
+   "bid": 0.988,
+   "ask": 0.998,
+   "shares": 52.5185,
+   "cost": 52.1508,
+   "ts": 1796509247.532754,
+   "end_ts": 1796558400.0,
+   "hours": 13.65,
+   "liq": 4751
   }
  ],
  "positions": [
@@ -241,31 +262,6 @@
    "liq": 1861,
    "fill_ts": 1796468466.610239,
    "mark": 0.9945,
-   "stuck": false,
-   "disputed": false
-  },
-  {
-   "oid": "7438296-1796472064",
-   "id": "7438296",
-   "q": "Spread: MTK Budapest (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1476068",
-   "side": 1,
-   "token": "5828983654056239286464259748036003822188507861305882792546365788452323108855",
-   "px": 0.992,
-   "tick": 0.001,
-   "mid": 0.992,
-   "bid": 0.985,
-   "ask": 0.999,
-   "shares": 52.4741,
-   "cost": 52.0543,
-   "ts": 1796472064.465077,
-   "end_ts": 1796494500.0,
-   "hours": 6.23,
-   "liq": 1397,
-   "fill_ts": 1796482864.780434,
-   "mark": 0.992,
    "stuck": false,
    "disputed": false
   }
@@ -6100,6 +6096,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-05T18:01:09Z",
    "days": 0.21
+  },
+  {
+   "oid": "7438296-1796472064",
+   "id": "7438296",
+   "q": "Spread: MTK Budapest (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1476068",
+   "side": 1,
+   "token": "5828983654056239286464259748036003822188507861305882792546365788452323108855",
+   "px": 0.992,
+   "tick": 0.001,
+   "mid": 0.992,
+   "bid": 0.985,
+   "ask": 0.999,
+   "shares": 52.4741,
+   "cost": 52.0543,
+   "ts": 1796472064.465077,
+   "end_ts": 1796494500.0,
+   "hours": 6.23,
+   "liq": 1397,
+   "fill_ts": 1796482864.780434,
+   "mark": 0.992,
+   "stuck": false,
+   "disputed": false,
+   "payout": 52.4741,
+   "pnl": 0.4198,
+   "result": 1.0,
+   "closed_ts": "2026-12-05T22:20:48Z",
+   "days": 0.31
   }
  ],
  "runs": [
@@ -13625,13 +13651,26 @@
    "placed": 1,
    "shadow_open": 388,
    "shadow_closed": 46
+  },
+  {
+   "ts": "2026-12-05T22:21:38Z",
+   "equity": 1043.02,
+   "cash": 424.03,
+   "orders": 10,
+   "positions": 2,
+   "closed": 197,
+   "scanned": 17920,
+   "candidates": 137,
+   "placed": 2,
+   "shadow_open": 367,
+   "shadow_closed": 25
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 925,
+  "placed": 927,
   "filled": 199,
-  "expired": 221,
+  "expired": 222,
   "touched_not_filled": 496
  },
  "shadow": [
@@ -14130,97 +14169,6 @@
    "touched": 1
   },
   {
-   "id": "7401323",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "41182530416234334967638799352979979483466982695420206898954592549418597361366",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "Spread: RC Celta de Vigo (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7401325",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "43084438149759783767670491592365539578493793611414796503342883643277717997422",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "Spread: RC Celta de Vigo (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7401332",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "74664245232187245134258696711598137296681604166661725312483465499142475067312",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "FC Barcelona vs. RC Celta de Vigo: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7401340",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23992244163802900141685831811196518628567532538047098325860317694567971724920",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "FC Barcelona vs. RC Celta de Vigo: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7402481",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67384592644495619603060428680148777100425136292063052529797920098376190004274",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "Spread: Brentford FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7402508",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "70368505617621625425504027617071547370893678214306475953412442149317915758627",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "Brentford FC vs. Manchester City FC: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7402511",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "25079694019956450213893286757913474041611625022473558472283537631825332170239",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796392868,
-   "end_ts": 1796500800,
-   "q": "Brentford FC vs. Manchester City FC: O/U 8.5",
-   "touched": 0
-  },
-  {
    "id": "7450868",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14244,45 +14192,6 @@
    "ts": 1796400068,
    "end_ts": 1796490000,
    "q": "NK Slaven Belupo vs. HNK Hajduk Split: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7415889",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "110047791468846699991408903969633964237372594469798521628224738578888409904404",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796403669,
-   "end_ts": 1796493600,
-   "q": "CD Santa Clara vs. FC Porto: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7415873",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "77565155629741602270300930484581659124954747809109644164401140084765638815961",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796407267,
-   "end_ts": 1796493600,
-   "q": "Spread: CD Santa Clara (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7415890",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "58159481472363345923353161088557817394539190553277058851227092841234580203212",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796407267,
-   "end_ts": 1796493600,
-   "q": "CD Santa Clara vs. FC Porto: O/U 7.5",
    "touched": 0
   },
   {
@@ -14323,19 +14232,6 @@
    "end_ts": 1796504400,
    "q": "Oral Roberts Golden Eagles vs. Arkansas Razorbacks",
    "touched": 1
-  },
-  {
-   "id": "7438307",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "35528503548707932774753485593972353450119705457409693771098243671871755800338",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796407267,
-   "end_ts": 1796494500,
-   "q": "Nyiregyhaza Spartacus FC vs. MTK Budapest: O/U 6.5",
-   "touched": 0
   },
   {
    "id": "7517835",
@@ -14455,32 +14351,6 @@
    "touched": 1
   },
   {
-   "id": "7415891",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75808993055300748295058184734777251991566674543249891726153443846193503301907",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796410866,
-   "end_ts": 1796493600,
-   "q": "CD Santa Clara vs. FC Porto: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7438308",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50543385080830592468857519469895596960133449990724179392487418359876074506029",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796410866,
-   "end_ts": 1796494500,
-   "q": "Nyiregyhaza Spartacus FC vs. MTK Budapest: O/U 7.5",
-   "touched": 0
-  },
-  {
    "id": "7450854",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14583,19 +14453,6 @@
    "end_ts": 1796499900,
    "q": "AS Saint-Étienne vs. AS Nancy-Lorraine: O/U 6.5",
    "touched": 1
-  },
-  {
-   "id": "7438309",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "41789331064656400481656445583883710770529923437460438586214401363690763891756",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796414464,
-   "end_ts": 1796494500,
-   "q": "Nyiregyhaza Spartacus FC vs. MTK Budapest: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7451863",
@@ -14741,19 +14598,6 @@
    "touched": 0
   },
   {
-   "id": "7402637",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "89448973119967080677254182385647853578023828941904820159399580985915845382121",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796418079,
-   "end_ts": 1796500800,
-   "q": "FC Barcelona vs. RC Celta de Vigo: Neither team to score first?",
-   "touched": 1
-  },
-  {
    "id": "7435449",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14829,19 +14673,6 @@
    "ts": 1796418079,
    "end_ts": 1796518800,
    "q": "Indiana vs. UCLA: O/U 71.5",
-   "touched": 1
-  },
-  {
-   "id": "7415875",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "85467023551873601772622502483558372881931217649867836729659227281432421413970",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796421665,
-   "end_ts": 1796493600,
-   "q": "Spread: CD Santa Clara (-2.5)",
    "touched": 1
   },
   {
@@ -15794,19 +15625,6 @@
    "touched": 1
   },
   {
-   "id": "7438294",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "41365197548561305332627123190615890766307984181158780704845224817583992254893",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796457668,
-   "end_ts": 1796494500,
-   "q": "Spread: MTK Budapest (-2.5)",
-   "touched": 1
-  },
-  {
    "id": "7461591",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16171,19 +15989,6 @@
    "touched": 1
   },
   {
-   "id": "7438296",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "5828983654056239286464259748036003822188507861305882792546365788452323108855",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796461265,
-   "end_ts": 1796494500,
-   "q": "Spread: MTK Budapest (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "7517821",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16366,97 +16171,6 @@
    "touched": 1
   },
   {
-   "id": "7425127",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "78056262031027835662389449766487463949415878252763907102463976370548122892740",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796490000,
-   "q": "Will the price of Ethereum be above $1,500 on December 5?",
-   "touched": null
-  },
-  {
-   "id": "7425152",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "28387518570808951471465752083755257255902084861896132949595252223210893374013",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796490000,
-   "q": "Will the price of Ethereum be between $1,500 and $1,600 on December 5?",
-   "touched": null
-  },
-  {
-   "id": "7443862",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "15361780635223999055299671378822527000110446560142310418928610226677453510400",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796491800,
-   "q": "Spread: Ukraine (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7443871",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "65046491630938490376042978918123332072836599008463139036128576606958849812176",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796491800,
-   "q": "England vs. Ukraine: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7517881",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "23524147995490464256963696123113998791354754760890677343231204122677317647710",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796487300,
-   "q": "Spread: Calcio Padova (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7533313",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "31334429271095444940010117767642080974018255311554268801656715186618346342029",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796490000,
-   "q": "MŠK Žilina vs. FC Spartak Trnava: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7534254",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "42159361648988294733301141236784750287436017678018120214550982081728417513621",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796464867,
-   "end_ts": 1796490000,
-   "q": "Spread: FK Mladá Boleslav (-3.5)",
-   "touched": null
-  },
-  {
    "id": "7478252",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16467,7 +16181,7 @@
    "ts": 1796464867,
    "end_ts": 1796506200,
    "q": "Spread: SD Aucas (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7565060",
@@ -16480,7 +16194,7 @@
    "ts": 1796464867,
    "end_ts": 1796500800,
    "q": "Lamine Yamal: Anytime Goalscorer",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7350047",
@@ -16493,7 +16207,7 @@
    "ts": 1796464867,
    "end_ts": 1796515200,
    "q": "Will Sam Burns win the 2026 Hero World Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7440409",
@@ -16506,7 +16220,7 @@
    "ts": 1796464867,
    "end_ts": 1796526000,
    "q": "Spread: Trail Blazers (-29.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7596085",
@@ -16519,7 +16233,7 @@
    "ts": 1796464867,
    "end_ts": 1796533200,
    "q": "Will Bitcoin reach $50,000 on December 5?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7596151",
@@ -16532,7 +16246,7 @@
    "ts": 1796464867,
    "end_ts": 1796533200,
    "q": "Will Solana reach $80 on December 5?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7596152",
@@ -16545,7 +16259,7 @@
    "ts": 1796464867,
    "end_ts": 1796533200,
    "q": "Will Solana reach $75 on December 5?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7423990",
@@ -16558,7 +16272,7 @@
    "ts": 1796464867,
    "end_ts": 1796570100,
    "q": "Spread: Athletic Club (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7423992",
@@ -16571,7 +16285,7 @@
    "ts": 1796464867,
    "end_ts": 1796570100,
    "q": "Spread: Athletic Club (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7424005",
@@ -16584,7 +16298,7 @@
    "ts": 1796464867,
    "end_ts": 1796570100,
    "q": "Athletic Club vs. Real Madrid CF: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7460746",
@@ -16597,7 +16311,7 @@
    "ts": 1796464867,
    "end_ts": 1796572800,
    "q": "Will Boluspor win on 2026-12-06?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7266036",
@@ -18677,6 +18391,58 @@
    "ts": 1796508059,
    "end_ts": 1796589000,
    "q": "FC Dallas vs. St. Louis City SC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7596094",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "806436881929434158818041477299847573567227672008665326110942510095144058881",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796509247,
+   "end_ts": 1796533200,
+   "q": "Will Bitcoin reach $47,000 on December 5?",
+   "touched": null
+  },
+  {
+   "id": "7454310",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "48011004823803063428330588962794243022427130796273244248204716186353974812691",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796509247,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be above $1.00 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454313",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "73378313236430511457180593881964475955679472734388152435030781754794678105517",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796509247,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be above $1.10 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454315",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "37414902123340187363318147001622847563414172763670995180168991005648926711699",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796509247,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be above $1.20 on December 6?",
    "touched": null
   }
  ]
