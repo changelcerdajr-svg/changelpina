@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.7 de 28 | corridas: 526
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 21.8 de 28 | corridas: 527
 - Capital inicial: $1,000.00 | valor actual: $935.92 | P&L: $-64.08 (-6.41%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $846.53 (12) | en posiciones: $90.16 (1)
+- Efectivo libre: $0.00 | en ordenes abiertas: $808.91 (11) | en posiciones: $127.78 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1064 colocadas, 461 llenadas, 468 tocadas sin llenarse (sorteo 30%), 123 expiradas
+- Ordenes virtuales: 1066 colocadas, 462 llenadas, 470 tocadas sin llenarse (sorteo 30%), 123 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,27 +35,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
+| $37.62 | 98.2c | 98.2c | deportes_previo |  | Spread: Persijap Jepara (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 28762 | abiertas: 2919 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 28824 | abiertas: 2990 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7535 | 98.80c | 98.96% | +0.16 pts | -0.07 a +0.39 | 78 |
-| clima_cierre | tocadas | 7034 | 98.83c | 98.89% | +0.06 pts | -0.18 a +0.30 | 78 |
-| cripto_cierre | todas | 3507 | 98.53c | 98.20% | -0.32 pts | -0.76 a +0.11 | 63 |
-| cripto_cierre | tocadas | 3182 | 98.59c | 98.02% | -0.57 pts | -1.05 a -0.09 | 63 |
-| deportes_previo | todas | 13264 | 98.07c | 97.32% | -0.75 pts | -1.02 a -0.48 | 377 |
-| deportes_previo | tocadas | 12937 | 98.10c | 97.30% | -0.81 pts | -1.08 a -0.53 | 371 |
-| otros_cierre | todas | 3954 | 99.00c | 98.74% | -0.26 pts | -0.61 a +0.08 | 50 |
-| otros_cierre | tocadas | 3442 | 98.92c | 98.55% | -0.37 pts | -0.77 a +0.03 | 50 |
+| clima_cierre | todas | 7566 | 98.81c | 98.97% | +0.16 pts | -0.06 a +0.39 | 78 |
+| clima_cierre | tocadas | 7062 | 98.83c | 98.90% | +0.07 pts | -0.18 a +0.31 | 78 |
+| cripto_cierre | todas | 3511 | 98.53c | 98.18% | -0.35 pts | -0.79 a +0.09 | 64 |
+| cripto_cierre | tocadas | 3186 | 98.59c | 97.99% | -0.60 pts | -1.08 a -0.12 | 64 |
+| deportes_previo | todas | 13288 | 98.07c | 97.32% | -0.74 pts | -1.01 a -0.48 | 377 |
+| deportes_previo | tocadas | 12958 | 98.10c | 97.30% | -0.80 pts | -1.08 a -0.53 | 371 |
+| otros_cierre | todas | 3957 | 99.00c | 98.74% | -0.26 pts | -0.61 a +0.08 | 50 |
+| otros_cierre | tocadas | 3445 | 98.92c | 98.55% | -0.37 pts | -0.77 a +0.03 | 50 |
 | post_fin_90_97 | todas | 502 | 94.00c | 93.82% | -0.17 pts | -2.26 a +1.92 | 31 |
 | post_fin_90_97 | tocadas | 429 | 94.06c | 92.77% | -1.29 pts | -3.72 a +1.14 | 31 |
-| TOTAL | todas | 28762 | 98.37c | 97.99% | -0.38 pts | -0.54 a -0.22 | 599 |
-| TOTAL | tocadas | 27024 | 98.39c | 97.89% | -0.50 pts | -0.67 a -0.34 | 593 |
+| TOTAL | todas | 28824 | 98.37c | 97.99% | -0.38 pts | -0.54 a -0.22 | 600 |
+| TOTAL | tocadas | 27080 | 98.39c | 97.89% | -0.50 pts | -0.67 a -0.34 | 594 |
 
 Peores casos del registro sombra:
 
@@ -72,4 +73,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 460 operaciones cerradas en 21.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 460 operaciones cerradas en 21.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
