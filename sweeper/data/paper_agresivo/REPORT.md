@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.2 de 28 | corridas: 539
-- Capital inicial: $1,000.00 | valor actual: $897.53 | P&L: $-102.47 (-10.25%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $424.27 (5) | en posiciones: $515.91 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.3 de 28 | corridas: 540
+- Capital inicial: $1,000.00 | valor actual: $891.08 | P&L: $-108.92 (-10.89%)
+- Efectivo libre: $4.47 | en ordenes abiertas: $420.08 (5) | en posiciones: $515.90 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1091 colocadas, 471 llenadas, 484 tocadas sin llenarse (sorteo 30%), 131 expiradas
+- Ordenes virtuales: 1093 colocadas, 472 llenadas, 485 tocadas sin llenarse (sorteo 30%), 131 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.28c | 100.00% | 56.6-100.0% | +1.72 pts | $+7.94 | 0.97 |
 | cripto_cierre | 116 | 98.84c | 100.00% | 96.8-100.0% | +1.16 pts | $+89.91 | 0.15 |
-| deportes_previo | 252 | 97.97c | 96.91% | 94.9-98.9% | -1.06 pts | $-202.24 | 0.23 |
+| deportes_previo | 253 | 97.98c | 96.92% | 94.9-98.9% | -1.05 pts | $-201.97 | 0.23 |
 | otros_cierre | 83 | 99.49c | 100.00% | 95.6-100.0% | +0.51 pts | $+28.34 | 0.89 |
 | post_fin_90_97 | 7 | 95.40c | 100.00% | 64.6-100.0% | +4.60 pts | $+16.23 | 0.62 |
-| TOTAL | 463 | 98.41c | 98.24% | 97.2-99.4% | -0.17 pts | $-59.82 | 0.34 |
+| TOTAL | 464 | 98.41c | 98.24% | 97.2-99.4% | -0.17 pts | $-59.55 | 0.34 |
 
 ## Peores casos
 
@@ -35,11 +35,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $91.03 | 93.0c | 79.0c | post_fin_90_97 |  | Will the highest temperature in Los Angeles be between 64-65°F on December 5? |
-| $91.21 | 99.7c | 99.7c | deportes_previo |  | CD Nacional vs. Sport Lisboa e Benfica: Neither team to score first? |
+| $91.03 | 93.0c | 73.5c | post_fin_90_97 |  | Will the highest temperature in Los Angeles be between 64-65°F on December 5? |
 | $27.00 | 99.0c | 99.0c | deportes_previo |  | Spread: GKS Katowice (-3.5) |
+| $91.20 | 95.0c | 95.0c | deportes_previo |  | Spread: GKS Katowice (-2.5) |
 | $42.18 | 99.7c | 99.5c | clima_cierre |  | Stetson Hatters vs. Miami Hurricanes |
-| $78.48 | 99.0c | 64.8c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
+| $78.48 | 99.0c | 63.1c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
 | $29.55 | 97.9c | 97.3c | clima_cierre |  | Maple Leafs vs. Hurricanes: O/U 2.5 |
 | $66.29 | 99.7c | 98.5c | otros_cierre |  | Google Year in Search 2026 released by December 5? |
 
@@ -47,22 +47,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 29593 | abiertas: 2898 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 29715 | abiertas: 2844 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7708 | 98.81c | 98.95% | +0.14 pts | -0.08 a +0.37 | 81 |
-| clima_cierre | tocadas | 7203 | 98.83c | 98.88% | +0.04 pts | -0.20 a +0.29 | 81 |
-| cripto_cierre | todas | 3641 | 98.52c | 97.75% | -0.77 pts | -1.25 a -0.29 | 82 |
-| cripto_cierre | tocadas | 3305 | 98.59c | 97.52% | -1.07 pts | -1.60 a -0.54 | 82 |
-| deportes_previo | todas | 13696 | 98.07c | 97.34% | -0.74 pts | -1.00 a -0.47 | 386 |
-| deportes_previo | tocadas | 13346 | 98.11c | 97.32% | -0.79 pts | -1.06 a -0.52 | 379 |
-| otros_cierre | todas | 4044 | 99.00c | 98.74% | -0.26 pts | -0.61 a +0.08 | 51 |
-| otros_cierre | tocadas | 3530 | 98.92c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
+| clima_cierre | todas | 7731 | 98.81c | 98.95% | +0.15 pts | -0.08 a +0.37 | 81 |
+| clima_cierre | tocadas | 7226 | 98.83c | 98.88% | +0.05 pts | -0.19 a +0.29 | 81 |
+| cripto_cierre | todas | 3649 | 98.52c | 97.75% | -0.77 pts | -1.25 a -0.29 | 82 |
+| cripto_cierre | tocadas | 3312 | 98.59c | 97.52% | -1.06 pts | -1.59 a -0.54 | 82 |
+| deportes_previo | todas | 13782 | 98.07c | 97.34% | -0.73 pts | -1.00 a -0.47 | 388 |
+| deportes_previo | tocadas | 13430 | 98.11c | 97.32% | -0.79 pts | -1.06 a -0.52 | 381 |
+| otros_cierre | todas | 4049 | 99.00c | 98.74% | -0.26 pts | -0.60 a +0.08 | 51 |
+| otros_cierre | tocadas | 3535 | 98.93c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
 | post_fin_90_97 | todas | 504 | 94.00c | 93.85% | -0.15 pts | -2.23 a +1.93 | 31 |
 | post_fin_90_97 | tocadas | 431 | 94.06c | 92.81% | -1.26 pts | -3.67 a +1.16 | 31 |
-| TOTAL | todas | 29593 | 98.38c | 97.94% | -0.44 pts | -0.60 a -0.28 | 631 |
-| TOTAL | tocadas | 27815 | 98.39c | 97.83% | -0.56 pts | -0.73 a -0.39 | 624 |
+| TOTAL | todas | 29715 | 98.38c | 97.94% | -0.44 pts | -0.59 a -0.28 | 633 |
+| TOTAL | tocadas | 27934 | 98.39c | 97.84% | -0.56 pts | -0.73 a -0.39 | 626 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 463 operaciones cerradas en 22.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 464 operaciones cerradas en 22.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
