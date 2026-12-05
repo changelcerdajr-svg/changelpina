@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.2 de 28 | corridas: 538
-- Capital inicial: $1,000.00 | valor actual: $912.04 | P&L: $-87.96 (-8.80%)
-- Efectivo libre: $0.17 | en ordenes abiertas: $451.11 (6) | en posiciones: $488.91 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.2 de 28 | corridas: 539
+- Capital inicial: $1,000.00 | valor actual: $897.53 | P&L: $-102.47 (-10.25%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $424.27 (5) | en posiciones: $515.91 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1089 colocadas, 470 llenadas, 482 tocadas sin llenarse (sorteo 30%), 131 expiradas
+- Ordenes virtuales: 1091 colocadas, 471 llenadas, 484 tocadas sin llenarse (sorteo 30%), 131 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,33 +35,34 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $91.03 | 93.0c | 93.0c | post_fin_90_97 |  | Will the highest temperature in Los Angeles be between 64-65°F on December 5? |
+| $91.03 | 93.0c | 79.0c | post_fin_90_97 |  | Will the highest temperature in Los Angeles be between 64-65°F on December 5? |
 | $91.21 | 99.7c | 99.7c | deportes_previo |  | CD Nacional vs. Sport Lisboa e Benfica: Neither team to score first? |
+| $27.00 | 99.0c | 99.0c | deportes_previo |  | Spread: GKS Katowice (-3.5) |
 | $42.18 | 99.7c | 99.5c | clima_cierre |  | Stetson Hatters vs. Miami Hurricanes |
 | $78.48 | 99.0c | 64.8c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
 | $29.55 | 97.9c | 97.3c | clima_cierre |  | Maple Leafs vs. Hurricanes: O/U 2.5 |
-| $66.29 | 99.7c | 99.7c | otros_cierre |  | Google Year in Search 2026 released by December 5? |
+| $66.29 | 99.7c | 98.5c | otros_cierre |  | Google Year in Search 2026 released by December 5? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 29513 | abiertas: 2917 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 29593 | abiertas: 2898 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7705 | 98.81c | 98.95% | +0.14 pts | -0.09 a +0.37 | 81 |
-| clima_cierre | tocadas | 7200 | 98.83c | 98.87% | +0.04 pts | -0.20 a +0.29 | 81 |
-| cripto_cierre | todas | 3633 | 98.52c | 97.74% | -0.78 pts | -1.26 a -0.30 | 82 |
-| cripto_cierre | tocadas | 3299 | 98.59c | 97.51% | -1.07 pts | -1.60 a -0.55 | 82 |
-| deportes_previo | todas | 13635 | 98.08c | 97.34% | -0.73 pts | -1.00 a -0.47 | 384 |
-| deportes_previo | tocadas | 13289 | 98.11c | 97.32% | -0.79 pts | -1.06 a -0.52 | 377 |
-| otros_cierre | todas | 4037 | 99.00c | 98.74% | -0.27 pts | -0.61 a +0.08 | 51 |
-| otros_cierre | tocadas | 3524 | 98.92c | 98.55% | -0.37 pts | -0.76 a +0.02 | 51 |
-| post_fin_90_97 | todas | 503 | 94.00c | 93.84% | -0.16 pts | -2.24 a +1.93 | 31 |
-| post_fin_90_97 | tocadas | 430 | 94.06c | 92.79% | -1.27 pts | -3.69 a +1.15 | 31 |
-| TOTAL | todas | 29513 | 98.38c | 97.94% | -0.44 pts | -0.60 a -0.28 | 629 |
-| TOTAL | tocadas | 27742 | 98.40c | 97.84% | -0.56 pts | -0.73 a -0.39 | 622 |
+| clima_cierre | todas | 7708 | 98.81c | 98.95% | +0.14 pts | -0.08 a +0.37 | 81 |
+| clima_cierre | tocadas | 7203 | 98.83c | 98.88% | +0.04 pts | -0.20 a +0.29 | 81 |
+| cripto_cierre | todas | 3641 | 98.52c | 97.75% | -0.77 pts | -1.25 a -0.29 | 82 |
+| cripto_cierre | tocadas | 3305 | 98.59c | 97.52% | -1.07 pts | -1.60 a -0.54 | 82 |
+| deportes_previo | todas | 13696 | 98.07c | 97.34% | -0.74 pts | -1.00 a -0.47 | 386 |
+| deportes_previo | tocadas | 13346 | 98.11c | 97.32% | -0.79 pts | -1.06 a -0.52 | 379 |
+| otros_cierre | todas | 4044 | 99.00c | 98.74% | -0.26 pts | -0.61 a +0.08 | 51 |
+| otros_cierre | tocadas | 3530 | 98.92c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
+| post_fin_90_97 | todas | 504 | 94.00c | 93.85% | -0.15 pts | -2.23 a +1.93 | 31 |
+| post_fin_90_97 | tocadas | 431 | 94.06c | 92.81% | -1.26 pts | -3.67 a +1.16 | 31 |
+| TOTAL | todas | 29593 | 98.38c | 97.94% | -0.44 pts | -0.60 a -0.28 | 631 |
+| TOTAL | tocadas | 27815 | 98.39c | 97.83% | -0.56 pts | -0.73 a -0.39 | 624 |
 
 Peores casos del registro sombra:
 
