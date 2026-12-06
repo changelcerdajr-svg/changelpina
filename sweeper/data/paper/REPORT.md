@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.6 de 28 | corridas: 595
-- Capital inicial: $1,000.00 | valor actual: $1,034.27 | P&L: $+34.27 (+3.43%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.6 de 28 | corridas: 596
+- Capital inicial: $1,000.00 | valor actual: $1,046.78 | P&L: $+46.78 (+4.68%)
 - Efectivo libre: $427.55 | en ordenes abiertas: $311.32 (6) | en posiciones: $312.36 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 945 colocadas, 206 llenadas, 504 tocadas sin llenarse (sorteo 30%), 229 expiradas
@@ -31,16 +31,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.15 | 98.2c | 97.5c | deportes_previo |  | Spread: FK Kharkiv (-3.5) |
-| $52.14 | 97.3c | 97.3c | deportes_previo |  | Spread: Torino FC (-2.5) |
+| $52.14 | 97.3c | 98.5c | deportes_previo |  | Spread: Torino FC (-2.5) |
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
-| $52.30 | 97.0c | 75.5c | deportes_previo |  | Spread: Zalaegerszeg TE (-3.5) |
-| $52.30 | 98.0c | 98.0c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 6? |
+| $52.30 | 97.0c | 97.2c | deportes_previo |  | Spread: Zalaegerszeg TE (-3.5) |
+| $52.30 | 98.0c | 98.3c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 6? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10378 | abiertas: 575 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10378 | abiertas: 578 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

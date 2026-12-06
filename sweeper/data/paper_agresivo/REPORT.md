@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.0 de 28 | corridas: 558
-- Capital inicial: $1,000.00 | valor actual: $955.55 | P&L: $-44.45 (-4.45%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $313.58 (5) | en posiciones: $652.56 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.0 de 28 | corridas: 559
+- Capital inicial: $1,000.00 | valor actual: $944.76 | P&L: $-55.24 (-5.52%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $226.31 (5) | en posiciones: $739.84 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1129 colocadas, 486 llenadas, 504 tocadas sin llenarse (sorteo 30%), 134 expiradas
+- Ordenes virtuales: 1133 colocadas, 487 llenadas, 505 tocadas sin llenarse (sorteo 30%), 136 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,19 +35,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $78.48 | 99.0c | 84.0c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
+| $78.48 | 99.0c | 70.8c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
 | $90.65 | 99.1c | 99.2c | deportes_previo |  | Spread: Persebaya Surabaya (-3.5) |
 | $90.65 | 96.0c | 99.2c | deportes_previo |  | Spread: Persebaya Surabaya (-2.5) |
 | $93.74 | 97.6c | 96.5c | deportes_previo |  | FK Termez Surkhon vs. FK Kokand 1912: O/U 5.5 |
 | $94.40 | 99.7c | 99.6c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
-| $93.90 | 97.9c | 97.9c | deportes_previo |  | Spread: Salisbury FC (-2.5) |
-| $20.59 | 98.7c | 98.7c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 6? |
+| $93.90 | 97.9c | 97.7c | deportes_previo |  | Spread: Salisbury FC (-2.5) |
+| $20.59 | 98.7c | 98.3c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 6? |
+| $87.28 | 97.9c | 97.9c | clima_cierre |  | Stony Brook Seawolves vs. Miami Hurricanes (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 30854 | abiertas: 3005 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 30854 | abiertas: 3022 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
