@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 427.5536,
+ "cash": 427.5108,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -88,27 +88,6 @@
    "liq": 1899
   },
   {
-   "oid": "7454188-1796554868",
-   "id": "7454188",
-   "q": "Will the price of Bitcoin be less than $52,000 on December 6?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1479393",
-   "side": 0,
-   "token": "109897159171318800409719902603162138510801517150455129287533718232309727585811",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.9955,
-   "bid": 0.993,
-   "ask": 0.998,
-   "shares": 52.5615,
-   "cost": 52.2987,
-   "ts": 1796554868.981681,
-   "end_ts": 1796576400.0,
-   "hours": 5.98,
-   "liq": 35146
-  },
-  {
    "oid": "7402474-1796558469",
    "id": "7402474",
    "q": "Will there be 4 earthquakes of 6.5 or above magnitude worldwide?",
@@ -128,6 +107,27 @@
    "end_ts": 1796601540.0,
    "hours": 11.96,
    "liq": 1164
+  },
+  {
+   "oid": "7468921-1796562066",
+   "id": "7468921",
+   "q": "Will Ethereum reach $2,300 November 30-December 6?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1482306",
+   "side": 1,
+   "token": "8186268687689641929180283998196463649162811138456170436596208372949595858241",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.993,
+   "ask": 0.998,
+   "shares": 52.6045,
+   "cost": 52.3415,
+   "ts": 1796562066.171571,
+   "end_ts": 1796619600.0,
+   "hours": 15.98,
+   "liq": 42059
   }
  ],
  "positions": [
@@ -227,7 +227,7 @@
    "hours": 6.23,
    "liq": 1259,
    "fill_ts": 1796544064.753801,
-   "mark": 0.9725,
+   "mark": 0.971,
    "stuck": false,
    "disputed": false
   },
@@ -277,7 +277,7 @@
    "hours": 5.98,
    "liq": 36579,
    "fill_ts": 1796558469.473695,
-   "mark": 0.983,
+   "mark": 0.9855,
    "stuck": false,
    "disputed": false
   }
@@ -13976,14 +13976,27 @@
    "placed": 0,
    "shadow_open": 578,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-06T13:02:06Z",
+   "equity": 1046.83,
+   "cash": 427.51,
+   "orders": 6,
+   "positions": 6,
+   "closed": 200,
+   "scanned": 13096,
+   "candidates": 140,
+   "placed": 1,
+   "shadow_open": 583,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 945,
+  "placed": 946,
   "filled": 206,
   "expired": 229,
-  "touched_not_filled": 504
+  "touched_not_filled": 505
  },
  "shadow": [
   {
@@ -16925,19 +16938,6 @@
    "touched": 0
   },
   {
-   "id": "7596149",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "878192306342735409961317692072977797116612514150540424581020347151293612033",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1796518861,
-   "end_ts": 1796533200,
-   "q": "Will Ethereum dip to $1,150 on December 5?",
-   "touched": null
-  },
-  {
    "id": "7536890",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -16948,7 +16948,7 @@
    "ts": 1796518861,
    "end_ts": 1796558400,
    "q": "Will \"Focker-In-Law\" 2nd Weekend Box Office be less than 10m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7454196",
@@ -16961,7 +16961,7 @@
    "ts": 1796518861,
    "end_ts": 1796576400,
    "q": "Will the price of Ethereum be above $1,500 on December 6?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7608340",
@@ -16974,7 +16974,7 @@
    "ts": 1796518861,
    "end_ts": 1796594400,
    "q": "Predators vs. Blues: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7623207",
@@ -16987,7 +16987,7 @@
    "ts": 1796518861,
    "end_ts": 1796599800,
    "q": "Spread: San Jose Earthquakes (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7623221",
@@ -17000,7 +17000,7 @@
    "ts": 1796518861,
    "end_ts": 1796599800,
    "q": "Vancouver Whitecaps FC vs. San Jose Earthquakes: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7217983",
@@ -21498,6 +21498,84 @@
    "ts": 1796558971,
    "end_ts": 1796619600,
    "q": "Will XRP reach $0.90 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7402464",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "279359906665868324814595142311447325980743714948347133087248711341116598449",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796562066,
+   "end_ts": 1796601540,
+   "q": "Will there be 9 earthquakes of 5.5 or above magnitude worldwide?",
+   "touched": null
+  },
+  {
+   "id": "7468928",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "104612705705884177531281139325305778661139292569920974237862594032979710314757",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796562066,
+   "end_ts": 1796619600,
+   "q": "Will Ethereum reach $1,900 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7612912",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "81934255799263436238083859788047180489824771121313969281386279476526980985953",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796562066,
+   "end_ts": 1796619600,
+   "q": "Will Bitcoin dip to $38,000 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7612917",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "103124427950124832192416634386022357795987351831825044407446141738472126000790",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796562066,
+   "end_ts": 1796619600,
+   "q": "Will Ethereum dip to $800 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7625577",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "601365904298162470200027001169014923918668683719793619509635552092677472257",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796562066,
+   "end_ts": 1796619600,
+   "q": "Will Bitcoin dip to $39,000 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7625600",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "902200854700389346693756914008756148342147821177596191349140010432924221441",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796562066,
+   "end_ts": 1796619600,
+   "q": "Will Solana dip to $50 on December 6?",
    "touched": null
   }
  ]
