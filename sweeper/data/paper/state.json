@@ -198,7 +198,7 @@
    "hours": 18.96,
    "liq": 1861,
    "fill_ts": 1796468466.610239,
-   "mark": 0.9975,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
   },
@@ -248,7 +248,7 @@
    "hours": 12.65,
    "liq": 1667,
    "fill_ts": 1796515267.61716,
-   "mark": 0.6355,
+   "mark": 0.9405,
    "stuck": false,
    "disputed": false
   },
@@ -273,7 +273,9 @@
    "hours": 1.98,
    "liq": 24535,
    "fill_ts": 1796527154.183294,
-   "mark": 0.993
+   "mark": 0.993,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -13752,6 +13754,19 @@
    "placed": 0,
    "shadow_open": 350,
    "shadow_closed": 6
+  },
+  {
+   "ts": "2026-12-06T04:02:16Z",
+   "equity": 1040.71,
+   "cash": 424.12,
+   "orders": 7,
+   "positions": 5,
+   "closed": 197,
+   "scanned": 13998,
+   "candidates": 176,
+   "placed": 0,
+   "shadow_open": 357,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
@@ -14257,19 +14272,6 @@
    "touched": 0
   },
   {
-   "id": "7218037",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "46562453752084655329897045178550889298978699073450702871808022505779078537283",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796407267,
-   "end_ts": 1796513400,
-   "q": "Montana Grizzlies vs. Utah State Aggies",
-   "touched": 1
-  },
-  {
    "id": "7350038",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14439,45 +14441,6 @@
    "touched": 1
   },
   {
-   "id": "7552305",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "68250911370970535826891137979451701593241085026123756427133064512283260984667",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796425266,
-   "end_ts": 1796517000,
-   "q": "Cade Cunningham: Points O/U 19.5",
-   "touched": 0
-  },
-  {
-   "id": "7552337",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8898253717713033291905744389424617538562506811127519450302027481872646964371",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796425266,
-   "end_ts": 1796517000,
-   "q": "Cade Cunningham: Rebounds O/U 4.5",
-   "touched": 0
-  },
-  {
-   "id": "7552349",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "82675010774137691735454397077696786237459010917928494098012386612315976914040",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796425266,
-   "end_ts": 1796517000,
-   "q": "Cade Cunningham: Assists O/U 7.5",
-   "touched": 0
-  },
-  {
    "id": "7350041",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14527,19 +14490,6 @@
    "ts": 1796439664,
    "end_ts": 1796515200,
    "q": "Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7579239",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "6299344816231262569344274611499282124217860449824441050984008931813742486836",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796439664,
-   "end_ts": 1796518800,
-   "q": "Flyers vs. Wild: O/U 2.5",
    "touched": 1
   },
   {
@@ -14631,19 +14581,6 @@
    "ts": 1796444772,
    "end_ts": 1796533200,
    "q": "Jeonbuk Hyundai Motors FC vs. Incheon United FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7179795",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "3047453824524795861281892635082791481280869367252960628681376615462783174458",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796446864,
-   "end_ts": 1796533140,
-   "q": "Will William Cloutier win Canada's Choice 2027?",
    "touched": 1
   },
   {
@@ -18310,6 +18247,175 @@
    "ts": 1796527154,
    "end_ts": 1796608800,
    "q": "Spread: Nuggets (-38.5)",
+   "touched": null
+  },
+  {
+   "id": "7465705",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "7245057452609115234867885661795313949513643597166097316943525596403984662810",
+   "px": 0.963,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796518800,
+   "q": "Spread: North Texas (-13.5)",
+   "touched": null
+  },
+  {
+   "id": "7465706",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "62659956724673373334056690454737401965897480902690026846981187564460313801957",
+   "px": 0.955,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796518800,
+   "q": "Spread: North Texas (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "7465753",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "54765337300424639517470295943610766626540598987138556766354842677745193544349",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796529663,
+   "end_ts": 1796518800,
+   "q": "Spread: Indiana (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "7465769",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "74951362174892641139572515933204921313950442133453613418166591363025779815115",
+   "px": 0.965,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796518800,
+   "q": "Spread: UCLA (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7265996",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "43242361216405160738517507345104316055042063035431339893264902063812232241471",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796559300,
+   "q": "Spread: Salisbury FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7491730",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1150459664102340055798164873797362601813281663831322859539532652073864658945",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796558400,
+   "q": "Will \"The Hunger Games: Sunrise on the Reaping\" 3rd Weekend Box Office be less than 20m?",
+   "touched": null
+  },
+  {
+   "id": "7491746",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1287776213234129797669806415882757642324826722581621053017310835528674836736",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796558400,
+   "q": "Will \"Behemoth!\" Opening Weekend Box Office be between 2m and 3m?",
+   "touched": null
+  },
+  {
+   "id": "7491747",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1287776213234129797669806415882757642324826722581621053017310835528674836993",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796558400,
+   "q": "Will \"Behemoth!\" Opening Weekend Box Office be between 3m and 4m?",
+   "touched": null
+  },
+  {
+   "id": "7491748",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1287776213234129797669806415882757642324826722581621053017310835528674837249",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796558400,
+   "q": "Will \"Behemoth!\" Opening Weekend Box Office be between 4m and 5m?",
+   "touched": null
+  },
+  {
+   "id": "7424912",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "95836506685853268125029764406871753207661893021233115231738759572656466301966",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796570100,
+   "q": "1st Half Spread: Athletic Club (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7464542",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "22624516944388527444535597978943892955149981628972802641220270657946682299773",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796571000,
+   "q": "Panathinaikos Athens vs. Aris Thessaloniki: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7454187",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "88123330920673294969051204236907840916746471013434528205265349720536925280899",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796576400,
+   "q": "Will the price of Ethereum be above $1,200 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454231",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "87706353164657662314061399236988229548226411466508524974641417035084811143864",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796529663,
+   "end_ts": 1796576400,
+   "q": "Will the price of Ethereum be less than $1,200 on December 6?",
    "touched": null
   }
  ]
