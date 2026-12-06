@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.5 de 28 | corridas: 545
-- Capital inicial: $1,000.00 | valor actual: $902.47 | P&L: $-97.53 (-9.75%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $369.09 (6) | en posiciones: $576.44 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 22.5 de 28 | corridas: 546
+- Capital inicial: $1,000.00 | valor actual: $903.21 | P&L: $-96.79 (-9.68%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $360.99 (5) | en posiciones: $584.54 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1097 colocadas, 474 llenadas, 486 tocadas sin llenarse (sorteo 30%), 131 expiradas
+- Ordenes virtuales: 1097 colocadas, 475 llenadas, 486 tocadas sin llenarse (sorteo 30%), 131 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,29 +40,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $42.18 | 99.7c | 99.5c | clima_cierre |  | Stetson Hatters vs. Miami Hurricanes |
 | $89.63 | 96.7c | 96.8c | deportes_previo |  | Texas State Bobcats vs. Houston Cougars |
 | $78.48 | 99.0c | 62.6c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
-| $29.55 | 97.9c | 97.5c | clima_cierre |  | Maple Leafs vs. Hurricanes: O/U 2.5 |
+| $29.55 | 97.9c | 100.0c | clima_cierre |  | Maple Leafs vs. Hurricanes: O/U 2.5 |
+| $8.10 | 97.2c | 97.2c | deportes_previo |  | Spread: Howard Bison (-27.5) |
 | $66.29 | 99.7c | 99.1c | otros_cierre |  | Google Year in Search 2026 released by December 5? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 30086 | abiertas: 2738 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 30146 | abiertas: 2714 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7832 | 98.81c | 98.94% | +0.13 pts | -0.09 a +0.36 | 83 |
-| clima_cierre | tocadas | 7322 | 98.83c | 98.87% | +0.03 pts | -0.21 a +0.27 | 83 |
+| clima_cierre | todas | 7849 | 98.81c | 98.94% | +0.13 pts | -0.09 a +0.36 | 83 |
+| clima_cierre | tocadas | 7338 | 98.83c | 98.87% | +0.03 pts | -0.21 a +0.28 | 83 |
 | cripto_cierre | todas | 3663 | 98.52c | 97.76% | -0.76 pts | -1.24 a -0.28 | 82 |
 | cripto_cierre | tocadas | 3325 | 98.59c | 97.53% | -1.05 pts | -1.58 a -0.53 | 82 |
-| deportes_previo | todas | 14029 | 98.07c | 97.36% | -0.72 pts | -0.98 a -0.46 | 392 |
-| deportes_previo | tocadas | 13665 | 98.11c | 97.35% | -0.77 pts | -1.03 a -0.50 | 384 |
-| otros_cierre | todas | 4056 | 99.00c | 98.74% | -0.26 pts | -0.60 a +0.08 | 51 |
-| otros_cierre | tocadas | 3542 | 98.93c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
+| deportes_previo | todas | 14068 | 98.08c | 97.37% | -0.71 pts | -0.97 a -0.45 | 392 |
+| deportes_previo | tocadas | 13702 | 98.11c | 97.35% | -0.76 pts | -1.02 a -0.50 | 384 |
+| otros_cierre | todas | 4060 | 99.01c | 98.74% | -0.26 pts | -0.60 a +0.08 | 51 |
+| otros_cierre | tocadas | 3546 | 98.93c | 98.56% | -0.37 pts | -0.76 a +0.02 | 51 |
 | post_fin_90_97 | todas | 506 | 94.00c | 93.87% | -0.13 pts | -2.20 a +1.94 | 31 |
 | post_fin_90_97 | tocadas | 432 | 94.07c | 92.82% | -1.25 pts | -3.66 a +1.17 | 31 |
-| TOTAL | todas | 30086 | 98.38c | 97.95% | -0.43 pts | -0.59 a -0.27 | 639 |
-| TOTAL | tocadas | 28286 | 98.40c | 97.85% | -0.55 pts | -0.72 a -0.38 | 631 |
+| TOTAL | todas | 30146 | 98.38c | 97.95% | -0.43 pts | -0.58 a -0.27 | 639 |
+| TOTAL | tocadas | 28343 | 98.40c | 97.85% | -0.55 pts | -0.71 a -0.38 | 631 |
 
 Peores casos del registro sombra:
 
