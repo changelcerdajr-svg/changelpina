@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.3 de 28 | corridas: 567
-- Capital inicial: $1,000.00 | valor actual: $969.78 | P&L: $-30.22 (-3.02%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $301.53 (4) | en posiciones: $678.16 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.3 de 28 | corridas: 568
+- Capital inicial: $1,000.00 | valor actual: $922.93 | P&L: $-77.07 (-7.71%)
+- Efectivo libre: $2.52 | en ordenes abiertas: $299.01 (4) | en posiciones: $678.16 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1147 colocadas, 495 llenadas, 512 tocadas sin llenarse (sorteo 30%), 136 expiradas
+- Ordenes virtuales: 1148 colocadas, 495 llenadas, 513 tocadas sin llenarse (sorteo 30%), 136 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,12 +35,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
-| $78.48 | 99.0c | 87.5c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
+| $78.48 | 99.0c | 66.4c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $95.27 | 96.0c | 96.0c | deportes_previo |  | Spread: Plymouth Parkway FC (-1.5) |
 | $87.28 | 97.9c | 98.5c | clima_cierre |  | Stony Brook Seawolves vs. Miami Hurricanes (W) |
-| $94.82 | 98.3c | 98.3c | deportes_previo |  | Spread: FC Famalicão (-3.5) |
-| $19.69 | 99.8c | 99.8c | deportes_previo |  | Eastern Kentucky Colonels vs. Auburn Tigers |
+| $94.82 | 98.3c | 67.1c | deportes_previo |  | Spread: FC Famalicão (-3.5) |
+| $19.69 | 99.8c | 99.5c | deportes_previo |  | Eastern Kentucky Colonels vs. Auburn Tigers |
 | $94.48 | 99.8c | 99.5c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
@@ -49,7 +49,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 31312 | abiertas: 2916 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 31352 | abiertas: 2911 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -57,14 +57,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 7606 | 98.84c | 98.84% | +0.00 pts | -0.24 a +0.24 | 88 |
 | cripto_cierre | todas | 3792 | 98.51c | 97.84% | -0.68 pts | -1.14 a -0.21 | 82 |
 | cripto_cierre | tocadas | 3440 | 98.58c | 97.62% | -0.96 pts | -1.47 a -0.46 | 82 |
-| deportes_previo | todas | 14762 | 98.07c | 97.39% | -0.68 pts | -0.93 a -0.43 | 407 |
-| deportes_previo | tocadas | 14379 | 98.11c | 97.37% | -0.73 pts | -0.99 a -0.48 | 399 |
+| deportes_previo | todas | 14793 | 98.07c | 97.39% | -0.68 pts | -0.93 a -0.43 | 408 |
+| deportes_previo | tocadas | 14407 | 98.11c | 97.37% | -0.73 pts | -0.99 a -0.48 | 400 |
 | otros_cierre | todas | 4073 | 99.00c | 98.75% | -0.26 pts | -0.60 a +0.08 | 51 |
 | otros_cierre | tocadas | 3559 | 98.93c | 98.57% | -0.36 pts | -0.75 a +0.03 | 51 |
-| post_fin_90_97 | todas | 545 | 93.97c | 94.13% | +0.16 pts | -1.80 a +2.12 | 32 |
-| post_fin_90_97 | tocadas | 466 | 94.04c | 93.13% | -0.91 pts | -3.19 a +1.37 | 32 |
-| TOTAL | todas | 31312 | 98.37c | 97.96% | -0.41 pts | -0.56 a -0.26 | 661 |
-| TOTAL | tocadas | 29450 | 98.39c | 97.86% | -0.53 pts | -0.69 a -0.36 | 652 |
+| post_fin_90_97 | todas | 554 | 93.96c | 94.22% | +0.27 pts | -1.66 a +2.20 | 32 |
+| post_fin_90_97 | tocadas | 475 | 94.02c | 93.26% | -0.76 pts | -3.00 a +1.48 | 32 |
+| TOTAL | todas | 31352 | 98.37c | 97.96% | -0.41 pts | -0.56 a -0.25 | 662 |
+| TOTAL | tocadas | 29487 | 98.38c | 97.86% | -0.53 pts | -0.69 a -0.36 | 653 |
 
 Peores casos del registro sombra:
 
