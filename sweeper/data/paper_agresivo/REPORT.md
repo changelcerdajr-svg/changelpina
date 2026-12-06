@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.1 de 28 | corridas: 562
-- Capital inicial: $1,000.00 | valor actual: $958.81 | P&L: $-41.19 (-4.12%)
-- Efectivo libre: $0.16 | en ordenes abiertas: $205.14 (3) | en posiciones: $767.75 (11)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.1 de 28 | corridas: 563
+- Capital inicial: $1,000.00 | valor actual: $952.73 | P&L: $-47.27 (-4.73%)
+- Efectivo libre: $0.77 | en ordenes abiertas: $204.54 (3) | en posiciones: $767.75 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1139 colocadas, 492 llenadas, 508 tocadas sin llenarse (sorteo 30%), 136 expiradas
+- Ordenes virtuales: 1140 colocadas, 492 llenadas, 509 tocadas sin llenarse (sorteo 30%), 136 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,12 +36,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
 | $78.48 | 99.0c | 87.5c | otros_cierre |  | Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship? |
-| $94.40 | 99.7c | 93.2c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
+| $94.40 | 99.7c | 86.5c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $93.90 | 97.9c | 97.7c | deportes_previo |  | Spread: Salisbury FC (-2.5) |
 | $93.13 | 98.3c | 98.3c | deportes_previo |  | Spread: AFC Fylde (-2.5) |
 | $91.75 | 97.1c | 100.0c | deportes_previo |  | AFC Fylde vs. Luton Town FC: O/U 0.5 |
 | $20.59 | 98.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 6? |
-| $87.28 | 97.9c | 97.5c | clima_cierre |  | Stony Brook Seawolves vs. Miami Hurricanes (W) |
+| $87.28 | 97.9c | 97.8c | clima_cierre |  | Stony Brook Seawolves vs. Miami Hurricanes (W) |
 | $94.48 | 99.8c | 99.5c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
@@ -50,22 +50,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 30894 | abiertas: 3110 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 30949 | abiertas: 3089 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 7990 | 98.81c | 98.92% | +0.11 pts | -0.11 a +0.34 | 86 |
-| clima_cierre | tocadas | 7470 | 98.84c | 98.85% | +0.01 pts | -0.23 a +0.25 | 86 |
-| cripto_cierre | todas | 3699 | 98.52c | 97.78% | -0.74 pts | -1.21 a -0.26 | 82 |
-| cripto_cierre | tocadas | 3355 | 98.59c | 97.56% | -1.03 pts | -1.55 a -0.51 | 82 |
-| deportes_previo | todas | 14597 | 98.07c | 97.41% | -0.67 pts | -0.92 a -0.41 | 400 |
-| deportes_previo | tocadas | 14222 | 98.11c | 97.39% | -0.71 pts | -0.97 a -0.46 | 392 |
+| clima_cierre | todas | 8021 | 98.81c | 98.90% | +0.09 pts | -0.14 a +0.32 | 88 |
+| clima_cierre | tocadas | 7494 | 98.84c | 98.84% | +0.00 pts | -0.24 a +0.24 | 87 |
+| cripto_cierre | todas | 3701 | 98.52c | 97.78% | -0.73 pts | -1.21 a -0.26 | 82 |
+| cripto_cierre | tocadas | 3357 | 98.58c | 97.56% | -1.03 pts | -1.55 a -0.51 | 82 |
+| deportes_previo | todas | 14619 | 98.07c | 97.41% | -0.66 pts | -0.91 a -0.41 | 400 |
+| deportes_previo | tocadas | 14243 | 98.11c | 97.40% | -0.71 pts | -0.97 a -0.46 | 392 |
 | otros_cierre | todas | 4068 | 99.00c | 98.75% | -0.26 pts | -0.60 a +0.08 | 51 |
 | otros_cierre | tocadas | 3554 | 98.93c | 98.56% | -0.36 pts | -0.75 a +0.03 | 51 |
 | post_fin_90_97 | todas | 540 | 93.97c | 94.26% | +0.29 pts | -1.65 a +2.24 | 31 |
 | post_fin_90_97 | tocadas | 461 | 94.04c | 93.28% | -0.76 pts | -3.03 a +1.51 | 31 |
-| TOTAL | todas | 30894 | 98.37c | 97.97% | -0.40 pts | -0.56 a -0.25 | 650 |
-| TOTAL | tocadas | 29062 | 98.39c | 97.86% | -0.52 pts | -0.69 a -0.36 | 642 |
+| TOTAL | todas | 30949 | 98.37c | 97.96% | -0.41 pts | -0.56 a -0.25 | 652 |
+| TOTAL | tocadas | 29109 | 98.39c | 97.86% | -0.52 pts | -0.69 a -0.36 | 643 |
 
 Peores casos del registro sombra:
 
