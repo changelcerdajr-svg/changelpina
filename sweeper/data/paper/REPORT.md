@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.0 de 28 | corridas: 581
-- Capital inicial: $1,000.00 | valor actual: $1,043.15 | P&L: $+43.15 (+4.31%)
-- Efectivo libre: $424.01 | en ordenes abiertas: $468.63 (9) | en posiciones: $155.52 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.1 de 28 | corridas: 582
+- Capital inicial: $1,000.00 | valor actual: $1,043.17 | P&L: $+43.17 (+4.32%)
+- Efectivo libre: $423.75 | en ordenes abiertas: $416.73 (8) | en posiciones: $207.67 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 928 colocadas, 200 llenadas, 497 tocadas sin llenarse (sorteo 30%), 222 expiradas
+- Ordenes virtuales: 931 colocadas, 201 llenadas, 498 tocadas sin llenarse (sorteo 30%), 224 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.04 | 99.6c | 99.7c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 5, 2026? |
+| $52.04 | 99.6c | 99.8c | otros_cierre |  | Will the next Claude Opus model (5.6+) be released on December 5, 2026? |
+| $52.15 | 98.2c | 98.2c | deportes_previo |  | Spread: FK Kharkiv (-3.5) |
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10231 | abiertas: 364 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10255 | abiertas: 349 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2790 | 98.71c | 98.96% | +0.25 pts | -0.13 a +0.62 | 29 |
 | cripto_cierre | tocadas | 1889 | 98.53c | 98.46% | -0.07 pts | -0.62 a +0.48 | 29 |
-| deportes_previo | todas | 5538 | 98.31c | 98.46% | +0.14 pts | -0.17 a +0.46 | 95 |
-| deportes_previo | tocadas | 4517 | 98.27c | 98.30% | +0.03 pts | -0.34 a +0.39 | 86 |
+| deportes_previo | todas | 5562 | 98.31c | 98.46% | +0.15 pts | -0.16 a +0.47 | 95 |
+| deportes_previo | tocadas | 4535 | 98.27c | 98.30% | +0.04 pts | -0.33 a +0.40 | 86 |
 | otros_cierre | todas | 1731 | 98.90c | 99.54% | +0.63 pts | +0.31 a +0.96 | 8 |
 | otros_cierre | tocadas | 1090 | 98.72c | 99.27% | +0.55 pts | +0.04 a +1.05 | 8 |
 | post_fin_95_97 | todas | 172 | 95.87c | 93.60% | -2.27 pts | -5.94 a +1.40 | 11 |
 | post_fin_95_97 | tocadas | 148 | 95.91c | 92.57% | -3.34 pts | -7.58 a +0.90 | 11 |
-| TOTAL | todas | 10231 | 98.48c | 98.70% | +0.22 pts | -0.00 a +0.43 | 143 |
-| TOTAL | tocadas | 7644 | 98.35c | 98.36% | +0.01 pts | -0.27 a +0.29 | 134 |
+| TOTAL | todas | 10255 | 98.48c | 98.70% | +0.22 pts | +0.00 a +0.43 | 143 |
+| TOTAL | tocadas | 7662 | 98.35c | 98.37% | +0.02 pts | -0.26 a +0.29 | 134 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 197 operaciones cerradas en 24.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 197 operaciones cerradas en 24.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
