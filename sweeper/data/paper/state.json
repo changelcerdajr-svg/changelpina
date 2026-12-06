@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 425.8964,
+ "cash": 425.6282,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7596080-1796511665",
-   "id": "7596080",
-   "q": "Will Bitcoin reach $52,000 on December 5?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1509646",
-   "side": 1,
-   "token": "456062433811059376644831792872543107755884953126435219924052537171104497665",
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.9935,
-   "bid": 0.989,
-   "ask": 0.998,
-   "shares": 52.525,
-   "cost": 52.1574,
-   "ts": 1796511665.681371,
-   "end_ts": 1796533200.0,
-   "hours": 5.98,
-   "liq": 36617
-  },
   {
    "oid": "7491752-1796515267",
    "id": "7491752",
@@ -130,27 +109,6 @@
    "liq": 65198
   },
   {
-   "oid": "7468921-1796536867",
-   "id": "7468921",
-   "q": "Will Ethereum reach $2,300 November 30-December 6?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1482306",
-   "side": 1,
-   "token": "8186268687689641929180283998196463649162811138456170436596208372949595858241",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 52.2764,
-   "cost": 52.1718,
-   "ts": 1796536867.42896,
-   "end_ts": 1796619600.0,
-   "hours": 22.98,
-   "liq": 25630
-  },
-  {
    "oid": "7402462-1796544064",
    "id": "7402462",
    "q": "Will there be 7 earthquakes of 5.5 or above magnitude worldwide?",
@@ -170,6 +128,48 @@
    "end_ts": 1796601540.0,
    "hours": 15.97,
    "liq": 1899
+  },
+  {
+   "oid": "7454188-1796554868",
+   "id": "7454188",
+   "q": "Will the price of Bitcoin be less than $52,000 on December 6?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1479393",
+   "side": 0,
+   "token": "109897159171318800409719902603162138510801517150455129287533718232309727585811",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.993,
+   "ask": 0.998,
+   "shares": 52.5615,
+   "cost": 52.2987,
+   "ts": 1796554868.981681,
+   "end_ts": 1796576400.0,
+   "hours": 5.98,
+   "liq": 35146
+  },
+  {
+   "oid": "7454190-1796554868",
+   "id": "7454190",
+   "q": "Will the price of Ethereum be above $1,300 on December 6?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1479392",
+   "side": 0,
+   "token": "2901927434343729540880153856402532961831344951765559645603336076209754917002",
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.9805,
+   "bid": 0.974,
+   "ask": 0.987,
+   "shares": 53.366,
+   "cost": 52.2987,
+   "ts": 1796554868.981681,
+   "end_ts": 1796576400.0,
+   "hours": 5.98,
+   "liq": 36579
   }
  ],
  "positions": [
@@ -13929,14 +13929,27 @@
    "placed": 0,
    "shadow_open": 554,
    "shadow_closed": 9
+  },
+  {
+   "ts": "2026-12-06T11:02:10Z",
+   "equity": 1045.97,
+   "cash": 425.63,
+   "orders": 8,
+   "positions": 4,
+   "closed": 200,
+   "scanned": 12908,
+   "candidates": 185,
+   "placed": 2,
+   "shadow_open": 569,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 942,
+  "placed": 944,
   "filled": 204,
-  "expired": 227,
-  "touched_not_filled": 503
+  "expired": 228,
+  "touched_not_filled": 504
  },
  "shadow": [
   {
@@ -14600,45 +14613,6 @@
    "ts": 1796439664,
    "end_ts": 1796515200,
    "q": "Will Charles Leclerc finish fourth in the 2026 F1 Drivers' Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7289373",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "105102126825181086301660118007500488670885166667479370411150987472373042968031",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796450465,
-   "end_ts": 1796536800,
-   "q": "Sydney FC vs. Melbourne Victory FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7289374",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "90136615690348350217906557482075208973668853117561556958599276391323052817293",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796450465,
-   "end_ts": 1796536800,
-   "q": "Sydney FC vs. Melbourne Victory FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7289375",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "62189043443879546272899880093321655017441357721813419419654381896229906380750",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796450465,
-   "end_ts": 1796536800,
-   "q": "Sydney FC vs. Melbourne Victory FC: O/U 8.5",
    "touched": 1
   },
   {
@@ -16566,19 +16540,6 @@
    "touched": 0
   },
   {
-   "id": "7596094",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "806436881929434158818041477299847573567227672008665326110942510095144058881",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796509247,
-   "end_ts": 1796533200,
-   "q": "Will Bitcoin reach $47,000 on December 5?",
-   "touched": null
-  },
-  {
    "id": "7454310",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -16589,7 +16550,7 @@
    "ts": 1796509247,
    "end_ts": 1796576400,
    "q": "Will the price of XRP be above $1.00 on December 6?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7454313",
@@ -16602,7 +16563,7 @@
    "ts": 1796509247,
    "end_ts": 1796576400,
    "q": "Will the price of XRP be above $1.10 on December 6?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7454315",
@@ -16615,7 +16576,7 @@
    "ts": 1796509247,
    "end_ts": 1796576400,
    "q": "Will the price of XRP be above $1.20 on December 6?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7247410",
@@ -16628,7 +16589,7 @@
    "ts": 1796511665,
    "end_ts": 1796587200,
    "q": "LSU Tigers vs. Northwestern State Demons (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7247400",
@@ -16641,7 +16602,7 @@
    "ts": 1796511665,
    "end_ts": 1796598000,
    "q": "Gardner-Webb Runnin' Bulldogs vs. Clemson Tigers (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7318188",
@@ -16654,7 +16615,7 @@
    "ts": 1796511665,
    "end_ts": 1796606400,
    "q": "Texans vs. Steelers: O/U 62.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463972",
@@ -16667,7 +16628,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Ben Griffin win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463975",
@@ -16680,7 +16641,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Brian Harman win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463976",
@@ -16693,7 +16654,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Bryson DeChambeau win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463979",
@@ -16706,7 +16667,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Casey Jarvis win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463980",
@@ -16719,7 +16680,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Christiaan Bezuidenhout win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463981",
@@ -16732,7 +16693,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Daniel Bradbury win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463984",
@@ -16745,7 +16706,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Dean Burmester win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463985",
@@ -16758,7 +16719,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Ewen Ferguson win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463988",
@@ -16771,7 +16732,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Frederic Lacroix win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463998",
@@ -16784,7 +16745,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Joost Luiten win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7464000",
@@ -16797,7 +16758,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Jordan Smith win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7464003",
@@ -16810,7 +16771,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Julien Guerrier win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7464018",
@@ -16823,7 +16784,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Nathan Kimsey win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7464019",
@@ -16836,7 +16797,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Niklas Noergaard win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7464022",
@@ -16849,7 +16810,7 @@
    "ts": 1796511665,
    "end_ts": 1796619540,
    "q": "Will Paul Waring win the 2026 Nedbank Golf Challenge?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7218261",
@@ -21139,6 +21100,253 @@
    "ts": 1796551273,
    "end_ts": 1796619600,
    "q": "Will Solana dip to $35 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454268",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "78180845514598527895886790044098870060516790294107020274988330328066451895083",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of Solana be above $55 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454299",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "17973382184027393791669195679306822057316362775303452554222725500701406507495",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be above $0.60 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454301",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "90805757214607698004267372535424361736550561617704629228837243846435935211116",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be above $0.70 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454304",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "48271208666850391700949889339966298233116372599385844328002120962946655756054",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be above $0.80 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454308",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "28538205746978040669292191516403243699930191602516634758671205573520593300843",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be between $0.60 and $0.70 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454311",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "109578675538485883991744497889424239064045311556227569965760768374364750839667",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be between $0.70 and $0.80 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454314",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "107427908161461288826265616497719512218015570828972158715342762619445969007866",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be between $0.80 and $0.90 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7454317",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "103896424610150489422742644121459701862263628868074158257681634609163449990037",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796576400,
+   "q": "Will the price of XRP be between $0.90 and $1.00 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7247160",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "101265076977225947109347934582410459809729822590806964889216589717588630429253",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796587200,
+   "q": "Calumet College Crimson Wave vs. UIC Flames",
+   "touched": null
+  },
+  {
+   "id": "7457599",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1870223367180736052515633700971612023375981697841338178902791054034692584447",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796581800,
+   "q": "Spread: Hapoel Be`er Sheva FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7457624",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "105146474717505736320454083013548879908386516124146066085342876940956360899480",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796581800,
+   "q": "Beitar Jerusalem FC vs. Hapoel Be`er Sheva FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7247162",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "52393727647549684109228947579785470430864492867946434776637983184899132803601",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796594400,
+   "q": "Medgar Evers Cougars vs. New Haven Chargers",
+   "touched": null
+  },
+  {
+   "id": "7529920",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "36695209981603196390174230585040875331919477457149369078495214333640014695905",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796592600,
+   "q": "Spread: CSD Macara (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7402474",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "26632734127441676396684751247152590755879779145391331413031479658857730193215",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796601540,
+   "q": "Will there be 4 earthquakes of 6.5 or above magnitude worldwide?",
+   "touched": null
+  },
+  {
+   "id": "7468963",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "62507388072259839390261157042190251308561477520867821272984354407764536927568",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796619600,
+   "q": "Will Solana dip to $50 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7468977",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "30575846908345702121338007647882858062683927734968614735686080843243544932761",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796619600,
+   "q": "Will XRP reach $1.40 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7468982",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "8071372957198832272622146554498852189975559587946361693438325792698140117032",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796619600,
+   "q": "Will XRP reach $1.10 November 30-December 6?",
+   "touched": null
+  },
+  {
+   "id": "7625595",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "662633343413613275898981804877105837921345121852811335546566914943720882177",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796619600,
+   "q": "Will Solana reach $75 on December 6?",
+   "touched": null
+  },
+  {
+   "id": "7625596",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "772856456204983963187466324591563698569365910849380159640096865592981585921",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796554868,
+   "end_ts": 1796619600,
+   "q": "Will Solana reach $70 on December 6?",
    "touched": null
   }
  ]
