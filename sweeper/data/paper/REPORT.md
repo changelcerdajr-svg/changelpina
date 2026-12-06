@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.5 de 28 | corridas: 592
-- Capital inicial: $1,000.00 | valor actual: $1,043.69 | P&L: $+43.69 (+4.37%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 24.5 de 28 | corridas: 593
+- Capital inicial: $1,000.00 | valor actual: $1,045.97 | P&L: $+45.97 (+4.60%)
 - Efectivo libre: $425.90 | en ordenes abiertas: $417.42 (8) | en posiciones: $207.92 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 942 colocadas, 204 llenadas, 503 tocadas sin llenarse (sorteo 30%), 227 expiradas
@@ -30,7 +30,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.15 | 98.2c | 93.2c | deportes_previo |  | Spread: FK Kharkiv (-3.5) |
+| $52.15 | 98.2c | 97.5c | deportes_previo |  | Spread: FK Kharkiv (-3.5) |
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
 | $52.30 | 97.0c | 97.2c | deportes_previo |  | Spread: Zalaegerszeg TE (-3.5) |
 
@@ -38,20 +38,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10362 | abiertas: 551 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10371 | abiertas: 554 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2813 | 98.71c | 98.97% | +0.26 pts | -0.11 a +0.63 | 29 |
-| cripto_cierre | tocadas | 1910 | 98.53c | 98.48% | -0.05 pts | -0.60 a +0.50 | 29 |
-| deportes_previo | todas | 5641 | 98.31c | 98.48% | +0.17 pts | -0.14 a +0.48 | 95 |
-| deportes_previo | tocadas | 4599 | 98.27c | 98.33% | +0.06 pts | -0.30 a +0.42 | 86 |
+| cripto_cierre | todas | 2815 | 98.71c | 98.97% | +0.26 pts | -0.11 a +0.63 | 29 |
+| cripto_cierre | tocadas | 1912 | 98.53c | 98.48% | -0.05 pts | -0.59 a +0.50 | 29 |
+| deportes_previo | todas | 5648 | 98.31c | 98.49% | +0.17 pts | -0.14 a +0.48 | 95 |
+| deportes_previo | tocadas | 4603 | 98.27c | 98.33% | +0.06 pts | -0.30 a +0.42 | 86 |
 | otros_cierre | todas | 1735 | 98.90c | 99.54% | +0.64 pts | +0.32 a +0.96 | 8 |
 | otros_cierre | tocadas | 1092 | 98.72c | 99.27% | +0.55 pts | +0.04 a +1.05 | 8 |
 | post_fin_95_97 | todas | 173 | 95.88c | 93.64% | -2.24 pts | -5.89 a +1.41 | 11 |
 | post_fin_95_97 | tocadas | 149 | 95.91c | 92.62% | -3.30 pts | -7.51 a +0.92 | 11 |
-| TOTAL | todas | 10362 | 98.48c | 98.71% | +0.23 pts | +0.02 a +0.45 | 143 |
-| TOTAL | tocadas | 7750 | 98.35c | 98.39% | +0.04 pts | -0.24 a +0.31 | 134 |
+| TOTAL | todas | 10371 | 98.48c | 98.71% | +0.23 pts | +0.02 a +0.45 | 143 |
+| TOTAL | tocadas | 7756 | 98.35c | 98.39% | +0.04 pts | -0.24 a +0.31 | 134 |
 
 Peores casos del registro sombra:
 
