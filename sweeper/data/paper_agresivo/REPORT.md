@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.4 de 28 | corridas: 571
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.4 de 28 | corridas: 572
 - Capital inicial: $1,000.00 | valor actual: $985.52 | P&L: $-14.48 (-1.45%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $476.90 (6) | en posiciones: $509.42 (8)
+- Efectivo libre: $0.00 | en ordenes abiertas: $206.71 (3) | en posiciones: $779.61 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1151 colocadas, 496 llenadas, 513 tocadas sin llenarse (sorteo 30%), 136 expiradas
+- Ordenes virtuales: 1151 colocadas, 499 llenadas, 513 tocadas sin llenarse (sorteo 30%), 136 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -41,28 +41,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $92.29 | 99.8c | 99.8c | deportes_previo |  | Medgar Evers Cougars vs. New Haven Chargers |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
+| $98.55 | 99.9c | 99.9c | otros_cierre |  | Will Palmeiras win the 2026 Copa do Brasil? |
+| $98.55 | 97.8c | 97.8c | deportes_previo |  | Spread: CA Rosario Central (-2.5) |
+| $73.09 | 95.0c | 95.0c | deportes_previo |  | Spread: CA Boca Juniors (-2.5) |
 | $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 31543 | abiertas: 2822 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 31633 | abiertas: 2760 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8185 | 98.82c | 98.91% | +0.10 pts | -0.13 a +0.32 | 89 |
-| clima_cierre | tocadas | 7651 | 98.84c | 98.85% | +0.01 pts | -0.23 a +0.25 | 88 |
-| cripto_cierre | todas | 3796 | 98.51c | 97.84% | -0.67 pts | -1.13 a -0.21 | 82 |
-| cripto_cierre | tocadas | 3442 | 98.58c | 97.62% | -0.96 pts | -1.47 a -0.45 | 82 |
-| deportes_previo | todas | 14932 | 98.07c | 97.33% | -0.73 pts | -0.99 a -0.48 | 420 |
-| deportes_previo | tocadas | 14544 | 98.10c | 97.32% | -0.79 pts | -1.05 a -0.53 | 412 |
+| clima_cierre | todas | 8230 | 98.82c | 98.91% | +0.09 pts | -0.13 a +0.31 | 90 |
+| clima_cierre | tocadas | 7690 | 98.84c | 98.84% | +0.00 pts | -0.24 a +0.24 | 89 |
+| cripto_cierre | todas | 3798 | 98.51c | 97.84% | -0.67 pts | -1.13 a -0.21 | 82 |
+| cripto_cierre | tocadas | 3444 | 98.58c | 97.62% | -0.96 pts | -1.46 a -0.45 | 82 |
+| deportes_previo | todas | 14974 | 98.06c | 97.33% | -0.74 pts | -0.99 a -0.48 | 422 |
+| deportes_previo | tocadas | 14585 | 98.10c | 97.31% | -0.79 pts | -1.05 a -0.54 | 414 |
 | otros_cierre | todas | 4076 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
 | otros_cierre | tocadas | 3562 | 98.93c | 98.57% | -0.36 pts | -0.75 a +0.03 | 51 |
-| post_fin_90_97 | todas | 554 | 93.96c | 94.22% | +0.27 pts | -1.66 a +2.20 | 32 |
-| post_fin_90_97 | tocadas | 475 | 94.02c | 93.26% | -0.76 pts | -3.00 a +1.48 | 32 |
-| TOTAL | todas | 31543 | 98.36c | 97.93% | -0.43 pts | -0.59 a -0.28 | 674 |
-| TOTAL | tocadas | 29674 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 665 |
+| post_fin_90_97 | todas | 555 | 93.95c | 94.23% | +0.28 pts | -1.64 a +2.21 | 32 |
+| post_fin_90_97 | tocadas | 476 | 94.02c | 93.28% | -0.74 pts | -2.97 a +1.49 | 32 |
+| TOTAL | todas | 31633 | 98.36c | 97.93% | -0.43 pts | -0.59 a -0.28 | 677 |
+| TOTAL | tocadas | 29757 | 98.38c | 97.83% | -0.55 pts | -0.72 a -0.39 | 668 |
 
 Peores casos del registro sombra:
 
