@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.1 de 28 | corridas: 589
-- Capital inicial: $1,000.00 | valor actual: $1,000.57 | P&L: $+0.57 (+0.06%)
-- Efectivo libre: $1.95 | en ordenes abiertas: $289.06 (5) | en posiciones: $713.91 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.1 de 28 | corridas: 590
+- Capital inicial: $1,000.00 | valor actual: $1,000.61 | P&L: $+0.61 (+0.06%)
+- Efectivo libre: $1.95 | en ordenes abiertas: $189.01 (4) | en posiciones: $813.97 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1194 colocadas, 514 llenadas, 536 tocadas sin llenarse (sorteo 30%), 139 expiradas
+- Ordenes virtuales: 1195 colocadas, 515 llenadas, 537 tocadas sin llenarse (sorteo 30%), 139 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -43,28 +43,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $25.93 | 98.6c | 88.3c | deportes_previo |  | Abha Saudi Club vs. Al Kholood Saudi Club: O/U 6.5 |
 | $93.47 | 96.8c | 96.5c | deportes_previo |  | Spread: Sepsi OSK (-2.5) |
 | $9.19 | 99.8c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
-| $95.29 | 99.5c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 7? |
+| $95.29 | 99.5c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 7? |
+| $100.06 | 99.3c | 99.3c | cripto_cierre |  | Will the price of Bitcoin be less than $50,000 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 32890 | abiertas: 2254 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 32926 | abiertas: 2281 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8434 | 98.82c | 98.90% | +0.07 pts | -0.15 a +0.30 | 93 |
-| clima_cierre | tocadas | 7885 | 98.85c | 98.83% | -0.01 pts | -0.25 a +0.22 | 92 |
+| clima_cierre | todas | 8460 | 98.82c | 98.90% | +0.08 pts | -0.14 a +0.30 | 93 |
+| clima_cierre | tocadas | 7910 | 98.85c | 98.84% | -0.01 pts | -0.25 a +0.22 | 92 |
 | cripto_cierre | todas | 3910 | 98.50c | 97.85% | -0.65 pts | -1.10 a -0.20 | 84 |
 | cripto_cierre | tocadas | 3544 | 98.57c | 97.63% | -0.94 pts | -1.44 a -0.44 | 84 |
-| deportes_previo | todas | 15865 | 98.07c | 97.34% | -0.73 pts | -0.98 a -0.49 | 444 |
-| deportes_previo | tocadas | 15473 | 98.11c | 97.32% | -0.78 pts | -1.03 a -0.53 | 436 |
+| deportes_previo | todas | 15874 | 98.07c | 97.33% | -0.74 pts | -0.98 a -0.49 | 445 |
+| deportes_previo | tocadas | 15482 | 98.11c | 97.32% | -0.79 pts | -1.04 a -0.54 | 437 |
 | otros_cierre | todas | 4095 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
 | otros_cierre | tocadas | 3577 | 98.93c | 98.57% | -0.35 pts | -0.74 a +0.03 | 51 |
-| post_fin_90_97 | todas | 586 | 93.96c | 94.54% | +0.58 pts | -1.25 a +2.40 | 32 |
-| post_fin_90_97 | tocadas | 505 | 94.03c | 93.66% | -0.37 pts | -2.48 a +1.74 | 32 |
-| TOTAL | todas | 32890 | 98.36c | 97.92% | -0.43 pts | -0.58 a -0.28 | 704 |
-| TOTAL | tocadas | 30984 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 695 |
+| post_fin_90_97 | todas | 587 | 93.96c | 94.55% | +0.59 pts | -1.24 a +2.41 | 32 |
+| post_fin_90_97 | tocadas | 506 | 94.03c | 93.68% | -0.35 pts | -2.46 a +1.75 | 32 |
+| TOTAL | todas | 32926 | 98.36c | 97.92% | -0.43 pts | -0.58 a -0.28 | 705 |
+| TOTAL | tocadas | 31019 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 696 |
 
 Peores casos del registro sombra:
 
