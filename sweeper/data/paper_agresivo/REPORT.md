@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.2 de 28 | corridas: 592
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.2 de 28 | corridas: 593
 - Capital inicial: $1,000.00 | valor actual: $1,009.02 | P&L: $+9.02 (+0.90%)
-- Efectivo libre: $2.45 | en ordenes abiertas: $517.59 (7) | en posiciones: $490.66 (6)
+- Efectivo libre: $2.45 | en ordenes abiertas: $310.47 (4) | en posiciones: $697.77 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1203 colocadas, 516 llenadas, 539 tocadas sin llenarse (sorteo 30%), 141 expiradas
+- Ordenes virtuales: 1206 colocadas, 519 llenadas, 542 tocadas sin llenarse (sorteo 30%), 141 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,12 +40,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $96.49 | 96.0c | 95.5c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
 | $100.13 | 96.5c | 96.5c | deportes_previo |  | Spread: Al Quwa Al Jawiya (-1.5) |
+| $100.90 | 95.0c | 95.0c | deportes_previo |  | Spread: Guiseley AFC (-1.5) |
+| $100.90 | 97.8c | 97.8c | deportes_previo |  | Spread: Aguilas FC (-1.5) |
+| $5.31 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $340 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 33157 | abiertas: 2201 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 33157 | abiertas: 2245 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

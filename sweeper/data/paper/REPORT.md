@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.8 de 28 | corridas: 629
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.9 de 28 | corridas: 630
 - Capital inicial: $1,000.00 | valor actual: $1,052.57 | P&L: $+52.57 (+5.26%)
-- Efectivo libre: $427.88 | en ordenes abiertas: $420.85 (8) | en posiciones: $208.60 (4)
+- Efectivo libre: $427.85 | en ordenes abiertas: $368.25 (7) | en posiciones: $261.23 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 986 colocadas, 211 llenadas, 523 tocadas sin llenarse (sorteo 30%), 244 expiradas
+- Ordenes virtuales: 988 colocadas, 212 llenadas, 525 tocadas sin llenarse (sorteo 30%), 244 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,25 +33,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
 | $52.56 | 99.3c | 99.6c | deportes_previo |  | Southern Virginia Knights vs. Western Carolina Catamounts |
 | $52.56 | 99.1c | 99.4c | deportes_previo |  | Chicago State Cougars vs. Illinois Fighting Illini (W) |
+| $52.63 | 98.3c | 98.3c | cripto_cierre |  | Meta (META) Up or Down on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10991 | abiertas: 424 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10996 | abiertas: 424 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 3016 | 98.71c | 99.04% | +0.33 pts | -0.02 a +0.68 | 29 |
-| cripto_cierre | tocadas | 2065 | 98.53c | 98.60% | +0.06 pts | -0.44 a +0.57 | 29 |
-| deportes_previo | todas | 6035 | 98.31c | 98.48% | +0.17 pts | -0.13 a +0.47 | 101 |
-| deportes_previo | tocadas | 4947 | 98.27c | 98.34% | +0.08 pts | -0.27 a +0.42 | 91 |
+| cripto_cierre | todas | 3017 | 98.71c | 99.04% | +0.33 pts | -0.02 a +0.68 | 29 |
+| cripto_cierre | tocadas | 2066 | 98.53c | 98.60% | +0.06 pts | -0.44 a +0.57 | 29 |
+| deportes_previo | todas | 6039 | 98.31c | 98.48% | +0.17 pts | -0.12 a +0.47 | 101 |
+| deportes_previo | tocadas | 4951 | 98.27c | 98.34% | +0.08 pts | -0.27 a +0.42 | 91 |
 | otros_cierre | todas | 1756 | 98.91c | 99.54% | +0.64 pts | +0.32 a +0.96 | 8 |
 | otros_cierre | tocadas | 1106 | 98.72c | 99.28% | +0.55 pts | +0.05 a +1.05 | 8 |
 | post_fin_95_97 | todas | 184 | 95.88c | 94.02% | -1.85 pts | -5.29 a +1.58 | 11 |
 | post_fin_95_97 | tocadas | 157 | 95.91c | 92.99% | -2.92 pts | -6.92 a +1.09 | 11 |
-| TOTAL | todas | 10991 | 98.47c | 98.73% | +0.26 pts | +0.05 a +0.46 | 149 |
-| TOTAL | tocadas | 8275 | 98.35c | 98.43% | +0.08 pts | -0.18 a +0.34 | 139 |
+| TOTAL | todas | 10996 | 98.47c | 98.73% | +0.26 pts | +0.05 a +0.46 | 149 |
+| TOTAL | tocadas | 8280 | 98.35c | 98.43% | +0.08 pts | -0.18 a +0.34 | 139 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 207 operaciones cerradas en 25.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 207 operaciones cerradas en 25.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
