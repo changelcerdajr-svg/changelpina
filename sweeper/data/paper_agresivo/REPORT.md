@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.5 de 28 | corridas: 573
-- Capital inicial: $1,000.00 | valor actual: $985.64 | P&L: $-14.36 (-1.44%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $401.82 (6) | en posiciones: $586.24 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.5 de 28 | corridas: 574
+- Capital inicial: $1,000.00 | valor actual: $989.13 | P&L: $-10.87 (-1.09%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $395.74 (5) | en posiciones: $592.51 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1154 colocadas, 499 llenadas, 513 tocadas sin llenarse (sorteo 30%), 136 expiradas
+- Ordenes virtuales: 1156 colocadas, 500 llenadas, 515 tocadas sin llenarse (sorteo 30%), 136 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
 | cripto_cierre | 119 | 98.80c | 100.00% | 96.9-100.0% | +1.20 pts | $+95.71 | 0.15 |
-| deportes_previo | 269 | 97.95c | 97.11% | 95.2-99.0% | -0.83 pts | $-170.74 | 0.23 |
+| deportes_previo | 270 | 97.96c | 97.13% | 95.2-99.0% | -0.83 pts | $-170.55 | 0.23 |
 | otros_cierre | 86 | 99.49c | 100.00% | 95.7-100.0% | +0.51 pts | $+29.43 | 0.89 |
 | post_fin_90_97 | 8 | 94.88c | 100.00% | 67.6-100.0% | +5.12 pts | $+23.08 | 0.62 |
-| TOTAL | 490 | 98.37c | 98.34% | 97.4-99.4% | -0.03 pts | $-11.94 | 0.34 |
+| TOTAL | 491 | 98.37c | 98.34% | 97.4-99.4% | -0.03 pts | $-11.75 | 0.34 |
 
 ## Peores casos
 
@@ -37,33 +37,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $19.69 | 99.8c | 99.4c | deportes_previo |  | Eastern Kentucky Colonels vs. Auburn Tigers |
-| $92.29 | 99.8c | 99.8c | deportes_previo |  | Medgar Evers Cougars vs. New Haven Chargers |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $98.55 | 97.8c | 98.2c | deportes_previo |  | Spread: CA Rosario Central (-2.5) |
-| $73.09 | 95.0c | 93.0c | deportes_previo |  | Spread: CA Boca Juniors (-2.5) |
+| $98.55 | 97.8c | 97.0c | deportes_previo |  | Spread: CA Rosario Central (-2.5) |
+| $73.09 | 95.0c | 98.8c | deportes_previo |  | Spread: CA Boca Juniors (-2.5) |
+| $98.56 | 98.0c | 98.0c | deportes_previo |  | 1st Half Spread: CF Monterrey (-1.5) |
 | $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 31762 | abiertas: 2664 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 31800 | abiertas: 2650 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8251 | 98.82c | 98.91% | +0.09 pts | -0.13 a +0.31 | 90 |
-| clima_cierre | tocadas | 7710 | 98.84c | 98.85% | +0.00 pts | -0.23 a +0.24 | 89 |
-| cripto_cierre | todas | 3805 | 98.51c | 97.84% | -0.66 pts | -1.12 a -0.20 | 82 |
+| clima_cierre | todas | 8260 | 98.82c | 98.91% | +0.09 pts | -0.13 a +0.32 | 90 |
+| clima_cierre | tocadas | 7719 | 98.84c | 98.85% | +0.00 pts | -0.23 a +0.24 | 89 |
+| cripto_cierre | todas | 3806 | 98.51c | 97.85% | -0.66 pts | -1.12 a -0.20 | 82 |
 | cripto_cierre | tocadas | 3447 | 98.58c | 97.62% | -0.96 pts | -1.46 a -0.45 | 82 |
-| deportes_previo | todas | 15061 | 98.07c | 97.32% | -0.75 pts | -1.00 a -0.49 | 425 |
-| deportes_previo | tocadas | 14672 | 98.10c | 97.30% | -0.80 pts | -1.06 a -0.54 | 417 |
+| deportes_previo | todas | 15089 | 98.07c | 97.33% | -0.74 pts | -0.99 a -0.49 | 425 |
+| deportes_previo | tocadas | 14700 | 98.10c | 97.31% | -0.79 pts | -1.05 a -0.54 | 417 |
 | otros_cierre | todas | 4076 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
 | otros_cierre | tocadas | 3562 | 98.93c | 98.57% | -0.36 pts | -0.75 a +0.03 | 51 |
 | post_fin_90_97 | todas | 569 | 93.95c | 94.38% | +0.43 pts | -1.45 a +2.31 | 32 |
 | post_fin_90_97 | tocadas | 489 | 94.01c | 93.46% | -0.56 pts | -2.73 a +1.62 | 32 |
-| TOTAL | todas | 31762 | 98.36c | 97.93% | -0.43 pts | -0.59 a -0.28 | 680 |
-| TOTAL | tocadas | 29880 | 98.38c | 97.83% | -0.55 pts | -0.72 a -0.39 | 671 |
+| TOTAL | todas | 31800 | 98.36c | 97.93% | -0.43 pts | -0.59 a -0.28 | 680 |
+| TOTAL | tocadas | 29917 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 671 |
 
 Peores casos del registro sombra:
 
@@ -80,4 +80,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 490 operaciones cerradas en 23.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 491 operaciones cerradas en 23.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.1 de 28 | corridas: 610
-- Capital inicial: $1,000.00 | valor actual: $1,051.30 | P&L: $+51.30 (+5.13%)
-- Efectivo libre: $427.59 | en ordenes abiertas: $472.69 (9) | en posiciones: $156.04 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.2 de 28 | corridas: 611
+- Capital inicial: $1,000.00 | valor actual: $1,051.27 | P&L: $+51.27 (+5.13%)
+- Efectivo libre: $427.37 | en ordenes abiertas: $472.91 (9) | en posiciones: $156.04 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 963 colocadas, 207 llenadas, 513 tocadas sin llenarse (sorteo 30%), 234 expiradas
+- Ordenes virtuales: 965 colocadas, 207 llenadas, 514 tocadas sin llenarse (sorteo 30%), 235 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,26 +31,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
-| $52.56 | 99.1c | 99.2c | deportes_previo |  | Chicago State Cougars vs. Illinois Fighting Illini (W) |
+| $52.56 | 99.1c | 99.1c | deportes_previo |  | Chicago State Cougars vs. Illinois Fighting Illini (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10767 | abiertas: 310 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10777 | abiertas: 304 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2882 | 98.71c | 98.99% | +0.28 pts | -0.08 a +0.65 | 29 |
 | cripto_cierre | tocadas | 1959 | 98.54c | 98.52% | -0.02 pts | -0.55 a +0.52 | 29 |
-| deportes_previo | todas | 5968 | 98.31c | 98.47% | +0.16 pts | -0.15 a +0.46 | 101 |
-| deportes_previo | tocadas | 4892 | 98.26c | 98.32% | +0.06 pts | -0.29 a +0.41 | 91 |
+| deportes_previo | todas | 5978 | 98.31c | 98.47% | +0.16 pts | -0.14 a +0.46 | 101 |
+| deportes_previo | tocadas | 4902 | 98.26c | 98.33% | +0.06 pts | -0.29 a +0.41 | 91 |
 | otros_cierre | todas | 1737 | 98.90c | 99.54% | +0.64 pts | +0.32 a +0.96 | 8 |
 | otros_cierre | tocadas | 1094 | 98.72c | 99.27% | +0.55 pts | +0.04 a +1.05 | 8 |
 | post_fin_95_97 | todas | 180 | 95.88c | 93.89% | -1.99 pts | -5.50 a +1.52 | 11 |
 | post_fin_95_97 | tocadas | 156 | 95.91c | 92.95% | -2.96 pts | -6.99 a +1.07 | 11 |
-| TOTAL | todas | 10767 | 98.47c | 98.70% | +0.23 pts | +0.02 a +0.44 | 149 |
-| TOTAL | tocadas | 8101 | 98.35c | 98.40% | +0.05 pts | -0.22 a +0.32 | 139 |
+| TOTAL | todas | 10777 | 98.47c | 98.71% | +0.23 pts | +0.02 a +0.44 | 149 |
+| TOTAL | tocadas | 8111 | 98.35c | 98.40% | +0.05 pts | -0.22 a +0.32 | 139 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 204 operaciones cerradas en 25.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 204 operaciones cerradas en 25.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
