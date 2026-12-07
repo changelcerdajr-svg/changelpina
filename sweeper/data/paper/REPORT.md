@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.5 de 28 | corridas: 619
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.5 de 28 | corridas: 620
 - Capital inicial: $1,000.00 | valor actual: $1,051.48 | P&L: $+51.48 (+5.15%)
-- Efectivo libre: $427.18 | en ordenes abiertas: $367.98 (7) | en posiciones: $261.17 (5)
+- Efectivo libre: $427.17 | en ordenes abiertas: $315.42 (6) | en posiciones: $313.74 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 974 colocadas, 209 llenadas, 518 tocadas sin llenarse (sorteo 30%), 240 expiradas
+- Ordenes virtuales: 975 colocadas, 210 llenadas, 518 tocadas sin llenarse (sorteo 30%), 241 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,14 +32,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
 | $52.56 | 99.3c | 99.6c | deportes_previo |  | Southern Virginia Knights vs. Western Carolina Catamounts |
-| $52.56 | 99.1c | 99.2c | deportes_previo |  | Chicago State Cougars vs. Illinois Fighting Illini (W) |
-| $52.57 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
+| $52.56 | 99.1c | 99.4c | deportes_previo |  | Chicago State Cougars vs. Illinois Fighting Illini (W) |
+| $52.57 | 99.8c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
+| $52.57 | 99.3c | 99.3c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10912 | abiertas: 291 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10912 | abiertas: 299 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
