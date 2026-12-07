@@ -67,7 +67,7 @@
    "liq": 3209
   },
   {
-   "oid": "7626985-1796608895",
+   "oid": "7626985-1796611010",
    "id": "7626985",
    "q": "Map 1 Total Rounds: Over/Under 21.5",
    "cat": "deportes",
@@ -80,15 +80,15 @@
    "mid": 0.996,
    "bid": 0.992,
    "ask": 1,
-   "shares": 99.0123,
-   "cost": 98.9132,
-   "ts": 1796608895.960502,
+   "shares": 97.6592,
+   "cost": 97.5615,
+   "ts": 1796611010.047479,
    "end_ts": 1796616900.0,
-   "hours": 2.22,
-   "liq": 1124
+   "hours": 1.64,
+   "liq": 1064
   },
   {
-   "oid": "7029448-1796608895",
+   "oid": "7029448-1796611010",
    "id": "7029448",
    "q": "Will the next Gemini Carbon model (4.1+) be released on December 6, 2026?",
    "cat": "otros",
@@ -98,15 +98,36 @@
    "token": "59287584908378030867184594135309450308670781791781622032934818206906345039263",
    "px": 0.998,
    "tick": 0.001,
-   "mid": 0.9955,
-   "bid": 0.992,
+   "mid": 0.9965,
+   "bid": 0.994,
    "ask": 0.999,
-   "shares": 90.29,
-   "cost": 90.1094,
-   "ts": 1796608895.960502,
+   "shares": 96.3965,
+   "cost": 96.2037,
+   "ts": 1796611010.047479,
    "end_ts": 1796619540.0,
-   "hours": 2.96,
-   "liq": 1610
+   "hours": 2.37,
+   "liq": 1613
+  },
+  {
+   "oid": "7468963-1796611010",
+   "id": "7468963",
+   "q": "Will Solana dip to $50 November 30-December 6?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1482308",
+   "side": 1,
+   "token": "62507388072259839390261157042190251308561477520867821272984354407764536927568",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 15.0184,
+   "cost": 14.9884,
+   "ts": 1796611010.047479,
+   "end_ts": 1796619600.0,
+   "hours": 2.39,
+   "liq": 22140
   }
  ],
  "positions": [
@@ -236,31 +257,6 @@
    "disputed": false
   },
   {
-   "oid": "7247098-1796583707",
-   "id": "7247098",
-   "q": "Eastern Kentucky Colonels vs. Auburn Tigers",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1440723",
-   "side": 1,
-   "token": "72731888173607493607217646161195528107229776567613001914766253110485901428891",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.991,
-   "ask": 0.999,
-   "shares": 19.731,
-   "cost": 19.6915,
-   "ts": 1796583707.538734,
-   "end_ts": 1796590800.0,
-   "hours": 1.97,
-   "liq": 5633,
-   "fill_ts": 1796587300.172867,
-   "mark": 0.9935,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7556364-1796598110",
    "id": "7556364",
    "q": "Spread: CA Rosario Central (-2.5)",
@@ -281,7 +277,7 @@
    "hours": 1.97,
    "liq": 7587,
    "fill_ts": 1796601698.487377,
-   "mark": 0.9705,
+   "mark": 0.88,
    "stuck": false,
    "disputed": false
   },
@@ -331,7 +327,9 @@
    "hours": 1.09,
    "liq": 765,
    "fill_ts": 1796608895.960502,
-   "mark": 0.98
+   "mark": 0.935,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -14906,6 +14904,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-07T02:01:39Z",
    "days": 0.21
+  },
+  {
+   "oid": "7247098-1796583707",
+   "id": "7247098",
+   "q": "Eastern Kentucky Colonels vs. Auburn Tigers",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1440723",
+   "side": 1,
+   "token": "72731888173607493607217646161195528107229776567613001914766253110485901428891",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.991,
+   "ask": 0.999,
+   "shares": 19.731,
+   "cost": 19.6915,
+   "ts": 1796583707.538734,
+   "end_ts": 1796590800.0,
+   "hours": 1.97,
+   "liq": 5633,
+   "fill_ts": 1796587300.172867,
+   "mark": 0.9935,
+   "stuck": false,
+   "disputed": false,
+   "payout": 19.731,
+   "pnl": 0.0395,
+   "result": 1.0,
+   "closed_ts": "2026-12-07T02:36:53Z",
+   "days": 0.27
   }
  ],
  "runs": [
@@ -22370,14 +22398,27 @@
    "placed": 2,
    "shadow_open": 2650,
    "shadow_closed": 38
+  },
+  {
+   "ts": "2026-12-07T02:37:35Z",
+   "equity": 975.62,
+   "cash": 0.0,
+   "orders": 6,
+   "positions": 8,
+   "closed": 492,
+   "scanned": 13105,
+   "candidates": 739,
+   "placed": 3,
+   "shadow_open": 2632,
+   "shadow_closed": 31
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1156,
+  "placed": 1159,
   "filled": 500,
   "expired": 136,
-  "touched_not_filled": 515
+  "touched_not_filled": 517
  },
  "shadow": [
   {
@@ -23587,19 +23628,6 @@
    "ts": 1796324533,
    "end_ts": 1796558400,
    "q": "Will \"The Hunger Games: Sunrise on the Reaping\" 3rd Weekend Box Office be between 27.5m an",
-   "touched": 1
-  },
-  {
-   "id": "7247098",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "72731888173607493607217646161195528107229776567613001914766253110485901428891",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1796331733,
-   "end_ts": 1796590800,
-   "q": "Eastern Kentucky Colonels vs. Auburn Tigers",
    "touched": 1
   },
   {
@@ -35576,19 +35604,6 @@
    "touched": 1
   },
   {
-   "id": "7608310",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "36753179738653420943771974990437816602131371382371355431346836223304656361928",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796515353,
-   "end_ts": 1796605200,
-   "q": "Sabres vs. Kraken: O/U 2.5",
-   "touched": 1
-  },
-  {
    "id": "7596586",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -36018,71 +36033,6 @@
    "touched": 1
   },
   {
-   "id": "7623205",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "498557364338541874989401698274451965883775315325815089517009689290366517249",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796518914,
-   "end_ts": 1796599800,
-   "q": "Spread: San Jose Earthquakes (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7623207",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "485586657337607213235919068294091102345404874582290913606129908726741598209",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796518914,
-   "end_ts": 1796599800,
-   "q": "Spread: San Jose Earthquakes (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7623214",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "548888404950160573095431807053219507768450368033123510435562011738406649856",
-   "px": 0.969,
-   "tick": 0.001,
-   "ts": 1796518914,
-   "end_ts": 1796599800,
-   "q": "Vancouver Whitecaps FC vs. San Jose Earthquakes: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7623220",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "762821893088802443556286243120842407730180385005801259395343895853638090753",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796518914,
-   "end_ts": 1796599800,
-   "q": "Vancouver Whitecaps FC vs. San Jose Earthquakes: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7623221",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "525192994498427304676517244341783728054451231350898619534346342442612031489",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796518914,
-   "end_ts": 1796599800,
-   "q": "Vancouver Whitecaps FC vs. San Jose Earthquakes: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7596729",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -36161,318 +36111,6 @@
    "touched": 1
   },
   {
-   "id": "7217983",
-   "rule": "post_fin_90_97",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95853690915414806392843332467387518148121049875087411172529067628936711760875",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1796522541,
-   "end_ts": 1796509800,
-   "q": "East Texas A&M Lions vs. Stephen F. Austin Lumberjacks",
-   "touched": null
-  },
-  {
-   "id": "7453442",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95255381752075985511817078755638877738318832776299176233639720905551399498376",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796533200,
-   "q": "Spread: Vissel Kōbe (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7595384",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "456683125155540075221639777585154592699338320867494094757444016415772246016",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796529600,
-   "q": "Valorant: Fuego vs Contra - Map 4 Winner",
-   "touched": null
-  },
-  {
-   "id": "7595385",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "850939128116068994084862880339558532106893161218391533904276739370143186944",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796529600,
-   "q": "Valorant: Fuego vs Contra (BO5) - VCT Americas Kickoff: LATAM North - Qualifier Playoffs",
-   "touched": null
-  },
-  {
-   "id": "7596167",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "693627863107286209221754905808397229630569063918659059243675497066007625729",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796533200,
-   "q": "Will XRP dip to $0.65 on December 5?",
-   "touched": null
-  },
-  {
-   "id": "7597255",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "518611022524311174789565783630061492779733816989590727797729478485496299520",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796530500,
-   "q": "Map 2 Total Rounds: Over/Under 21.5",
-   "touched": null
-  },
-  {
-   "id": "7453289",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "19694639650762218383434846283795837937348887828898705498238295724806447176612",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796540400,
-   "q": "Spread: Avispa Fukuoka (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7453348",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "67442465948075472655883051943565651166933167988695853069030838908428126149174",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796540400,
-   "q": "Spread: Fagiano Okayama (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7595954",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "740017042462540700757802292283783821174652032596588327892764436058177798144",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796535600,
-   "q": "Call of Duty: FaZe Vegas vs Los Angeles Thieves - Game 4 Winner",
-   "touched": null
-  },
-  {
-   "id": "7595957",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "540182556474211045295537510289216762373465112832758625587171864078205321216",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796535600,
-   "q": "Games Total: O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7597289",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "712406062243064549424407594881340846010620121857030553776241520583529988096",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796538600,
-   "q": "Call of Duty: Gentle Green vs Carolina Royal Ravens - Game 1 Winner",
-   "touched": null
-  },
-  {
-   "id": "7597293",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "609768094549437496916753754131948933294450688285182902367241732604433530880",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796538600,
-   "q": "Call of Duty: Gentle Green vs Carolina Royal Ravens (BO5) - Call of Duty League Kickoff Cl",
-   "touched": null
-  },
-  {
-   "id": "7597294",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "544572309860066003830184734792906639683381723082960187483637594967819419648",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796538600,
-   "q": "Games Total: O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7597295",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "647391131125170115229658627598583800472588529732620709788577884412143730688",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796538600,
-   "q": "Games Total: O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7462191",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "21163123162229858687904547279176883383300900042606051719550955221413624561353",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796522541,
-   "end_ts": 1796574600,
-   "q": "GKS Piast Gliwice vs. Jagiellonia Bialystok: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7475741",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "52845013711002081217264771923645412803174420246261693237395946471549119472101",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796576400,
-   "q": "Spread: NK Osijek (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "7315401",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "12756337967058673117429453291596427243477874205061317539170528796426910766676",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796522541,
-   "end_ts": 1796580000,
-   "q": "2H Spread: Giants (-10.5)",
-   "touched": null
-  },
-  {
-   "id": "7315421",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "115386475439570879828910042762930514020967928008342675411506683829992437198733",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796580000,
-   "q": "1Q Spread: Giants (-7.5)",
-   "touched": null
-  },
-  {
-   "id": "7315441",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "87196971615269529150442399934658817439843634535841952653513473155311071941264",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796580000,
-   "q": "2Q Spread: Giants (-10.5)",
-   "touched": null
-  },
-  {
-   "id": "7315477",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "21757855689668608395763810098379617686188831589659003276743933664640260940193",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796522541,
-   "end_ts": 1796580000,
-   "q": "4Q Spread: Giants (-10.5)",
-   "touched": null
-  },
-  {
-   "id": "7315535",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "84701458652793999212175088821836019502720153569186811838464910259451057319724",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796580000,
-   "q": "49ers Team Total: O/U 10.5",
-   "touched": null
-  },
-  {
-   "id": "7457610",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "59655660844590851881615659361694168341236088373708812342371570580829821370800",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796581800,
-   "q": "Beitar Jerusalem FC vs. Hapoel Be`er Sheva FC: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7445623",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "81750516617064960996201102115366482024369565245462957638166181005662696257421",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796522541,
-   "end_ts": 1796589000,
-   "q": "Spread: Académico de Viseu FC (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7318109",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "84322182904293540571759805500749026395457474264901550612481735194518267431464",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796522541,
-   "end_ts": 1796606400,
-   "q": "1Q Spread: Steelers (-7.5)",
-   "touched": null
-  },
-  {
    "id": "7318129",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -36483,7 +36121,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "2Q Spread: Steelers (-10.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7318138",
@@ -36496,7 +36134,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "3Q Spread: Texans (-10.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7318156",
@@ -36509,7 +36147,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "4Q Spread: Texans (-10.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521549",
@@ -36522,7 +36160,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "C.J. Stroud: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521551",
@@ -36535,7 +36173,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Dalton Schultz: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521555",
@@ -36548,7 +36186,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "DK Metcalf: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521562",
@@ -36561,7 +36199,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Pat Freiermuth: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521564",
@@ -36574,7 +36212,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Rico Dowdle: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521566",
@@ -36587,7 +36225,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Tank Dell: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7521568",
@@ -36600,7 +36238,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Woody Marks: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525259",
@@ -36613,7 +36251,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Marvin Harrison Jr.: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525261",
@@ -36626,7 +36264,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Xavier Hutchinson: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525926",
@@ -36639,7 +36277,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Germie Bernard: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7547485",
@@ -36652,7 +36290,7 @@
    "ts": 1796522541,
    "end_ts": 1796606400,
    "q": "Darnell Washington: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7596609",
@@ -36665,7 +36303,7 @@
    "ts": 1796522541,
    "end_ts": 1796644800,
    "q": "Will the highest temperature in Shanghai be 22°C on December 7?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7596754",
@@ -36678,7 +36316,7 @@
    "ts": 1796522541,
    "end_ts": 1796644800,
    "q": "Will the highest temperature in Istanbul be 0°C on December 7?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477811",
@@ -36691,7 +36329,7 @@
    "ts": 1796522541,
    "end_ts": 1796662800,
    "q": "Will the price of XRP be between $0.90 and $1.00 on December 7?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7318565",
@@ -36704,7 +36342,7 @@
    "ts": 1796522541,
    "end_ts": 1796692500,
    "q": "Seahawks Team Total: O/U 10.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7002025",
@@ -36717,7 +36355,7 @@
    "ts": 1796522541,
    "end_ts": 1796705940,
    "q": "Will Paul Giamatti be nominated for Best Supporting Actor – Motion Picture at the 84th Gol",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7002051",
@@ -36730,7 +36368,7 @@
    "ts": 1796522541,
    "end_ts": 1796705940,
    "q": "Will Zendaya be nominated for Best Supporting Actress – Motion Picture at the 84th Golden ",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7328731",
@@ -36743,7 +36381,7 @@
    "ts": 1796522541,
    "end_ts": 1796705940,
    "q": "Will any other model be the best AI model on December 7, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991535",
@@ -36756,7 +36394,7 @@
    "ts": 1796522541,
    "end_ts": 1796779800,
    "q": "Will China's monthly inflation increase by 0.1% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991536",
@@ -36769,7 +36407,7 @@
    "ts": 1796522541,
    "end_ts": 1796779800,
    "q": "Will China's monthly inflation increase by 0.2% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991537",
@@ -36782,7 +36420,7 @@
    "ts": 1796522541,
    "end_ts": 1796779800,
    "q": "Will China's monthly inflation increase by 0.3% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991538",
@@ -36795,7 +36433,7 @@
    "ts": 1796522541,
    "end_ts": 1796779800,
    "q": "Will China's monthly inflation increase by ≥0.4% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7302523",
@@ -36808,7 +36446,7 @@
    "ts": 1796522541,
    "end_ts": 1796778000,
    "q": "Jackson State Tigers vs. Texas Longhorns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7302603",
@@ -36821,7 +36459,7 @@
    "ts": 1796522541,
    "end_ts": 1796781600,
    "q": "Oakland Golden Grizzlies vs. Arkansas Razorbacks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7463539",
@@ -56828,6 +56466,175 @@
    "ts": 1796608895,
    "end_ts": 1796749200,
    "q": "Will the price of Ethereum be between $1,200 and $1,300 on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7625506",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "728785530241554221960454587462834141288239902919691079224521747386890977281",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796630400,
+   "q": "Counter-Strike: Iowa Stormboar vs regain - Map 1 Winner",
+   "touched": null
+  },
+  {
+   "id": "7641534",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "813644097537533903507942113957250269902899679691866106520739069275869806592",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796623200,
+   "q": "Map 1 Rounds Handicap: Leones (-3.5) vs Fuego (+3.5)",
+   "touched": null
+  },
+  {
+   "id": "7647333",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "528160777432239218693675185328270307754431746499227452476912128549200068608",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796623200,
+   "q": "Map 1 Rounds Handicap: Leones (-4.5) vs Fuego (+4.5)",
+   "touched": null
+  },
+  {
+   "id": "7596744",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "943035843592397173029337188225128714664983395177125987560815297379935716609",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796611010,
+   "end_ts": 1796644800,
+   "q": "Will the highest temperature in Moscow be -1°C on December 7?",
+   "touched": null
+  },
+  {
+   "id": "7648281",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "51589533801703304353726822774403964955380156297708013509205157123245361825100",
+   "px": 0.97,
+   "tick": 0.01,
+   "ts": 1796611010,
+   "end_ts": 1796688000,
+   "q": "Spread: Heat (-22.5)",
+   "touched": null
+  },
+  {
+   "id": "7288474",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "87924639840965266304432901761096696175416042980935012244344180068285122158490",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796705940,
+   "q": "Will Shopify Rebellion Black Win the VCT 2027 Americas Kickoff North America Qualifier?",
+   "touched": null
+  },
+  {
+   "id": "7625254",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "515620738695065909374218519806991125755067985955973446445350843146104209408",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796706000,
+   "q": "Celtics vs. Hawks: O/U 180.5",
+   "touched": null
+  },
+  {
+   "id": "7626507",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1214182044061177030257511002725074107257209958996335932488287518891664476161",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796731200,
+   "q": "Will the lowest temperature in Hong Kong be 27°C on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7628107",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1093709586032904467977269770451616858571859825957986389817120976961743619841",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796731200,
+   "q": "Will the highest temperature in Houston be between 64-65°F on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7629649",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1091379450787657768621764431914546070576875293774160803782385475144684405505",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796731200,
+   "q": "Will the highest temperature in Mexico City be 20°C on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7629656",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1091379450787657768621764431914546070576875293774160803782385475144684407297",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796731200,
+   "q": "Will the highest temperature in Mexico City be 27°C or higher on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7336761",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "68625690723117666263696275102366613312231088680039716566104818367257247468726",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796832000,
+   "q": "Winthrop Eagles vs. North Carolina Tar Heels (W)",
+   "touched": null
+  },
+  {
+   "id": "7336807",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "80664840653481779863010827105462739019182031953236482221757025061339424146597",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796611010,
+   "end_ts": 1796835600,
+   "q": "Texas Southern Tigers vs. Baylor Bears (W)",
    "touched": null
   }
  ]
