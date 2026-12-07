@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.6 de 28 | corridas: 575
-- Capital inicial: $1,000.00 | valor actual: $975.62 | P&L: $-24.38 (-2.44%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $415.47 (6) | en posiciones: $572.82 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.6 de 28 | corridas: 576
+- Capital inicial: $1,000.00 | valor actual: $985.24 | P&L: $-14.76 (-1.48%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $317.91 (5) | en posiciones: $670.38 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1159 colocadas, 500 llenadas, 517 tocadas sin llenarse (sorteo 30%), 136 expiradas
+- Ordenes virtuales: 1160 colocadas, 501 llenadas, 518 tocadas sin llenarse (sorteo 30%), 136 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,31 +38,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $98.55 | 97.8c | 88.0c | deportes_previo |  | Spread: CA Rosario Central (-2.5) |
+| $98.55 | 97.8c | 97.5c | deportes_previo |  | Spread: CA Rosario Central (-2.5) |
 | $73.09 | 95.0c | 98.8c | deportes_previo |  | Spread: CA Boca Juniors (-2.5) |
 | $98.56 | 98.0c | 93.5c | deportes_previo |  | 1st Half Spread: CF Monterrey (-1.5) |
+| $97.56 | 99.9c | 99.9c | deportes_previo |  | Map 1 Total Rounds: Over/Under 21.5 |
 | $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 31831 | abiertas: 2632 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 31864 | abiertas: 2610 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8260 | 98.82c | 98.91% | +0.09 pts | -0.13 a +0.32 | 90 |
-| clima_cierre | tocadas | 7719 | 98.84c | 98.85% | +0.00 pts | -0.23 a +0.24 | 89 |
+| clima_cierre | todas | 8288 | 98.82c | 98.91% | +0.10 pts | -0.13 a +0.32 | 90 |
+| clima_cierre | tocadas | 7745 | 98.84c | 98.85% | +0.01 pts | -0.23 a +0.24 | 89 |
 | cripto_cierre | todas | 3807 | 98.51c | 97.85% | -0.66 pts | -1.12 a -0.20 | 82 |
 | cripto_cierre | tocadas | 3448 | 98.58c | 97.62% | -0.96 pts | -1.46 a -0.45 | 82 |
-| deportes_previo | todas | 15118 | 98.07c | 97.33% | -0.74 pts | -0.99 a -0.48 | 425 |
-| deportes_previo | tocadas | 14729 | 98.11c | 97.31% | -0.79 pts | -1.05 a -0.53 | 417 |
+| deportes_previo | todas | 15123 | 98.07c | 97.33% | -0.74 pts | -0.99 a -0.48 | 425 |
+| deportes_previo | tocadas | 14734 | 98.11c | 97.32% | -0.79 pts | -1.05 a -0.53 | 417 |
 | otros_cierre | todas | 4076 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
 | otros_cierre | tocadas | 3562 | 98.93c | 98.57% | -0.36 pts | -0.75 a +0.03 | 51 |
 | post_fin_90_97 | todas | 570 | 93.95c | 94.39% | +0.44 pts | -1.44 a +2.32 | 32 |
 | post_fin_90_97 | tocadas | 490 | 94.01c | 93.47% | -0.55 pts | -2.72 a +1.63 | 32 |
-| TOTAL | todas | 31831 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.28 | 680 |
-| TOTAL | tocadas | 29948 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 671 |
+| TOTAL | todas | 31864 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.27 | 680 |
+| TOTAL | tocadas | 29979 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 671 |
 
 Peores casos del registro sombra:
 
