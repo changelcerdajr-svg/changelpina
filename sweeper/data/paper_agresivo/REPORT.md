@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.6 de 28 | corridas: 577
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.7 de 28 | corridas: 578
 - Capital inicial: $1,000.00 | valor actual: $988.24 | P&L: $-11.76 (-1.18%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $399.40 (8) | en posiciones: $594.95 (8)
+- Efectivo libre: $2.71 | en ordenes abiertas: $292.82 (5) | en posiciones: $698.82 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1164 colocadas, 502 llenadas, 518 tocadas sin llenarse (sorteo 30%), 136 expiradas
+- Ordenes virtuales: 1165 colocadas, 504 llenadas, 519 tocadas sin llenarse (sorteo 30%), 137 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -41,28 +41,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $98.56 | 98.0c | 93.5c | deportes_previo |  | 1st Half Spread: CF Monterrey (-1.5) |
 | $97.56 | 99.9c | 99.5c | deportes_previo |  | Map 1 Total Rounds: Over/Under 21.5 |
 | $96.20 | 99.8c | 99.8c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 6, 2026? |
+| $5.05 | 99.9c | 99.9c | otros_cierre |  | Will OpenRouter process less than 260T tokens the week of November 30? |
 | $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
+| $98.82 | 99.8c | 99.8c | cripto_cierre |  | Will XRP reach $1.00 November 30-December 6? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 32021 | abiertas: 2484 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 32221 | abiertas: 2406 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 8328 | 98.82c | 98.92% | +0.10 pts | -0.12 a +0.32 | 90 |
 | clima_cierre | tocadas | 7782 | 98.84c | 98.86% | +0.01 pts | -0.22 a +0.25 | 89 |
-| cripto_cierre | todas | 3819 | 98.51c | 97.80% | -0.70 pts | -1.17 a -0.24 | 84 |
-| cripto_cierre | tocadas | 3456 | 98.58c | 97.57% | -1.01 pts | -1.52 a -0.50 | 84 |
-| deportes_previo | todas | 15223 | 98.07c | 97.34% | -0.73 pts | -0.98 a -0.48 | 426 |
-| deportes_previo | tocadas | 14834 | 98.11c | 97.33% | -0.78 pts | -1.04 a -0.53 | 418 |
+| cripto_cierre | todas | 3821 | 98.50c | 97.80% | -0.70 pts | -1.17 a -0.24 | 84 |
+| cripto_cierre | tocadas | 3457 | 98.58c | 97.57% | -1.01 pts | -1.52 a -0.50 | 84 |
+| deportes_previo | todas | 15409 | 98.07c | 97.34% | -0.73 pts | -0.98 a -0.48 | 432 |
+| deportes_previo | tocadas | 15019 | 98.11c | 97.32% | -0.79 pts | -1.04 a -0.53 | 424 |
 | otros_cierre | todas | 4080 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
 | otros_cierre | tocadas | 3564 | 98.93c | 98.57% | -0.36 pts | -0.75 a +0.03 | 51 |
-| post_fin_90_97 | todas | 571 | 93.95c | 94.40% | +0.45 pts | -1.43 a +2.32 | 32 |
-| post_fin_90_97 | tocadas | 490 | 94.01c | 93.47% | -0.55 pts | -2.72 a +1.63 | 32 |
-| TOTAL | todas | 32021 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.28 | 683 |
-| TOTAL | tocadas | 30126 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 674 |
+| post_fin_90_97 | todas | 583 | 93.96c | 94.51% | +0.55 pts | -1.29 a +2.39 | 32 |
+| post_fin_90_97 | tocadas | 502 | 94.03c | 93.63% | -0.40 pts | -2.52 a +1.72 | 32 |
+| TOTAL | todas | 32221 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.28 | 689 |
+| TOTAL | tocadas | 30324 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 680 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +81,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 494 operaciones cerradas en 23.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 494 operaciones cerradas en 23.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
