@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 427.8501,
+ "cash": 428.1103,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -149,6 +149,27 @@
    "end_ts": 1796706000.0,
    "hours": 9.98,
    "liq": 37386
+  },
+  {
+   "oid": "7427402-1796673666",
+   "id": "7427402",
+   "q": "Spread: Feyenoord Rotterdam (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1474379",
+   "side": 1,
+   "token": "33301046640470208046724532179689189560041571194783738366721826734324631923573",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.974,
+   "bid": 0.97,
+   "ask": 0.978,
+   "shares": 54.0799,
+   "cost": 52.6739,
+   "ts": 1796673666.002513,
+   "end_ts": 1796751900.0,
+   "hours": 21.73,
+   "liq": 20887
   }
  ],
  "positions": [
@@ -228,31 +249,6 @@
    "disputed": false
   },
   {
-   "oid": "7279851-1796608863",
-   "id": "7279851",
-   "q": "Southern Virginia Knights vs. Western Carolina Catamounts",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1446167",
-   "side": 1,
-   "token": "35543928193176086754725065865283450032700152345441440425340731252626082693948",
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.9935,
-   "bid": 0.988,
-   "ask": 0.999,
-   "shares": 52.9341,
-   "cost": 52.5636,
-   "ts": 1796608863.338938,
-   "end_ts": 1796659200.0,
-   "hours": 13.98,
-   "liq": 10423,
-   "fill_ts": 1796616066.889238,
-   "mark": 0.9955,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7574746-1796666475",
    "id": "7574746",
    "q": "Meta (META) Up or Down on December 7?",
@@ -273,7 +269,9 @@
    "hours": 2.98,
    "liq": 2990,
    "fill_ts": 1796670074.682829,
-   "mark": 0.983
+   "mark": 0.9955,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -6432,6 +6430,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-07T18:01:17Z",
    "days": 0.04
+  },
+  {
+   "oid": "7279851-1796608863",
+   "id": "7279851",
+   "q": "Southern Virginia Knights vs. Western Carolina Catamounts",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1446167",
+   "side": 1,
+   "token": "35543928193176086754725065865283450032700152345441440425340731252626082693948",
+   "px": 0.993,
+   "tick": 0.001,
+   "mid": 0.9935,
+   "bid": 0.988,
+   "ask": 0.999,
+   "shares": 52.9341,
+   "cost": 52.5636,
+   "ts": 1796608863.338938,
+   "end_ts": 1796659200.0,
+   "hours": 13.98,
+   "liq": 10423,
+   "fill_ts": 1796616066.889238,
+   "mark": 0.9955,
+   "stuck": false,
+   "disputed": false,
+   "payout": 52.9341,
+   "pnl": 0.3705,
+   "result": 1.0,
+   "closed_ts": "2026-12-07T20:01:07Z",
+   "days": 0.67
   }
  ],
  "runs": [
@@ -14620,11 +14648,24 @@
    "placed": 2,
    "shadow_open": 424,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-07T20:01:34Z",
+   "equity": 1053.48,
+   "cash": 428.11,
+   "orders": 8,
+   "positions": 4,
+   "closed": 208,
+   "scanned": 10181,
+   "candidates": 119,
+   "placed": 1,
+   "shadow_open": 420,
+   "shadow_closed": 11
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 988,
+  "placed": 989,
   "filled": 212,
   "expired": 244,
   "touched_not_filled": 525
@@ -15593,45 +15634,6 @@
    "touched": 1
   },
   {
-   "id": "7455402",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "30110030224409860859157320343994132117093339470388248003024119146852540659722",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796558469,
-   "end_ts": 1796664600,
-   "q": "Spread: Venezia FC (-3.5)",
-   "touched": 0
-  },
-  {
-   "id": "7455403",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "21811487362539310037555444722650597736137710605456767557409806583162514080408",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796558469,
-   "end_ts": 1796664600,
-   "q": "Spread: US Sassuolo Calcio (-3.5)",
-   "touched": 0
-  },
-  {
-   "id": "7455414",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "114160597694675662707070020705661460224226966493784182895913151852869274774135",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796558469,
-   "end_ts": 1796664600,
-   "q": "Venezia FC vs. US Sassuolo Calcio: O/U 6.5",
-   "touched": 0
-  },
-  {
    "id": "7402464",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -15876,19 +15878,6 @@
    "ts": 1796594466,
    "end_ts": 1796700600,
    "q": "UTR: Nikita Desai vs. Sara Mickoska",
-   "touched": 1
-  },
-  {
-   "id": "7279851",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "35543928193176086754725065865283450032700152345441440425340731252626082693948",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796598070,
-   "end_ts": 1796659200,
-   "q": "Southern Virginia Knights vs. Western Carolina Catamounts",
    "touched": 1
   },
   {
@@ -16214,45 +16203,6 @@
    "ts": 1796619664,
    "end_ts": 1796662800,
    "q": "Spread: NK Lokomotiva Zagreb (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7577310",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "750785741151920087434980940368201250935217439354205551943830338226589007873",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796619664,
-   "end_ts": 1796662800,
-   "q": "Spread: Kasımpaşa SK (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7577311",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "792087240455108230056515723539322777090390815093295225840296058381502775297",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1796619664,
-   "end_ts": 1796662800,
-   "q": "Spread: Göztepe SK (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7577327",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "809244547921575957196500424614918150226493423364959064726596310037671444481",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1796619664,
-   "end_ts": 1796662800,
-   "q": "Kasımpaşa SK vs. Göztepe SK: O/U 6.5",
    "touched": 1
   },
   {
@@ -17075,58 +17025,6 @@
    "touched": 0
   },
   {
-   "id": "7477780",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "56373960930342211271665374578112769899836631118517586450529987634593359739385",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796630464,
-   "end_ts": 1796662800,
-   "q": "Will the price of Solana be between $30 and $40 on December 7?",
-   "touched": null
-  },
-  {
-   "id": "7477789",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "71237978485947012426121010404184946130938217652320647916382348897776859454741",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796630464,
-   "end_ts": 1796662800,
-   "q": "Will the price of Solana be between $80 and $90 on December 7?",
-   "touched": null
-  },
-  {
-   "id": "7575856",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "883036876609957829377115842799773354802408433814478473222876748346988429313",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796630464,
-   "end_ts": 1796655600,
-   "q": "Spread: FC Corvinul 1921 Hunedoara (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7634334",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "482865928980399017243890260997427499829546665190464222645158770269094936577",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796630464,
-   "end_ts": 1796655600,
-   "q": "Safa vs. Neftchi Baku PFC: O/U 6.5",
-   "touched": null
-  },
-  {
    "id": "7324087",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -17137,7 +17035,7 @@
    "ts": 1796630464,
    "end_ts": 1796671800,
    "q": "Spread: Guiseley AFC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7458898",
@@ -17150,7 +17048,7 @@
    "ts": 1796630464,
    "end_ts": 1796672700,
    "q": "ACF Fiorentina vs. Cagliari Calcio: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7279852",
@@ -17163,7 +17061,7 @@
    "ts": 1796630464,
    "end_ts": 1796684400,
    "q": "Christendom College Crusaders vs. VMI Keydets",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7318289",
@@ -17176,7 +17074,7 @@
    "ts": 1796630464,
    "end_ts": 1796692500,
    "q": "Spread: Cowboys (-14.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7404090",
@@ -17189,7 +17087,7 @@
    "ts": 1796630464,
    "end_ts": 1796705940,
    "q": "Next Claude Sonnet (5.6+) released by December 7, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7433817",
@@ -17202,7 +17100,7 @@
    "ts": 1796630464,
    "end_ts": 1796705940,
    "q": "Will the next Claude Sonnet model (5.6+) be released on December 7, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477737",
@@ -20140,6 +20038,97 @@
    "ts": 1796670074,
    "end_ts": 1796776200,
    "q": "Bryant Bulldogs vs. Kentucky Wildcats",
+   "touched": null
+  },
+  {
+   "id": "7650786",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "545894159066290647384279922960247696263824851605850928959104057184834551809",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796706000,
+   "q": "Will Bitcoin dip to $44,000 on December 7?",
+   "touched": null
+  },
+  {
+   "id": "7650816",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "604084181763437523328746802400316612275508604319709664337339271407682453505",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796706000,
+   "q": "Will Ethereum dip to $1,350 on December 7?",
+   "touched": null
+  },
+  {
+   "id": "6991537",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "45249924211250189471175535797904258677658851064482839335998778966904557904500",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796779800,
+   "q": "Will China's monthly inflation increase by 0.3% in November?",
+   "touched": null
+  },
+  {
+   "id": "7302522",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "23119506486605014596593632663037947282826900838835286010196887918752522002230",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796781600,
+   "q": "Maine Black Bears vs. DePaul Blue Demons",
+   "touched": null
+  },
+  {
+   "id": "7302523",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "18382153838760824621213430658109237649123962548175175266488807535586519918690",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796778000,
+   "q": "Jackson State Tigers vs. Texas Longhorns",
+   "touched": null
+  },
+  {
+   "id": "7302534",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "16712032364077110499552090019128635630343049888711250174201078619494045941445",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796776200,
+   "q": "Omaha Mavericks vs. Texas Tech Red Raiders",
+   "touched": null
+  },
+  {
+   "id": "7302850",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "54614970093701005459552334675034678484833002630725091211985509892255110291937",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796673666,
+   "end_ts": 1796778000,
+   "q": "North Dakota Fighting Hawks vs. Nebraska Cornhuskers (W)",
    "touched": null
   }
  ]
