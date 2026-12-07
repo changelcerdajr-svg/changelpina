@@ -2,22 +2,22 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.7 de 28 | corridas: 578
-- Capital inicial: $1,000.00 | valor actual: $988.24 | P&L: $-11.76 (-1.18%)
-- Efectivo libre: $2.71 | en ordenes abiertas: $292.82 (5) | en posiciones: $698.82 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.7 de 28 | corridas: 579
+- Capital inicial: $1,000.00 | valor actual: $995.03 | P&L: $-4.97 (-0.50%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $409.96 (8) | en posiciones: $586.63 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1165 colocadas, 504 llenadas, 519 tocadas sin llenarse (sorteo 30%), 137 expiradas
+- Ordenes virtuales: 1169 colocadas, 505 llenadas, 519 tocadas sin llenarse (sorteo 30%), 137 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
-| cripto_cierre | 119 | 98.80c | 100.00% | 96.9-100.0% | +1.20 pts | $+95.71 | 0.15 |
-| deportes_previo | 273 | 97.95c | 97.15% | 95.3-99.0% | -0.79 pts | $-164.45 | 0.23 |
-| otros_cierre | 86 | 99.49c | 100.00% | 95.7-100.0% | +0.51 pts | $+29.43 | 0.89 |
+| cripto_cierre | 121 | 98.82c | 100.00% | 96.9-100.0% | +1.18 pts | $+95.94 | 0.15 |
+| deportes_previo | 274 | 97.95c | 97.17% | 95.3-99.0% | -0.78 pts | $-162.44 | 0.23 |
+| otros_cierre | 87 | 99.49c | 100.00% | 95.8-100.0% | +0.51 pts | $+29.43 | 0.88 |
 | post_fin_90_97 | 8 | 94.88c | 100.00% | 67.6-100.0% | +5.12 pts | $+23.08 | 0.62 |
-| TOTAL | 494 | 98.36c | 98.35% | 97.4-99.4% | -0.01 pts | $-5.65 | 0.34 |
+| TOTAL | 498 | 98.37c | 98.36% | 97.4-99.4% | -0.01 pts | $-3.41 | 0.34 |
 
 ## Peores casos
 
@@ -38,33 +38,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $98.56 | 98.0c | 93.5c | deportes_previo |  | 1st Half Spread: CF Monterrey (-1.5) |
 | $97.56 | 99.9c | 99.5c | deportes_previo |  | Map 1 Total Rounds: Over/Under 21.5 |
 | $96.20 | 99.8c | 99.8c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 6, 2026? |
-| $5.05 | 99.9c | 99.9c | otros_cierre |  | Will OpenRouter process less than 260T tokens the week of November 30? |
-| $8.57 | 99.7c | 99.5c | cripto_cierre |  | Will Ethereum reach $2,300 November 30-December 6? |
-| $98.82 | 99.8c | 99.8c | cripto_cierre |  | Will XRP reach $1.00 November 30-December 6? |
+| $98.82 | 99.9c | 99.9c | deportes_previo |  | Counter-Strike: LAG Gaming vs Without a Roof (BO3) - ESL Challenger League North |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 32221 | abiertas: 2406 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 32457 | abiertas: 2214 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8328 | 98.82c | 98.92% | +0.10 pts | -0.12 a +0.32 | 90 |
-| clima_cierre | tocadas | 7782 | 98.84c | 98.86% | +0.01 pts | -0.22 a +0.25 | 89 |
-| cripto_cierre | todas | 3821 | 98.50c | 97.80% | -0.70 pts | -1.17 a -0.24 | 84 |
-| cripto_cierre | tocadas | 3457 | 98.58c | 97.57% | -1.01 pts | -1.52 a -0.50 | 84 |
-| deportes_previo | todas | 15409 | 98.07c | 97.34% | -0.73 pts | -0.98 a -0.48 | 432 |
-| deportes_previo | tocadas | 15019 | 98.11c | 97.32% | -0.79 pts | -1.04 a -0.53 | 424 |
-| otros_cierre | todas | 4080 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
-| otros_cierre | tocadas | 3564 | 98.93c | 98.57% | -0.36 pts | -0.75 a +0.03 | 51 |
-| post_fin_90_97 | todas | 583 | 93.96c | 94.51% | +0.55 pts | -1.29 a +2.39 | 32 |
-| post_fin_90_97 | tocadas | 502 | 94.03c | 93.63% | -0.40 pts | -2.52 a +1.72 | 32 |
-| TOTAL | todas | 32221 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.28 | 689 |
-| TOTAL | tocadas | 30324 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 680 |
+| clima_cierre | todas | 8339 | 98.82c | 98.92% | +0.10 pts | -0.12 a +0.32 | 90 |
+| clima_cierre | tocadas | 7793 | 98.84c | 98.86% | +0.01 pts | -0.22 a +0.25 | 89 |
+| cripto_cierre | todas | 3878 | 98.51c | 97.83% | -0.67 pts | -1.13 a -0.22 | 84 |
+| cripto_cierre | tocadas | 3512 | 98.57c | 97.61% | -0.97 pts | -1.47 a -0.46 | 84 |
+| deportes_previo | todas | 15570 | 98.07c | 97.32% | -0.75 pts | -0.99 a -0.50 | 438 |
+| deportes_previo | tocadas | 15180 | 98.11c | 97.31% | -0.80 pts | -1.05 a -0.55 | 430 |
+| otros_cierre | todas | 4085 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
+| otros_cierre | tocadas | 3568 | 98.93c | 98.57% | -0.36 pts | -0.74 a +0.03 | 51 |
+| post_fin_90_97 | todas | 585 | 93.96c | 94.53% | +0.57 pts | -1.27 a +2.40 | 32 |
+| post_fin_90_97 | tocadas | 504 | 94.03c | 93.65% | -0.38 pts | -2.49 a +1.73 | 32 |
+| TOTAL | todas | 32457 | 98.36c | 97.92% | -0.43 pts | -0.59 a -0.28 | 695 |
+| TOTAL | tocadas | 30557 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 686 |
 
 Peores casos del registro sombra:
 
@@ -81,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 494 operaciones cerradas en 23.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 498 operaciones cerradas en 23.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
