@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.8 de 28 | corridas: 581
-- Capital inicial: $1,000.00 | valor actual: $995.75 | P&L: $-4.25 (-0.43%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $594.83 (9) | en posiciones: $402.06 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.8 de 28 | corridas: 582
+- Capital inicial: $1,000.00 | valor actual: $995.76 | P&L: $-4.24 (-0.42%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $399.96 (7) | en posiciones: $596.93 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1178 colocadas, 506 llenadas, 525 tocadas sin llenarse (sorteo 30%), 138 expiradas
+- Ordenes virtuales: 1180 colocadas, 508 llenadas, 527 tocadas sin llenarse (sorteo 30%), 138 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,18 +39,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $98.82 | 99.9c | 100.0c | deportes_previo |  | Counter-Strike: LAG Gaming vs Without a Roof (BO3) - ESL Challenger League North |
-| $9.19 | 99.8c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
+| $99.57 | 97.3c | 97.3c | deportes_previo |  | Spread: RNK Veres Rivne (-2.5) |
+| $9.19 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
+| $95.29 | 99.5c | 99.5c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 32695 | abiertas: 2039 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 32701 | abiertas: 2063 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8397 | 98.82c | 98.90% | +0.08 pts | -0.14 a +0.30 | 92 |
-| clima_cierre | tocadas | 7848 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.23 | 91 |
+| clima_cierre | todas | 8403 | 98.82c | 98.91% | +0.08 pts | -0.14 a +0.30 | 92 |
+| clima_cierre | tocadas | 7854 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.23 | 91 |
 | cripto_cierre | todas | 3899 | 98.50c | 97.85% | -0.66 pts | -1.11 a -0.20 | 84 |
 | cripto_cierre | tocadas | 3533 | 98.57c | 97.62% | -0.95 pts | -1.45 a -0.45 | 84 |
 | deportes_previo | todas | 15718 | 98.07c | 97.34% | -0.72 pts | -0.97 a -0.48 | 439 |
@@ -59,8 +61,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 3577 | 98.93c | 98.57% | -0.35 pts | -0.74 a +0.03 | 51 |
 | post_fin_90_97 | todas | 586 | 93.96c | 94.54% | +0.58 pts | -1.25 a +2.40 | 32 |
 | post_fin_90_97 | tocadas | 505 | 94.03c | 93.66% | -0.37 pts | -2.48 a +1.74 | 32 |
-| TOTAL | todas | 32695 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.27 | 698 |
-| TOTAL | tocadas | 30789 | 98.38c | 97.83% | -0.54 pts | -0.70 a -0.38 | 689 |
+| TOTAL | todas | 32701 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.27 | 698 |
+| TOTAL | tocadas | 30795 | 98.38c | 97.83% | -0.54 pts | -0.70 a -0.38 | 689 |
 
 Peores casos del registro sombra:
 
