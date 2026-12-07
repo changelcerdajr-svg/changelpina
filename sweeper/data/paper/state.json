@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 427.2073,
+ "cash": 427.2007,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7468897-1796583670",
-   "id": "7468897",
-   "q": "Will Bitcoin reach $62,000 November 30-December 6?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1482303",
-   "side": 1,
-   "token": "50429396303590794332063559228109175796836354232877877906409622429476578945054",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 52.6689,
-   "cost": 52.5636,
-   "ts": 1796583670.174385,
-   "end_ts": 1796619600.0,
-   "hours": 9.98,
-   "liq": 58582
-  },
   {
    "oid": "4227900-1796589467",
    "id": "4227900",
@@ -130,27 +109,6 @@
    "liq": 1877
   },
   {
-   "oid": "7477731-1796623266",
-   "id": "7477731",
-   "q": "Will the price of Ethereum be above $1,100 on December 7?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1484733",
-   "side": 0,
-   "token": "27651196004406561014817442340597962928567576843383106691723220111997272915969",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 52.6716,
-   "cost": 52.5662,
-   "ts": 1796623266.769242,
-   "end_ts": 1796662800.0,
-   "hours": 10.98,
-   "liq": 38522
-  },
-  {
    "oid": "7477733-1796623266",
    "id": "7477733",
    "q": "Will the price of Ethereum be above $1,200 on December 7?",
@@ -170,6 +128,27 @@
    "end_ts": 1796662800.0,
    "hours": 10.98,
    "liq": 36677
+  },
+  {
+   "oid": "7477736-1796626871",
+   "id": "7477736",
+   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 7?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1484732",
+   "side": 1,
+   "token": "53219699487945079550110316006409821124943752769426811670354369501604208535802",
+   "px": 0.97,
+   "tick": 0.001,
+   "mid": 0.97,
+   "bid": 0.963,
+   "ask": 0.977,
+   "shares": 54.1961,
+   "cost": 52.5702,
+   "ts": 1796626871.668586,
+   "end_ts": 1796662800.0,
+   "hours": 9.98,
+   "liq": 36889
   }
  ],
  "positions": [
@@ -269,9 +248,32 @@
    "hours": 13.98,
    "liq": 10423,
    "fill_ts": 1796616066.889238,
-   "mark": 0.9925,
+   "mark": 0.994,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7477731-1796623266",
+   "id": "7477731",
+   "q": "Will the price of Ethereum be above $1,100 on December 7?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1484733",
+   "side": 0,
+   "token": "27651196004406561014817442340597962928567576843383106691723220111997272915969",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 52.6716,
+   "cost": 52.5662,
+   "ts": 1796623266.769242,
+   "end_ts": 1796662800.0,
+   "hours": 10.98,
+   "liq": 38522,
+   "fill_ts": 1796626871.668586,
+   "mark": 0.998
   }
  ],
  "closed": [
@@ -14348,13 +14350,26 @@
    "placed": 3,
    "shadow_open": 281,
    "shadow_closed": 75
+  },
+  {
+   "ts": "2026-12-07T07:01:30Z",
+   "equity": 1051.4,
+   "cash": 427.2,
+   "orders": 7,
+   "positions": 5,
+   "closed": 204,
+   "scanned": 7447,
+   "candidates": 126,
+   "placed": 1,
+   "shadow_open": 286,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 968,
-  "filled": 208,
-  "expired": 238,
+  "placed": 969,
+  "filled": 209,
+  "expired": 239,
   "touched_not_filled": 514
  },
  "shadow": [
@@ -18009,6 +18024,71 @@
    "ts": 1796623266,
    "end_ts": 1796706000,
    "q": "Will Ethereum dip to $1,150 on December 7?",
+   "touched": null
+  },
+  {
+   "id": "7477788",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "42957743405565937976345273579771175017674849475941026604692802852018526699067",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796626871,
+   "end_ts": 1796662800,
+   "q": "Will the price of Solana be between $70 and $80 on December 7?",
+   "touched": null
+  },
+  {
+   "id": "7481651",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "96650484251117911552542514318733024890703341948656614535511829727940468412172",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796626871,
+   "end_ts": 1796665500,
+   "q": "Maccabi Netanya FC vs. Maccabi Petah Tikva FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7002059",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "56118549155781236729830870324923711297266448451188494815602352118949509790897",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796626871,
+   "end_ts": 1796705940,
+   "q": "Will Elsinore be nominated for Best Screenplay – Motion Picture at the 84th Golden Globes?",
+   "touched": null
+  },
+  {
+   "id": "7002128",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "86105429882703684548272421016375233517776702869941023565128331499691724034085",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796626871,
+   "end_ts": 1796705940,
+   "q": "Will The Pitt be nominated for Best Television Series – Drama at the 84th Golden Globes?",
+   "touched": null
+  },
+  {
+   "id": "7650800",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "556704813760324869587938004241200707547392372926846405010034123291911782401",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796626871,
+   "end_ts": 1796706000,
+   "q": "Will Ethereum reach $1,750 on December 7?",
    "touched": null
   }
  ]

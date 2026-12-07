@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.3 de 28 | corridas: 616
-- Capital inicial: $1,000.00 | valor actual: $1,051.32 | P&L: $+51.32 (+5.13%)
-- Efectivo libre: $427.21 | en ordenes abiertas: $420.52 (8) | en posiciones: $208.60 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 25.4 de 28 | corridas: 617
+- Capital inicial: $1,000.00 | valor actual: $1,051.40 | P&L: $+51.40 (+5.14%)
+- Efectivo libre: $427.20 | en ordenes abiertas: $367.96 (7) | en posiciones: $261.17 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 968 colocadas, 208 llenadas, 514 tocadas sin llenarse (sorteo 30%), 238 expiradas
+- Ordenes virtuales: 969 colocadas, 209 llenadas, 514 tocadas sin llenarse (sorteo 30%), 239 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,14 +31,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
-| $52.56 | 99.3c | 99.2c | deportes_previo |  | Southern Virginia Knights vs. Western Carolina Catamounts |
+| $52.56 | 99.3c | 99.4c | deportes_previo |  | Southern Virginia Knights vs. Western Carolina Catamounts |
 | $52.56 | 99.1c | 99.2c | deportes_previo |  | Chicago State Cougars vs. Illinois Fighting Illini (W) |
+| $52.57 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10898 | abiertas: 281 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 10898 | abiertas: 286 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -68,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 204 operaciones cerradas en 25.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 204 operaciones cerradas en 25.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
