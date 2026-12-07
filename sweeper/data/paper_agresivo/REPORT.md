@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.1 de 28 | corridas: 590
-- Capital inicial: $1,000.00 | valor actual: $1,000.61 | P&L: $+0.61 (+0.06%)
-- Efectivo libre: $1.95 | en ordenes abiertas: $189.01 (4) | en posiciones: $813.97 (11)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.2 de 28 | corridas: 591
+- Capital inicial: $1,000.00 | valor actual: $1,001.27 | P&L: $+1.27 (+0.13%)
+- Efectivo libre: $1.58 | en ordenes abiertas: $189.38 (3) | en posiciones: $813.97 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1195 colocadas, 515 llenadas, 537 tocadas sin llenarse (sorteo 30%), 139 expiradas
+- Ordenes virtuales: 1197 colocadas, 515 llenadas, 538 tocadas sin llenarse (sorteo 30%), 141 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -44,28 +44,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $93.47 | 96.8c | 96.5c | deportes_previo |  | Spread: Sepsi OSK (-2.5) |
 | $9.19 | 99.8c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
 | $95.29 | 99.5c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 7? |
-| $100.06 | 99.3c | 99.3c | cripto_cierre |  | Will the price of Bitcoin be less than $50,000 on December 7? |
+| $100.06 | 99.3c | 100.0c | cripto_cierre |  | Will the price of Bitcoin be less than $50,000 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 32926 | abiertas: 2281 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 33060 | abiertas: 2233 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8460 | 98.82c | 98.90% | +0.08 pts | -0.14 a +0.30 | 93 |
-| clima_cierre | tocadas | 7910 | 98.85c | 98.84% | -0.01 pts | -0.25 a +0.22 | 92 |
-| cripto_cierre | todas | 3910 | 98.50c | 97.85% | -0.65 pts | -1.10 a -0.20 | 84 |
-| cripto_cierre | tocadas | 3544 | 98.57c | 97.63% | -0.94 pts | -1.44 a -0.44 | 84 |
-| deportes_previo | todas | 15874 | 98.07c | 97.33% | -0.74 pts | -0.98 a -0.49 | 445 |
-| deportes_previo | tocadas | 15482 | 98.11c | 97.32% | -0.79 pts | -1.04 a -0.54 | 437 |
-| otros_cierre | todas | 4095 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
-| otros_cierre | tocadas | 3577 | 98.93c | 98.57% | -0.35 pts | -0.74 a +0.03 | 51 |
-| post_fin_90_97 | todas | 587 | 93.96c | 94.55% | +0.59 pts | -1.24 a +2.41 | 32 |
-| post_fin_90_97 | tocadas | 506 | 94.03c | 93.68% | -0.35 pts | -2.46 a +1.75 | 32 |
-| TOTAL | todas | 32926 | 98.36c | 97.92% | -0.43 pts | -0.58 a -0.28 | 705 |
-| TOTAL | tocadas | 31019 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 696 |
+| clima_cierre | todas | 8553 | 98.82c | 98.90% | +0.08 pts | -0.14 a +0.30 | 94 |
+| clima_cierre | tocadas | 8001 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.22 | 93 |
+| cripto_cierre | todas | 3912 | 98.50c | 97.85% | -0.65 pts | -1.10 a -0.20 | 84 |
+| cripto_cierre | tocadas | 3546 | 98.57c | 97.63% | -0.94 pts | -1.44 a -0.44 | 84 |
+| deportes_previo | todas | 15900 | 98.07c | 97.33% | -0.74 pts | -0.98 a -0.49 | 446 |
+| deportes_previo | tocadas | 15508 | 98.10c | 97.31% | -0.79 pts | -1.04 a -0.54 | 438 |
+| otros_cierre | todas | 4107 | 99.00c | 98.76% | -0.25 pts | -0.58 a +0.09 | 51 |
+| otros_cierre | tocadas | 3589 | 98.93c | 98.58% | -0.35 pts | -0.73 a +0.04 | 51 |
+| post_fin_90_97 | todas | 588 | 93.96c | 94.56% | +0.59 pts | -1.23 a +2.41 | 32 |
+| post_fin_90_97 | tocadas | 507 | 94.03c | 93.69% | -0.34 pts | -2.45 a +1.76 | 32 |
+| TOTAL | todas | 33060 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.28 | 707 |
+| TOTAL | tocadas | 31151 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 698 |
 
 Peores casos del registro sombra:
 
@@ -82,4 +82,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 504 operaciones cerradas en 24.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 504 operaciones cerradas en 24.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
