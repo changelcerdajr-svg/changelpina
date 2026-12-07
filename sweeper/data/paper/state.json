@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 427.1503,
+ "cash": 427.1239,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7029448-1796601669",
-   "id": "7029448",
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 6, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1383747",
-   "side": 1,
-   "token": "59287584908378030867184594135309450308670781791781622032934818206906345039263",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.991,
-   "ask": 0.999,
-   "shares": 52.8277,
-   "cost": 52.5636,
-   "ts": 1796601669.946847,
-   "end_ts": 1796619540.0,
-   "hours": 4.96,
-   "liq": 1329
-  },
   {
    "oid": "7468940-1796608863",
    "id": "7468940",
@@ -128,6 +107,27 @@
    "end_ts": 1796667300.0,
    "hours": 6.23,
    "liq": 2160
+  },
+  {
+   "oid": "6907476-1796648473",
+   "id": "6907476",
+   "q": "Next Grok Model (4.8+) released by December 7, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1064297",
+   "side": 1,
+   "token": "41843347703122070023146254723373117575938701715853149314085940259693563651997",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.9795,
+   "bid": 0.975,
+   "ask": 0.984,
+   "shares": 53.7181,
+   "cost": 52.59,
+   "ts": 1796648473.827635,
+   "end_ts": 1796705940.0,
+   "hours": 15.96,
+   "liq": 2892
   }
  ],
  "positions": [
@@ -277,7 +277,7 @@
    "hours": 7.98,
    "liq": 35201,
    "fill_ts": 1796637667.806697,
-   "mark": 0.9965,
+   "mark": 0.996,
    "stuck": false,
    "disputed": false
   }
@@ -14434,13 +14434,26 @@
    "placed": 1,
    "shadow_open": 326,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-07T13:01:54Z",
+   "equity": 1051.8,
+   "cash": 427.12,
+   "orders": 6,
+   "positions": 6,
+   "closed": 204,
+   "scanned": 8467,
+   "candidates": 99,
+   "placed": 1,
+   "shadow_open": 321,
+   "shadow_closed": 12
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 977,
+  "placed": 978,
   "filled": 210,
-  "expired": 241,
+  "expired": 242,
   "touched_not_filled": 520
  },
  "shadow": [
@@ -16317,71 +16330,6 @@
    "touched": 1
   },
   {
-   "id": "7618658",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "890576629405487645272028871875133257136916026004456401260975207214150057985",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1796601669,
-   "end_ts": 1796605200,
-   "q": "Solana Up or Down - December 6, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7468952",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "20024004560831202621564677376844605755138527438184269662937746819680003120222",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796601669,
-   "end_ts": 1796619600,
-   "q": "Will Solana reach $110 November 30-December 6?",
-   "touched": null
-  },
-  {
-   "id": "7612909",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "22271130590512902906253503529977115528295031996453982280489094396740715191618",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796601669,
-   "end_ts": 1796619600,
-   "q": "Will Bitcoin dip to $42,000 November 30-December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625574",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "497669474336880839082091882525083445445633791636494798508417314145341276161",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796601669,
-   "end_ts": 1796619600,
-   "q": "Will Bitcoin dip to $42,000 on December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625583",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "828819946374009059679062029689636294478420014602619144629221663069448437761",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796601669,
-   "end_ts": 1796619600,
-   "q": "Will Ethereum reach $1,550 on December 6?",
-   "touched": null
-  },
-  {
    "id": "7280101",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16392,7 +16340,7 @@
    "ts": 1796601669,
    "end_ts": 1796659200,
    "q": "Charleston Southern Buccaneers vs. Georgia Southern Eagles (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477817",
@@ -16405,98 +16353,7 @@
    "ts": 1796601669,
    "end_ts": 1796662800,
    "q": "Will the price of XRP be between $1.30 and $1.40 on December 7?",
-   "touched": null
-  },
-  {
-   "id": "7612914",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "97671584495696016708660885114399316460762601787710753258023144131382941462717",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will Ethereum dip to $1,300 November 30-December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625588",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "572705087161755051538688631383936256916613984729157731452774121080151343105",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will Ethereum dip to $1,300 on December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625597",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "865700996201083969223845292089130578782208188041415245759935336934537166849",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will Solana reach $65 on December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625599",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "482084500729680257811529361544238957900371588878945329493731162448631693313",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will Solana dip to $55 on December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625606",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "670894602674456574852128112313957572066670534519514718396694901921127858177",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will XRP reach $0.85 on December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625609",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "854461425492218975063737818336754060994600259299414266632887692797235167233",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will XRP dip to $0.70 on December 6?",
-   "touched": null
-  },
-  {
-   "id": "7625610",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "618237504570365748466611329917261075105825879649715423737462455843359293441",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796605259,
-   "end_ts": 1796619600,
-   "q": "Will XRP dip to $0.65 on December 6?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477756",
@@ -16509,7 +16366,7 @@
    "ts": 1796605259,
    "end_ts": 1796662800,
    "q": "Will the price of Ethereum be between $1,200 and $1,300 on December 7?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7477776",
@@ -16522,7 +16379,7 @@
    "ts": 1796605259,
    "end_ts": 1796662800,
    "q": "Will the price of Solana be above $50 on December 7?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7279837",
@@ -16535,7 +16392,7 @@
    "ts": 1796605259,
    "end_ts": 1796688000,
    "q": "Warren Wilson Owls vs. Charleston Southern Buccaneers",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7279853",
@@ -16548,7 +16405,7 @@
    "ts": 1796605259,
    "end_ts": 1796689800,
    "q": "Welch Flames vs. Tennessee Tech Golden Eagles",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7638767",
@@ -16561,7 +16418,7 @@
    "ts": 1796605259,
    "end_ts": 1796688000,
    "q": "Devils vs. Rangers: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7638757",
@@ -16574,7 +16431,7 @@
    "ts": 1796605259,
    "end_ts": 1796695200,
    "q": "Capitals vs. Canucks: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7625573",
@@ -18680,6 +18537,97 @@
    "ts": 1796644865,
    "end_ts": 1796751900,
    "q": "Villarreal CF vs. Sabah FK: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7631181",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "510688763095788899894404829107340879744152927904154991350105797433298518017",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796672700,
+   "q": "Spread: Hemel Hempstead Town (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7644412",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "498383921224206636361643974371605945339543545419290581763745289669642813441",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796671800,
+   "q": "Real Zaragoza vs. Aguilas FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7002143",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "30927905015695160330071208010423618390055271948074077670827075669733178269573",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796705940,
+   "q": "Will Carrie be nominated for Best Television Limited Series at the 84th Golden Globes?",
+   "touched": null
+  },
+  {
+   "id": "7003077",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "2097331944149176081592602165197578896227552413015244794884560677507526501848",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796705940,
+   "q": "Will The Odyssey be nominated for Best Original Score – Motion Picture at the 84th Golden ",
+   "touched": null
+  },
+  {
+   "id": "7003078",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "95011544639154248393533685306384263529108125090667927488655717350859185573908",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796705940,
+   "q": "Will Dune: Part Three be nominated for Best Original Score – Motion Picture at the 84th Go",
+   "touched": null
+  },
+  {
+   "id": "7003079",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "23911272489875302634581974066725613668819706531393890895352200145759012539917",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796705940,
+   "q": "Will Project Hail Mary be nominated for Best Original Score – Motion Picture at the 84th G",
+   "touched": null
+  },
+  {
+   "id": "7650754",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "565109728995156982443081811471758664216398938228435834980937237190145998849",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796648473,
+   "end_ts": 1796706000,
+   "q": "Will Bitcoin reach $53,000 on December 7?",
    "touched": null
   }
  ]
