@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.0 de 28 | corridas: 633
-- Capital inicial: $1,000.00 | valor actual: $1,054.89 | P&L: $+54.89 (+5.49%)
-- Efectivo libre: $429.66 | en ordenes abiertas: $474.18 (9) | en posiciones: $156.10 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.0 de 28 | corridas: 634
+- Capital inicial: $1,000.00 | valor actual: $1,054.99 | P&L: $+54.99 (+5.50%)
+- Efectivo libre: $429.42 | en ordenes abiertas: $474.19 (9) | en posiciones: $156.70 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 995 colocadas, 214 llenadas, 526 tocadas sin llenarse (sorteo 30%), 246 expiradas
+- Ordenes virtuales: 997 colocadas, 215 llenadas, 527 tocadas sin llenarse (sorteo 30%), 246 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,9 +14,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 66 | 98.99c | 100.00% | 94.5-100.0% | +1.01 pts | $+34.24 | 0.28 |
 | deportes_previo | 84 | 98.13c | 98.72% | 93.6-99.8% | +0.59 pts | $+24.04 | 0.34 |
-| otros_cierre | 46 | 98.94c | 100.00% | 92.3-100.0% | +1.06 pts | $+24.72 | 0.79 |
+| otros_cierre | 47 | 98.95c | 100.00% | 92.4-100.0% | +1.05 pts | $+25.09 | 0.82 |
 | post_fin_95_97 | 15 | 95.92c | 93.06% | 70.2-98.8% | -2.86 pts | $-23.06 | 0.39 |
-| TOTAL | 211 | 98.42c | 98.99% | 96.6-99.7% | +0.57 pts | $+59.95 | 0.42 |
+| TOTAL | 212 | 98.42c | 98.99% | 96.6-99.7% | +0.57 pts | $+60.31 | 0.43 |
 
 ## Peores casos
 
@@ -30,27 +30,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.15 | 99.3c | 99.3c | otros_cierre |  | Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? |
-| $52.63 | 97.5c | 97.5c | deportes_previo |  | Will Tory Horton score the first touchdown? |
+| $52.63 | 97.5c | 97.0c | deportes_previo |  | Will Tory Horton score the first touchdown? |
+| $52.74 | 99.8c | 99.8c | cripto_cierre |  | Will Ethereum reach $1,700 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11039 | abiertas: 401 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 11060 | abiertas: 381 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3021 | 98.71c | 99.04% | +0.33 pts | -0.01 a +0.68 | 29 |
 | cripto_cierre | tocadas | 2070 | 98.53c | 98.60% | +0.07 pts | -0.44 a +0.57 | 29 |
-| deportes_previo | todas | 6078 | 98.31c | 98.49% | +0.18 pts | -0.11 a +0.48 | 101 |
-| deportes_previo | tocadas | 4987 | 98.26c | 98.36% | +0.09 pts | -0.25 a +0.43 | 91 |
-| otros_cierre | todas | 1756 | 98.91c | 99.54% | +0.64 pts | +0.32 a +0.96 | 8 |
-| otros_cierre | tocadas | 1106 | 98.72c | 99.28% | +0.55 pts | +0.05 a +1.05 | 8 |
-| post_fin_95_97 | todas | 184 | 95.88c | 94.02% | -1.85 pts | -5.29 a +1.58 | 11 |
-| post_fin_95_97 | tocadas | 157 | 95.91c | 92.99% | -2.92 pts | -6.92 a +1.09 | 11 |
-| TOTAL | todas | 11039 | 98.47c | 98.74% | +0.26 pts | +0.06 a +0.47 | 149 |
-| TOTAL | tocadas | 8320 | 98.35c | 98.44% | +0.09 pts | -0.17 a +0.35 | 139 |
+| deportes_previo | todas | 6094 | 98.31c | 98.48% | +0.17 pts | -0.13 a +0.47 | 102 |
+| deportes_previo | tocadas | 5000 | 98.26c | 98.34% | +0.08 pts | -0.27 a +0.42 | 92 |
+| otros_cierre | todas | 1760 | 98.91c | 99.55% | +0.64 pts | +0.32 a +0.96 | 8 |
+| otros_cierre | tocadas | 1108 | 98.72c | 99.28% | +0.55 pts | +0.05 a +1.05 | 8 |
+| post_fin_95_97 | todas | 185 | 95.87c | 94.05% | -1.82 pts | -5.24 a +1.60 | 11 |
+| post_fin_95_97 | tocadas | 158 | 95.91c | 93.04% | -2.87 pts | -6.85 a +1.11 | 11 |
+| TOTAL | todas | 11060 | 98.47c | 98.73% | +0.26 pts | +0.05 a +0.46 | 150 |
+| TOTAL | tocadas | 8336 | 98.35c | 98.43% | +0.08 pts | -0.18 a +0.34 | 140 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 211 operaciones cerradas en 26.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 212 operaciones cerradas en 26.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
