@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.9 de 28 | corridas: 583
-- Capital inicial: $1,000.00 | valor actual: $995.98 | P&L: $-4.02 (-0.40%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $402.39 (7) | en posiciones: $594.59 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 23.9 de 28 | corridas: 584
+- Capital inicial: $1,000.00 | valor actual: $994.95 | P&L: $-5.05 (-0.51%)
+- Efectivo libre: $0.18 | en ordenes abiertas: $402.20 (7) | en posiciones: $594.59 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1182 colocadas, 509 llenadas, 528 tocadas sin llenarse (sorteo 30%), 138 expiradas
+- Ordenes virtuales: 1184 colocadas, 509 llenadas, 530 tocadas sin llenarse (sorteo 30%), 138 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,31 +38,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $96.49 | 96.0c | 96.0c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
+| $96.49 | 96.0c | 95.0c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
 | $99.57 | 97.3c | 97.2c | deportes_previo |  | Spread: RNK Veres Rivne (-2.5) |
-| $9.19 | 99.8c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
+| $9.19 | 99.8c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 7? |
 | $95.29 | 99.5c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 32758 | abiertas: 2035 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 32791 | abiertas: 2035 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 8427 | 98.82c | 98.90% | +0.07 pts | -0.15 a +0.30 | 93 |
 | clima_cierre | tocadas | 7878 | 98.85c | 98.83% | -0.02 pts | -0.25 a +0.22 | 92 |
-| cripto_cierre | todas | 3903 | 98.50c | 97.85% | -0.66 pts | -1.11 a -0.20 | 84 |
-| cripto_cierre | tocadas | 3537 | 98.57c | 97.63% | -0.95 pts | -1.45 a -0.45 | 84 |
-| deportes_previo | todas | 15747 | 98.07c | 97.35% | -0.72 pts | -0.97 a -0.47 | 439 |
-| deportes_previo | tocadas | 15355 | 98.11c | 97.33% | -0.77 pts | -1.02 a -0.52 | 431 |
+| cripto_cierre | todas | 3904 | 98.50c | 97.85% | -0.65 pts | -1.11 a -0.20 | 84 |
+| cripto_cierre | tocadas | 3538 | 98.57c | 97.63% | -0.95 pts | -1.44 a -0.45 | 84 |
+| deportes_previo | todas | 15779 | 98.07c | 97.35% | -0.71 pts | -0.96 a -0.47 | 439 |
+| deportes_previo | tocadas | 15387 | 98.11c | 97.34% | -0.77 pts | -1.02 a -0.52 | 431 |
 | otros_cierre | todas | 4095 | 99.00c | 98.75% | -0.25 pts | -0.59 a +0.09 | 51 |
 | otros_cierre | tocadas | 3577 | 98.93c | 98.57% | -0.35 pts | -0.74 a +0.03 | 51 |
 | post_fin_90_97 | todas | 586 | 93.96c | 94.54% | +0.58 pts | -1.25 a +2.40 | 32 |
 | post_fin_90_97 | tocadas | 505 | 94.03c | 93.66% | -0.37 pts | -2.48 a +1.74 | 32 |
-| TOTAL | todas | 32758 | 98.36c | 97.93% | -0.43 pts | -0.58 a -0.27 | 699 |
-| TOTAL | tocadas | 30852 | 98.38c | 97.83% | -0.54 pts | -0.70 a -0.38 | 690 |
+| TOTAL | todas | 32791 | 98.36c | 97.93% | -0.42 pts | -0.58 a -0.27 | 699 |
+| TOTAL | tocadas | 30885 | 98.38c | 97.84% | -0.54 pts | -0.70 a -0.38 | 690 |
 
 Peores casos del registro sombra:
 
