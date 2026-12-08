@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.9 de 28 | corridas: 610
-- Capital inicial: $1,000.00 | valor actual: $1,032.03 | P&L: $+32.03 (+3.20%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $223.83 (3) | en posiciones: $816.08 (11)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.9 de 28 | corridas: 611
+- Capital inicial: $1,000.00 | valor actual: $1,039.11 | P&L: $+39.11 (+3.91%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $436.82 (6) | en posiciones: $606.76 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1236 colocadas, 537 llenadas, 554 tocadas sin llenarse (sorteo 30%), 142 expiradas
+- Ordenes virtuales: 1239 colocadas, 537 llenadas, 554 tocadas sin llenarse (sorteo 30%), 142 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
 | cripto_cierre | 133 | 98.78c | 100.00% | 97.2-100.0% | +1.22 pts | $+111.66 | 0.15 |
-| deportes_previo | 287 | 97.94c | 97.33% | 95.5-99.0% | -0.61 pts | $-135.07 | 0.22 |
+| deportes_previo | 290 | 97.94c | 97.36% | 95.6-99.0% | -0.59 pts | $-131.41 | 0.22 |
 | otros_cierre | 90 | 99.50c | 100.00% | 95.9-100.0% | +0.50 pts | $+29.66 | 0.85 |
 | post_fin_90_97 | 8 | 94.88c | 100.00% | 67.6-100.0% | +5.12 pts | $+23.08 | 0.62 |
-| TOTAL | 526 | 98.36c | 98.47% | 97.5-99.5% | +0.11 pts | $+39.92 | 0.33 |
+| TOTAL | 529 | 98.36c | 98.47% | 97.5-99.5% | +0.12 pts | $+43.58 | 0.33 |
 
 ## Peores casos
 
@@ -34,38 +34,35 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $90.16 | 99.9c | 99.1c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
+| $90.16 | 99.9c | 100.0c | otros_cierre |  | Will a 6.0+ magnitude earthquake occur in United States this month? |
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $96.49 | 96.0c | 96.5c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
+| $96.49 | 96.0c | 96.2c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
 | $101.72 | 98.9c | 97.0c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
-| $103.50 | 98.6c | 99.5c | deportes_previo |  | Spread: Persik Kediri (-3.5) |
-| $14.78 | 97.8c | 97.5c | deportes_previo |  | PSM Makassar vs. Persik Kediri: O/U 6.5 |
-| $91.05 | 98.0c | 93.8c | deportes_previo |  | Persiba Balikpapan vs. Persis Solo: O/U 6.5 |
 | $11.01 | 99.6c | 99.6c | otros_cierre |  | Will AutoZone Q1 domestic same store sales growth be below 0.5%? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 33982 | abiertas: 2042 | abiertas mas de 7 dias despues de su fecha de fin: 34
+- Resueltas: 34032 | abiertas: 2076 | abiertas mas de 7 dias despues de su fecha de fin: 34
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8848 | 98.83c | 98.90% | +0.08 pts | -0.14 a +0.29 | 97 |
-| clima_cierre | tocadas | 8280 | 98.85c | 98.85% | +0.00 pts | -0.23 a +0.23 | 95 |
-| cripto_cierre | todas | 4029 | 98.50c | 97.92% | -0.58 pts | -1.02 a -0.14 | 84 |
-| cripto_cierre | tocadas | 3661 | 98.56c | 97.71% | -0.86 pts | -1.34 a -0.37 | 84 |
-| deportes_previo | todas | 16267 | 98.07c | 97.28% | -0.80 pts | -1.04 a -0.55 | 469 |
-| deportes_previo | tocadas | 15868 | 98.11c | 97.26% | -0.84 pts | -1.09 a -0.60 | 460 |
-| otros_cierre | todas | 4236 | 98.97c | 98.75% | -0.22 pts | -0.55 a +0.11 | 53 |
-| otros_cierre | tocadas | 3717 | 98.89c | 98.57% | -0.32 pts | -0.70 a +0.06 | 53 |
+| clima_cierre | todas | 8855 | 98.83c | 98.90% | +0.08 pts | -0.14 a +0.29 | 97 |
+| clima_cierre | tocadas | 8287 | 98.85c | 98.85% | +0.00 pts | -0.23 a +0.23 | 95 |
+| cripto_cierre | todas | 4034 | 98.50c | 97.92% | -0.58 pts | -1.02 a -0.14 | 84 |
+| cripto_cierre | tocadas | 3666 | 98.56c | 97.71% | -0.85 pts | -1.34 a -0.37 | 84 |
+| deportes_previo | todas | 16300 | 98.07c | 97.26% | -0.81 pts | -1.05 a -0.56 | 473 |
+| deportes_previo | tocadas | 15899 | 98.11c | 97.25% | -0.86 pts | -1.11 a -0.61 | 464 |
+| otros_cierre | todas | 4241 | 98.97c | 98.75% | -0.22 pts | -0.55 a +0.11 | 53 |
+| otros_cierre | tocadas | 3722 | 98.89c | 98.58% | -0.32 pts | -0.70 a +0.06 | 53 |
 | post_fin_90_97 | todas | 602 | 93.96c | 94.35% | +0.40 pts | -1.44 a +2.23 | 34 |
 | post_fin_90_97 | tocadas | 513 | 94.03c | 93.37% | -0.66 pts | -2.79 a +1.48 | 34 |
-| TOTAL | todas | 33982 | 98.36c | 97.91% | -0.45 pts | -0.60 a -0.30 | 737 |
-| TOTAL | tocadas | 32039 | 98.38c | 97.82% | -0.56 pts | -0.72 a -0.41 | 726 |
+| TOTAL | todas | 34032 | 98.36c | 97.90% | -0.46 pts | -0.61 a -0.31 | 741 |
+| TOTAL | tocadas | 32087 | 98.38c | 97.81% | -0.57 pts | -0.73 a -0.41 | 730 |
 
 Peores casos del registro sombra:
 
@@ -82,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 526 operaciones cerradas en 24.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 529 operaciones cerradas en 24.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
