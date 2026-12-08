@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.6 de 28 | corridas: 602
-- Capital inicial: $1,000.00 | valor actual: $1,032.85 | P&L: $+32.85 (+3.28%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.6 de 28 | corridas: 603
+- Capital inicial: $1,000.00 | valor actual: $1,032.80 | P&L: $+32.80 (+3.28%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $112.09 (2) | en posiciones: $920.63 (12)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1226 colocadas, 532 llenadas, 550 tocadas sin llenarse (sorteo 30%), 142 expiradas
+- Ordenes virtuales: 1228 colocadas, 532 llenadas, 552 tocadas sin llenarse (sorteo 30%), 142 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -43,7 +43,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $102.83 | 98.8c | 99.0c | deportes_previo |  | Spread: Cowboys (-16.5) |
 | $13.00 | 99.8c | 99.8c | otros_cierre |  | Next Grok Model (4.8+) released by December 7, 2026? |
 | $102.22 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $55,000 on December 7? |
-| $101.72 | 98.9c | 97.0c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
+| $101.72 | 98.9c | 96.9c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $102.43 | 99.6c | 99.6c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 7? |
 | $5.07 | 99.8c | 99.8c | cripto_cierre |  | Will Ethereum reach $1,700 on December 7? |
 
@@ -51,22 +51,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 33483 | abiertas: 2188 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 33614 | abiertas: 2070 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8727 | 98.83c | 98.90% | +0.07 pts | -0.14 a +0.29 | 96 |
-| clima_cierre | tocadas | 8167 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.22 | 95 |
-| cripto_cierre | todas | 4003 | 98.50c | 97.90% | -0.60 pts | -1.04 a -0.15 | 84 |
-| cripto_cierre | tocadas | 3636 | 98.56c | 97.69% | -0.87 pts | -1.36 a -0.39 | 84 |
-| deportes_previo | todas | 16031 | 98.07c | 97.31% | -0.76 pts | -1.01 a -0.52 | 453 |
-| deportes_previo | tocadas | 15634 | 98.11c | 97.30% | -0.81 pts | -1.06 a -0.56 | 444 |
-| otros_cierre | todas | 4120 | 99.00c | 98.76% | -0.24 pts | -0.57 a +0.10 | 51 |
-| otros_cierre | tocadas | 3602 | 98.92c | 98.58% | -0.34 pts | -0.72 a +0.04 | 51 |
+| clima_cierre | todas | 8731 | 98.83c | 98.90% | +0.08 pts | -0.14 a +0.29 | 96 |
+| clima_cierre | tocadas | 8171 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.22 | 95 |
+| cripto_cierre | todas | 4004 | 98.50c | 97.90% | -0.60 pts | -1.04 a -0.15 | 84 |
+| cripto_cierre | tocadas | 3637 | 98.56c | 97.69% | -0.87 pts | -1.36 a -0.39 | 84 |
+| deportes_previo | todas | 16054 | 98.07c | 97.31% | -0.77 pts | -1.01 a -0.52 | 454 |
+| deportes_previo | tocadas | 15656 | 98.11c | 97.29% | -0.81 pts | -1.06 a -0.56 | 445 |
+| otros_cierre | todas | 4223 | 98.97c | 98.74% | -0.23 pts | -0.56 a +0.11 | 53 |
+| otros_cierre | tocadas | 3704 | 98.89c | 98.57% | -0.33 pts | -0.71 a +0.06 | 53 |
 | post_fin_90_97 | todas | 602 | 93.96c | 94.35% | +0.40 pts | -1.44 a +2.23 | 34 |
 | post_fin_90_97 | tocadas | 513 | 94.03c | 93.37% | -0.66 pts | -2.79 a +1.48 | 34 |
-| TOTAL | todas | 33483 | 98.36c | 97.92% | -0.44 pts | -0.59 a -0.29 | 718 |
-| TOTAL | tocadas | 31552 | 98.38c | 97.82% | -0.56 pts | -0.71 a -0.40 | 708 |
+| TOTAL | todas | 33614 | 98.36c | 97.92% | -0.44 pts | -0.59 a -0.29 | 721 |
+| TOTAL | tocadas | 31681 | 98.38c | 97.82% | -0.55 pts | -0.71 a -0.40 | 711 |
 
 Peores casos del registro sombra:
 
