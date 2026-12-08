@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.5 de 28 | corridas: 599
-- Capital inicial: $1,000.00 | valor actual: $1,024.28 | P&L: $+24.28 (+2.43%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $216.98 (4) | en posiciones: $813.75 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.5 de 28 | corridas: 600
+- Capital inicial: $1,000.00 | valor actual: $1,025.40 | P&L: $+25.40 (+2.54%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $7.77 (1) | en posiciones: $1,022.97 (13)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1223 colocadas, 529 llenadas, 549 tocadas sin llenarse (sorteo 30%), 141 expiradas
+- Ordenes virtuales: 1223 colocadas, 532 llenadas, 549 tocadas sin llenarse (sorteo 30%), 141 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,32 +39,35 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $96.49 | 96.0c | 95.0c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
-| $102.34 | 98.1c | 94.0c | deportes_previo |  | Hornets vs. Raptors: O/U 238.5 |
-| $102.83 | 95.1c | 95.1c | deportes_previo |  | Spread: Cowboys (-14.5) |
-| $102.83 | 98.8c | 98.8c | deportes_previo |  | Spread: Cowboys (-16.5) |
-| $13.00 | 99.8c | 99.8c | otros_cierre |  | Next Grok Model (4.8+) released by December 7, 2026? |
+| $102.34 | 98.1c | 91.0c | deportes_previo |  | Hornets vs. Raptors: O/U 238.5 |
+| $102.83 | 95.1c | 99.0c | deportes_previo |  | Spread: Cowboys (-14.5) |
+| $102.83 | 98.8c | 99.0c | deportes_previo |  | Spread: Cowboys (-16.5) |
+| $13.00 | 99.8c | 99.7c | otros_cierre |  | Next Grok Model (4.8+) released by December 7, 2026? |
 | $102.22 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $55,000 on December 7? |
+| $101.72 | 98.9c | 98.9c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
+| $102.43 | 99.6c | 99.6c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 7? |
+| $5.07 | 99.8c | 99.8c | cripto_cierre |  | Will Ethereum reach $1,700 on December 7? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 33411 | abiertas: 2192 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 33427 | abiertas: 2203 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8679 | 98.83c | 98.89% | +0.07 pts | -0.15 a +0.29 | 96 |
-| clima_cierre | tocadas | 8121 | 98.85c | 98.83% | -0.02 pts | -0.25 a +0.21 | 95 |
+| clima_cierre | todas | 8693 | 98.82c | 98.90% | +0.07 pts | -0.15 a +0.29 | 96 |
+| clima_cierre | tocadas | 8134 | 98.85c | 98.83% | -0.02 pts | -0.25 a +0.21 | 95 |
 | cripto_cierre | todas | 4001 | 98.50c | 97.90% | -0.60 pts | -1.04 a -0.16 | 84 |
 | cripto_cierre | tocadas | 3634 | 98.57c | 97.69% | -0.88 pts | -1.36 a -0.39 | 84 |
-| deportes_previo | todas | 16009 | 98.07c | 97.32% | -0.76 pts | -1.00 a -0.51 | 451 |
-| deportes_previo | tocadas | 15613 | 98.11c | 97.31% | -0.80 pts | -1.05 a -0.55 | 442 |
+| deportes_previo | todas | 16011 | 98.07c | 97.32% | -0.75 pts | -1.00 a -0.51 | 451 |
+| deportes_previo | tocadas | 15615 | 98.11c | 97.31% | -0.80 pts | -1.05 a -0.55 | 442 |
 | otros_cierre | todas | 4120 | 99.00c | 98.76% | -0.24 pts | -0.57 a +0.10 | 51 |
 | otros_cierre | tocadas | 3602 | 98.92c | 98.58% | -0.34 pts | -0.72 a +0.04 | 51 |
 | post_fin_90_97 | todas | 602 | 93.96c | 94.35% | +0.40 pts | -1.44 a +2.23 | 34 |
 | post_fin_90_97 | tocadas | 513 | 94.03c | 93.37% | -0.66 pts | -2.79 a +1.48 | 34 |
-| TOTAL | todas | 33411 | 98.36c | 97.92% | -0.44 pts | -0.59 a -0.29 | 716 |
-| TOTAL | tocadas | 31483 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 706 |
+| TOTAL | todas | 33427 | 98.36c | 97.92% | -0.44 pts | -0.59 a -0.29 | 716 |
+| TOTAL | tocadas | 31498 | 98.38c | 97.83% | -0.55 pts | -0.71 a -0.39 | 706 |
 
 Peores casos del registro sombra:
 
