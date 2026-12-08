@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.7 de 28 | corridas: 651
-- Capital inicial: $1,000.00 | valor actual: $1,045.14 | P&L: $+45.14 (+4.51%)
-- Efectivo libre: $431.56 | en ordenes abiertas: $473.21 (9) | en posiciones: $157.00 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.7 de 28 | corridas: 652
+- Capital inicial: $1,000.00 | valor actual: $1,056.55 | P&L: $+56.55 (+5.65%)
+- Efectivo libre: $378.74 | en ordenes abiertas: $526.04 (10) | en posiciones: $157.00 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1019 colocadas, 217 llenadas, 539 tocadas sin llenarse (sorteo 30%), 254 expiradas
+- Ordenes virtuales: 1020 colocadas, 217 llenadas, 539 tocadas sin llenarse (sorteo 30%), 254 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.84 | 97.9c | 75.8c | deportes_previo |  | L.R. Vicenza vs. Mantova 1911: O/U 6.5 |
-| $52.84 | 98.9c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $52,000 and $54,000 on December 8? |
+| $52.84 | 97.9c | 96.8c | deportes_previo |  | L.R. Vicenza vs. Mantova 1911: O/U 6.5 |
+| $52.84 | 98.9c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $52,000 and $54,000 on December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11286 | abiertas: 383 | abiertas mas de 7 dias despues de su fecha de fin: 16
+- Resueltas: 11293 | abiertas: 381 | abiertas mas de 7 dias despues de su fecha de fin: 16
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 3078 | 98.70c | 99.06% | +0.36 pts | +0.02 a +0.70 | 29 |
-| cripto_cierre | tocadas | 2116 | 98.53c | 98.63% | +0.10 pts | -0.39 a +0.60 | 29 |
+| cripto_cierre | todas | 3085 | 98.70c | 99.06% | +0.36 pts | +0.02 a +0.70 | 29 |
+| cripto_cierre | tocadas | 2119 | 98.52c | 98.63% | +0.11 pts | -0.39 a +0.60 | 29 |
 | deportes_previo | todas | 6145 | 98.31c | 98.42% | +0.11 pts | -0.19 a +0.41 | 110 |
 | deportes_previo | tocadas | 5042 | 98.26c | 98.31% | +0.05 pts | -0.29 a +0.40 | 95 |
 | otros_cierre | todas | 1877 | 98.91c | 99.52% | +0.62 pts | +0.30 a +0.93 | 9 |
 | otros_cierre | tocadas | 1154 | 98.71c | 99.22% | +0.51 pts | -0.00 a +1.02 | 9 |
 | post_fin_95_97 | todas | 186 | 95.88c | 94.09% | -1.79 pts | -5.19 a +1.61 | 11 |
 | post_fin_95_97 | tocadas | 159 | 95.91c | 93.08% | -2.83 pts | -6.79 a +1.12 | 11 |
-| TOTAL | todas | 11286 | 98.47c | 98.71% | +0.23 pts | +0.03 a +0.44 | 159 |
-| TOTAL | tocadas | 8471 | 98.35c | 98.42% | +0.07 pts | -0.19 a +0.33 | 144 |
+| TOTAL | todas | 11293 | 98.47c | 98.71% | +0.23 pts | +0.03 a +0.44 | 159 |
+| TOTAL | tocadas | 8474 | 98.35c | 98.42% | +0.07 pts | -0.19 a +0.33 | 144 |
 
 Peores casos del registro sombra:
 

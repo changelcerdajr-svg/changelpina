@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 431.5631,
+ "cash": 378.7357,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -191,6 +191,27 @@
    "end_ts": 1796763600.0,
    "hours": 5.98,
    "liq": 4430
+  },
+  {
+   "oid": "7628060-1796744120",
+   "id": "7628060",
+   "q": "Will the highest temperature in Atlanta be between 58-59°F on December 8?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1515863",
+   "side": 1,
+   "token": "1336230376643373099052979978294232601856652984053368997171185885985711850497",
+   "px": 0.967,
+   "tick": 0.001,
+   "mid": 0.967,
+   "bid": 0.955,
+   "ask": 0.979,
+   "shares": 54.6302,
+   "cost": 52.8274,
+   "ts": 1796744120.874788,
+   "end_ts": 1796731200.0,
+   "hours": -3.59,
+   "liq": 1028
   }
  ],
  "positions": [
@@ -240,7 +261,7 @@
    "hours": 7.98,
    "liq": 36809,
    "fill_ts": 1796724063.806528,
-   "mark": 0.995,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +286,7 @@
    "hours": 7.98,
    "liq": 1929,
    "fill_ts": 1796738466.73991,
-   "mark": 0.7585,
+   "mark": 0.9675,
    "stuck": false,
    "disputed": false
   }
@@ -15095,11 +15116,24 @@
    "placed": 3,
    "shadow_open": 383,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-08T15:36:08Z",
+   "equity": 1056.55,
+   "cash": 378.74,
+   "orders": 10,
+   "positions": 3,
+   "closed": 214,
+   "scanned": 10853,
+   "candidates": 112,
+   "placed": 1,
+   "shadow_open": 381,
+   "shadow_closed": 7
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1019,
+  "placed": 1020,
   "filled": 217,
   "expired": 254,
   "touched_not_filled": 539
@@ -17275,97 +17309,6 @@
    "end_ts": 1796778000,
    "q": "Oilers vs. Wild: O/U 2.5",
    "touched": 1
-  },
-  {
-   "id": "7649938",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "757168817878463996325771500057104412485821545426600165496608561009461821440",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796700900,
-   "q": "BNB Up or Down - December 7, 10:30PM-10:35PM ET",
-   "touched": null
-  },
-  {
-   "id": "7649945",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "543341113802103653593065948995846328199333607024212060301996524793894010880",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796700900,
-   "q": "Bitcoin Up or Down - December 7, 10:30PM-10:35PM ET",
-   "touched": null
-  },
-  {
-   "id": "7649949",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "889760419712065681954330323368675414551808190239272499369794642512332193792",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796700900,
-   "q": "Hyperliquid Up or Down - December 7, 10:30PM-10:35PM ET",
-   "touched": null
-  },
-  {
-   "id": "7649952",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "868660717002099742747899748137579264395444444588192049081160786927408906240",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796700900,
-   "q": "Ethereum Up or Down - December 7, 10:30PM-10:35PM ET",
-   "touched": null
-  },
-  {
-   "id": "7650769",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "839963463702250493181882378361092138000224934922776599399070573189364973569",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796706000,
-   "q": "Will Bitcoin reach $49,000 on December 7?",
-   "touched": null
-  },
-  {
-   "id": "7650783",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "754168963203180121065221658775934211461280350757498066501645983445000650753",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796706000,
-   "q": "Will Bitcoin dip to $45,000 on December 7?",
-   "touched": null
-  },
-  {
-   "id": "7650814",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "494647412543037266669577701545838973900766421988448702399587882020611555329",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1796700889,
-   "end_ts": 1796706000,
-   "q": "Will Ethereum dip to $1,400 on December 7?",
-   "touched": null
   },
   {
    "id": "7432386",
@@ -20082,6 +20025,71 @@
    "ts": 1796742070,
    "end_ts": 1796792400,
    "q": "Will Ethereum reach $1,550 on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7625235",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "774367050972848228708926541682900000534373303380573731841421003341185417216",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796744120,
+   "end_ts": 1796706000,
+   "q": "Celtics vs. Hawks: O/U 188.5",
+   "touched": null
+  },
+  {
+   "id": "7628060",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1336230376643373099052979978294232601856652984053368997171185885985711850497",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1796744120,
+   "end_ts": 1796731200,
+   "q": "Will the highest temperature in Atlanta be between 58-59°F on December 8?",
+   "touched": null
+  },
+  {
+   "id": "7602508",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "604743466030027564897603500168248477443321679737068490593397462031900082177",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796744120,
+   "end_ts": 1796778900,
+   "q": "América de Cali vs. CA Bucaramanga: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7672188",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "26107662809538174203779314435040448053642620455232215485484720332989928381086",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796744120,
+   "end_ts": 1796778000,
+   "q": "Spread: Texas State Bobcats (-31.5)",
+   "touched": null
+  },
+  {
+   "id": "7459243",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "86373350579065798890599266768627165443924811471952794938479054475580330208796",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796744120,
+   "end_ts": 1796846400,
+   "q": "Spread: FC Internazionale Milano (-3.5)",
    "touched": null
   }
  ]
