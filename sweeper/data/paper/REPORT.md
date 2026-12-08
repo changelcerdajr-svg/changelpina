@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.9 de 28 | corridas: 657
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.0 de 28 | corridas: 658
 - Capital inicial: $1,000.00 | valor actual: $1,060.13 | P&L: $+60.13 (+6.01%)
-- Efectivo libre: $379.60 | en ordenes abiertas: $473.73 (9) | en posiciones: $210.16 (4)
+- Efectivo libre: $377.27 | en ordenes abiertas: $370.80 (7) | en posiciones: $315.42 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1027 colocadas, 220 llenadas, 542 tocadas sin llenarse (sorteo 30%), 256 expiradas
+- Ordenes virtuales: 1031 colocadas, 222 llenadas, 544 tocadas sin llenarse (sorteo 30%), 258 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,26 +32,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.83 | 96.7c | 99.8c | post_fin_95_97 |  | Will the highest temperature in Atlanta be between 58-59°F on December 8? |
 | $53.01 | 97.5c | 97.5c | cripto_cierre |  | Tesla (TSLA) Up or Down on December 8? |
+| $52.26 | 98.4c | 98.4c | otros_cierre |  | Will Microsoft (MSFT) close above $430 on December 8? |
+| $53.01 | 97.1c | 97.1c | deportes_previo |  | Spread: CA Bucaramanga (-2.5) |
 | $53.01 | 99.7c | 99.8c | cripto_cierre |  | Will Bitcoin reach $54,000 on December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11390 | abiertas: 373 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 11399 | abiertas: 366 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3135 | 98.69c | 99.07% | +0.38 pts | +0.05 a +0.71 | 29 |
 | cripto_cierre | tocadas | 2154 | 98.52c | 98.65% | +0.13 pts | -0.35 a +0.62 | 29 |
-| deportes_previo | todas | 6177 | 98.31c | 98.43% | +0.12 pts | -0.18 a +0.42 | 110 |
-| deportes_previo | tocadas | 5072 | 98.26c | 98.32% | +0.06 pts | -0.28 a +0.40 | 95 |
-| otros_cierre | todas | 1892 | 98.90c | 99.52% | +0.62 pts | +0.31 a +0.93 | 9 |
-| otros_cierre | tocadas | 1163 | 98.71c | 99.23% | +0.52 pts | +0.01 a +1.02 | 9 |
+| deportes_previo | todas | 6182 | 98.31c | 98.43% | +0.12 pts | -0.18 a +0.42 | 110 |
+| deportes_previo | tocadas | 5077 | 98.26c | 98.33% | +0.06 pts | -0.28 a +0.40 | 95 |
+| otros_cierre | todas | 1896 | 98.91c | 99.53% | +0.62 pts | +0.31 a +0.93 | 9 |
+| otros_cierre | tocadas | 1166 | 98.71c | 99.23% | +0.52 pts | +0.01 a +1.02 | 9 |
 | post_fin_95_97 | todas | 186 | 95.88c | 94.09% | -1.79 pts | -5.19 a +1.61 | 11 |
 | post_fin_95_97 | tocadas | 159 | 95.91c | 93.08% | -2.83 pts | -6.79 a +1.12 | 11 |
-| TOTAL | todas | 11390 | 98.47c | 98.72% | +0.24 pts | +0.04 a +0.45 | 159 |
-| TOTAL | tocadas | 8548 | 98.35c | 98.43% | +0.09 pts | -0.17 a +0.34 | 144 |
+| TOTAL | todas | 11399 | 98.47c | 98.72% | +0.24 pts | +0.04 a +0.45 | 159 |
+| TOTAL | tocadas | 8556 | 98.35c | 98.43% | +0.09 pts | -0.17 a +0.35 | 144 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 216 operaciones cerradas en 26.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 216 operaciones cerradas en 27.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
