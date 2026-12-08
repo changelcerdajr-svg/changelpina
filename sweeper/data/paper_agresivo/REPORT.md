@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.8 de 28 | corridas: 608
-- Capital inicial: $1,000.00 | valor actual: $1,032.08 | P&L: $+32.08 (+3.21%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.9 de 28 | corridas: 609
+- Capital inicial: $1,000.00 | valor actual: $1,032.19 | P&L: $+32.19 (+3.22%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $223.83 (3) | en posiciones: $816.08 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1236 colocadas, 537 llenadas, 554 tocadas sin llenarse (sorteo 30%), 142 expiradas
@@ -39,7 +39,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $96.49 | 96.0c | 96.5c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
-| $101.72 | 98.9c | 97.0c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
+| $101.72 | 98.9c | 97.2c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $103.50 | 98.6c | 99.5c | deportes_previo |  | Spread: Persik Kediri (-3.5) |
 | $14.78 | 97.8c | 97.5c | deportes_previo |  | PSM Makassar vs. Persik Kediri: O/U 6.5 |
@@ -50,22 +50,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 33922 | abiertas: 2059 | abiertas mas de 7 dias despues de su fecha de fin: 34
+- Resueltas: 33960 | abiertas: 2045 | abiertas mas de 7 dias despues de su fecha de fin: 34
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8823 | 98.83c | 98.90% | +0.07 pts | -0.14 a +0.29 | 97 |
-| clima_cierre | tocadas | 8258 | 98.85c | 98.85% | -0.00 pts | -0.23 a +0.23 | 95 |
-| cripto_cierre | todas | 4023 | 98.50c | 97.91% | -0.58 pts | -1.02 a -0.14 | 84 |
-| cripto_cierre | tocadas | 3655 | 98.56c | 97.70% | -0.86 pts | -1.34 a -0.38 | 84 |
-| deportes_previo | todas | 16240 | 98.07c | 97.28% | -0.79 pts | -1.03 a -0.54 | 467 |
-| deportes_previo | tocadas | 15841 | 98.11c | 97.27% | -0.84 pts | -1.08 a -0.59 | 458 |
+| clima_cierre | todas | 8848 | 98.83c | 98.90% | +0.08 pts | -0.14 a +0.29 | 97 |
+| clima_cierre | tocadas | 8280 | 98.85c | 98.85% | +0.00 pts | -0.23 a +0.23 | 95 |
+| cripto_cierre | todas | 4028 | 98.50c | 97.91% | -0.58 pts | -1.02 a -0.14 | 84 |
+| cripto_cierre | tocadas | 3660 | 98.56c | 97.70% | -0.86 pts | -1.34 a -0.38 | 84 |
+| deportes_previo | todas | 16248 | 98.07c | 97.29% | -0.79 pts | -1.03 a -0.54 | 467 |
+| deportes_previo | tocadas | 15849 | 98.11c | 97.27% | -0.83 pts | -1.08 a -0.59 | 458 |
 | otros_cierre | todas | 4234 | 98.97c | 98.75% | -0.22 pts | -0.56 a +0.11 | 53 |
 | otros_cierre | tocadas | 3715 | 98.89c | 98.57% | -0.32 pts | -0.70 a +0.06 | 53 |
 | post_fin_90_97 | todas | 602 | 93.96c | 94.35% | +0.40 pts | -1.44 a +2.23 | 34 |
 | post_fin_90_97 | tocadas | 513 | 94.03c | 93.37% | -0.66 pts | -2.79 a +1.48 | 34 |
-| TOTAL | todas | 33922 | 98.36c | 97.91% | -0.45 pts | -0.60 a -0.30 | 735 |
-| TOTAL | tocadas | 31982 | 98.38c | 97.82% | -0.56 pts | -0.72 a -0.40 | 724 |
+| TOTAL | todas | 33960 | 98.36c | 97.91% | -0.45 pts | -0.60 a -0.30 | 735 |
+| TOTAL | tocadas | 32017 | 98.38c | 97.82% | -0.56 pts | -0.72 a -0.40 | 724 |
 
 Peores casos del registro sombra:
 
@@ -82,4 +82,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 526 operaciones cerradas en 24.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 526 operaciones cerradas en 24.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
