@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.8 de 28 | corridas: 654
-- Capital inicial: $1,000.00 | valor actual: $1,058.49 | P&L: $+58.49 (+5.85%)
-- Efectivo libre: $379.60 | en ordenes abiertas: $526.31 (10) | en posiciones: $156.99 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 26.8 de 28 | corridas: 655
+- Capital inicial: $1,000.00 | valor actual: $1,060.10 | P&L: $+60.10 (+6.01%)
+- Efectivo libre: $379.68 | en ordenes abiertas: $579.66 (11) | en posiciones: $104.15 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1022 colocadas, 218 llenadas, 539 tocadas sin llenarse (sorteo 30%), 255 expiradas
+- Ordenes virtuales: 1025 colocadas, 218 llenadas, 540 tocadas sin llenarse (sorteo 30%), 256 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 67 | 99.00c | 100.00% | 94.6-100.0% | +1.00 pts | $+34.35 | 0.28 |
+| cripto_cierre | 68 | 99.00c | 100.00% | 94.7-100.0% | +1.00 pts | $+34.94 | 0.28 |
 | deportes_previo | 86 | 98.12c | 98.75% | 93.7-99.8% | +0.63 pts | $+26.53 | 0.34 |
 | otros_cierre | 47 | 98.95c | 100.00% | 92.4-100.0% | +1.05 pts | $+25.09 | 0.82 |
 | post_fin_95_97 | 15 | 95.92c | 93.06% | 70.2-98.8% | -2.86 pts | $-23.06 | 0.39 |
-| TOTAL | 215 | 98.42c | 99.01% | 96.7-99.7% | +0.59 pts | $+62.90 | 0.43 |
+| TOTAL | 216 | 98.43c | 99.01% | 96.7-99.7% | +0.59 pts | $+63.49 | 0.43 |
 
 ## Peores casos
 
@@ -30,27 +30,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.83 | 96.7c | 97.0c | post_fin_95_97 |  | Will the highest temperature in Atlanta be between 58-59°F on December 8? |
-| $52.84 | 98.9c | 99.9c | cripto_cierre |  | Will the price of Bitcoin be between $52,000 and $54,000 on December 8? |
+| $52.83 | 96.7c | 99.8c | post_fin_95_97 |  | Will the highest temperature in Atlanta be between 58-59°F on December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11313 | abiertas: 416 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 11368 | abiertas: 375 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 3085 | 98.70c | 99.06% | +0.36 pts | +0.02 a +0.70 | 29 |
-| cripto_cierre | tocadas | 2119 | 98.52c | 98.63% | +0.11 pts | -0.39 a +0.60 | 29 |
-| deportes_previo | todas | 6150 | 98.31c | 98.42% | +0.11 pts | -0.19 a +0.41 | 110 |
-| deportes_previo | tocadas | 5047 | 98.26c | 98.32% | +0.05 pts | -0.29 a +0.40 | 95 |
+| cripto_cierre | todas | 3135 | 98.69c | 99.07% | +0.38 pts | +0.05 a +0.71 | 29 |
+| cripto_cierre | tocadas | 2154 | 98.52c | 98.65% | +0.13 pts | -0.35 a +0.62 | 29 |
+| deportes_previo | todas | 6155 | 98.31c | 98.42% | +0.12 pts | -0.18 a +0.42 | 110 |
+| deportes_previo | tocadas | 5052 | 98.26c | 98.32% | +0.05 pts | -0.29 a +0.40 | 95 |
 | otros_cierre | todas | 1892 | 98.90c | 99.52% | +0.62 pts | +0.31 a +0.93 | 9 |
 | otros_cierre | tocadas | 1163 | 98.71c | 99.23% | +0.52 pts | +0.01 a +1.02 | 9 |
 | post_fin_95_97 | todas | 186 | 95.88c | 94.09% | -1.79 pts | -5.19 a +1.61 | 11 |
 | post_fin_95_97 | tocadas | 159 | 95.91c | 93.08% | -2.83 pts | -6.79 a +1.12 | 11 |
-| TOTAL | todas | 11313 | 98.47c | 98.71% | +0.24 pts | +0.03 a +0.44 | 159 |
-| TOTAL | tocadas | 8488 | 98.35c | 98.42% | +0.08 pts | -0.18 a +0.34 | 144 |
+| TOTAL | todas | 11368 | 98.47c | 98.72% | +0.24 pts | +0.04 a +0.44 | 159 |
+| TOTAL | tocadas | 8528 | 98.35c | 98.43% | +0.08 pts | -0.17 a +0.34 | 144 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 215 operaciones cerradas en 26.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 216 operaciones cerradas en 26.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

@@ -2,22 +2,22 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.2 de 28 | corridas: 617
-- Capital inicial: $1,000.00 | valor actual: $1,050.67 | P&L: $+50.67 (+5.07%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $436.47 (6) | en posiciones: $616.73 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.2 de 28 | corridas: 618
+- Capital inicial: $1,000.00 | valor actual: $1,052.54 | P&L: $+52.54 (+5.25%)
+- Efectivo libre: $1.48 | en ordenes abiertas: $547.63 (7) | en posiciones: $507.94 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1248 colocadas, 540 llenadas, 559 tocadas sin llenarse (sorteo 30%), 143 expiradas
+- Ordenes virtuales: 1252 colocadas, 541 llenadas, 561 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
-| cripto_cierre | 133 | 98.78c | 100.00% | 97.2-100.0% | +1.22 pts | $+111.66 | 0.15 |
-| deportes_previo | 291 | 97.93c | 97.37% | 95.6-99.1% | -0.56 pts | $-125.94 | 0.22 |
+| cripto_cierre | 134 | 98.79c | 100.00% | 97.2-100.0% | +1.21 pts | $+112.19 | 0.15 |
+| deportes_previo | 292 | 97.93c | 97.38% | 95.6-99.1% | -0.54 pts | $-122.62 | 0.22 |
 | otros_cierre | 92 | 99.50c | 100.00% | 96.0-100.0% | +0.50 pts | $+29.80 | 0.89 |
 | post_fin_90_97 | 9 | 95.09c | 100.00% | 70.1-100.0% | +4.91 pts | $+27.10 | 0.69 |
-| TOTAL | 533 | 98.35c | 98.49% | 97.6-99.5% | +0.14 pts | $+53.20 | 0.34 |
+| TOTAL | 535 | 98.35c | 98.50% | 97.6-99.5% | +0.15 pts | $+57.04 | 0.34 |
 
 ## Peores casos
 
@@ -39,29 +39,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $101.72 | 98.9c | 97.1c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
-| $103.81 | 96.9c | 98.4c | deportes_previo |  | Spread: El Gouna SC (-1.5) |
-| $103.83 | 99.5c | 99.9c | cripto_cierre |  | Will the price of Bitcoin be between $52,000 and $54,000 on December 8? |
+| $98.84 | 99.9c | 99.9c | otros_cierre |  | Will Apple (AAPL) close above $340 on December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 34386 | abiertas: 2056 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 34480 | abiertas: 2025 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 8978 | 98.83c | 98.91% | +0.08 pts | -0.13 a +0.30 | 98 |
 | clima_cierre | tocadas | 8404 | 98.85c | 98.86% | +0.01 pts | -0.22 a +0.23 | 96 |
-| cripto_cierre | todas | 4060 | 98.50c | 97.86% | -0.64 pts | -1.08 a -0.19 | 87 |
-| cripto_cierre | tocadas | 3692 | 98.56c | 97.64% | -0.92 pts | -1.40 a -0.43 | 87 |
-| deportes_previo | todas | 16372 | 98.07c | 97.27% | -0.80 pts | -1.05 a -0.56 | 474 |
-| deportes_previo | tocadas | 15968 | 98.11c | 97.26% | -0.85 pts | -1.10 a -0.61 | 465 |
-| otros_cierre | todas | 4370 | 98.98c | 98.79% | -0.19 pts | -0.52 a +0.13 | 53 |
-| otros_cierre | tocadas | 3832 | 98.90c | 98.62% | -0.29 pts | -0.65 a +0.08 | 53 |
+| cripto_cierre | todas | 4134 | 98.50c | 97.90% | -0.61 pts | -1.04 a -0.17 | 87 |
+| cripto_cierre | tocadas | 3766 | 98.57c | 97.69% | -0.88 pts | -1.35 a -0.40 | 87 |
+| deportes_previo | todas | 16389 | 98.07c | 97.27% | -0.81 pts | -1.05 a -0.56 | 475 |
+| deportes_previo | tocadas | 15985 | 98.11c | 97.25% | -0.86 pts | -1.11 a -0.61 | 466 |
+| otros_cierre | todas | 4373 | 98.98c | 98.79% | -0.19 pts | -0.52 a +0.13 | 53 |
+| otros_cierre | tocadas | 3835 | 98.90c | 98.62% | -0.28 pts | -0.65 a +0.08 | 53 |
 | post_fin_90_97 | todas | 606 | 93.96c | 94.22% | +0.26 pts | -1.58 a +2.11 | 35 |
 | post_fin_90_97 | tocadas | 517 | 94.03c | 93.23% | -0.80 pts | -2.95 a +1.34 | 35 |
-| TOTAL | todas | 34386 | 98.36c | 97.91% | -0.46 pts | -0.61 a -0.31 | 747 |
-| TOTAL | tocadas | 32413 | 98.38c | 97.81% | -0.57 pts | -0.73 a -0.41 | 736 |
+| TOTAL | todas | 34480 | 98.36c | 97.91% | -0.46 pts | -0.60 a -0.31 | 748 |
+| TOTAL | tocadas | 32507 | 98.38c | 97.82% | -0.57 pts | -0.72 a -0.41 | 737 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +77,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 533 operaciones cerradas en 25.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 535 operaciones cerradas en 25.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
