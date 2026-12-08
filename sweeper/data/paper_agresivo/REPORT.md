@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.6 de 28 | corridas: 603
-- Capital inicial: $1,000.00 | valor actual: $1,032.80 | P&L: $+32.80 (+3.28%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $112.09 (2) | en posiciones: $920.63 (12)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.7 de 28 | corridas: 604
+- Capital inicial: $1,000.00 | valor actual: $1,035.02 | P&L: $+35.02 (+3.50%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $324.29 (4) | en posiciones: $714.98 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1228 colocadas, 532 llenadas, 552 tocadas sin llenarse (sorteo 30%), 142 expiradas
+- Ordenes virtuales: 1231 colocadas, 532 llenadas, 553 tocadas sin llenarse (sorteo 30%), 142 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,10 +14,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
 | cripto_cierre | 130 | 98.76c | 100.00% | 97.1-100.0% | +1.24 pts | $+111.04 | 0.15 |
-| deportes_previo | 285 | 97.95c | 97.30% | 95.5-99.0% | -0.65 pts | $-141.62 | 0.22 |
+| deportes_previo | 287 | 97.94c | 97.33% | 95.5-99.0% | -0.61 pts | $-135.07 | 0.22 |
 | otros_cierre | 89 | 99.50c | 100.00% | 95.9-100.0% | +0.50 pts | $+29.64 | 0.86 |
 | post_fin_90_97 | 8 | 94.88c | 100.00% | 67.6-100.0% | +5.12 pts | $+23.08 | 0.62 |
-| TOTAL | 520 | 98.36c | 98.45% | 97.5-99.5% | +0.09 pts | $+32.72 | 0.33 |
+| TOTAL | 522 | 98.35c | 98.46% | 97.5-99.5% | +0.11 pts | $+39.26 | 0.33 |
 
 ## Peores casos
 
@@ -39,8 +39,6 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $96.49 | 96.0c | 95.0c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
-| $102.83 | 95.1c | 99.0c | deportes_previo |  | Spread: Cowboys (-14.5) |
-| $102.83 | 98.8c | 99.0c | deportes_previo |  | Spread: Cowboys (-16.5) |
 | $13.00 | 99.8c | 99.8c | otros_cierre |  | Next Grok Model (4.8+) released by December 7, 2026? |
 | $102.22 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $55,000 on December 7? |
 | $101.72 | 98.9c | 96.9c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
@@ -51,22 +49,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 33614 | abiertas: 2070 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 33738 | abiertas: 2058 | abiertas mas de 7 dias despues de su fecha de fin: 35
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8731 | 98.83c | 98.90% | +0.08 pts | -0.14 a +0.29 | 96 |
-| clima_cierre | tocadas | 8171 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.22 | 95 |
+| clima_cierre | todas | 8738 | 98.83c | 98.90% | +0.08 pts | -0.14 a +0.29 | 96 |
+| clima_cierre | tocadas | 8178 | 98.85c | 98.84% | -0.01 pts | -0.24 a +0.22 | 95 |
 | cripto_cierre | todas | 4004 | 98.50c | 97.90% | -0.60 pts | -1.04 a -0.15 | 84 |
 | cripto_cierre | tocadas | 3637 | 98.56c | 97.69% | -0.87 pts | -1.36 a -0.39 | 84 |
-| deportes_previo | todas | 16054 | 98.07c | 97.31% | -0.77 pts | -1.01 a -0.52 | 454 |
-| deportes_previo | tocadas | 15656 | 98.11c | 97.29% | -0.81 pts | -1.06 a -0.56 | 445 |
-| otros_cierre | todas | 4223 | 98.97c | 98.74% | -0.23 pts | -0.56 a +0.11 | 53 |
-| otros_cierre | tocadas | 3704 | 98.89c | 98.57% | -0.33 pts | -0.71 a +0.06 | 53 |
+| deportes_previo | todas | 16170 | 98.07c | 97.31% | -0.76 pts | -1.01 a -0.52 | 457 |
+| deportes_previo | tocadas | 15771 | 98.11c | 97.30% | -0.81 pts | -1.06 a -0.56 | 448 |
+| otros_cierre | todas | 4224 | 98.97c | 98.75% | -0.23 pts | -0.56 a +0.11 | 53 |
+| otros_cierre | tocadas | 3705 | 98.89c | 98.57% | -0.33 pts | -0.71 a +0.06 | 53 |
 | post_fin_90_97 | todas | 602 | 93.96c | 94.35% | +0.40 pts | -1.44 a +2.23 | 34 |
 | post_fin_90_97 | tocadas | 513 | 94.03c | 93.37% | -0.66 pts | -2.79 a +1.48 | 34 |
-| TOTAL | todas | 33614 | 98.36c | 97.92% | -0.44 pts | -0.59 a -0.29 | 721 |
-| TOTAL | tocadas | 31681 | 98.38c | 97.82% | -0.55 pts | -0.71 a -0.40 | 711 |
+| TOTAL | todas | 33738 | 98.36c | 97.92% | -0.44 pts | -0.59 a -0.29 | 724 |
+| TOTAL | tocadas | 31804 | 98.38c | 97.82% | -0.55 pts | -0.71 a -0.40 | 714 |
 
 Peores casos del registro sombra:
 
@@ -83,4 +81,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 520 operaciones cerradas en 24.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 522 operaciones cerradas en 24.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
