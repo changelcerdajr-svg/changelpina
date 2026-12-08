@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.0 de 28 | corridas: 659
-- Capital inicial: $1,000.00 | valor actual: $1,062.26 | P&L: $+62.26 (+6.23%)
-- Efectivo libre: $378.41 | en ordenes abiertas: $477.13 (9) | en posiciones: $210.16 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.0 de 28 | corridas: 660
+- Capital inicial: $1,000.00 | valor actual: $1,061.98 | P&L: $+61.98 (+6.20%)
+- Efectivo libre: $378.06 | en ordenes abiertas: $424.37 (8) | en posiciones: $263.27 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1034 colocadas, 222 llenadas, 545 tocadas sin llenarse (sorteo 30%), 258 expiradas
+- Ordenes virtuales: 1036 colocadas, 223 llenadas, 547 tocadas sin llenarse (sorteo 30%), 258 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,27 +31,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 89.7c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.83 | 96.7c | 99.8c | post_fin_95_97 |  | Will the highest temperature in Atlanta be between 58-59°F on December 8? |
-| $53.01 | 97.1c | 97.0c | deportes_previo |  | Spread: CA Bucaramanga (-2.5) |
+| $53.01 | 97.1c | 96.5c | deportes_previo |  | Spread: CA Bucaramanga (-2.5) |
 | $53.01 | 99.7c | 99.8c | cripto_cierre |  | Will Bitcoin reach $54,000 on December 8? |
+| $53.11 | 99.3c | 99.3c | cripto_cierre |  | Will Ethereum reach $1,600 on December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11412 | abiertas: 355 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 11489 | abiertas: 284 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3135 | 98.69c | 99.07% | +0.38 pts | +0.05 a +0.71 | 29 |
 | cripto_cierre | tocadas | 2154 | 98.52c | 98.65% | +0.13 pts | -0.35 a +0.62 | 29 |
-| deportes_previo | todas | 6195 | 98.31c | 98.43% | +0.13 pts | -0.17 a +0.42 | 110 |
-| deportes_previo | tocadas | 5088 | 98.26c | 98.33% | +0.07 pts | -0.28 a +0.41 | 95 |
-| otros_cierre | todas | 1896 | 98.91c | 99.53% | +0.62 pts | +0.31 a +0.93 | 9 |
-| otros_cierre | tocadas | 1166 | 98.71c | 99.23% | +0.52 pts | +0.01 a +1.02 | 9 |
+| deportes_previo | todas | 6267 | 98.31c | 98.40% | +0.09 pts | -0.20 a +0.39 | 113 |
+| deportes_previo | tocadas | 5149 | 98.27c | 98.29% | +0.03 pts | -0.32 a +0.37 | 98 |
+| otros_cierre | todas | 1901 | 98.91c | 99.53% | +0.62 pts | +0.31 a +0.93 | 9 |
+| otros_cierre | tocadas | 1169 | 98.71c | 99.23% | +0.52 pts | +0.02 a +1.02 | 9 |
 | post_fin_95_97 | todas | 186 | 95.88c | 94.09% | -1.79 pts | -5.19 a +1.61 | 11 |
 | post_fin_95_97 | tocadas | 159 | 95.91c | 93.08% | -2.83 pts | -6.79 a +1.12 | 11 |
-| TOTAL | todas | 11412 | 98.47c | 98.72% | +0.25 pts | +0.05 a +0.45 | 159 |
-| TOTAL | tocadas | 8567 | 98.35c | 98.44% | +0.09 pts | -0.17 a +0.35 | 144 |
+| TOTAL | todas | 11489 | 98.47c | 98.70% | +0.23 pts | +0.03 a +0.43 | 162 |
+| TOTAL | tocadas | 8631 | 98.35c | 98.41% | +0.07 pts | -0.19 a +0.32 | 147 |
 
 Peores casos del registro sombra:
 
