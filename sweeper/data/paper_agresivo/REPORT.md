@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 24.9 de 28 | corridas: 611
-- Capital inicial: $1,000.00 | valor actual: $1,039.11 | P&L: $+39.11 (+3.91%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $436.82 (6) | en posiciones: $606.76 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.0 de 28 | corridas: 612
+- Capital inicial: $1,000.00 | valor actual: $1,038.06 | P&L: $+38.06 (+3.81%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $436.82 (6) | en posiciones: $606.76 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1239 colocadas, 537 llenadas, 554 tocadas sin llenarse (sorteo 30%), 142 expiradas
+- Ordenes virtuales: 1241 colocadas, 537 llenadas, 556 tocadas sin llenarse (sorteo 30%), 142 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,7 +38,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $96.49 | 96.0c | 96.2c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
+| $96.49 | 96.0c | 95.0c | post_fin_90_97 |  | Will 8+ ships transit the Strait of Hormuz on any day week of November 30? |
 | $101.72 | 98.9c | 97.0c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $11.01 | 99.6c | 99.6c | otros_cierre |  | Will AutoZone Q1 domestic same store sales growth be below 0.5%? |
@@ -47,7 +47,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 34032 | abiertas: 2076 | abiertas mas de 7 dias despues de su fecha de fin: 34
+- Resueltas: 34032 | abiertas: 2121 | abiertas mas de 7 dias despues de su fecha de fin: 34
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -79,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 529 operaciones cerradas en 24.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 529 operaciones cerradas en 25.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

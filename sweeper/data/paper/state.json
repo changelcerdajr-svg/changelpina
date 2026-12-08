@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 429.5085,
+ "cash": 429.4169,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
-  {
-   "oid": "7487455-1796688072",
-   "id": "7487455",
-   "q": "CIRG announces RSA-2048 factored by December 7, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1486365",
-   "side": 1,
-   "token": "49472616754286945649030045057322474994064118789287333303014864290111058156905",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 52.8552,
-   "cost": 52.7495,
-   "ts": 1796688072.43769,
-   "end_ts": 1796705940.0,
-   "hours": 4.96,
-   "liq": 8456
-  },
   {
    "oid": "6907476-1796695261",
    "id": "6907476",
@@ -212,6 +191,27 @@
    "end_ts": 1796754600.0,
    "hours": 6.48,
    "liq": 1553
+  },
+  {
+   "oid": "7399054-1796734866",
+   "id": "7399054",
+   "q": "Next Claude Opus (5.6+) released by December 8, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1071679",
+   "side": 1,
+   "token": "13628224477072788990372834927694661109759140694542345111510286757721854914266",
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.971,
+   "bid": 0.962,
+   "ask": 0.98,
+   "shares": 54.4192,
+   "cost": 52.8411,
+   "ts": 1796734866.930105,
+   "end_ts": 1796792340.0,
+   "hours": 15.96,
+   "liq": 4315
   }
  ],
  "positions": [
@@ -261,7 +261,7 @@
    "hours": 7.98,
    "liq": 36809,
    "fill_ts": 1796724063.806528,
-   "mark": 0.989,
+   "mark": 0.991,
    "stuck": false,
    "disputed": false
   }
@@ -15052,13 +15052,26 @@
    "placed": 1,
    "shadow_open": 353,
    "shadow_closed": 2
+  },
+  {
+   "ts": "2026-12-08T13:01:38Z",
+   "equity": 1056.82,
+   "cash": 429.42,
+   "orders": 10,
+   "positions": 2,
+   "closed": 214,
+   "scanned": 9701,
+   "candidates": 171,
+   "placed": 1,
+   "shadow_open": 364,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1013,
+  "placed": 1014,
   "filled": 216,
-  "expired": 252,
+  "expired": 253,
   "touched_not_filled": 535
  },
  "shadow": [
@@ -17169,19 +17182,6 @@
    "touched": 1
   },
   {
-   "id": "7650766",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "574184339882675249805216870727952685001700851891847161140793000228183605249",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1796691661,
-   "end_ts": 1796706000,
-   "q": "Will Bitcoin reach $50,000 on December 7?",
-   "touched": null
-  },
-  {
    "id": "7505628",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -17192,7 +17192,7 @@
    "ts": 1796691661,
    "end_ts": 1796749200,
    "q": "Will the price of XRP be between $0.60 and $0.70 on December 8?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7505639",
@@ -17205,7 +17205,7 @@
    "ts": 1796691661,
    "end_ts": 1796749200,
    "q": "Will the price of XRP be above $0.90 on December 8?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991535",
@@ -17218,7 +17218,7 @@
    "ts": 1796691661,
    "end_ts": 1796779800,
    "q": "Will China's monthly inflation increase by 0.1% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6991536",
@@ -17231,7 +17231,7 @@
    "ts": 1796691661,
    "end_ts": 1796779800,
    "q": "Will China's monthly inflation increase by 0.2% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7650837",
@@ -19649,6 +19649,162 @@
    "ts": 1796731268,
    "end_ts": 1796838300,
    "q": "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7625240",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "489738187358447814093409153710795454767339686901787186452002243281688723456",
+   "px": 0.953,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796706000,
+   "q": "Celtics vs. Hawks: O/U 186.5",
+   "touched": null
+  },
+  {
+   "id": "7531078",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "80281305332836192640814610387166961219912005181858680472160583265055636030847",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Spread: Eastleigh FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7531128",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "115721156403647855229191100810163979018353968735071797404198749836708250087805",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Spread: Aldershot Town FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7531388",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "95246487351597406724949676468304073809865372146166320309856163859434529536505",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Spread: Solihull Moors FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7631807",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "852330867471076545888953018076038311311098159031279295681556641470520229889",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Spread: Braintree Town FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7631809",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "819893204962295698091366331994973862168618575037293322686865010136610504705",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Spread: Braintree Town FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7631852",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "598560955848137552434272239111964062380254903418175877068671079862165831680",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Ebbsfleet United FC vs. Slough Town: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7631859",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "572390439137789580853918252027375397600563829996819832636807086445793640449",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796759100,
+   "q": "Ebbsfleet United FC vs. Slough Town: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7602483",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "688842528417969551887894640770917953300605330410412790387400585044606058497",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796778900,
+   "q": "Spread: América de Cali (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7602547",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "577142816877345343127247764067771448831627050975142526380155649952848019457",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796778900,
+   "q": "Spread: AD Cali (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7456694",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58829523565994355017097742492147091146249374281117390709298153385047346598561",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796838300,
+   "q": "Spread: Real Betis Balompié (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7456695",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "9443511747466689451125303076282265823686106279875872511681174873590518391047",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796734866,
+   "end_ts": 1796838300,
+   "q": "Spread: Como 1907 (-3.5)",
    "touched": null
   }
  ]
