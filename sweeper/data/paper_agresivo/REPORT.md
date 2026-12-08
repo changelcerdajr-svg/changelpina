@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.2 de 28 | corridas: 619
-- Capital inicial: $1,000.00 | valor actual: $1,052.69 | P&L: $+52.69 (+5.27%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $233.53 (4) | en posiciones: $823.51 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.3 de 28 | corridas: 620
+- Capital inicial: $1,000.00 | valor actual: $1,048.32 | P&L: $+48.32 (+4.83%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $233.53 (4) | en posiciones: $823.51 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1253 colocadas, 544 llenadas, 562 tocadas sin llenarse (sorteo 30%), 143 expiradas
+- Ordenes virtuales: 1255 colocadas, 544 llenadas, 564 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,33 +37,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $101.72 | 98.9c | 97.2c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
+| $101.72 | 98.9c | 98.0c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $105.07 | 95.0c | 95.0c | deportes_previo |  | Spread: Shabab Al Ahli Dubai (-1.5) |
-| $98.84 | 99.9c | 100.0c | otros_cierre |  | Will Apple (AAPL) close above $340 on December 8? |
-| $105.25 | 98.9c | 98.9c | cripto_cierre |  | Microsoft (MSFT) Up or Down on December 8? |
-| $105.25 | 97.0c | 97.0c | cripto_cierre |  | Amazon (AMZN) Up or Down on December 8? |
+| $98.84 | 99.9c | 98.0c | otros_cierre |  | Will Apple (AAPL) close above $340 on December 8? |
+| $105.25 | 98.9c | 96.7c | cripto_cierre |  | Microsoft (MSFT) Up or Down on December 8? |
+| $105.25 | 97.0c | 96.1c | cripto_cierre |  | Amazon (AMZN) Up or Down on December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 34495 | abiertas: 2043 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 34538 | abiertas: 2051 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 8978 | 98.83c | 98.91% | +0.08 pts | -0.13 a +0.30 | 98 |
-| clima_cierre | tocadas | 8404 | 98.85c | 98.86% | +0.01 pts | -0.22 a +0.23 | 96 |
-| cripto_cierre | todas | 4136 | 98.50c | 97.90% | -0.60 pts | -1.04 a -0.17 | 87 |
-| cripto_cierre | tocadas | 3768 | 98.56c | 97.69% | -0.87 pts | -1.35 a -0.40 | 87 |
-| deportes_previo | todas | 16401 | 98.08c | 97.27% | -0.81 pts | -1.05 a -0.56 | 475 |
-| deportes_previo | tocadas | 15997 | 98.11c | 97.26% | -0.86 pts | -1.10 a -0.61 | 466 |
+| clima_cierre | todas | 8996 | 98.83c | 98.90% | +0.07 pts | -0.14 a +0.29 | 99 |
+| clima_cierre | tocadas | 8422 | 98.85c | 98.85% | -0.00 pts | -0.23 a +0.22 | 97 |
+| cripto_cierre | todas | 4139 | 98.50c | 97.90% | -0.60 pts | -1.04 a -0.16 | 87 |
+| cripto_cierre | tocadas | 3771 | 98.56c | 97.69% | -0.87 pts | -1.35 a -0.39 | 87 |
+| deportes_previo | todas | 16423 | 98.08c | 97.27% | -0.81 pts | -1.05 a -0.57 | 476 |
+| deportes_previo | tocadas | 16017 | 98.11c | 97.25% | -0.86 pts | -1.11 a -0.61 | 467 |
 | otros_cierre | todas | 4374 | 98.98c | 98.79% | -0.19 pts | -0.52 a +0.13 | 53 |
 | otros_cierre | tocadas | 3836 | 98.90c | 98.62% | -0.28 pts | -0.65 a +0.08 | 53 |
 | post_fin_90_97 | todas | 606 | 93.96c | 94.22% | +0.26 pts | -1.58 a +2.11 | 35 |
 | post_fin_90_97 | tocadas | 517 | 94.03c | 93.23% | -0.80 pts | -2.95 a +1.34 | 35 |
-| TOTAL | todas | 34495 | 98.36c | 97.91% | -0.45 pts | -0.60 a -0.31 | 748 |
-| TOTAL | tocadas | 32522 | 98.38c | 97.82% | -0.57 pts | -0.72 a -0.41 | 737 |
+| TOTAL | todas | 34538 | 98.36c | 97.91% | -0.46 pts | -0.61 a -0.31 | 750 |
+| TOTAL | tocadas | 32563 | 98.38c | 97.81% | -0.57 pts | -0.73 a -0.41 | 739 |
 
 Peores casos del registro sombra:
 
@@ -80,4 +80,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 535 operaciones cerradas en 25.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 535 operaciones cerradas en 25.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
