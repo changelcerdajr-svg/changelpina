@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 392.0019,
+ "cash": 393.1836,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -151,27 +151,6 @@
    "liq": 27640
   },
   {
-   "oid": "7677152-1796846468",
-   "id": "7677152",
-   "q": "Will Apple (AAPL) close above $345 on December 9?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1528336",
-   "side": 0,
-   "token": "718522153159567773655801212558868215418343185005065923714334469997537001472",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 53.5643,
-   "cost": 52.7072,
-   "ts": 1796846468.615588,
-   "end_ts": 1796850000.0,
-   "hours": 0.98,
-   "liq": 1107
-  },
-  {
    "oid": "7677156-1796846468",
    "id": "7677156",
    "q": "Tesla (TSLA) Up or Down on December 9?",
@@ -191,6 +170,27 @@
    "end_ts": 1796850000.0,
    "hours": 0.98,
    "liq": 1059
+  },
+  {
+   "oid": "7697090-1796850067",
+   "id": "7697090",
+   "q": "Will Bitcoin reach $55,000 on December 9?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1532394",
+   "side": 1,
+   "token": "892034282987579912390352945436179470983427974339691254223019400607830114305",
+   "px": 0.987,
+   "tick": 0.001,
+   "mid": 0.9875,
+   "bid": 0.982,
+   "ask": 0.993,
+   "shares": 53.5551,
+   "cost": 52.8589,
+   "ts": 1796850067.316052,
+   "end_ts": 1796878800.0,
+   "hours": 7.98,
+   "liq": 33569
   }
  ],
  "positions": [
@@ -240,7 +240,7 @@
    "hours": -4.02,
    "liq": 1245,
    "fill_ts": 1796835674.836589,
-   "mark": 0.963,
+   "mark": 0.992,
    "stuck": false,
    "disputed": false
   },
@@ -265,32 +265,32 @@
    "hours": 10.98,
    "liq": 32161,
    "fill_ts": 1796842868.38331,
-   "mark": 0.9885,
+   "mark": 0.9905,
    "stuck": false,
    "disputed": false
   },
   {
-   "oid": "7688144-1796842868",
-   "id": "7688144",
-   "q": "XRP Up or Down - December 9, 2:00PM-2:05PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1530009",
-   "side": 1,
-   "token": "814728084001298404010102511058335323282822790841188499293169706297936838657",
-   "px": 0.975,
+   "oid": "7677152-1796846468",
+   "id": "7677152",
+   "q": "Will Apple (AAPL) close above $345 on December 9?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1528336",
+   "side": 0,
+   "token": "718522153159567773655801212558868215418343185005065923714334469997537001472",
+   "px": 0.984,
    "tick": 0.001,
-   "mid": 0.975,
+   "mid": 0.9845,
    "bid": 0.97,
-   "ask": 0.98,
-   "shares": 54.0406,
-   "cost": 52.6896,
-   "ts": 1796842868.38331,
-   "end_ts": 1796843100.0,
-   "hours": 0.06,
-   "liq": 1592,
-   "fill_ts": 1796846468.615588,
-   "mark": 0.975
+   "ask": 0.999,
+   "shares": 53.5643,
+   "cost": 52.7072,
+   "ts": 1796846468.615588,
+   "end_ts": 1796850000.0,
+   "hours": 0.98,
+   "liq": 1107,
+   "fill_ts": 1796850067.316052,
+   "mark": 0.984
   }
  ],
  "closed": [
@@ -7073,6 +7073,34 @@
    "result": 1.0,
    "closed_ts": "2026-12-09T18:01:08Z",
    "days": 0.17
+  },
+  {
+   "oid": "7688144-1796842868",
+   "id": "7688144",
+   "q": "XRP Up or Down - December 9, 2:00PM-2:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1530009",
+   "side": 1,
+   "token": "814728084001298404010102511058335323282822790841188499293169706297936838657",
+   "px": 0.975,
+   "tick": 0.001,
+   "mid": 0.975,
+   "bid": 0.97,
+   "ask": 0.98,
+   "shares": 54.0406,
+   "cost": 52.6896,
+   "ts": 1796842868.38331,
+   "end_ts": 1796843100.0,
+   "hours": 0.06,
+   "liq": 1592,
+   "fill_ts": 1796846468.615588,
+   "mark": 0.975,
+   "payout": 54.0406,
+   "pnl": 1.351,
+   "result": 1.0,
+   "closed_ts": "2026-12-09T21:01:08Z",
+   "days": 0.04
   }
  ],
  "runs": [
@@ -15950,12 +15978,25 @@
    "placed": 2,
    "shadow_open": 412,
    "shadow_closed": 14
+  },
+  {
+   "ts": "2026-12-09T21:02:04Z",
+   "equity": 1057.18,
+   "cash": 393.18,
+   "orders": 9,
+   "positions": 4,
+   "closed": 229,
+   "scanned": 11726,
+   "candidates": 122,
+   "placed": 1,
+   "shadow_open": 407,
+   "shadow_closed": 13
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1066,
-  "filled": 232,
+  "placed": 1067,
+  "filled": 233,
   "expired": 266,
   "touched_not_filled": 559
  },
@@ -15984,19 +16025,6 @@
    "ts": 1796014871,
    "end_ts": 1796101140,
    "q": "Will the total domestic gross for \"You Can See Everything\" be between $100M and $125M by N",
-   "touched": 0
-  },
-  {
-   "id": "6439717",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "75414937298678528875474788981428950040040881436434073127386155706003486201926",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796014871,
-   "end_ts": 1796101140,
-   "q": "Nothing Ever Happens: November",
    "touched": 0
   },
   {
@@ -16296,19 +16324,6 @@
    "ts": 1796619664,
    "end_ts": 1796652000,
    "q": "Mardin 1969 Spor vs. Sariyer SK: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7336807",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "80664840653481779863010827105462739019182031953236482221757025061339424146597",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796727669,
-   "end_ts": 1796835600,
-   "q": "Texas Southern Tigers vs. Baylor Bears (W)",
    "touched": 1
   },
   {
@@ -16752,32 +16767,6 @@
    "end_ts": 1796846400,
    "q": "Spread: SD Eibar (-2.5)",
    "touched": 1
-  },
-  {
-   "id": "7620067",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "830862689919519566720979667580757714549599375826544221614280616219038973953",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1796774478,
-   "end_ts": 1796839200,
-   "q": "Hellas Verona FC vs. US Avellino 1912: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7620069",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "649059577487935972067426882539586482090948156672325949838637342301924360193",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796774478,
-   "end_ts": 1796839200,
-   "q": "Hellas Verona FC vs. US Avellino 1912: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "6150298",
@@ -17235,19 +17224,6 @@
    "touched": 1
   },
   {
-   "id": "7620068",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "540153904224724172987498089171474097013794362639631227893477019319760060417",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796778070,
-   "end_ts": 1796839200,
-   "q": "Hellas Verona FC vs. US Avellino 1912: O/U 7.5",
-   "touched": 0
-  },
-  {
    "id": "6261120",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -17363,19 +17339,6 @@
    "end_ts": 1796842800,
    "q": "Spread: US Cremonese (-2.5)",
    "touched": 0
-  },
-  {
-   "id": "7620054",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "520291036001761298933629932327319646033680215513344290903162536875599593473",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1796788865,
-   "end_ts": 1796839200,
-   "q": "Spread: US Avellino 1912 (-2.5)",
-   "touched": 1
   },
   {
    "id": "7633204",
@@ -17518,58 +17481,6 @@
    "ts": 1796792467,
    "end_ts": 1796842800,
    "q": "Spread: Cesena FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7634068",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "588717719174553304609722248209480565346926291213917487371137395833790529537",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796792467,
-   "end_ts": 1796839200,
-   "q": "Spread: Zamalek SC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7634080",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "855311744528574806428521461096657222767427685854917487406534701159483965441",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1796792467,
-   "end_ts": 1796839200,
-   "q": "Zamalek SC vs. El Masry SC: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7634105",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "545090060732668092991573001559715612763072440998605783761370307388267036673",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796792467,
-   "end_ts": 1796839200,
-   "q": "Spread: Modern SC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7634116",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "575562670803435547385390859818077012070083988727133649194469293695868862465",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796792467,
-   "end_ts": 1796839200,
-   "q": "Modern SC vs. El Qanah SC: O/U 5.5",
    "touched": 1
   },
   {
@@ -18119,32 +18030,6 @@
    "touched": 1
   },
   {
-   "id": "7634067",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "897287276274041212599209703073666286791588594667771643765950040554334060545",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796799670,
-   "end_ts": 1796839200,
-   "q": "Spread: El Masry SC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7634079",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "887291815274205773703584615911724892812859057748288264009062647837304553473",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1796799670,
-   "end_ts": 1796839200,
-   "q": "Zamalek SC vs. El Masry SC: O/U 5.5",
-   "touched": 1
-  },
-  {
    "id": "7459052",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18275,19 +18160,6 @@
    "touched": 0
   },
   {
-   "id": "7673381",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "769105665531114751381451711200600814622015837104657205200553658256652763136",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1796803276,
-   "end_ts": 1796806800,
-   "q": "Bitcoin Up or Down - December 9, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
    "id": "7460356",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18298,7 +18170,7 @@
    "ts": 1796803276,
    "end_ts": 1796846400,
    "q": "LASK Linz vs. Fenerbahçe SK: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7697103",
@@ -18311,7 +18183,7 @@
    "ts": 1796803276,
    "end_ts": 1796878800,
    "q": "Will Bitcoin dip to $42,000 on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7697116",
@@ -18324,7 +18196,7 @@
    "ts": 1796803276,
    "end_ts": 1796878800,
    "q": "Will Ethereum dip to $1,250 on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7004029",
@@ -18337,7 +18209,7 @@
    "ts": 1796803276,
    "end_ts": 1796909400,
    "q": "Will annual inflation be 3.3% or less in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7004030",
@@ -18350,7 +18222,7 @@
    "ts": 1796803276,
    "end_ts": 1796909400,
    "q": "Will annual inflation be 3.4% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7004035",
@@ -18363,7 +18235,7 @@
    "ts": 1796803276,
    "end_ts": 1796909400,
    "q": "Will annual inflation be 3.9% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7004036",
@@ -18376,7 +18248,7 @@
    "ts": 1796803276,
    "end_ts": 1796909400,
    "q": "Will annual inflation be 4.0% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7538021",
@@ -21314,6 +21186,110 @@
    "ts": 1796846468,
    "end_ts": 1796922000,
    "q": "Will the price of XRP be above $0.90 on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7663425",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1206467920163454776876414706505229728239485087420174597475692059326513414145",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796878740,
+   "q": "Will Ivan Aivazovsky's “The Naval Blockade of Crete” sell for less than £2m at auction?",
+   "touched": null
+  },
+  {
+   "id": "7663428",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1206467920163454776876414706505229728239485087420174597475692059326513414913",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796878740,
+   "q": "Will Ivan Aivazovsky's “The Naval Blockade of Crete” sell for between £3m and £3.5m at auc",
+   "touched": null
+  },
+  {
+   "id": "7663429",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1206467920163454776876414706505229728239485087420174597475692059326513415168",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796878740,
+   "q": "Will Ivan Aivazovsky's “The Naval Blockade of Crete” sell for at least £3.5m at auction?",
+   "touched": null
+  },
+  {
+   "id": "7697099",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "615093040316728367670297963031577144867669065349145833482484623462532907009",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796878800,
+   "q": "Will Bitcoin dip to $46,000 on December 9?",
+   "touched": null
+  },
+  {
+   "id": "7486477",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14762142994396025236945536639782200994543566467181088187987975532942079327854",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796932800,
+   "q": "Spread: FK Kauno Žalgiris (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7489998",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "62966769194909294145590399172549071603805528008065606454650997679352837366597",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796932800,
+   "q": "Sport Lisboa e Benfica vs. OFI: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7490081",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "78625862158274773632445644076842497879378281576367959355962253880951582866832",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796932800,
+   "q": "Real Sociedad de Fútbol vs. SC União Torreense: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7704608",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "871010306071044849265903031488581389151920471458904344027175508679648608256",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796850067,
+   "end_ts": 1796947200,
+   "q": "Oilers vs. Sabres: O/U 2.5",
    "touched": null
   }
  ]
