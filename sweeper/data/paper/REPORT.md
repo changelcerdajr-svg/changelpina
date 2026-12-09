@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.5 de 28 | corridas: 672
-- Capital inicial: $1,000.00 | valor actual: $1,046.61 | P&L: $+46.61 (+4.66%)
-- Efectivo libre: $446.96 | en ordenes abiertas: $416.02 (8) | en posiciones: $206.63 (4)
-- Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1049 colocadas, 226 llenadas, 551 tocadas sin llenarse (sorteo 30%), 264 expiradas
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.5 de 28 | corridas: 673
+- Capital inicial: $1,000.00 | valor actual: $1,046.75 | P&L: $+46.75 (+4.68%)
+- Efectivo libre: $448.14 | en ordenes abiertas: $364.00 (7) | en posiciones: $257.90 (5)
+- Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
+- Ordenes virtuales: 1052 colocadas, 228 llenadas, 553 tocadas sin llenarse (sorteo 30%), 264 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,9 +14,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 71 | 98.99c | 100.00% | 94.9-100.0% | +1.01 pts | $+36.83 | 0.28 |
 | deportes_previo | 87 | 98.11c | 98.76% | 93.8-99.8% | +0.66 pts | $+28.11 | 0.33 |
-| otros_cierre | 48 | 98.94c | 100.00% | 92.6-100.0% | +1.06 pts | $+25.94 | 0.80 |
+| otros_cierre | 49 | 98.94c | 100.00% | 92.7-100.0% | +1.06 pts | $+26.36 | 0.79 |
 | post_fin_95_97 | 16 | 95.97c | 93.51% | 71.7-98.9% | -2.47 pts | $-21.26 | 0.41 |
-| TOTAL | 222 | 98.42c | 99.04% | 96.8-99.8% | +0.63 pts | $+69.62 | 0.42 |
+| TOTAL | 223 | 98.42c | 99.05% | 96.8-99.8% | +0.63 pts | $+70.04 | 0.42 |
 
 ## Peores casos
 
@@ -29,16 +29,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.32 | 99.5c | 55.1c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.26 | 97.4c | 97.2c | deportes_previo |  | Spread: Odisha FC (-2.5) |
+| $51.32 | 99.5c | 55.6c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
+| $51.27 | 98.0c | 98.0c | deportes_previo |  | FK Kolos Kovalivka vs. FK Polissia: O/U 6.5 |
+| $52.26 | 97.4c | 96.2c | deportes_previo |  | Spread: Odisha FC (-2.5) |
 | $50.71 | 98.4c | 98.4c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
-| $52.34 | 99.2c | 99.2c | otros_cierre |  | Will Donald Trump rank in Google’s Top 5 Most Searched People of 2026? |
+| $52.33 | 99.6c | 99.6c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11644 | abiertas: 368 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 11644 | abiertas: 369 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -68,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 222 operaciones cerradas en 27.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 223 operaciones cerradas en 27.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
