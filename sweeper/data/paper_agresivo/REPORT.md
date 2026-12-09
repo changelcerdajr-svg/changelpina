@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.0 de 28 | corridas: 639
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.1 de 28 | corridas: 640
 - Capital inicial: $1,000.00 | valor actual: $1,073.25 | P&L: $+73.25 (+7.32%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $528.03 (6) | en posiciones: $546.54 (7)
+- Efectivo libre: $0.00 | en ordenes abiertas: $420.71 (5) | en posiciones: $653.87 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1287 colocadas, 559 llenadas, 577 tocadas sin llenarse (sorteo 30%), 145 expiradas
+- Ordenes virtuales: 1287 colocadas, 560 llenadas, 577 tocadas sin llenarse (sorteo 30%), 145 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,13 +40,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.47 | 97.7c | 97.7c | deportes_previo |  | Spread: Odisha FC (-2.5) |
 | $107.33 | 97.4c | 97.4c | deportes_previo |  | Spread: Al-Muharraq SC (-2.5) |
+| $107.33 | 99.9c | 99.9c | deportes_previo |  | Map 1 Total Rounds: Over/Under 21.5 |
 | $25.36 | 99.8c | 99.2c | otros_cierre |  | Will there be between 25 and 39 tornadoes in the US in November 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 35389 | abiertas: 2247 | abiertas mas de 7 dias despues de su fecha de fin: 16
+- Resueltas: 35389 | abiertas: 2338 | abiertas mas de 7 dias despues de su fecha de fin: 16
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -78,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 552 operaciones cerradas en 26.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 552 operaciones cerradas en 26.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

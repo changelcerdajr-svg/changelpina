@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.7 de 28 | corridas: 676
-- Capital inicial: $1,000.00 | valor actual: $1,049.02 | P&L: $+49.02 (+4.90%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.7 de 28 | corridas: 677
+- Capital inicial: $1,000.00 | valor actual: $1,048.79 | P&L: $+48.79 (+4.88%)
 - Efectivo libre: $448.21 | en ordenes abiertas: $311.67 (6) | en posiciones: $310.17 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
 - Ordenes virtuales: 1054 colocadas, 229 llenadas, 555 tocadas sin llenarse (sorteo 30%), 264 expiradas
@@ -32,15 +32,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.32 | 99.5c | 58.8c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
 | $51.27 | 98.0c | 98.0c | deportes_previo |  | FK Kolos Kovalivka vs. FK Polissia: O/U 6.5 |
 | $52.26 | 97.4c | 96.2c | deportes_previo |  | Spread: Odisha FC (-2.5) |
-| $50.71 | 98.4c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
-| $52.33 | 99.6c | 99.4c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 9? |
+| $50.71 | 98.4c | 99.5c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
+| $52.33 | 99.6c | 99.3c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 9? |
 | $52.27 | 99.2c | 99.2c | cripto_cierre |  | Will the price of Ethereum be between $1,200 and $1,300 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11667 | abiertas: 405 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 11667 | abiertas: 420 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
