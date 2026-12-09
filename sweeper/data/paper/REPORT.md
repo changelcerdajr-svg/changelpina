@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.9 de 28 | corridas: 682
-- Capital inicial: $1,000.00 | valor actual: $1,053.79 | P&L: $+53.79 (+5.38%)
-- Efectivo libre: $392.47 | en ordenes abiertas: $524.93 (10) | en posiciones: $156.54 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.9 de 28 | corridas: 683
+- Capital inicial: $1,000.00 | valor actual: $1,054.14 | P&L: $+54.14 (+5.41%)
+- Efectivo libre: $392.00 | en ordenes abiertas: $472.71 (9) | en posiciones: $209.23 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
-- Ordenes virtuales: 1064 colocadas, 231 llenadas, 558 tocadas sin llenarse (sorteo 30%), 265 expiradas
+- Ordenes virtuales: 1066 colocadas, 232 llenadas, 559 tocadas sin llenarse (sorteo 30%), 266 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 61.6c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
-| $52.61 | 96.8c | 95.7c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 78-79°F on December 9? |
-| $52.60 | 98.8c | 98.8c | cripto_cierre |  | Will Bitcoin dip to $44,000 on December 9? |
+| $52.61 | 96.8c | 96.3c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 78-79°F on December 9? |
+| $52.69 | 97.5c | 97.5c | cripto_cierre |  | XRP Up or Down - December 9, 2:00PM-2:05PM ET |
+| $52.60 | 98.8c | 98.9c | cripto_cierre |  | Will Bitcoin dip to $44,000 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11737 | abiertas: 419 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 11751 | abiertas: 412 | abiertas mas de 7 dias despues de su fecha de fin: 9
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3249 | 98.69c | 99.11% | +0.42 pts | +0.10 a +0.74 | 29 |
 | cripto_cierre | tocadas | 2218 | 98.51c | 98.69% | +0.18 pts | -0.29 a +0.65 | 29 |
-| deportes_previo | todas | 6365 | 98.31c | 98.41% | +0.10 pts | -0.19 a +0.40 | 114 |
-| deportes_previo | tocadas | 5244 | 98.27c | 98.30% | +0.04 pts | -0.30 a +0.38 | 99 |
-| otros_cierre | todas | 1933 | 98.91c | 99.53% | +0.63 pts | +0.32 a +0.93 | 9 |
+| deportes_previo | todas | 6377 | 98.31c | 98.42% | +0.11 pts | -0.19 a +0.40 | 114 |
+| deportes_previo | tocadas | 5254 | 98.27c | 98.31% | +0.04 pts | -0.30 a +0.38 | 99 |
+| otros_cierre | todas | 1935 | 98.91c | 99.53% | +0.63 pts | +0.32 a +0.93 | 9 |
 | otros_cierre | tocadas | 1186 | 98.71c | 99.24% | +0.53 pts | +0.04 a +1.03 | 9 |
 | post_fin_95_97 | todas | 190 | 95.88c | 94.21% | -1.67 pts | -5.00 a +1.66 | 11 |
 | post_fin_95_97 | tocadas | 163 | 95.92c | 93.25% | -2.67 pts | -6.53 a +1.19 | 11 |
-| TOTAL | todas | 11737 | 98.47c | 98.72% | +0.25 pts | +0.05 a +0.45 | 163 |
-| TOTAL | tocadas | 8811 | 98.34c | 98.43% | +0.09 pts | -0.16 a +0.34 | 148 |
+| TOTAL | todas | 11751 | 98.47c | 98.72% | +0.25 pts | +0.05 a +0.45 | 163 |
+| TOTAL | tocadas | 8821 | 98.34c | 98.44% | +0.09 pts | -0.16 a +0.34 | 148 |
 
 Peores casos del registro sombra:
 
