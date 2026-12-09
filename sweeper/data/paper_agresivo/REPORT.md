@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.4 de 28 | corridas: 623
-- Capital inicial: $1,000.00 | valor actual: $1,063.59 | P&L: $+63.59 (+6.36%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $436.93 (6) | en posiciones: $630.35 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.4 de 28 | corridas: 624
+- Capital inicial: $1,000.00 | valor actual: $1,063.23 | P&L: $+63.23 (+6.32%)
+- Efectivo libre: $0.04 | en ordenes abiertas: $429.62 (5) | en posiciones: $637.61 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1264 colocadas, 548 llenadas, 567 tocadas sin llenarse (sorteo 30%), 143 expiradas
+- Ordenes virtuales: 1265 colocadas, 549 llenadas, 568 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,32 +37,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.6c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $101.72 | 98.9c | 97.9c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
+| $101.72 | 98.9c | 98.0c | deportes_previo |  | Celtics vs. Hawks: O/U 182.5 |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.28 | 99.8c | 99.8c | deportes_previo |  | Wagner Seahawks vs. St. John's Red Storm |
+| $7.27 | 98.1c | 98.1c | deportes_previo |  | Bryant Bulldogs vs. Kentucky Wildcats |
 | $106.28 | 99.8c | 99.8c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 8, 2026? |
-| $8.68 | 97.9c | 97.9c | otros_cierre |  | Google Year in Search 2026 released by December 8? |
+| $8.68 | 97.9c | 92.2c | otros_cierre |  | Google Year in Search 2026 released by December 8? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 34690 | abiertas: 2189 | abiertas mas de 7 dias despues de su fecha de fin: 10
+- Resueltas: 34715 | abiertas: 2251 | abiertas mas de 7 dias despues de su fecha de fin: 10
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9046 | 98.83c | 98.91% | +0.08 pts | -0.13 a +0.29 | 99 |
-| clima_cierre | tocadas | 8465 | 98.85c | 98.85% | +0.00 pts | -0.22 a +0.23 | 97 |
+| clima_cierre | todas | 9064 | 98.83c | 98.91% | +0.08 pts | -0.13 a +0.29 | 99 |
+| clima_cierre | tocadas | 8480 | 98.85c | 98.86% | +0.00 pts | -0.22 a +0.23 | 97 |
 | cripto_cierre | todas | 4142 | 98.50c | 97.90% | -0.60 pts | -1.03 a -0.16 | 87 |
 | cripto_cierre | tocadas | 3774 | 98.56c | 97.69% | -0.87 pts | -1.34 a -0.39 | 87 |
-| deportes_previo | todas | 16487 | 98.08c | 97.24% | -0.83 pts | -1.08 a -0.59 | 482 |
-| deportes_previo | tocadas | 16075 | 98.11c | 97.23% | -0.88 pts | -1.13 a -0.63 | 472 |
+| deportes_previo | todas | 16494 | 98.08c | 97.24% | -0.83 pts | -1.08 a -0.59 | 482 |
+| deportes_previo | tocadas | 16082 | 98.11c | 97.23% | -0.88 pts | -1.13 a -0.63 | 472 |
 | otros_cierre | todas | 4409 | 98.98c | 98.80% | -0.18 pts | -0.50 a +0.14 | 53 |
 | otros_cierre | tocadas | 3865 | 98.90c | 98.63% | -0.27 pts | -0.64 a +0.09 | 53 |
 | post_fin_90_97 | todas | 606 | 93.96c | 94.22% | +0.26 pts | -1.58 a +2.11 | 35 |
 | post_fin_90_97 | tocadas | 517 | 94.03c | 93.23% | -0.80 pts | -2.95 a +1.34 | 35 |
-| TOTAL | todas | 34690 | 98.36c | 97.90% | -0.47 pts | -0.61 a -0.32 | 756 |
-| TOTAL | tocadas | 32696 | 98.38c | 97.81% | -0.58 pts | -0.73 a -0.42 | 744 |
+| TOTAL | todas | 34715 | 98.36c | 97.90% | -0.46 pts | -0.61 a -0.32 | 756 |
+| TOTAL | tocadas | 32718 | 98.38c | 97.81% | -0.58 pts | -0.73 a -0.42 | 744 |
 
 Peores casos del registro sombra:
 

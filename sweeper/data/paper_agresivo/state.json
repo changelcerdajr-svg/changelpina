@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 0.0,
+ "cash": 0.0356,
  "started": "2026-11-13T13:15:42Z",
  "orders": [
   {
@@ -88,46 +88,25 @@
    "liq": 43813
   },
   {
-   "oid": "7302534-1796770919",
-   "id": "7302534",
-   "q": "Omaha Mavericks vs. Texas Tech Red Raiders",
+   "oid": "7563300-1796774517",
+   "id": "7563300",
+   "q": "Games Total: O/U 2.5",
    "cat": "deportes",
    "rule": "deportes_previo",
-   "event": "1451256",
-   "side": 1,
-   "token": "16712032364077110499552090019128635630343049888711250174201078619494045941445",
-   "px": 0.997,
+   "event": "1501975",
+   "side": 0,
+   "token": "808820052630269443570945060173314120565599341731277821706503451197992599552",
+   "px": 0.999,
    "tick": 0.001,
-   "mid": 0.993,
-   "bid": 0.988,
-   "ask": 0.998,
-   "shares": 106.6791,
-   "cost": 106.359,
-   "ts": 1796770919.317143,
-   "end_ts": 1796776200.0,
-   "hours": 1.47,
-   "liq": 27381
-  },
-  {
-   "oid": "7302586-1796770919",
-   "id": "7302586",
-   "q": "Bryant Bulldogs vs. Kentucky Wildcats",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1451274",
-   "side": 1,
-   "token": "74876446356604843264282769931332557361883425425329237243395523249334877558224",
-   "px": 0.981,
-   "tick": 0.001,
-   "mid": 0.98,
-   "bid": 0.978,
-   "ask": 0.982,
-   "shares": 7.4073,
-   "cost": 7.2666,
-   "ts": 1796770919.317143,
-   "end_ts": 1796776200.0,
-   "hours": 1.47,
-   "liq": 61167
+   "mid": 0.9955,
+   "bid": 0.991,
+   "ask": 1,
+   "shares": 106.4299,
+   "cost": 106.3234,
+   "ts": 1796774517.69646,
+   "end_ts": 1796778900.0,
+   "hours": 1.22,
+   "liq": 1880
   }
  ],
  "positions": [
@@ -227,7 +206,7 @@
    "hours": 3.97,
    "liq": 4231,
    "fill_ts": 1796695291.819211,
-   "mark": 0.979,
+   "mark": 0.9805,
    "stuck": false,
    "disputed": false
   },
@@ -277,7 +256,9 @@
    "hours": 1.47,
    "liq": 34412,
    "fill_ts": 1796770919.317143,
-   "mark": 0.998
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7029450-1796767304",
@@ -300,7 +281,9 @@
    "hours": 6.95,
    "liq": 1392,
    "fill_ts": 1796770919.317143,
-   "mark": 0.998
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7510159-1796767304",
@@ -323,7 +306,32 @@
    "hours": 6.95,
    "liq": 926,
    "fill_ts": 1796770919.317143,
-   "mark": 0.979
+   "mark": 0.9215,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7302586-1796770919",
+   "id": "7302586",
+   "q": "Bryant Bulldogs vs. Kentucky Wildcats",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1451274",
+   "side": 1,
+   "token": "74876446356604843264282769931332557361883425425329237243395523249334877558224",
+   "px": 0.981,
+   "tick": 0.001,
+   "mid": 0.98,
+   "bid": 0.978,
+   "ask": 0.982,
+   "shares": 7.4073,
+   "cost": 7.2666,
+   "ts": 1796770919.317143,
+   "end_ts": 1796776200.0,
+   "hours": 1.47,
+   "liq": 61167,
+   "fill_ts": 1796774517.69646,
+   "mark": 0.981
   }
  ],
  "closed": [
@@ -24453,14 +24461,27 @@
    "placed": 2,
    "shadow_open": 2189,
    "shadow_closed": 96
+  },
+  {
+   "ts": "2026-12-09T00:03:08Z",
+   "equity": 1063.23,
+   "cash": 0.04,
+   "orders": 5,
+   "positions": 9,
+   "closed": 540,
+   "scanned": 14286,
+   "candidates": 908,
+   "placed": 1,
+   "shadow_open": 2251,
+   "shadow_closed": 25
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1264,
-  "filled": 548,
+  "placed": 1265,
+  "filled": 549,
   "expired": 143,
-  "touched_not_filled": 567
+  "touched_not_filled": 568
  },
  "shadow": [
   {
@@ -26232,84 +26253,6 @@
    "touched": 1
   },
   {
-   "id": "7625990",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779422209",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be -1°C or below on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7625991",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779422465",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be 0°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7625992",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779422721",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be 1°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7625998",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779424257",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be 7°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7625999",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779424513",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be 8°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626000",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779424769",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be 9°C or higher on December 8?",
-   "touched": 1
-  },
-  {
    "id": "7626059",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -26424,58 +26367,6 @@
    "ts": 1796558537,
    "end_ts": 1796731200,
    "q": "Will the highest temperature in Milan be 5°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626130",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875081729",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 6°C or below on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626131",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875081985",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 7°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626134",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875082753",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 10°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626140",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875084289",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1796558537,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 16°C or higher on December 8?",
    "touched": 1
   },
   {
@@ -27321,32 +27212,6 @@
    "ts": 1796569333,
    "end_ts": 1796731200,
    "q": "Will the highest temperature in Munich be 6°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626132",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875082241",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796569333,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 8°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626135",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875083009",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796569333,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 11°C on December 8?",
    "touched": 1
   },
   {
@@ -28325,19 +28190,6 @@
    "touched": 1
   },
   {
-   "id": "7626139",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875084033",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796587300,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 15°C on December 8?",
-   "touched": 1
-  },
-  {
    "id": "7626280",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -28650,19 +28502,6 @@
    "touched": 1
   },
   {
-   "id": "7625997",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "921210760945038465966891559454639162321635238618061311733324908895779424001",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796590899,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Paris be 6°C on December 8?",
-   "touched": 1
-  },
-  {
    "id": "7626124",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -28673,19 +28512,6 @@
    "ts": 1796590899,
    "end_ts": 1796731200,
    "q": "Will the highest temperature in Milan be 6°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7626133",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1008696458644636820886173652100819577146164950931505682040046466696875082497",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796590899,
-   "end_ts": 1796731200,
-   "q": "Will the highest temperature in Madrid be 9°C on December 8?",
    "touched": 1
   },
   {
@@ -30870,19 +30696,6 @@
    "ts": 1796648515,
    "end_ts": 1796731200,
    "q": "Will the lowest temperature in Hong Kong be 23°C on December 8?",
-   "touched": 1
-  },
-  {
-   "id": "7531220",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "48342743108124136105322616545151135159544208327934779554721746333974421125566",
-   "px": 0.97,
-   "tick": 0.01,
-   "ts": 1796648515,
-   "end_ts": 1796759100,
-   "q": "Southend United FC vs. Boston United FC: O/U 0.5",
    "touched": 1
   },
   {
@@ -34747,19 +34560,6 @@
    "touched": 1
   },
   {
-   "id": "7531330",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "84778783860536447937662002142928937186769003084045302382793951341530694763222",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796677317,
-   "end_ts": 1796759100,
-   "q": "Harrogate Town AFC vs. Woking FC: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "7651194",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -35098,19 +34898,6 @@
    "touched": 0
   },
   {
-   "id": "7531400",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "60534449386743738188306528193706513717763514684354676884972305098576105444344",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1796680896,
-   "end_ts": 1796759100,
-   "q": "Solihull Moors FC vs. Worthing FC: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "7651233",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -35265,45 +35052,6 @@
    "end_ts": 1796932800,
    "q": "Real Sociedad de Fútbol vs. SC União Torreense: O/U 0.5",
    "touched": 1
-  },
-  {
-   "id": "7626384",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216077724370591674599898993774786433166406203469576604794845845729109346305",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796684494,
-   "end_ts": 1796731200,
-   "q": "Will the lowest temperature in Paris be 1°C on December 8?",
-   "touched": 0
-  },
-  {
-   "id": "7626386",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216077724370591674599898993774786433166406203469576604794845845729109346561",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796684494,
-   "end_ts": 1796731200,
-   "q": "Will the lowest temperature in Paris be 2°C on December 8?",
-   "touched": 0
-  },
-  {
-   "id": "7626387",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216077724370591674599898993774786433166406203469576604794845845729109346817",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796684494,
-   "end_ts": 1796731200,
-   "q": "Will the lowest temperature in Paris be 3°C or higher on December 8?",
-   "touched": 0
   },
   {
    "id": "7628053",
@@ -35618,58 +35366,6 @@
    "touched": 1
   },
   {
-   "id": "7318295",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "89925761435965359674325816410998993432858612889038039252025488683666311732626",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1796688099,
-   "end_ts": 1796692500,
-   "q": "Spread: Cowboys (-16.5)",
-   "touched": null
-  },
-  {
-   "id": "7318296",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "45752739453504044154535844438782454828048679392809896984529319288981388913029",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1796688099,
-   "end_ts": 1796692500,
-   "q": "Spread: Cowboys (-17.5)",
-   "touched": null
-  },
-  {
-   "id": "7318297",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "39438329617252574418579959726145719922209545473104675879730520020394723968631",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796688099,
-   "end_ts": 1796692500,
-   "q": "Spread: Cowboys (-19.5)",
-   "touched": null
-  },
-  {
-   "id": "7648291",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "878804417487863469525159121905352733179207084360058150139716217905531060224",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1796688099,
-   "end_ts": 1796702400,
-   "q": "Games Total: O/U 2.5",
-   "touched": null
-  },
-  {
    "id": "7629575",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -35680,7 +35376,7 @@
    "ts": 1796688099,
    "end_ts": 1796731200,
    "q": "Will the highest temperature in Buenos Aires be 27°C on December 8?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7627231",
@@ -35693,7 +35389,7 @@
    "ts": 1796688099,
    "end_ts": 1796783400,
    "q": "Spread: Grizzlies (-12.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7650950",
@@ -35706,7 +35402,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in Warsaw be -2°C on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7651238",
@@ -35719,7 +35415,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in Ankara be 2°C on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7651344",
@@ -35732,7 +35428,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in Madrid be 8°C on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7651345",
@@ -35745,7 +35441,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in Madrid be 9°C on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7651346",
@@ -35758,7 +35454,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in Madrid be 10°C on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7651498",
@@ -35771,7 +35467,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in Amsterdam be 14°C on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7653670",
@@ -35784,7 +35480,7 @@
    "ts": 1796688099,
    "end_ts": 1796817600,
    "q": "Will the highest temperature in San Francisco be between 58-59°F on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7458878",
@@ -35797,7 +35493,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "Spread: Club Atlético de Madrid (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7458909",
@@ -35810,7 +35506,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "PSV vs. Club Atlético de Madrid: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7458990",
@@ -35823,7 +35519,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "Spread: FC Porto (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7459004",
@@ -35836,7 +35532,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "Liverpool FC vs. FC Porto: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7459069",
@@ -35849,7 +35545,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "Racing Club de Lens vs. FK Bodø/Glimt: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7459134",
@@ -35862,7 +35558,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "Arsenal FC vs. Real Madrid CF: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7459197",
@@ -35875,7 +35571,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "LASK Linz vs. Fenerbahçe SK: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7459257",
@@ -35888,7 +35584,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "BV Borussia 09 Dortmund vs. FC Internazionale Milano: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7459308",
@@ -35901,7 +35597,7 @@
    "ts": 1796688099,
    "end_ts": 1796846400,
    "q": "VfB Stuttgart vs. Lille OSC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7486739",
@@ -35914,7 +35610,7 @@
    "ts": 1796688099,
    "end_ts": 1796932800,
    "q": "Spread: AS Monaco FC (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7363707",
@@ -35927,7 +35623,7 @@
    "ts": 1796688099,
    "end_ts": 1796947200,
    "q": "Maryland Eastern Shore Hawks vs. Virginia Tech Hokies",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7650766",
@@ -52918,6 +52614,1137 @@
    "ts": 1796770919,
    "end_ts": 1796932800,
    "q": "KKS Lech Poznań vs. Ferencvárosi TC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "5960293",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "64622906692491793802433119059408336630596414881984569041166944506025087544363",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796814000,
+   "q": "Spread: FK Kolos Kovalivka (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "5960368",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "3496319184057511585826576648359397043760844937420744083050995206984751119703",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796814000,
+   "q": "FK Kolos Kovalivka vs. FK Polissia: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "5960378",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "76773224933892566731815739860955062282673342267264900048641356185565522230180",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796814000,
+   "q": "FK Kolos Kovalivka vs. FK Polissia: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7651450",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "1320194764216350294163304126148044380210859505193517652646204766574335756032",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796817600,
+   "q": "Will the highest temperature in Moscow be -1°C on December 9?",
+   "touched": null
+  },
+  {
+   "id": "7456712",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "89869533509543912845854872396698704579623413435044874237657482869262738736969",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796838300,
+   "q": "Real Betis Balompié vs. Como 1907: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7620054",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "520291036001761298933629932327319646033680215513344290903162536875599593473",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796839200,
+   "q": "Spread: US Avellino 1912 (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7620067",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "830862689919519566720979667580757714549599375826544221614280616219038973953",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796839200,
+   "q": "Hellas Verona FC vs. US Avellino 1912: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7620069",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "649059577487935972067426882539586482090948156672325949838637342301924360193",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796839200,
+   "q": "Hellas Verona FC vs. US Avellino 1912: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "6150139",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "64262353941286147707611777367332851485778767606271964091869910360995502891833",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Spread: SD Eibar (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "6150298",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "10758250860965793831604547710417708307460532992818056318074925114193121862009",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "CD Castellón vs. SD Eibar: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "6150300",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "6401784689436631007937844949510227879387618726935794141804675192746846424131",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "CD Castellón vs. SD Eibar: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "6217946",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "109777894135428706407070041854252859282394386040065881915098028812168720692154",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Spread: CD Tenerife (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "6218072",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "98762649440245817637777559103541000521964866889994018320504382239381909775545",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Granada CF vs. CD Tenerife: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "6218087",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "62850909280684404012068193820346069088746443399785381107441696618729735347073",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Granada CF vs. CD Tenerife: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "6261119",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "64401565239062087041118092483901564475366996714339869402381999408332023791158",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "FC Andorra vs. RCD Mallorca: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7458911",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14412476748861499467760031894846246940380911397536763291097692732598810409998",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "PSV vs. Club Atlético de Madrid: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7459006",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "94826279698902754263935959195797933561414416525445927605155211659720405701160",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Liverpool FC vs. FC Porto: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7459070",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "13340861480543234803142666447861507573033094053968793680790186828083200045189",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Racing Club de Lens vs. FK Bodø/Glimt: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7459135",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "15350025060670201596012139615134339463333466041303925534037386131741704008259",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Arsenal FC vs. Real Madrid CF: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7459198",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "5641256630543274711077188832728006108542220874554520186359588122238835446032",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "LASK Linz vs. Fenerbahçe SK: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7459258",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "57199329100735611244519328358275200690013837609325943048374942912462503584912",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "BV Borussia 09 Dortmund vs. FC Internazionale Milano: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7459309",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "14727917164438821129719635501680644696531644206816152882817936400265089082134",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "VfB Stuttgart vs. Lille OSC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7619895",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "721521667214525150532835605519915357307099952441514176283620529899839684609",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Empoli FC vs. FC Südtirol: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7619896",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "482106234929345384268001547444487515702040473017617845480206091916689801217",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Empoli FC vs. FC Südtirol: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7619897",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "516239393503116042020428210862188790963433821174289378564716054777799114753",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Empoli FC vs. FC Südtirol: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7619898",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "639425492404260367002330837569146447043217393367972640514804171565518815233",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Empoli FC vs. FC Südtirol: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7619933",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "878579007015388009035402546448074417091813822788454399264119398528526057473",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "SS Arezzo vs. Cesena FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7619934",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "697138662863010200183346705143915302794610102087385666066335978928595795969",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "SS Arezzo vs. Cesena FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7619935",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "795875341563617270369423885898064099744049744637899393451176140661852209153",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "SS Arezzo vs. Cesena FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7619970",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "698502856445905037095138565420878039429497903651686265383309728834813689857",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "US Catanzaro 1929 vs. Virtus Entella: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7619971",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "755631495541493974041410653004764264892447159825057392098109766826098425857",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "US Catanzaro 1929 vs. Virtus Entella: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7619972",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "619860890710334868979623364964685648555270204236141948595938096478886559745",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "US Catanzaro 1929 vs. Virtus Entella: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7620017",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "744022038221760416054482331166278436487062952877771343320090421657908281345",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Spread: US Cremonese (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7620030",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "590864285612728837384969114310398801879405468633560099661698535898465959937",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Palermo FC vs. US Cremonese: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7620031",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "514111996949430996074894596303944708580889730978645111135109710497471004673",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Palermo FC vs. US Cremonese: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7620032",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "535156545424474051146650249571175081491728192631215278092144940431804727297",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796842800,
+   "q": "Palermo FC vs. US Cremonese: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7690815",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "686331066861726089741436539482328058332123626548327598331533902199482482689",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Spread: Burnley FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7690822",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "659646569647048376283261720485796008859266943430879761634788256041098280960",
+   "px": 0.961,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Southampton FC vs. Burnley FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7690828",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "864028070634500928330614705599105007396043308219275813056548169415993065473",
+   "px": 0.968,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Southampton FC vs. Burnley FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7690829",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "814829275551817547560599739923453061674212912555417242946451789915260715009",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Southampton FC vs. Burnley FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7690830",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "608722297875998778220416648361504527392673874904788752958112725120250281985",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796846400,
+   "q": "Southampton FC vs. Burnley FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7690860",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "668047858223163609223846621243862757194528953233207945990707405952649265153",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796845500,
+   "q": "Spread: Preston North End FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7690873",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "570167024234393808194736769913541270314528232521119278051768001595896233985",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796845500,
+   "q": "Preston North End FC vs. Portsmouth FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7690874",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "477413997498706972029601916841314226690841307595338620132493301337735299073",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796845500,
+   "q": "Preston North End FC vs. Portsmouth FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7690876",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "714376538373794483902710015291295412206629807196473590612680444774866485249",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796845500,
+   "q": "Preston North End FC vs. Portsmouth FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7690919",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "663860007701704240567325735528027042480896629065811713843395172706218409985",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796845500,
+   "q": "Derby County FC vs. Bristol City FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "4425391",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "7051985049266560238923667612710516892198866868538965444360928849365445426430",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796878740,
+   "q": "Will Sabrina Carpenter rank in Google’s Top 5 Most Searched People of 2026?",
+   "touched": null
+  },
+  {
+   "id": "4425398",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "6926803482468815877216978846621827856585127167044076758303435072027022131436",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796878740,
+   "q": "Will Matt Damon rank in Google’s Top 5 Most Searched People of 2026?",
+   "touched": null
+  },
+  {
+   "id": "4425400",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "105829115625283820511298672441338291315183362119305975875685451747796697317660",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796878740,
+   "q": "Will Neymar rank in Google’s Top 5 Most Searched People of 2026?",
+   "touched": null
+  },
+  {
+   "id": "4425402",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "18395079336902202194206283616705226634968213007921495580816659579351681718131",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796878740,
+   "q": "Will Travis Kelce rank in Google’s Top 5 Most Searched People of 2026?",
+   "touched": null
+  },
+  {
+   "id": "7673677",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1285965291056132487687322189762272718761326473464293079824177009498597097985",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Paris be 8°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7673722",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1178561914019508245051707496847398294103689061945060136200964514507376297985",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Ankara be 5°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7673752",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1281345448170503950153638704764518092371884760354538666711868735689544696065",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Munich be 2°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7673844",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1126400927103965305816994996371585175301333599247359229500246981847606625537",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Taipei be 23°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7673879",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "929695040243070340227768397255411584252524786631154805268503218110286791681",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Wuhan be 6°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7673970",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1338292694094135781104140910724052978248884760432395793955412222281030566401",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Amsterdam be 7°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7674009",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1288359916180940402724850107943579553352376329891719170006455806691387638017",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the highest temperature in Jeddah be 25°C on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7674151",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1276861824172508356362822337855874345584191717764351010399556555348578926593",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796904000,
+   "q": "Will the lowest temperature in Hong Kong be 13°C or below on December 10?",
+   "touched": null
+  },
+  {
+   "id": "7485982",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "91076014204317005140921154176414671048983945663160777263919112033631217786222",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "HNK Hajduk Split vs. FC Nordsjælland: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7486313",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "35684699122394405408278506727612220864028769088284854614913399632443501567481",
+   "px": 0.97,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "Mjällby AIF vs. Páfos FC: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7486363",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "84690714364653828944381090999407386156292129138334760980563061862348631581144",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "Spread: FK Borac Banja Luka (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7486367",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "21206142779715766602423874841426757670236660670120139990865050214883101513827",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "Spread: FK Borac Banja Luka (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7486539",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "58524543014865129797686966050782508197547458263676570373550577047523032435712",
+   "px": 0.97,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "KF Egnatia Rrogozhinë vs. FK Kauno Žalgiris: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7486593",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "92001777137462882267271754908184178791792166266531542749588083876471949489202",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "Spread: K. Sint-Truidense VV (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7488005",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "47598221293240022030516101525130839578930903425442752176070869917864713495662",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "AC Milan vs. Sunderland AFC: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7488158",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "43922103420744705323743340508195339422841871682917882203809120060931607981403",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "Olympique Lyonnais vs. RU Saint-Gilloise: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7488209",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "81403058557916111529519128150400804123806675808266689390700178804515541423675",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1796932800,
+   "q": "PFK Levski Sofia vs. Lillestrøm SK: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7580406",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "802246172590283180958626525302830607000004858383792654393250472775787741185",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1796774517,
+   "end_ts": 1797008400,
+   "q": "Will the price of Ethereum be above $1,600 on December 11?",
+   "touched": null
+  },
+  {
+   "id": "7591689",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "656388267236470999046858981167740730940238183925904512126925392020649279489",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797026400,
+   "q": "Will Gold (XAUUSD) hit (HIGH) $4,100 Week of December 7 2026?",
+   "touched": null
+  },
+  {
+   "id": "7591704",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "458290537713184049161164839381968076891819317428641876804126003058616303617",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797026400,
+   "q": "Will Silver (XAGUSD) hit (HIGH) $52 Week of December 7 2026?",
+   "touched": null
+  },
+  {
+   "id": "7643181",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1162705434244071170807585409093964988783904999261227897774624968271019903233",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643182",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1162705434244071170807585409093964988783904999261227897774624968271019903489",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643194",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243936769",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Choosin' Texas - Ella Langley\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643197",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243937281",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Nicole Kidman - ADÉLA\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643198",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243937537",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Stop The Wedding! - Ashe\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643199",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243937793",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"stupid song - Olivia Rodrigo\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643200",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243938049",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"RHYNO - Travis Scott\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643201",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243938305",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"AHH YEA - Playboi Carti\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643202",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243938561",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643203",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1321740936016490795249088983229638918485697088803955743298772852232268283905",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Choosin' Texas - Ella Langley\" be the #2 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643204",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243938817",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Last Christmas - Wham!\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643207",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1321740936016490795249088983229638918485697088803955743298772852232268284417",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Nicole Kidman - ADÉLA\" be the #2 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643208",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243939328",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643209",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1321740936016490795249088983229638918485697088803955743298772852232268284673",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Stop The Wedding! - Ashe\" be the #2 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643210",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1321740936016490795249088983229638918485697088803955743298772852232268284929",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"stupid song - Olivia Rodrigo\" be the #2 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643211",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1066836849920500721330087544312725798215941678041886284030883369269243939585",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "7643212",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1321740936016490795249088983229638918485697088803955743298772852232268285185",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1796774517,
+   "end_ts": 1797033540,
+   "q": "Will \"AHH YEA - Playboi Carti\" be the #2 US song this week?",
    "touched": null
   }
  ]
