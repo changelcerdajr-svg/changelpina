@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.9 de 28 | corridas: 637
-- Capital inicial: $1,000.00 | valor actual: $1,073.26 | P&L: $+73.26 (+7.33%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $635.36 (7) | en posiciones: $439.22 (6)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.0 de 28 | corridas: 638
+- Capital inicial: $1,000.00 | valor actual: $1,073.25 | P&L: $+73.25 (+7.32%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $528.03 (6) | en posiciones: $546.54 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1285 colocadas, 558 llenadas, 575 tocadas sin llenarse (sorteo 30%), 145 expiradas
+- Ordenes virtuales: 1286 colocadas, 559 llenadas, 576 tocadas sin llenarse (sorteo 30%), 145 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,15 +37,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.8c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $103.50 | 98.9c | 97.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
+| $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.47 | 97.7c | 97.7c | deportes_previo |  | Spread: Odisha FC (-2.5) |
-| $25.36 | 99.8c | 99.8c | otros_cierre |  | Will there be between 25 and 39 tornadoes in the US in November 2026? |
+| $107.33 | 97.4c | 97.4c | deportes_previo |  | Spread: Al-Muharraq SC (-2.5) |
+| $25.36 | 99.8c | 99.2c | otros_cierre |  | Will there be between 25 and 39 tornadoes in the US in November 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 35352 | abiertas: 2133 | abiertas mas de 7 dias despues de su fecha de fin: 16
+- Resueltas: 35367 | abiertas: 2171 | abiertas mas de 7 dias despues de su fecha de fin: 16
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -53,14 +54,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 8679 | 98.85c | 98.86% | +0.01 pts | -0.21 a +0.23 | 99 |
 | cripto_cierre | todas | 4182 | 98.50c | 97.92% | -0.58 pts | -1.01 a -0.15 | 87 |
 | cripto_cierre | tocadas | 3811 | 98.56c | 97.72% | -0.85 pts | -1.32 a -0.37 | 87 |
-| deportes_previo | todas | 16810 | 98.07c | 97.24% | -0.83 pts | -1.07 a -0.58 | 494 |
-| deportes_previo | tocadas | 16386 | 98.11c | 97.23% | -0.87 pts | -1.12 a -0.63 | 484 |
-| otros_cierre | todas | 4475 | 98.98c | 98.79% | -0.19 pts | -0.51 a +0.13 | 54 |
-| otros_cierre | tocadas | 3929 | 98.91c | 98.63% | -0.28 pts | -0.64 a +0.08 | 54 |
+| deportes_previo | todas | 16824 | 98.07c | 97.25% | -0.83 pts | -1.07 a -0.58 | 494 |
+| deportes_previo | tocadas | 16400 | 98.11c | 97.23% | -0.87 pts | -1.12 a -0.63 | 484 |
+| otros_cierre | todas | 4476 | 98.98c | 98.79% | -0.19 pts | -0.51 a +0.13 | 54 |
+| otros_cierre | tocadas | 3930 | 98.91c | 98.63% | -0.28 pts | -0.64 a +0.08 | 54 |
 | post_fin_90_97 | todas | 614 | 93.96c | 94.30% | +0.34 pts | -1.48 a +2.17 | 35 |
 | post_fin_90_97 | tocadas | 525 | 94.03c | 93.33% | -0.69 pts | -2.81 a +1.42 | 35 |
-| TOTAL | todas | 35352 | 98.36c | 97.91% | -0.46 pts | -0.60 a -0.31 | 771 |
-| TOTAL | tocadas | 33330 | 98.38c | 97.81% | -0.57 pts | -0.72 a -0.41 | 759 |
+| TOTAL | todas | 35367 | 98.36c | 97.91% | -0.46 pts | -0.60 a -0.31 | 771 |
+| TOTAL | tocadas | 33345 | 98.38c | 97.82% | -0.57 pts | -0.72 a -0.41 | 759 |
 
 Peores casos del registro sombra:
 
@@ -77,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 552 operaciones cerradas en 25.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 552 operaciones cerradas en 26.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

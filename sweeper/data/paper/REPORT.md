@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.6 de 28 | corridas: 674
-- Capital inicial: $1,000.00 | valor actual: $1,046.70 | P&L: $+46.70 (+4.67%)
-- Efectivo libre: $448.14 | en ordenes abiertas: $364.00 (7) | en posiciones: $257.90 (5)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.6 de 28 | corridas: 675
+- Capital inicial: $1,000.00 | valor actual: $1,045.33 | P&L: $+45.33 (+4.53%)
+- Efectivo libre: $448.21 | en ordenes abiertas: $363.93 (7) | en posiciones: $257.90 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
-- Ordenes virtuales: 1053 colocadas, 228 llenadas, 554 tocadas sin llenarse (sorteo 30%), 264 expiradas
+- Ordenes virtuales: 1054 colocadas, 228 llenadas, 555 tocadas sin llenarse (sorteo 30%), 264 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,17 +29,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.32 | 99.5c | 55.6c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
+| $51.32 | 99.5c | 53.1c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
 | $51.27 | 98.0c | 98.0c | deportes_previo |  | FK Kolos Kovalivka vs. FK Polissia: O/U 6.5 |
 | $52.26 | 97.4c | 96.2c | deportes_previo |  | Spread: Odisha FC (-2.5) |
-| $50.71 | 98.4c | 98.5c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
-| $52.33 | 99.6c | 99.4c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 9? |
+| $50.71 | 98.4c | 98.9c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
+| $52.33 | 99.6c | 98.9c | cripto_cierre |  | Will the price of Bitcoin be between $54,000 and $56,000 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11647 | abiertas: 388 | abiertas mas de 7 dias despues de su fecha de fin: 11
+- Resueltas: 11647 | abiertas: 393 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
