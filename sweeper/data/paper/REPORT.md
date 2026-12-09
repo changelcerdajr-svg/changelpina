@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.3 de 28 | corridas: 667
-- Capital inicial: $1,000.00 | valor actual: $1,045.18 | P&L: $+45.18 (+4.52%)
-- Efectivo libre: $382.21 | en ordenes abiertas: $474.80 (9) | en posiciones: $210.27 (4)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.3 de 28 | corridas: 668
+- Capital inicial: $1,000.00 | valor actual: $1,045.55 | P&L: $+45.55 (+4.55%)
+- Efectivo libre: $388.81 | en ordenes abiertas: $522.59 (10) | en posiciones: $156.41 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1039 colocadas, 223 llenadas, 549 tocadas sin llenarse (sorteo 30%), 258 expiradas
+- Ordenes virtuales: 1042 colocadas, 224 llenadas, 549 tocadas sin llenarse (sorteo 30%), 259 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 69 | 98.98c | 100.00% | 94.7-100.0% | +1.02 pts | $+36.30 | 0.28 |
+| cripto_cierre | 71 | 98.99c | 100.00% | 94.9-100.0% | +1.01 pts | $+36.83 | 0.28 |
 | deportes_previo | 87 | 98.11c | 98.76% | 93.8-99.8% | +0.66 pts | $+28.11 | 0.33 |
 | otros_cierre | 48 | 98.94c | 100.00% | 92.6-100.0% | +1.06 pts | $+25.94 | 0.80 |
 | post_fin_95_97 | 15 | 95.92c | 93.06% | 70.2-98.8% | -2.86 pts | $-23.06 | 0.39 |
-| TOTAL | 219 | 98.41c | 99.03% | 96.7-99.7% | +0.61 pts | $+67.28 | 0.42 |
+| TOTAL | 221 | 98.42c | 99.04% | 96.8-99.8% | +0.61 pts | $+67.82 | 0.42 |
 
 ## Peores casos
 
@@ -31,27 +31,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 53.1c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.83 | 96.7c | 99.8c | post_fin_95_97 |  | Will the highest temperature in Atlanta be between 58-59°F on December 8? |
-| $53.01 | 99.7c | 99.8c | cripto_cierre |  | Will Bitcoin reach $54,000 on December 8? |
-| $53.11 | 99.3c | 99.6c | cripto_cierre |  | Will Ethereum reach $1,600 on December 8? |
+| $52.26 | 97.4c | 97.4c | deportes_previo |  | Spread: Odisha FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11571 | abiertas: 317 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 11613 | abiertas: 300 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 3142 | 98.69c | 99.08% | +0.38 pts | +0.05 a +0.72 | 29 |
-| cripto_cierre | tocadas | 2159 | 98.52c | 98.66% | +0.14 pts | -0.35 a +0.62 | 29 |
-| deportes_previo | todas | 6329 | 98.31c | 98.42% | +0.11 pts | -0.19 a +0.41 | 113 |
-| deportes_previo | tocadas | 5209 | 98.27c | 98.31% | +0.05 pts | -0.29 a +0.38 | 98 |
-| otros_cierre | todas | 1911 | 98.90c | 99.53% | +0.62 pts | +0.32 a +0.93 | 9 |
+| cripto_cierre | todas | 3177 | 98.69c | 99.09% | +0.40 pts | +0.07 a +0.73 | 29 |
+| cripto_cierre | tocadas | 2188 | 98.52c | 98.67% | +0.16 pts | -0.32 a +0.63 | 29 |
+| deportes_previo | todas | 6335 | 98.31c | 98.42% | +0.11 pts | -0.18 a +0.41 | 113 |
+| deportes_previo | tocadas | 5215 | 98.27c | 98.31% | +0.05 pts | -0.29 a +0.39 | 98 |
+| otros_cierre | todas | 1912 | 98.90c | 99.53% | +0.62 pts | +0.32 a +0.93 | 9 |
 | otros_cierre | tocadas | 1175 | 98.71c | 99.23% | +0.52 pts | +0.02 a +1.02 | 9 |
 | post_fin_95_97 | todas | 189 | 95.88c | 94.18% | -1.70 pts | -5.05 a +1.65 | 11 |
 | post_fin_95_97 | tocadas | 162 | 95.92c | 93.21% | -2.71 pts | -6.59 a +1.18 | 11 |
-| TOTAL | todas | 11571 | 98.47c | 98.71% | +0.24 pts | +0.04 a +0.44 | 162 |
-| TOTAL | tocadas | 8705 | 98.35c | 98.43% | +0.08 pts | -0.17 a +0.34 | 147 |
+| TOTAL | todas | 11613 | 98.47c | 98.72% | +0.24 pts | +0.05 a +0.44 | 162 |
+| TOTAL | tocadas | 8740 | 98.34c | 98.43% | +0.09 pts | -0.17 a +0.34 | 147 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 219 operaciones cerradas en 27.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 221 operaciones cerradas en 27.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
