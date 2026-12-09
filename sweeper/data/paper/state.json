@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 448.1374,
+ "cash": 448.1401,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -88,27 +88,6 @@
    "liq": 22310
   },
   {
-   "oid": "7537865-1796814066",
-   "id": "7537865",
-   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 9?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1496060",
-   "side": 1,
-   "token": "1313888409116393085612339814508495016729367035377280203696080707601788043777",
-   "px": 0.977,
-   "tick": 0.001,
-   "mid": 0.9775,
-   "bid": 0.969,
-   "ask": 0.986,
-   "shares": 53.5698,
-   "cost": 52.3377,
-   "ts": 1796814066.684105,
-   "end_ts": 1796835600.0,
-   "hours": 5.98,
-   "liq": 35908
-  },
-  {
    "oid": "7456694-1796814066",
    "id": "7456694",
    "q": "Spread: Real Betis Balompié (-3.5)",
@@ -149,6 +128,27 @@
    "end_ts": 1796878740.0,
    "hours": 17.96,
    "liq": 1623
+  },
+  {
+   "oid": "7537865-1796817674",
+   "id": "7537865",
+   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 9?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1496060",
+   "side": 1,
+   "token": "1313888409116393085612339814508495016729367035377280203696080707601788043777",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.982,
+   "bid": 0.976,
+   "ask": 0.988,
+   "shares": 53.2943,
+   "cost": 52.335,
+   "ts": 1796817674.107591,
+   "end_ts": 1796835600.0,
+   "hours": 4.98,
+   "liq": 36054
   }
  ],
  "positions": [
@@ -223,7 +223,7 @@
    "hours": 10.98,
    "liq": 37705,
    "fill_ts": 1796799670.866814,
-   "mark": 0.984,
+   "mark": 0.985,
    "stuck": false,
    "disputed": false
   },
@@ -248,7 +248,9 @@
    "hours": 9.1,
    "liq": 1126,
    "fill_ts": 1796814066.684105,
-   "mark": 0.98
+   "mark": 0.98,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7537867-1796810466",
@@ -271,7 +273,9 @@
    "hours": 6.98,
    "liq": 37791,
    "fill_ts": 1796814066.684105,
-   "mark": 0.996
+   "mark": 0.994,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -15651,14 +15655,27 @@
    "placed": 3,
    "shadow_open": 369,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-09T12:01:49Z",
+   "equity": 1046.7,
+   "cash": 448.14,
+   "orders": 7,
+   "positions": 5,
+   "closed": 223,
+   "scanned": 10120,
+   "candidates": 143,
+   "placed": 1,
+   "shadow_open": 388,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1052,
+  "placed": 1053,
   "filled": 228,
   "expired": 264,
-  "touched_not_filled": 553
+  "touched_not_filled": 554
  },
  "shadow": [
   {
@@ -17261,45 +17278,6 @@
    "touched": 1
   },
   {
-   "id": "7673290",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "795093849258260713685124574843682131801419179214574488770152539648151257089",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796770870,
-   "end_ts": 1796792400,
-   "q": "Will Bitcoin dip to $45,000 on December 8?",
-   "touched": null
-  },
-  {
-   "id": "7673323",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "801942675004260813928035505011133278307591999902435858346019137256968683521",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1796770870,
-   "end_ts": 1796792400,
-   "q": "Will Ethereum reach $1,500 on December 8?",
-   "touched": null
-  },
-  {
-   "id": "7673326",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "530426312806524271420759459043865774201522033011813780779970322322096652289",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796770870,
-   "end_ts": 1796792400,
-   "q": "Will Ethereum dip to $1,350 on December 8?",
-   "touched": null
-  },
-  {
    "id": "7537936",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -17310,7 +17288,7 @@
    "ts": 1796770870,
    "end_ts": 1796835600,
    "q": "Will the price of Solana be between $40 and $50 on December 9?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7537943",
@@ -17323,7 +17301,7 @@
    "ts": 1796770870,
    "end_ts": 1796835600,
    "q": "Will the price of Solana be above $65 on December 9?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6150172",
@@ -17336,7 +17314,7 @@
    "ts": 1796770870,
    "end_ts": 1796846400,
    "q": "Spread: SD Eibar (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "5960368",
@@ -20456,6 +20434,292 @@
    "ts": 1796814066,
    "end_ts": 1796878800,
    "q": "Will Bitcoin dip to $43,000 on December 9?",
+   "touched": null
+  },
+  {
+   "id": "7633205",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "639364799579273466039248088535469794420408380562994803764330135958394503169",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796862600,
+   "q": "Independiente Santa Fe vs. Independiente Medellín: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480032",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "80201280890551257250646405466240912247972047711820320905379463412380553780910",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: Ararat-Armenia FA (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7480040",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "114314377015475969029616155483050924865939204254252972356551456534710050305561",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Ararat-Armenia FA vs. NEC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7480047",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "20533051200288880719970058312025656507819550574976646737681430040529577488068",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Ararat-Armenia FA vs. NEC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480084",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "76910784885944663227097271059436984737884590218623688855216150982620902167551",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: SK Puntigamer Sturm Graz (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7480098",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "11982906840330357144626126375176469874945528275831418949447467745653785608999",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "AZ vs. SK Puntigamer Sturm Graz: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480134",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "77637103174013061285316553636549870770620632041753406252019254087560140976576",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: Jagiellonia Białystok (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7480149",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "31569007387839990753966893876286227258087650015152651984192996882713945179193",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Jagiellonia Białystok vs. Crystal Palace FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480187",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "46470646286581584515230289648755830857107707169143181402235660331377039702972",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: RSC Anderlecht (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7480188",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "42791120752147678453897628268592484993670196917587092672458809043218030085676",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: TSG 1899 Hoffenheim (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7480200",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "101769163014350381486878399876612421483244410221036879840460012149216203853452",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "RSC Anderlecht vs. TSG 1899 Hoffenheim: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480238",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "939192147809406876488728714092611983870094130320991510758170154205450756113",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: AS Omónoia Leukosías (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7480251",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "93160635649872860490022119819901794925463719132565927000972427634594375559006",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "AS Omónoia Leukosías vs. Celtic FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480288",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "24043845976308951651786482349556126053209232168814829111284110900196292871061",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: GNK Dinamo Zagreb (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7480336",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "27481904135579243927815962613350871937098422200718630234160879673777139382008",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: MH Hapoel Be'er Sheva (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7480346",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "77388049708266303396575926317682783621100554719780656994142197116017265498380",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "MH Hapoel Be'er Sheva vs. Juventus FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7480353",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "90746105348973740118771121963378910314277588856230460425012103952586417084262",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "MH Hapoel Be'er Sheva vs. Juventus FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7480416",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "85596704564332505578359650534202336738959893174717632442966208870627174596341",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: NK Celje (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7480439",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "71680521586443626216741591701605824864451986291741241247174062391704491341505",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "NK Celje vs. Olympiakós SFP: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7480478",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "40697228211705935764312739153830504126623002305271543433931990365862052060461",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: Olympique de Marseille (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7480479",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "87833843950300753075125748574912534799725850012841737398621049862481793640352",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Spread: RC Celta de Vigo (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7480490",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "25659967962852589898621999456924179261301813333921356924319540553112039666862",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796817674,
+   "end_ts": 1796924700,
+   "q": "Olympique de Marseille vs. RC Celta de Vigo: O/U 6.5",
    "touched": null
   }
  ]
