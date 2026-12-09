@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.7 de 28 | corridas: 632
-- Capital inicial: $1,000.00 | valor actual: $1,066.37 | P&L: $+66.37 (+6.64%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $439.22 (6) | en posiciones: $630.03 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.8 de 28 | corridas: 633
+- Capital inicial: $1,000.00 | valor actual: $1,066.00 | P&L: $+66.00 (+6.60%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $545.72 (6) | en posiciones: $523.75 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1276 colocadas, 555 llenadas, 570 tocadas sin llenarse (sorteo 30%), 145 expiradas
+- Ordenes virtuales: 1278 colocadas, 555 llenadas, 572 tocadas sin llenarse (sorteo 30%), 145 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -15,9 +15,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
 | cripto_cierre | 139 | 98.79c | 100.00% | 97.3-100.0% | +1.21 pts | $+116.99 | 0.15 |
 | deportes_previo | 297 | 97.93c | 97.43% | 95.7-99.1% | -0.50 pts | $-115.50 | 0.22 |
-| otros_cierre | 94 | 99.51c | 100.00% | 96.1-100.0% | +0.49 pts | $+30.08 | 0.88 |
+| otros_cierre | 95 | 99.51c | 100.00% | 96.1-100.0% | +0.49 pts | $+30.30 | 0.87 |
 | post_fin_90_97 | 9 | 95.09c | 100.00% | 70.1-100.0% | +4.91 pts | $+27.10 | 0.69 |
-| TOTAL | 547 | 98.36c | 98.53% | 97.6-99.5% | +0.18 pts | $+69.26 | 0.33 |
+| TOTAL | 548 | 98.36c | 98.54% | 97.6-99.5% | +0.18 pts | $+69.47 | 0.33 |
 
 ## Peores casos
 
@@ -38,31 +38,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.48 | 99.8c | 99.8c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
-| $106.28 | 99.8c | 99.8c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 8, 2026? |
 | $106.55 | 97.8c | 97.5c | deportes_previo |  | Psim Yogyakarta vs. PSS Sleman: O/U 6.5 |
-| $22.09 | 97.9c | 97.2c | deportes_previo |  | Spread: Arema FC (-3.5) |
-| $87.72 | 98.9c | 98.9c | deportes_previo |  | Spread: Java United FC (-3.5) |
+| $22.09 | 97.9c | 96.5c | deportes_previo |  | Spread: Arema FC (-3.5) |
+| $87.72 | 98.9c | 98.5c | deportes_previo |  | Spread: Java United FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 35158 | abiertas: 2089 | abiertas mas de 7 dias despues de su fecha de fin: 10
+- Resueltas: 35246 | abiertas: 2011 | abiertas mas de 7 dias despues de su fecha de fin: 10
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9208 | 98.83c | 98.91% | +0.09 pts | -0.12 a +0.30 | 100 |
-| clima_cierre | tocadas | 8618 | 98.85c | 98.86% | +0.01 pts | -0.21 a +0.23 | 98 |
-| cripto_cierre | todas | 4160 | 98.50c | 97.91% | -0.59 pts | -1.02 a -0.15 | 87 |
-| cripto_cierre | tocadas | 3790 | 98.56c | 97.70% | -0.86 pts | -1.33 a -0.38 | 87 |
-| deportes_previo | todas | 16721 | 98.07c | 97.27% | -0.80 pts | -1.05 a -0.56 | 484 |
-| deportes_previo | tocadas | 16299 | 98.11c | 97.26% | -0.85 pts | -1.10 a -0.60 | 474 |
-| otros_cierre | todas | 4463 | 98.98c | 98.79% | -0.19 pts | -0.51 a +0.12 | 54 |
-| otros_cierre | tocadas | 3918 | 98.91c | 98.62% | -0.29 pts | -0.65 a +0.08 | 54 |
-| post_fin_90_97 | todas | 606 | 93.96c | 94.22% | +0.26 pts | -1.58 a +2.11 | 35 |
-| post_fin_90_97 | tocadas | 517 | 94.03c | 93.23% | -0.80 pts | -2.95 a +1.34 | 35 |
-| TOTAL | todas | 35158 | 98.36c | 97.92% | -0.45 pts | -0.60 a -0.30 | 760 |
-| TOTAL | tocadas | 33142 | 98.38c | 97.82% | -0.56 pts | -0.71 a -0.41 | 748 |
+| clima_cierre | todas | 9238 | 98.83c | 98.92% | +0.09 pts | -0.12 a +0.30 | 100 |
+| clima_cierre | tocadas | 8647 | 98.85c | 98.87% | +0.02 pts | -0.21 a +0.24 | 98 |
+| cripto_cierre | todas | 4173 | 98.50c | 97.92% | -0.58 pts | -1.01 a -0.15 | 87 |
+| cripto_cierre | tocadas | 3802 | 98.56c | 97.71% | -0.85 pts | -1.32 a -0.38 | 87 |
+| deportes_previo | todas | 16758 | 98.07c | 97.26% | -0.81 pts | -1.05 a -0.57 | 487 |
+| deportes_previo | tocadas | 16335 | 98.11c | 97.25% | -0.86 pts | -1.10 a -0.61 | 477 |
+| otros_cierre | todas | 4468 | 98.98c | 98.79% | -0.19 pts | -0.51 a +0.13 | 54 |
+| otros_cierre | tocadas | 3922 | 98.91c | 98.62% | -0.29 pts | -0.65 a +0.08 | 54 |
+| post_fin_90_97 | todas | 609 | 93.96c | 94.25% | +0.29 pts | -1.54 a +2.13 | 35 |
+| post_fin_90_97 | tocadas | 520 | 94.04c | 93.27% | -0.77 pts | -2.90 a +1.37 | 35 |
+| TOTAL | todas | 35246 | 98.36c | 97.91% | -0.45 pts | -0.60 a -0.30 | 763 |
+| TOTAL | tocadas | 33226 | 98.38c | 97.82% | -0.56 pts | -0.71 a -0.41 | 751 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 547 operaciones cerradas en 25.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 548 operaciones cerradas en 25.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
