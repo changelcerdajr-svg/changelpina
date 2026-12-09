@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.5 de 28 | corridas: 671
-- Capital inicial: $1,000.00 | valor actual: $1,046.72 | P&L: $+46.72 (+4.67%)
-- Efectivo libre: $445.39 | en ordenes abiertas: $469.94 (9) | en posiciones: $154.30 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.5 de 28 | corridas: 672
+- Capital inicial: $1,000.00 | valor actual: $1,046.61 | P&L: $+46.61 (+4.66%)
+- Efectivo libre: $446.96 | en ordenes abiertas: $416.02 (8) | en posiciones: $206.63 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1046 colocadas, 225 llenadas, 550 tocadas sin llenarse (sorteo 30%), 262 expiradas
+- Ordenes virtuales: 1049 colocadas, 226 llenadas, 551 tocadas sin llenarse (sorteo 30%), 264 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,14 +30,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 55.1c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
-| $52.26 | 97.4c | 97.5c | deportes_previo |  | Spread: Odisha FC (-2.5) |
-| $50.71 | 98.4c | 98.3c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
+| $52.26 | 97.4c | 97.2c | deportes_previo |  | Spread: Odisha FC (-2.5) |
+| $50.71 | 98.4c | 98.4c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
+| $52.34 | 99.2c | 99.2c | otros_cierre |  | Will Donald Trump rank in Google’s Top 5 Most Searched People of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11644 | abiertas: 335 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 11644 | abiertas: 368 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

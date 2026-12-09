@@ -2,22 +2,22 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.8 de 28 | corridas: 634
-- Capital inicial: $1,000.00 | valor actual: $1,066.54 | P&L: $+66.54 (+6.65%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $521.77 (5) | en posiciones: $547.70 (8)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 25.9 de 28 | corridas: 635
+- Capital inicial: $1,000.00 | valor actual: $1,065.86 | P&L: $+65.86 (+6.59%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $546.98 (6) | en posiciones: $523.75 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1279 colocadas, 556 llenadas, 573 tocadas sin llenarse (sorteo 30%), 145 expiradas
+- Ordenes virtuales: 1281 colocadas, 556 llenadas, 574 tocadas sin llenarse (sorteo 30%), 145 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.31c | 100.00% | 67.6-100.0% | +1.69 pts | $+10.58 | 0.81 |
-| cripto_cierre | 139 | 98.79c | 100.00% | 97.3-100.0% | +1.21 pts | $+116.99 | 0.15 |
+| cripto_cierre | 140 | 98.78c | 100.00% | 97.3-100.0% | +1.22 pts | $+118.25 | 0.15 |
 | deportes_previo | 297 | 97.93c | 97.43% | 95.7-99.1% | -0.50 pts | $-115.50 | 0.22 |
 | otros_cierre | 95 | 99.51c | 100.00% | 96.1-100.0% | +0.49 pts | $+30.30 | 0.87 |
 | post_fin_90_97 | 9 | 95.09c | 100.00% | 70.1-100.0% | +4.91 pts | $+27.10 | 0.69 |
-| TOTAL | 548 | 98.36c | 98.54% | 97.6-99.5% | +0.18 pts | $+69.47 | 0.33 |
+| TOTAL | 549 | 98.36c | 98.54% | 97.6-99.5% | +0.18 pts | $+70.73 | 0.33 |
 
 ## Peores casos
 
@@ -37,22 +37,21 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.8c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $103.50 | 98.9c | 96.8c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
+| $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.55 | 97.8c | 98.0c | deportes_previo |  | Psim Yogyakarta vs. PSS Sleman: O/U 6.5 |
 | $22.09 | 97.9c | 96.5c | deportes_previo |  | Spread: Arema FC (-3.5) |
-| $87.72 | 98.9c | 98.5c | deportes_previo |  | Spread: Java United FC (-3.5) |
-| $23.95 | 95.0c | 95.0c | cripto_cierre |  | Solana Up or Down - December 9, 12:00AM-4:00AM ET |
+| $87.72 | 98.9c | 95.0c | deportes_previo |  | Spread: Java United FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 35282 | abiertas: 2044 | abiertas mas de 7 dias despues de su fecha de fin: 10
+- Resueltas: 35304 | abiertas: 2081 | abiertas mas de 7 dias despues de su fecha de fin: 10
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9244 | 98.83c | 98.92% | +0.09 pts | -0.12 a +0.30 | 100 |
-| clima_cierre | tocadas | 8653 | 98.85c | 98.87% | +0.02 pts | -0.20 a +0.24 | 98 |
+| clima_cierre | todas | 9266 | 98.82c | 98.91% | +0.09 pts | -0.12 a +0.30 | 101 |
+| clima_cierre | tocadas | 8675 | 98.85c | 98.86% | +0.01 pts | -0.21 a +0.23 | 99 |
 | cripto_cierre | todas | 4180 | 98.50c | 97.92% | -0.58 pts | -1.01 a -0.15 | 87 |
 | cripto_cierre | tocadas | 3809 | 98.56c | 97.72% | -0.85 pts | -1.32 a -0.38 | 87 |
 | deportes_previo | todas | 16776 | 98.07c | 97.24% | -0.83 pts | -1.07 a -0.59 | 493 |
@@ -61,8 +60,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 3927 | 98.91c | 98.62% | -0.28 pts | -0.65 a +0.08 | 54 |
 | post_fin_90_97 | todas | 609 | 93.96c | 94.25% | +0.29 pts | -1.54 a +2.13 | 35 |
 | post_fin_90_97 | tocadas | 520 | 94.04c | 93.27% | -0.77 pts | -2.90 a +1.37 | 35 |
-| TOTAL | todas | 35282 | 98.36c | 97.91% | -0.46 pts | -0.60 a -0.31 | 769 |
-| TOTAL | tocadas | 33262 | 98.38c | 97.82% | -0.57 pts | -0.72 a -0.41 | 757 |
+| TOTAL | todas | 35304 | 98.36c | 97.91% | -0.46 pts | -0.61 a -0.31 | 770 |
+| TOTAL | tocadas | 33284 | 98.38c | 97.81% | -0.57 pts | -0.72 a -0.42 | 758 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 548 operaciones cerradas en 25.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 549 operaciones cerradas en 25.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
