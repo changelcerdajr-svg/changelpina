@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 448.2087,
+ "cash": 395.5557,
  "started": "2026-11-11T22:05:26Z",
  "orders": [
   {
@@ -128,6 +128,48 @@
    "end_ts": 1796878740.0,
    "hours": 17.96,
    "liq": 1623
+  },
+  {
+   "oid": "7653663-1796828475",
+   "id": "7653663",
+   "q": "Will the highest temperature in Los Angeles be between 78-79°F on December 9?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1522043",
+   "side": 1,
+   "token": "910500449526797933997364466746920858118614943008427958297919955448268589057",
+   "px": 0.968,
+   "tick": 0.001,
+   "mid": 0.9685,
+   "bid": 0.963,
+   "ask": 0.974,
+   "shares": 54.2215,
+   "cost": 52.4864,
+   "ts": 1796828475.597122,
+   "end_ts": 1796817600.0,
+   "hours": -3.02,
+   "liq": 1265
+  },
+  {
+   "oid": "7336491-1796828475",
+   "id": "7336491",
+   "q": "Dillard Blue Devils vs. Tulane Green Wave",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1456732",
+   "side": 1,
+   "token": "16508309976524454460422064588728499170093277169382044947255267518183270202599",
+   "px": 0.99,
+   "tick": 0.001,
+   "mid": 0.99,
+   "bid": 0.982,
+   "ask": 0.998,
+   "shares": 53.0166,
+   "cost": 52.4864,
+   "ts": 1796828475.597122,
+   "end_ts": 1796853600.0,
+   "hours": 6.98,
+   "liq": 2751
   }
  ],
  "positions": [
@@ -207,31 +249,6 @@
    "disputed": false
   },
   {
-   "oid": "5960368-1796781242",
-   "id": "5960368",
-   "q": "FK Kolos Kovalivka vs. FK Polissia: O/U 6.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1222086",
-   "side": 1,
-   "token": "3496319184057511585826576648359397043760844937420744083050995206984751119703",
-   "px": 0.98,
-   "tick": 0.001,
-   "mid": 0.9805,
-   "bid": 0.973,
-   "ask": 0.988,
-   "shares": 52.3198,
-   "cost": 51.2734,
-   "ts": 1796781242.682142,
-   "end_ts": 1796814000.0,
-   "hours": 9.1,
-   "liq": 1126,
-   "fill_ts": 1796814066.684105,
-   "mark": 0.98,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7537867-1796810466",
    "id": "7537867",
    "q": "Will the price of Bitcoin be between $54,000 and $56,000 on December 9?",
@@ -252,7 +269,7 @@
    "hours": 6.98,
    "liq": 37791,
    "fill_ts": 1796814066.684105,
-   "mark": 0.993,
+   "mark": 0.991,
    "stuck": false,
    "disputed": false
   },
@@ -6912,6 +6929,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-09T11:01:07Z",
    "days": 0.04
+  },
+  {
+   "oid": "5960368-1796781242",
+   "id": "5960368",
+   "q": "FK Kolos Kovalivka vs. FK Polissia: O/U 6.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1222086",
+   "side": 1,
+   "token": "3496319184057511585826576648359397043760844937420744083050995206984751119703",
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.9805,
+   "bid": 0.973,
+   "ask": 0.988,
+   "shares": 52.3198,
+   "cost": 51.2734,
+   "ts": 1796781242.682142,
+   "end_ts": 1796814000.0,
+   "hours": 9.1,
+   "liq": 1126,
+   "fill_ts": 1796814066.684105,
+   "mark": 0.98,
+   "stuck": false,
+   "disputed": false,
+   "payout": 52.3198,
+   "pnl": 1.0464,
+   "result": 1.0,
+   "closed_ts": "2026-12-09T15:01:16Z",
+   "days": 0.17
   }
  ],
  "runs": [
@@ -15711,11 +15758,24 @@
    "placed": 0,
    "shadow_open": 420,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-09T15:02:16Z",
+   "equity": 1049.73,
+   "cash": 395.56,
+   "orders": 8,
+   "positions": 5,
+   "closed": 224,
+   "scanned": 12012,
+   "candidates": 124,
+   "placed": 2,
+   "shadow_open": 418,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 1054,
+  "placed": 1056,
   "filled": 229,
   "expired": 264,
   "touched_not_filled": 555
@@ -17295,32 +17355,6 @@
    "touched": 1
   },
   {
-   "id": "5960368",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "3496319184057511585826576648359397043760844937420744083050995206984751119703",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1796774478,
-   "end_ts": 1796814000,
-   "q": "FK Kolos Kovalivka vs. FK Polissia: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "5960378",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "76773224933892566731815739860955062282673342267264900048641356185565522230180",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1796774478,
-   "end_ts": 1796814000,
-   "q": "FK Kolos Kovalivka vs. FK Polissia: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7456712",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -17893,45 +17927,6 @@
    "touched": 1
   },
   {
-   "id": "7673278",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "664581692556328035910112226454609262247497415209449863764707701442700378113",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1796785266,
-   "end_ts": 1796792400,
-   "q": "Will Bitcoin reach $49,000 on December 8?",
-   "touched": null
-  },
-  {
-   "id": "5960293",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "64622906692491793802433119059408336630596414881984569041166944506025087544363",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1796785266,
-   "end_ts": 1796814000,
-   "q": "Spread: FK Kolos Kovalivka (-1.5)",
-   "touched": null
-  },
-  {
-   "id": "5960300",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "75999332307089933576751770847851514859934323270396310739731016136818689630920",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1796785266,
-   "end_ts": 1796814000,
-   "q": "Spread: FK Kolos Kovalivka (-2.5)",
-   "touched": null
-  },
-  {
    "id": "7690875",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -17942,7 +17937,7 @@
    "ts": 1796785266,
    "end_ts": 1796845500,
    "q": "Preston North End FC vs. Portsmouth FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7690969",
@@ -17955,7 +17950,7 @@
    "ts": 1796785266,
    "end_ts": 1796845500,
    "q": "Lincoln City FC vs. Stoke City FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7619957",
@@ -21179,6 +21174,45 @@
    "ts": 1796828307,
    "end_ts": 1796924700,
    "q": "Spread: SK Iberia 1999 (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7653663",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "910500449526797933997364466746920858118614943008427958297919955448268589057",
+   "px": 0.968,
+   "tick": 0.001,
+   "ts": 1796828475,
+   "end_ts": 1796817600,
+   "q": "Will the highest temperature in Los Angeles be between 78-79°F on December 9?",
+   "touched": null
+  },
+  {
+   "id": "7677183",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "779478380757784769254740895459662211358585197471841463816719132053121007616",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1796828475,
+   "end_ts": 1796850000,
+   "q": "Will Amazon (AMZN) close above $250 on December 9?",
+   "touched": null
+  },
+  {
+   "id": "7336824",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "113245764797050772109046570636919195094908896606807144466810010195870640309230",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1796828475,
+   "end_ts": 1796853600,
+   "q": "Vanderbilt Commodores vs. Davidson Wildcats (W)",
    "touched": null
   }
  ]
