@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.4 de 28 | corridas: 670
-- Capital inicial: $1,000.00 | valor actual: $1,047.10 | P&L: $+47.10 (+4.71%)
-- Efectivo libre: $443.38 | en ordenes abiertas: $471.95 (9) | en posiciones: $154.30 (3)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 27.5 de 28 | corridas: 671
+- Capital inicial: $1,000.00 | valor actual: $1,046.72 | P&L: $+46.72 (+4.67%)
+- Efectivo libre: $445.39 | en ordenes abiertas: $469.94 (9) | en posiciones: $154.30 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1043 colocadas, 225 llenadas, 550 tocadas sin llenarse (sorteo 30%), 259 expiradas
+- Ordenes virtuales: 1046 colocadas, 225 llenadas, 550 tocadas sin llenarse (sorteo 30%), 262 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,15 +29,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.32 | 99.5c | 56.0c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
+| $51.32 | 99.5c | 55.1c | deportes_previo |  | Spread: FK Livyi Bereh (-2.5) |
 | $52.26 | 97.4c | 97.5c | deportes_previo |  | Spread: Odisha FC (-2.5) |
-| $50.71 | 98.4c | 98.2c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
+| $50.71 | 98.4c | 98.3c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11642 | abiertas: 295 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 11644 | abiertas: 335 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -45,11 +45,11 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 2196 | 98.52c | 98.68% | +0.16 pts | -0.31 a +0.64 | 29 |
 | deportes_previo | todas | 6346 | 98.31c | 98.42% | +0.11 pts | -0.18 a +0.41 | 113 |
 | deportes_previo | tocadas | 5226 | 98.27c | 98.32% | +0.05 pts | -0.29 a +0.39 | 98 |
-| otros_cierre | todas | 1921 | 98.91c | 99.53% | +0.63 pts | +0.32 a +0.93 | 9 |
+| otros_cierre | todas | 1923 | 98.91c | 99.53% | +0.63 pts | +0.32 a +0.93 | 9 |
 | otros_cierre | tocadas | 1181 | 98.71c | 99.24% | +0.53 pts | +0.03 a +1.02 | 9 |
 | post_fin_95_97 | todas | 190 | 95.88c | 94.21% | -1.67 pts | -5.00 a +1.66 | 11 |
 | post_fin_95_97 | tocadas | 163 | 95.92c | 93.25% | -2.67 pts | -6.53 a +1.19 | 11 |
-| TOTAL | todas | 11642 | 98.47c | 98.72% | +0.25 pts | +0.05 a +0.45 | 162 |
+| TOTAL | todas | 11644 | 98.47c | 98.72% | +0.25 pts | +0.05 a +0.45 | 162 |
 | TOTAL | tocadas | 8766 | 98.35c | 98.44% | +0.09 pts | -0.16 a +0.35 | 147 |
 
 Peores casos del registro sombra:
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 222 operaciones cerradas en 27.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 222 operaciones cerradas en 27.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
