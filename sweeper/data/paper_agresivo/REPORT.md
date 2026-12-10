@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.6 de 28 | corridas: 654
-- Capital inicial: $1,000.00 | valor actual: $1,071.03 | P&L: $+71.03 (+7.10%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $350.58 (7) | en posiciones: $742.60 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.7 de 28 | corridas: 655
+- Capital inicial: $1,000.00 | valor actual: $1,071.10 | P&L: $+71.10 (+7.11%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $336.68 (5) | en posiciones: $756.49 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1323 colocadas, 573 llenadas, 594 tocadas sin llenarse (sorteo 30%), 149 expiradas
+- Ordenes virtuales: 1324 colocadas, 574 llenadas, 594 tocadas sin llenarse (sorteo 30%), 151 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,33 +37,34 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.8c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
+| $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $107.09 | 99.8c | 99.1c | deportes_previo |  | South Carolina State Bulldogs vs. Colorado State Rams (W) |
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 75.4c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $87.92 | 97.9c | 75.5c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 95.5c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $106.29 | 99.2c | 99.9c | cripto_cierre |  | Will Bitcoin reach $55,000 on December 9? |
+| $13.90 | 97.9c | 97.9c | cripto_cierre |  | Solana Up or Down - December 9, 8:00PM-12:00AM ET |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36155 | abiertas: 2198 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36195 | abiertas: 2236 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9562 | 98.83c | 98.88% | +0.05 pts | -0.16 a +0.26 | 107 |
+| clima_cierre | todas | 9564 | 98.83c | 98.88% | +0.05 pts | -0.16 a +0.26 | 107 |
 | clima_cierre | tocadas | 8956 | 98.85c | 98.83% | -0.03 pts | -0.25 a +0.20 | 105 |
 | cripto_cierre | todas | 4312 | 98.49c | 97.87% | -0.62 pts | -1.05 a -0.20 | 92 |
 | cripto_cierre | tocadas | 3920 | 98.56c | 97.65% | -0.90 pts | -1.37 a -0.43 | 92 |
-| deportes_previo | todas | 17095 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 505 |
-| deportes_previo | tocadas | 16655 | 98.11c | 97.22% | -0.89 pts | -1.14 a -0.65 | 494 |
-| otros_cierre | todas | 4565 | 98.98c | 98.80% | -0.18 pts | -0.50 a +0.13 | 55 |
-| otros_cierre | tocadas | 4008 | 98.90c | 98.63% | -0.27 pts | -0.63 a +0.09 | 55 |
+| deportes_previo | todas | 17132 | 98.07c | 97.23% | -0.84 pts | -1.08 a -0.60 | 505 |
+| deportes_previo | tocadas | 16692 | 98.11c | 97.22% | -0.89 pts | -1.13 a -0.64 | 494 |
+| otros_cierre | todas | 4566 | 98.98c | 98.80% | -0.18 pts | -0.50 a +0.13 | 55 |
+| otros_cierre | tocadas | 4009 | 98.90c | 98.63% | -0.27 pts | -0.63 a +0.09 | 55 |
 | post_fin_90_97 | todas | 621 | 93.94c | 94.20% | +0.26 pts | -1.57 a +2.08 | 36 |
 | post_fin_90_97 | tocadas | 532 | 94.01c | 93.23% | -0.78 pts | -2.90 a +1.33 | 36 |
-| TOTAL | todas | 36155 | 98.36c | 97.89% | -0.48 pts | -0.63 a -0.33 | 795 |
-| TOTAL | tocadas | 34071 | 98.39c | 97.79% | -0.59 pts | -0.74 a -0.44 | 782 |
+| TOTAL | todas | 36195 | 98.36c | 97.89% | -0.48 pts | -0.62 a -0.33 | 795 |
+| TOTAL | tocadas | 34109 | 98.39c | 97.80% | -0.59 pts | -0.74 a -0.44 | 782 |
 
 Peores casos del registro sombra:
 
@@ -80,4 +81,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 564 operaciones cerradas en 26.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 564 operaciones cerradas en 26.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
