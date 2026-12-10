@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 27.1 de 28 | corridas: 667
-- Capital inicial: $1,000.00 | valor actual: $1,087.95 | P&L: $+87.95 (+8.79%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $337.35 (5) | en posiciones: $757.56 (10)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 27.2 de 28 | corridas: 668
+- Capital inicial: $1,000.00 | valor actual: $1,088.36 | P&L: $+88.36 (+8.84%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $321.15 (4) | en posiciones: $773.76 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1340 colocadas, 578 llenadas, 604 tocadas sin llenarse (sorteo 30%), 153 expiradas
+- Ordenes virtuales: 1342 colocadas, 579 llenadas, 604 tocadas sin llenarse (sorteo 30%), 155 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,32 +39,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 96.6c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $87.92 | 97.9c | 97.0c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 96.5c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $14.15 | 98.8c | 99.3c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
+| $14.15 | 98.8c | 99.2c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
 | $108.74 | 98.3c | 95.0c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-3.5) |
 | $105.47 | 98.4c | 98.0c | deportes_previo |  | Spread: Al Khaleej Saudi Club (-3.5) |
+| $16.20 | 97.6c | 97.6c | cripto_cierre |  | Will the price of Bitcoin be less than $46,000 on December 10? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36610 | abiertas: 2435 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36713 | abiertas: 2461 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9695 | 98.83c | 98.88% | +0.05 pts | -0.16 a +0.26 | 109 |
-| clima_cierre | tocadas | 9082 | 98.85c | 98.82% | -0.03 pts | -0.25 a +0.19 | 107 |
-| cripto_cierre | todas | 4373 | 98.49c | 97.90% | -0.59 pts | -1.01 a -0.17 | 92 |
-| cripto_cierre | tocadas | 3976 | 98.55c | 97.69% | -0.86 pts | -1.33 a -0.40 | 92 |
-| deportes_previo | todas | 17286 | 98.07c | 97.20% | -0.87 pts | -1.11 a -0.63 | 517 |
-| deportes_previo | tocadas | 16844 | 98.11c | 97.19% | -0.92 pts | -1.16 a -0.67 | 506 |
-| otros_cierre | todas | 4635 | 98.98c | 98.81% | -0.17 pts | -0.48 a +0.14 | 55 |
-| otros_cierre | tocadas | 4074 | 98.91c | 98.65% | -0.26 pts | -0.61 a +0.09 | 55 |
+| clima_cierre | todas | 9774 | 98.82c | 98.87% | +0.05 pts | -0.16 a +0.26 | 110 |
+| clima_cierre | tocadas | 9158 | 98.85c | 98.82% | -0.03 pts | -0.25 a +0.19 | 108 |
+| cripto_cierre | todas | 4378 | 98.49c | 97.90% | -0.59 pts | -1.01 a -0.17 | 92 |
+| cripto_cierre | tocadas | 3981 | 98.55c | 97.69% | -0.86 pts | -1.33 a -0.40 | 92 |
+| deportes_previo | todas | 17301 | 98.07c | 97.20% | -0.87 pts | -1.11 a -0.63 | 517 |
+| deportes_previo | tocadas | 16859 | 98.11c | 97.19% | -0.92 pts | -1.16 a -0.67 | 506 |
+| otros_cierre | todas | 4639 | 98.98c | 98.81% | -0.17 pts | -0.48 a +0.14 | 55 |
+| otros_cierre | tocadas | 4078 | 98.91c | 98.65% | -0.26 pts | -0.61 a +0.09 | 55 |
 | post_fin_90_97 | todas | 621 | 93.94c | 94.20% | +0.26 pts | -1.57 a +2.08 | 36 |
 | post_fin_90_97 | tocadas | 532 | 94.01c | 93.23% | -0.78 pts | -2.90 a +1.33 | 36 |
-| TOTAL | todas | 36610 | 98.37c | 97.88% | -0.49 pts | -0.63 a -0.34 | 809 |
-| TOTAL | tocadas | 34508 | 98.39c | 97.79% | -0.60 pts | -0.75 a -0.45 | 796 |
+| TOTAL | todas | 36713 | 98.37c | 97.88% | -0.48 pts | -0.63 a -0.34 | 810 |
+| TOTAL | tocadas | 34608 | 98.39c | 97.79% | -0.60 pts | -0.75 a -0.44 | 797 |
 
 Peores casos del registro sombra:
 
@@ -81,4 +82,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 568 operaciones cerradas en 27.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 568 operaciones cerradas en 27.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

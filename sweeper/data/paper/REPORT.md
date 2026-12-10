@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 28.7 de 28 | corridas: 704
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 28.8 de 28 | corridas: 705
 - Capital inicial: $1,000.00 | valor actual: $1,061.43 | P&L: $+61.43 (+6.14%)
 - Efectivo libre: $1,027.20 | en ordenes abiertas: $0.00 (0) | en posiciones: $51.32 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
