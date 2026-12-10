@@ -1,30 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 919.9307,
+ "cash": 1027.2012,
  "started": "2026-11-11T22:05:26Z",
- "orders": [
-  {
-   "oid": "7340231-1796853663",
-   "id": "7340231",
-   "q": "Will J.M.W. Turner's “Rome, from Mount Aventine” sell for less than £50m at auction?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1457624",
-   "side": 0,
-   "token": "69822372242760225394822128466364624349477150055596681931501297363658120402227",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.9955,
-   "bid": 0.991,
-   "ask": 1,
-   "shares": 53.1827,
-   "cost": 52.9168,
-   "ts": 1796853663.672205,
-   "end_ts": 1796878740.0,
-   "hours": 6.97,
-   "liq": 1167
-  }
- ],
+ "orders": [],
  "positions": [
   {
    "oid": "3013086-1796180466",
@@ -49,31 +27,6 @@
    "fill_ts": 1796205671.238851,
    "mark": 0.678,
    "stuck": true,
-   "disputed": false
-  },
-  {
-   "oid": "7653663-1796832070",
-   "id": "7653663",
-   "q": "Will the highest temperature in Los Angeles be between 78-79°F on December 9?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1522043",
-   "side": 1,
-   "token": "910500449526797933997364466746920858118614943008427958297919955448268589057",
-   "px": 0.968,
-   "tick": 0.001,
-   "mid": 0.968,
-   "bid": 0.963,
-   "ask": 0.973,
-   "shares": 54.3537,
-   "cost": 52.6144,
-   "ts": 1796832070.435284,
-   "end_ts": 1796817600.0,
-   "hours": -4.02,
-   "liq": 1245,
-   "fill_ts": 1796835674.836589,
-   "mark": 0.9985,
-   "stuck": false,
    "disputed": false
   }
  ],
@@ -6943,6 +6896,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-10T05:45:10Z",
    "days": 0.45
+  },
+  {
+   "oid": "7653663-1796832070",
+   "id": "7653663",
+   "q": "Will the highest temperature in Los Angeles be between 78-79°F on December 9?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1522043",
+   "side": 1,
+   "token": "910500449526797933997364466746920858118614943008427958297919955448268589057",
+   "px": 0.968,
+   "tick": 0.001,
+   "mid": 0.968,
+   "bid": 0.963,
+   "ask": 0.973,
+   "shares": 54.3537,
+   "cost": 52.6144,
+   "ts": 1796832070.435284,
+   "end_ts": 1796817600.0,
+   "hours": -4.02,
+   "liq": 1245,
+   "fill_ts": 1796835674.836589,
+   "mark": 0.9985,
+   "stuck": false,
+   "disputed": false,
+   "payout": 54.3537,
+   "pnl": 1.7393,
+   "result": 1.0,
+   "closed_ts": "2026-12-10T10:01:08Z",
+   "days": 0.71
   }
  ],
  "runs": [
@@ -16002,13 +15985,26 @@
    "placed": 0,
    "shadow_open": 142,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-10T10:01:08Z",
+   "equity": 1062.17,
+   "cash": 1027.2,
+   "orders": 0,
+   "positions": 1,
+   "closed": 232,
+   "scanned": 0,
+   "candidates": 0,
+   "placed": 0,
+   "shadow_open": 137,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
   "placed": 1069,
   "filled": 233,
-  "expired": 274,
+  "expired": 275,
   "touched_not_filled": 561
  },
  "shadow": [
@@ -16975,19 +16971,6 @@
    "touched": 1
   },
   {
-   "id": "7653663",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "910500449526797933997364466746920858118614943008427958297919955448268589057",
-   "px": 0.968,
-   "tick": 0.001,
-   "ts": 1796828475,
-   "end_ts": 1796817600,
-   "q": "Will the highest temperature in Los Angeles be between 78-79°F on December 9?",
-   "touched": 1
-  },
-  {
    "id": "2977696",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -17768,58 +17751,6 @@
    "touched": 1
   },
   {
-   "id": "7340231",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "69822372242760225394822128466364624349477150055596681931501297363658120402227",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796853663,
-   "end_ts": 1796878740,
-   "q": "Will J.M.W. Turner's “Rome, from Mount Aventine” sell for less than £50m at auction?",
-   "touched": null
-  },
-  {
-   "id": "7340241",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "45768551630390219073956021919218336684165569361050905772194177688985410755412",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1796853663,
-   "end_ts": 1796878740,
-   "q": "Will J.M.W. Turner's “Rome, from Mount Aventine” sell for between £50m and £55m at auction",
-   "touched": null
-  },
-  {
-   "id": "7340245",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "45174739748547864524889876757973151806954894542126653149228361745335093218303",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1796853663,
-   "end_ts": 1796878740,
-   "q": "Will J.M.W. Turner's “Rome, from Mount Aventine” sell for between £55m and £60m at auction",
-   "touched": null
-  },
-  {
-   "id": "7404129",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84550917882379247542481441715164456020745607670362976358624366690745678759039",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1796853663,
-   "end_ts": 1796878740,
-   "q": "Will the next Claude Opus model (5.6+) be released on December 9, 2026?",
-   "touched": null
-  },
-  {
    "id": "7487897",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -17830,7 +17761,7 @@
    "ts": 1796853663,
    "end_ts": 1796932800,
    "q": "AFC Bournemouth vs. FC Viktoria Plzeň: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7705115",
@@ -17843,7 +17774,7 @@
    "ts": 1796853663,
    "end_ts": 1796947200,
    "q": "OG Anunoby: Assists O/U 1.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7364018",
@@ -17856,7 +17787,7 @@
    "ts": 1796853663,
    "end_ts": 1796958000,
    "q": "Southern Jaguars vs. Washington Huskies (W)",
-   "touched": null
+   "touched": 1
   }
  ]
 }

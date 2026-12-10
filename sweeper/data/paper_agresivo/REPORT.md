@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.8 de 28 | corridas: 660
-- Capital inicial: $1,000.00 | valor actual: $1,091.79 | P&L: $+91.79 (+9.18%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.9 de 28 | corridas: 661
+- Capital inicial: $1,000.00 | valor actual: $1,092.24 | P&L: $+92.24 (+9.22%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $551.19 (7) | en posiciones: $543.36 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1333 colocadas, 575 llenadas, 599 tocadas sin llenarse (sorteo 30%), 152 expiradas
+- Ordenes virtuales: 1334 colocadas, 575 llenadas, 600 tocadas sin llenarse (sorteo 30%), 152 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,30 +39,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 97.2c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $87.92 | 97.9c | 97.4c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 96.0c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $14.15 | 98.8c | 96.6c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
+| $14.15 | 98.8c | 98.8c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36378 | abiertas: 2189 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36447 | abiertas: 2142 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9644 | 98.83c | 98.89% | +0.06 pts | -0.14 a +0.27 | 107 |
-| clima_cierre | tocadas | 9031 | 98.85c | 98.84% | -0.02 pts | -0.23 a +0.20 | 105 |
-| cripto_cierre | todas | 4346 | 98.49c | 97.88% | -0.61 pts | -1.03 a -0.18 | 92 |
-| cripto_cierre | tocadas | 3953 | 98.56c | 97.67% | -0.88 pts | -1.35 a -0.42 | 92 |
-| deportes_previo | todas | 17195 | 98.07c | 97.20% | -0.87 pts | -1.12 a -0.63 | 515 |
-| deportes_previo | tocadas | 16755 | 98.11c | 97.19% | -0.92 pts | -1.16 a -0.68 | 504 |
-| otros_cierre | todas | 4572 | 98.98c | 98.80% | -0.18 pts | -0.49 a +0.14 | 55 |
-| otros_cierre | tocadas | 4014 | 98.90c | 98.63% | -0.27 pts | -0.63 a +0.09 | 55 |
+| clima_cierre | todas | 9662 | 98.83c | 98.88% | +0.06 pts | -0.15 a +0.26 | 108 |
+| clima_cierre | tocadas | 9049 | 98.85c | 98.83% | -0.02 pts | -0.24 a +0.20 | 106 |
+| cripto_cierre | todas | 4348 | 98.49c | 97.88% | -0.61 pts | -1.03 a -0.18 | 92 |
+| cripto_cierre | tocadas | 3955 | 98.56c | 97.67% | -0.88 pts | -1.35 a -0.42 | 92 |
+| deportes_previo | todas | 17208 | 98.07c | 97.20% | -0.87 pts | -1.11 a -0.63 | 515 |
+| deportes_previo | tocadas | 16768 | 98.11c | 97.19% | -0.92 pts | -1.16 a -0.67 | 504 |
+| otros_cierre | todas | 4608 | 98.98c | 98.81% | -0.17 pts | -0.49 a +0.14 | 55 |
+| otros_cierre | tocadas | 4048 | 98.91c | 98.64% | -0.27 pts | -0.62 a +0.09 | 55 |
 | post_fin_90_97 | todas | 621 | 93.94c | 94.20% | +0.26 pts | -1.57 a +2.08 | 36 |
 | post_fin_90_97 | tocadas | 532 | 94.01c | 93.23% | -0.78 pts | -2.90 a +1.33 | 36 |
-| TOTAL | todas | 36378 | 98.36c | 97.88% | -0.49 pts | -0.63 a -0.34 | 805 |
-| TOTAL | tocadas | 34285 | 98.39c | 97.79% | -0.60 pts | -0.75 a -0.45 | 792 |
+| TOTAL | todas | 36447 | 98.37c | 97.88% | -0.49 pts | -0.63 a -0.34 | 806 |
+| TOTAL | tocadas | 34352 | 98.39c | 97.79% | -0.60 pts | -0.75 a -0.45 | 793 |
 
 Peores casos del registro sombra:
 
@@ -79,4 +79,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 567 operaciones cerradas en 26.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 567 operaciones cerradas en 26.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
