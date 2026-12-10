@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 27.4 de 28 | corridas: 674
-- Capital inicial: $1,000.00 | valor actual: $1,096.64 | P&L: $+96.64 (+9.66%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 27.4 de 28 | corridas: 675
+- Capital inicial: $1,000.00 | valor actual: $1,096.82 | P&L: $+96.82 (+9.68%)
 - Efectivo libre: $3.51 | en ordenes abiertas: $442.42 (5) | en posiciones: $652.98 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1349 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 155 expiradas
@@ -40,7 +40,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.0c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 96.2c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 96.9c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $14.15 | 98.8c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
 | $11.49 | 98.2c | 98.7c | deportes_previo |  | Spread: HNK Hajduk Split (-3.5) |
 | $98.13 | 98.1c | 98.2c | deportes_previo |  | HNK Hajduk Split vs. FC Nordsjælland: O/U 6.5 |
@@ -49,7 +49,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36961 | abiertas: 2599 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36961 | abiertas: 2614 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
