@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.4 de 28 | corridas: 649
-- Capital inicial: $1,000.00 | valor actual: $1,069.66 | P&L: $+69.66 (+6.97%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $348.61 (6) | en posiciones: $744.45 (9)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.4 de 28 | corridas: 650
+- Capital inicial: $1,000.00 | valor actual: $1,070.90 | P&L: $+70.90 (+7.09%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $348.61 (6) | en posiciones: $744.45 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1316 colocadas, 572 llenadas, 589 tocadas sin llenarse (sorteo 30%), 149 expiradas
+- Ordenes virtuales: 1318 colocadas, 572 llenadas, 591 tocadas sin llenarse (sorteo 30%), 149 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,32 +38,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.48 | 99.8c | 99.8c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
-| $108.95 | 99.9c | 99.9c | cripto_cierre |  | Natural Gas (NG) Up or Down on December 9? |
-| $106.29 | 99.8c | 98.8c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 74.2c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 98.3c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $108.95 | 99.9c | 100.0c | cripto_cierre |  | Natural Gas (NG) Up or Down on December 9? |
+| $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
+| $87.92 | 97.9c | 75.1c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 95.5c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $106.29 | 99.2c | 99.3c | cripto_cierre |  | Will Bitcoin reach $55,000 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 35899 | abiertas: 2274 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 35943 | abiertas: 2257 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9462 | 98.83c | 98.88% | +0.05 pts | -0.16 a +0.26 | 106 |
-| clima_cierre | tocadas | 8861 | 98.85c | 98.83% | -0.03 pts | -0.25 a +0.20 | 104 |
-| cripto_cierre | todas | 4292 | 98.49c | 97.90% | -0.59 pts | -1.02 a -0.16 | 90 |
-| cripto_cierre | tocadas | 3912 | 98.56c | 97.70% | -0.86 pts | -1.33 a -0.39 | 90 |
-| deportes_previo | todas | 16998 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 503 |
-| deportes_previo | tocadas | 16565 | 98.11c | 97.21% | -0.89 pts | -1.14 a -0.65 | 492 |
+| clima_cierre | todas | 9492 | 98.83c | 98.88% | +0.06 pts | -0.15 a +0.27 | 106 |
+| clima_cierre | tocadas | 8889 | 98.85c | 98.83% | -0.02 pts | -0.24 a +0.20 | 104 |
+| cripto_cierre | todas | 4293 | 98.49c | 97.90% | -0.59 pts | -1.02 a -0.16 | 90 |
+| cripto_cierre | tocadas | 3913 | 98.56c | 97.70% | -0.86 pts | -1.32 a -0.39 | 90 |
+| deportes_previo | todas | 17011 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 503 |
+| deportes_previo | tocadas | 16578 | 98.11c | 97.22% | -0.89 pts | -1.14 a -0.65 | 492 |
 | otros_cierre | todas | 4526 | 98.98c | 98.81% | -0.17 pts | -0.49 a +0.14 | 54 |
 | otros_cierre | tocadas | 3977 | 98.90c | 98.64% | -0.26 pts | -0.62 a +0.10 | 54 |
 | post_fin_90_97 | todas | 621 | 93.94c | 94.20% | +0.26 pts | -1.57 a +2.08 | 36 |
 | post_fin_90_97 | tocadas | 532 | 94.01c | 93.23% | -0.78 pts | -2.90 a +1.33 | 36 |
-| TOTAL | todas | 35899 | 98.36c | 97.89% | -0.48 pts | -0.62 a -0.33 | 789 |
-| TOTAL | tocadas | 33847 | 98.38c | 97.80% | -0.59 pts | -0.74 a -0.43 | 776 |
+| TOTAL | todas | 35943 | 98.36c | 97.89% | -0.47 pts | -0.62 a -0.33 | 789 |
+| TOTAL | tocadas | 33889 | 98.38c | 97.80% | -0.58 pts | -0.74 a -0.43 | 776 |
 
 Peores casos del registro sombra:
 
