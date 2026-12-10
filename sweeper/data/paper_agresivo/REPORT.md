@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 27.3 de 28 | corridas: 671
-- Capital inicial: $1,000.00 | valor actual: $1,096.15 | P&L: $+96.15 (+9.62%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 27.3 de 28 | corridas: 672
+- Capital inicial: $1,000.00 | valor actual: $1,096.63 | P&L: $+96.63 (+9.66%)
 - Efectivo libre: $3.51 | en ordenes abiertas: $442.42 (5) | en posiciones: $652.98 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1349 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 155 expiradas
@@ -40,16 +40,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.0c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 96.9c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 96.0c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $14.15 | 98.8c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
 | $11.49 | 98.2c | 98.7c | deportes_previo |  | Spread: HNK Hajduk Split (-3.5) |
-| $98.13 | 98.1c | 97.5c | deportes_previo |  | HNK Hajduk Split vs. FC Nordsjælland: O/U 6.5 |
+| $98.13 | 98.1c | 98.2c | deportes_previo |  | HNK Hajduk Split vs. FC Nordsjælland: O/U 6.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36838 | abiertas: 2562 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36843 | abiertas: 2626 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -57,14 +57,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 9179 | 98.85c | 98.82% | -0.03 pts | -0.25 a +0.19 | 108 |
 | cripto_cierre | todas | 4454 | 98.48c | 97.93% | -0.55 pts | -0.97 a -0.13 | 92 |
 | cripto_cierre | tocadas | 4054 | 98.55c | 97.73% | -0.82 pts | -1.27 a -0.36 | 92 |
-| deportes_previo | todas | 17325 | 98.07c | 97.20% | -0.87 pts | -1.11 a -0.63 | 518 |
-| deportes_previo | tocadas | 16882 | 98.11c | 97.19% | -0.92 pts | -1.16 a -0.67 | 507 |
-| otros_cierre | todas | 4641 | 98.98c | 98.81% | -0.17 pts | -0.48 a +0.14 | 55 |
-| otros_cierre | tocadas | 4080 | 98.91c | 98.65% | -0.26 pts | -0.61 a +0.09 | 55 |
+| deportes_previo | todas | 17326 | 98.07c | 97.20% | -0.87 pts | -1.11 a -0.63 | 518 |
+| deportes_previo | tocadas | 16883 | 98.11c | 97.19% | -0.92 pts | -1.16 a -0.67 | 507 |
+| otros_cierre | todas | 4645 | 98.98c | 98.82% | -0.17 pts | -0.48 a +0.14 | 55 |
+| otros_cierre | tocadas | 4084 | 98.91c | 98.65% | -0.26 pts | -0.61 a +0.09 | 55 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 36838 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.33 | 811 |
-| TOTAL | tocadas | 34728 | 98.39c | 97.80% | -0.59 pts | -0.74 a -0.44 | 798 |
+| TOTAL | todas | 36843 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.33 | 811 |
+| TOTAL | tocadas | 34733 | 98.39c | 97.80% | -0.59 pts | -0.74 a -0.44 | 798 |
 
 Peores casos del registro sombra:
 
