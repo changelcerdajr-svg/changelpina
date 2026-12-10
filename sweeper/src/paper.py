@@ -16,7 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 from fetch_backtest import get, category, G, C
 
-PROFILE = os.environ.get("PROFILE", "base")   # "base" (el del plan) o "agresivo" (experimento de comparacion)
+PROFILE = os.environ.get("PROFILE", "base")   # "base" (el del plan), "agresivo" u "optimo" (mes 2)
 
 CAPITAL0 = 1000.0          # capital virtual
 MAX_MARKET = 0.05          # 5% del capital por mercado
@@ -60,11 +60,40 @@ if PROFILE == "agresivo":
         ("post_fin_90_97", {"clima", "deportes", "otros", "cripto"}, (-24.0, -3.0), (0.90, 0.97)),
     ]
 
+if PROFILE == "optimo":
+    # Disenado con el mes 1 (registro sombra de base y agresivo, ~43,000 oportunidades tocadas):
+    # - Pujar al punto medio: las mismas oportunidades compradas casi al ask perdieron ~0.7 pts mas.
+    # - Solo <=24h antes del fin: de 24 a 72h salio negativo en los dos perfiles.
+    # - Solo 97c o mas: la banda 95-97c salio negativa en los dos.
+    # - Sin la regla de "fecha de fin pasada": perdio en vivo en los dos perfiles.
+    # - Deportes solo "quien gana/empate": spreads y over/under salieron negativos o en cero, y ahi
+    #   estuvieron casi todas las perdidas del mes (Cruz Azul, Kuwait, Pendikspor, O/U...).
+    # - Clima entra a prueba: en el backtest era de lo mejor y en vivo dio ~0 aun pujando casi al ask.
+    # El tamano y los limites de riesgo son los del perfil base. Es una hipotesis para el mes 2, no algo probado.
+    DIR = "data/paper_optimo"
+    RULES = [
+        ("cripto_cierre", {"cripto"}, (0.0, 24.0), (0.97, 0.9995)),
+        ("otros_cierre", {"otros"}, (0.0, 24.0), (0.97, 0.9995)),
+        ("deportes_ganador", {"deportes"}, (6.0, 24.0), (0.97, 0.9995), "solo_ganador"),
+        ("clima_cierre", {"clima"}, (6.0, 24.0), (0.97, 0.9995)),
+    ]
+
+# Permite correr un perfil en otra carpeta (por ejemplo, un mes nuevo) sin tocar la del mes anterior.
+DIR = os.environ.get("PAPER_DIR", DIR)
+
 STATE = f"{DIR}/state.json"
 LOG = f"{DIR}/log.jsonl"
 REPORT = f"{DIR}/REPORT.md"
 SHADOW_CSV = f"{DIR}/shadow_closed.csv"   # todas las oportunidades ya resueltas (sin limite de capital)
 SHADOW_HDR = ["id", "rule", "cat", "px", "touched", "result", "ts", "end_ts", "closed_ts", "q"]
+
+
+def solo_ganador(q):
+    """True para mercados deportivos de "quien gana" o empate; False para spreads, over/under y submercados."""
+    return not re.search(r"spread|handicap|o/u|over/under|\btotal|both teams|to score|first|exact score|half|corners|cards", q.lower())
+
+
+FILTERS = {"solo_ganador": solo_ganador}
 
 
 def cat2(cat, q):
@@ -148,7 +177,9 @@ def match_rule(m, now):
     if ask - bid > MAX_SPREAD:
         return None
     cat = cat2(category(m), q)
-    for name, cats, (h0, h1), (p0, p1) in RULES:
+    for name, cats, (h0, h1), (p0, p1), *extra in RULES:
+        if extra and not FILTERS[extra[0]](q):
+            continue
         if cat in cats and h0 < h <= h1 and p0 <= mid < p1:
             tick = float(m.get("orderPriceMinTickSize") or 0.001)
             px = math.floor((ask - tick if BID_AT_ASK else mid) / tick + 1e-9) * tick

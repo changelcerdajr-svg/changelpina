@@ -167,3 +167,23 @@ Para que funcione, en Settings del repo:
 
 Se puede correr a mano desde la pestaña Actions con "Run workflow". Para apagarlo:
 Actions → Sweeper papel → "..." → Disable workflow.
+
+## Mes 2 (desde el 10 de diciembre de 2026)
+
+El mes 1 terminó: base +6.1% y agresivo +9.7% en la cartera, pero el registro sombra dio +0.10 pts
+(no concluyente) para el base y -0.59 pts (negativo) para el agresivo. Sus carpetas (`data/paper`,
+`data/paper_agresivo`) siguen corriendo solo para liquidar lo que les quedó abierto.
+
+El mes 2 corre tres perfiles desde cero, cada uno con $1,000 virtuales, en `data/mes2/`:
+
+- **base** y **agresivo**: exactamente las mismas reglas del mes 1.
+- **optimo**: diseñado con el registro sombra del mes 1 (~43,000 oportunidades tocadas). Puja al
+  punto medio, solo 97c o más, solo hasta 24 h antes del cierre, sin la regla de "fecha de fin
+  pasada", deportes solo en mercados de quién gana o empate (sin spreads ni over/under) y clima a
+  prueba. Mismo tamaño y límites que el base. Sobre los datos del mes 1 esas reglas dan +0.44 pts
+  contra +0.10 del base, pero es dentro de la misma muestra con la que se eligieron: el mes 2 es la
+  prueba real.
+
+Los tres comparten el mismo simulador (incluido el sorteo del 30%), así que la comparación es justa.
+Ojo: como una orden que pierde el sorteo puede volver a ponerse en la siguiente corrida, el llenado
+efectivo por mercado sale más alto que 30% (36% en el base del mes 1, 57% en el agresivo).
