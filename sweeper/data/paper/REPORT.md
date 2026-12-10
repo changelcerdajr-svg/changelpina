@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 29.0 de 28 | corridas: 710
-- Capital inicial: $1,000.00 | valor actual: $1,061.43 | P&L: $+61.43 (+6.14%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 29.0 de 28 | corridas: 711
+- Capital inicial: $1,000.00 | valor actual: $1,055.52 | P&L: $+55.52 (+5.55%)
 - Efectivo libre: $1,027.20 | en ordenes abiertas: $0.00 (0) | en posiciones: $51.32 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
 - Ordenes virtuales: 1069 colocadas, 233 llenadas, 561 tocadas sin llenarse (sorteo 30%), 275 expiradas
@@ -29,7 +29,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.32 | 99.5c | 66.3c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
+| $51.32 | 99.5c | 54.9c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
@@ -65,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.68 pts por dolar invertido y +6.14% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.68 pts por dolar invertido y +5.55% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
