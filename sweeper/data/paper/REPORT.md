@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 28.1 de 28 | corridas: 687
-- Capital inicial: $1,000.00 | valor actual: $1,059.89 | P&L: $+59.89 (+5.99%)
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 28.1 de 28 | corridas: 688
+- Capital inicial: $1,000.00 | valor actual: $1,060.00 | P&L: $+60.00 (+6.00%)
 - Efectivo libre: $550.83 | en ordenes abiertas: $368.78 (7) | en posiciones: $156.54 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
 - Ordenes virtuales: 1069 colocadas, 233 llenadas, 560 tocadas sin llenarse (sorteo 30%), 269 expiradas
@@ -31,26 +31,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.32 | 99.5c | 64.1c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
 | $52.61 | 96.8c | 99.9c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 78-79°F on December 9? |
-| $52.60 | 98.8c | 99.5c | cripto_cierre |  | Will Bitcoin dip to $44,000 on December 9? |
+| $52.60 | 98.8c | 99.7c | cripto_cierre |  | Will Bitcoin dip to $44,000 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11842 | abiertas: 336 | abiertas mas de 7 dias despues de su fecha de fin: 8
+- Resueltas: 11843 | abiertas: 335 | abiertas mas de 7 dias despues de su fecha de fin: 8
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3251 | 98.69c | 99.11% | +0.42 pts | +0.10 a +0.74 | 29 |
 | cripto_cierre | tocadas | 2220 | 98.51c | 98.69% | +0.18 pts | -0.29 a +0.65 | 29 |
-| deportes_previo | todas | 6465 | 98.31c | 98.42% | +0.11 pts | -0.18 a +0.40 | 115 |
-| deportes_previo | tocadas | 5321 | 98.27c | 98.31% | +0.04 pts | -0.30 a +0.38 | 100 |
+| deportes_previo | todas | 6466 | 98.31c | 98.42% | +0.11 pts | -0.18 a +0.40 | 115 |
+| deportes_previo | tocadas | 5322 | 98.27c | 98.31% | +0.04 pts | -0.30 a +0.38 | 100 |
 | otros_cierre | todas | 1936 | 98.91c | 99.54% | +0.63 pts | +0.32 a +0.93 | 9 |
 | otros_cierre | tocadas | 1186 | 98.71c | 99.24% | +0.53 pts | +0.04 a +1.03 | 9 |
 | post_fin_95_97 | todas | 190 | 95.88c | 94.21% | -1.67 pts | -5.00 a +1.66 | 11 |
 | post_fin_95_97 | tocadas | 163 | 95.92c | 93.25% | -2.67 pts | -6.53 a +1.19 | 11 |
-| TOTAL | todas | 11842 | 98.47c | 98.72% | +0.25 pts | +0.06 a +0.45 | 164 |
-| TOTAL | tocadas | 8890 | 98.35c | 98.44% | +0.09 pts | -0.16 a +0.34 | 149 |
+| TOTAL | todas | 11843 | 98.47c | 98.72% | +0.25 pts | +0.06 a +0.45 | 164 |
+| TOTAL | tocadas | 8891 | 98.35c | 98.44% | +0.09 pts | -0.16 a +0.34 | 149 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.66 pts por dolar invertido y +5.99% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.66 pts por dolar invertido y +6.00% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
