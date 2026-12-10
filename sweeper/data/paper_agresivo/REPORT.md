@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.7 de 28 | corridas: 656
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.7 de 28 | corridas: 657
 - Capital inicial: $1,000.00 | valor actual: $1,072.52 | P&L: $+72.52 (+7.25%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $565.33 (8) | en posiciones: $529.21 (7)
+- Efectivo libre: $0.00 | en ordenes abiertas: $551.19 (7) | en posiciones: $543.36 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1327 colocadas, 574 llenadas, 594 tocadas sin llenarse (sorteo 30%), 151 expiradas
+- Ordenes virtuales: 1329 colocadas, 575 llenadas, 596 tocadas sin llenarse (sorteo 30%), 151 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -41,12 +41,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 75.5c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 95.5c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $14.15 | 98.8c | 98.8c | clima_cierre |  | Will the highest temperature in Warsaw be 5°C on December 10? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36251 | abiertas: 2228 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36253 | abiertas: 2243 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -54,14 +55,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 8969 | 98.85c | 98.83% | -0.02 pts | -0.24 a +0.20 | 105 |
 | cripto_cierre | todas | 4312 | 98.49c | 97.87% | -0.62 pts | -1.05 a -0.20 | 92 |
 | cripto_cierre | tocadas | 3920 | 98.56c | 97.65% | -0.90 pts | -1.37 a -0.43 | 92 |
-| deportes_previo | todas | 17174 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 508 |
-| deportes_previo | tocadas | 16734 | 98.11c | 97.21% | -0.90 pts | -1.14 a -0.65 | 497 |
+| deportes_previo | todas | 17176 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 508 |
+| deportes_previo | tocadas | 16736 | 98.11c | 97.21% | -0.90 pts | -1.14 a -0.65 | 497 |
 | otros_cierre | todas | 4566 | 98.98c | 98.80% | -0.18 pts | -0.50 a +0.13 | 55 |
 | otros_cierre | tocadas | 4009 | 98.90c | 98.63% | -0.27 pts | -0.63 a +0.09 | 55 |
 | post_fin_90_97 | todas | 621 | 93.94c | 94.20% | +0.26 pts | -1.57 a +2.08 | 36 |
 | post_fin_90_97 | tocadas | 532 | 94.01c | 93.23% | -0.78 pts | -2.90 a +1.33 | 36 |
-| TOTAL | todas | 36251 | 98.36c | 97.88% | -0.48 pts | -0.63 a -0.34 | 798 |
-| TOTAL | tocadas | 34164 | 98.39c | 97.79% | -0.59 pts | -0.75 a -0.44 | 785 |
+| TOTAL | todas | 36253 | 98.36c | 97.88% | -0.48 pts | -0.63 a -0.34 | 798 |
+| TOTAL | tocadas | 34166 | 98.38c | 97.79% | -0.59 pts | -0.75 a -0.44 | 785 |
 
 Peores casos del registro sombra:
 
