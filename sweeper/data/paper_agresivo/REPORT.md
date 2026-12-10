@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.6 de 28 | corridas: 653
-- Capital inicial: $1,000.00 | valor actual: $1,071.06 | P&L: $+71.06 (+7.11%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 26.6 de 28 | corridas: 654
+- Capital inicial: $1,000.00 | valor actual: $1,071.03 | P&L: $+71.03 (+7.10%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $350.58 (7) | en posiciones: $742.60 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 1322 colocadas, 573 llenadas, 593 tocadas sin llenarse (sorteo 30%), 149 expiradas
+- Ordenes virtuales: 1323 colocadas, 573 llenadas, 594 tocadas sin llenarse (sorteo 30%), 149 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -41,29 +41,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $107.09 | 99.8c | 99.1c | deportes_previo |  | South Carolina State Bulldogs vs. Colorado State Rams (W) |
 | $106.29 | 99.8c | 99.9c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 75.4c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 95.7c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 95.5c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $106.29 | 99.2c | 99.9c | cripto_cierre |  | Will Bitcoin reach $55,000 on December 9? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 36075 | abiertas: 2228 | abiertas mas de 7 dias despues de su fecha de fin: 13
+- Resueltas: 36155 | abiertas: 2198 | abiertas mas de 7 dias despues de su fecha de fin: 13
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 9535 | 98.83c | 98.88% | +0.05 pts | -0.16 a +0.26 | 107 |
-| clima_cierre | tocadas | 8929 | 98.85c | 98.82% | -0.03 pts | -0.25 a +0.19 | 105 |
-| cripto_cierre | todas | 4310 | 98.49c | 97.91% | -0.58 pts | -1.01 a -0.16 | 90 |
-| cripto_cierre | tocadas | 3918 | 98.56c | 97.70% | -0.85 pts | -1.32 a -0.39 | 90 |
-| deportes_previo | todas | 17082 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 505 |
-| deportes_previo | tocadas | 16646 | 98.11c | 97.22% | -0.89 pts | -1.14 a -0.65 | 494 |
-| otros_cierre | todas | 4527 | 98.98c | 98.81% | -0.17 pts | -0.49 a +0.14 | 54 |
-| otros_cierre | tocadas | 3978 | 98.91c | 98.64% | -0.26 pts | -0.62 a +0.10 | 54 |
+| clima_cierre | todas | 9562 | 98.83c | 98.88% | +0.05 pts | -0.16 a +0.26 | 107 |
+| clima_cierre | tocadas | 8956 | 98.85c | 98.83% | -0.03 pts | -0.25 a +0.20 | 105 |
+| cripto_cierre | todas | 4312 | 98.49c | 97.87% | -0.62 pts | -1.05 a -0.20 | 92 |
+| cripto_cierre | tocadas | 3920 | 98.56c | 97.65% | -0.90 pts | -1.37 a -0.43 | 92 |
+| deportes_previo | todas | 17095 | 98.07c | 97.22% | -0.85 pts | -1.09 a -0.61 | 505 |
+| deportes_previo | tocadas | 16655 | 98.11c | 97.22% | -0.89 pts | -1.14 a -0.65 | 494 |
+| otros_cierre | todas | 4565 | 98.98c | 98.80% | -0.18 pts | -0.50 a +0.13 | 55 |
+| otros_cierre | tocadas | 4008 | 98.90c | 98.63% | -0.27 pts | -0.63 a +0.09 | 55 |
 | post_fin_90_97 | todas | 621 | 93.94c | 94.20% | +0.26 pts | -1.57 a +2.08 | 36 |
 | post_fin_90_97 | tocadas | 532 | 94.01c | 93.23% | -0.78 pts | -2.90 a +1.33 | 36 |
-| TOTAL | todas | 36075 | 98.36c | 97.89% | -0.48 pts | -0.62 a -0.33 | 792 |
-| TOTAL | tocadas | 34003 | 98.39c | 97.80% | -0.59 pts | -0.74 a -0.43 | 779 |
+| TOTAL | todas | 36155 | 98.36c | 97.89% | -0.48 pts | -0.63 a -0.33 | 795 |
+| TOTAL | tocadas | 34071 | 98.39c | 97.79% | -0.59 pts | -0.74 a -0.44 | 782 |
 
 Peores casos del registro sombra:
 
