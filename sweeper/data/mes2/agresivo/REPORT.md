@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 0.3 de 28 | corridas: 8
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 0.3 de 28 | corridas: 9
 - Capital inicial: $1,000.00 | valor actual: $1,000.00 | P&L: $+0.00 (+0.00%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $1,000.00 (10) | en posiciones: $0.00 (0)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -16,7 +16,7 @@ Todavia no hay operaciones cerradas.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 0 | abiertas: 1480 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 0 | abiertas: 1537 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 ## Veredicto
 
