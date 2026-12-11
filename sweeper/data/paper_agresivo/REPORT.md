@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 28.1 de 28 | corridas: 692
-- Capital inicial: $1,000.00 | valor actual: $1,098.59 | P&L: $+98.59 (+9.86%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 28.1 de 28 | corridas: 693
+- Capital inicial: $1,000.00 | valor actual: $1,098.68 | P&L: $+98.68 (+9.87%)
 - Efectivo libre: $15.97 | en ordenes abiertas: $556.00 (7) | en posiciones: $529.21 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 163 expiradas
@@ -39,19 +39,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
 | $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.6c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 97.1c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $87.92 | 97.9c | 97.2c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 96.9c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 37254 | abiertas: 3004 | abiertas mas de 7 dias despues de su fecha de fin: 12
+- Resueltas: 37277 | abiertas: 2981 | abiertas mas de 7 dias despues de su fecha de fin: 12
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 10021 | 98.83c | 98.86% | +0.03 pts | -0.17 a +0.24 | 114 |
-| clima_cierre | tocadas | 9394 | 98.86c | 98.81% | -0.05 pts | -0.27 a +0.17 | 112 |
+| clima_cierre | todas | 10044 | 98.83c | 98.86% | +0.04 pts | -0.17 a +0.24 | 114 |
+| clima_cierre | tocadas | 9417 | 98.86c | 98.81% | -0.05 pts | -0.26 a +0.17 | 112 |
 | cripto_cierre | todas | 4454 | 98.48c | 97.93% | -0.55 pts | -0.97 a -0.13 | 92 |
 | cripto_cierre | tocadas | 4054 | 98.55c | 97.73% | -0.82 pts | -1.27 a -0.36 | 92 |
 | deportes_previo | todas | 17497 | 98.07c | 97.21% | -0.86 pts | -1.10 a -0.62 | 522 |
@@ -60,8 +60,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 4099 | 98.91c | 98.66% | -0.25 pts | -0.60 a +0.10 | 55 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 37254 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.33 | 819 |
-| TOTAL | tocadas | 35114 | 98.39c | 97.80% | -0.59 pts | -0.74 a -0.44 | 805 |
+| TOTAL | todas | 37277 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.33 | 819 |
+| TOTAL | tocadas | 35137 | 98.39c | 97.80% | -0.59 pts | -0.74 a -0.44 | 805 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.86% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.87% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
