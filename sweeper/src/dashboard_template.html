@@ -6,7 +6,7 @@
 :root {
   --bg: #e9f1f0; --surface: #f7fbfa; --ink: #12262d; --muted: #577079; --line: #c9d9d8;
   --crab: #d9603b; --crab-dark: #9c3b20; --sand: #dcc9a3; --water: #bfe0de;
-  --good: #1d7a54; --bad: #b3261e; --hot: #6a3fd0;
+  --good: #1d7a54; --bad: #b3261e; --hot: #6a3fd0; --opt: #0b7a73;
   --display: "Silkscreen", "Courier New", monospace;
   --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -14,17 +14,18 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #0b171c; --surface: #12232a; --ink: #e4efee; --muted: #8aa4ab; --line: #24404a;
   --crab: #f07a52; --crab-dark: #b24a2a; --sand: #4a4130; --water: #173b44;
-  --good: #57c795; --bad: #ff8a80; --hot: #ac90ff; color-scheme: dark } }
+  --good: #57c795; --bad: #ff8a80; --hot: #ac90ff; --opt: #4fd1c5; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #0b171c; --surface: #12232a; --ink: #e4efee; --muted: #8aa4ab; --line: #24404a;
   --crab: #f07a52; --crab-dark: #b24a2a; --sand: #4a4130; --water: #173b44;
-  --good: #57c795; --bad: #ff8a80; --hot: #ac90ff; color-scheme: dark }
+  --good: #57c795; --bad: #ff8a80; --hot: #ac90ff; --opt: #4fd1c5; color-scheme: dark }
 
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; }
 .wrap { --me: var(--crab); max-width: 920px; margin: 0 auto; padding-block: 28px 56px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: flex; flex-direction: column; gap: 28px; }
-.wrap[data-p="agresivo"] { --me: var(--hot); }
+.wrap[data-p="agresivo"], .wrap[data-p="agresivo_m1"] { --me: var(--hot); }
+.wrap[data-p="optimo"] { --me: var(--opt); }
 h1 { font-family: var(--display); font-weight: 700; font-size: clamp(22px, 5vw, 34px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
 h2 { font-family: var(--display); font-weight: 400; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
 .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
@@ -54,7 +55,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: 13px; letter-spac
 button { font: inherit; font-family: var(--display); font-size: 11px; background: var(--surface); color: var(--ink); border: 2px solid var(--ink); padding: 6px 10px; cursor: pointer; }
 button:hover { background: var(--ink); color: var(--surface); }
 button.tab[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
-.tabs { display: flex; }
+.tabs { display: flex; flex-wrap: wrap; }
 .tabs .tab + .tab { border-left: 0; }
 .cmp td, .cmp th { padding-right: 14px; }
 .cmp td.n, .cmp th.n { padding-left: 0; padding-right: 14px; }
@@ -96,10 +97,7 @@ footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--lin
   </header>
 
   <div class="top">
-    <div class="tabs" role="group" aria-label="Perfil">
-      <button class="tab" id="tab-base" type="button" aria-pressed="true">Base</button>
-      <button class="tab" id="tab-agresivo" type="button" aria-pressed="false">Agresivo</button>
-    </div>
+    <div class="tabs" role="group" aria-label="Perfil" id="tabs"></div>
     <p id="pdesc"></p>
   </div>
 
@@ -122,7 +120,7 @@ footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--lin
   </section>
 
   <section>
-    <h2>Base contra agresivo</h2>
+    <h2>Comparación de perfiles</h2>
     <div class="scroll" id="cmp"></div>
   </section>
 
@@ -154,7 +152,7 @@ footer { color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--lin
 
 <script>
 const ALL = __DATA__;
-let D = ALL.profiles.base, KEY = "base";
+let KEY = Object.keys(ALL.profiles)[0], D = ALL.profiles[KEY];
 const WRAP = document.querySelector(".wrap");
 const $ = id => document.getElementById(id);
 const css = n => getComputedStyle(WRAP).getPropertyValue(n).trim();
@@ -162,9 +160,15 @@ const money = (v, sign) => (sign && v > 0 ? "+" : v < 0 ? "−" : "") + "$" + Ma
 const cents = p => (p * 100).toFixed(1) + "c";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const when = t => new Date(t).toLocaleString("es-MX", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
-const RULE = {cripto_cierre: "cripto", deportes_previo: "deportes", otros_cierre: "otros", clima_cierre: "clima", post_fin_95_97: "fin pasado", post_fin_90_97: "fin pasado"};
-const DESC = {base: "Las reglas del plan: $50 por jugada, favoritos de 97c o más, puja al precio medio.", agresivo: "Experimento: $100 por jugada, favoritos desde 95c, más categorías y puja más alto para que le llenen."};
-const PCOL = {base: "--crab", agresivo: "--hot"};
+const RULE = {cripto_cierre: "cripto", deportes_previo: "deportes", deportes_ganador: "deportes (ganador)", otros_cierre: "otros", clima_cierre: "clima", post_fin_95_97: "fin pasado", post_fin_90_97: "fin pasado"};
+const DESC = {
+  optimo: "Mes 2. Diseñado con los datos del mes 1: $50 por jugada, 97c o más, hasta 24 h antes del cierre, deportes solo de quién gana, y clima a prueba.",
+  base: "Mes 2. Las reglas del plan, igual que en el mes 1: $50 por jugada, favoritos de 97c o más, puja al precio medio.",
+  agresivo: "Mes 2. Igual que en el mes 1: $100 por jugada, favoritos desde 95c, más categorías y puja más alto.",
+  base_m1: "Mes 1, terminado (11 nov - 9 dic). Solo liquida lo que le quedó abierto.",
+  agresivo_m1: "Mes 1, terminado (13 nov - 11 dic). Solo liquida lo que le quedó abierto."};
+const LABEL = {optimo: "Óptimo", base: "Base", agresivo: "Agresivo", base_m1: "Base · mes 1", agresivo_m1: "Agresivo · mes 1"};
+const PCOL = {optimo: "--opt", base: "--crab", agresivo: "--hot", base_m1: "--crab", agresivo_m1: "--hot"};
 
 function render() {
 $("updated").textContent = "Actualizado " + when(ALL.updated);
@@ -205,7 +209,7 @@ $("nums").innerHTML = [
 (function () {
   const f = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
   const row = (k, d) => { const pl = d.equity - d.capital0, s = d.shadow;
-    return `<tr><td><span class="dot" style="background:${css(PCOL[k])}"></span>${k === "base" ? "Base" : "Agresivo"}</td><td class="n">${money(d.equity)}</td><td class="n ${pl >= 0 ? "good" : "bad"}">${money(pl, true)}</td><td class="n">${d.n_closed}</td><td class="n">${d.wins} / ${d.losses}</td><td class="n">${s && s.n_t ? f(s.edge_t) + " pts" : "sin datos"}</td><td class="n">${Math.floor(d.days) + 1}</td></tr>`; };
+    return `<tr><td><span class="dot" style="background:${css(PCOL[k])}"></span>${LABEL[k] || k}</td><td class="n">${money(d.equity)}</td><td class="n ${pl >= 0 ? "good" : "bad"}">${money(pl, true)}</td><td class="n">${d.n_closed}</td><td class="n">${d.wins} / ${d.losses}</td><td class="n">${s && s.n_t ? f(s.edge_t) + " pts" : "sin datos"}</td><td class="n">${Math.floor(d.days) + 1}</td></tr>`; };
   $("cmp").innerHTML = `<table class="cmp"><thead><tr><th>Perfil</th><th class="n">Valor</th><th class="n">Ganancia</th><th class="n">Cobradas</th><th class="n">Ganó / perdió</th><th class="n">Ventaja medida</th><th class="n">Día</th></tr></thead><tbody>` +
     Object.entries(ALL.profiles).map(([k, d]) => row(k, d)).join("") + "</tbody></table>";
 })();
@@ -289,11 +293,14 @@ if (still) { $("pause").textContent = "Seguir"; $("pause").setAttribute("aria-pr
 function pick(k) {
   if (!ALL.profiles[k]) return;
   KEY = k; D = ALL.profiles[k]; WRAP.dataset.p = k;
-  ["base", "agresivo"].forEach(n => { const b = $("tab-" + n); b.setAttribute("aria-pressed", n === k); b.hidden = !ALL.profiles[n]; });
+  document.querySelectorAll("#tabs .tab").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k));
   render(); i = still ? Math.max(0, D.events.length - 1) : 0; draw(1, 0); show(); run();
   try { localStorage.setItem("perfil", k); } catch (e) {}
 }
-["base", "agresivo"].forEach(n => $("tab-" + n).addEventListener("click", () => pick(n)));
-let first = "base"; try { first = localStorage.getItem("perfil") || "base"; } catch (e) {}
-pick(ALL.profiles[first] ? first : "base");
+Object.keys(ALL.profiles).forEach(n => {
+  const b = document.createElement("button"); b.className = "tab"; b.type = "button"; b.dataset.k = n; b.textContent = LABEL[n] || n;
+  b.addEventListener("click", () => pick(n)); $("tabs").appendChild(b);
+});
+let first = KEY; try { first = localStorage.getItem("perfil") || KEY; } catch (e) {}
+pick(ALL.profiles[first] ? first : KEY);
 </script>

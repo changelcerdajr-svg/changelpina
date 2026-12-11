@@ -1,11 +1,14 @@
 # Simulador de papel del sweeper (dinero virtual): corre cada hora en GitHub, sin Claude.
 # No usa cuentas, llaves ni secretos; solo lee precios publicos de Polymarket.
+#
+# Mes 1 (data/paper, data/paper_agresivo): ya no abre ordenes, solo liquida lo que le quedo abierto.
+# Mes 2 (data/mes2/...): base y agresivo con las mismas reglas del mes 1, y el perfil optimo nuevo.
 name: Sweeper papel
 
 on:
   schedule:
     - cron: "23 * * * *"   # cada hora, al minuto 23 (GitHub puede atrasarlo unos minutos)
-  workflow_dispatch: {}     # boton "Run workflow" para correrlo a mano
+  workflow_dispatch: {}     # boton "Run workflow"; cron-job.org lo llama cada hora
 
 concurrency:
   group: sweeper-paper
@@ -14,7 +17,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: write
     steps:
@@ -24,25 +27,34 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Correr los dos perfiles y regenerar el panel
+      - name: Correr los perfiles y regenerar el panel
         working-directory: sweeper
         env:
           PYTHONUTF8: "1"
         run: |
           python src/paper.py
           PROFILE=agresivo python src/paper.py
+          PAPER_DIR=data/mes2/base python src/paper.py
+          PROFILE=agresivo PAPER_DIR=data/mes2/agresivo python src/paper.py
+          PROFILE=optimo PAPER_DIR=data/mes2/optimo python src/paper.py
           python src/dashboard.py
 
       - name: Guardar el estado en el repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sweeper/data/paper sweeper/data/paper_agresivo sweeper/dashboard.html
+          git add sweeper/data sweeper/dashboard.html
           if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
           git commit -qm "papel: corrida automatica $(date -u +%FT%TZ)"
-          for i in 1 2 3 4; do
-            git push && exit 0
-            sleep $((2**i)); git pull -q --rebase
+          for i in 1 2 3; do
+            if git push; then exit 0; fi
+            sleep $((2**i))
+            # Si otra corrida guardo antes, se reaplica encima; si choca, se descarta esta corrida
+            # (la siguiente retoma del ultimo estado guardado) en vez de marcar error.
+            if ! git pull -q --rebase; then
+              git rebase --abort || true
+              echo "otra corrida guardo antes y chocan; se descarta esta"; exit 0
+            fi
           done
           echo "no se pudo subir el estado"; exit 1
 
@@ -55,8 +67,8 @@ jobs:
         with:
           path: _site
 
-  # Publica el panel en GitHub Pages. Va en un trabajo aparte para que, si Pages no esta
-  # activado, el simulador siga corriendo y guardando su estado igual.
+  # Publica el panel en GitHub Pages. Va en un trabajo aparte para que, si Pages falla,
+  # el simulador siga corriendo y guardando su estado igual.
   pages:
     needs: run
     runs-on: ubuntu-latest

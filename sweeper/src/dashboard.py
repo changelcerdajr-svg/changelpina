@@ -1,7 +1,8 @@
 """Genera sweeper/dashboard.html: una pagina sola (se abre con doble clic) con el estado del simulador."""
 import json, os, csv, math, datetime as dt
 
-PROFILES = [("base", "data/paper"), ("agresivo", "data/paper_agresivo")]
+PROFILES = [("optimo", "data/mes2/optimo"), ("base", "data/mes2/base"), ("agresivo", "data/mes2/agresivo"),
+            ("base_m1", "data/paper"), ("agresivo_m1", "data/paper_agresivo")]
 TEMPLATE = "src/dashboard_template.html"
 OUT = "dashboard.html"
 
