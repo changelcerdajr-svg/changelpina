@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-11T22:05:26Z | dias corridos: 30.7 de 28 | corridas: 752
-- Capital inicial: $1,000.00 | valor actual: $1,067.15 | P&L: $+67.15 (+6.72%)
-- Efectivo libre: $1,027.20 | en ordenes abiertas: $0.00 (0) | en posiciones: $51.32 (1)
-- Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $51.32 en 1 posiciones
+- Inicio: 2026-11-11T22:05:26Z | dias corridos: 30.7 de 28 | corridas: 753
+- Capital inicial: $1,000.00 | valor actual: $1,078.78 | P&L: $+78.78 (+7.88%)
+- Efectivo libre: $1,078.78 | en ordenes abiertas: $0.00 (0) | en posiciones: $0.00 (0)
+- Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1069 colocadas, 233 llenadas, 561 tocadas sin llenarse (sorteo 30%), 275 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
@@ -13,10 +13,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 76 | 98.97c | 100.00% | 95.2-100.0% | +1.03 pts | $+40.28 | 0.28 |
-| deportes_previo | 89 | 98.10c | 98.79% | 93.9-99.8% | +0.70 pts | $+30.55 | 0.33 |
+| deportes_previo | 90 | 98.11c | 98.81% | 94.0-99.8% | +0.70 pts | $+30.81 | 0.44 |
 | otros_cierre | 50 | 98.93c | 100.00% | 92.9-100.0% | +1.07 pts | $+27.22 | 0.77 |
 | post_fin_95_97 | 17 | 96.02c | 93.89% | 73.0-99.0% | -2.13 pts | $-19.52 | 0.43 |
-| TOTAL | 232 | 98.41c | 99.09% | 96.9-99.8% | +0.67 pts | $+78.53 | 0.42 |
+| TOTAL | 233 | 98.42c | 99.09% | 96.9-99.8% | +0.67 pts | $+78.78 | 0.46 |
 
 ## Peores casos
 
@@ -25,30 +25,24 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $-53.71 | 95.9c | 0.0 | post_fin_95_97 | San Diego State vs. Boise State |
 | $-52.40 | 97.0c | 0.0 | deportes_previo | Spread: CF Cruz Azul (-3.5) |
 
-## Posiciones abiertas
-
-| Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
-|---|---|---|---|---|---|
-| $51.32 | 99.5c | 77.5c | deportes_previo | si | Spread: FK Livyi Bereh (-2.5) |
-
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 12158 | abiertas: 20 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 12164 | abiertas: 14 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3348 | 98.68c | 99.13% | +0.45 pts | +0.14 a +0.77 | 29 |
 | cripto_cierre | tocadas | 2291 | 98.51c | 98.73% | +0.23 pts | -0.23 a +0.68 | 29 |
-| deportes_previo | todas | 6575 | 98.31c | 98.43% | +0.12 pts | -0.17 a +0.41 | 118 |
-| deportes_previo | tocadas | 5420 | 98.27c | 98.31% | +0.04 pts | -0.29 a +0.38 | 103 |
+| deportes_previo | todas | 6581 | 98.31c | 98.43% | +0.12 pts | -0.17 a +0.41 | 118 |
+| deportes_previo | tocadas | 5426 | 98.27c | 98.31% | +0.05 pts | -0.28 a +0.38 | 103 |
 | otros_cierre | todas | 2044 | 98.92c | 99.56% | +0.64 pts | +0.35 a +0.92 | 9 |
 | otros_cierre | tocadas | 1222 | 98.72c | 99.26% | +0.55 pts | +0.07 a +1.03 | 9 |
 | post_fin_95_97 | todas | 191 | 95.89c | 94.24% | -1.65 pts | -4.96 a +1.66 | 11 |
 | post_fin_95_97 | tocadas | 164 | 95.93c | 93.29% | -2.63 pts | -6.47 a +1.21 | 11 |
-| TOTAL | todas | 12158 | 98.48c | 98.75% | +0.27 pts | +0.08 a +0.46 | 167 |
-| TOTAL | tocadas | 9097 | 98.35c | 98.46% | +0.11 pts | -0.14 a +0.36 | 152 |
+| TOTAL | todas | 12164 | 98.48c | 98.75% | +0.27 pts | +0.08 a +0.46 | 167 |
+| TOTAL | tocadas | 9103 | 98.35c | 98.46% | +0.11 pts | -0.14 a +0.36 | 152 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +59,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.68 pts por dolar invertido y +6.72% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.68 pts por dolar invertido y +7.88% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
