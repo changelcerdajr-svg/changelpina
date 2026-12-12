@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.0 de 28 | corridas: 713
-- Capital inicial: $1,000.00 | valor actual: $1,098.69 | P&L: $+98.69 (+9.87%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.0 de 28 | corridas: 714
+- Capital inicial: $1,000.00 | valor actual: $1,098.48 | P&L: $+98.48 (+9.85%)
 - Efectivo libre: $571.98 | en ordenes abiertas: $0.00 (0) | en posiciones: $529.21 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -40,13 +40,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.6c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.1c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 96.9c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 96.2c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 37797 | abiertas: 2461 | abiertas mas de 7 dias despues de su fecha de fin: 12
+- Resueltas: 37798 | abiertas: 2460 | abiertas mas de 7 dias despues de su fecha de fin: 11
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -56,12 +56,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 4120 | 98.55c | 97.77% | -0.78 pts | -1.23 a -0.33 | 92 |
 | deportes_previo | todas | 17545 | 98.07c | 97.21% | -0.85 pts | -1.09 a -0.62 | 522 |
 | deportes_previo | tocadas | 17078 | 98.11c | 97.21% | -0.90 pts | -1.14 a -0.66 | 510 |
-| otros_cierre | todas | 4870 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
-| otros_cierre | tocadas | 4307 | 98.90c | 98.63% | -0.27 pts | -0.62 a +0.08 | 59 |
+| otros_cierre | todas | 4871 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
+| otros_cierre | tocadas | 4308 | 98.90c | 98.63% | -0.27 pts | -0.61 a +0.08 | 59 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 37797 | 98.37c | 97.90% | -0.47 pts | -0.61 a -0.33 | 825 |
-| TOTAL | tocadas | 35645 | 98.40c | 97.82% | -0.58 pts | -0.73 a -0.43 | 811 |
+| TOTAL | todas | 37798 | 98.37c | 97.90% | -0.47 pts | -0.61 a -0.33 | 825 |
+| TOTAL | tocadas | 35646 | 98.40c | 97.82% | -0.58 pts | -0.73 a -0.43 | 811 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.87% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.85% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
