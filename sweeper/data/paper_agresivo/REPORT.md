@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.2 de 28 | corridas: 719
-- Capital inicial: $1,000.00 | valor actual: $1,098.58 | P&L: $+98.58 (+9.86%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.2 de 28 | corridas: 720
+- Capital inicial: $1,000.00 | valor actual: $1,098.50 | P&L: $+98.50 (+9.85%)
 - Efectivo libre: $571.98 | en ordenes abiertas: $0.00 (0) | en posiciones: $529.21 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -37,16 +37,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $94.48 | 99.8c | 99.9c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
 | $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
+| $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.6c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.1c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 96.5c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 96.4c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 37889 | abiertas: 2369 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 37894 | abiertas: 2364 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -54,14 +54,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 9607 | 98.86c | 98.81% | -0.05 pts | -0.26 a +0.16 | 114 |
 | cripto_cierre | todas | 4583 | 98.50c | 97.99% | -0.50 pts | -0.91 a -0.10 | 92 |
 | cripto_cierre | tocadas | 4181 | 98.56c | 97.80% | -0.76 pts | -1.20 a -0.32 | 92 |
-| deportes_previo | todas | 17575 | 98.07c | 97.21% | -0.86 pts | -1.09 a -0.62 | 523 |
-| deportes_previo | tocadas | 17104 | 98.11c | 97.21% | -0.90 pts | -1.14 a -0.66 | 510 |
+| deportes_previo | todas | 17580 | 98.07c | 97.21% | -0.85 pts | -1.09 a -0.62 | 523 |
+| deportes_previo | tocadas | 17108 | 98.11c | 97.21% | -0.90 pts | -1.14 a -0.65 | 510 |
 | otros_cierre | todas | 4871 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
 | otros_cierre | tocadas | 4308 | 98.90c | 98.63% | -0.27 pts | -0.61 a +0.08 | 59 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 37889 | 98.38c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
-| TOTAL | tocadas | 35733 | 98.40c | 97.82% | -0.58 pts | -0.72 a -0.43 | 811 |
+| TOTAL | todas | 37894 | 98.37c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
+| TOTAL | tocadas | 35737 | 98.40c | 97.82% | -0.58 pts | -0.72 a -0.43 | 811 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +78,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.86% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.85% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
