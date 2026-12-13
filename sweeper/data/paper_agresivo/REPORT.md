@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.8 de 28 | corridas: 733
-- Capital inicial: $1,000.00 | valor actual: $1,099.15 | P&L: $+99.15 (+9.92%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.8 de 28 | corridas: 734
+- Capital inicial: $1,000.00 | valor actual: $1,099.10 | P&L: $+99.10 (+9.91%)
 - Efectivo libre: $681.68 | en ordenes abiertas: $0.00 (0) | en posiciones: $419.73 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -44,7 +44,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 37907 | abiertas: 2351 | abiertas mas de 7 dias despues de su fecha de fin: 6
+- Resueltas: 37908 | abiertas: 2350 | abiertas mas de 7 dias despues de su fecha de fin: 6
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -54,11 +54,11 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 4181 | 98.56c | 97.80% | -0.76 pts | -1.20 a -0.32 | 92 |
 | deportes_previo | todas | 17589 | 98.07c | 97.21% | -0.85 pts | -1.09 a -0.61 | 523 |
 | deportes_previo | tocadas | 17117 | 98.11c | 97.21% | -0.89 pts | -1.14 a -0.65 | 510 |
-| otros_cierre | todas | 4875 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
+| otros_cierre | todas | 4876 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
 | otros_cierre | tocadas | 4312 | 98.90c | 98.63% | -0.27 pts | -0.61 a +0.08 | 59 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 37907 | 98.38c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
+| TOTAL | todas | 37908 | 98.38c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
 | TOTAL | tocadas | 35750 | 98.40c | 97.82% | -0.57 pts | -0.72 a -0.43 | 811 |
 
 Peores casos del registro sombra:
@@ -76,4 +76,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.92% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.91% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
