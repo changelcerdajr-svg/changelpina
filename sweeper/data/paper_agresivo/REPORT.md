@@ -2,9 +2,9 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.5 de 28 | corridas: 726
-- Capital inicial: $1,000.00 | valor actual: $1,098.77 | P&L: $+98.77 (+9.88%)
-- Efectivo libre: $571.98 | en ordenes abiertas: $0.00 (0) | en posiciones: $529.21 (7)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 29.5 de 28 | corridas: 727
+- Capital inicial: $1,000.00 | valor actual: $1,098.99 | P&L: $+98.99 (+9.90%)
+- Efectivo libre: $681.68 | en ordenes abiertas: $0.00 (0) | en posiciones: $419.73 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
 
@@ -15,9 +15,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | clima_cierre | 9 | 98.32c | 100.00% | 70.1-100.0% | +1.68 pts | $+10.75 | 0.80 |
 | cripto_cierre | 147 | 98.76c | 100.00% | 97.5-100.0% | +1.24 pts | $+126.95 | 0.15 |
 | deportes_previo | 312 | 97.96c | 97.57% | 95.9-99.1% | -0.39 pts | $-94.02 | 0.22 |
-| otros_cierre | 97 | 99.52c | 100.00% | 96.2-100.0% | +0.48 pts | $+30.40 | 0.86 |
+| otros_cierre | 99 | 99.52c | 100.00% | 96.3-100.0% | +0.48 pts | $+30.62 | 0.97 |
 | post_fin_90_97 | 9 | 95.09c | 100.00% | 70.1-100.0% | +4.91 pts | $+27.10 | 0.69 |
-| TOTAL | 574 | 98.36c | 98.61% | 97.7-99.5% | +0.24 pts | $+101.19 | 0.33 |
+| TOTAL | 576 | 98.37c | 98.61% | 97.7-99.5% | +0.24 pts | $+101.41 | 0.35 |
 
 ## Peores casos
 
@@ -35,10 +35,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $94.40 | 99.7c | 99.8c | otros_cierre |  | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
-| $94.48 | 99.8c | 99.9c | otros_cierre |  | Will Landon Ellis be the 2026 Big Ten Receiving Yards Leader? |
-| $15.01 | 99.8c | 98.0c | otros_cierre |  | Will Na'eem Abdul-Rahim Gladding be the 2026 Big Ten Receiving Yards Leader? |
-| $103.50 | 98.9c | 98.0c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
-| $106.29 | 99.8c | 99.7c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
+| $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
+| $106.29 | 99.8c | 99.6c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.1c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 96.6c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
@@ -46,7 +44,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 37903 | abiertas: 2355 | abiertas mas de 7 dias despues de su fecha de fin: 5
+- Resueltas: 37907 | abiertas: 2351 | abiertas mas de 7 dias despues de su fecha de fin: 5
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -56,12 +54,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 4181 | 98.56c | 97.80% | -0.76 pts | -1.20 a -0.32 | 92 |
 | deportes_previo | todas | 17589 | 98.07c | 97.21% | -0.85 pts | -1.09 a -0.61 | 523 |
 | deportes_previo | tocadas | 17117 | 98.11c | 97.21% | -0.89 pts | -1.14 a -0.65 | 510 |
-| otros_cierre | todas | 4871 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
-| otros_cierre | tocadas | 4308 | 98.90c | 98.63% | -0.27 pts | -0.61 a +0.08 | 59 |
+| otros_cierre | todas | 4875 | 98.97c | 98.79% | -0.18 pts | -0.49 a +0.12 | 59 |
+| otros_cierre | tocadas | 4312 | 98.90c | 98.63% | -0.27 pts | -0.61 a +0.08 | 59 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 37903 | 98.37c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
-| TOTAL | tocadas | 35746 | 98.40c | 97.82% | -0.57 pts | -0.72 a -0.43 | 811 |
+| TOTAL | todas | 37907 | 98.38c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
+| TOTAL | tocadas | 35750 | 98.40c | 97.82% | -0.57 pts | -0.72 a -0.43 | 811 |
 
 Peores casos del registro sombra:
 
@@ -78,4 +76,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.88% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.90% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
