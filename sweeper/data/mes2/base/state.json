@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 400.0,
+ "cash": 350.0,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -254,6 +254,27 @@
    "end_ts": 1797224400.0,
    "hours": 15.86,
    "liq": 41306
+  },
+  {
+   "oid": "7739910-1797178124",
+   "id": "7739910",
+   "q": "Will the highest temperature in Dallas be between 56-57°F on December 13?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1543364",
+   "side": 1,
+   "token": "1001294387700365023281186343486749718034162383084523070745382226204435678721",
+   "px": 0.969,
+   "tick": 0.001,
+   "mid": 0.9695,
+   "bid": 0.96,
+   "ask": 0.979,
+   "shares": 51.5996,
+   "cost": 50.0,
+   "ts": 1797178124.493136,
+   "end_ts": 1797163200.0,
+   "hours": -4.15,
+   "liq": 1067
   }
  ],
  "positions": [],
@@ -1090,11 +1111,24 @@
    "placed": 0,
    "shadow_open": 1466,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-13T16:15:28Z",
+   "equity": 1000.0,
+   "cash": 350.0,
+   "orders": 13,
+   "positions": 0,
+   "closed": 0,
+   "scanned": 12371,
+   "candidates": 116,
+   "placed": 1,
+   "shadow_open": 1468,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 73,
+  "placed": 74,
   "filled": 0,
   "expired": 61,
   "touched_not_filled": 0
@@ -20156,6 +20190,32 @@
    "ts": 1797174514,
    "end_ts": 1797260400,
    "q": "Will \"Zero A.D.: The Birth of Christ\" score at least 65 on the Rotten Tomatoes Tomatometer",
+   "touched": null
+  },
+  {
+   "id": "7739910",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1001294387700365023281186343486749718034162383084523070745382226204435678721",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1797178124,
+   "end_ts": 1797163200,
+   "q": "Will the highest temperature in Dallas be between 56-57°F on December 13?",
+   "touched": null
+  },
+  {
+   "id": "7573561",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "644235542555705956689055239495133243085388252784237914638903780675676012544",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797178124,
+   "end_ts": 1797224340,
+   "q": "Will 3+ ships transit the Strait of Hormuz on any day week of December 7?",
    "touched": null
   }
  ]
