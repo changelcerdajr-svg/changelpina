@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 350.0,
+ "cash": 400.0,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -254,27 +254,6 @@
    "end_ts": 1797224400.0,
    "hours": 15.86,
    "liq": 41306
-  },
-  {
-   "oid": "7739910-1797178124",
-   "id": "7739910",
-   "q": "Will the highest temperature in Dallas be between 56-57°F on December 13?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1543364",
-   "side": 1,
-   "token": "1001294387700365023281186343486749718034162383084523070745382226204435678721",
-   "px": 0.969,
-   "tick": 0.001,
-   "mid": 0.9695,
-   "bid": 0.96,
-   "ask": 0.979,
-   "shares": 51.5996,
-   "cost": 50.0,
-   "ts": 1797178124.493136,
-   "end_ts": 1797163200.0,
-   "hours": -4.15,
-   "liq": 1067
   }
  ],
  "positions": [],
@@ -1215,13 +1194,26 @@
    "placed": 0,
    "shadow_open": 1570,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-14T00:15:58Z",
+   "equity": 1000.0,
+   "cash": 400.0,
+   "orders": 12,
+   "positions": 0,
+   "closed": 0,
+   "scanned": 8484,
+   "candidates": 119,
+   "placed": 0,
+   "shadow_open": 1572,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
   "placed": 74,
   "filled": 0,
-  "expired": 61,
+  "expired": 62,
   "touched_not_filled": 0
  },
  "shadow": [
@@ -21633,6 +21625,32 @@
    "ts": 1797203319,
    "end_ts": 1797303600,
    "q": "Northern Colorado Bears vs. Stanford Cardinal",
+   "touched": null
+  },
+  {
+   "id": "7748255",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "745203235643170681778313791302703285971833814698506058159194287296540049409",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797206930,
+   "end_ts": 1797224400,
+   "q": "Will Bitcoin dip to $46,000 December 7-13?",
+   "touched": null
+  },
+  {
+   "id": "7787346",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "617346896878120319004086682266463758771672536604189134184934770992786440193",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797206930,
+   "end_ts": 1797224400,
+   "q": "Will Bitcoin dip to $46,000 on December 13?",
    "touched": null
   }
  ]
