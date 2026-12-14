@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 30.5 de 28 | corridas: 751
-- Capital inicial: $1,000.00 | valor actual: $1,099.17 | P&L: $+99.17 (+9.92%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 30.6 de 28 | corridas: 752
+- Capital inicial: $1,000.00 | valor actual: $1,099.15 | P&L: $+99.15 (+9.92%)
 - Efectivo libre: $681.68 | en ordenes abiertas: $0.00 (0) | en posiciones: $419.73 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $94.40 en 1 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -38,18 +38,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $103.50 | 98.9c | 97.9c | deportes_previo |  | Big Bash League, Women: 3rd Place vs 4th Place |
 | $106.29 | 99.8c | 99.7c | otros_cierre |  | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.1c | otros_cierre |  | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 96.7c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 96.6c | otros_cierre |  | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 37909 | abiertas: 2349 | abiertas mas de 7 dias despues de su fecha de fin: 25
+- Resueltas: 37919 | abiertas: 2339 | abiertas mas de 7 dias despues de su fecha de fin: 25
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 10238 | 98.84c | 98.87% | +0.03 pts | -0.17 a +0.23 | 116 |
-| clima_cierre | tocadas | 9607 | 98.86c | 98.81% | -0.05 pts | -0.26 a +0.16 | 114 |
+| clima_cierre | todas | 10248 | 98.84c | 98.87% | +0.03 pts | -0.17 a +0.24 | 116 |
+| clima_cierre | tocadas | 9617 | 98.86c | 98.81% | -0.05 pts | -0.26 a +0.17 | 114 |
 | cripto_cierre | todas | 4583 | 98.50c | 97.99% | -0.50 pts | -0.91 a -0.10 | 92 |
 | cripto_cierre | tocadas | 4181 | 98.56c | 97.80% | -0.76 pts | -1.20 a -0.32 | 92 |
 | deportes_previo | todas | 17590 | 98.07c | 97.21% | -0.85 pts | -1.09 a -0.61 | 523 |
@@ -58,8 +58,8 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 4312 | 98.90c | 98.63% | -0.27 pts | -0.61 a +0.08 | 59 |
 | post_fin_90_97 | todas | 622 | 93.94c | 94.21% | +0.27 pts | -1.55 a +2.09 | 36 |
 | post_fin_90_97 | tocadas | 533 | 94.01c | 93.25% | -0.76 pts | -2.88 a +1.35 | 36 |
-| TOTAL | todas | 37909 | 98.38c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
-| TOTAL | tocadas | 35751 | 98.40c | 97.82% | -0.57 pts | -0.72 a -0.43 | 811 |
+| TOTAL | todas | 37919 | 98.38c | 97.91% | -0.47 pts | -0.61 a -0.33 | 826 |
+| TOTAL | tocadas | 35761 | 98.40c | 97.82% | -0.57 pts | -0.72 a -0.43 | 811 |
 
 Peores casos del registro sombra:
 
