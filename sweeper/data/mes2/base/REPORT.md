@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 4.8 de 28 | corridas: 102
-- Capital inicial: $1,000.00 | valor actual: $1,001.58 | P&L: $+1.58 (+0.16%)
-- Efectivo libre: $401.03 | en ordenes abiertas: $500.40 (10) | en posiciones: $100.16 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 4.8 de 28 | corridas: 103
+- Capital inicial: $1,000.00 | valor actual: $1,000.87 | P&L: $+0.87 (+0.09%)
+- Efectivo libre: $401.16 | en ordenes abiertas: $450.18 (9) | en posiciones: $150.24 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 126 colocadas, 4 llenadas, 12 tocadas sin llenarse (sorteo 30%), 100 expiradas
+- Ordenes virtuales: 131 colocadas, 5 llenadas, 17 tocadas sin llenarse (sorteo 30%), 100 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -26,26 +26,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.08 | 98.9c | 98.9c | cripto_cierre |  | EWY (EWY) Up or Down on December 15? |
-| $50.08 | 98.9c | 98.9c | otros_cierre |  | Will Meta (META) close above $710 on December 15? |
+| $50.08 | 98.9c | 97.5c | otros_cierre |  | Will Meta (META) close above $710 on December 15? |
+| $50.08 | 99.7c | 99.7c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 15? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 1858 | abiertas: 258 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1866 | abiertas: 268 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 723 | 98.82c | 99.86% | +1.04 pts | +0.76 a +1.31 | 1 |
 | cripto_cierre | tocadas | 551 | 98.68c | 99.82% | +1.14 pts | +0.78 a +1.50 | 1 |
-| deportes_previo | todas | 941 | 98.15c | 98.72% | +0.57 pts | -0.15 a +1.29 | 12 |
-| deportes_previo | tocadas | 806 | 98.09c | 98.64% | +0.54 pts | -0.26 a +1.35 | 11 |
-| otros_cierre | todas | 191 | 98.90c | 100.00% | +1.10 pts | +1.01 a +1.19 | 0 |
-| otros_cierre | tocadas | 119 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| post_fin_95_97 | todas | 3 | 96.07c | 100.00% | +3.93 pts | +3.11 a +4.75 | 0 |
-| post_fin_95_97 | tocadas | 3 | 96.07c | 100.00% | +3.93 pts | +3.11 a +4.75 | 0 |
-| TOTAL | todas | 1858 | 98.49c | 99.30% | +0.81 pts | +0.43 a +1.19 | 13 |
-| TOTAL | tocadas | 1479 | 98.36c | 99.19% | +0.83 pts | +0.38 a +1.29 | 12 |
+| deportes_previo | todas | 942 | 98.15c | 98.73% | +0.57 pts | -0.14 a +1.29 | 12 |
+| deportes_previo | tocadas | 807 | 98.09c | 98.64% | +0.55 pts | -0.26 a +1.35 | 11 |
+| otros_cierre | todas | 197 | 98.87c | 100.00% | +1.13 pts | +1.04 a +1.21 | 0 |
+| otros_cierre | tocadas | 123 | 98.69c | 100.00% | +1.31 pts | +1.21 a +1.42 | 0 |
+| post_fin_95_97 | todas | 4 | 95.80c | 100.00% | +4.20 pts | +3.42 a +4.98 | 0 |
+| post_fin_95_97 | tocadas | 4 | 95.80c | 100.00% | +4.20 pts | +3.42 a +4.98 | 0 |
+| TOTAL | todas | 1866 | 98.48c | 99.30% | +0.82 pts | +0.44 a +1.20 | 13 |
+| TOTAL | tocadas | 1485 | 98.35c | 99.19% | +0.84 pts | +0.38 a +1.30 | 12 |
 
 Peores casos del registro sombra:
 
