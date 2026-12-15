@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 4.7 de 28 | corridas: 101
-- Capital inicial: $1,000.00 | valor actual: $1,006.31 | P&L: $+6.31 (+0.63%)
-- Efectivo libre: $1.59 | en ordenes abiertas: $603.79 (6) | en posiciones: $401.29 (4)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 4.8 de 28 | corridas: 102
+- Capital inicial: $1,000.00 | valor actual: $1,002.12 | P&L: $+2.12 (+0.21%)
+- Efectivo libre: $3.68 | en ordenes abiertas: $400.44 (4) | en posiciones: $602.56 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 93 colocadas, 9 llenadas, 11 tocadas sin llenarse (sorteo 30%), 67 expiradas
+- Ordenes virtuales: 95 colocadas, 11 llenadas, 13 tocadas sin llenarse (sorteo 30%), 67 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,29 +27,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $100.00 | 96.8c | 96.5c | deportes_previo |  | Spread: Zamora CF (-1.5) |
 | $100.00 | 99.3c | 99.3c | deportes_previo |  | Spread: Zamora CF (-2.5) |
-| $100.65 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 15? |
-| $100.65 | 99.8c | 99.8c | otros_cierre |  | Will Microsoft (MSFT) close above $440 on December 15? |
+| $100.63 | 98.9c | 98.9c | cripto_cierre |  | BNB Up or Down - December 15, 1:00PM-1:05PM ET |
+| $100.63 | 99.9c | 99.9c | cripto_cierre |  | Solana Up or Down - December 15, 1:00PM-1:05PM ET |
+| $100.65 | 99.8c | 97.5c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 15? |
+| $100.65 | 99.8c | 98.0c | otros_cierre |  | Will Microsoft (MSFT) close above $440 on December 15? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5651 | abiertas: 1674 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 5705 | abiertas: 1680 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1323 | 98.84c | 98.79% | -0.05 pts | -0.63 a +0.54 | 16 |
-| clima_cierre | tocadas | 1246 | 98.87c | 98.72% | -0.16 pts | -0.78 a +0.46 | 16 |
-| cripto_cierre | todas | 912 | 98.72c | 99.56% | +0.84 pts | +0.40 a +1.28 | 4 |
-| cripto_cierre | tocadas | 837 | 98.80c | 99.52% | +0.72 pts | +0.25 a +1.19 | 4 |
-| deportes_previo | todas | 2924 | 97.90c | 96.61% | -1.29 pts | -1.94 a -0.63 | 99 |
-| deportes_previo | tocadas | 2870 | 97.93c | 96.62% | -1.31 pts | -1.97 a -0.65 | 97 |
-| otros_cierre | todas | 472 | 99.32c | 99.36% | +0.04 pts | -0.67 a +0.75 | 3 |
-| otros_cierre | tocadas | 455 | 99.31c | 99.34% | +0.03 pts | -0.71 a +0.77 | 3 |
-| post_fin_90_97 | todas | 20 | 94.23c | 95.00% | +0.77 pts | -9.14 a +10.68 | 1 |
-| post_fin_90_97 | tocadas | 18 | 94.26c | 94.44% | +0.19 pts | -10.81 a +11.19 | 1 |
-| TOTAL | todas | 5651 | 98.36c | 97.82% | -0.53 pts | -0.91 a -0.16 | 123 |
-| TOTAL | tocadas | 5426 | 98.38c | 97.77% | -0.61 pts | -1.00 a -0.22 | 121 |
+| clima_cierre | todas | 1329 | 98.84c | 98.80% | -0.04 pts | -0.62 a +0.54 | 16 |
+| clima_cierre | tocadas | 1252 | 98.87c | 98.72% | -0.15 pts | -0.77 a +0.46 | 16 |
+| cripto_cierre | todas | 915 | 98.72c | 99.56% | +0.84 pts | +0.41 a +1.28 | 4 |
+| cripto_cierre | tocadas | 840 | 98.81c | 99.52% | +0.72 pts | +0.25 a +1.19 | 4 |
+| deportes_previo | todas | 2962 | 97.91c | 96.62% | -1.28 pts | -1.93 a -0.63 | 100 |
+| deportes_previo | tocadas | 2907 | 97.93c | 96.63% | -1.31 pts | -1.96 a -0.65 | 98 |
+| otros_cierre | todas | 478 | 99.32c | 99.37% | +0.05 pts | -0.65 a +0.76 | 3 |
+| otros_cierre | tocadas | 461 | 99.30c | 99.35% | +0.05 pts | -0.68 a +0.78 | 3 |
+| post_fin_90_97 | todas | 21 | 94.27c | 95.24% | +0.97 pts | -8.46 a +10.40 | 1 |
+| post_fin_90_97 | tocadas | 19 | 94.29c | 94.74% | +0.44 pts | -9.98 a +10.86 | 1 |
+| TOTAL | todas | 5705 | 98.36c | 97.83% | -0.53 pts | -0.91 a -0.16 | 124 |
+| TOTAL | tocadas | 5479 | 98.39c | 97.77% | -0.61 pts | -1.00 a -0.22 | 122 |
 
 Peores casos del registro sombra:
 
@@ -66,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 5 operaciones cerradas en 4.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 5 operaciones cerradas en 4.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
