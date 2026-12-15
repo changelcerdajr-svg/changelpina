@@ -252,11 +252,38 @@ def settle(st, now):
     st["positions"] = keep
 
 
+H2 = "https://data-api.polymarket.com/v2/prices-history"   # la de CLOB se retiro el 10-dic-2026 (HTTP 410)
+HIST = {"pedidos": 0, "fallos": 0}
+
+
+def price_history(token, start, end, tries=3):
+    """Precios minuto a minuto de un resultado entre start y end (segundos). Lista de {"t","p"}, o None si falla.
+    Se ignoran los puntos con resolution_seconds 0: son el precio de liquidacion, no un precio al que se opero."""
+    out, cursor = [], None
+    while True:
+        u = f"{H2}?token_id={token}&start={int(start)}&end={int(end)}&bucket_seconds=60&limit=10000"
+        if cursor:
+            u += f"&cursor={cursor}"
+        r = get(u, tries=tries)
+        HIST["pedidos"] += 1
+        if not isinstance(r, dict) or not isinstance(r.get("data"), list):
+            HIST["fallos"] += 1
+            return None
+        out += [{"t": x["timestamp"], "p": x["price"]} for x in r["data"] if x.get("resolution_seconds", 60) != 0]
+        pg = r.get("pagination") or {}
+        if not pg.get("has_more") or not pg.get("next_cursor"):
+            return out
+        cursor = pg["next_cursor"]
+
+
 def check_orders(st, now):
     keep = []
     for o in st["orders"]:
-        h = get(f"{C}/prices-history?market={o['token']}&startTs={int(o['ts'])}&endTs={int(now)}&fidelity=1")
-        pts = [x["p"] for x in ((h or {}).get("history") or []) if x["t"] > o["ts"]]
+        h = price_history(o["token"], o["ts"], now)
+        if h is None and now - o["ts"] <= ORDER_TTL_H * 3600 and now <= o["end_ts"] + 12 * 3600:
+            keep.append(o)      # sin historial no se puede decidir; se reintenta en la siguiente corrida
+            continue
+        pts = [x["p"] for x in (h or []) if x["t"] > o["ts"]]
         touched = any(p <= o["px"] - o["tick"] + 1e-9 for p in pts)
         if touched and lucky(o["oid"]):
             st["positions"].append(dict(o, fill_ts=now, mark=o["px"]))
@@ -337,14 +364,20 @@ def shadow_update(st, now):
     due = [x for x in st["shadow"] if x["touched"] is None and now - x["ts"] >= ORDER_TTL_H * 3600]
 
     def touch(x):
-        h = get(f"{C}/prices-history?market={x['token']}&startTs={x['ts']}&endTs={x['ts'] + ORDER_TTL_H * 3600}&fidelity=1", tries=2)
+        h = price_history(x["token"], x["ts"], x["ts"] + ORDER_TTL_H * 3600, tries=2)
         if h is None:
             return x, None
-        pts = [p["p"] for p in (h.get("history") or []) if p["t"] > x["ts"]]
+        pts = [p["p"] for p in h if p["t"] > x["ts"]]
         return x, int(any(p <= x["px"] - x["tick"] + 1e-9 for p in pts))
 
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(12) as ex:
         for x, t in ex.map(touch, due):
+            if t is None:
+                # Tras 5 corridas sin historial se da por no tocada, para no reintentar para siempre.
+                x["fallos"] = x.get("fallos", 0) + 1
+                if x["fallos"] >= 5:
+                    x["touched"] = 0
+                continue
             x["touched"] = t
     # b) liquidar las que ya cerraron
     ready = [x for x in st["shadow"] if x["touched"] is not None and now > x["end_ts"] - 3600]
@@ -501,6 +534,7 @@ def main():
     report(st)
     r = st["runs"][-1]
     print(f"{PROFILE} corrida {len(st['runs'])}: escaneados {nm}, candidatos {nc}, ordenes nuevas {npl} | abiertas {r['orders']}, posiciones {r['positions']}, cerradas {r['closed']} | sombra abiertas {r['shadow_open']} | valor ${r['equity']}"
+          + (f" | AVISO: fallo el historial de precios en {HIST['fallos']} de {HIST['pedidos']} pedidos" if HIST["pedidos"] >= 10 and HIST["fallos"] > HIST["pedidos"] / 2 else "")
           + (" | DETENIDA por perdida" if st["halted"] else "") + (" | periodo de papel terminado" if finished else ""))
 
 
