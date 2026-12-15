@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 401.1618,
+ "cash": 403.6328,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -88,48 +88,6 @@
    "liq": 8325
   },
   {
-   "oid": "7815925-1797364874",
-   "id": "7815925",
-   "q": "Will Tesla (TSLA) close above $330 on December 15?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1560199",
-   "side": 0,
-   "token": "587215298717580700012226346126503482776360807151637468636224080173154172928",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.9965,
-   "bid": 0.994,
-   "ask": 0.999,
-   "shares": 50.2446,
-   "cost": 50.0437,
-   "ts": 1797364874.204899,
-   "end_ts": 1797368400.0,
-   "hours": 0.98,
-   "liq": 2687
-  },
-  {
-   "oid": "7815928-1797364874",
-   "id": "7815928",
-   "q": "Will Tesla (TSLA) close above $360 on December 15?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1560199",
-   "side": 0,
-   "token": "752268168843615734701829666883869853065365882511083419381946410421970796544",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.99,
-   "ask": 0.999,
-   "shares": 50.3457,
-   "cost": 50.0436,
-   "ts": 1797364874.204899,
-   "end_ts": 1797368400.0,
-   "hours": 0.98,
-   "liq": 3436
-  },
-  {
    "oid": "7815938-1797364874",
    "id": "7815938",
    "q": "Will NVIDIA (NVDA) close above $135 on December 15?",
@@ -191,6 +149,27 @@
    "end_ts": 1797393600.0,
    "hours": 7.98,
    "liq": 23110
+  },
+  {
+   "oid": "6920116-1797368470",
+   "id": "6920116",
+   "q": "Will the total domestic gross for \"Godzilla Minus Zero\" be less than $100M by December 15?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1353399",
+   "side": 0,
+   "token": "77306897111285473383901672224271096178832793420705225098548729891166336854389",
+   "px": 0.993,
+   "tick": 0.001,
+   "mid": 0.9935,
+   "bid": 0.989,
+   "ask": 0.998,
+   "shares": 47.9079,
+   "cost": 47.5726,
+   "ts": 1797368470.713482,
+   "end_ts": 1797397140.0,
+   "hours": 7.96,
+   "liq": 1062
   }
  ],
  "positions": [
@@ -240,7 +219,7 @@
    "hours": 2.98,
    "liq": 2616,
    "fill_ts": 1797361287.067888,
-   "mark": 0.975,
+   "mark": 0.731,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +244,32 @@
    "hours": 11.98,
    "liq": 41187,
    "fill_ts": 1797364874.204899,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7815925-1797364874",
+   "id": "7815925",
+   "q": "Will Tesla (TSLA) close above $330 on December 15?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1560199",
+   "side": 0,
+   "token": "587215298717580700012226346126503482776360807151637468636224080173154172928",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.9965,
+   "bid": 0.994,
+   "ask": 0.999,
+   "shares": 50.2446,
+   "cost": 50.0437,
+   "ts": 1797364874.204899,
+   "end_ts": 1797368400.0,
+   "hours": 0.98,
+   "liq": 2687,
+   "fill_ts": 1797368470.713482,
+   "mark": 0.996
   }
  ],
  "closed": [
@@ -1665,14 +1669,27 @@
    "placed": 5,
    "shadow_open": 268,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-15T21:01:41Z",
+   "equity": 988.52,
+   "cash": 403.63,
+   "orders": 8,
+   "positions": 4,
+   "closed": 2,
+   "scanned": 8026,
+   "candidates": 117,
+   "placed": 1,
+   "shadow_open": 268,
+   "shadow_closed": 7
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 131,
-  "filled": 5,
+  "placed": 132,
+  "filled": 6,
   "expired": 100,
-  "touched_not_filled": 17
+  "touched_not_filled": 18
  },
  "shadow": [
   {
@@ -1765,19 +1782,6 @@
    "end_ts": 1797264000,
    "q": "FC Zlín vs. FC Viktoria Plzeň: Draw at halftime?",
    "touched": 0
-  },
-  {
-   "id": "7495299",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "90439724213321913988371599819062236777267066560503793117097865421245212945074",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797250125,
-   "end_ts": 1797354000,
-   "q": "Stonehill Skyhawks vs. LSU Tigers (W)",
-   "touched": 1
   },
   {
    "id": "7615115",
@@ -2040,19 +2044,6 @@
    "touched": 1
   },
   {
-   "id": "7615262",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "517258397945301049475788068240787618011718474220391216497101065482791813121",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797282526,
-   "end_ts": 1797357600,
-   "q": "CE Europa vs. Málaga CF: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "4676785",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -2154,71 +2145,6 @@
    "ts": 1797293331,
    "end_ts": 1797397140,
    "q": "Will \"Tyson Fury vs. Anthony Joshua\" be the #2 global Netflix show this week?",
-   "touched": 1
-  },
-  {
-   "id": "7615250",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "503699554563063976646763929083978432337486395700428328606235145835447844865",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797357600,
-   "q": "Spread: CE Europa (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7615251",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "604868460655390178922719775099025323821803833990100493364079513090054422529",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797357600,
-   "q": "Spread: Málaga CF (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7615263",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "716521006872605722455920405908364420275615532022941596387053580335129296897",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797357600,
-   "q": "CE Europa vs. Málaga CF: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7615264",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "688851339123989537041918026930277876495336232109622068690968916660599128065",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797357600,
-   "q": "CE Europa vs. Málaga CF: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7768455",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "626847865086555242801042056500717174877107302757908782797805529685846654977",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797357600,
-   "q": "Spread: Ceramica Cleopatra Club (-3.5)",
    "touched": 1
   },
   {
@@ -5157,6 +5083,97 @@
    "ts": 1797364874,
    "end_ts": 1797472800,
    "q": "New York Islanders vs. Colorado Avalanche: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "6920116",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "77306897111285473383901672224271096178832793420705225098548729891166336854389",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797397140,
+   "q": "Will the total domestic gross for \"Godzilla Minus Zero\" be less than $100M by December 15?",
+   "touched": null
+  },
+  {
+   "id": "7337982",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "47692403706536632670838784333514360721838351178079536504281753763031507784099",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797397140,
+   "q": "Ali al-Zaidi visits Lebanon by December 15, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7694332",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "937900433321389309100999780855679640722333115620800939717003281590567043328",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797397140,
+   "q": "Will \"Pride and Prejudice: Limited Series\" be the #2 global Netflix show this week?",
+   "touched": null
+  },
+  {
+   "id": "7694345",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1226208819656677840365320291108195486764179107885879688977192689925049287424",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797397140,
+   "q": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the top US Netflix show this week?",
+   "touched": null
+  },
+  {
+   "id": "7559426",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1036259122566506816670824349402164395902702709125962295536467737823240258049",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797451200,
+   "q": "Will SBV Vitesse win on 2026-12-16?",
+   "touched": null
+  },
+  {
+   "id": "7780695",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1278689882465941358289943017399252331477186748218155857955440814703893283329",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797453900,
+   "q": "Will Atlético CP win on 2026-12-16?",
+   "touched": null
+  },
+  {
+   "id": "7836902",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "540831386470256877490509024393515439615670318881517052902215111989350367232",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797368470,
+   "end_ts": 1797476400,
+   "q": "San Jose Sharks vs. Vegas Golden Knights: O/U 2.5",
    "touched": null
   }
  ]
