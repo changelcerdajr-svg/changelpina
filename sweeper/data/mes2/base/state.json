@@ -172,27 +172,6 @@
    "liq": 5848
   },
   {
-   "oid": "7829872-1797372071",
-   "id": "7829872",
-   "q": "Will Bitcoin reach $49,000 on December 15?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1563995",
-   "side": 1,
-   "token": "641525066163704012246124370503785817300633852789974422041422063638530752513",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.994,
-   "bid": 0.993,
-   "ask": 0.995,
-   "shares": 50.4475,
-   "cost": 50.1448,
-   "ts": 1797372071.876712,
-   "end_ts": 1797397200.0,
-   "hours": 6.98,
-   "liq": 30774
-  },
-  {
    "oid": "7783739-1797372071",
    "id": "7783739",
    "q": "Al Fayha Saudi Club vs. Al Nassr Saudi Club: O/U 0.5",
@@ -261,7 +240,32 @@
    "hours": 8.0,
    "liq": 8325,
    "fill_ts": 1797372071.876712,
-   "mark": 0.993
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7829872-1797372071",
+   "id": "7829872",
+   "q": "Will Bitcoin reach $49,000 on December 15?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1563995",
+   "side": 1,
+   "token": "641525066163704012246124370503785817300633852789974422041422063638530752513",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.994,
+   "bid": 0.993,
+   "ask": 0.995,
+   "shares": 50.4475,
+   "cost": 50.1448,
+   "ts": 1797372071.876712,
+   "end_ts": 1797397200.0,
+   "hours": 6.98,
+   "liq": 30774,
+   "fill_ts": 1797375676.444276,
+   "mark": 0.994
   }
  ],
  "closed": [
@@ -1775,12 +1779,25 @@
    "placed": 4,
    "shadow_open": 267,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-15T23:01:56Z",
+   "equity": 1003.05,
+   "cash": 404.61,
+   "orders": 9,
+   "positions": 3,
+   "closed": 5,
+   "scanned": 8242,
+   "candidates": 118,
+   "placed": 0,
+   "shadow_open": 265,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
   "placed": 136,
-  "filled": 7,
+  "filled": 8,
   "expired": 100,
   "touched_not_filled": 19
  },
@@ -1874,19 +1891,6 @@
    "ts": 1797160108,
    "end_ts": 1797264000,
    "q": "FC Zlín vs. FC Viktoria Plzeň: Draw at halftime?",
-   "touched": 0
-  },
-  {
-   "id": "7615115",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "661869870910129943352874733458953825016919760027051885264436471040147718144",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797257319,
-   "end_ts": 1797364800,
-   "q": "Real Zaragoza vs. FC Barcelona: O/U 0.5",
    "touched": 0
   },
   {
@@ -2007,58 +2011,6 @@
    "touched": 0
   },
   {
-   "id": "7691824",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "620048269406705734418122151145307657046403960351538695488489300150901014529",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797278922,
-   "end_ts": 1797364800,
-   "q": "Spread: Bradford City AFC (-1.5)",
-   "touched": 0
-  },
-  {
-   "id": "7691833",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "741574520826220730573147934542554014619519162308488944181614315705802424320",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797278922,
-   "end_ts": 1797364800,
-   "q": "Manchester City FC vs. Bradford City AFC: O/U 0.5",
-   "touched": 0
-  },
-  {
-   "id": "7691841",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "506160496910498888859621788411820608786019050497932049720615765950328733697",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797278922,
-   "end_ts": 1797364800,
-   "q": "Manchester City FC vs. Bradford City AFC: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7774128",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "715386626977128164826351550845512796804690153278130069486047225773622820865",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797278922,
-   "end_ts": 1797364800,
-   "q": "Bologna FC 1909 vs. Palermo FC: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7495064",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -2134,32 +2086,6 @@
    "ts": 1797278922,
    "end_ts": 1797382800,
    "q": "Tarleton State Texans vs. Texas A&M Aggies (W)",
-   "touched": 1
-  },
-  {
-   "id": "7774129",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "679750579210041258432616330744704306968615985948308785474593476061228433409",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797282526,
-   "end_ts": 1797364800,
-   "q": "Bologna FC 1909 vs. Palermo FC: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7615092",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "641476030584066351394672165886080579062693203925623495686955346326619947009",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797286118,
-   "end_ts": 1797364800,
-   "q": "Spread: Real Zaragoza (-1.5)",
    "touched": 1
   },
   {
@@ -2267,19 +2193,6 @@
    "touched": 1
   },
   {
-   "id": "7615134",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "563544554019679860509901295600641919513832129509265266616866882372251942913",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "Real Zaragoza vs. FC Barcelona: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7615189",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -2290,32 +2203,6 @@
    "ts": 1797307718,
    "end_ts": 1797364800,
    "q": "Antequera CF vs. Villarreal CF: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7774099",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "587304724923700667252233694294381051186662300012638245913924438971876638721",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "Spread: Palermo FC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7774130",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "882965989009402462658516733255781587514127991047798849136477515741927571457",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "Bologna FC 1909 vs. Palermo FC: O/U 8.5",
    "touched": 1
   },
   {
@@ -5254,6 +5141,110 @@
    "ts": 1797372071,
    "end_ts": 1797472800,
    "q": "Vancouver Canucks vs. Anaheim Ducks: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7404135",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "44212954657068235147636588443634106713537999654570517372185236071383754901624",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797397140,
+   "q": "Will the next Claude Opus model (5.6+) be released on December 15, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7404324",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "50263051360855310393193532538469947163657851159497769982021563225673369527014",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797397140,
+   "q": "Will Riyadh airport be closed by December 15, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7777243",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "479573300940731349574668386611663771858909338915446769710937467535937765376",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797397140,
+   "q": "Will Trump say \"Canada\" during his G20 press conference?",
+   "touched": null
+  },
+  {
+   "id": "7777244",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "624677497762287762370808285831717118940146840947799693850222793821419208704",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797397140,
+   "q": "Will Trump say \"Japan\" or \"Korea\" during his G20 press conference?",
+   "touched": null
+  },
+  {
+   "id": "7777247",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "815871964397036496947696405200566084423812113349044131316676222252285427712",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797397140,
+   "q": "Will Trump say \"Manufacturing\" during his G20 press conference?",
+   "touched": null
+  },
+  {
+   "id": "7789449",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "824964863566413582689650953992910060224342753750541777938394916181778628608",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797451200,
+   "q": "Manchester City WFC vs. FK Austria Wien: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7525600",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "55701736119662408272790532444644626245669330276837958318742743037269959346823",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797471000,
+   "q": "Texas Southern Tigers vs. Minnesota Golden Gophers",
+   "touched": null
+  },
+  {
+   "id": "7836932",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "665923193699744051120430248899615742942293831274762202954013702282501160960",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797375676,
+   "end_ts": 1797467400,
+   "q": "New York Rangers vs. Philadelphia Flyers: O/U 2.5",
    "touched": null
   }
  ]
