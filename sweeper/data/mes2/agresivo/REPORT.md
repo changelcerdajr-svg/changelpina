@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.2 de 28 | corridas: 113
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.3 de 28 | corridas: 114
 - Capital inicial: $1,000.00 | valor actual: $1,021.31 | P&L: $+21.31 (+2.13%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $813.40 (10) | en posiciones: $208.77 (3)
+- Efectivo libre: $0.00 | en ordenes abiertas: $711.27 (9) | en posiciones: $310.90 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 120 colocadas, 19 llenadas, 24 tocadas sin llenarse (sorteo 30%), 67 expiradas
+- Ordenes virtuales: 121 colocadas, 20 llenadas, 24 tocadas sin llenarse (sorteo 30%), 68 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,27 +29,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $6.27 | 96.9c | 96.9c | post_fin_90_97 |  | Spread: Buffalo (-8.5) |
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
 | $101.25 | 99.8c | 99.3c | otros_cierre |  | Next Gemini Hydrogen (4.1+) released by December 15, 2026? |
+| $102.13 | 97.5c | 97.5c | deportes_previo |  | Spread: Gamba Ōsaka (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6218 | abiertas: 1745 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6246 | abiertas: 1751 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1503 | 98.84c | 98.74% | -0.10 pts | -0.66 a +0.45 | 19 |
-| clima_cierre | tocadas | 1421 | 98.87c | 98.66% | -0.21 pts | -0.80 a +0.38 | 19 |
+| clima_cierre | todas | 1529 | 98.84c | 98.76% | -0.08 pts | -0.63 a +0.47 | 19 |
+| clima_cierre | tocadas | 1445 | 98.87c | 98.69% | -0.19 pts | -0.77 a +0.39 | 19 |
 | cripto_cierre | todas | 959 | 98.69c | 99.58% | +0.89 pts | +0.48 a +1.31 | 4 |
 | cripto_cierre | tocadas | 883 | 98.77c | 99.55% | +0.78 pts | +0.33 a +1.23 | 4 |
-| deportes_previo | todas | 3113 | 97.92c | 96.72% | -1.19 pts | -1.82 a -0.57 | 102 |
-| deportes_previo | tocadas | 3056 | 97.95c | 96.73% | -1.22 pts | -1.85 a -0.59 | 100 |
+| deportes_previo | todas | 3115 | 97.92c | 96.73% | -1.19 pts | -1.81 a -0.57 | 102 |
+| deportes_previo | tocadas | 3058 | 97.95c | 96.73% | -1.22 pts | -1.84 a -0.59 | 100 |
 | otros_cierre | todas | 621 | 99.25c | 99.52% | +0.27 pts | -0.28 a +0.81 | 3 |
 | otros_cierre | tocadas | 594 | 99.25c | 99.49% | +0.24 pts | -0.32 a +0.81 | 3 |
 | post_fin_90_97 | todas | 22 | 94.21c | 95.45% | +1.25 pts | -7.76 a +10.26 | 1 |
 | post_fin_90_97 | tocadas | 20 | 94.23c | 95.00% | +0.77 pts | -9.13 a +10.67 | 1 |
-| TOTAL | todas | 6218 | 98.38c | 97.93% | -0.45 pts | -0.81 a -0.10 | 129 |
-| TOTAL | tocadas | 5974 | 98.41c | 97.87% | -0.53 pts | -0.89 a -0.17 | 127 |
+| TOTAL | todas | 6246 | 98.38c | 97.93% | -0.45 pts | -0.80 a -0.10 | 129 |
+| TOTAL | tocadas | 6000 | 98.41c | 97.88% | -0.52 pts | -0.88 a -0.16 | 127 |
 
 Peores casos del registro sombra:
 
@@ -66,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 16 operaciones cerradas en 5.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 16 operaciones cerradas en 5.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
