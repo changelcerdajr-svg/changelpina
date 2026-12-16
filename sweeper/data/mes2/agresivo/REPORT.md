@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.7 de 28 | corridas: 125
-- Capital inicial: $1,000.00 | valor actual: $1,035.57 | P&L: $+35.57 (+3.56%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $821.15 (9) | en posiciones: $214.75 (3)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.8 de 28 | corridas: 126
+- Capital inicial: $1,000.00 | valor actual: $1,035.91 | P&L: $+35.91 (+3.59%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $616.04 (7) | en posiciones: $420.23 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 151 colocadas, 31 llenadas, 36 tocadas sin llenarse (sorteo 30%), 75 expiradas
+- Ordenes virtuales: 154 colocadas, 35 llenadas, 37 tocadas sin llenarse (sorteo 30%), 75 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 7 | 99.32c | 100.00% | 64.6-100.0% | +0.68 pts | $+4.85 | 0.05 |
-| deportes_previo | 12 | 97.42c | 100.00% | 75.7-100.0% | +2.58 pts | $+29.62 | 0.15 |
+| cripto_cierre | 8 | 99.40c | 100.00% | 67.6-100.0% | +0.60 pts | $+4.95 | 0.04 |
+| deportes_previo | 13 | 97.42c | 100.00% | 77.2-100.0% | +2.58 pts | $+29.89 | 0.15 |
 | otros_cierre | 8 | 99.80c | 100.00% | 67.6-100.0% | +0.20 pts | $+1.23 | 0.20 |
 | post_fin_90_97 | 1 | 96.90c | 100.00% | 20.7-100.0% | +3.10 pts | $+0.20 | 0.08 |
-| TOTAL | 28 | 98.57c | 100.00% | 87.9-100.0% | +1.43 pts | $+35.89 | 0.13 |
+| TOTAL | 30 | 98.62c | 100.00% | 88.6-100.0% | +1.38 pts | $+36.27 | 0.13 |
 
 ## Peores casos
 
@@ -28,29 +28,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $10.28 | 97.4c | 97.8c | deportes_previo |  | Spread: Al Fayha Saudi Club (-1.5) |
-| $103.21 | 99.9c | 99.9c | cripto_cierre |  | BNB Up or Down - December 16, 12:00PM-12:05PM ET |
+| $103.56 | 96.3c | 96.3c | deportes_previo |  | Spread: Sunderland AFC (-2.5) |
+| $103.56 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $320 on December 16? |
+| $103.56 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 16? |
+| $8.30 | 99.8c | 99.8c | otros_cierre |  | Will Microsoft (MSFT) close above $410 on December 16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6648 | abiertas: 2202 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6683 | abiertas: 2248 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1690 | 98.86c | 98.88% | +0.02 pts | -0.48 a +0.52 | 19 |
-| clima_cierre | tocadas | 1601 | 98.90c | 98.81% | -0.08 pts | -0.61 a +0.44 | 19 |
-| cripto_cierre | todas | 1082 | 98.70c | 99.54% | +0.83 pts | +0.43 a +1.24 | 5 |
-| cripto_cierre | tocadas | 999 | 98.78c | 99.50% | +0.72 pts | +0.28 a +1.16 | 5 |
-| deportes_previo | todas | 3203 | 97.93c | 96.78% | -1.15 pts | -1.75 a -0.54 | 103 |
-| deportes_previo | tocadas | 3144 | 97.96c | 96.79% | -1.17 pts | -1.78 a -0.56 | 101 |
-| otros_cierre | todas | 650 | 99.24c | 99.54% | +0.30 pts | -0.22 a +0.82 | 3 |
-| otros_cierre | tocadas | 622 | 99.24c | 99.52% | +0.28 pts | -0.26 a +0.83 | 3 |
+| clima_cierre | todas | 1698 | 98.85c | 98.88% | +0.03 pts | -0.46 a +0.53 | 19 |
+| clima_cierre | tocadas | 1609 | 98.89c | 98.82% | -0.07 pts | -0.59 a +0.45 | 19 |
+| cripto_cierre | todas | 1095 | 98.69c | 99.45% | +0.76 pts | +0.32 a +1.20 | 6 |
+| cripto_cierre | tocadas | 1010 | 98.77c | 99.41% | +0.64 pts | +0.17 a +1.12 | 6 |
+| deportes_previo | todas | 3215 | 97.93c | 96.80% | -1.13 pts | -1.74 a -0.53 | 103 |
+| deportes_previo | tocadas | 3156 | 97.96c | 96.80% | -1.16 pts | -1.77 a -0.55 | 101 |
+| otros_cierre | todas | 652 | 99.24c | 99.54% | +0.30 pts | -0.22 a +0.82 | 3 |
+| otros_cierre | tocadas | 624 | 99.24c | 99.52% | +0.28 pts | -0.26 a +0.82 | 3 |
 | post_fin_90_97 | todas | 23 | 94.20c | 95.65% | +1.45 pts | -7.17 a +10.07 | 1 |
 | post_fin_90_97 | tocadas | 21 | 94.22c | 95.24% | +1.02 pts | -8.42 a +10.45 | 1 |
-| TOTAL | todas | 6648 | 98.41c | 98.03% | -0.38 pts | -0.71 a -0.04 | 131 |
-| TOTAL | tocadas | 6387 | 98.43c | 97.98% | -0.45 pts | -0.80 a -0.11 | 129 |
+| TOTAL | todas | 6683 | 98.40c | 98.02% | -0.38 pts | -0.71 a -0.05 | 132 |
+| TOTAL | tocadas | 6420 | 98.43c | 97.98% | -0.46 pts | -0.80 a -0.11 | 130 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 28 operaciones cerradas en 5.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 30 operaciones cerradas en 5.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
