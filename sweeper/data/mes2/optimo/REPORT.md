@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.5 de 28 | corridas: 119
-- Capital inicial: $1,000.00 | valor actual: $994.21 | P&L: $-5.79 (-0.58%)
-- Efectivo libre: $207.20 | en ordenes abiertas: $446.45 (9) | en posiciones: $351.37 (7)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.5 de 28 | corridas: 120
+- Capital inicial: $1,000.00 | valor actual: $998.90 | P&L: $-1.10 (-0.11%)
+- Efectivo libre: $206.04 | en ordenes abiertas: $447.61 (9) | en posiciones: $351.37 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 192 colocadas, 17 llenadas, 23 tocadas sin llenarse (sorteo 30%), 143 expiradas
+- Ordenes virtuales: 194 colocadas, 17 llenadas, 25 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,18 +27,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.22 | 97.5c | 83.0c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
-| $50.19 | 97.1c | 92.5c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
+| $50.22 | 97.5c | 89.2c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
+| $50.19 | 97.1c | 95.5c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
 | $50.19 | 99.7c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 16? |
 | $50.22 | 97.2c | 97.0c | deportes_ganador |  | North Florida Ospreys vs. Texas Tech Red Raiders (W) |
-| $50.18 | 97.7c | 97.6c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
+| $50.18 | 97.7c | 97.5c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
 | $50.19 | 98.2c | 98.0c | deportes_ganador |  | Will Oud-Heverlee Leuven Women win on 2026-12-16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2160 | abiertas: 382 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2160 | abiertas: 446 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 401.5289,
+ "cash": 401.9314,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -151,27 +151,6 @@
    "liq": 1411
   },
   {
-   "oid": "7833962-1797422476",
-   "id": "7833962",
-   "q": "Will Google (GOOGL) close above $280 on December 16?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1565692",
-   "side": 1,
-   "token": "716019910809173076603367733343616623160765855555290706863982384732788752385",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 50.9972,
-   "cost": 50.1812,
-   "ts": 1797422476.999145,
-   "end_ts": 1797454800.0,
-   "hours": 8.98,
-   "liq": 1152
-  },
-  {
    "oid": "4570946-1797422476",
    "id": "4570946",
    "q": "Will the ECB announce no change at the December 2026 meeting?",
@@ -191,6 +170,27 @@
    "end_ts": 1797508740.0,
    "hours": 23.96,
    "liq": 36345
+  },
+  {
+   "oid": "7835934-1797426079",
+   "id": "7835934",
+   "q": "Will the US national average gas price be between $3.3800 and $3.3899 on December 16?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1566174",
+   "side": 1,
+   "token": "942559436184033232954954960964876382030398593042278543444747291467284742401",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.9965,
+   "bid": 0.994,
+   "ask": 0.999,
+   "shares": 49.9786,
+   "cost": 49.7787,
+   "ts": 1797426079.749433,
+   "end_ts": 1797433200.0,
+   "hours": 1.98,
+   "liq": 1018
   }
  ],
  "positions": [
@@ -265,7 +265,7 @@
    "hours": -5.04,
    "liq": 9700,
    "fill_ts": 1797418892.342849,
-   "mark": 0.9585,
+   "mark": 0.92,
    "stuck": false,
    "disputed": false
   }
@@ -2053,14 +2053,27 @@
    "placed": 4,
    "shadow_open": 290,
    "shadow_closed": 6
+  },
+  {
+   "ts": "2026-12-16T13:01:52Z",
+   "equity": 1001.61,
+   "cash": 401.93,
+   "orders": 9,
+   "positions": 3,
+   "closed": 8,
+   "scanned": 8390,
+   "candidates": 156,
+   "placed": 1,
+   "shadow_open": 295,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 161,
+  "placed": 162,
   "filled": 11,
   "expired": 108,
-  "touched_not_filled": 33
+  "touched_not_filled": 34
  },
  "shadow": [
   {
@@ -3725,7 +3738,7 @@
    "ts": 1797382871,
    "end_ts": 1797440400,
    "q": "Will the price of XRP be above $0.80 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7710004",
@@ -5831,6 +5844,71 @@
    "ts": 1797422476,
    "end_ts": 1797508740,
    "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
+   "touched": null
+  },
+  {
+   "id": "7835934",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "942559436184033232954954960964876382030398593042278543444747291467284742401",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797426079,
+   "end_ts": 1797433200,
+   "q": "Will the US national average gas price be between $3.3800 and $3.3899 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7613064",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "938692524650156548635404510694985027367480486866165172579318799701733539841",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797426079,
+   "end_ts": 1797451200,
+   "q": "Will Arosa SC win on 2026-12-16?",
+   "touched": null
+  },
+  {
+   "id": "7525945",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "40880372022585935761052259736608594812804379211783692541735001877700986260183",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797426079,
+   "end_ts": 1797467400,
+   "q": "Louisiana-Lafayette Ragin' Cajuns vs. Louisiana Tech Bulldogs (W)",
+   "touched": null
+  },
+  {
+   "id": "7795233",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "773401771850796053130820236743166048739584569168753219283960489967859269633",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797426079,
+   "end_ts": 1797467400,
+   "q": "CA Bucaramanga vs. Independiente Santa Fe: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7846164",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "97124949497446691849440365694590309824927939092538092455822960386925104957337",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797426079,
+   "end_ts": 1797465600,
+   "q": "Spread: Wizards (-12.5)",
    "touched": null
   }
  ]

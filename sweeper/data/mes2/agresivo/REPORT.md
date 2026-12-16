@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.5 de 28 | corridas: 119
-- Capital inicial: $1,000.00 | valor actual: $1,027.89 | P&L: $+27.89 (+2.79%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $523.60 (8) | en posiciones: $504.60 (6)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.5 de 28 | corridas: 120
+- Capital inicial: $1,000.00 | valor actual: $1,028.97 | P&L: $+28.97 (+2.90%)
+- Efectivo libre: $1.13 | en ordenes abiertas: $627.21 (9) | en posiciones: $402.47 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 133 colocadas, 26 llenadas, 28 tocadas sin llenarse (sorteo 30%), 71 expiradas
+- Ordenes virtuales: 137 colocadas, 26 llenadas, 31 tocadas sin llenarse (sorteo 30%), 71 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 6 | 99.26c | 100.00% | 61.0-100.0% | +0.74 pts | $+4.54 | 0.04 |
-| deportes_previo | 8 | 97.27c | 100.00% | 67.6-100.0% | +2.73 pts | $+22.64 | 0.13 |
+| deportes_previo | 9 | 97.30c | 100.00% | 70.1-100.0% | +2.70 pts | $+25.26 | 0.14 |
 | otros_cierre | 5 | 99.80c | 100.00% | 56.6-100.0% | +0.20 pts | $+0.82 | 0.15 |
 | post_fin_90_97 | 1 | 96.90c | 100.00% | 20.7-100.0% | +3.10 pts | $+0.20 | 0.08 |
-| TOTAL | 20 | 98.50c | 100.00% | 83.9-100.0% | +1.50 pts | $+28.20 | 0.10 |
+| TOTAL | 21 | 98.44c | 100.00% | 84.5-100.0% | +1.56 pts | $+30.82 | 0.11 |
 
 ## Peores casos
 
@@ -28,9 +28,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $102.13 | 97.5c | 98.6c | deportes_previo |  | Spread: Gamba Ōsaka (-2.5) |
 | $10.31 | 95.8c | 94.7c | deportes_previo |  | Will Inter Kashi FC win on 2026-12-16? |
-| $95.63 | 98.4c | 98.4c | deportes_previo |  | Spread: SC Delhi (-3.5) |
+| $95.63 | 98.4c | 98.0c | deportes_previo |  | Spread: SC Delhi (-3.5) |
 | $97.33 | 99.8c | 98.9c | otros_cierre |  | Will the US national average gas price be between $3.3900 and $3.3999 on Decembe |
 | $97.94 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be $3.4200+ on December 16? |
 
@@ -38,7 +37,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6326 | abiertas: 1959 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6327 | abiertas: 2022 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -46,14 +45,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 1505 | 98.89c | 98.74% | -0.15 pts | -0.71 a +0.41 | 19 |
 | cripto_cierre | todas | 960 | 98.69c | 99.58% | +0.89 pts | +0.48 a +1.31 | 4 |
 | cripto_cierre | tocadas | 884 | 98.77c | 99.55% | +0.78 pts | +0.33 a +1.23 | 4 |
-| deportes_previo | todas | 3115 | 97.92c | 96.73% | -1.19 pts | -1.81 a -0.57 | 102 |
-| deportes_previo | tocadas | 3058 | 97.95c | 96.73% | -1.22 pts | -1.84 a -0.59 | 100 |
+| deportes_previo | todas | 3116 | 97.92c | 96.73% | -1.19 pts | -1.81 a -0.57 | 102 |
+| deportes_previo | tocadas | 3059 | 97.94c | 96.73% | -1.21 pts | -1.84 a -0.59 | 100 |
 | otros_cierre | todas | 636 | 99.23c | 99.53% | +0.30 pts | -0.24 a +0.83 | 3 |
 | otros_cierre | tocadas | 608 | 99.23c | 99.51% | +0.27 pts | -0.28 a +0.83 | 3 |
 | post_fin_90_97 | todas | 22 | 94.21c | 95.45% | +1.25 pts | -7.76 a +10.26 | 1 |
 | post_fin_90_97 | tocadas | 20 | 94.23c | 95.00% | +0.77 pts | -9.13 a +10.67 | 1 |
-| TOTAL | todas | 6326 | 98.39c | 97.96% | -0.43 pts | -0.77 a -0.08 | 129 |
-| TOTAL | tocadas | 6075 | 98.42c | 97.91% | -0.51 pts | -0.86 a -0.15 | 127 |
+| TOTAL | todas | 6327 | 98.39c | 97.96% | -0.43 pts | -0.77 a -0.08 | 129 |
+| TOTAL | tocadas | 6076 | 98.41c | 97.91% | -0.50 pts | -0.86 a -0.15 | 127 |
 
 Peores casos del registro sombra:
 
@@ -70,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 20 operaciones cerradas en 5.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 21 operaciones cerradas en 5.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
