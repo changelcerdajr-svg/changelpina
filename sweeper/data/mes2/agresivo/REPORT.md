@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.1 de 28 | corridas: 109
-- Capital inicial: $1,000.00 | valor actual: $1,012.47 | P&L: $+12.47 (+1.25%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $609.16 (7) | en posiciones: $404.47 (4)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.1 de 28 | corridas: 110
+- Capital inicial: $1,000.00 | valor actual: $1,011.78 | P&L: $+11.78 (+1.18%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $609.16 (8) | en posiciones: $404.47 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 113 colocadas, 18 llenadas, 21 tocadas sin llenarse (sorteo 30%), 67 expiradas
+- Ordenes virtuales: 115 colocadas, 18 llenadas, 22 tocadas sin llenarse (sorteo 30%), 67 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,30 +27,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $100.72 | 95.1c | 95.1c | deportes_previo |  | Stony Brook Seawolves vs. Ohio State Buckeyes |
-| $101.25 | 96.8c | 96.8c | deportes_previo |  | Capitals vs. Stars: O/U 2.5 |
+| $101.25 | 96.8c | 96.0c | deportes_previo |  | Capitals vs. Stars: O/U 2.5 |
 | $101.25 | 99.7c | 99.2c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $101.25 | 99.8c | 99.1c | otros_cierre |  | Next Gemini Hydrogen (4.1+) released by December 15, 2026? |
+| $101.25 | 99.8c | 99.2c | otros_cierre |  | Next Gemini Hydrogen (4.1+) released by December 15, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6000 | abiertas: 1678 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6018 | abiertas: 1710 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1458 | 98.84c | 98.70% | -0.14 pts | -0.72 a +0.43 | 19 |
-| clima_cierre | tocadas | 1378 | 98.88c | 98.62% | -0.25 pts | -0.86 a +0.35 | 19 |
+| clima_cierre | todas | 1475 | 98.85c | 98.71% | -0.13 pts | -0.70 a +0.43 | 19 |
+| clima_cierre | tocadas | 1394 | 98.88c | 98.64% | -0.24 pts | -0.84 a +0.36 | 19 |
 | cripto_cierre | todas | 953 | 98.69c | 99.58% | +0.89 pts | +0.47 a +1.31 | 4 |
 | cripto_cierre | tocadas | 877 | 98.77c | 99.54% | +0.77 pts | +0.32 a +1.23 | 4 |
-| deportes_previo | todas | 3041 | 97.91c | 96.71% | -1.20 pts | -1.83 a -0.57 | 100 |
-| deportes_previo | tocadas | 2984 | 97.94c | 96.72% | -1.23 pts | -1.86 a -0.59 | 98 |
+| deportes_previo | todas | 3042 | 97.91c | 96.71% | -1.20 pts | -1.83 a -0.57 | 100 |
+| deportes_previo | tocadas | 2985 | 97.94c | 96.72% | -1.22 pts | -1.86 a -0.59 | 98 |
 | otros_cierre | todas | 526 | 99.28c | 99.43% | +0.15 pts | -0.49 a +0.79 | 3 |
 | otros_cierre | tocadas | 507 | 99.27c | 99.41% | +0.13 pts | -0.53 a +0.80 | 3 |
 | post_fin_90_97 | todas | 22 | 94.21c | 95.45% | +1.25 pts | -7.76 a +10.26 | 1 |
 | post_fin_90_97 | tocadas | 20 | 94.23c | 95.00% | +0.77 pts | -9.13 a +10.67 | 1 |
-| TOTAL | todas | 6000 | 98.37c | 97.88% | -0.48 pts | -0.85 a -0.12 | 127 |
-| TOTAL | tocadas | 5766 | 98.39c | 97.83% | -0.56 pts | -0.94 a -0.19 | 125 |
+| TOTAL | todas | 6018 | 98.37c | 97.89% | -0.48 pts | -0.84 a -0.12 | 127 |
+| TOTAL | tocadas | 5783 | 98.40c | 97.84% | -0.56 pts | -0.93 a -0.19 | 125 |
 
 Peores casos del registro sombra:
 

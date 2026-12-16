@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.1 de 28 | corridas: 109
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.1 de 28 | corridas: 110
 - Capital inicial: $1,000.00 | valor actual: $1,003.10 | P&L: $+3.10 (+0.31%)
 - Efectivo libre: $404.50 | en ordenes abiertas: $448.17 (9) | en posiciones: $150.22 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -33,19 +33,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 1895 | abiertas: 273 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1896 | abiertas: 281 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 723 | 98.82c | 99.86% | +1.04 pts | +0.76 a +1.31 | 1 |
 | cripto_cierre | tocadas | 551 | 98.68c | 99.82% | +1.14 pts | +0.78 a +1.50 | 1 |
-| deportes_previo | todas | 971 | 98.16c | 98.76% | +0.60 pts | -0.09 a +1.30 | 12 |
+| deportes_previo | todas | 972 | 98.16c | 98.77% | +0.60 pts | -0.09 a +1.30 | 12 |
 | deportes_previo | tocadas | 829 | 98.10c | 98.67% | +0.58 pts | -0.20 a +1.36 | 11 |
 | otros_cierre | todas | 197 | 98.87c | 100.00% | +1.13 pts | +1.04 a +1.21 | 0 |
 | otros_cierre | tocadas | 123 | 98.69c | 100.00% | +1.31 pts | +1.21 a +1.42 | 0 |
 | post_fin_95_97 | todas | 4 | 95.80c | 100.00% | +4.20 pts | +3.42 a +4.98 | 0 |
 | post_fin_95_97 | tocadas | 4 | 95.80c | 100.00% | +4.20 pts | +3.42 a +4.98 | 0 |
-| TOTAL | todas | 1895 | 98.48c | 99.31% | +0.83 pts | +0.46 a +1.20 | 13 |
+| TOTAL | todas | 1896 | 98.48c | 99.31% | +0.83 pts | +0.46 a +1.20 | 13 |
 | TOTAL | tocadas | 1507 | 98.35c | 99.20% | +0.85 pts | +0.40 a +1.30 | 12 |
 
 Peores casos del registro sombra:

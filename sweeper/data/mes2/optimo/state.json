@@ -353,7 +353,9 @@
    "hours": 10.95,
    "liq": 1057,
    "fill_ts": 1797386541.718584,
-   "mark": 0.975
+   "mark": 0.9675,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -1979,6 +1981,19 @@
    "placed": 0,
    "shadow_open": 471,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-16T03:03:11Z",
+   "equity": 1004.02,
+   "cash": 202.1,
+   "orders": 12,
+   "positions": 4,
+   "closed": 7,
+   "scanned": 8759,
+   "candidates": 152,
+   "placed": 0,
+   "shadow_open": 468,
+   "shadow_closed": 9
   }
  ],
  "halted": false,
@@ -2039,19 +2054,6 @@
    "ts": 1797179400,
    "end_ts": 1797264000,
    "q": "Will FC Viktoria Plzeň win on 2026-12-14?",
-   "touched": 1
-  },
-  {
-   "id": "7787815",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1027097660483878387892019395836001624324273041640571278995432279749383162369",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797251755,
-   "end_ts": 1797336000,
-   "q": "Will the highest temperature in Hong Kong be 25°C or higher on December 15?",
    "touched": 1
   },
   {
@@ -2549,32 +2551,6 @@
    "touched": 0
   },
   {
-   "id": "7787809",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1027097660483878387892019395836001624324273041640571278995432279749383160833",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797262445,
-   "end_ts": 1797336000,
-   "q": "Will the highest temperature in Hong Kong be 19°C on December 15?",
-   "touched": 1
-  },
-  {
-   "id": "7787814",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1027097660483878387892019395836001624324273041640571278995432279749383162113",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797262445,
-   "end_ts": 1797336000,
-   "q": "Will the highest temperature in Hong Kong be 24°C on December 15?",
-   "touched": 1
-  },
-  {
    "id": "7789228",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -2651,58 +2627,6 @@
    "end_ts": 1797336000,
    "q": "Will the highest temperature in Seattle be 39°F or below on December 15?",
    "touched": 1
-  },
-  {
-   "id": "7788143",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1054452979130358441196184815416421631370933699660077806747450935683078684673",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797266073,
-   "end_ts": 1797336000,
-   "q": "Will the lowest temperature in Hong Kong be 12°C or below on December 15?",
-   "touched": 1
-  },
-  {
-   "id": "7788152",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1054452979130358441196184815416421631370933699660077806747450935683078686721",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797266073,
-   "end_ts": 1797336000,
-   "q": "Will the lowest temperature in Hong Kong be 20°C on December 15?",
-   "touched": 0
-  },
-  {
-   "id": "7788153",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1054452979130358441196184815416421631370933699660077806747450935683078686977",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797266073,
-   "end_ts": 1797336000,
-   "q": "Will the lowest temperature in Hong Kong be 21°C on December 15?",
-   "touched": 0
-  },
-  {
-   "id": "7788154",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1054452979130358441196184815416421631370933699660077806747450935683078687233",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797266073,
-   "end_ts": 1797336000,
-   "q": "Will the lowest temperature in Hong Kong be 22°C or higher on December 15?",
-   "touched": 0
   },
   {
    "id": "7789236",
@@ -3160,19 +3084,6 @@
    "touched": 1
   },
   {
-   "id": "7495321",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "656391381103145664502974834058947371786737533060011310928402654843110087981",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797291415,
-   "end_ts": 1797375600,
-   "q": "Utah Tech Trailblazers vs. Colorado Buffaloes (W)",
-   "touched": 1
-  },
-  {
    "id": "7495350",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -3288,19 +3199,6 @@
    "end_ts": 1797379200,
    "q": "Ole Miss Rebels vs. Norfolk State Spartans (W)",
    "touched": 1
-  },
-  {
-   "id": "7787813",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1027097660483878387892019395836001624324273041640571278995432279749383161857",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797298624,
-   "end_ts": 1797336000,
-   "q": "Will the highest temperature in Hong Kong be 23°C on December 15?",
-   "touched": 0
   },
   {
    "id": "7791250",
@@ -8110,6 +8008,84 @@
    "ts": 1797386541,
    "end_ts": 1797472800,
    "q": "Will CS Cartaginés win on 2026-12-16?",
+   "touched": null
+  },
+  {
+   "id": "7829890",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "730058080373455415338135733150301340884691826448297350886965903776611827713",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797390156,
+   "end_ts": 1797397200,
+   "q": "Will Bitcoin dip to $43,000 on December 15?",
+   "touched": null
+  },
+  {
+   "id": "7808537",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1303753599887640688891375589854725303657541311434479907210886122180429481729",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797390156,
+   "end_ts": 1797422400,
+   "q": "Will the highest temperature in Seoul (Incheon) be 9°C on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7808886",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "947733277337725712921760497443276908718608560705731694806757194779240433153",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797390156,
+   "end_ts": 1797422400,
+   "q": "Will the highest temperature in Guangzhou be 18°C on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7808898",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1113007728529415363258737749142745373763288114525869376887366584444800467713",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797390156,
+   "end_ts": 1797422400,
+   "q": "Will the highest temperature in Qingdao be -1°C on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7814626",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1336707577304659672007606674366632451497906948913357665181944419986861719553",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797390156,
+   "end_ts": 1797422400,
+   "q": "Will the highest temperature in Panama City be 29°C or below on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705696",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "707998937653535823077833460820077876622242560380670018399532351647383552001",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797390156,
+   "end_ts": 1797440400,
+   "q": "Will the price of Bitcoin be above $54,000 on December 16?",
    "touched": null
   }
  ]
