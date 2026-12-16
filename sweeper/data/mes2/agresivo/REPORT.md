@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.4 de 28 | corridas: 117
-- Capital inicial: $1,000.00 | valor actual: $1,023.23 | P&L: $+23.23 (+2.32%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $525.80 (9) | en posiciones: $499.28 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.5 de 28 | corridas: 118
+- Capital inicial: $1,000.00 | valor actual: $1,024.90 | P&L: $+24.90 (+2.49%)
+- Efectivo libre: $4.85 | en ordenes abiertas: $510.64 (7) | en posiciones: $509.60 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 129 colocadas, 24 llenadas, 26 tocadas sin llenarse (sorteo 30%), 70 expiradas
+- Ordenes virtuales: 130 colocadas, 25 llenadas, 28 tocadas sin llenarse (sorteo 30%), 70 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,7 +29,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
 | $100.63 | 97.0c | 97.0c | deportes_previo |  | Spread: Madura United (-1.5) |
-| $102.13 | 97.5c | 97.0c | deportes_previo |  | Spread: Gamba Ōsaka (-2.5) |
+| $102.13 | 97.5c | 98.6c | deportes_previo |  | Spread: Gamba Ōsaka (-2.5) |
+| $10.31 | 95.8c | 95.8c | deportes_previo |  | Will Inter Kashi FC win on 2026-12-16? |
 | $97.33 | 99.8c | 98.9c | otros_cierre |  | Will the US national average gas price be between $3.3900 and $3.3999 on Decembe |
 | $97.94 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be $3.4200+ on December 16? |
 
@@ -37,7 +38,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6321 | abiertas: 1807 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6321 | abiertas: 1829 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -69,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 19 operaciones cerradas en 5.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 19 operaciones cerradas en 5.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

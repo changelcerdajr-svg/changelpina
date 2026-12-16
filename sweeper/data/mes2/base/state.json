@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 401.5293,
+ "cash": 451.7144,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -170,48 +170,6 @@
    "end_ts": 1797483540.0,
    "hours": 19.96,
    "liq": 6391
-  },
-  {
-   "oid": "7585621-1797415284",
-   "id": "7585621",
-   "q": "Will the Trump and Xi handshake last 2–6 seconds at the G20?",
-   "cat": "otros",
-   "rule": "post_fin_95_97",
-   "event": "1508173",
-   "side": 0,
-   "token": "1120530161401574969356589389353965913211071844668712641762173723074111734272",
-   "px": 0.96,
-   "tick": 0.01,
-   "mid": 0.96,
-   "bid": 0.95,
-   "ask": 0.97,
-   "shares": 52.2762,
-   "cost": 50.1851,
-   "ts": 1797415284.437031,
-   "end_ts": 1797397140.0,
-   "hours": -5.04,
-   "liq": 9700
-  },
-  {
-   "oid": "7833962-1797415284",
-   "id": "7833962",
-   "q": "Will Google (GOOGL) close above $280 on December 16?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1565692",
-   "side": 1,
-   "token": "716019910809173076603367733343616623160765855555290706863982384732788752385",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 51.0012,
-   "cost": 50.1851,
-   "ts": 1797415284.437031,
-   "end_ts": 1797454800.0,
-   "hours": 10.98,
-   "liq": 1014
   }
  ],
  "positions": [
@@ -261,7 +219,32 @@
    "hours": 12.98,
    "liq": 1167,
    "fill_ts": 1797415284.437031,
-   "mark": 0.984
+   "mark": 0.9795,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7585621-1797415284",
+   "id": "7585621",
+   "q": "Will the Trump and Xi handshake last 2–6 seconds at the G20?",
+   "cat": "otros",
+   "rule": "post_fin_95_97",
+   "event": "1508173",
+   "side": 0,
+   "token": "1120530161401574969356589389353965913211071844668712641762173723074111734272",
+   "px": 0.96,
+   "tick": 0.01,
+   "mid": 0.96,
+   "bid": 0.95,
+   "ask": 0.97,
+   "shares": 52.2762,
+   "cost": 50.1851,
+   "ts": 1797415284.437031,
+   "end_ts": 1797397140.0,
+   "hours": -5.04,
+   "liq": 9700,
+   "fill_ts": 1797418892.342849,
+   "mark": 0.96
   }
  ],
  "closed": [
@@ -2021,14 +2004,27 @@
    "placed": 2,
    "shadow_open": 288,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-16T11:02:12Z",
+   "equity": 1003.47,
+   "cash": 451.71,
+   "orders": 8,
+   "positions": 3,
+   "closed": 8,
+   "scanned": 7923,
+   "candidates": 165,
+   "placed": 0,
+   "shadow_open": 285,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
   "placed": 157,
-  "filled": 10,
+  "filled": 11,
   "expired": 107,
-  "touched_not_filled": 30
+  "touched_not_filled": 31
  },
  "shadow": [
   {
@@ -3332,19 +3328,6 @@
    "touched": 0
   },
   {
-   "id": "7751781",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1200130271746061068782758745847143163695610661522139801411318722728210464769",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797422340,
-   "q": "Will UK annual inflation be 3.4% or less in November?",
-   "touched": 1
-  },
-  {
    "id": "7705734",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -3592,71 +3575,6 @@
    "touched": 1
   },
   {
-   "id": "7404135",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "44212954657068235147636588443634106713537999654570517372185236071383754901624",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797375676,
-   "end_ts": 1797397140,
-   "q": "Will the next Claude Opus model (5.6+) be released on December 15, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7404324",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "50263051360855310393193532538469947163657851159497769982021563225673369527014",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797375676,
-   "end_ts": 1797397140,
-   "q": "Will Riyadh airport be closed by December 15, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7777243",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "479573300940731349574668386611663771858909338915446769710937467535937765376",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797375676,
-   "end_ts": 1797397140,
-   "q": "Will Trump say \"Canada\" during his G20 press conference?",
-   "touched": null
-  },
-  {
-   "id": "7777244",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "624677497762287762370808285831717118940146840947799693850222793821419208704",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797375676,
-   "end_ts": 1797397140,
-   "q": "Will Trump say \"Japan\" or \"Korea\" during his G20 press conference?",
-   "touched": null
-  },
-  {
-   "id": "7777247",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "815871964397036496947696405200566084423812113349044131316676222252285427712",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797375676,
-   "end_ts": 1797397140,
-   "q": "Will Trump say \"Manufacturing\" during his G20 press conference?",
-   "touched": null
-  },
-  {
    "id": "7789449",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3667,7 +3585,7 @@
    "ts": 1797375676,
    "end_ts": 1797451200,
    "q": "Manchester City WFC vs. FK Austria Wien: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525600",
@@ -3680,7 +3598,7 @@
    "ts": 1797375676,
    "end_ts": 1797471000,
    "q": "Texas Southern Tigers vs. Minnesota Golden Gophers",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7836932",
@@ -3693,7 +3611,7 @@
    "ts": 1797375676,
    "end_ts": 1797467400,
    "q": "New York Rangers vs. Philadelphia Flyers: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7825589",
@@ -5773,6 +5691,45 @@
    "ts": 1797415284,
    "end_ts": 1797483600,
    "q": "Will XRP reach $0.80 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7710019",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "656088841733300507673942522594461928749237427168568782062721476505649545217",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797418892,
+   "end_ts": 1797449400,
+   "q": "Crystal Palace FC vs. Sunderland AFC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7847347",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "29637781161683786225500540720671287046518057796636002070686446666097490850483",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797418892,
+   "end_ts": 1797463800,
+   "q": "Spread: Rutgers Scarlet Knights (-45.5)",
+   "touched": null
+  },
+  {
+   "id": "7854156",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "777194904480342215238903411309634146139464410462752096183921352749646610433",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797418892,
+   "end_ts": 1797483600,
+   "q": "Will Bitcoin reach $48,000 on December 16?",
    "touched": null
   }
  ]

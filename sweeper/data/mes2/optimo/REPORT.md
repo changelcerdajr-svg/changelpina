@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.4 de 28 | corridas: 117
-- Capital inicial: $1,000.00 | valor actual: $983.75 | P&L: $-16.25 (-1.63%)
-- Efectivo libre: $207.14 | en ordenes abiertas: $496.69 (10) | en posiciones: $301.19 (6)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.4 de 28 | corridas: 118
+- Capital inicial: $1,000.00 | valor actual: $980.39 | P&L: $-19.61 (-1.96%)
+- Efectivo libre: $260.36 | en ordenes abiertas: $393.28 (8) | en posiciones: $351.37 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 186 colocadas, 16 llenadas, 20 tocadas sin llenarse (sorteo 30%), 140 expiradas
+- Ordenes virtuales: 189 colocadas, 17 llenadas, 21 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,17 +27,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.22 | 97.5c | 65.8c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
-| $50.19 | 97.1c | 89.5c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
-| $50.19 | 99.7c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 16? |
+| $50.22 | 97.5c | 59.7c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
+| $50.19 | 97.1c | 88.8c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
+| $50.19 | 99.7c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 16? |
 | $50.22 | 97.2c | 97.0c | deportes_ganador |  | North Florida Ospreys vs. Texas Tech Red Raiders (W) |
-| $50.18 | 97.7c | 97.5c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
+| $50.18 | 97.7c | 97.6c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
+| $50.19 | 98.2c | 98.2c | deportes_ganador |  | Will Oud-Heverlee Leuven Women win on 2026-12-16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2147 | abiertas: 327 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2152 | abiertas: 323 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -45,12 +46,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 492 | 98.63c | 98.78% | +0.15 pts | -0.82 a +1.11 | 6 |
 | cripto_cierre | todas | 836 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | cripto_cierre | tocadas | 643 | 98.75c | 100.00% | +1.25 pts | +1.19 a +1.31 | 0 |
-| deportes_ganador | todas | 121 | 98.53c | 99.17% | +0.65 pts | -0.96 a +2.25 | 1 |
-| deportes_ganador | tocadas | 78 | 98.35c | 100.00% | +1.65 pts | +1.49 a +1.81 | 0 |
-| otros_cierre | todas | 243 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.16 | 0 |
+| deportes_ganador | todas | 122 | 98.53c | 99.18% | +0.65 pts | -0.95 a +2.24 | 1 |
+| deportes_ganador | tocadas | 79 | 98.36c | 100.00% | +1.64 pts | +1.48 a +1.80 | 0 |
+| otros_cierre | todas | 247 | 98.93c | 100.00% | +1.07 pts | +1.00 a +1.15 | 0 |
 | otros_cierre | tocadas | 151 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.39 | 0 |
-| TOTAL | todas | 2147 | 98.87c | 99.67% | +0.81 pts | +0.57 a +1.05 | 7 |
-| TOTAL | tocadas | 1364 | 98.68c | 99.56% | +0.88 pts | +0.53 a +1.23 | 6 |
+| TOTAL | todas | 2152 | 98.87c | 99.67% | +0.81 pts | +0.57 a +1.05 | 7 |
+| TOTAL | tocadas | 1365 | 98.68c | 99.56% | +0.88 pts | +0.53 a +1.23 | 6 |
 
 Peores casos del registro sombra:
 
