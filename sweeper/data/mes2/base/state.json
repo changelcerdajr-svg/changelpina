@@ -1,50 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 401.6099,
+ "cash": 401.5293,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7029058-1797372071",
-   "id": "7029058",
-   "q": "Gemini Krypton released by December 15, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1360459",
-   "side": 1,
-   "token": "82097969948398095410519217640366123246710525739352114962427628755369573813869",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 50.2453,
-   "cost": 50.1448,
-   "ts": 1797372071.876712,
-   "end_ts": 1797397140.0,
-   "hours": 6.96,
-   "liq": 2583
-  },
-  {
-   "oid": "7181819-1797372071",
-   "id": "7181819",
-   "q": "Next Claude Opus (5.6+) released by December 15, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1071679",
-   "side": 1,
-   "token": "106360299082324363030484527252305986040778095501168462271093672742641451634759",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 50.2453,
-   "cost": 50.1448,
-   "ts": 1797372071.876712,
-   "end_ts": 1797397140.0,
-   "hours": 6.96,
-   "liq": 5848
-  },
   {
    "oid": "7525990-1797379275",
    "id": "7525990",
@@ -172,27 +130,6 @@
    "liq": 4460
   },
   {
-   "oid": "7833955-1797408079",
-   "id": "7833955",
-   "q": "Will Amazon (AMZN) close above $265 on December 16?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1565689",
-   "side": 1,
-   "token": "476481710767600388187562846877325757571434117271950475565073998073942769665",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.984,
-   "bid": 0.97,
-   "ask": 0.998,
-   "shares": 51.0012,
-   "cost": 50.1851,
-   "ts": 1797408079.821197,
-   "end_ts": 1797454800.0,
-   "hours": 12.98,
-   "liq": 1167
-  },
-  {
    "oid": "7783755-1797411674",
    "id": "7783755",
    "q": "Al Fayha Saudi Club vs. Al Nassr Saudi Club: O/U 7.5",
@@ -233,6 +170,48 @@
    "end_ts": 1797483540.0,
    "hours": 19.96,
    "liq": 6391
+  },
+  {
+   "oid": "7585621-1797415284",
+   "id": "7585621",
+   "q": "Will the Trump and Xi handshake last 2–6 seconds at the G20?",
+   "cat": "otros",
+   "rule": "post_fin_95_97",
+   "event": "1508173",
+   "side": 0,
+   "token": "1120530161401574969356589389353965913211071844668712641762173723074111734272",
+   "px": 0.96,
+   "tick": 0.01,
+   "mid": 0.96,
+   "bid": 0.95,
+   "ask": 0.97,
+   "shares": 52.2762,
+   "cost": 50.1851,
+   "ts": 1797415284.437031,
+   "end_ts": 1797397140.0,
+   "hours": -5.04,
+   "liq": 9700
+  },
+  {
+   "oid": "7833962-1797415284",
+   "id": "7833962",
+   "q": "Will Google (GOOGL) close above $280 on December 16?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1565692",
+   "side": 1,
+   "token": "716019910809173076603367733343616623160765855555290706863982384732788752385",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.97,
+   "ask": 0.999,
+   "shares": 51.0012,
+   "cost": 50.1851,
+   "ts": 1797415284.437031,
+   "end_ts": 1797454800.0,
+   "hours": 10.98,
+   "liq": 1014
   }
  ],
  "positions": [
@@ -260,6 +239,29 @@
    "mark": 0.997,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7833955-1797408079",
+   "id": "7833955",
+   "q": "Will Amazon (AMZN) close above $265 on December 16?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1565689",
+   "side": 1,
+   "token": "476481710767600388187562846877325757571434117271950475565073998073942769665",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.984,
+   "bid": 0.97,
+   "ask": 0.998,
+   "shares": 51.0012,
+   "cost": 50.1851,
+   "ts": 1797408079.821197,
+   "end_ts": 1797454800.0,
+   "hours": 12.98,
+   "liq": 1167,
+   "fill_ts": 1797415284.437031,
+   "mark": 0.984
   }
  ],
  "closed": [
@@ -2006,13 +2008,26 @@
    "placed": 2,
    "shadow_open": 283,
    "shadow_closed": 3
+  },
+  {
+   "ts": "2026-12-16T10:01:49Z",
+   "equity": 1003.7,
+   "cash": 401.53,
+   "orders": 10,
+   "positions": 2,
+   "closed": 8,
+   "scanned": 8102,
+   "candidates": 164,
+   "placed": 2,
+   "shadow_open": 288,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 155,
-  "filled": 9,
-  "expired": 105,
+  "placed": 157,
+  "filled": 10,
+  "expired": 107,
   "touched_not_filled": 30
  },
  "shadow": [
@@ -3509,7 +3524,7 @@
    "ts": 1797372071,
    "end_ts": 1797397140,
    "q": "Will Melania say \"Foster\" or \"Fostering\" 5+ times during the G20 Fostering the Future Toge",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7783739",
@@ -3522,7 +3537,7 @@
    "ts": 1797372071,
    "end_ts": 1797436800,
    "q": "Al Fayha Saudi Club vs. Al Nassr Saudi Club: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525596",
@@ -3535,7 +3550,7 @@
    "ts": 1797372071,
    "end_ts": 1797469200,
    "q": "Oral Roberts Golden Eagles vs. Oklahoma State Cowboys",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525622",
@@ -3548,7 +3563,7 @@
    "ts": 1797372071,
    "end_ts": 1797465600,
    "q": "Maryland Eastern Shore Hawks vs. Saint Joseph's Hawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525686",
@@ -3561,7 +3576,7 @@
    "ts": 1797372071,
    "end_ts": 1797478200,
    "q": "Southern Jaguars vs. Oregon Ducks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7836922",
@@ -3574,7 +3589,7 @@
    "ts": 1797372071,
    "end_ts": 1797472800,
    "q": "Vancouver Canucks vs. Anaheim Ducks: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7404135",
@@ -5693,6 +5708,71 @@
    "ts": 1797411674,
    "end_ts": 1797483600,
    "q": "Will XRP dip to $0.50 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7585621",
+   "rule": "post_fin_95_97",
+   "cat": "otros",
+   "side": 0,
+   "token": "1120530161401574969356589389353965913211071844668712641762173723074111734272",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797415284,
+   "end_ts": 1797397140,
+   "q": "Will the Trump and Xi handshake last 2–6 seconds at the G20?",
+   "touched": null
+  },
+  {
+   "id": "7572368",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "823634548816330812333133435977133680722096482232779661568990116015192932353",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797415284,
+   "end_ts": 1797443100,
+   "q": "Spread: GVVV (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7789412",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "573660539769805092124082845192422832446924412710734951199701333476751966208",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797415284,
+   "end_ts": 1797451200,
+   "q": "OL Lyonnes vs. BK Häcken FF: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7789679",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "466744297284714280957092896008954138393959160302232258096776913358275215361",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797415284,
+   "end_ts": 1797451200,
+   "q": "Oud-Heverlee Leuven Women vs. Chelsea FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7854237",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "772442002989765033296003677574820051058670421802280112918845290203662254081",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797415284,
+   "end_ts": 1797483600,
+   "q": "Will XRP reach $0.80 on December 16?",
    "touched": null
   }
  ]

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.4 de 28 | corridas: 116
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.4 de 28 | corridas: 117
 - Capital inicial: $1,000.00 | valor actual: $1,003.70 | P&L: $+3.70 (+0.37%)
-- Efectivo libre: $401.61 | en ordenes abiertas: $551.91 (11) | en posiciones: $50.19 (1)
+- Efectivo libre: $401.53 | en ordenes abiertas: $501.80 (10) | en posiciones: $100.37 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 155 colocadas, 9 llenadas, 30 tocadas sin llenarse (sorteo 30%), 105 expiradas
+- Ordenes virtuales: 157 colocadas, 10 llenadas, 30 tocadas sin llenarse (sorteo 30%), 107 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,12 +27,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.19 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $50,000 and $52,000 on December 16? |
+| $50.19 | 98.4c | 98.4c | otros_cierre |  | Will Amazon (AMZN) close above $265 on December 16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2027 | abiertas: 283 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2027 | abiertas: 288 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

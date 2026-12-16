@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.4 de 28 | corridas: 116
-- Capital inicial: $1,000.00 | valor actual: $1,021.64 | P&L: $+21.64 (+2.16%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $519.02 (8) | en posiciones: $503.56 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.4 de 28 | corridas: 117
+- Capital inicial: $1,000.00 | valor actual: $1,023.23 | P&L: $+23.23 (+2.32%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $525.80 (9) | en posiciones: $499.28 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 126 colocadas, 23 llenadas, 25 tocadas sin llenarse (sorteo 30%), 70 expiradas
+- Ordenes virtuales: 129 colocadas, 24 llenadas, 26 tocadas sin llenarse (sorteo 30%), 70 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 5 | 99.60c | 100.00% | 56.6-100.0% | +0.40 pts | $+2.02 | 0.04 |
+| cripto_cierre | 6 | 99.26c | 100.00% | 61.0-100.0% | +0.74 pts | $+4.54 | 0.04 |
 | deportes_previo | 7 | 97.31c | 100.00% | 64.6-100.0% | +2.69 pts | $+19.53 | 0.12 |
 | otros_cierre | 5 | 99.80c | 100.00% | 56.6-100.0% | +0.20 pts | $+0.82 | 0.15 |
 | post_fin_90_97 | 1 | 96.90c | 100.00% | 20.7-100.0% | +3.10 pts | $+0.20 | 0.08 |
-| TOTAL | 18 | 98.65c | 100.00% | 82.4-100.0% | +1.35 pts | $+22.57 | 0.10 |
+| TOTAL | 19 | 98.58c | 100.00% | 83.2-100.0% | +1.42 pts | $+25.09 | 0.10 |
 
 ## Peores casos
 
@@ -29,30 +29,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
 | $100.63 | 97.0c | 97.0c | deportes_previo |  | Spread: Madura United (-1.5) |
-| $102.22 | 97.6c | 97.6c | cripto_cierre |  | Ethereum Up or Down - December 16, 12:00AM-4:00AM ET |
 | $102.13 | 97.5c | 97.0c | deportes_previo |  | Spread: Gamba Ōsaka (-2.5) |
-| $97.33 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be between $3.3900 and $3.3999 on Decembe |
+| $97.33 | 99.8c | 98.9c | otros_cierre |  | Will the US national average gas price be between $3.3900 and $3.3999 on Decembe |
+| $97.94 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be $3.4200+ on December 16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6298 | abiertas: 1809 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6321 | abiertas: 1807 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1566 | 98.84c | 98.79% | -0.05 pts | -0.59 a +0.48 | 19 |
-| clima_cierre | tocadas | 1480 | 98.88c | 98.72% | -0.16 pts | -0.73 a +0.41 | 19 |
+| clima_cierre | todas | 1588 | 98.84c | 98.80% | -0.04 pts | -0.57 a +0.49 | 19 |
+| clima_cierre | tocadas | 1500 | 98.88c | 98.73% | -0.15 pts | -0.71 a +0.41 | 19 |
 | cripto_cierre | todas | 960 | 98.69c | 99.58% | +0.89 pts | +0.48 a +1.31 | 4 |
 | cripto_cierre | tocadas | 884 | 98.77c | 99.55% | +0.78 pts | +0.33 a +1.23 | 4 |
 | deportes_previo | todas | 3115 | 97.92c | 96.73% | -1.19 pts | -1.81 a -0.57 | 102 |
 | deportes_previo | tocadas | 3058 | 97.95c | 96.73% | -1.22 pts | -1.84 a -0.59 | 100 |
-| otros_cierre | todas | 635 | 99.23c | 99.53% | +0.30 pts | -0.24 a +0.83 | 3 |
-| otros_cierre | tocadas | 607 | 99.23c | 99.51% | +0.27 pts | -0.28 a +0.83 | 3 |
+| otros_cierre | todas | 636 | 99.23c | 99.53% | +0.30 pts | -0.24 a +0.83 | 3 |
+| otros_cierre | tocadas | 608 | 99.23c | 99.51% | +0.27 pts | -0.28 a +0.83 | 3 |
 | post_fin_90_97 | todas | 22 | 94.21c | 95.45% | +1.25 pts | -7.76 a +10.26 | 1 |
 | post_fin_90_97 | tocadas | 20 | 94.23c | 95.00% | +0.77 pts | -9.13 a +10.67 | 1 |
-| TOTAL | todas | 6298 | 98.38c | 97.95% | -0.43 pts | -0.78 a -0.09 | 129 |
-| TOTAL | tocadas | 6049 | 98.41c | 97.90% | -0.51 pts | -0.87 a -0.15 | 127 |
+| TOTAL | todas | 6321 | 98.39c | 97.96% | -0.43 pts | -0.77 a -0.08 | 129 |
+| TOTAL | tocadas | 6070 | 98.41c | 97.91% | -0.51 pts | -0.86 a -0.15 | 127 |
 
 Peores casos del registro sombra:
 
@@ -69,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 18 operaciones cerradas en 5.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 19 operaciones cerradas en 5.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

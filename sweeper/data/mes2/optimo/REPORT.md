@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.4 de 28 | corridas: 116
-- Capital inicial: $1,000.00 | valor actual: $987.57 | P&L: $-12.43 (-1.24%)
-- Efectivo libre: $203.30 | en ordenes abiertas: $500.53 (10) | en posiciones: $301.19 (6)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.4 de 28 | corridas: 117
+- Capital inicial: $1,000.00 | valor actual: $983.75 | P&L: $-16.25 (-1.63%)
+- Efectivo libre: $207.14 | en ordenes abiertas: $496.69 (10) | en posiciones: $301.19 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 185 colocadas, 16 llenadas, 20 tocadas sin llenarse (sorteo 30%), 139 expiradas
+- Ordenes virtuales: 186 colocadas, 16 llenadas, 20 tocadas sin llenarse (sorteo 30%), 140 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,30 +27,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.22 | 97.5c | 68.3c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
-| $50.19 | 97.1c | 94.5c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
+| $50.22 | 97.5c | 65.8c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
+| $50.19 | 97.1c | 89.5c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
 | $50.19 | 99.7c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 16? |
 | $50.22 | 97.2c | 97.0c | deportes_ganador |  | North Florida Ospreys vs. Texas Tech Red Raiders (W) |
-| $50.18 | 97.7c | 97.3c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
+| $50.18 | 97.7c | 97.5c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2124 | abiertas: 349 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2147 | abiertas: 327 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 927 | 98.90c | 99.35% | +0.45 pts | -0.07 a +0.96 | 6 |
-| clima_cierre | tocadas | 486 | 98.64c | 98.77% | +0.13 pts | -0.85 a +1.11 | 6 |
+| clima_cierre | todas | 947 | 98.91c | 99.37% | +0.46 pts | -0.04 a +0.96 | 6 |
+| clima_cierre | tocadas | 492 | 98.63c | 98.78% | +0.15 pts | -0.82 a +1.11 | 6 |
 | cripto_cierre | todas | 836 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | cripto_cierre | tocadas | 643 | 98.75c | 100.00% | +1.25 pts | +1.19 a +1.31 | 0 |
 | deportes_ganador | todas | 121 | 98.53c | 99.17% | +0.65 pts | -0.96 a +2.25 | 1 |
 | deportes_ganador | tocadas | 78 | 98.35c | 100.00% | +1.65 pts | +1.49 a +1.81 | 0 |
-| otros_cierre | todas | 240 | 98.91c | 100.00% | +1.09 pts | +1.02 a +1.16 | 0 |
-| otros_cierre | tocadas | 150 | 98.70c | 100.00% | +1.30 pts | +1.21 a +1.39 | 0 |
-| TOTAL | todas | 2124 | 98.86c | 99.67% | +0.81 pts | +0.56 a +1.05 | 7 |
-| TOTAL | tocadas | 1357 | 98.68c | 99.56% | +0.88 pts | +0.52 a +1.23 | 6 |
+| otros_cierre | todas | 243 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.16 | 0 |
+| otros_cierre | tocadas | 151 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.39 | 0 |
+| TOTAL | todas | 2147 | 98.87c | 99.67% | +0.81 pts | +0.57 a +1.05 | 7 |
+| TOTAL | tocadas | 1364 | 98.68c | 99.56% | +0.88 pts | +0.53 a +1.23 | 6 |
 
 Peores casos del registro sombra:
 
