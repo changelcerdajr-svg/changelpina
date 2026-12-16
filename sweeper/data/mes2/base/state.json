@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 401.9314,
+ "cash": 402.3339,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -23,27 +23,6 @@
    "end_ts": 1797440400.0,
    "hours": 11.98,
    "liq": 19494
-  },
-  {
-   "oid": "7545603-1797400874",
-   "id": "7545603",
-   "q": "Spread: SC Delhi (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1497379",
-   "side": 1,
-   "token": "512586113499800982370250324965988090697351915629379493695703727276296241153",
-   "px": 0.98,
-   "tick": 0.001,
-   "mid": 0.9805,
-   "bid": 0.976,
-   "ask": 0.985,
-   "shares": 51.2093,
-   "cost": 50.1851,
-   "ts": 1797400874.837965,
-   "end_ts": 1797429600.0,
-   "hours": 7.98,
-   "liq": 1187
   },
   {
    "oid": "7831366-1797404368",
@@ -109,27 +88,6 @@
    "liq": 2026
   },
   {
-   "oid": "7572331-1797422476",
-   "id": "7572331",
-   "q": "Spread: HSV Hoek (-1.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1504924",
-   "side": 1,
-   "token": "803596270130872316125699438492513308282915080293716381102815216443032862721",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.9835,
-   "bid": 0.98,
-   "ask": 0.987,
-   "shares": 51.0491,
-   "cost": 50.1812,
-   "ts": 1797422476.999145,
-   "end_ts": 1797447600.0,
-   "hours": 6.98,
-   "liq": 1477
-  },
-  {
    "oid": "7572341-1797422476",
    "id": "7572341",
    "q": "HSV Hoek vs. AZ: O/U 0.5",
@@ -172,7 +130,7 @@
    "liq": 36345
   },
   {
-   "oid": "7835934-1797426079",
+   "oid": "7835934-1797429675",
    "id": "7835934",
    "q": "Will the US national average gas price be between $3.3800 and $3.3899 on December 16?",
    "cat": "otros",
@@ -187,10 +145,31 @@
    "ask": 0.999,
    "shares": 49.9786,
    "cost": 49.7787,
-   "ts": 1797426079.749433,
+   "ts": 1797429675.781214,
    "end_ts": 1797433200.0,
-   "hours": 1.98,
-   "liq": 1018
+   "hours": 0.98,
+   "liq": 1158
+  },
+  {
+   "oid": "7780695-1797429675",
+   "id": "7780695",
+   "q": "Will Atlético CP win on 2026-12-16?",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1551491",
+   "side": 1,
+   "token": "1278689882465941358289943017399252331477186748218155857955440814703893283329",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.974,
+   "bid": 0.971,
+   "ask": 0.977,
+   "shares": 51.1075,
+   "cost": 49.7787,
+   "ts": 1797429675.781214,
+   "end_ts": 1797453900.0,
+   "hours": 6.73,
+   "liq": 9617
   }
  ],
  "positions": [
@@ -268,6 +247,29 @@
    "mark": 0.92,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7545603-1797400874",
+   "id": "7545603",
+   "q": "Spread: SC Delhi (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1497379",
+   "side": 1,
+   "token": "512586113499800982370250324965988090697351915629379493695703727276296241153",
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.9805,
+   "bid": 0.976,
+   "ask": 0.985,
+   "shares": 51.2093,
+   "cost": 50.1851,
+   "ts": 1797400874.837965,
+   "end_ts": 1797429600.0,
+   "hours": 7.98,
+   "liq": 1187,
+   "fill_ts": 1797429675.781214,
+   "mark": 0.98
   }
  ],
  "closed": [
@@ -2066,14 +2068,27 @@
    "placed": 1,
    "shadow_open": 295,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-16T14:01:47Z",
+   "equity": 1001.61,
+   "cash": 402.33,
+   "orders": 8,
+   "positions": 4,
+   "closed": 8,
+   "scanned": 8873,
+   "candidates": 114,
+   "placed": 2,
+   "shadow_open": 303,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 162,
-  "filled": 11,
+  "placed": 164,
+  "filled": 12,
   "expired": 108,
-  "touched_not_filled": 34
+  "touched_not_filled": 36
  },
  "shadow": [
   {
@@ -3751,7 +3766,7 @@
    "ts": 1797386470,
    "end_ts": 1797449400,
    "q": "Spread: Sunderland AFC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7829890",
@@ -5909,6 +5924,110 @@
    "ts": 1797426079,
    "end_ts": 1797465600,
    "q": "Spread: Wizards (-12.5)",
+   "touched": null
+  },
+  {
+   "id": "7705652",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "918319955042787343703204901981048289437088724490833485083323154542016594689",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797440400,
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705684",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "861389082898538998987528216503399501162269968570693799849001828327362658305",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797440400,
+   "q": "Will the price of Bitcoin be above $46,000 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7613073",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1257446551805345061396170399531391222209776891259072439105590730071730028545",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797537600,
+   "q": "Will Real Ávila CF win on 2026-12-17?",
+   "touched": null
+  },
+  {
+   "id": "7663754",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1273637196785608184834343905177519146730988206637722547854635737004948587009",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797537600,
+   "q": "Will Lincoln Red Imps FC win on 2026-12-17?",
+   "touched": null
+  },
+  {
+   "id": "7664678",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "704271168606370710333014331619091170238389724491928919157676351076853350401",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797537600,
+   "q": "Spread: Mjällby AIF (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7664822",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "523496445418554695781263098919317148037208548542083963101554599072928628736",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797537600,
+   "q": "AS Monaco FC vs. Lincoln Red Imps FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7665199",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "858757901268419117315195332726523800296258494608987781268378106476753846273",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797537600,
+   "q": "Spread: FK Kauno Žalgiris (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7734839",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "646347307754749468773652150453966742104272916391826393347298556630827794433",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797429675,
+   "end_ts": 1797537600,
+   "q": "Spread: Fleetwood Town FC (-1.5)",
    "touched": null
   }
  ]
