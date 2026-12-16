@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 205.19,
+ "cash": 205.1738,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -193,7 +193,7 @@
    "liq": 2100
   },
   {
-   "oid": "7830307-1797447758",
+   "oid": "7830307-1797451426",
    "id": "7830307",
    "q": "Will the highest temperature in London be 12°C on December 17?",
    "cat": "clima",
@@ -201,17 +201,17 @@
    "event": "1564140",
    "side": 1,
    "token": "1005185173677042886327976108619289875107253813315398996403270207148549736193",
-   "px": 0.988,
+   "px": 0.974,
    "tick": 0.001,
-   "mid": 0.9885,
-   "bid": 0.986,
-   "ask": 0.991,
-   "shares": 50.9723,
-   "cost": 50.3606,
-   "ts": 1797447758.970865,
+   "mid": 0.974,
+   "bid": 0.968,
+   "ask": 0.98,
+   "shares": 51.7216,
+   "cost": 50.3768,
+   "ts": 1797451426.646081,
    "end_ts": 1797508800.0,
-   "hours": 16.96,
-   "liq": 2008
+   "hours": 15.94,
+   "liq": 1981
   }
  ],
  "positions": [
@@ -311,7 +311,7 @@
    "hours": 15.96,
    "liq": 7392,
    "fill_ts": 1797397346.644055,
-   "mark": 0.9775,
+   "mark": 0.97,
    "stuck": false,
    "disputed": false
   },
@@ -336,7 +336,7 @@
    "hours": 14.96,
    "liq": 16834,
    "fill_ts": 1797419002.190984,
-   "mark": 0.9775,
+   "mark": 0.987,
    "stuck": false,
    "disputed": false
   },
@@ -361,7 +361,7 @@
    "hours": 7.96,
    "liq": 19034,
    "fill_ts": 1797429762.334093,
-   "mark": 0.9785,
+   "mark": 0.983,
    "stuck": false,
    "disputed": false
   }
@@ -2390,14 +2390,27 @@
    "placed": 3,
    "shadow_open": 469,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-16T20:04:37Z",
+   "equity": 1007.54,
+   "cash": 205.17,
+   "orders": 10,
+   "positions": 6,
+   "closed": 13,
+   "scanned": 9072,
+   "candidates": 174,
+   "placed": 1,
+   "shadow_open": 477,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 204,
+  "placed": 205,
   "filled": 19,
   "expired": 148,
-  "touched_not_filled": 27
+  "touched_not_filled": 28
  },
  "shadow": [
   {
@@ -3870,19 +3883,6 @@
    "touched": 0
   },
   {
-   "id": "7808933",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1341295672027923189201241527585551537289214129939709510790013711922833131777",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797368555,
-   "end_ts": 1797422400,
-   "q": "Will the highest temperature in Karachi be 31°C on December 16?",
-   "touched": 0
-  },
-  {
    "id": "7814564",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4114,32 +4114,6 @@
    "ts": 1797375789,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Toronto be -2°C on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7815560",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "583396019545056956338245386767891144410811352820945472716889322426264977409",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797375789,
-   "end_ts": 1797447600,
-   "q": "Will it rain in Los Angeles, CA on December 15?",
-   "touched": 0
-  },
-  {
-   "id": "7815563",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "697883103303266896002981190253303286385137074678294285578670960209238687744",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797375789,
-   "end_ts": 1797447600,
-   "q": "Will it rain in Philadelphia, PA on December 15?",
    "touched": 0
   },
   {
@@ -4530,19 +4504,6 @@
    "ts": 1797393749,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Istanbul be 8°C on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7815570",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "594091604965585845506496112188620172113942213068029712840945182335138004993",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797393749,
-   "end_ts": 1797447600,
-   "q": "Will it rain in San Francisco, CA on December 15?",
    "touched": 1
   },
   {
@@ -8495,6 +8456,162 @@
    "ts": 1797447758,
    "end_ts": 1797534000,
    "q": "Will it rain in San Francisco, CA on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7837852",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "650974560107006946044986630848650148911767272972947328819240766266473971712",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797454800,
+   "q": "XRP Up or Down - December 16, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7837890",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "463776984711430028341465098890780209579170213009232039711084205186924675072",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797454800,
+   "q": "Bitcoin Up or Down - December 16, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7837892",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "458759327810257621072181845236818282170524349425602943954394799751003373568",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797454800,
+   "q": "Ethereum Up or Down - December 16, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7845762",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "805594231289093355863566280356061879091545252192158684713853376653860798464",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797451500,
+   "q": "XRP Up or Down - December 16, 3:00PM-3:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7845763",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "499663591492786321920130283446461381938784811547045108059751019616611074048",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797451500,
+   "q": "Bitcoin Up or Down - December 16, 3:00PM-3:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7845786",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "640182669403292028487607047315566368550263355749574644351920752387069837312",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797451500,
+   "q": "Ethereum Up or Down - December 16, 3:00PM-3:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7854164",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "847783288524862413609270941153658811685472612280884034832916571488876756993",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797483600,
+   "q": "Will Bitcoin dip to $40,000 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7830351",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1019977300437325290931620517285528415049928645806170660969906097941116879873",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Wellington be 17°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830359",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1014165515572217262350046726791355828459975223784842505235423690017090830593",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Lucknow be 17°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727014",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1315174385281138692212786360591159313566652467217450634154306951638425796865",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797526800,
+   "q": "Will the price of Bitcoin be between $38,000 and $40,000 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7613073",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1257446551805345061396170399531391222209776891259072439105590730071730028545",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797537600,
+   "q": "Will Real Ávila CF win on 2026-12-17?",
+   "touched": null
+  },
+  {
+   "id": "7663754",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1273637196785608184834343905177519146730988206637722547854635737004948587009",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797451426,
+   "end_ts": 1797537600,
+   "q": "Will Lincoln Red Imps FC win on 2026-12-17?",
    "touched": null
   }
  ]

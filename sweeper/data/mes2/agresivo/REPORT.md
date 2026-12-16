@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.8 de 28 | corridas: 126
-- Capital inicial: $1,000.00 | valor actual: $1,035.91 | P&L: $+35.91 (+3.59%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $616.04 (7) | en posiciones: $420.23 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.8 de 28 | corridas: 127
+- Capital inicial: $1,000.00 | valor actual: $1,031.47 | P&L: $+31.47 (+3.15%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $418.72 (5) | en posiciones: $617.55 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 154 colocadas, 35 llenadas, 37 tocadas sin llenarse (sorteo 30%), 75 expiradas
+- Ordenes virtuales: 156 colocadas, 37 llenadas, 39 tocadas sin llenarse (sorteo 30%), 75 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,31 +28,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $103.56 | 96.3c | 96.3c | deportes_previo |  | Spread: Sunderland AFC (-2.5) |
-| $103.56 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $320 on December 16? |
-| $103.56 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 16? |
-| $8.30 | 99.8c | 99.8c | otros_cierre |  | Will Microsoft (MSFT) close above $410 on December 16? |
+| $103.56 | 96.3c | 98.3c | deportes_previo |  | Spread: Sunderland AFC (-2.5) |
+| $93.87 | 97.7c | 97.7c | deportes_previo |  | Will SBV Vitesse win on 2026-12-16? |
+| $103.56 | 99.8c | 97.5c | otros_cierre |  | Will Apple (AAPL) close above $320 on December 16? |
+| $103.56 | 99.8c | 95.9c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 16? |
+| $8.30 | 99.8c | 97.2c | otros_cierre |  | Will Microsoft (MSFT) close above $410 on December 16? |
+| $103.45 | 97.9c | 97.9c | cripto_cierre |  | Google (GOOGL) Up or Down on December 16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6683 | abiertas: 2248 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6737 | abiertas: 2253 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1698 | 98.85c | 98.88% | +0.03 pts | -0.46 a +0.53 | 19 |
-| clima_cierre | tocadas | 1609 | 98.89c | 98.82% | -0.07 pts | -0.59 a +0.45 | 19 |
-| cripto_cierre | todas | 1095 | 98.69c | 99.45% | +0.76 pts | +0.32 a +1.20 | 6 |
-| cripto_cierre | tocadas | 1010 | 98.77c | 99.41% | +0.64 pts | +0.17 a +1.12 | 6 |
-| deportes_previo | todas | 3215 | 97.93c | 96.80% | -1.13 pts | -1.74 a -0.53 | 103 |
-| deportes_previo | tocadas | 3156 | 97.96c | 96.80% | -1.16 pts | -1.77 a -0.55 | 101 |
-| otros_cierre | todas | 652 | 99.24c | 99.54% | +0.30 pts | -0.22 a +0.82 | 3 |
-| otros_cierre | tocadas | 624 | 99.24c | 99.52% | +0.28 pts | -0.26 a +0.82 | 3 |
+| clima_cierre | todas | 1712 | 98.85c | 98.89% | +0.04 pts | -0.45 a +0.53 | 19 |
+| clima_cierre | tocadas | 1623 | 98.89c | 98.83% | -0.06 pts | -0.58 a +0.45 | 19 |
+| cripto_cierre | todas | 1106 | 98.68c | 99.46% | +0.78 pts | +0.34 a +1.22 | 6 |
+| cripto_cierre | tocadas | 1018 | 98.76c | 99.41% | +0.65 pts | +0.18 a +1.12 | 6 |
+| deportes_previo | todas | 3241 | 97.93c | 96.82% | -1.11 pts | -1.71 a -0.51 | 103 |
+| deportes_previo | tocadas | 3181 | 97.96c | 96.82% | -1.13 pts | -1.74 a -0.53 | 101 |
+| otros_cierre | todas | 655 | 99.24c | 99.54% | +0.30 pts | -0.21 a +0.82 | 3 |
+| otros_cierre | tocadas | 627 | 99.24c | 99.52% | +0.28 pts | -0.26 a +0.82 | 3 |
 | post_fin_90_97 | todas | 23 | 94.20c | 95.65% | +1.45 pts | -7.17 a +10.07 | 1 |
 | post_fin_90_97 | tocadas | 21 | 94.22c | 95.24% | +1.02 pts | -8.42 a +10.45 | 1 |
-| TOTAL | todas | 6683 | 98.40c | 98.02% | -0.38 pts | -0.71 a -0.05 | 132 |
-| TOTAL | tocadas | 6420 | 98.43c | 97.98% | -0.46 pts | -0.80 a -0.11 | 130 |
+| TOTAL | todas | 6737 | 98.40c | 98.04% | -0.36 pts | -0.69 a -0.03 | 132 |
+| TOTAL | tocadas | 6470 | 98.43c | 97.99% | -0.44 pts | -0.78 a -0.10 | 130 |
 
 Peores casos del registro sombra:
 
