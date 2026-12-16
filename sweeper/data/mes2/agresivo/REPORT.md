@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.6 de 28 | corridas: 122
-- Capital inicial: $1,000.00 | valor actual: $1,029.61 | P&L: $+29.61 (+2.96%)
-- Efectivo libre: $1.53 | en ordenes abiertas: $519.67 (7) | en posiciones: $510.07 (7)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.7 de 28 | corridas: 123
+- Capital inicial: $1,000.00 | valor actual: $1,029.66 | P&L: $+29.66 (+2.97%)
+- Efectivo libre: $1.53 | en ordenes abiertas: $416.71 (6) | en posiciones: $613.03 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 142 colocadas, 29 llenadas, 35 tocadas sin llenarse (sorteo 30%), 71 expiradas
+- Ordenes virtuales: 142 colocadas, 30 llenadas, 35 tocadas sin llenarse (sorteo 30%), 71 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,29 +32,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $99.85 | 97.7c | 98.0c | deportes_previo |  | Spread: Al Shabab Saudi Club (-3.5) |
 | $97.33 | 99.8c | 98.9c | otros_cierre |  | Will the US national average gas price be between $3.3900 and $3.3999 on Decembe |
 | $97.94 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be $3.4200+ on December 16? |
-| $7.78 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be less than $3.3800 on December 16? |
-| $10.28 | 97.4c | 97.4c | deportes_previo |  | Spread: Al Fayha Saudi Club (-1.5) |
+| $7.78 | 99.8c | 100.0c | otros_cierre |  | Will the US national average gas price be less than $3.3800 on December 16? |
+| $10.28 | 97.4c | 97.8c | deportes_previo |  | Spread: Al Fayha Saudi Club (-1.5) |
+| $102.96 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,200 on December 16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6329 | abiertas: 2269 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6434 | abiertas: 2222 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1593 | 98.84c | 98.81% | -0.04 pts | -0.56 a +0.49 | 19 |
-| clima_cierre | tocadas | 1505 | 98.89c | 98.74% | -0.15 pts | -0.71 a +0.41 | 19 |
-| cripto_cierre | todas | 960 | 98.69c | 99.58% | +0.89 pts | +0.48 a +1.31 | 4 |
-| cripto_cierre | tocadas | 884 | 98.77c | 99.55% | +0.78 pts | +0.33 a +1.23 | 4 |
-| deportes_previo | todas | 3118 | 97.91c | 96.73% | -1.19 pts | -1.81 a -0.57 | 102 |
-| deportes_previo | tocadas | 3061 | 97.94c | 96.73% | -1.21 pts | -1.84 a -0.58 | 100 |
-| otros_cierre | todas | 636 | 99.23c | 99.53% | +0.30 pts | -0.24 a +0.83 | 3 |
-| otros_cierre | tocadas | 608 | 99.23c | 99.51% | +0.27 pts | -0.28 a +0.83 | 3 |
-| post_fin_90_97 | todas | 22 | 94.21c | 95.45% | +1.25 pts | -7.76 a +10.26 | 1 |
-| post_fin_90_97 | tocadas | 20 | 94.23c | 95.00% | +0.77 pts | -9.13 a +10.67 | 1 |
-| TOTAL | todas | 6329 | 98.39c | 97.96% | -0.42 pts | -0.77 a -0.08 | 129 |
-| TOTAL | tocadas | 6078 | 98.41c | 97.91% | -0.50 pts | -0.86 a -0.15 | 127 |
+| clima_cierre | todas | 1617 | 98.85c | 98.82% | -0.02 pts | -0.54 a +0.50 | 19 |
+| clima_cierre | tocadas | 1529 | 98.89c | 98.76% | -0.13 pts | -0.68 a +0.42 | 19 |
+| cripto_cierre | todas | 997 | 98.71c | 99.60% | +0.88 pts | +0.48 a +1.28 | 4 |
+| cripto_cierre | tocadas | 916 | 98.79c | 99.56% | +0.77 pts | +0.34 a +1.21 | 4 |
+| deportes_previo | todas | 3153 | 97.92c | 96.73% | -1.19 pts | -1.80 a -0.57 | 103 |
+| deportes_previo | tocadas | 3094 | 97.95c | 96.74% | -1.21 pts | -1.84 a -0.59 | 101 |
+| otros_cierre | todas | 644 | 99.23c | 99.53% | +0.30 pts | -0.23 a +0.83 | 3 |
+| otros_cierre | tocadas | 616 | 99.23c | 99.51% | +0.28 pts | -0.27 a +0.83 | 3 |
+| post_fin_90_97 | todas | 23 | 94.20c | 95.65% | +1.45 pts | -7.17 a +10.07 | 1 |
+| post_fin_90_97 | tocadas | 21 | 94.22c | 95.24% | +1.02 pts | -8.42 a +10.45 | 1 |
+| TOTAL | todas | 6434 | 98.39c | 97.98% | -0.41 pts | -0.76 a -0.07 | 130 |
+| TOTAL | tocadas | 6176 | 98.42c | 97.93% | -0.49 pts | -0.85 a -0.14 | 128 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +72,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 22 operaciones cerradas en 5.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 22 operaciones cerradas en 5.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
