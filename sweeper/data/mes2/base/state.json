@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 404.4156,
+ "cash": 404.2387,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7815938-1797364874",
-   "id": "7815938",
-   "q": "Will NVIDIA (NVDA) close above $135 on December 15?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1560203",
-   "side": 1,
-   "token": "830619141171039766341587441051650237922878917757895984193818101092479664129",
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.98,
-   "ask": 0.999,
-   "shares": 50.5644,
-   "cost": 50.0082,
-   "ts": 1797364874.204899,
-   "end_ts": 1797368400.0,
-   "hours": 0.98,
-   "liq": 2680
-  },
   {
    "oid": "6920116-1797368470",
    "id": "6920116",
@@ -233,6 +212,27 @@
    "end_ts": 1797404400.0,
    "hours": 0.01,
    "liq": 4460
+  },
+  {
+   "oid": "7833955-1797408079",
+   "id": "7833955",
+   "q": "Will Amazon (AMZN) close above $265 on December 16?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1565689",
+   "side": 1,
+   "token": "476481710767600388187562846877325757571434117271950475565073998073942769665",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.984,
+   "bid": 0.97,
+   "ask": 0.998,
+   "shares": 51.0012,
+   "cost": 50.1851,
+   "ts": 1797408079.821197,
+   "end_ts": 1797454800.0,
+   "hours": 12.98,
+   "liq": 1167
   }
  ],
  "positions": [
@@ -257,7 +257,9 @@
    "hours": 10.98,
    "liq": 25017,
    "fill_ts": 1797404368.730394,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -1978,13 +1980,26 @@
    "placed": 2,
    "shadow_open": 276,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-16T08:01:55Z",
+   "equity": 1003.7,
+   "cash": 404.24,
+   "orders": 11,
+   "positions": 1,
+   "closed": 8,
+   "scanned": 7570,
+   "candidates": 159,
+   "placed": 1,
+   "shadow_open": 261,
+   "shadow_closed": 22
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 152,
+  "placed": 153,
   "filled": 9,
-  "expired": 103,
+  "expired": 104,
   "touched_not_filled": 29
  },
  "shadow": [
@@ -2080,19 +2095,6 @@
    "touched": 0
   },
   {
-   "id": "7029058",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "82097969948398095410519217640366123246710525739352114962427628755369573813869",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Gemini Krypton released by December 15, 2026?",
-   "touched": 0
-  },
-  {
    "id": "7337257",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -2103,19 +2105,6 @@
    "ts": 1797350386,
    "end_ts": 1797397140,
    "q": "Military action against Crimean Bridge by December 15?",
-   "touched": 0
-  },
-  {
-   "id": "7403844",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "8486048124979674297033781563385741493810030095728779047251242913330312708094",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
    "touched": 0
   },
   {
@@ -2130,84 +2119,6 @@
    "end_ts": 1797397140,
    "q": "Netanyahu-Eisenkot rotation deal signed by December 15?",
    "touched": 0
-  },
-  {
-   "id": "7515531",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "563543700261077352043731981233148408156321030080839855348253414741042528257",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Next New Zealand government formed by December 15, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7549278",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "581372797053246982952765744539527850589615844157702902658126109527999774721",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Will Mohammed bin Salman attend the G20 Summit?",
-   "touched": 0
-  },
-  {
-   "id": "7549288",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "852790179026121109765190960437585504062069953089530145840890885556005765121",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Will Cyril Ramaphosa attend the G20 Summit?",
-   "touched": 0
-  },
-  {
-   "id": "7549289",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "774911408573110589096822263368945063695813883422611893233595755019372593153",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Will Volodymyr Zelenskyy attend the G20 Summit?",
-   "touched": 0
-  },
-  {
-   "id": "7555870",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "512356278843088775402751365927335195420306087016730089909277031372983107585",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "New Serbian government sworn in by December 15, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7586432",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "504401274840763164407482370753173049604522186597208087368471388734112137217",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "UN Security Council formally recommends a Secretary-General by December 15?",
-   "touched": 1
   },
   {
    "id": "7525990",
@@ -2416,19 +2327,6 @@
    "end_ts": 1797451200,
    "q": "SSC Napoli vs. ACF Fiorentina: O/U 7.5",
    "touched": 1
-  },
-  {
-   "id": "7504243",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84177642676964887984471345966657656651033355837333668764935881820271162191218",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797397140,
-   "q": "Next Grok Model (4.8+) released by December 15, 2026?",
-   "touched": 0
   },
   {
    "id": "7705645",
@@ -3302,71 +3200,6 @@
    "touched": 0
   },
   {
-   "id": "7815885",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "899664048393000509707303971117784315943187195638715705367913419153074028545",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797368400,
-   "q": "Apple (AAPL) Up or Down on December 15?",
-   "touched": null
-  },
-  {
-   "id": "7829119",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "76736237692280266587809198992834546190722774776159023359452734451654953944840",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797393600,
-   "q": "Nuggets vs. Trail Blazers: O/U 202.5",
-   "touched": null
-  },
-  {
-   "id": "7181819",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "106360299082324363030484527252305986040778095501168462271093672742641451634759",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797397140,
-   "q": "Next Claude Opus (5.6+) released by December 15, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7585620",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1120530161401574969356589389353965913211071844668712641762173723074111734017",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797397140,
-   "q": "Will the Trump and Xi handshake last less than 2 seconds at the G20?",
-   "touched": null
-  },
-  {
-   "id": "7829893",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "471716462199971444762858014476376089153310139518480832862876904326537674753",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797397200,
-   "q": "Will Bitcoin dip to $42,000 on December 15?",
-   "touched": null
-  },
-  {
    "id": "7614944",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3377,7 +3210,7 @@
    "ts": 1797361287,
    "end_ts": 1797444000,
    "q": "Spread: Reus FC Reddis (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7614961",
@@ -3390,7 +3223,7 @@
    "ts": 1797361287,
    "end_ts": 1797444000,
    "q": "Reus FC Reddis vs. Real Sociedad de Fútbol: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7614999",
@@ -3403,7 +3236,7 @@
    "ts": 1797361287,
    "end_ts": 1797444000,
    "q": "CD Castellón vs. Albacete Balompié: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7705651",
@@ -3416,7 +3249,7 @@
    "ts": 1797361287,
    "end_ts": 1797440400,
    "q": "Will the price of Ethereum be above $1,300 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7705677",
@@ -3429,7 +3262,7 @@
    "ts": 1797361287,
    "end_ts": 1797440400,
    "q": "Will the price of Ethereum be between $1,200 and $1,300 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7710018",
@@ -3442,7 +3275,7 @@
    "ts": 1797361287,
    "end_ts": 1797449400,
    "q": "Crystal Palace FC vs. Sunderland AFC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525899",
@@ -3455,7 +3288,7 @@
    "ts": 1797361287,
    "end_ts": 1797467400,
    "q": "Lindenwood Lions vs. Kansas Jayhawks (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7526042",
@@ -3468,111 +3301,7 @@
    "ts": 1797361287,
    "end_ts": 1797467400,
    "q": "Samford Bulldogs vs. Mississippi State Bulldogs (W)",
-   "touched": null
-  },
-  {
-   "id": "7815888",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "781702792124767404896135503687296858384591005742755867148085136279470080001",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797368400,
-   "q": "Google (GOOGL) Up or Down on December 15?",
-   "touched": null
-  },
-  {
-   "id": "7815908",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "872453954053922017745058622840004191576059262977178207158286081830890242048",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797368400,
-   "q": "Palantir (PLTR) Up or Down on December 15?",
-   "touched": null
-  },
-  {
-   "id": "7815928",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "752268168843615734701829666883869853065365882511083419381946410421970796544",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797368400,
-   "q": "Will Tesla (TSLA) close above $360 on December 15?",
-   "touched": null
-  },
-  {
-   "id": "7819201",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "659172283378385298541759459023409377619475676589661406510311157701718048768",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797368400,
-   "q": "Ethereum Up or Down - December 15, 12:00PM-4:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7694277",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1299143301890469005023305886318755889049680142969317674186640015454548001024",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797397140,
-   "q": "Will \"Bad Day\" be the top global Netflix movie this week?",
-   "touched": null
-  },
-  {
-   "id": "7694278",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1299143301890469005023305886318755889049680142969317674186640015454548001281",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797397140,
-   "q": "Will \"Dr. Seuss' The Grinch\" be the top global Netflix movie this week?",
-   "touched": null
-  },
-  {
-   "id": "7694320",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1077429873548285410354104531954492948498477877959737272666511393703455621120",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797397140,
-   "q": "Will \"Trinity: Season 1\" be the top global Netflix show this week?",
-   "touched": null
-  },
-  {
-   "id": "7829930",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "723492287717549007963041457818053820394750070897115785947772591131362066433",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797397200,
-   "q": "Will Ethereum dip to $1,300 on December 15?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7751781",
@@ -3585,7 +3314,7 @@
    "ts": 1797364874,
    "end_ts": 1797422340,
    "q": "Will UK annual inflation be 3.4% or less in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7705734",
@@ -3598,7 +3327,7 @@
    "ts": 1797364874,
    "end_ts": 1797440400,
    "q": "Will the price of Solana be above $60 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7705751",
@@ -3611,7 +3340,7 @@
    "ts": 1797364874,
    "end_ts": 1797440400,
    "q": "Will the price of XRP be between $0.60 and $0.70 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7780400",
@@ -3624,7 +3353,7 @@
    "ts": 1797364874,
    "end_ts": 1797451200,
    "q": "Will BK Häcken FF win on 2026-12-16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7525957",
@@ -3637,7 +3366,7 @@
    "ts": 1797364874,
    "end_ts": 1797465600,
    "q": "Alcorn State Braves vs. Alabama Crimson Tide (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7805151",
@@ -3650,7 +3379,7 @@
    "ts": 1797364874,
    "end_ts": 1797472800,
    "q": "Will LD Alajuelense win on 2026-12-16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7805152",
@@ -3663,7 +3392,7 @@
    "ts": 1797364874,
    "end_ts": 1797472800,
    "q": "Will LD Alajuelense vs. CS Cartaginés end in a draw?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7805153",
@@ -3676,7 +3405,7 @@
    "ts": 1797364874,
    "end_ts": 1797472800,
    "q": "Will CS Cartaginés win on 2026-12-16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7805786",
@@ -3689,7 +3418,7 @@
    "ts": 1797364874,
    "end_ts": 1797472800,
    "q": "LD Alajuelense vs. CS Cartaginés: Draw at halftime?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7836912",
@@ -3702,7 +3431,7 @@
    "ts": 1797364874,
    "end_ts": 1797472800,
    "q": "New York Islanders vs. Colorado Avalanche: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6920116",
@@ -5574,6 +5303,97 @@
    "ts": 1797404368,
    "end_ts": 1797469200,
    "q": "Spread: Kings (-11.5)",
+   "touched": null
+  },
+  {
+   "id": "7783846",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "736222679221016932803648452064926680513962440458755585126342532364903645185",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797431400,
+   "q": "Al Fateh Saudi Club vs. Al Kholood Saudi Club: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7710006",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "618176112582419538852117834716051170088450534912448851879374417619933200385",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797449400,
+   "q": "Spread: Sunderland AFC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7795933",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "534376224884895267615645449615769186182158785050537460021388131456994246657",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797444000,
+   "q": "Sharkia ENPPI vs. Tala'ea El Gaish SC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7788965",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "716811907069161341467883169530813308048110958349087009746091016283586822144",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797453900,
+   "q": "Sporting CP vs. Atlético CP: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7846163",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "22359261569072991376508044285702597269754756607942652287397807272899496702930",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797465600,
+   "q": "Wizards vs. Celtics: O/U 186.5",
+   "touched": null
+  },
+  {
+   "id": "7848667",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "41175591589148996775634738302243073105648433919329925377042879905345417445788",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797465600,
+   "q": "Spread: Suns (-23.5)",
+   "touched": null
+  },
+  {
+   "id": "7854177",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "848173682768302988856848797788775151230388613153390271877229957048896061441",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797408079,
+   "end_ts": 1797483600,
+   "q": "Will Ethereum dip to $1,250 on December 16?",
    "touched": null
   }
  ]
