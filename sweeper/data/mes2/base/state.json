@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 404.6141,
+ "cash": 404.5041,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -88,27 +88,6 @@
    "liq": 2680
   },
   {
-   "oid": "7819797-1797364874",
-   "id": "7819797",
-   "q": "Capitals vs. Stars: O/U 2.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1542276",
-   "side": 0,
-   "token": "470524483484374753968208865578208456326157429871360838200387388163609329664",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.9755,
-   "bid": 0.971,
-   "ask": 0.98,
-   "shares": 51.3268,
-   "cost": 50.0437,
-   "ts": 1797364874.204899,
-   "end_ts": 1797388200.0,
-   "hours": 6.48,
-   "liq": 16243
-  },
-  {
    "oid": "6920116-1797368470",
    "id": "6920116",
    "q": "Will the total domestic gross for \"Godzilla Minus Zero\" be less than $100M by December 15?",
@@ -191,6 +170,27 @@
    "end_ts": 1797436800.0,
    "hours": 17.98,
    "liq": 1512
+  },
+  {
+   "oid": "7525990-1797379275",
+   "id": "7525990",
+   "q": "Little Rock Trojans vs. Texas Longhorns (W)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1493516",
+   "side": 1,
+   "token": "43666098780824744470642803823214554331924492954928248710266834839582216909448",
+   "px": 0.988,
+   "tick": 0.001,
+   "mid": 0.9885,
+   "bid": 0.987,
+   "ask": 0.99,
+   "shares": 50.7628,
+   "cost": 50.1537,
+   "ts": 1797379275.082963,
+   "end_ts": 1797440400.0,
+   "hours": 16.98,
+   "liq": 2665
   }
  ],
  "positions": [
@@ -240,7 +240,7 @@
    "hours": 8.0,
    "liq": 8325,
    "fill_ts": 1797372071.876712,
-   "mark": 0.996,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +265,9 @@
    "hours": 6.98,
    "liq": 30774,
    "fill_ts": 1797375676.444276,
-   "mark": 0.994
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -1792,14 +1794,27 @@
    "placed": 0,
    "shadow_open": 265,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-16T00:01:41Z",
+   "equity": 1003.07,
+   "cash": 404.5,
+   "orders": 9,
+   "positions": 3,
+   "closed": 5,
+   "scanned": 7986,
+   "candidates": 129,
+   "placed": 1,
+   "shadow_open": 272,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 136,
+  "placed": 137,
   "filled": 8,
   "expired": 100,
-  "touched_not_filled": 19
+  "touched_not_filled": 20
  },
  "shadow": [
   {
@@ -2151,58 +2166,6 @@
    "ts": 1797293331,
    "end_ts": 1797397140,
    "q": "Will \"Tyson Fury vs. Anthony Joshua\" be the #2 global Netflix show this week?",
-   "touched": 1
-  },
-  {
-   "id": "7615057",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "869986216248362788096618334810072298106813891818555362438488229731748544513",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "Spread: FC Cartagena (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7615072",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "725816855850323264726430069983953701978789006497794829765169988000670547969",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "FC Cartagena vs. Sevilla FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7615073",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "666814002818319921315893234940582766777632263655770998247094058598384271361",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "FC Cartagena vs. Sevilla FC: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7615189",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "885466226477480588612330967451507171184752770555181875012076004024426430465",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797307718,
-   "end_ts": 1797364800,
-   "q": "Antequera CF vs. Villarreal CF: O/U 7.5",
    "touched": 1
   },
   {
@@ -5245,6 +5208,149 @@
    "ts": 1797375676,
    "end_ts": 1797467400,
    "q": "New York Rangers vs. Philadelphia Flyers: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7825589",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "526145880606956022255549035215520747190690123956418885723926932555938398209",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797382800,
+   "q": "XRP Up or Down - December 15, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7825613",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "520318576389939208786429071021648797165589987061022813976196923391303745537",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797382800,
+   "q": "Bitcoin Up or Down - December 15, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7825614",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "676323440213440713115890970900219973489078881495651857533741444941458964481",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797382800,
+   "q": "Ethereum Up or Down - December 15, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7777248",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "478372574288755480880059054480694435460534171885226511078382107094270607361",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797397140,
+   "q": "Will Trump say \"Drone\" during his G20 press conference?",
+   "touched": null
+  },
+  {
+   "id": "7829879",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "756428506768570083323497790672806113062263381351002526091712249267832750081",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797397200,
+   "q": "Will Bitcoin reach $47,000 on December 15?",
+   "touched": null
+  },
+  {
+   "id": "7829927",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "891599400896495927990704555077715479419904726806860436296097195636039876609",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797397200,
+   "q": "Will Ethereum reach $1,450 on December 15?",
+   "touched": null
+  },
+  {
+   "id": "7705654",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "918319955042787343703204901981048289437088724490833485083323154542016594945",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797440400,
+   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705687",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "852796771600594029031152594671360250262651818285731896778605913175243096065",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797440400,
+   "q": "Will the price of Bitcoin be above $48,000 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705720",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "905399362687926429341843890184869009989568212872297787678537571319131669504",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797440400,
+   "q": "Will the price of Solana be between $50 and $60 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705722",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "905399362687926429341843890184869009989568212872297787678537571319131669761",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797440400,
+   "q": "Will the price of Solana be between $60 and $70 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705753",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1114671335325112339473630712798933562125936322304229274078479454765697729793",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797379275,
+   "end_ts": 1797440400,
+   "q": "Will the price of XRP be between $0.80 and $0.90 on December 16?",
    "touched": null
   }
  ]
