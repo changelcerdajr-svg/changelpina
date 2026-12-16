@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.4 de 28 | corridas: 118
-- Capital inicial: $1,000.00 | valor actual: $980.39 | P&L: $-19.61 (-1.96%)
-- Efectivo libre: $260.36 | en ordenes abiertas: $393.28 (8) | en posiciones: $351.37 (7)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 5.5 de 28 | corridas: 119
+- Capital inicial: $1,000.00 | valor actual: $994.21 | P&L: $-5.79 (-0.58%)
+- Efectivo libre: $207.20 | en ordenes abiertas: $446.45 (9) | en posiciones: $351.37 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 189 colocadas, 17 llenadas, 21 tocadas sin llenarse (sorteo 30%), 143 expiradas
+- Ordenes virtuales: 192 colocadas, 17 llenadas, 23 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,31 +27,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.22 | 97.5c | 59.7c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
-| $50.19 | 97.1c | 88.8c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
+| $50.22 | 97.5c | 83.0c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 16? |
+| $50.19 | 97.1c | 92.5c | cripto_cierre |  | Will the price of Bitcoin be less than $42,000 on December 16? |
 | $50.19 | 99.7c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,100 on December 16? |
 | $50.22 | 97.2c | 97.0c | deportes_ganador |  | North Florida Ospreys vs. Texas Tech Red Raiders (W) |
 | $50.18 | 97.7c | 97.6c | deportes_ganador |  | Will SBV Vitesse win on 2026-12-16? |
-| $50.19 | 98.2c | 98.2c | deportes_ganador |  | Will Oud-Heverlee Leuven Women win on 2026-12-16? |
+| $50.19 | 98.2c | 98.0c | deportes_ganador |  | Will Oud-Heverlee Leuven Women win on 2026-12-16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2152 | abiertas: 323 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2160 | abiertas: 382 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 947 | 98.91c | 99.37% | +0.46 pts | -0.04 a +0.96 | 6 |
-| clima_cierre | tocadas | 492 | 98.63c | 98.78% | +0.15 pts | -0.82 a +1.11 | 6 |
-| cripto_cierre | todas | 836 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
-| cripto_cierre | tocadas | 643 | 98.75c | 100.00% | +1.25 pts | +1.19 a +1.31 | 0 |
+| clima_cierre | todas | 950 | 98.91c | 99.37% | +0.46 pts | -0.04 a +0.96 | 6 |
+| clima_cierre | tocadas | 495 | 98.64c | 98.79% | +0.15 pts | -0.81 a +1.11 | 6 |
+| cripto_cierre | todas | 840 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
+| cripto_cierre | tocadas | 647 | 98.75c | 100.00% | +1.25 pts | +1.19 a +1.31 | 0 |
 | deportes_ganador | todas | 122 | 98.53c | 99.18% | +0.65 pts | -0.95 a +2.24 | 1 |
 | deportes_ganador | tocadas | 79 | 98.36c | 100.00% | +1.64 pts | +1.48 a +1.80 | 0 |
-| otros_cierre | todas | 247 | 98.93c | 100.00% | +1.07 pts | +1.00 a +1.15 | 0 |
+| otros_cierre | todas | 248 | 98.93c | 100.00% | +1.07 pts | +1.00 a +1.14 | 0 |
 | otros_cierre | tocadas | 151 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.39 | 0 |
-| TOTAL | todas | 2152 | 98.87c | 99.67% | +0.81 pts | +0.57 a +1.05 | 7 |
-| TOTAL | tocadas | 1365 | 98.68c | 99.56% | +0.88 pts | +0.53 a +1.23 | 6 |
+| TOTAL | todas | 2160 | 98.87c | 99.68% | +0.81 pts | +0.57 a +1.05 | 7 |
+| TOTAL | tocadas | 1372 | 98.68c | 99.56% | +0.88 pts | +0.53 a +1.23 | 6 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 10 operaciones cerradas en 5.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 10 operaciones cerradas en 5.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

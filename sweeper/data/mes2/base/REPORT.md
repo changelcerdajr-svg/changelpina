@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.5 de 28 | corridas: 118
-- Capital inicial: $1,000.00 | valor actual: $1,003.47 | P&L: $+3.47 (+0.35%)
-- Efectivo libre: $451.71 | en ordenes abiertas: $401.43 (8) | en posiciones: $150.56 (3)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.5 de 28 | corridas: 119
+- Capital inicial: $1,000.00 | valor actual: $1,003.62 | P&L: $+3.62 (+0.36%)
+- Efectivo libre: $401.53 | en ordenes abiertas: $451.62 (9) | en posiciones: $150.56 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 157 colocadas, 11 llenadas, 31 tocadas sin llenarse (sorteo 30%), 107 expiradas
+- Ordenes virtuales: 161 colocadas, 11 llenadas, 33 tocadas sin llenarse (sorteo 30%), 108 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -26,28 +26,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.19 | 96.0c | 96.0c | post_fin_95_97 |  | Will the Trump and Xi handshake last 2–6 seconds at the G20? |
+| $50.19 | 96.0c | 95.9c | post_fin_95_97 |  | Will the Trump and Xi handshake last 2–6 seconds at the G20? |
 | $50.19 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $50,000 and $52,000 on December 16? |
-| $50.19 | 98.4c | 98.0c | otros_cierre |  | Will Amazon (AMZN) close above $265 on December 16? |
+| $50.19 | 98.4c | 98.4c | otros_cierre |  | Will Amazon (AMZN) close above $265 on December 16? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2033 | abiertas: 285 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2039 | abiertas: 290 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 775 | 98.82c | 99.87% | +1.05 pts | +0.79 a +1.31 | 1 |
-| cripto_cierre | tocadas | 584 | 98.67c | 99.83% | +1.16 pts | +0.81 a +1.50 | 1 |
+| cripto_cierre | todas | 780 | 98.82c | 99.87% | +1.05 pts | +0.80 a +1.31 | 1 |
+| cripto_cierre | tocadas | 589 | 98.67c | 99.83% | +1.16 pts | +0.82 a +1.50 | 1 |
 | deportes_previo | todas | 1009 | 98.16c | 98.71% | +0.55 pts | -0.15 a +1.24 | 13 |
 | deportes_previo | tocadas | 858 | 98.09c | 98.60% | +0.51 pts | -0.28 a +1.29 | 12 |
-| otros_cierre | todas | 245 | 98.93c | 100.00% | +1.07 pts | +0.99 a +1.15 | 0 |
+| otros_cierre | todas | 246 | 98.93c | 100.00% | +1.07 pts | +0.99 a +1.15 | 0 |
 | otros_cierre | tocadas | 148 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.38 | 0 |
 | post_fin_95_97 | todas | 4 | 95.80c | 100.00% | +4.20 pts | +3.42 a +4.98 | 0 |
 | post_fin_95_97 | tocadas | 4 | 95.80c | 100.00% | +4.20 pts | +3.42 a +4.98 | 0 |
-| TOTAL | todas | 2033 | 98.50c | 99.31% | +0.81 pts | +0.45 a +1.17 | 14 |
-| TOTAL | tocadas | 1594 | 98.36c | 99.18% | +0.83 pts | +0.38 a +1.27 | 13 |
+| TOTAL | todas | 2039 | 98.50c | 99.31% | +0.81 pts | +0.45 a +1.17 | 14 |
+| TOTAL | tocadas | 1599 | 98.36c | 99.19% | +0.83 pts | +0.39 a +1.27 | 13 |
 
 Peores casos del registro sombra:
 
