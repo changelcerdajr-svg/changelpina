@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.0 de 28 | corridas: 108
-- Capital inicial: $1,000.00 | valor actual: $1,003.15 | P&L: $+3.15 (+0.31%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.1 de 28 | corridas: 109
+- Capital inicial: $1,000.00 | valor actual: $1,003.10 | P&L: $+3.10 (+0.31%)
 - Efectivo libre: $404.50 | en ordenes abiertas: $448.17 (9) | en posiciones: $150.22 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 137 colocadas, 8 llenadas, 20 tocadas sin llenarse (sorteo 30%), 100 expiradas
@@ -25,7 +25,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.00 | 99.3c | 99.6c | deportes_previo |  | Campbell Fighting Camels vs. Duke Blue Devils |
+| $50.00 | 99.3c | 99.5c | deportes_previo |  | Campbell Fighting Camels vs. Duke Blue Devils |
 | $50.08 | 99.7c | 99.7c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 15? |
 | $50.14 | 99.4c | 99.7c | cripto_cierre |  | Will Bitcoin reach $49,000 on December 15? |
 
@@ -33,7 +33,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 1895 | abiertas: 272 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1895 | abiertas: 273 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -63,4 +63,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 5 operaciones cerradas en 5.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 5 operaciones cerradas en 5.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
