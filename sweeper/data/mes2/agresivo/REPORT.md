@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.6 de 28 | corridas: 121
-- Capital inicial: $1,000.00 | valor actual: $1,028.87 | P&L: $+28.87 (+2.89%)
-- Efectivo libre: $1.67 | en ordenes abiertas: $537.60 (9) | en posiciones: $492.00 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 5.6 de 28 | corridas: 122
+- Capital inicial: $1,000.00 | valor actual: $1,029.61 | P&L: $+29.61 (+2.96%)
+- Efectivo libre: $1.53 | en ordenes abiertas: $519.67 (7) | en posiciones: $510.07 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 140 colocadas, 27 llenadas, 33 tocadas sin llenarse (sorteo 30%), 71 expiradas
+- Ordenes virtuales: 142 colocadas, 29 llenadas, 35 tocadas sin llenarse (sorteo 30%), 71 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,16 +28,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $95.63 | 98.4c | 97.2c | deportes_previo |  | Spread: SC Delhi (-3.5) |
-| $99.85 | 97.7c | 97.7c | deportes_previo |  | Spread: Al Shabab Saudi Club (-3.5) |
+| $95.63 | 98.4c | 97.8c | deportes_previo |  | Spread: SC Delhi (-3.5) |
+| $99.85 | 97.7c | 98.0c | deportes_previo |  | Spread: Al Shabab Saudi Club (-3.5) |
 | $97.33 | 99.8c | 98.9c | otros_cierre |  | Will the US national average gas price be between $3.3900 and $3.3999 on Decembe |
 | $97.94 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be $3.4200+ on December 16? |
+| $7.78 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be less than $3.3800 on December 16? |
+| $10.28 | 97.4c | 97.4c | deportes_previo |  | Spread: Al Fayha Saudi Club (-1.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6329 | abiertas: 2068 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6329 | abiertas: 2269 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

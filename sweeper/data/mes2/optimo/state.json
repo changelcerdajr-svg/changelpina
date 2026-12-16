@@ -173,7 +173,7 @@
    "hours": 10.95,
    "liq": 1057,
    "fill_ts": 1797386541.718584,
-   "mark": 0.6715,
+   "mark": 0.952,
    "stuck": false,
    "disputed": false
   },
@@ -248,7 +248,7 @@
    "hours": 15.96,
    "liq": 7392,
    "fill_ts": 1797397346.644055,
-   "mark": 0.975,
+   "mark": 0.974,
    "stuck": false,
    "disputed": false
   },
@@ -273,7 +273,7 @@
    "hours": 11.96,
    "liq": 23654,
    "fill_ts": 1797400988.420334,
-   "mark": 0.947,
+   "mark": 0.928,
    "stuck": false,
    "disputed": false
   },
@@ -298,7 +298,7 @@
    "hours": 11.96,
    "liq": 24845,
    "fill_ts": 1797404467.9244,
-   "mark": 0.999,
+   "mark": 0.9995,
    "stuck": false,
    "disputed": false
   },
@@ -323,7 +323,7 @@
    "hours": 14.96,
    "liq": 16834,
    "fill_ts": 1797419002.190984,
-   "mark": 0.9805,
+   "mark": 0.9815,
    "stuck": false,
    "disputed": false
   },
@@ -348,7 +348,9 @@
    "hours": 7.96,
    "liq": 19034,
    "fill_ts": 1797429762.334093,
-   "mark": 0.974
+   "mark": 0.977,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7835934-1797426171",
@@ -371,7 +373,9 @@
    "hours": 1.95,
    "liq": 1018,
    "fill_ts": 1797429762.334093,
-   "mark": 0.996
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2243,6 +2247,19 @@
    "placed": 0,
    "shadow_open": 458,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-16T15:03:08Z",
+   "equity": 1000.92,
+   "cash": 206.04,
+   "orders": 7,
+   "positions": 9,
+   "closed": 10,
+   "scanned": 9888,
+   "candidates": 154,
+   "placed": 0,
+   "shadow_open": 475,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -5374,19 +5391,6 @@
    "touched": 1
   },
   {
-   "id": "7829890",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "730058080373455415338135733150301340884691826448297350886965903776611827713",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797390156,
-   "end_ts": 1797397200,
-   "q": "Will Bitcoin dip to $43,000 on December 15?",
-   "touched": null
-  },
-  {
    "id": "7808537",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5397,7 +5401,7 @@
    "ts": 1797390156,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Seoul (Incheon) be 9°C on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7808886",
@@ -5410,7 +5414,7 @@
    "ts": 1797390156,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Guangzhou be 18°C on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7808898",
@@ -5423,7 +5427,7 @@
    "ts": 1797390156,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Qingdao be -1°C on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7814626",
@@ -5436,7 +5440,7 @@
    "ts": 1797390156,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Panama City be 29°C or below on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7705696",
@@ -5449,7 +5453,7 @@
    "ts": 1797390156,
    "end_ts": 1797440400,
    "q": "Will the price of Bitcoin be above $54,000 on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7550169",
@@ -8205,6 +8209,240 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Panama City be 36°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7705653",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "764148612107004668873624443065576805013854792080500681306164823784117239809",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797440400,
+   "q": "Will the price of Ethereum be above $1,400 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7705683",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1150976867429876155607833424928725605590851164004552309606512880247996679169",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797440400,
+   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7819211",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "758079073994926527196347354968946841874030288182003537836844483580272836609",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797440400,
+   "q": "Bitcoin Up or Down on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7835865",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "772901126050179639309009935384815269590343218589058823189456571129504202753",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797433500,
+   "q": "Dogecoin Up or Down - December 16, 10:00AM-10:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7835874",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "548563568002851877768360223096954830316190520411188827064859990266417774593",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797433500,
+   "q": "Ethereum Up or Down - December 16, 10:00AM-10:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7833941",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "775219420124475923308927228528696914271679636582105948324067003724340396033",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797454800,
+   "q": "Will Apple (AAPL) close above $335 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7833942",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "619199748289616284058038886157804892502270248220842351074369212708047290369",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797454800,
+   "q": "Will Apple (AAPL) close above $340 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7833953",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "508105791725696987478739567590998559113341151483887722754996847473164550145",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797454800,
+   "q": "Will Amazon (AMZN) close above $255 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7833954",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "572496587136230465101474678521189469272581754876904454391999948674991915009",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797454800,
+   "q": "Will Amazon (AMZN) close above $260 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7833986",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "881505291193739896498674056897967799433723005469458575283085151534552449025",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797454800,
+   "q": "Will NVIDIA (NVDA) close above $130 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7833987",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "822410340097217431358356951323896837444348199681320327991089290022842531841",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797454800,
+   "q": "Will NVIDIA (NVDA) close above $135 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7854157",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "731449975179583608268000410840791016562263985693837769193745647723419271169",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797483600,
+   "q": "Will Bitcoin reach $47,000 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7854173",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "802705779761860421184848826098342509472544781003860825206430840195502833665",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797483600,
+   "q": "Will Ethereum reach $1,450 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7854214",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "498581418398977155670729972797460025675477338437099756543912746532764385281",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797483600,
+   "q": "Will Solana reach $60 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7830395",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "943266255297994526649705452310178111867287508094551358560038703620148954113",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Tokyo be 7°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830396",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "943266255297994526649705452310178111867287508094551358560038703620148954369",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Tokyo be 8°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830860",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1188619013821138270351807528995069966469225469580482961250660298641960339201",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797508800,
+   "q": "Will the lowest temperature in Seoul (Incheon) be 7°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830862",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1188619013821138270351807528995069966469225469580482961250660298641960339457",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797433359,
+   "end_ts": 1797508800,
+   "q": "Will the lowest temperature in Seoul (Incheon) be 8°C on December 17?",
    "touched": null
   }
  ]
