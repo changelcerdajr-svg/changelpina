@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 402.8771,
+ "cash": 403.0193,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -128,34 +128,30 @@
    "end_ts": 1797483600.0,
    "hours": 11.97,
    "liq": 28450
+  },
+  {
+   "oid": "7687797-1797444074",
+   "id": "7687797",
+   "q": "Will the next GPT Sol model (6.3+) be released on December 16, 2026?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1529882",
+   "side": 1,
+   "token": "965315004198592078205055392026943842061526797159398540270804522803646170881",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.9855,
+   "bid": 0.973,
+   "ask": 0.998,
+   "shares": 50.9583,
+   "cost": 50.1939,
+   "ts": 1797444074.167855,
+   "end_ts": 1797483540.0,
+   "hours": 10.96,
+   "liq": 1048
   }
  ],
  "positions": [
-  {
-   "oid": "7705656-1797400874",
-   "id": "7705656",
-   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 16?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1534917",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016595201",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.997,
-   "bid": 0.995,
-   "ask": 0.999,
-   "shares": 50.3361,
-   "cost": 50.1851,
-   "ts": 1797400874.837965,
-   "end_ts": 1797440400.0,
-   "hours": 10.98,
-   "liq": 25017,
-   "fill_ts": 1797404368.730394,
-   "mark": 0.997,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7833955-1797408079",
    "id": "7833955",
@@ -202,7 +198,7 @@
    "hours": -5.04,
    "liq": 9700,
    "fill_ts": 1797418892.342849,
-   "mark": 0.9565,
+   "mark": 0.9595,
    "stuck": false,
    "disputed": false
   },
@@ -277,7 +273,7 @@
    "hours": 5.98,
    "liq": 2615,
    "fill_ts": 1797436878.009668,
-   "mark": 0.9845,
+   "mark": 0.981,
    "stuck": false,
    "disputed": false
   }
@@ -546,6 +542,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-16T17:01:53Z",
    "days": 0.13
+  },
+  {
+   "oid": "7705656-1797400874",
+   "id": "7705656",
+   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 16?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1534917",
+   "side": 1,
+   "token": "918319955042787343703204901981048289437088724490833485083323154542016595201",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 50.3361,
+   "cost": 50.1851,
+   "ts": 1797400874.837965,
+   "end_ts": 1797440400.0,
+   "hours": 10.98,
+   "liq": 25017,
+   "fill_ts": 1797404368.730394,
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false,
+   "payout": 50.3361,
+   "pnl": 0.151,
+   "result": 1.0,
+   "closed_ts": "2026-12-16T18:01:15Z",
+   "days": 0.46
   }
  ],
  "runs": [
@@ -2160,11 +2186,24 @@
    "placed": 3,
    "shadow_open": 378,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-16T18:01:43Z",
+   "equity": 1003.88,
+   "cash": 403.02,
+   "orders": 7,
+   "positions": 5,
+   "closed": 10,
+   "scanned": 9869,
+   "candidates": 119,
+   "placed": 1,
+   "shadow_open": 317,
+   "shadow_closed": 70
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 170,
+  "placed": 171,
   "filled": 15,
   "expired": 109,
   "touched_not_filled": 40
@@ -2496,630 +2535,6 @@
    "touched": 1
   },
   {
-   "id": "7705645",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "470897649927428746389922330188888216887844309771688369939819265477574656000",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,000 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705647",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "469766163600804235368881380812040777325827992544416569267661487549731307520",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,100 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705650",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "551328876920168444048262556173930482045636921353778880697016680830637965312",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,200 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705655",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "877682411167102973982009081323761170233794036808760098030832113681004756993",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,500 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705656",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016595201",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705657",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "789822857272848346607196213140087461363052537961011977904684714274282536961",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,600 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705658",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016595457",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705660",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016595713",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $54,000 and $56,000 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705662",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "709735487405710255424431604245189310266587228162729042435179639149300809729",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,800 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705663",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016596225",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $58,000 and $60,000 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705664",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "744507261909232854922178047537980900535162768524880023356273616062339088385",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,900 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705675",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996678401",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be between $1,100 and $1,200 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705676",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "676627541047132399257349215492378466745398300437111875038299859246584430592",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $40,000 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705686",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996679425",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be between $1,500 and $1,600 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705689",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996679681",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705690",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "497358601786207797397928802771910585203879778795959039590266490901875392513",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $50,000 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705692",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996679937",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be between $1,700 and $1,800 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705693",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "606307844148270305367089481453277749624856600161454756956893633667657629697",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $52,000 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705694",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996680193",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be between $1,800 and $1,900 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705700",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996680705",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be greater than $2,000 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705714",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131668737",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $20 and $30 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705715",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131668993",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $30 and $40 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705717",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131669249",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $40 and $50 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705719",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "616104523930373087187541497661559216641307209421175115218085770950489407488",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $35 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705723",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "594920509660746676346913883515286384508508254974484900049197332614793396224",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $40 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705725",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131670017",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $70 and $80 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705726",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "566783443384202046979597137794647244283104006708865023485838748429666222080",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $45 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705727",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131670273",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $80 and $90 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705736",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131671041",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be greater than $110 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705737",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "769292470376153522971692085348534620711017341675569931110901453650342707201",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $65 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705739",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "687029934907305039995022112419378167321632711241961289324776211264342851585",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $70 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705741",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "881833091967052045074755227330499201187931817005974502078598764144275488769",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $75 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705743",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "747221319482382639383313243312786765541207140313902682079761797929792176129",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $80 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705745",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "705910870285055423176298573978139079197705358493557044897423495864143314945",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $85 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705750",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697729025",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be between $0.50 and $0.60 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705754",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697730049",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be between $0.90 and $1.00 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705755",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697730305",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be between $1.00 and $1.10 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705756",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697730561",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be between $1.10 and $1.20 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705757",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "659383000188216466736293917185455881143487434235765356529368672845575487488",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $0.30 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705759",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "887765721075800642920384148017352676084540830376656964100631252180433633280",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $0.40 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705760",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697731073",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be greater than $1.30 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705761",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "514263329324481161965421209951172533061850145042042853757019555117098074112",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $0.50 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705762",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "511919444816863413191980959783212932844895050542479344829874725605959794688",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $0.60 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705765",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "496787473573471183858605829272499842500488297547201547328522852119267508225",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $0.90 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705766",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "616778305823410606849180445481414129399078291399724568095919629958931021825",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $1.00 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705767",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "623600628863112719158169479396762142878669603390391820213061088005071044609",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $1.10 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705768",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "755809049770568726547367867317413076920132734954996501824342642690078277633",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $1.20 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705769",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "589362776805673584009097611224600100911351671425291145083154212891186429953",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797354074,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $1.30 on December 16?",
-   "touched": 1
-  },
-  {
    "id": "7614954",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3211,19 +2626,6 @@
    "touched": 0
   },
   {
-   "id": "7835941",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "942559436184033232954954960964876382030398593042278543444747291467284743425",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797357681,
-   "end_ts": 1797433200,
-   "q": "Will the US national average gas price be $3.4200+ on December 16?",
-   "touched": 0
-  },
-  {
    "id": "7525978",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3234,19 +2636,6 @@
    "ts": 1797357681,
    "end_ts": 1797442200,
    "q": "North Florida Ospreys vs. Texas Tech Red Raiders (W)",
-   "touched": 1
-  },
-  {
-   "id": "7705729",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "565215502452308875110535914519137593997753949070726898258067020400994287616",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797357681,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $50 on December 16?",
    "touched": 1
   },
   {
@@ -3406,32 +2795,6 @@
    "touched": 1
   },
   {
-   "id": "7705651",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "500909529028977708281664792801731699232257170706045564750243145346443116544",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be above $1,300 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705677",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1150976867429876155607833424928725605590851164004552309606512880247996678657",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797361287,
-   "end_ts": 1797440400,
-   "q": "Will the price of Ethereum be between $1,200 and $1,300 on December 16?",
-   "touched": 1
-  },
-  {
    "id": "7710018",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3469,32 +2832,6 @@
    "end_ts": 1797467400,
    "q": "Samford Bulldogs vs. Mississippi State Bulldogs (W)",
    "touched": 0
-  },
-  {
-   "id": "7705734",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "847177286715307845182522098438943297512499800766305228789225812964275126273",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be above $60 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705751",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697729281",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797364874,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be between $0.60 and $0.70 on December 16?",
-   "touched": 1
   },
   {
    "id": "7780400",
@@ -3757,84 +3094,6 @@
    "touched": 1
   },
   {
-   "id": "7705654",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016594945",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797379275,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705687",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "852796771600594029031152594671360250262651818285731896778605913175243096065",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797379275,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $48,000 on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7705720",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131669504",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797379275,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $50 and $60 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705722",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "905399362687926429341843890184869009989568212872297787678537571319131669761",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797379275,
-   "end_ts": 1797440400,
-   "q": "Will the price of Solana be between $60 and $70 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705753",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1114671335325112339473630712798933562125936322304229274078479454765697729793",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797379275,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be between $0.80 and $0.90 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705764",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "557564164312782353732406110250544293592876934316600450984279662045419274241",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797382871,
-   "end_ts": 1797440400,
-   "q": "Will the price of XRP be above $0.80 on December 16?",
-   "touched": 1
-  },
-  {
    "id": "7710004",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3846,19 +3105,6 @@
    "end_ts": 1797449400,
    "q": "Spread: Sunderland AFC (-2.5)",
    "touched": 1
-  },
-  {
-   "id": "7705696",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "707998937653535823077833460820077876622242560380670018399532351647383552001",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797390070,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $54,000 on December 16?",
-   "touched": 0
   },
   {
    "id": "7846167",
@@ -4160,32 +3406,6 @@
    "touched": 1
   },
   {
-   "id": "7705646",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016593921",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be less than $42,000 on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7705679",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "632561439011071011470937248187794013461653062634758913813204059220529381376",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $42,000 on December 16?",
-   "touched": 1
-  },
-  {
    "id": "7783707",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4209,97 +3429,6 @@
    "ts": 1797397273,
    "end_ts": 1797436800,
    "q": "Al Fayha Saudi Club vs. Al Nassr Saudi Club: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7783788",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "700679698054235835619353460392726312457494208342944925225694283683241918465",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797432300,
-   "q": "Spread: Al Shabab Saudi Club (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7783789",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "791014060380587055199893265967788066974446749968316373431615582417876680705",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797432300,
-   "q": "Spread: NEOM SC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7783800",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "680853497374607630469879708198567288485524825449894313017415282008306745345",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797432300,
-   "q": "Al Shabab Saudi Club vs. NEOM SC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7783834",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "892487567157821427810791920628833081117813196501208347829345824815297069057",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797431400,
-   "q": "Spread: Al Fateh Saudi Club (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7783835",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "670030866025285601214779332877258653083435008821397990774151233195565121537",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797431400,
-   "q": "Spread: Al Kholood Saudi Club (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7795958",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "761056062949432416981203946824352125864592465466375971931119508184140611585",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797433200,
-   "q": "Spread: Modern SC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7795970",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "824185678342886545011023724728280310995127620291999273061678907931655929857",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797397273,
-   "end_ts": 1797433200,
-   "q": "El Mokawloon El Arab SC vs. Modern SC: O/U 5.5",
    "touched": 1
   },
   {
@@ -4768,7 +3897,7 @@
    "ts": 1797400874,
    "end_ts": 1797429600,
    "q": "Spread: CD Mafra (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7833955",
@@ -4781,7 +3910,7 @@
    "ts": 1797400874,
    "end_ts": 1797454800,
    "q": "Will Amazon (AMZN) close above $265 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7833962",
@@ -4794,7 +3923,7 @@
    "ts": 1797400874,
    "end_ts": 1797454800,
    "q": "Will Google (GOOGL) close above $280 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854151",
@@ -4807,7 +3936,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin reach $53,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854152",
@@ -4820,7 +3949,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin reach $52,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854153",
@@ -4833,7 +3962,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin reach $51,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854154",
@@ -4846,7 +3975,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin reach $50,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854155",
@@ -4859,7 +3988,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin reach $49,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854165",
@@ -4872,7 +4001,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin dip to $39,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854166",
@@ -4885,7 +4014,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Bitcoin dip to $38,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854167",
@@ -4898,7 +4027,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum reach $1,750 on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7854168",
@@ -4911,7 +4040,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum reach $1,700 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854169",
@@ -4924,7 +4053,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum reach $1,650 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854170",
@@ -4937,7 +4066,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum reach $1,600 on December 16?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7854171",
@@ -4950,7 +4079,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum reach $1,550 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854178",
@@ -4963,7 +4092,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum dip to $1,200 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854179",
@@ -4976,7 +4105,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum dip to $1,150 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854180",
@@ -4989,7 +4118,7 @@
    "ts": 1797400874,
    "end_ts": 1797483600,
    "q": "Will Ethereum dip to $1,100 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831366",
@@ -7082,6 +6211,123 @@
    "ts": 1797440510,
    "end_ts": 1797519600,
    "q": "Will the US national average gas price be $3.4000+ on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7852910",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "18174117277818459455978836211941076956034788606569901415798283064851992570780",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797469200,
+   "q": "Spread: Thunder (-40.5)",
+   "touched": null
+  },
+  {
+   "id": "7856070",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "68985928899993501341203974819511860317403649187896816171458056603405473562748",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797467400,
+   "q": "Spread: Spurs (-25.5)",
+   "touched": null
+  },
+  {
+   "id": "7687797",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "965315004198592078205055392026943842061526797159398540270804522803646170881",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797483540,
+   "q": "Will the next GPT Sol model (6.3+) be released on December 16, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7857230",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "847941701168343516118192655725376079815597352789712895707716407256219123712",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797503400,
+   "q": "Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A",
+   "touched": null
+  },
+  {
+   "id": "7864038",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1125016349364075478300378849523692687125363455180594025190458194320578052097",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797519600,
+   "q": "Will the US national average gas price be less than $3.3600 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727036",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "878367084554154574857411575694184472168564989174186441768150671161051578368",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797526800,
+   "q": "Will the price of Bitcoin be above $38,000 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727037",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "976449656029539560282005558262895199351334829785203186081485769893457428993",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797526800,
+   "q": "Will the price of Ethereum be between $1,100 and $1,200 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727069",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "902599346528402439473052111464251306233508200220954900744296387599245770753",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797526800,
+   "q": "Will the price of Solana be above $60 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727081",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1033502051486399586512389115368351786537672751033446792349284286504844133121",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797444074,
+   "end_ts": 1797526800,
+   "q": "Will the price of XRP be between $0.50 and $0.60 on December 17?",
    "touched": null
   }
  ]
