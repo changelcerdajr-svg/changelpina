@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.5 de 28 | corridas: 145
-- Capital inicial: $1,000.00 | valor actual: $1,013.45 | P&L: $+13.45 (+1.35%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.5 de 28 | corridas: 146
+- Capital inicial: $1,000.00 | valor actual: $1,013.60 | P&L: $+13.60 (+1.36%)
 - Efectivo libre: $406.63 | en ordenes abiertas: $455.30 (9) | en posiciones: $151.69 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 202 colocadas, 21 llenadas, 55 tocadas sin llenarse (sorteo 30%), 117 expiradas
@@ -27,7 +27,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.33 | 99.7c | 99.7c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
+| $50.33 | 99.7c | 100.0c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
 | $50.68 | 99.8c | 99.6c | otros_cierre |  | Will the ECB announce no change at the December 2026 meeting? |
 | $50.68 | 99.7c | 99.6c | otros_cierre |  | Will the US national average gas price be less than $3.3600 on December 17? |
 
@@ -35,7 +35,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2363 | abiertas: 277 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2363 | abiertas: 280 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

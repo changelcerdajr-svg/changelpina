@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.5 de 28 | corridas: 145
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.5 de 28 | corridas: 146
 - Capital inicial: $1,000.00 | valor actual: $1,015.34 | P&L: $+15.34 (+1.53%)
 - Efectivo libre: $204.25 | en ordenes abiertas: $558.10 (11) | en posiciones: $252.81 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -28,8 +28,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 99.9c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.71 | 99.8c | 99.7c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
-| $50.60 | 97.5c | 98.0c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
+| $50.71 | 99.8c | 100.0c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
+| $50.60 | 97.5c | 97.7c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
 | $50.71 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 17? |
 | $50.60 | 98.3c | 98.2c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
 
@@ -37,7 +37,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2516 | abiertas: 501 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2516 | abiertas: 519 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

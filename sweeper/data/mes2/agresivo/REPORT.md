@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.5 de 28 | corridas: 145
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.5 de 28 | corridas: 146
 - Capital inicial: $1,000.00 | valor actual: $932.95 | P&L: $-67.05 (-6.70%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $531.14 (8) | en posiciones: $409.56 (6)
+- Efectivo libre: $0.00 | en ordenes abiertas: $501.05 (7) | en posiciones: $439.65 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 191 colocadas, 50 llenadas, 52 tocadas sin llenarse (sorteo 30%), 81 expiradas
+- Ordenes virtuales: 193 colocadas, 52 llenadas, 53 tocadas sin llenarse (sorteo 30%), 81 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,12 +35,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $93.96 | 97.8c | 100.0c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 0.5 |
 | $34.80 | 98.3c | 99.7c | deportes_previo |  | Spread: Mumbai City FC (-2.5) |
 | $85.52 | 99.7c | 99.6c | otros_cierre |  | Will the ECB announce no change at the December 2026 meeting? |
+| $8.40 | 98.4c | 98.4c | deportes_previo |  | Spread: Al Riyadh Saudi Club (-2.5) |
+| $21.69 | 99.8c | 99.8c | otros_cierre |  | Will the US national average gas price be less than $3.3600 on December 17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7475 | abiertas: 2292 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7485 | abiertas: 2302 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -48,14 +50,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 1865 | 98.90c | 98.71% | -0.18 pts | -0.69 a +0.32 | 24 |
 | cripto_cierre | todas | 1171 | 98.68c | 99.49% | +0.81 pts | +0.40 a +1.22 | 6 |
 | cripto_cierre | tocadas | 1073 | 98.76c | 99.44% | +0.68 pts | +0.23 a +1.13 | 6 |
-| deportes_previo | todas | 3627 | 97.93c | 97.02% | -0.91 pts | -1.46 a -0.36 | 108 |
-| deportes_previo | tocadas | 3559 | 97.96c | 97.02% | -0.94 pts | -1.49 a -0.38 | 106 |
-| otros_cierre | todas | 684 | 99.21c | 99.56% | +0.36 pts | -0.14 a +0.85 | 3 |
-| otros_cierre | tocadas | 653 | 99.21c | 99.54% | +0.33 pts | -0.19 a +0.85 | 3 |
+| deportes_previo | todas | 3635 | 97.93c | 97.00% | -0.93 pts | -1.48 a -0.37 | 109 |
+| deportes_previo | tocadas | 3567 | 97.96c | 97.00% | -0.96 pts | -1.51 a -0.40 | 107 |
+| otros_cierre | todas | 686 | 99.21c | 99.56% | +0.36 pts | -0.14 a +0.85 | 3 |
+| otros_cierre | tocadas | 655 | 99.21c | 99.54% | +0.33 pts | -0.19 a +0.85 | 3 |
 | post_fin_90_97 | todas | 26 | 94.29c | 96.15% | +1.86 pts | -5.76 a +9.48 | 1 |
 | post_fin_90_97 | tocadas | 24 | 94.32c | 95.83% | +1.52 pts | -6.74 a +9.77 | 1 |
-| TOTAL | todas | 7475 | 98.39c | 98.10% | -0.29 pts | -0.60 a +0.01 | 142 |
-| TOTAL | tocadas | 7174 | 98.42c | 98.05% | -0.38 pts | -0.69 a -0.06 | 140 |
+| TOTAL | todas | 7485 | 98.39c | 98.09% | -0.30 pts | -0.61 a +0.00 | 143 |
+| TOTAL | tocadas | 7184 | 98.42c | 98.04% | -0.39 pts | -0.70 a -0.07 | 141 |
 
 Peores casos del registro sombra:
 
