@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.4 de 28 | corridas: 142
-- Capital inicial: $1,000.00 | valor actual: $938.13 | P&L: $-61.87 (-6.19%)
-- Efectivo libre: $1.85 | en ordenes abiertas: $614.81 (8) | en posiciones: $324.04 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.5 de 28 | corridas: 143
+- Capital inicial: $1,000.00 | valor actual: $937.96 | P&L: $-62.04 (-6.20%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $616.66 (8) | en posiciones: $324.04 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 186 colocadas, 49 llenadas, 51 tocadas sin llenarse (sorteo 30%), 78 expiradas
+- Ordenes virtuales: 188 colocadas, 49 llenadas, 51 tocadas sin llenarse (sorteo 30%), 80 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,16 +30,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $34.80 | 98.8c | 98.2c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
+| $34.80 | 98.8c | 98.3c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
 | $59.24 | 99.8c | 96.8c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 7.5 |
-| $93.96 | 97.8c | 97.8c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 0.5 |
-| $34.80 | 98.3c | 97.7c | deportes_previo |  | Spread: Mumbai City FC (-2.5) |
+| $93.96 | 97.8c | 97.7c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 0.5 |
+| $34.80 | 98.3c | 97.5c | deportes_previo |  | Spread: Mumbai City FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7419 | abiertas: 2109 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7430 | abiertas: 2122 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -47,14 +47,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 1859 | 98.90c | 98.71% | -0.19 pts | -0.69 a +0.32 | 24 |
 | cripto_cierre | todas | 1167 | 98.68c | 99.49% | +0.80 pts | +0.39 a +1.22 | 6 |
 | cripto_cierre | tocadas | 1069 | 98.77c | 99.44% | +0.67 pts | +0.22 a +1.12 | 6 |
-| deportes_previo | todas | 3584 | 97.92c | 97.01% | -0.91 pts | -1.46 a -0.35 | 107 |
-| deportes_previo | tocadas | 3516 | 97.95c | 97.01% | -0.94 pts | -1.50 a -0.38 | 105 |
-| otros_cierre | todas | 682 | 99.21c | 99.56% | +0.35 pts | -0.14 a +0.85 | 3 |
-| otros_cierre | tocadas | 651 | 99.21c | 99.54% | +0.33 pts | -0.19 a +0.85 | 3 |
-| post_fin_90_97 | todas | 25 | 94.22c | 96.00% | +1.78 pts | -6.16 a +9.71 | 1 |
-| post_fin_90_97 | tocadas | 23 | 94.24c | 95.65% | +1.41 pts | -7.21 a +10.03 | 1 |
-| TOTAL | todas | 7419 | 98.39c | 98.10% | -0.29 pts | -0.60 a +0.01 | 141 |
-| TOTAL | tocadas | 7118 | 98.42c | 98.05% | -0.38 pts | -0.70 a -0.06 | 139 |
+| deportes_previo | todas | 3592 | 97.92c | 97.02% | -0.90 pts | -1.45 a -0.35 | 107 |
+| deportes_previo | tocadas | 3524 | 97.95c | 97.02% | -0.93 pts | -1.49 a -0.37 | 105 |
+| otros_cierre | todas | 684 | 99.21c | 99.56% | +0.36 pts | -0.14 a +0.85 | 3 |
+| otros_cierre | tocadas | 653 | 99.21c | 99.54% | +0.33 pts | -0.19 a +0.85 | 3 |
+| post_fin_90_97 | todas | 26 | 94.29c | 96.15% | +1.86 pts | -5.76 a +9.48 | 1 |
+| post_fin_90_97 | tocadas | 24 | 94.32c | 95.83% | +1.52 pts | -6.74 a +9.77 | 1 |
+| TOTAL | todas | 7430 | 98.39c | 98.10% | -0.29 pts | -0.60 a +0.02 | 141 |
+| TOTAL | tocadas | 7129 | 98.42c | 98.05% | -0.37 pts | -0.69 a -0.05 | 139 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +71,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 44 operaciones cerradas en 6.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 44 operaciones cerradas en 6.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
