@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.3 de 28 | corridas: 140
-- Capital inicial: $1,000.00 | valor actual: $1,014.53 | P&L: $+14.53 (+1.45%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.4 de 28 | corridas: 141
+- Capital inicial: $1,000.00 | valor actual: $1,014.56 | P&L: $+14.56 (+1.46%)
 - Efectivo libre: $255.80 | en ordenes abiertas: $607.98 (12) | en posiciones: $151.38 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 230 colocadas, 24 llenadas, 39 tocadas sin llenarse (sorteo 30%), 155 expiradas
@@ -29,26 +29,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $50.60 | 97.5c | 97.8c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
-| $50.60 | 98.3c | 98.3c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
+| $50.60 | 98.3c | 98.4c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2473 | abiertas: 398 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2481 | abiertas: 406 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1094 | 98.95c | 99.27% | +0.32 pts | -0.18 a +0.83 | 8 |
+| clima_cierre | todas | 1095 | 98.95c | 99.27% | +0.32 pts | -0.18 a +0.83 | 8 |
 | clima_cierre | tocadas | 560 | 98.66c | 98.57% | -0.09 pts | -1.07 a +0.88 | 8 |
-| cripto_cierre | todas | 965 | 98.82c | 100.00% | +1.18 pts | +1.13 a +1.23 | 0 |
-| cripto_cierre | tocadas | 728 | 98.72c | 100.00% | +1.28 pts | +1.23 a +1.34 | 0 |
+| cripto_cierre | todas | 972 | 98.82c | 100.00% | +1.18 pts | +1.13 a +1.23 | 0 |
+| cripto_cierre | tocadas | 732 | 98.72c | 100.00% | +1.28 pts | +1.23 a +1.34 | 0 |
 | deportes_ganador | todas | 153 | 98.47c | 99.35% | +0.87 pts | -0.40 a +2.15 | 1 |
 | deportes_ganador | tocadas | 107 | 98.34c | 100.00% | +1.66 pts | +1.53 a +1.80 | 0 |
 | otros_cierre | todas | 261 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
 | otros_cierre | tocadas | 162 | 98.69c | 100.00% | +1.31 pts | +1.22 a +1.39 | 0 |
-| TOTAL | todas | 2473 | 98.86c | 99.64% | +0.77 pts | +0.54 a +1.01 | 9 |
-| TOTAL | tocadas | 1557 | 98.67c | 99.49% | +0.82 pts | +0.46 a +1.17 | 8 |
+| TOTAL | todas | 2481 | 98.86c | 99.64% | +0.77 pts | +0.54 a +1.01 | 9 |
+| TOTAL | tocadas | 1561 | 98.67c | 99.49% | +0.82 pts | +0.46 a +1.17 | 8 |
 
 Peores casos del registro sombra:
 
@@ -64,4 +64,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 21 operaciones cerradas en 6.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 21 operaciones cerradas en 6.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

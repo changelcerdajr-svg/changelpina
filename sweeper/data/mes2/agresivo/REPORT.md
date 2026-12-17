@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.3 de 28 | corridas: 140
-- Capital inicial: $1,000.00 | valor actual: $940.35 | P&L: $-59.65 (-5.97%)
-- Efectivo libre: $1.77 | en ordenes abiertas: $802.88 (11) | en posiciones: $136.05 (2)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.4 de 28 | corridas: 141
+- Capital inicial: $1,000.00 | valor actual: $940.15 | P&L: $-59.85 (-5.98%)
+- Efectivo libre: $1.85 | en ordenes abiertas: $708.77 (9) | en posiciones: $230.08 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 185 colocadas, 46 llenadas, 50 tocadas sin llenarse (sorteo 30%), 78 expiradas
+- Ordenes virtuales: 186 colocadas, 48 llenadas, 51 tocadas sin llenarse (sorteo 30%), 78 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,28 +30,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $34.80 | 98.8c | 98.8c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
+| $34.80 | 98.8c | 98.2c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
+| $59.24 | 99.8c | 99.8c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 7.5 |
+| $34.80 | 98.3c | 98.3c | deportes_previo |  | Spread: Mumbai City FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7317 | abiertas: 2179 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7335 | abiertas: 2179 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1936 | 98.86c | 98.76% | -0.10 pts | -0.58 a +0.39 | 24 |
-| clima_cierre | tocadas | 1834 | 98.89c | 98.69% | -0.20 pts | -0.72 a +0.31 | 24 |
-| cripto_cierre | todas | 1155 | 98.68c | 99.48% | +0.80 pts | +0.38 a +1.21 | 6 |
-| cripto_cierre | tocadas | 1058 | 98.77c | 99.43% | +0.67 pts | +0.21 a +1.12 | 6 |
-| deportes_previo | todas | 3522 | 97.93c | 96.96% | -0.96 pts | -1.53 a -0.40 | 107 |
-| deportes_previo | tocadas | 3455 | 97.96c | 96.96% | -1.00 pts | -1.57 a -0.43 | 105 |
-| otros_cierre | todas | 679 | 99.21c | 99.56% | +0.34 pts | -0.15 a +0.84 | 3 |
-| otros_cierre | tocadas | 648 | 99.22c | 99.54% | +0.32 pts | -0.20 a +0.84 | 3 |
+| clima_cierre | todas | 1940 | 98.86c | 98.76% | -0.09 pts | -0.58 a +0.39 | 24 |
+| clima_cierre | tocadas | 1838 | 98.89c | 98.69% | -0.20 pts | -0.71 a +0.31 | 24 |
+| cripto_cierre | todas | 1156 | 98.68c | 99.48% | +0.80 pts | +0.38 a +1.22 | 6 |
+| cripto_cierre | tocadas | 1059 | 98.76c | 99.43% | +0.67 pts | +0.22 a +1.12 | 6 |
+| deportes_previo | todas | 3533 | 97.92c | 96.97% | -0.95 pts | -1.51 a -0.39 | 107 |
+| deportes_previo | tocadas | 3466 | 97.95c | 96.97% | -0.98 pts | -1.55 a -0.41 | 105 |
+| otros_cierre | todas | 681 | 99.21c | 99.56% | +0.35 pts | -0.15 a +0.85 | 3 |
+| otros_cierre | tocadas | 650 | 99.21c | 99.54% | +0.33 pts | -0.20 a +0.85 | 3 |
 | post_fin_90_97 | todas | 25 | 94.22c | 96.00% | +1.78 pts | -6.16 a +9.71 | 1 |
 | post_fin_90_97 | tocadas | 23 | 94.24c | 95.65% | +1.41 pts | -7.21 a +10.03 | 1 |
-| TOTAL | todas | 7317 | 98.40c | 98.07% | -0.33 pts | -0.64 a -0.01 | 141 |
-| TOTAL | tocadas | 7018 | 98.43c | 98.02% | -0.41 pts | -0.73 a -0.09 | 139 |
+| TOTAL | todas | 7335 | 98.40c | 98.08% | -0.32 pts | -0.63 a -0.01 | 141 |
+| TOTAL | tocadas | 7036 | 98.43c | 98.02% | -0.40 pts | -0.72 a -0.08 | 139 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 44 operaciones cerradas en 6.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 44 operaciones cerradas en 6.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
