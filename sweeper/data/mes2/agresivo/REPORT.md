@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.9 de 28 | corridas: 157
-- Capital inicial: $1,000.00 | valor actual: $858.48 | P&L: $-141.52 (-14.15%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.0 de 28 | corridas: 158
+- Capital inicial: $1,000.00 | valor actual: $858.10 | P&L: $-141.90 (-14.19%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $355.94 (6) | en posiciones: $598.62 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 220 colocadas, 65 llenadas, 64 tocadas sin llenarse (sorteo 30%), 85 expiradas
+- Ordenes virtuales: 222 colocadas, 65 llenadas, 66 tocadas sin llenarse (sorteo 30%), 85 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,7 +33,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $85.78 | 99.8c | 99.5c | deportes_previo |  | Judson Eagles vs. IU Indy Jaguars |
 | $94.88 | 97.3c | 96.7c | deportes_previo |  | Will CD Tondela win on 2026-12-17? |
 | $94.88 | 95.0c | 0.1c | deportes_previo |  | CD Tondela leading at halftime? |
-| $85.85 | 99.7c | 99.7c | otros_cierre |  | Will Dune: Part Three be delayed? |
+| $85.85 | 99.7c | 99.2c | otros_cierre |  | Will Dune: Part Three be delayed? |
 | $85.85 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 17? |
 | $50.13 | 99.7c | 99.7c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 17? |
 
@@ -41,22 +41,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8043 | abiertas: 2466 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8057 | abiertas: 2465 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2161 | 98.87c | 98.70% | -0.16 pts | -0.63 a +0.31 | 28 |
-| clima_cierre | tocadas | 2046 | 98.90c | 98.63% | -0.27 pts | -0.77 a +0.23 | 28 |
-| cripto_cierre | todas | 1284 | 98.67c | 99.53% | +0.86 pts | +0.48 a +1.24 | 6 |
-| cripto_cierre | tocadas | 1176 | 98.76c | 99.49% | +0.73 pts | +0.32 a +1.14 | 6 |
-| deportes_previo | todas | 3853 | 97.92c | 96.96% | -0.95 pts | -1.49 a -0.41 | 117 |
-| deportes_previo | tocadas | 3776 | 97.94c | 96.95% | -0.99 pts | -1.53 a -0.44 | 115 |
-| otros_cierre | todas | 715 | 99.21c | 99.44% | +0.23 pts | -0.32 a +0.78 | 4 |
-| otros_cierre | tocadas | 681 | 99.21c | 99.41% | +0.20 pts | -0.38 a +0.77 | 4 |
+| clima_cierre | todas | 2165 | 98.86c | 98.71% | -0.16 pts | -0.63 a +0.31 | 28 |
+| clima_cierre | tocadas | 2050 | 98.90c | 98.63% | -0.26 pts | -0.76 a +0.23 | 28 |
+| cripto_cierre | todas | 1285 | 98.67c | 99.53% | +0.86 pts | +0.48 a +1.24 | 6 |
+| cripto_cierre | tocadas | 1177 | 98.76c | 99.49% | +0.73 pts | +0.32 a +1.14 | 6 |
+| deportes_previo | todas | 3860 | 97.92c | 96.97% | -0.95 pts | -1.48 a -0.41 | 117 |
+| deportes_previo | tocadas | 3783 | 97.94c | 96.96% | -0.98 pts | -1.53 a -0.44 | 115 |
+| otros_cierre | todas | 717 | 99.21c | 99.44% | +0.23 pts | -0.32 a +0.77 | 4 |
+| otros_cierre | tocadas | 683 | 99.22c | 99.41% | +0.20 pts | -0.37 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8043 | 98.39c | 98.05% | -0.35 pts | -0.65 a -0.05 | 157 |
-| TOTAL | tocadas | 7707 | 98.42c | 97.99% | -0.43 pts | -0.74 a -0.12 | 155 |
+| TOTAL | todas | 8057 | 98.39c | 98.05% | -0.34 pts | -0.64 a -0.04 | 157 |
+| TOTAL | tocadas | 7721 | 98.42c | 97.99% | -0.43 pts | -0.74 a -0.12 | 155 |
 
 Peores casos del registro sombra:
 
@@ -73,4 +73,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 58 operaciones cerradas en 6.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 58 operaciones cerradas en 7.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
