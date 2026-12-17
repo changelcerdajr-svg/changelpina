@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 204.2574,
+ "cash": 204.3074,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -233,6 +233,27 @@
    "end_ts": 1797559200.0,
    "hours": 10.94,
    "liq": 8916
+  },
+  {
+   "oid": "7860596-1797523369",
+   "id": "7860596",
+   "q": "Will Apple (AAPL) close above $335 on December 17?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1571340",
+   "side": 1,
+   "token": "649150848593382009398324367851343266987117524964520833130831064927293145089",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.9855,
+   "bid": 0.972,
+   "ask": 0.999,
+   "shares": 51.5373,
+   "cost": 50.7642,
+   "ts": 1797523369.835636,
+   "end_ts": 1797541200.0,
+   "hours": 4.95,
+   "liq": 3173
   }
  ],
  "positions": [
@@ -282,7 +303,7 @@
    "hours": 16.96,
    "liq": 77088,
    "fill_ts": 1797465823.415234,
-   "mark": 0.9735,
+   "mark": 0.9745,
    "stuck": false,
    "disputed": false
   },
@@ -308,31 +329,6 @@
    "liq": 103090,
    "fill_ts": 1797480227.313818,
    "mark": 0.9825,
-   "stuck": false,
-   "disputed": false
-  },
-  {
-   "oid": "4570947-1797490949",
-   "id": "4570947",
-   "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1025305",
-   "side": 0,
-   "token": "5894310433948211085010478738141068202821763536534485666653342795641588151338",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 50.8142,
-   "cost": 50.7126,
-   "ts": 1797490949.92376,
-   "end_ts": 1797508740.0,
-   "hours": 4.94,
-   "liq": 24987,
-   "fill_ts": 1797501756.364224,
-   "mark": 0.9995,
    "stuck": false,
    "disputed": false
   },
@@ -986,6 +982,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-17T07:02:30Z",
    "days": 0.29
+  },
+  {
+   "oid": "4570947-1797490949",
+   "id": "4570947",
+   "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1025305",
+   "side": 0,
+   "token": "5894310433948211085010478738141068202821763536534485666653342795641588151338",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 50.8142,
+   "cost": 50.7126,
+   "ts": 1797490949.92376,
+   "end_ts": 1797508740.0,
+   "hours": 4.94,
+   "liq": 24987,
+   "fill_ts": 1797501756.364224,
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false,
+   "payout": 50.8142,
+   "pnl": 0.1016,
+   "result": 1.0,
+   "closed_ts": "2026-12-17T16:02:50Z",
+   "days": 0.25
   }
  ],
  "runs": [
@@ -2912,11 +2938,24 @@
    "placed": 1,
    "shadow_open": 591,
    "shadow_closed": 2
+  },
+  {
+   "ts": "2026-12-17T16:03:24Z",
+   "equity": 1015.28,
+   "cash": 204.31,
+   "orders": 12,
+   "positions": 4,
+   "closed": 22,
+   "scanned": 10006,
+   "candidates": 198,
+   "placed": 1,
+   "shadow_open": 584,
+   "shadow_closed": 19
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 241,
+  "placed": 242,
   "filled": 26,
   "expired": 159,
   "touched_not_filled": 45
@@ -3027,32 +3066,6 @@
    "touched": 1
   },
   {
-   "id": "4570946",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84613586574456240867388590567288041959380990101685976217590221305723181429518",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508740,
-   "q": "Will the ECB announce no change at the December 2026 meeting?",
-   "touched": 0
-  },
-  {
-   "id": "4570947",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "5894310433948211085010478738141068202821763536534485666653342795641588151338",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508740,
-   "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
-   "touched": 0
-  },
-  {
    "id": "7830303",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3105,32 +3118,6 @@
    "touched": 0
   },
   {
-   "id": "7830329",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141659672754975620871830404289833144203909946776556487494383744251422835713",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Seoul (Incheon) be 5°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830332",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141659672754975620871830404289833144203909946776556487494383744251422836481",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Seoul (Incheon) be 8°C on December 17?",
-   "touched": 1
-  },
-  {
    "id": "7830358",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3180,32 +3167,6 @@
    "ts": 1797422559,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Tel Aviv be 20°C or higher on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830394",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943266255297994526649705452310178111867287508094551358560038703620148953857",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Tokyo be 6°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830401",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943266255297994526649705452310178111867287508094551358560038703620148955649",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Tokyo be 13°C or higher on December 17?",
    "touched": 0
   },
   {
@@ -3414,19 +3375,6 @@
    "ts": 1797422559,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Istanbul be 13°C or higher on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830766",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "976319599859303692134357830402912086266145942213852467521162015928255252737",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Busan be 15°C on December 17?",
    "touched": 0
   },
   {
@@ -4171,32 +4119,6 @@
    "touched": 1
   },
   {
-   "id": "7830763",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "976319599859303692134357830402912086266145942213852467521162015928255252225",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Busan be 13°C on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7830765",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "976319599859303692134357830402912086266145942213852467521162015928255252481",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Busan be 14°C on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7830788",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4390,19 +4312,6 @@
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Manila be 34°C on December 17?",
    "touched": 1
-  },
-  {
-   "id": "7830956",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "968680959341697584107219794872845826895653606213352880378415802508373920257",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the lowest temperature in Tokyo be 12°C or higher on December 17?",
-   "touched": 0
   },
   {
    "id": "7831631",
@@ -4808,58 +4717,6 @@
    "touched": 0
   },
   {
-   "id": "7830395",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943266255297994526649705452310178111867287508094551358560038703620148954113",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797433359,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Tokyo be 7°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830396",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943266255297994526649705452310178111867287508094551358560038703620148954369",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797433359,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Tokyo be 8°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830860",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1188619013821138270351807528995069966469225469580482961250660298641960339201",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797433359,
-   "end_ts": 1797508800,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 7°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830862",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1188619013821138270351807528995069966469225469580482961250660298641960339457",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797433359,
-   "end_ts": 1797508800,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 8°C on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7830080",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4935,19 +4792,6 @@
    "ts": 1797436991,
    "end_ts": 1797523200,
    "q": "Will Abha Saudi Club win on 2026-12-17?",
-   "touched": 1
-  },
-  {
-   "id": "7830400",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943266255297994526649705452310178111867287508094551358560038703620148955393",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797440657,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Tokyo be 12°C on December 17?",
    "touched": 1
   },
   {
@@ -5900,32 +5744,6 @@
    "touched": 1
   },
   {
-   "id": "7830857",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1188619013821138270351807528995069966469225469580482961250660298641960338945",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797447758,
-   "end_ts": 1797508800,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 6°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830946",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "968680959341697584107219794872845826895653606213352880378415802508373917697",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797447758,
-   "end_ts": 1797508800,
-   "q": "Will the lowest temperature in Tokyo be 2°C or below on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7727016",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -6209,19 +6027,6 @@
    "ts": 1797462150,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chengdu be 11°C on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7830757",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "976319599859303692134357830402912086266145942213852467521162015928255251201",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797462150,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Busan be 9°C on December 17?",
    "touched": 1
   },
   {
@@ -6600,19 +6405,6 @@
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chongqing be 7°C on December 17?",
    "touched": 1
-  },
-  {
-   "id": "7830759",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "976319599859303692134357830402912086266145942213852467521162015928255251457",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797473001,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Busan be 10°C on December 17?",
-   "touched": 0
   },
   {
    "id": "7831632",
@@ -10603,6 +10395,162 @@
    "ts": 1797519830,
    "end_ts": 1797606000,
    "q": "Bucknell Bison vs. Syracuse Orange (W)",
+   "touched": null
+  },
+  {
+   "id": "7727044",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "976449656029539560282005558262895199351334829785203186081485769893457429760",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797526800,
+   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7860578",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "856769190410964353759219088126865320350200898397437355677763010520053448704",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797526800,
+   "q": "Ethereum Up or Down - December 17, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7860590",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "536065881501278705057325275591256464437441116909107362699014383141379899392",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797541200,
+   "q": "Amazon (AMZN) Up or Down on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7860596",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "649150848593382009398324367851343266987117524964520833130831064927293145089",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797541200,
+   "q": "Will Apple (AAPL) close above $335 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7860608",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "672199700701740257291884922478315920328562499269731555367562912433119952896",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797541200,
+   "q": "Will Amazon (AMZN) close above $250 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7860611",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "745977352222083344556848602293872020648685251857283413983334467501702512640",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797541200,
+   "q": "Palantir (PLTR) Up or Down on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7860632",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "784992577467654013734971584099866709659370424646265002343321531232792084481",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797541200,
+   "q": "Will Tesla (TSLA) close above $390 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7860640",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "761172076604068520076524317794931899501735280493489995781070011311547482112",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797541200,
+   "q": "Will NVIDIA (NVDA) close above $125 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7552428",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "664010645347040373290718304375453100825817411133770412519271115806858018817",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797552000,
+   "q": "Holy Cross Crusaders vs. Texas A&M Aggies",
+   "touched": null
+  },
+  {
+   "id": "7854580",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1112120050026477019827906308848307732820471939084678605776537976308584417281",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Seoul (Incheon) be 8°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854581",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1112120050026477019827906308848307732820471939084678605776537976308584417537",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Seoul (Incheon) be 9°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854792",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1230824438542199309625093349274883373029723965371155693284760916303449948161",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797523369,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Shenzhen be 16°C or below on December 18?",
    "touched": null
   }
  ]
