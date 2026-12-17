@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 5.9 de 28 | corridas: 130
-- Capital inicial: $1,000.00 | valor actual: $1,006.75 | P&L: $+6.75 (+0.67%)
-- Efectivo libre: $405.52 | en ordenes abiertas: $552.90 (11) | en posiciones: $50.19 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.0 de 28 | corridas: 131
+- Capital inicial: $1,000.00 | valor actual: $1,006.02 | P&L: $+6.02 (+0.60%)
+- Efectivo libre: $405.28 | en ordenes abiertas: $502.80 (10) | en posiciones: $100.52 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 182 colocadas, 15 llenadas, 45 tocadas sin llenarse (sorteo 30%), 111 expiradas
+- Ordenes virtuales: 185 colocadas, 16 llenadas, 47 tocadas sin llenarse (sorteo 30%), 112 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -26,26 +26,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.19 | 96.0c | 92.5c | post_fin_95_97 |  | Will the Trump and Xi handshake last 2–6 seconds at the G20? |
+| $50.19 | 96.0c | 91.0c | post_fin_95_97 |  | Will the Trump and Xi handshake last 2–6 seconds at the G20? |
+| $50.34 | 97.4c | 97.4c | deportes_previo |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2204 | abiertas: 272 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2213 | abiertas: 266 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 848 | 98.82c | 99.88% | +1.07 pts | +0.83 a +1.30 | 1 |
 | cripto_cierre | tocadas | 629 | 98.66c | 99.84% | +1.18 pts | +0.86 a +1.50 | 1 |
-| deportes_previo | todas | 1101 | 98.16c | 98.82% | +0.66 pts | +0.02 a +1.30 | 13 |
-| deportes_previo | tocadas | 934 | 98.09c | 98.72% | +0.63 pts | -0.09 a +1.35 | 12 |
+| deportes_previo | todas | 1110 | 98.16c | 98.83% | +0.67 pts | +0.04 a +1.30 | 13 |
+| deportes_previo | tocadas | 943 | 98.09c | 98.73% | +0.64 pts | -0.08 a +1.36 | 12 |
 | otros_cierre | todas | 249 | 98.93c | 100.00% | +1.07 pts | +0.99 a +1.15 | 0 |
 | otros_cierre | tocadas | 150 | 98.71c | 100.00% | +1.29 pts | +1.19 a +1.38 | 0 |
 | post_fin_95_97 | todas | 6 | 95.95c | 100.00% | +4.05 pts | +3.49 a +4.61 | 0 |
 | post_fin_95_97 | tocadas | 6 | 95.95c | 100.00% | +4.05 pts | +3.49 a +4.61 | 0 |
-| TOTAL | todas | 2204 | 98.49c | 99.36% | +0.87 pts | +0.54 a +1.20 | 14 |
-| TOTAL | tocadas | 1719 | 98.34c | 99.24% | +0.90 pts | +0.49 a +1.31 | 13 |
+| TOTAL | todas | 2213 | 98.49c | 99.37% | +0.88 pts | +0.55 a +1.21 | 14 |
+| TOTAL | tocadas | 1728 | 98.34c | 99.25% | +0.90 pts | +0.50 a +1.31 | 13 |
 
 Peores casos del registro sombra:
 
@@ -62,4 +63,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 14 operaciones cerradas en 5.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 14 operaciones cerradas en 6.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
