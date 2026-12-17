@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.4 de 28 | corridas: 143
-- Capital inicial: $1,000.00 | valor actual: $1,014.46 | P&L: $+14.46 (+1.45%)
-- Efectivo libre: $306.40 | en ordenes abiertas: $455.95 (9) | en posiciones: $252.81 (5)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.5 de 28 | corridas: 144
+- Capital inicial: $1,000.00 | valor actual: $1,014.36 | P&L: $+14.36 (+1.44%)
+- Efectivo libre: $204.77 | en ordenes abiertas: $557.58 (11) | en posiciones: $252.81 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 232 colocadas, 26 llenadas, 41 tocadas sin llenarse (sorteo 30%), 156 expiradas
+- Ordenes virtuales: 235 colocadas, 26 llenadas, 42 tocadas sin llenarse (sorteo 30%), 156 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,7 +29,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $50.71 | 99.8c | 99.6c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
-| $50.60 | 97.5c | 98.0c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
+| $50.60 | 97.5c | 97.8c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
 | $50.71 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 17? |
 | $50.60 | 98.3c | 98.2c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
 
@@ -37,20 +37,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2506 | abiertas: 388 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2508 | abiertas: 463 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1113 | 98.95c | 99.28% | +0.34 pts | -0.16 a +0.83 | 8 |
-| clima_cierre | tocadas | 568 | 98.66c | 98.59% | -0.07 pts | -1.04 a +0.89 | 8 |
+| clima_cierre | todas | 1115 | 98.95c | 99.28% | +0.34 pts | -0.16 a +0.83 | 8 |
+| clima_cierre | tocadas | 569 | 98.67c | 98.59% | -0.07 pts | -1.03 a +0.89 | 8 |
 | cripto_cierre | todas | 974 | 98.82c | 100.00% | +1.18 pts | +1.13 a +1.23 | 0 |
 | cripto_cierre | tocadas | 733 | 98.72c | 100.00% | +1.28 pts | +1.23 a +1.34 | 0 |
 | deportes_ganador | todas | 157 | 98.48c | 99.36% | +0.88 pts | -0.36 a +2.12 | 1 |
 | deportes_ganador | tocadas | 109 | 98.34c | 100.00% | +1.66 pts | +1.53 a +1.80 | 0 |
 | otros_cierre | todas | 262 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
 | otros_cierre | tocadas | 163 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.38 | 0 |
-| TOTAL | todas | 2506 | 98.86c | 99.64% | +0.78 pts | +0.54 a +1.01 | 9 |
-| TOTAL | tocadas | 1573 | 98.67c | 99.49% | +0.82 pts | +0.47 a +1.17 | 8 |
+| TOTAL | todas | 2508 | 98.86c | 99.64% | +0.78 pts | +0.54 a +1.01 | 9 |
+| TOTAL | tocadas | 1574 | 98.67c | 99.49% | +0.82 pts | +0.47 a +1.17 | 8 |
 
 Peores casos del registro sombra:
 
@@ -66,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 21 operaciones cerradas en 6.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 21 operaciones cerradas en 6.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

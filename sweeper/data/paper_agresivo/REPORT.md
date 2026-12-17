@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 33.9 de 28 | corridas: 819
-- Capital inicial: $1,000.00 | valor actual: $1,095.11 | P&L: $+95.11 (+9.51%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 33.9 de 28 | corridas: 820
+- Capital inicial: $1,000.00 | valor actual: $1,095.32 | P&L: $+95.32 (+9.53%)
 - Efectivo libre: $786.33 | en ordenes abiertas: $0.00 (0) | en posiciones: $316.23 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $316.23 en 4 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -37,13 +37,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.40 | 99.7c | 98.6c | otros_cierre | si | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $106.29 | 99.8c | 99.9c | otros_cierre | si | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.1c | otros_cierre | si | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 77.8c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 78.6c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 40229 | abiertas: 29 | abiertas mas de 7 dias despues de su fecha de fin: 25
+- Resueltas: 40230 | abiertas: 28 | abiertas mas de 7 dias despues de su fecha de fin: 24
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -51,14 +51,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 10179 | 98.86c | 98.82% | -0.04 pts | -0.25 a +0.17 | 120 |
 | cripto_cierre | todas | 4878 | 98.49c | 98.09% | -0.40 pts | -0.78 a -0.02 | 93 |
 | cripto_cierre | tocadas | 4450 | 98.56c | 97.91% | -0.65 pts | -1.06 a -0.23 | 93 |
-| deportes_previo | todas | 18750 | 98.07c | 97.16% | -0.90 pts | -1.14 a -0.67 | 565 |
-| deportes_previo | tocadas | 18252 | 98.11c | 97.16% | -0.95 pts | -1.19 a -0.72 | 552 |
+| deportes_previo | todas | 18751 | 98.07c | 97.16% | -0.90 pts | -1.14 a -0.67 | 565 |
+| deportes_previo | tocadas | 18253 | 98.11c | 97.16% | -0.95 pts | -1.19 a -0.72 | 552 |
 | otros_cierre | todas | 5123 | 98.96c | 98.75% | -0.21 pts | -0.51 a +0.10 | 64 |
 | otros_cierre | tocadas | 4552 | 98.89c | 98.59% | -0.29 pts | -0.63 a +0.05 | 64 |
 | post_fin_90_97 | todas | 631 | 93.94c | 94.14% | +0.20 pts | -1.62 a +2.02 | 37 |
 | post_fin_90_97 | tocadas | 542 | 94.01c | 93.17% | -0.83 pts | -2.94 a +1.27 | 37 |
-| TOTAL | todas | 40229 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.34 | 881 |
-| TOTAL | tocadas | 37975 | 98.40c | 97.81% | -0.59 pts | -0.74 a -0.45 | 866 |
+| TOTAL | todas | 40230 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.34 | 881 |
+| TOTAL | tocadas | 37976 | 98.40c | 97.81% | -0.59 pts | -0.74 a -0.45 | 866 |
 
 Peores casos del registro sombra:
 
@@ -75,4 +75,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.51% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.53% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.4 de 28 | corridas: 143
-- Capital inicial: $1,000.00 | valor actual: $1,013.63 | P&L: $+13.63 (+1.36%)
-- Efectivo libre: $407.47 | en ordenes abiertas: $555.83 (11) | en posiciones: $50.33 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.5 de 28 | corridas: 144
+- Capital inicial: $1,000.00 | valor actual: $1,013.56 | P&L: $+13.56 (+1.36%)
+- Efectivo libre: $407.47 | en ordenes abiertas: $454.47 (9) | en posiciones: $151.69 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 200 colocadas, 19 llenadas, 55 tocadas sin llenarse (sorteo 30%), 115 expiradas
+- Ordenes virtuales: 200 colocadas, 21 llenadas, 55 tocadas sin llenarse (sorteo 30%), 115 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,13 +27,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.33 | 99.7c | 99.7c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
+| $50.33 | 99.7c | 99.6c | otros_cierre |  | Will the ECB announce a 25 bps increase at the December 2026 meeting? |
+| $50.68 | 99.8c | 99.8c | otros_cierre |  | Will the ECB announce no change at the December 2026 meeting? |
+| $50.68 | 99.7c | 99.7c | otros_cierre |  | Will the US national average gas price be less than $3.3600 on December 17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2360 | abiertas: 256 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2360 | abiertas: 274 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -63,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 18 operaciones cerradas en 6.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 18 operaciones cerradas en 6.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
