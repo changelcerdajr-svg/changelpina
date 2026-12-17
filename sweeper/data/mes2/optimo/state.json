@@ -286,7 +286,7 @@
    "hours": 20.96,
    "liq": 103090,
    "fill_ts": 1797480227.313818,
-   "mark": 0.984,
+   "mark": 0.989,
    "stuck": false,
    "disputed": false
   },
@@ -336,7 +336,9 @@
    "hours": 6.96,
    "liq": 37506,
    "fill_ts": 1797530652.496423,
-   "mark": 0.971
+   "mark": 0.973,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7865189-1797527026",
@@ -359,7 +361,9 @@
    "hours": 8.94,
    "liq": 14289,
    "fill_ts": 1797530652.496423,
-   "mark": 0.978
+   "mark": 0.979,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3011,6 +3015,19 @@
    "placed": 3,
    "shadow_open": 542,
    "shadow_closed": 74
+  },
+  {
+   "ts": "2026-12-17T18:33:02Z",
+   "equity": 1014.84,
+   "cash": 204.47,
+   "orders": 10,
+   "positions": 6,
+   "closed": 23,
+   "scanned": 10241,
+   "candidates": 231,
+   "placed": 0,
+   "shadow_open": 546,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
@@ -10065,6 +10082,58 @@
    "ts": 1797530652,
    "end_ts": 1797613200,
    "q": "Will the price of Bitcoin be above $42,000 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854668",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1207773974742964192390211936843216481193176927028973021111736005778355521281",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797532311,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Shanghai be 12°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854670",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1207773974742964192390211936843216481193176927028973021111736005778355521537",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797532311,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Shanghai be 13°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7859036",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1261207757002093237977459657004310803550425604758891434258566101078969942785",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797532311,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Buenos Aires be 28°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7747381",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1029931897764712187243212082743552192582685865243666114516643033003713365761",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797532311,
+   "end_ts": 1797613200,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 18?",
    "touched": null
   }
  ]

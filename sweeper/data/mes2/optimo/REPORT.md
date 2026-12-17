@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.7 de 28 | corridas: 151
-- Capital inicial: $1,000.00 | valor actual: $1,014.43 | P&L: $+14.43 (+1.44%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.8 de 28 | corridas: 152
+- Capital inicial: $1,000.00 | valor actual: $1,014.84 | P&L: $+14.84 (+1.48%)
 - Efectivo libre: $204.47 | en ordenes abiertas: $507.30 (10) | en posiciones: $303.64 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 246 colocadas, 29 llenadas, 46 tocadas sin llenarse (sorteo 30%), 161 expiradas
@@ -29,16 +29,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 99.9c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $50.60 | 97.5c | 96.0c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
-| $50.60 | 98.3c | 98.4c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
-| $50.77 | 97.1c | 97.1c | deportes_ganador |  | Will Real Ávila CF vs. Real Madrid CF end in a draw? |
+| $50.60 | 98.3c | 98.9c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
+| $50.77 | 97.1c | 97.3c | deportes_ganador |  | Will Real Ávila CF vs. Real Madrid CF end in a draw? |
 | $50.76 | 98.5c | 97.9c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 17? |
-| $50.73 | 97.8c | 97.8c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
+| $50.73 | 97.8c | 97.9c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2660 | abiertas: 542 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2660 | abiertas: 546 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -68,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 23 operaciones cerradas en 6.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 23 operaciones cerradas en 6.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.7 de 28 | corridas: 151
-- Capital inicial: $1,000.00 | valor actual: $943.18 | P&L: $-56.82 (-5.68%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $546.68 (8) | en posiciones: $397.91 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.8 de 28 | corridas: 152
+- Capital inicial: $1,000.00 | valor actual: $942.92 | P&L: $-57.08 (-5.71%)
+- Efectivo libre: $0.10 | en ordenes abiertas: $282.75 (5) | en posiciones: $661.73 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 204 colocadas, 57 llenadas, 55 tocadas sin llenarse (sorteo 30%), 84 expiradas
+- Ordenes virtuales: 205 colocadas, 60 llenadas, 56 tocadas sin llenarse (sorteo 30%), 84 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,13 +33,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $94.34 | 97.3c | 96.0c | deportes_previo |  | Will Abha Saudi Club win on 2026-12-17? |
 | $22.19 | 98.8c | 100.0c | deportes_previo |  | Al Hilal Saudi Club vs. Abha Saudi Club: O/U 0.5 |
 | $94.34 | 95.0c | 95.0c | deportes_previo |  | Abha Saudi Club leading at halftime? |
-| $85.78 | 99.8c | 99.8c | deportes_previo |  | Judson Eagles vs. IU Indy Jaguars |
+| $85.78 | 99.8c | 99.5c | deportes_previo |  | Judson Eagles vs. IU Indy Jaguars |
+| $94.32 | 98.9c | 98.9c | cripto_cierre |  | Amazon (AMZN) Up or Down on December 17? |
+| $80.72 | 98.9c | 98.9c | cripto_cierre |  | Meta (META) Up or Down on December 17? |
+| $88.79 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) close above $320 on December 17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7811 | abiertas: 2473 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7811 | abiertas: 2511 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -71,4 +74,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 52 operaciones cerradas en 6.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 52 operaciones cerradas en 6.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
