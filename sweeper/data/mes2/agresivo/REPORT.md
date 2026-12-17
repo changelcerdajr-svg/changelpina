@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.5 de 28 | corridas: 144
-- Capital inicial: $1,000.00 | valor actual: $931.12 | P&L: $-68.88 (-6.89%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $531.14 (7) | en posiciones: $409.56 (6)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.5 de 28 | corridas: 145
+- Capital inicial: $1,000.00 | valor actual: $932.95 | P&L: $-67.05 (-6.70%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $531.14 (8) | en posiciones: $409.56 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 188 colocadas, 50 llenadas, 51 tocadas sin llenarse (sorteo 30%), 80 expiradas
+- Ordenes virtuales: 191 colocadas, 50 llenadas, 52 tocadas sin llenarse (sorteo 30%), 81 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,14 +33,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $34.80 | 98.8c | 98.3c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
 | $59.24 | 99.8c | 83.5c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 7.5 |
 | $93.96 | 97.8c | 100.0c | deportes_previo |  | Sabah Masazir vs. Sumqayit FK: O/U 0.5 |
-| $34.80 | 98.3c | 94.1c | deportes_previo |  | Spread: Mumbai City FC (-2.5) |
-| $85.52 | 99.7c | 99.7c | otros_cierre |  | Will the ECB announce no change at the December 2026 meeting? |
+| $34.80 | 98.3c | 99.7c | deportes_previo |  | Spread: Mumbai City FC (-2.5) |
+| $85.52 | 99.7c | 99.6c | otros_cierre |  | Will the ECB announce no change at the December 2026 meeting? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7475 | abiertas: 2246 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7475 | abiertas: 2292 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

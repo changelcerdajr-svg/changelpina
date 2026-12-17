@@ -1,50 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 407.467,
+ "cash": 406.6348,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7504077-1797465680",
-   "id": "7504077",
-   "q": "Next Claude Sonnet (5.6+) released by December 16, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1103837",
-   "side": 1,
-   "token": "50046079074006138355546313692599528469718878744200364528251675265587593541421",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.99,
-   "ask": 0.999,
-   "shares": 50.6045,
-   "cost": 50.3009,
-   "ts": 1797465680.580566,
-   "end_ts": 1797483540.0,
-   "hours": 4.96,
-   "liq": 1028
-  },
-  {
-   "oid": "7800902-1797469265",
-   "id": "7800902",
-   "q": "Will Abha Saudi Club win on 2026-12-17?",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1556055",
-   "side": 1,
-   "token": "1230369910055985766450051650281451141968383610240779120260590723018937860609",
-   "px": 0.974,
-   "tick": 0.001,
-   "mid": 0.974,
-   "bid": 0.973,
-   "ask": 0.975,
-   "shares": 51.5436,
-   "cost": 50.2034,
-   "ts": 1797469265.404465,
-   "end_ts": 1797523200.0,
-   "hours": 14.98,
-   "liq": 94564
-  },
   {
    "oid": "7854156-1797472877",
    "id": "7854156",
@@ -191,6 +149,48 @@
    "end_ts": 1797529500.0,
    "hours": 6.73,
    "liq": 3207
+  },
+  {
+   "oid": "7864040-1797512471",
+   "id": "7864040",
+   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 17?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1571838",
+   "side": 0,
+   "token": "1125016349364075478300378849523692687125363455180594025190458194320578052352",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.993,
+   "ask": 0.999,
+   "shares": 50.8672,
+   "cost": 50.6638,
+   "ts": 1797512471.280402,
+   "end_ts": 1797519600.0,
+   "hours": 1.98,
+   "liq": 1242
+  },
+  {
+   "oid": "7613073-1797512471",
+   "id": "7613073",
+   "q": "Will Real Ávila CF win on 2026-12-17?",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1512604",
+   "side": 1,
+   "token": "1257446551805345061396170399531391222209776891259072439105590730071730028545",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.982,
+   "bid": 0.981,
+   "ask": 0.983,
+   "shares": 51.6015,
+   "cost": 50.6727,
+   "ts": 1797512471.280402,
+   "end_ts": 1797537600.0,
+   "hours": 6.98,
+   "liq": 186768
   }
  ],
  "positions": [
@@ -215,7 +215,7 @@
    "hours": 13.96,
    "liq": 19337,
    "fill_ts": 1797505275.176787,
-   "mark": 0.9955,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -240,7 +240,9 @@
    "hours": 0.96,
    "liq": 15294,
    "fill_ts": 1797508876.629722,
-   "mark": 0.998
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7864038-1797505275",
@@ -263,7 +265,9 @@
    "hours": 3.98,
    "liq": 3144,
    "fill_ts": 1797508876.629722,
-   "mark": 0.997
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2674,13 +2678,26 @@
    "placed": 0,
    "shadow_open": 274,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-17T13:01:44Z",
+   "equity": 1013.45,
+   "cash": 406.63,
+   "orders": 9,
+   "positions": 3,
+   "closed": 18,
+   "scanned": 8880,
+   "candidates": 142,
+   "placed": 2,
+   "shadow_open": 277,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 200,
+  "placed": 202,
   "filled": 21,
-  "expired": 115,
+  "expired": 117,
   "touched_not_filled": 55
  },
  "shadow": [
@@ -4193,19 +4210,6 @@
    "touched": 1
   },
   {
-   "id": "7504077",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "50046079074006138355546313692599528469718878744200364528251675265587593541421",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797465680,
-   "end_ts": 1797483540,
-   "q": "Next Claude Sonnet (5.6+) released by December 16, 2026?",
-   "touched": null
-  },
-  {
    "id": "7864042",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -4216,7 +4220,7 @@
    "ts": 1797465680,
    "end_ts": 1797519600,
    "q": "Will the US national average gas price be between $3.3700 and $3.3799 on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7864045",
@@ -4229,7 +4233,7 @@
    "ts": 1797465680,
    "end_ts": 1797519600,
    "q": "Will the US national average gas price be between $3.3900 and $3.3999 on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7865239",
@@ -4242,33 +4246,7 @@
    "ts": 1797466394,
    "end_ts": 1797552000,
    "q": "Detroit Red Wings vs. Washington Capitals: O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7854162",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "651336270170363120631557560667423237410082948007022268788278648117328347137",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797469265,
-   "end_ts": 1797483600,
-   "q": "Will Bitcoin dip to $42,000 on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7854176",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "583439860781008367194069102271394962294292710288699502254281604634291208193",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797469265,
-   "end_ts": 1797483600,
-   "q": "Will Ethereum dip to $1,300 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854239",
@@ -6244,6 +6222,84 @@
    "ts": 1797508876,
    "end_ts": 1797615000,
    "q": "Frosinone Calcio vs. SS Lazio: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7640433",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1067445150068662287870375718537239960409850064016029007838624934316841369601",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797512471,
+   "end_ts": 1797537600,
+   "q": "Real Ávila CF leading at halftime?",
+   "touched": null
+  },
+  {
+   "id": "7664357",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "577245001466633915467800981828433759779217991001781153553710443942983499777",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797512471,
+   "end_ts": 1797537600,
+   "q": "Spread: SK Iberia 1999 (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7664695",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "703976787772381906050324995505962273266304944196289248306694792263296352257",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797512471,
+   "end_ts": 1797537600,
+   "q": "Atalanta BC vs. Mjällby AIF: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7665354",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "657888772796752523276384492870280606395742567252630897708850941278854053889",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797512471,
+   "end_ts": 1797537600,
+   "q": "FK Crvena zvezda vs. Trabzonspor: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7570708",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "481334700241486178083575398624592099105445726890525063745170165534143021056",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797512471,
+   "end_ts": 1797606000,
+   "q": "Eastern Washington Eagles vs. Chicago State Cougars (W)",
+   "touched": null
+  },
+  {
+   "id": "7570709",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "616613124815986215364691692627544335810243904778528475877268774940340912129",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797512471,
+   "end_ts": 1797606000,
+   "q": "Bucknell Bison vs. Syracuse Orange (W)",
    "touched": null
   }
  ]
