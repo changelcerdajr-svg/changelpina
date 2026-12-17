@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.3 de 28 | corridas: 139
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.3 de 28 | corridas: 140
 - Capital inicial: $1,000.00 | valor actual: $940.35 | P&L: $-59.65 (-5.97%)
-- Efectivo libre: $1.77 | en ordenes abiertas: $837.68 (12) | en posiciones: $101.25 (1)
+- Efectivo libre: $1.77 | en ordenes abiertas: $802.88 (11) | en posiciones: $136.05 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 182 colocadas, 45 llenadas, 47 tocadas sin llenarse (sorteo 30%), 78 expiradas
+- Ordenes virtuales: 185 colocadas, 46 llenadas, 50 tocadas sin llenarse (sorteo 30%), 78 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
+| $34.80 | 98.8c | 98.8c | deportes_previo |  | Spread: Sumqayit FK (-1.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 7275 | abiertas: 2198 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 7317 | abiertas: 2179 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1900 | 98.85c | 98.74% | -0.12 pts | -0.61 a +0.38 | 24 |
-| clima_cierre | tocadas | 1800 | 98.89c | 98.67% | -0.22 pts | -0.75 a +0.30 | 24 |
-| cripto_cierre | todas | 1154 | 98.68c | 99.48% | +0.80 pts | +0.38 a +1.22 | 6 |
-| cripto_cierre | tocadas | 1057 | 98.77c | 99.43% | +0.67 pts | +0.21 a +1.12 | 6 |
-| deportes_previo | todas | 3521 | 97.93c | 96.96% | -0.97 pts | -1.53 a -0.40 | 107 |
-| deportes_previo | tocadas | 3454 | 97.96c | 96.96% | -1.00 pts | -1.57 a -0.43 | 105 |
-| otros_cierre | todas | 675 | 99.22c | 99.56% | +0.33 pts | -0.17 a +0.83 | 3 |
-| otros_cierre | tocadas | 645 | 99.22c | 99.53% | +0.31 pts | -0.21 a +0.84 | 3 |
+| clima_cierre | todas | 1936 | 98.86c | 98.76% | -0.10 pts | -0.58 a +0.39 | 24 |
+| clima_cierre | tocadas | 1834 | 98.89c | 98.69% | -0.20 pts | -0.72 a +0.31 | 24 |
+| cripto_cierre | todas | 1155 | 98.68c | 99.48% | +0.80 pts | +0.38 a +1.21 | 6 |
+| cripto_cierre | tocadas | 1058 | 98.77c | 99.43% | +0.67 pts | +0.21 a +1.12 | 6 |
+| deportes_previo | todas | 3522 | 97.93c | 96.96% | -0.96 pts | -1.53 a -0.40 | 107 |
+| deportes_previo | tocadas | 3455 | 97.96c | 96.96% | -1.00 pts | -1.57 a -0.43 | 105 |
+| otros_cierre | todas | 679 | 99.21c | 99.56% | +0.34 pts | -0.15 a +0.84 | 3 |
+| otros_cierre | tocadas | 648 | 99.22c | 99.54% | +0.32 pts | -0.20 a +0.84 | 3 |
 | post_fin_90_97 | todas | 25 | 94.22c | 96.00% | +1.78 pts | -6.16 a +9.71 | 1 |
 | post_fin_90_97 | tocadas | 23 | 94.24c | 95.65% | +1.41 pts | -7.21 a +10.03 | 1 |
-| TOTAL | todas | 7275 | 98.40c | 98.06% | -0.33 pts | -0.65 a -0.02 | 141 |
-| TOTAL | tocadas | 6979 | 98.42c | 98.01% | -0.42 pts | -0.74 a -0.09 | 139 |
+| TOTAL | todas | 7317 | 98.40c | 98.07% | -0.33 pts | -0.64 a -0.01 | 141 |
+| TOTAL | tocadas | 7018 | 98.43c | 98.02% | -0.41 pts | -0.73 a -0.09 | 139 |
 
 Peores casos del registro sombra:
 
