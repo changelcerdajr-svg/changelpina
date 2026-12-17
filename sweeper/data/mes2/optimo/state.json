@@ -236,7 +236,7 @@
    "hours": 6.94,
    "liq": 6601,
    "fill_ts": 1797397346.644055,
-   "mark": 0.982,
+   "mark": 0.981,
    "stuck": false,
    "disputed": false
   },
@@ -261,7 +261,7 @@
    "hours": 11.46,
    "liq": 3543,
    "fill_ts": 1797465823.415234,
-   "mark": 0.956,
+   "mark": 0.961,
    "stuck": false,
    "disputed": false
   },
@@ -361,7 +361,9 @@
    "hours": 20.96,
    "liq": 103090,
    "fill_ts": 1797480227.313818,
-   "mark": 0.983
+   "mark": 0.9795,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2668,6 +2670,19 @@
    "placed": 0,
    "shadow_open": 450,
    "shadow_closed": 20
+  },
+  {
+   "ts": "2026-12-17T05:03:10Z",
+   "equity": 1011.23,
+   "cash": 205.13,
+   "orders": 10,
+   "positions": 6,
+   "closed": 18,
+   "scanned": 7994,
+   "candidates": 137,
+   "placed": 0,
+   "shadow_open": 455,
+   "shadow_closed": 7
   }
  ],
  "halted": false,
@@ -3524,32 +3539,6 @@
    "touched": 0
   },
   {
-   "id": "7525612",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "102688908751570946123951377309257173570160749751270817116831549716640961325551",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "Jacksonville Dolphins vs. Florida State Seminoles",
-   "touched": 1
-  },
-  {
-   "id": "7525655",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "52230718719462862855782301888890804592226803551233673645637789711023393363418",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "Northern Arizona Lumberjacks vs. West Virginia Mountaineers",
-   "touched": 1
-  },
-  {
    "id": "7814568",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3560,45 +3549,6 @@
    "ts": 1797382982,
    "end_ts": 1797422400,
    "q": "Will the highest temperature in Toronto be 4°C on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7525596",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "45736479269454095233763257091704321899359898399421164625737034819064364922072",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797382982,
-   "end_ts": 1797469200,
-   "q": "Oral Roberts Golden Eagles vs. Oklahoma State Cowboys",
-   "touched": 1
-  },
-  {
-   "id": "7525899",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "33888277819486980985629058460096282784242837562711566042319455197935249111940",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797382982,
-   "end_ts": 1797467400,
-   "q": "Lindenwood Lions vs. Kansas Jayhawks (W)",
-   "touched": 1
-  },
-  {
-   "id": "7526042",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "106808387630762956858824790007725123280978666715622999532877474949996179653755",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797382982,
-   "end_ts": 1797467400,
-   "q": "Samford Bulldogs vs. Mississippi State Bulldogs (W)",
    "touched": 1
   },
   {
@@ -3781,19 +3731,6 @@
    "ts": 1797397346,
    "end_ts": 1797472800,
    "q": "LIU Sharks vs. Louisville Cardinals",
-   "touched": 1
-  },
-  {
-   "id": "7525615",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "76462221949718745243554580688307681530979074033273084710402323753049527220646",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797397346,
-   "end_ts": 1797469200,
-   "q": "Morehead State Eagles vs. Tennessee Volunteers",
    "touched": 1
   },
   {
@@ -5121,19 +5058,6 @@
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Panama City be 28°C or below on December 17?",
    "touched": 0
-  },
-  {
-   "id": "7525945",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "40880372022585935761052259736608594812804379211783692541735001877700986260183",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797467400,
-   "q": "Louisiana-Lafayette Ragin' Cajuns vs. Louisiana Tech Bulldogs (W)",
-   "touched": 1
   },
   {
    "id": "7830337",
@@ -8526,6 +8450,162 @@
    "ts": 1797480227,
    "end_ts": 1797559200,
    "q": "Carolina Hurricanes vs. Utah: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7830003",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1082676061434283159237581179257748134239681402381642755648808367250246468353",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797508800,
+   "q": "Will the lowest temperature in Munich be -4°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830848",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1188619013821138270351807528995069966469225469580482961250660298641960337665",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797508800,
+   "q": "Will the lowest temperature in Seoul (Incheon) be 1°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727062",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1350596872655862998770512939862715678890645199979807913113350506820600333313",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797526800,
+   "q": "Will the price of Solana be between $40 and $50 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727064",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "1350596872655862998770512939862715678890645199979807913113350506820600333568",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797526800,
+   "q": "Will the price of Solana be between $50 and $60 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727065",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "722270581886620087420038999565490851562179973866173533267835183629567262720",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797526800,
+   "q": "Will the price of Solana be above $50 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7552431",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "601871333931313825081301395430934330726943024430620294275013965764362240001",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797534000,
+   "q": "Judson Eagles vs. IU Indy Jaguars",
+   "touched": null
+  },
+  {
+   "id": "7552645",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "763011557266251024250347493785756089324505874088859332852046359768355307521",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797541200,
+   "q": "Jacksonville Dolphins vs. Georgia Bulldogs (W)",
+   "touched": null
+  },
+  {
+   "id": "3009176",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "47684365129387803778771521953842138307188079739004478966902635900301036174435",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797569940,
+   "q": "Will Dune: Part Three be delayed?",
+   "touched": null
+  },
+  {
+   "id": "7366995",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "97379131914232972541802107697019295009800579436676232107813505781409587624548",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797569940,
+   "q": "Will Sheikh Hasina return to Bangladesh by December 17?",
+   "touched": null
+  },
+  {
+   "id": "7570514",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "698133762486606982825922894129484163748953600507151761579850144796586803201",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797570000,
+   "q": "Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions",
+   "touched": null
+  },
+  {
+   "id": "7875476",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "767403480944813412718937780164226469145547294279390613080750059026810667009",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797570000,
+   "q": "Will Bitcoin reach $48,000 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7875483",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "826654201328556437366317068903306323160538351250937089681227229877862662145",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797483759,
+   "end_ts": 1797570000,
+   "q": "Will Bitcoin dip to $41,000 on December 17?",
    "touched": null
   }
  ]
