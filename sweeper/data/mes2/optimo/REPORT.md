@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.8 de 28 | corridas: 153
-- Capital inicial: $1,000.00 | valor actual: $1,016.68 | P&L: $+16.68 (+1.67%)
-- Efectivo libre: $205.54 | en ordenes abiertas: $507.41 (10) | en posiciones: $303.77 (6)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.8 de 28 | corridas: 154
+- Capital inicial: $1,000.00 | valor actual: $1,016.79 | P&L: $+16.79 (+1.68%)
+- Efectivo libre: $205.43 | en ordenes abiertas: $507.52 (10) | en posiciones: $303.77 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 247 colocadas, 30 llenadas, 46 tocadas sin llenarse (sorteo 30%), 161 expiradas
+- Ordenes virtuales: 248 colocadas, 30 llenadas, 46 tocadas sin llenarse (sorteo 30%), 162 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,31 +27,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.18 | 99.7c | 99.9c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
+| $50.18 | 99.7c | 99.6c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $50.72 | 98.7c | 98.7c | deportes_ganador |  | Judson Eagles vs. IU Indy Jaguars |
-| $50.60 | 98.3c | 98.7c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
-| $50.77 | 97.1c | 97.4c | deportes_ganador |  | Will Real Ávila CF vs. Real Madrid CF end in a draw? |
+| $50.60 | 98.3c | 98.6c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
+| $50.77 | 97.1c | 97.8c | deportes_ganador |  | Will Real Ávila CF vs. Real Madrid CF end in a draw? |
 | $50.76 | 98.5c | 97.9c | otros_cierre |  | Will Apple (AAPL) close above $335 on December 17? |
-| $50.73 | 97.8c | 97.6c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
+| $50.73 | 97.8c | 97.7c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2667 | abiertas: 543 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2681 | abiertas: 541 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1183 | 98.96c | 99.15% | +0.20 pts | -0.32 a +0.72 | 10 |
-| clima_cierre | tocadas | 600 | 98.68c | 98.33% | -0.34 pts | -1.37 a +0.68 | 10 |
-| cripto_cierre | todas | 1056 | 98.83c | 100.00% | +1.17 pts | +1.12 a +1.22 | 0 |
-| cripto_cierre | tocadas | 790 | 98.72c | 100.00% | +1.28 pts | +1.22 a +1.33 | 0 |
+| clima_cierre | todas | 1191 | 98.96c | 99.16% | +0.20 pts | -0.31 a +0.72 | 10 |
+| clima_cierre | tocadas | 606 | 98.68c | 98.35% | -0.33 pts | -1.34 a +0.68 | 10 |
+| cripto_cierre | todas | 1062 | 98.83c | 100.00% | +1.17 pts | +1.12 a +1.22 | 0 |
+| cripto_cierre | tocadas | 791 | 98.72c | 100.00% | +1.28 pts | +1.22 a +1.34 | 0 |
 | deportes_ganador | todas | 158 | 98.48c | 99.37% | +0.89 pts | -0.34 a +2.12 | 1 |
 | deportes_ganador | tocadas | 110 | 98.33c | 100.00% | +1.67 pts | +1.53 a +1.81 | 0 |
 | otros_cierre | todas | 270 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
 | otros_cierre | tocadas | 167 | 98.68c | 100.00% | +1.32 pts | +1.23 a +1.40 | 0 |
-| TOTAL | todas | 2667 | 98.88c | 99.59% | +0.71 pts | +0.47 a +0.96 | 11 |
-| TOTAL | tocadas | 1667 | 98.68c | 99.40% | +0.72 pts | +0.35 a +1.09 | 10 |
+| TOTAL | todas | 2681 | 98.88c | 99.59% | +0.71 pts | +0.47 a +0.96 | 11 |
+| TOTAL | tocadas | 1674 | 98.68c | 99.40% | +0.73 pts | +0.36 a +1.10 | 10 |
 
 Peores casos del registro sombra:
 

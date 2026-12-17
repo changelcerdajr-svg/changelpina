@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 205.5385,
+ "cash": 205.4255,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7858034-1797494569",
-   "id": "7858034",
-   "q": "BNB Up or Down - December 17, 3:00AM-3:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1570400",
-   "side": 1,
-   "token": "803692760860828397873433396081033860966852433151430590095658831070818729985",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.991,
-   "ask": 0.999,
-   "shares": 50.9816,
-   "cost": 50.7267,
-   "ts": 1797494569.645544,
-   "end_ts": 1797494700.0,
-   "hours": 0.04,
-   "liq": 1045
-  },
   {
    "oid": "7864038-1797508975",
    "id": "7864038",
@@ -212,6 +191,27 @@
    "end_ts": 1797556500.0,
    "hours": 6.19,
    "liq": 1962
+  },
+  {
+   "oid": "7869618-1797537847",
+   "id": "7869618",
+   "q": "XRP Up or Down - December 17, 3:00PM-3:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1573370",
+   "side": 1,
+   "token": "821811938291754424787109977032255460720689728155942664557656271606111010817",
+   "px": 0.975,
+   "tick": 0.001,
+   "mid": 0.975,
+   "bid": 0.97,
+   "ask": 0.98,
+   "shares": 52.1433,
+   "cost": 50.8397,
+   "ts": 1797537847.29169,
+   "end_ts": 1797537900.0,
+   "hours": 0.01,
+   "liq": 1062
   }
  ],
  "positions": [
@@ -236,7 +236,7 @@
    "hours": 6.94,
    "liq": 6601,
    "fill_ts": 1797397346.644055,
-   "mark": 0.9985,
+   "mark": 0.996,
    "stuck": false,
    "disputed": false
   },
@@ -261,7 +261,7 @@
    "hours": 20.96,
    "liq": 103090,
    "fill_ts": 1797480227.313818,
-   "mark": 0.9865,
+   "mark": 0.9855,
    "stuck": false,
    "disputed": false
   },
@@ -311,7 +311,7 @@
    "hours": 6.96,
    "liq": 37506,
    "fill_ts": 1797530652.496423,
-   "mark": 0.9735,
+   "mark": 0.978,
    "stuck": false,
    "disputed": false
   },
@@ -336,7 +336,7 @@
    "hours": 8.94,
    "liq": 14289,
    "fill_ts": 1797530652.496423,
-   "mark": 0.976,
+   "mark": 0.977,
    "stuck": false,
    "disputed": false
   },
@@ -361,7 +361,9 @@
    "hours": 7.95,
    "liq": 3223,
    "fill_ts": 1797534230.164685,
-   "mark": 0.987
+   "mark": 0.987,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3069,13 +3071,26 @@
    "placed": 1,
    "shadow_open": 543,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-17T20:05:07Z",
+   "equity": 1016.79,
+   "cash": 205.43,
+   "orders": 10,
+   "positions": 6,
+   "closed": 24,
+   "scanned": 10005,
+   "candidates": 224,
+   "placed": 1,
+   "shadow_open": 541,
+   "shadow_closed": 14
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 247,
+  "placed": 248,
   "filled": 30,
-  "expired": 161,
+  "expired": 162,
   "touched_not_filled": 46
  },
  "shadow": [
@@ -4016,45 +4031,6 @@
    "touched": 0
   },
   {
-   "id": "7830893",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1343809752744585261741647062407911697511682767780000231245620799693821837825",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Karachi be 24°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7830894",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1343809752744585261741647062407911697511682767780000231245620799693821838081",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Karachi be 25°C on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7830899",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1343809752744585261741647062407911697511682767780000231245620799693821839361",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Karachi be 30°C on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7831631",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4627,32 +4603,6 @@
    "touched": 1
   },
   {
-   "id": "7833600",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "665721856650450945007098373875064085510479678167581480461431078879183765504",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797447758,
-   "end_ts": 1797534000,
-   "q": "Will it rain in Seattle, WA on December 16?",
-   "touched": 1
-  },
-  {
-   "id": "7833603",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "496238165825741570340009509413714595390843499507666778480178536028800286721",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797447758,
-   "end_ts": 1797534000,
-   "q": "Will it rain in San Francisco, CA on December 16?",
-   "touched": 1
-  },
-  {
    "id": "7613073",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -4767,19 +4717,6 @@
    "ts": 1797458635,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Buenos Aires be 32°C on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7833601",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "729885524133001958249071408992943229268664978228933196616033622876059860992",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797458635,
-   "end_ts": 1797534000,
-   "q": "Will it rain in Boston, MA on December 16?",
    "touched": 1
   },
   {
@@ -4952,19 +4889,6 @@
    "touched": 1
   },
   {
-   "id": "7833602",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "564569015492645534052704555452543890944964676293371759572531247322696253441",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797466500,
-   "end_ts": 1797534000,
-   "q": "Will it rain in New Orleans, LA on December 16?",
-   "touched": 1
-  },
-  {
    "id": "7830083",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5027,19 +4951,6 @@
    "ts": 1797469346,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be 47°F or below on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7833595",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "831581066541791106157407246952401290388444939722114273966690339006382604289",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797469346,
-   "end_ts": 1797534000,
-   "q": "Will it rain in Dallas, TX on December 16?",
    "touched": 1
   },
   {
@@ -5641,84 +5552,6 @@
    "touched": 1
   },
   {
-   "id": "7854187",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "472286604456772860669322609296874282482713472038836144885121597966880079872",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797494569,
-   "end_ts": 1797498000,
-   "q": "Solana Up or Down - December 17, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7858034",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "803692760860828397873433396081033860966852433151430590095658831070818729985",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797494569,
-   "end_ts": 1797494700,
-   "q": "BNB Up or Down - December 17, 3:00AM-3:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7858038",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "773157818101235731680181313383547155811299792312318426117022595665289543681",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797494569,
-   "end_ts": 1797494700,
-   "q": "XRP Up or Down - December 17, 3:00AM-3:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7858040",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "651699346376771135440901277662471321699726324689908085654009923706611040257",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797494569,
-   "end_ts": 1797494700,
-   "q": "Bitcoin Up or Down - December 17, 3:00AM-3:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7858047",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "509212242963185270577299718203149458790244097067141448987659764801495629825",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797494569,
-   "end_ts": 1797494700,
-   "q": "Dogecoin Up or Down - December 17, 3:00AM-3:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7858053",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "516833705179782822124935721011457295551021455150708586671515718445877428225",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797494569,
-   "end_ts": 1797494700,
-   "q": "Ethereum Up or Down - December 17, 3:00AM-3:05AM ET",
-   "touched": null
-  },
-  {
    "id": "7552436",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -5729,7 +5562,7 @@
    "ts": 1797494569,
    "end_ts": 1797552000,
    "q": "Coppin State Eagles vs. Liberty Flames",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7727090",
@@ -10136,6 +9969,162 @@
    "ts": 1797534230,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Panama City be 29°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7860643",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "613837882736558423769156694531868367462990879383278381801850717277303865344",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797541200,
+   "q": "SpaceX (SPCX) Up or Down on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7866438",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "885994076290925398688522961030346130061001787460747976380081740032390463488",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797541200,
+   "q": "XRP Up or Down - December 17, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7869618",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "821811938291754424787109977032255460720689728155942664557656271606111010817",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797537900,
+   "q": "XRP Up or Down - December 17, 3:00PM-3:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7869626",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "859086019901099582673438772858055945648622767342860947479182788425282486273",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797537900,
+   "q": "Dogecoin Up or Down - December 17, 3:00PM-3:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7854550",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1045156840799039376347279393218735977954513236380909259511025050081451573249",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in London be 5°C or below on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854551",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1045156840799039376347279393218735977954513236380909259511025050081451573505",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in London be 6°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854642",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1105115345111984226750009012392316306788335427066433311661763376695908238337",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Tokyo be 14°C on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7854938",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1227228692788972748426469344503510743624515524493478105778140567916947442177",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the lowest temperature in Seoul (Incheon) be 3°C or higher on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7857436",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1184617630634902289490076377119198966163621939823437445375558535162500220161",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Houston be between 58-59°F on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7859067",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1315689958939404837678262070597568454838313936531474164824866916081596367105",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Denver be between 40-41°F on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7859068",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1315689958939404837678262070597568454838313936531474164824866916081596367361",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Denver be between 42-43°F on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7859086",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1277236041113779548585062989593845353948634145813327244172768391002377423105",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797537847,
+   "end_ts": 1797595200,
+   "q": "Will the highest temperature in Los Angeles be between 84-85°F on December 18?",
    "touched": null
   }
  ]
