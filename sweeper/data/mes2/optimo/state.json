@@ -324,7 +324,9 @@
    "hours": 11.46,
    "liq": 3543,
    "fill_ts": 1797465823.415234,
-   "mark": 0.974
+   "mark": 0.965,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7800902-1797462150",
@@ -347,7 +349,9 @@
    "hours": 16.96,
    "liq": 77088,
    "fill_ts": 1797465823.415234,
-   "mark": 0.975
+   "mark": 0.9755,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2589,6 +2593,19 @@
    "placed": 5,
    "shadow_open": 452,
    "shadow_closed": 29
+  },
+  {
+   "ts": "2026-12-17T00:15:35Z",
+   "equity": 1011.79,
+   "cash": 205.71,
+   "orders": 13,
+   "positions": 3,
+   "closed": 18,
+   "scanned": 8682,
+   "candidates": 146,
+   "placed": 0,
+   "shadow_open": 462,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
@@ -8473,6 +8490,136 @@
    "ts": 1797465823,
    "end_ts": 1797519600,
    "q": "Will the US national average gas price be between $3.3900 and $3.3999 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830786",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1102667210909568512243519126013926318039265027650020254176574351294760748289",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Helsinki be 5°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830872",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1202076893356620441910601286554702290771417217618232343472280785831478690561",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Qingdao be 3°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831629",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1058707266970153508433912458049604062901994745971307681288675215253920808961",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Austin be 53°F or below on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831640",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1347399714932935258399418511100818267031712477924793910421492626881972797441",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Houston be 51°F or below on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831735",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1167647074972223201582750042601836169202797500031567956804881283189445754881",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in New York City be 35°F or below on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831791",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1317388882511031370945156284417933475407555683100220962818956992710755483649",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Dallas be 47°F or below on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831824",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "953978285701112508292360686206938730053661865445142516596040277957325881345",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Chicago be 29°F or below on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7832595",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1229076545493960459778755457931098500667126025456709931512530602322189877249",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Los Angeles be 65°F or below on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7832631",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1320701244215010340014443440994935096422013076610361974949942698770947900161",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Panama City be 31°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7833602",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "564569015492645534052704555452543890944964676293371759572531247322696253441",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797466500,
+   "end_ts": 1797534000,
+   "q": "Will it rain in New Orleans, LA on December 16?",
    "touched": null
   }
  ]

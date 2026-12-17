@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.0 de 28 | corridas: 131
-- Capital inicial: $1,000.00 | valor actual: $1,012.24 | P&L: $+12.24 (+1.22%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.0 de 28 | corridas: 132
+- Capital inicial: $1,000.00 | valor actual: $1,011.79 | P&L: $+11.79 (+1.18%)
 - Efectivo libre: $205.71 | en ordenes abiertas: $655.90 (13) | en posiciones: $151.38 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 220 colocadas, 21 llenadas, 37 tocadas sin llenarse (sorteo 30%), 149 expiradas
@@ -28,14 +28,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.60 | 97.4c | 97.4c | deportes_ganador |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
+| $50.60 | 97.4c | 96.5c | deportes_ganador |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
 | $50.60 | 97.5c | 97.5c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2321 | abiertas: 452 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2321 | abiertas: 462 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

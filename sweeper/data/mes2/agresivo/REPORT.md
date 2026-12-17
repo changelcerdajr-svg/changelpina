@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.0 de 28 | corridas: 131
-- Capital inicial: $1,000.00 | valor actual: $1,040.15 | P&L: $+40.15 (+4.02%)
-- Efectivo libre: $2.98 | en ordenes abiertas: $727.61 (8) | en posiciones: $315.48 (4)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 6.0 de 28 | corridas: 132
+- Capital inicial: $1,000.00 | valor actual: $1,041.58 | P&L: $+41.58 (+4.16%)
+- Efectivo libre: $2.84 | en ordenes abiertas: $624.22 (7) | en posiciones: $419.01 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 169 colocadas, 42 llenadas, 44 tocadas sin llenarse (sorteo 30%), 75 expiradas
+- Ordenes virtuales: 170 colocadas, 43 llenadas, 45 tocadas sin llenarse (sorteo 30%), 75 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,15 +28,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $6.39 | 92.0c | 68.0c | post_fin_90_97 |  | Will the highest temperature in Miami be between 72-73°F on December 16? |
-| $103.92 | 97.3c | 93.9c | deportes_previo |  | Sacred Heart Pioneers vs. Georgetown Hoyas |
-| $103.92 | 99.8c | 99.6c | otros_cierre |  | Next Claude Opus (5.6+) released by December 16, 2026? |
+| $6.39 | 92.0c | 75.5c | post_fin_90_97 |  | Will the highest temperature in Miami be between 72-73°F on December 16? |
+| $103.92 | 97.3c | 94.6c | deportes_previo |  | Sacred Heart Pioneers vs. Georgetown Hoyas |
+| $103.53 | 96.0c | 96.0c | cripto_cierre |  | BNB Up or Down - December 16, 7:00PM-7:05PM ET |
+| $103.92 | 99.8c | 99.7c | otros_cierre |  | Next Claude Opus (5.6+) released by December 16, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6939 | abiertas: 2192 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 6939 | abiertas: 2238 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
