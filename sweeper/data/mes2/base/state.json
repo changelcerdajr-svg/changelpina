@@ -191,27 +191,6 @@
    "end_ts": 1797541200.0,
    "hours": 2.98,
    "liq": 2046
-  },
-  {
-   "oid": "7860632-1797530488",
-   "id": "7860632",
-   "q": "Will Tesla (TSLA) close above $390 on December 17?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1571355",
-   "side": 1,
-   "token": "784992577467654013734971584099866709659370424646265002343321531232792084481",
-   "px": 0.985,
-   "tick": 0.001,
-   "mid": 0.985,
-   "bid": 0.971,
-   "ask": 0.999,
-   "shares": 51.5378,
-   "cost": 50.7647,
-   "ts": 1797530488.723604,
-   "end_ts": 1797541200.0,
-   "hours": 2.98,
-   "liq": 4317
   }
  ],
  "positions": [
@@ -264,6 +243,29 @@
    "mark": 0.9785,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7860632-1797530488",
+   "id": "7860632",
+   "q": "Will Tesla (TSLA) close above $390 on December 17?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1571355",
+   "side": 1,
+   "token": "784992577467654013734971584099866709659370424646265002343321531232792084481",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.985,
+   "bid": 0.971,
+   "ask": 0.999,
+   "shares": 51.5378,
+   "cost": 50.7647,
+   "ts": 1797530488.723604,
+   "end_ts": 1797541200.0,
+   "hours": 2.98,
+   "liq": 4317,
+   "fill_ts": 1797534075.511419,
+   "mark": 0.985
   }
  ],
  "closed": [
@@ -2898,12 +2900,25 @@
    "placed": 0,
    "shadow_open": 326,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-17T19:02:04Z",
+   "equity": 1014.91,
+   "cash": 406.95,
+   "orders": 9,
+   "positions": 3,
+   "closed": 22,
+   "scanned": 10168,
+   "candidates": 124,
+   "placed": 0,
+   "shadow_open": 331,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
   "placed": 214,
-  "filled": 24,
+  "filled": 25,
   "expired": 121,
   "touched_not_filled": 59
  },
@@ -3143,19 +3158,6 @@
    "touched": 1
   },
   {
-   "id": "7800902",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1230369910055985766450051650281451141968383610240779120260590723018937860609",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797433282,
-   "end_ts": 1797523200,
-   "q": "Will Abha Saudi Club win on 2026-12-17?",
-   "touched": 1
-  },
-  {
    "id": "7664687",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3218,19 +3220,6 @@
    "ts": 1797436878,
    "end_ts": 1797537600,
    "q": "Spread: HNK Hajduk Split (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7805213",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "842907121950851413530964651728324321323091644057168131311767723507556810752",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797447671,
-   "end_ts": 1797523200,
-   "q": "Al Hilal Saudi Club vs. Abha Saudi Club: O/U 0.5",
    "touched": 1
   },
   {
@@ -4534,32 +4523,6 @@
    "touched": 1
   },
   {
-   "id": "7854184",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "484418010865269961571310822757671678453251558749439480164265820679791706112",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797490873,
-   "end_ts": 1797498000,
-   "q": "XRP Up or Down - December 17, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7566449",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "648707138261580794136522749664743733686643001296418755172801817645873627137",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797490873,
-   "end_ts": 1797516000,
-   "q": "Bengaluru FC vs. East Bengal FC: O/U 6.5",
-   "touched": null
-  },
-  {
    "id": "7665502",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4570,7 +4533,7 @@
    "ts": 1797490873,
    "end_ts": 1797537600,
    "q": "FC Nordsjælland vs. Kuopion PS: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7875423",
@@ -4583,7 +4546,7 @@
    "ts": 1797490873,
    "end_ts": 1797552000,
    "q": "Spread: Pacers (-26.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359726",
@@ -4596,7 +4559,7 @@
    "ts": 1797490873,
    "end_ts": 1797573600,
    "q": "Will UMich Consumer Sentiment be below 44.0 in December?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359727",
@@ -4609,7 +4572,7 @@
    "ts": 1797490873,
    "end_ts": 1797573600,
    "q": "Will UMich Consumer Sentiment be between 44.0 and 46.9 in December?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359728",
@@ -4622,7 +4585,7 @@
    "ts": 1797490873,
    "end_ts": 1797573600,
    "q": "Will UMich Consumer Sentiment be between 47.0 and 49.9 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359729",
@@ -4635,7 +4598,7 @@
    "ts": 1797490873,
    "end_ts": 1797573600,
    "q": "Will UMich Consumer Sentiment be between 50.0 and 52.9 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359732",
@@ -4648,7 +4611,7 @@
    "ts": 1797490873,
    "end_ts": 1797573600,
    "q": "Will UMich Consumer Sentiment be at least 59.0 in December?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7613016",
@@ -4661,7 +4624,7 @@
    "ts": 1797490873,
    "end_ts": 1797583200,
    "q": "Sydney FC vs. Perth Glory FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854187",
@@ -7144,6 +7107,123 @@
    "ts": 1797532144,
    "end_ts": 1797532200,
    "q": "Ethereum Up or Down - December 17, 1:25PM-1:30PM ET",
+   "touched": null
+  },
+  {
+   "id": "7734288",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "458922920647202943290370616268265838210012442679687785818636439019572953089",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797623100,
+   "q": "US Lecce vs. FC Internazionale Milano: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7778827",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "595602624256599415705416786898474538051644252358713105032531903532859654145",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797623100,
+   "q": "Royal Antwerp FC vs. Oud-Heverlee Leuven: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7778828",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "806753370425486123480192219098636519070624161201796009254870222247789854721",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797623100,
+   "q": "Royal Antwerp FC vs. Oud-Heverlee Leuven: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7826327",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "614232103982016397338641315054060835515266444336259111253321417977810124801",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797622200,
+   "q": "Hellas Verona FC vs. US Cremonese: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7826328",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "587906859261564268580281841605510211194055782604280077775308337881106350081",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797622200,
+   "q": "Hellas Verona FC vs. US Cremonese: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7570441",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "818739320389463709429857981278013434502924107204767300642566914475944837121",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797640200,
+   "q": "South Carolina State Bulldogs vs. Wichita State Shockers",
+   "touched": null
+  },
+  {
+   "id": "7570760",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "761284793667328693484035365062608798049824918736860137852485353627130527745",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797640200,
+   "q": "Alcorn State Braves vs. North Texas Mean Green (W)",
+   "touched": null
+  },
+  {
+   "id": "7570767",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "507030210266035001310309942222794735455224428960122920940871363263845105665",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797640200,
+   "q": "Coppin State Eagles vs. SMU Mustangs (W)",
+   "touched": null
+  },
+  {
+   "id": "7881820",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "510315400993974883791738262693825150827192317654782281327413762271859441664",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797534075,
+   "end_ts": 1797642000,
+   "q": "Anaheim Ducks vs. Minnesota Wild: O/U 2.5",
    "touched": null
   }
  ]
