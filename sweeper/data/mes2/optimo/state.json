@@ -130,27 +130,6 @@
    "liq": 1227
   },
   {
-   "oid": "7613073-1797462150",
-   "id": "7613073",
-   "q": "Will Real Ávila CF win on 2026-12-17?",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1512604",
-   "side": 1,
-   "token": "1257446551805345061396170399531391222209776891259072439105590730071730028545",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.9835,
-   "bid": 0.981,
-   "ask": 0.986,
-   "shares": 51.4766,
-   "cost": 50.6015,
-   "ts": 1797462150.82035,
-   "end_ts": 1797537600.0,
-   "hours": 20.96,
-   "liq": 103090
-  },
-  {
    "oid": "7504077-1797465823",
    "id": "7504077",
    "q": "Next Claude Sonnet (5.6+) released by December 16, 2026?",
@@ -307,7 +286,7 @@
    "hours": 16.96,
    "liq": 77088,
    "fill_ts": 1797465823.415234,
-   "mark": 0.9775,
+   "mark": 0.9755,
    "stuck": false,
    "disputed": false
   },
@@ -332,7 +311,7 @@
    "hours": 4.94,
    "liq": 19084,
    "fill_ts": 1797469346.057524,
-   "mark": 0.9945,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   },
@@ -357,9 +336,32 @@
    "hours": 4.94,
    "liq": 21726,
    "fill_ts": 1797469346.057524,
-   "mark": 0.9845,
+   "mark": 0.986,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7613073-1797462150",
+   "id": "7613073",
+   "q": "Will Real Ávila CF win on 2026-12-17?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1512604",
+   "side": 1,
+   "token": "1257446551805345061396170399531391222209776891259072439105590730071730028545",
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.981,
+   "ask": 0.986,
+   "shares": 51.4766,
+   "cost": 50.6015,
+   "ts": 1797462150.82035,
+   "end_ts": 1797537600.0,
+   "hours": 20.96,
+   "liq": 103090,
+   "fill_ts": 1797480227.313818,
+   "mark": 0.983
   }
  ],
  "closed": [
@@ -2653,12 +2655,25 @@
    "placed": 0,
    "shadow_open": 457,
    "shadow_closed": 27
+  },
+  {
+   "ts": "2026-12-17T04:04:39Z",
+   "equity": 1011.2,
+   "cash": 205.13,
+   "orders": 10,
+   "positions": 6,
+   "closed": 18,
+   "scanned": 9199,
+   "candidates": 142,
+   "placed": 0,
+   "shadow_open": 450,
+   "shadow_closed": 20
   }
  ],
  "halted": false,
  "stats": {
   "placed": 221,
-  "filled": 23,
+  "filled": 24,
   "expired": 150,
   "touched_not_filled": 37
  },
@@ -3052,32 +3067,6 @@
    "end_ts": 1797422400,
    "q": "Will the highest temperature in New York City be between 64-65°F on December 16?",
    "touched": 0
-  },
-  {
-   "id": "7814553",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1226976355436263754115507279198055874088255778607276514297681361109302379521",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797354154,
-   "end_ts": 1797422400,
-   "q": "Will the highest temperature in Buenos Aires be 28°C on December 16?",
-   "touched": 0
-  },
-  {
-   "id": "7814555",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1226976355436263754115507279198055874088255778607276514297681361109302380033",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797354154,
-   "end_ts": 1797422400,
-   "q": "Will the highest temperature in Buenos Aires be 30°C on December 16?",
-   "touched": 1
   },
   {
    "id": "7814563",
@@ -3483,19 +3472,6 @@
    "touched": 0
   },
   {
-   "id": "7814549",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1226976355436263754115507279198055874088255778607276514297681361109302378497",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797375789,
-   "end_ts": 1797422400,
-   "q": "Will the highest temperature in Buenos Aires be 24°C or below on December 16?",
-   "touched": 0
-  },
-  {
    "id": "7814560",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3548,19 +3524,6 @@
    "touched": 0
   },
   {
-   "id": "7814550",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1226976355436263754115507279198055874088255778607276514297681361109302378753",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797422400,
-   "q": "Will the highest temperature in Buenos Aires be 25°C on December 16?",
-   "touched": 0
-  },
-  {
    "id": "7525612",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -3574,45 +3537,6 @@
    "touched": 1
   },
   {
-   "id": "7525613",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "13705417324782461533688158198432177176112452539446129209589412827617785031334",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797463800,
-   "q": "Sacred Heart Pioneers vs. Georgetown Hoyas",
-   "touched": 1
-  },
-  {
-   "id": "7525618",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "50992007301091534467933892257047159665149626284109806177124772605891540205913",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "USC Upstate Spartans vs. Butler Bulldogs",
-   "touched": 1
-  },
-  {
-   "id": "7525622",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "8929815109086665080965157379751820792389759966716283901346986822978450661710",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "Maryland Eastern Shore Hawks vs. Saint Joseph's Hawks",
-   "touched": 0
-  },
-  {
    "id": "7525655",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -3623,71 +3547,6 @@
    "ts": 1797379343,
    "end_ts": 1797465600,
    "q": "Northern Arizona Lumberjacks vs. West Virginia Mountaineers",
-   "touched": 1
-  },
-  {
-   "id": "7525684",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "29647610800603940733898263480225686604553526908418807514959834352589454695955",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797463800,
-   "q": "Saint Peter's Peacocks vs. Rutgers Scarlet Knights",
-   "touched": 1
-  },
-  {
-   "id": "7525957",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "83771410834370001260096394842363626641675551586651599409605919272348250645942",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "Alcorn State Braves vs. Alabama Crimson Tide (W)",
-   "touched": 1
-  },
-  {
-   "id": "7526002",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "90534414122899157058755978247804683886212800277465490970882496722231279165378",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797463800,
-   "q": "Miami (OH) RedHawks vs. Ohio State Buckeyes (W)",
-   "touched": 0
-  },
-  {
-   "id": "7526015",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "53812315824362008967826649527052314033131328860425735298616776477159938784686",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "Charleston Southern Buccaneers vs. East Tennessee State Buccaneers (W)",
-   "touched": 1
-  },
-  {
-   "id": "7526021",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "92367671500573931854516887932213183309278315450441535070679065980235612169777",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797379343,
-   "end_ts": 1797465600,
-   "q": "Mississippi Valley State Delta Devils vs. Memphis Tigers (W)",
    "touched": 1
   },
   {
@@ -3922,19 +3781,6 @@
    "ts": 1797397346,
    "end_ts": 1797472800,
    "q": "LIU Sharks vs. Louisville Cardinals",
-   "touched": 1
-  },
-  {
-   "id": "7525611",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "95264647453394746324521367080639867891772994999482657677095047058030707935745",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797397346,
-   "end_ts": 1797465600,
-   "q": "Canisius Golden Griffins vs. Syracuse Orange",
    "touched": 1
   },
   {
@@ -6304,97 +6150,6 @@
    "touched": 0
   },
   {
-   "id": "7705649",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016594433",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7705682",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "628031731431782288606531971170825569467929006113424256470949243982773747713",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $44,000 on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7819212",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "883293168937768779028998743766982049479831263246070990741760101986842181633",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "Ethereum Up or Down on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7819219",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "830635411274116745224348262575058916890987071794859997531102004267391647745",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "XRP Up or Down on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7819220",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "887881963707156979231053950715487982763367581076052301835657833801551183873",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "Solana Up or Down on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7833922",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "539785733838815575898458071483225125528002085698648955651723529316621877249",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "Bitcoin Up or Down - December 16, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7833923",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "648801396702964156903482052221616696113111437165701492772994037378751397889",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797440400,
-   "q": "Ethereum Up or Down - December 16, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
    "id": "7854158",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -6405,7 +6160,7 @@
    "ts": 1797436991,
    "end_ts": 1797483600,
    "q": "Will Bitcoin reach $46,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830080",
@@ -6418,7 +6173,7 @@
    "ts": 1797436991,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Warsaw be 3°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830506",
@@ -6431,7 +6186,7 @@
    "ts": 1797436991,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Taipei be 19°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830536",
@@ -6444,7 +6199,7 @@
    "ts": 1797436991,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chongqing be 6°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7831643",
@@ -6457,7 +6212,7 @@
    "ts": 1797436991,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Houston be between 56-57°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831812",
@@ -6470,7 +6225,7 @@
    "ts": 1797436991,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Atlanta be 58°F or higher on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7800902",
@@ -6483,7 +6238,7 @@
    "ts": 1797436991,
    "end_ts": 1797523200,
    "q": "Will Abha Saudi Club win on 2026-12-17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830400",
@@ -8602,6 +8357,175 @@
    "ts": 1797476627,
    "end_ts": 1797561000,
    "q": "Cleveland State Vikings vs. Oregon State Beavers",
+   "touched": null
+  },
+  {
+   "id": "7851473",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "575476114706387456054339600473700424447306803542934326351758541100454772736",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797483600,
+   "q": "Bitcoin Up or Down - December 16, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7851474",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "880786517716989873917567213104863996963416689344246989663185630778802307072",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797483600,
+   "q": "Ethereum Up or Down - December 16, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7851487",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "579011854464948211137725756843944794727028434283966890101229913982357209088",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797483600,
+   "q": "Solana Up or Down - December 16, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7853676",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "768752505575604428972444461934454420318840819467579483435481549527463231488",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797480300,
+   "q": "Solana Up or Down - December 16, 11:00PM-11:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7830663",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1204492843888114174581147702829395197142176426885785013196238512798153312001",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Shenzhen be 20°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830796",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1071425687465151159598272222220201100740649506325600581199254550575132443649",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Kuala Lumpur be 30°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830876",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1202076893356620441910601286554702290771417217618232343472280785831478691585",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Qingdao be 7°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830995",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1098603758576482466779588114290196521845463398316828211487006947596927240449",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797508800,
+   "q": "Will the lowest temperature in Milan be 6°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831116",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1356468711553494456951429101711463943115477184278990082436903244254056285697",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797508800,
+   "q": "Will the lowest temperature in Jeddah be 22°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727039",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "800552747003160876957215598069260522135759687567559662540430209063084621824",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797526800,
+   "q": "Will the price of Bitcoin be above $42,000 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7552633",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "568282345511929857158648704460773592038078917758896696712689588213028749313",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797552000,
+   "q": "Northern Kentucky Norse vs. Louisville Cardinals (W)",
+   "touched": null
+  },
+  {
+   "id": "7552724",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "728390267193391677497803784750958902926532039373083306363675087617728184321",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797553800,
+   "q": "Jacksonville State Gamecocks vs. Missouri Tigers (W)",
+   "touched": null
+  },
+  {
+   "id": "7865189",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "891227296767216687053891435816459092043897741057232882093749402199069294592",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797480227,
+   "end_ts": 1797559200,
+   "q": "Carolina Hurricanes vs. Utah: O/U 2.5",
    "touched": null
   }
  ]

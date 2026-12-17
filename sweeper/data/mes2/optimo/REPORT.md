@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.1 de 28 | corridas: 135
-- Capital inicial: $1,000.00 | valor actual: $1,011.18 | P&L: $+11.18 (+1.12%)
-- Efectivo libre: $205.13 | en ordenes abiertas: $555.25 (11) | en posiciones: $252.61 (5)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.2 de 28 | corridas: 136
+- Capital inicial: $1,000.00 | valor actual: $1,011.20 | P&L: $+11.20 (+1.12%)
+- Efectivo libre: $205.13 | en ordenes abiertas: $504.65 (10) | en posiciones: $303.21 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 221 colocadas, 23 llenadas, 37 tocadas sin llenarse (sorteo 30%), 150 expiradas
+- Ordenes virtuales: 221 colocadas, 24 llenadas, 37 tocadas sin llenarse (sorteo 30%), 150 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,29 +28,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.61 | 99.4c | 99.5c | cripto_cierre |  | Will Ethereum reach $1,500 on December 16? |
-| $50.61 | 99.0c | 98.5c | cripto_cierre |  | Will Ethereum reach $1,450 on December 16? |
+| $50.61 | 99.4c | 99.6c | cripto_cierre |  | Will Ethereum reach $1,500 on December 16? |
+| $50.61 | 99.0c | 98.6c | cripto_cierre |  | Will Ethereum reach $1,450 on December 16? |
 | $50.60 | 97.4c | 95.6c | deportes_ganador |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
-| $50.60 | 97.5c | 97.8c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
+| $50.60 | 97.5c | 97.5c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
+| $50.60 | 98.3c | 98.3c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2356 | abiertas: 457 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2376 | abiertas: 450 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1046 | 98.94c | 99.24% | +0.30 pts | -0.23 a +0.82 | 8 |
-| clima_cierre | tocadas | 539 | 98.66c | 98.52% | -0.14 pts | -1.16 a +0.87 | 8 |
-| cripto_cierre | todas | 918 | 98.83c | 100.00% | +1.17 pts | +1.12 a +1.22 | 0 |
-| cripto_cierre | tocadas | 690 | 98.73c | 100.00% | +1.27 pts | +1.21 a +1.33 | 0 |
-| deportes_ganador | todas | 134 | 98.49c | 99.25% | +0.77 pts | -0.69 a +2.22 | 1 |
-| deportes_ganador | tocadas | 90 | 98.31c | 100.00% | +1.69 pts | +1.53 a +1.84 | 0 |
+| clima_cierre | todas | 1050 | 98.94c | 99.24% | +0.30 pts | -0.22 a +0.82 | 8 |
+| clima_cierre | tocadas | 540 | 98.66c | 98.52% | -0.14 pts | -1.15 a +0.87 | 8 |
+| cripto_cierre | todas | 925 | 98.83c | 100.00% | +1.17 pts | +1.12 a +1.22 | 0 |
+| cripto_cierre | tocadas | 694 | 98.73c | 100.00% | +1.27 pts | +1.21 a +1.33 | 0 |
+| deportes_ganador | todas | 143 | 98.48c | 99.30% | +0.82 pts | -0.54 a +2.18 | 1 |
+| deportes_ganador | tocadas | 97 | 98.33c | 100.00% | +1.67 pts | +1.52 a +1.82 | 0 |
 | otros_cierre | todas | 258 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
 | otros_cierre | tocadas | 160 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.38 | 0 |
-| TOTAL | todas | 2356 | 98.87c | 99.62% | +0.75 pts | +0.50 a +1.00 | 9 |
-| TOTAL | tocadas | 1479 | 98.68c | 99.46% | +0.78 pts | +0.41 a +1.16 | 8 |
+| TOTAL | todas | 2376 | 98.87c | 99.62% | +0.75 pts | +0.51 a +1.00 | 9 |
+| TOTAL | tocadas | 1491 | 98.68c | 99.46% | +0.79 pts | +0.42 a +1.16 | 8 |
 
 Peores casos del registro sombra:
 
@@ -66,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 18 operaciones cerradas en 6.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 18 operaciones cerradas en 6.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
