@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 205.7094,
+ "cash": 205.1312,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "4570947-1797426171",
-   "id": "4570947",
-   "q": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1025305",
-   "side": 0,
-   "token": "5894310433948211085010478738141068202821763536534485666653342795641588151338",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.997,
-   "ask": 0.998,
-   "shares": 50.095,
-   "cost": 49.9447,
-   "ts": 1797426171.678881,
-   "end_ts": 1797508740.0,
-   "hours": 22.94,
-   "liq": 20789
-  },
   {
    "oid": "7854152-1797440657",
    "id": "7854152",
@@ -233,6 +212,27 @@
    "end_ts": 1797537600.0,
    "hours": 19.94,
    "liq": 31550
+  },
+  {
+   "oid": "4570946-1797473001",
+   "id": "4570946",
+   "q": "Will the ECB announce no change at the December 2026 meeting?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1025305",
+   "side": 1,
+   "token": "84613586574456240867388590567288041959380990101685976217590221305723181429518",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 50.6749,
+   "cost": 50.5229,
+   "ts": 1797473001.620389,
+   "end_ts": 1797508740.0,
+   "hours": 9.93,
+   "liq": 51718
   }
  ],
  "positions": [
@@ -282,7 +282,7 @@
    "hours": 11.46,
    "liq": 3543,
    "fill_ts": 1797465823.415234,
-   "mark": 0.955,
+   "mark": 0.956,
    "stuck": false,
    "disputed": false
   },
@@ -332,7 +332,9 @@
    "hours": 4.94,
    "liq": 19084,
    "fill_ts": 1797469346.057524,
-   "mark": 0.994
+   "mark": 0.9935,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7854173-1797465823",
@@ -355,7 +357,9 @@
    "hours": 4.94,
    "liq": 21726,
    "fill_ts": 1797469346.057524,
-   "mark": 0.99
+   "mark": 0.975,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2623,13 +2627,26 @@
    "placed": 0,
    "shadow_open": 473,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-17T02:04:03Z",
+   "equity": 1010.46,
+   "cash": 205.13,
+   "orders": 11,
+   "positions": 5,
+   "closed": 18,
+   "scanned": 8496,
+   "candidates": 146,
+   "placed": 1,
+   "shadow_open": 479,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 220,
+  "placed": 221,
   "filled": 23,
-  "expired": 149,
+  "expired": 150,
   "touched_not_filled": 37
  },
  "shadow": [
@@ -5455,32 +5472,6 @@
    "touched": 0
   },
   {
-   "id": "7835934",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "942559436184033232954954960964876382030398593042278543444747291467284742401",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797433200,
-   "q": "Will the US national average gas price be between $3.3800 and $3.3899 on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7613064",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "938692524650156548635404510694985027367480486866165172579318799701733539841",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797451200,
-   "q": "Will Arosa SC win on 2026-12-16?",
-   "touched": null
-  },
-  {
    "id": "7525945",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -5491,7 +5482,7 @@
    "ts": 1797426171,
    "end_ts": 1797467400,
    "q": "Louisiana-Lafayette Ragin' Cajuns vs. Louisiana Tech Bulldogs (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830337",
@@ -5504,7 +5495,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Ankara be -1°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830338",
@@ -5517,7 +5508,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Ankara be 0°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830344",
@@ -5530,7 +5521,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Ankara be 6°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830383",
@@ -5543,7 +5534,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Tel Aviv be 13°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830404",
@@ -5556,7 +5547,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Hong Kong be 18°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830409",
@@ -5569,7 +5560,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Hong Kong be 23°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830416",
@@ -5582,7 +5573,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Shanghai be 5°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830426",
@@ -5595,7 +5586,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Singapore be 26°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830451",
@@ -5608,7 +5599,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Milan be 5°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830461",
@@ -5621,7 +5612,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Milan be 10°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830479",
@@ -5634,7 +5625,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Madrid be 7°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830482",
@@ -5647,7 +5638,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Madrid be 8°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830490",
@@ -5660,7 +5651,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Madrid be 13°C or higher on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830519",
@@ -5673,7 +5664,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Taipei be 26°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830579",
@@ -5686,7 +5677,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Beijing be 6°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830609",
@@ -5699,7 +5690,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Wuhan be 5°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830626",
@@ -5712,7 +5703,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chengdu be 5°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830638",
@@ -5725,7 +5716,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chengdu be 12°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830729",
@@ -5738,7 +5729,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Istanbul be 5°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830730",
@@ -5751,7 +5742,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Istanbul be 6°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830732",
@@ -5764,7 +5755,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Istanbul be 7°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830763",
@@ -5777,7 +5768,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Busan be 13°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830765",
@@ -5790,7 +5781,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Busan be 14°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830788",
@@ -5803,7 +5794,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Helsinki be 7°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830814",
@@ -5816,7 +5807,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the lowest temperature in London be 10°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830815",
@@ -5829,7 +5820,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Jeddah be 23°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830817",
@@ -5842,7 +5833,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Jeddah be 24°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830822",
@@ -5855,7 +5846,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Jeddah be 29°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830836",
@@ -5868,7 +5859,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Cape Town be 20°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830861",
@@ -5881,7 +5872,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Guangzhou be 16°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830871",
@@ -5894,7 +5885,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Qingdao be 2°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830877",
@@ -5907,7 +5898,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Qingdao be 8°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830893",
@@ -5920,7 +5911,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Karachi be 24°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830894",
@@ -5933,7 +5924,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Karachi be 25°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830899",
@@ -5946,7 +5937,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Karachi be 30°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830914",
@@ -5959,7 +5950,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Manila be 28°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830918",
@@ -5972,7 +5963,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Manila be 29°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7830928",
@@ -5985,7 +5976,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Manila be 34°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830956",
@@ -5998,7 +5989,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the lowest temperature in Tokyo be 12°C or higher on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7831631",
@@ -6011,7 +6002,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Austin be between 56-57°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831636",
@@ -6024,7 +6015,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Austin be between 66-67°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831795",
@@ -6037,7 +6028,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Dallas be between 54-55°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831805",
@@ -6050,7 +6041,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Atlanta be between 44-45°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831806",
@@ -6063,7 +6054,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Atlanta be between 46-47°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831815",
@@ -6076,7 +6067,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Miami be between 68-69°F on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7831830",
@@ -6089,7 +6080,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chicago be between 40-41°F on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832541",
@@ -6102,7 +6093,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Sao Paulo be 19°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832551",
@@ -6115,7 +6106,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Buenos Aires be 28°C or below on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832552",
@@ -6128,7 +6119,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Buenos Aires be 29°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832553",
@@ -6141,7 +6132,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Buenos Aires be 30°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832554",
@@ -6154,7 +6145,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Buenos Aires be 31°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832577",
@@ -6167,7 +6158,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Seattle be between 46-47°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832581",
@@ -6180,7 +6171,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Seattle be between 54-55°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832594",
@@ -6193,7 +6184,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Denver be 60°F or higher on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832598",
@@ -6206,7 +6197,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Los Angeles be between 70-71°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832603",
@@ -6219,7 +6210,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Los Angeles be between 80-81°F on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832608",
@@ -6232,7 +6223,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be between 50-51°F on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832614",
@@ -6245,7 +6236,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be between 62-63°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832615",
@@ -6258,7 +6249,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be between 64-65°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832620",
@@ -6271,7 +6262,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Mexico City be 19°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832622",
@@ -6284,33 +6275,7 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Mexico City be 21°C on December 17?",
-   "touched": null
-  },
-  {
-   "id": "7705652",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "918319955042787343703204901981048289437088724490833485083323154542016594689",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797429762,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 16?",
-   "touched": null
-  },
-  {
-   "id": "7705684",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "861389082898538998987528216503399501162269968570693799849001828327362658305",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797429762,
-   "end_ts": 1797440400,
-   "q": "Will the price of Bitcoin be above $46,000 on December 16?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830084",
@@ -6323,7 +6288,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Warsaw be 7°C or higher on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830357",
@@ -6336,7 +6301,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Wellington be 23°C or higher on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830635",
@@ -6349,7 +6314,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chengdu be 10°C on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831648",
@@ -6362,7 +6327,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Houston be between 66-67°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7831829",
@@ -6375,7 +6340,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Chicago be between 38-39°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832585",
@@ -6388,7 +6353,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Denver be between 42-43°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832602",
@@ -6401,7 +6366,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Los Angeles be between 78-79°F on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7832629",
@@ -6414,7 +6379,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Panama City be 29°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832630",
@@ -6427,7 +6392,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Panama City be 30°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7832636",
@@ -6440,7 +6405,7 @@
    "ts": 1797429762,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Panama City be 36°C on December 17?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7705653",
@@ -8780,6 +8745,136 @@
    "ts": 1797469346,
    "end_ts": 1797534000,
    "q": "Will it rain in Dallas, TX on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7854239",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "461340899208637622623716254068668601557815070722118385294966368019264045057",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797483600,
+   "q": "Will XRP dip to $0.70 on December 16?",
+   "touched": null
+  },
+  {
+   "id": "7830538",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1005345212177735414759384779831406587472311551156630198716769520976685695745",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Chongqing be 7°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7830759",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "976319599859303692134357830402912086266145942213852467521162015928255251457",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Busan be 10°C on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7831632",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1058707266970153508433912458049604062901994745971307681288675215253920809729",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797508800,
+   "q": "Will the highest temperature in Austin be between 58-59°F on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727015",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1315174385281138692212786360591159313566652467217450634154306951638425797121",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797526800,
+   "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7727017",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "823584120441934232182616897710763443478380317845230032713619611177545891840",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797526800,
+   "q": "Will the price of Ethereum be above $1,300 on December 17?",
+   "touched": null
+  },
+  {
+   "id": "7552424",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "830913113600457369913835303238243711031503255876158563397718514071838392321",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797559200,
+   "q": "Jackson State Tigers vs. Oklahoma Sooners",
+   "touched": null
+  },
+  {
+   "id": "7552429",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "493161510456999584015490368873764479915530703597511321394673162100196507649",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797559200,
+   "q": "Bethune-Cookman Wildcats vs. Iowa Hawkeyes",
+   "touched": null
+  },
+  {
+   "id": "7871593",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "583892193925236283318732459330598542747616466535119791724872529136844800001",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797556500,
+   "q": "Oronde Gadsden: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7872081",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "660531796010686709250073950409127772037871633406256212518145944602537885697",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797473001,
+   "end_ts": 1797556500,
+   "q": "Jordan Watkins: 2+ Touchdowns",
    "touched": null
   }
  ]
