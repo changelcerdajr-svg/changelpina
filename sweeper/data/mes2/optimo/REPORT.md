@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.2 de 28 | corridas: 138
-- Capital inicial: $1,000.00 | valor actual: $1,014.28 | P&L: $+14.28 (+1.43%)
-- Efectivo libre: $205.27 | en ordenes abiertas: $606.56 (12) | en posiciones: $201.98 (4)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.3 de 28 | corridas: 139
+- Capital inicial: $1,000.00 | valor actual: $1,014.25 | P&L: $+14.25 (+1.43%)
+- Efectivo libre: $205.47 | en ordenes abiertas: $658.31 (13) | en posiciones: $151.38 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 224 colocadas, 24 llenadas, 37 tocadas sin llenarse (sorteo 30%), 151 expiradas
+- Ordenes virtuales: 228 colocadas, 24 llenadas, 37 tocadas sin llenarse (sorteo 30%), 154 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,9 +14,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 1 | 97.50c | 100.00% | 20.7-100.0% | +2.50 pts | $+1.29 | 0.92 |
 | cripto_cierre | 7 | 99.00c | 100.00% | 64.6-100.0% | +1.00 pts | $+3.58 | 0.26 |
-| deportes_ganador | 7 | 98.27c | 100.00% | 64.6-100.0% | +1.73 pts | $+6.15 | 0.45 |
+| deportes_ganador | 8 | 98.16c | 100.00% | 67.6-100.0% | +1.84 pts | $+7.50 | 0.43 |
 | otros_cierre | 5 | 98.90c | 100.00% | 56.6-100.0% | +1.10 pts | $+2.79 | 0.15 |
-| TOTAL | 20 | 98.65c | 100.00% | 83.9-100.0% | +1.35 pts | $+13.81 | 0.33 |
+| TOTAL | 21 | 98.59c | 100.00% | 84.5-100.0% | +1.41 pts | $+15.16 | 0.33 |
 
 ## Peores casos
 
@@ -28,28 +28,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.1c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.60 | 97.4c | 100.0c | deportes_ganador |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
-| $50.60 | 97.5c | 97.6c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
-| $50.60 | 98.3c | 98.1c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
+| $50.60 | 97.5c | 97.7c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
+| $50.60 | 98.3c | 98.0c | deportes_ganador |  | Will Real Ávila CF win on 2026-12-17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2432 | abiertas: 425 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2449 | abiertas: 415 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1060 | 98.94c | 99.25% | +0.31 pts | -0.21 a +0.82 | 8 |
-| clima_cierre | tocadas | 544 | 98.66c | 98.53% | -0.13 pts | -1.14 a +0.88 | 8 |
+| clima_cierre | todas | 1075 | 98.94c | 99.26% | +0.31 pts | -0.20 a +0.83 | 8 |
+| clima_cierre | tocadas | 551 | 98.66c | 98.55% | -0.11 pts | -1.11 a +0.88 | 8 |
 | cripto_cierre | todas | 963 | 98.82c | 100.00% | +1.18 pts | +1.13 a +1.23 | 0 |
 | cripto_cierre | tocadas | 726 | 98.72c | 100.00% | +1.28 pts | +1.22 a +1.34 | 0 |
-| deportes_ganador | todas | 151 | 98.47c | 99.34% | +0.86 pts | -0.43 a +2.15 | 1 |
-| deportes_ganador | tocadas | 105 | 98.33c | 100.00% | +1.67 pts | +1.53 a +1.81 | 0 |
-| otros_cierre | todas | 258 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
-| otros_cierre | tocadas | 160 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.38 | 0 |
-| TOTAL | todas | 2432 | 98.86c | 99.63% | +0.77 pts | +0.53 a +1.01 | 9 |
-| TOTAL | tocadas | 1535 | 98.67c | 99.48% | +0.81 pts | +0.45 a +1.17 | 8 |
+| deportes_ganador | todas | 152 | 98.48c | 99.34% | +0.87 pts | -0.41 a +2.15 | 1 |
+| deportes_ganador | tocadas | 106 | 98.34c | 100.00% | +1.66 pts | +1.52 a +1.80 | 0 |
+| otros_cierre | todas | 259 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
+| otros_cierre | tocadas | 161 | 98.70c | 100.00% | +1.30 pts | +1.22 a +1.39 | 0 |
+| TOTAL | todas | 2449 | 98.86c | 99.63% | +0.77 pts | +0.53 a +1.01 | 9 |
+| TOTAL | tocadas | 1544 | 98.67c | 99.48% | +0.81 pts | +0.46 a +1.17 | 8 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +64,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 20 operaciones cerradas en 6.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 21 operaciones cerradas en 6.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
