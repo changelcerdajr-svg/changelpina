@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.0 de 28 | corridas: 132
-- Capital inicial: $1,000.00 | valor actual: $1,011.79 | P&L: $+11.79 (+1.18%)
-- Efectivo libre: $205.71 | en ordenes abiertas: $655.90 (13) | en posiciones: $151.38 (3)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 6.0 de 28 | corridas: 133
+- Capital inicial: $1,000.00 | valor actual: $1,011.20 | P&L: $+11.20 (+1.12%)
+- Efectivo libre: $205.71 | en ordenes abiertas: $554.68 (11) | en posiciones: $252.61 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 220 colocadas, 21 llenadas, 37 tocadas sin llenarse (sorteo 30%), 149 expiradas
+- Ordenes virtuales: 220 colocadas, 23 llenadas, 37 tocadas sin llenarse (sorteo 30%), 149 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,27 +28,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.2c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
-| $50.60 | 97.4c | 96.5c | deportes_ganador |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
-| $50.60 | 97.5c | 97.5c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
+| $50.61 | 99.4c | 99.4c | cripto_cierre |  | Will Ethereum reach $1,500 on December 16? |
+| $50.61 | 99.0c | 99.0c | cripto_cierre |  | Will Ethereum reach $1,450 on December 16? |
+| $50.60 | 97.4c | 95.5c | deportes_ganador |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
+| $50.60 | 97.5c | 97.4c | deportes_ganador |  | Will Abha Saudi Club win on 2026-12-17? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2321 | abiertas: 462 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2325 | abiertas: 473 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1030 | 98.93c | 99.32% | +0.39 pts | -0.11 a +0.89 | 7 |
-| clima_cierre | tocadas | 534 | 98.65c | 98.69% | +0.04 pts | -0.92 a +1.00 | 7 |
+| clima_cierre | todas | 1034 | 98.93c | 99.32% | +0.39 pts | -0.10 a +0.89 | 7 |
+| clima_cierre | tocadas | 535 | 98.66c | 98.69% | +0.04 pts | -0.92 a +1.00 | 7 |
 | cripto_cierre | todas | 911 | 98.84c | 100.00% | +1.16 pts | +1.10 a +1.21 | 0 |
 | cripto_cierre | tocadas | 689 | 98.73c | 100.00% | +1.27 pts | +1.21 a +1.33 | 0 |
 | deportes_ganador | todas | 129 | 98.49c | 99.22% | +0.74 pts | -0.77 a +2.25 | 1 |
 | deportes_ganador | tocadas | 85 | 98.30c | 100.00% | +1.70 pts | +1.54 a +1.86 | 0 |
 | otros_cierre | todas | 251 | 98.92c | 100.00% | +1.08 pts | +1.00 a +1.15 | 0 |
 | otros_cierre | tocadas | 153 | 98.69c | 100.00% | +1.31 pts | +1.22 a +1.39 | 0 |
-| TOTAL | todas | 2321 | 98.87c | 99.66% | +0.79 pts | +0.55 a +1.02 | 8 |
-| TOTAL | tocadas | 1461 | 98.67c | 99.52% | +0.85 pts | +0.49 a +1.20 | 7 |
+| TOTAL | todas | 2325 | 98.87c | 99.66% | +0.79 pts | +0.55 a +1.02 | 8 |
+| TOTAL | tocadas | 1462 | 98.68c | 99.52% | +0.85 pts | +0.49 a +1.20 | 7 |
 
 Peores casos del registro sombra:
 

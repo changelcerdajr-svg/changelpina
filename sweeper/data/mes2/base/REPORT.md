@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.0 de 28 | corridas: 132
-- Capital inicial: $1,000.00 | valor actual: $1,007.93 | P&L: $+7.93 (+0.79%)
-- Efectivo libre: $405.28 | en ordenes abiertas: $502.80 (10) | en posiciones: $100.52 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 6.0 de 28 | corridas: 133
+- Capital inicial: $1,000.00 | valor actual: $1,004.07 | P&L: $+4.07 (+0.41%)
+- Efectivo libre: $405.83 | en ordenes abiertas: $502.25 (10) | en posiciones: $100.52 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 185 colocadas, 16 llenadas, 47 tocadas sin llenarse (sorteo 30%), 112 expiradas
+- Ordenes virtuales: 189 colocadas, 16 llenadas, 51 tocadas sin llenarse (sorteo 30%), 112 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -26,14 +26,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.19 | 96.0c | 95.6c | post_fin_95_97 |  | Will the Trump and Xi handshake last 2–6 seconds at the G20? |
-| $50.34 | 97.4c | 96.5c | deportes_previo |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
+| $50.19 | 96.0c | 89.2c | post_fin_95_97 |  | Will the Trump and Xi handshake last 2–6 seconds at the G20? |
+| $50.34 | 97.4c | 95.5c | deportes_previo |  | Dota 2: Indonesia vs Venezuela (BO1) - IESF World Championship Group A |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2213 | abiertas: 267 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2213 | abiertas: 269 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
