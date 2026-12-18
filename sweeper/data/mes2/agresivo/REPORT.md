@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.7 de 28 | corridas: 177
-- Capital inicial: $1,000.00 | valor actual: $855.96 | P&L: $-144.04 (-14.40%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.7 de 28 | corridas: 178
+- Capital inicial: $1,000.00 | valor actual: $865.86 | P&L: $-134.14 (-13.41%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $302.52 (6) | en posiciones: $563.79 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 256 colocadas, 76 llenadas, 83 tocadas sin llenarse (sorteo 30%), 91 expiradas
@@ -34,7 +34,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $86.13 | 99.7c | 99.4c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
 | $76.59 | 99.7c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 | $86.27 | 96.9c | 97.5c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
-| $35.00 | 97.8c | 71.5c | deportes_previo |  | Spread: Al Taawoun Saudi Club (-3.5) |
+| $35.00 | 97.8c | 99.1c | deportes_previo |  | Spread: Al Taawoun Saudi Club (-3.5) |
 | $86.01 | 99.8c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
 | $6.28 | 99.9c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
 | $86.27 | 99.8c | 99.4c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 18? |
@@ -43,7 +43,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8722 | abiertas: 3109 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 8722 | abiertas: 3151 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

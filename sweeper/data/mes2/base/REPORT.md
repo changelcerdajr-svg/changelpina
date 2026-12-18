@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 7.7 de 28 | corridas: 177
-- Capital inicial: $1,000.00 | valor actual: $1,019.06 | P&L: $+19.06 (+1.91%)
-- Efectivo libre: $407.56 | en ordenes abiertas: $356.62 (7) | en posiciones: $254.67 (5)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 7.7 de 28 | corridas: 178
+- Capital inicial: $1,000.00 | valor actual: $1,019.69 | P&L: $+19.69 (+1.97%)
+- Efectivo libre: $407.48 | en ordenes abiertas: $356.70 (7) | en posiciones: $254.67 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 253 colocadas, 31 llenadas, 82 tocadas sin llenarse (sorteo 30%), 133 expiradas
+- Ordenes virtuales: 255 colocadas, 31 llenadas, 83 tocadas sin llenarse (sorteo 30%), 134 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,7 +29,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.94 | 99.6c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 | $50.94 | 97.1c | 97.5c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
-| $50.94 | 97.9c | 98.0c | deportes_previo |  | Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5 |
+| $50.94 | 97.9c | 99.2c | deportes_previo |  | Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5 |
 | $50.94 | 99.7c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
 | $50.90 | 99.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
 
@@ -37,11 +37,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2687 | abiertas: 688 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2688 | abiertas: 698 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1070 | 98.77c | 99.91% | +1.13 pts | +0.95 a +1.32 | 1 |
+| cripto_cierre | todas | 1071 | 98.77c | 99.91% | +1.13 pts | +0.95 a +1.32 | 1 |
 | cripto_cierre | tocadas | 793 | 98.64c | 99.87% | +1.23 pts | +0.98 a +1.48 | 1 |
 | deportes_previo | todas | 1316 | 98.14c | 98.78% | +0.65 pts | +0.06 a +1.24 | 16 |
 | deportes_previo | tocadas | 1117 | 98.06c | 98.66% | +0.60 pts | -0.08 a +1.27 | 15 |
@@ -49,7 +49,7 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | otros_cierre | tocadas | 187 | 98.67c | 100.00% | +1.33 pts | +1.24 a +1.41 | 0 |
 | post_fin_95_97 | todas | 8 | 95.96c | 100.00% | +4.04 pts | +3.63 a +4.44 | 0 |
 | post_fin_95_97 | tocadas | 8 | 95.96c | 100.00% | +4.04 pts | +3.63 a +4.44 | 0 |
-| TOTAL | todas | 2687 | 98.47c | 99.37% | +0.90 pts | +0.60 a +1.20 | 17 |
+| TOTAL | todas | 2688 | 98.47c | 99.37% | +0.90 pts | +0.60 a +1.20 | 17 |
 | TOTAL | tocadas | 2105 | 98.33c | 99.24% | +0.91 pts | +0.54 a +1.28 | 16 |
 
 Peores casos del registro sombra:
