@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 202.0499,
+ "cash": 202.0505,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -23,27 +23,6 @@
    "end_ts": 1797584700.0,
    "hours": 0.03,
    "liq": 1319
-  },
-  {
-   "oid": "7570738-1797591789",
-   "id": "7570738",
-   "q": "Dartmouth Big Green vs. Rhode Island Rams (W)",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1504516",
-   "side": 1,
-   "token": "507512389519522831165321955791927297892595363204158548730707864809115746305",
-   "px": 0.976,
-   "tick": 0.001,
-   "mid": 0.9765,
-   "bid": 0.963,
-   "ask": 0.99,
-   "shares": 49.7666,
-   "cost": 48.5722,
-   "ts": 1797591789.419347,
-   "end_ts": 1797634800.0,
-   "hours": 11.95,
-   "liq": 10951
   },
   {
    "oid": "7570441-1797591789",
@@ -275,6 +254,27 @@
    "end_ts": 1797656340.0,
    "hours": 9.91,
    "liq": 1702
+  },
+  {
+   "oid": "7570444-1797626237",
+   "id": "7570444",
+   "q": "Iona Gaels vs. Saint Mary's Gaels",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1504436",
+   "side": 1,
+   "token": "583597191630005919850598672227836708721792820768274831745377965355007213569",
+   "px": 0.976,
+   "tick": 0.001,
+   "mid": 0.9765,
+   "bid": 0.973,
+   "ask": 0.98,
+   "shares": 49.766,
+   "cost": 48.5716,
+   "ts": 1797626237.369767,
+   "end_ts": 1797649200.0,
+   "hours": 6.38,
+   "liq": 67994
   }
  ],
  "positions": [
@@ -299,7 +299,7 @@
    "hours": 6.94,
    "liq": 6601,
    "fill_ts": 1797397346.644055,
-   "mark": 0.986,
+   "mark": 0.9855,
    "stuck": false,
    "disputed": false
   },
@@ -349,7 +349,9 @@
    "hours": 16.95,
    "liq": 14533,
    "fill_ts": 1797620678.021032,
-   "mark": 0.973
+   "mark": 0.972,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7875846-1797617078",
@@ -372,7 +374,9 @@
    "hours": 17.92,
    "liq": 2058,
    "fill_ts": 1797620678.021032,
-   "mark": 0.983
+   "mark": 0.985,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3682,14 +3686,27 @@
    "placed": 2,
    "shadow_open": 701,
    "shadow_closed": 12
+  },
+  {
+   "ts": "2026-12-18T20:38:00Z",
+   "equity": 971.43,
+   "cash": 202.05,
+   "orders": 13,
+   "positions": 4,
+   "closed": 32,
+   "scanned": 13788,
+   "candidates": 93,
+   "placed": 1,
+   "shadow_open": 700,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 292,
+  "placed": 293,
   "filled": 36,
   "expired": 179,
-  "touched_not_filled": 64
+  "touched_not_filled": 65
  },
  "shadow": [
   {
@@ -4132,32 +4149,6 @@
    "ts": 1797508975,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Cape Town be 28°C on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7855000",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1314617204148957929525437383022927310659306262958675671116097849492976435969",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Karachi be 25°C on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7855010",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1314617204148957929525437383022927310659306262958675671116097849492976437249",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Karachi be 30°C on December 18?",
    "touched": 1
   },
   {
@@ -4757,19 +4748,6 @@
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Cape Town be 21°C on December 18?",
    "touched": 0
-  },
-  {
-   "id": "7855002",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1314617204148957929525437383022927310659306262958675671116097849492976436225",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797512558,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Karachi be 26°C on December 18?",
-   "touched": 1
   },
   {
    "id": "7857410",
@@ -5630,19 +5608,6 @@
    "touched": 1
   },
   {
-   "id": "7855008",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1314617204148957929525437383022927310659306262958675671116097849492976436993",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797527026,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Karachi be 29°C on December 18?",
-   "touched": 0
-  },
-  {
    "id": "7855050",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5784,45 +5749,6 @@
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Buenos Aires be 28°C on December 18?",
    "touched": 1
-  },
-  {
-   "id": "7854998",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1314617204148957929525437383022927310659306262958675671116097849492976435713",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797534230,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Karachi be 24°C on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7855208",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1318021368662912717371622173683411597961957372430445130251654204652299225345",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797534230,
-   "end_ts": 1797595200,
-   "q": "Will the lowest temperature in Karachi be 19°C on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7855209",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1318021368662912717371622173683411597961957372430445130251654204652299225601",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797534230,
-   "end_ts": 1797595200,
-   "q": "Will the lowest temperature in Karachi be 20°C or higher on December 18?",
-   "touched": 0
   },
   {
    "id": "7859151",
@@ -7177,19 +7103,6 @@
    "touched": 0
   },
   {
-   "id": "7881606",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1040507444770222864802316182398816662557762998869243798961886616162599437569",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797555858,
-   "end_ts": 1797613207,
-   "q": "Will MrBeast's next video get between 48 and 50 million views on day 2?",
-   "touched": 1
-  },
-  {
    "id": "7867170",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -7983,32 +7896,6 @@
    "touched": 0
   },
   {
-   "id": "7881601",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1040507444770222864802316182398816662557762998869243798961886616162599436289",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797577398,
-   "end_ts": 1797613207,
-   "q": "Will MrBeast's next video get less than 40 million views on day 2?",
-   "touched": 0
-  },
-  {
-   "id": "7881605",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1040507444770222864802316182398816662557762998869243798961886616162599437313",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797577398,
-   "end_ts": 1797613207,
-   "q": "Will MrBeast's next video get between 46 and 48 million views on day 2?",
-   "touched": 1
-  },
-  {
    "id": "7741671",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -8019,7 +7906,7 @@
    "ts": 1797580987,
    "end_ts": 1797656340,
    "q": "Will Trump's approval rating be 39.5 or higher on December 18, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878023",
@@ -12803,6 +12690,123 @@
    "ts": 1797620678,
    "end_ts": 1797706800,
    "q": "Will it rain in San Francisco, CA on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7756541",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "940716995095391201435184594163223451423905479343364891478799713066859628545",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797627600,
+   "q": "Will SpaceX (SPCX) close at $155-$160 on the final day of trading of the week of Dec 14 – ",
+   "touched": null
+  },
+  {
+   "id": "7882205",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "751979134629546323053316070343930281589072015630318866140581803806209081344",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797627600,
+   "q": "Solana Up or Down - December 18, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7882207",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "582361245489582458912421846858840712642782349376799809319583200425248030720",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797627600,
+   "q": "XRP Up or Down - December 18, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7775528",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "731131017656249663103839284741887088980935251386393884758274575218660868097",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797699600,
+   "q": "Will the price of Bitcoin be above $48,000 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7596569",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "533232430216173050577397415879249280844681144017821934851044970719579471873",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797708600,
+   "q": "Texas Southern Tigers vs. Texas State Bobcats",
+   "touched": null
+  },
+  {
+   "id": "7596728",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 0,
+   "token": "694228679327789818285448826060701985401952037572554952005156629527937417216",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797712200,
+   "q": "Texas State Bobcats vs. Arkansas-Pine Bluff Golden Lions (W)",
+   "touched": null
+  },
+  {
+   "id": "7640793",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1240107550547347578455108747151605677400212267188584627165824988495644459009",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797710400,
+   "q": "Will Saint-Pierre Milizac win on 2026-12-19?",
+   "touched": null
+  },
+  {
+   "id": "7640794",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1240107550547347578455108747151605677400212267188584627165824988495644459265",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797710400,
+   "q": "Will Saint-Pierre Milizac vs. Paris Saint-Germain FC end in a draw?",
+   "touched": null
+  },
+  {
+   "id": "7879092",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "861046919398739185573691895459417985462682352348093133776756976806434701312",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797626237,
+   "end_ts": 1797706800,
+   "q": "Will it rain in Seattle, WA on December 18?",
    "touched": null
   }
  ]
