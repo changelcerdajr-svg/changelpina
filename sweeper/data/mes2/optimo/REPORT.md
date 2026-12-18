@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.1 de 28 | corridas: 162
-- Capital inicial: $1,000.00 | valor actual: $1,020.46 | P&L: $+20.46 (+2.05%)
-- Efectivo libre: $206.84 | en ordenes abiertas: $662.95 (13) | en posiciones: $151.74 (3)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.1 de 28 | corridas: 163
+- Capital inicial: $1,000.00 | valor actual: $1,017.82 | P&L: $+17.82 (+1.78%)
+- Efectivo libre: $207.02 | en ordenes abiertas: $662.76 (13) | en posiciones: $151.74 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 264 colocadas, 32 llenadas, 52 tocadas sin llenarse (sorteo 30%), 167 expiradas
+- Ordenes virtuales: 265 colocadas, 32 llenadas, 53 tocadas sin llenarse (sorteo 30%), 167 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,26 +29,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 99.6c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $50.83 | 98.5c | 98.5c | deportes_ganador |  | Oronde Gadsden: 2+ Touchdowns |
-| $50.73 | 97.8c | 95.9c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
+| $50.73 | 97.8c | 90.8c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2760 | abiertas: 625 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2790 | abiertas: 607 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1246 | 98.95c | 99.12% | +0.17 pts | -0.35 a +0.68 | 11 |
-| clima_cierre | tocadas | 636 | 98.67c | 98.27% | -0.40 pts | -1.41 a +0.61 | 11 |
-| cripto_cierre | todas | 1076 | 98.83c | 100.00% | +1.17 pts | +1.12 a +1.22 | 0 |
-| cripto_cierre | tocadas | 797 | 98.72c | 100.00% | +1.28 pts | +1.22 a +1.34 | 0 |
-| deportes_ganador | todas | 166 | 98.44c | 99.40% | +0.95 pts | -0.22 a +2.13 | 1 |
-| deportes_ganador | tocadas | 117 | 98.29c | 100.00% | +1.71 pts | +1.57 a +1.84 | 0 |
-| otros_cierre | todas | 272 | 98.92c | 100.00% | +1.08 pts | +1.01 a +1.15 | 0 |
-| otros_cierre | tocadas | 168 | 98.69c | 100.00% | +1.31 pts | +1.23 a +1.40 | 0 |
-| TOTAL | todas | 2760 | 98.87c | 99.57% | +0.70 pts | +0.45 a +0.94 | 12 |
-| TOTAL | tocadas | 1718 | 98.67c | 99.36% | +0.69 pts | +0.31 a +1.07 | 11 |
+| clima_cierre | todas | 1252 | 98.95c | 99.12% | +0.17 pts | -0.35 a +0.68 | 11 |
+| clima_cierre | tocadas | 638 | 98.67c | 98.28% | -0.39 pts | -1.40 a +0.61 | 11 |
+| cripto_cierre | todas | 1086 | 98.82c | 100.00% | +1.18 pts | +1.13 a +1.23 | 0 |
+| cripto_cierre | tocadas | 803 | 98.71c | 100.00% | +1.29 pts | +1.23 a +1.34 | 0 |
+| deportes_ganador | todas | 167 | 98.44c | 99.40% | +0.96 pts | -0.20 a +2.13 | 1 |
+| deportes_ganador | tocadas | 118 | 98.29c | 100.00% | +1.71 pts | +1.58 a +1.84 | 0 |
+| otros_cierre | todas | 285 | 98.90c | 100.00% | +1.10 pts | +1.03 a +1.17 | 0 |
+| otros_cierre | tocadas | 181 | 98.67c | 100.00% | +1.33 pts | +1.26 a +1.41 | 0 |
+| TOTAL | todas | 2790 | 98.87c | 99.57% | +0.70 pts | +0.46 a +0.95 | 12 |
+| TOTAL | tocadas | 1740 | 98.66c | 99.37% | +0.70 pts | +0.33 a +1.08 | 11 |
 
 Peores casos del registro sombra:
 
