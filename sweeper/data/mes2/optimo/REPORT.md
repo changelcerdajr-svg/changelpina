@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.3 de 28 | corridas: 167
-- Capital inicial: $1,000.00 | valor actual: $971.42 | P&L: $-28.58 (-2.86%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.3 de 28 | corridas: 168
+- Capital inicial: $1,000.00 | valor actual: $971.29 | P&L: $-28.71 (-2.87%)
 - Efectivo libre: $176.78 | en ordenes abiertas: $642.46 (13) | en posiciones: $152.32 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 271 colocadas, 34 llenadas, 55 tocadas sin llenarse (sorteo 30%), 169 expiradas
@@ -30,26 +30,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 99.6c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $51.07 | 99.7c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
-| $51.07 | 98.8c | 98.8c | deportes_ganador |  | Will US Oberlauterbach-Eberbach win on 2026-12-18? |
+| $51.07 | 98.8c | 98.6c | deportes_ganador |  | Will US Oberlauterbach-Eberbach win on 2026-12-18? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2897 | abiertas: 547 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2921 | abiertas: 524 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1286 | 98.95c | 98.99% | +0.04 pts | -0.51 a +0.58 | 13 |
-| clima_cierre | tocadas | 658 | 98.67c | 98.02% | -0.64 pts | -1.70 a +0.42 | 13 |
-| cripto_cierre | todas | 1133 | 98.81c | 100.00% | +1.19 pts | +1.14 a +1.24 | 0 |
-| cripto_cierre | tocadas | 846 | 98.71c | 100.00% | +1.29 pts | +1.24 a +1.35 | 0 |
+| clima_cierre | todas | 1309 | 98.95c | 99.01% | +0.06 pts | -0.47 a +0.59 | 13 |
+| clima_cierre | tocadas | 673 | 98.66c | 98.07% | -0.59 pts | -1.63 a +0.44 | 13 |
+| cripto_cierre | todas | 1134 | 98.81c | 100.00% | +1.19 pts | +1.14 a +1.24 | 0 |
+| cripto_cierre | tocadas | 847 | 98.71c | 100.00% | +1.29 pts | +1.24 a +1.35 | 0 |
 | deportes_ganador | todas | 182 | 98.42c | 99.45% | +1.03 pts | -0.04 a +2.10 | 1 |
 | deportes_ganador | tocadas | 132 | 98.28c | 100.00% | +1.72 pts | +1.59 a +1.84 | 0 |
 | otros_cierre | todas | 296 | 98.89c | 100.00% | +1.11 pts | +1.05 a +1.18 | 0 |
 | otros_cierre | tocadas | 191 | 98.66c | 100.00% | +1.34 pts | +1.27 a +1.41 | 0 |
-| TOTAL | todas | 2897 | 98.86c | 99.52% | +0.66 pts | +0.41 a +0.91 | 14 |
-| TOTAL | tocadas | 1827 | 98.66c | 99.29% | +0.63 pts | +0.25 a +1.02 | 13 |
+| TOTAL | todas | 2921 | 98.86c | 99.52% | +0.67 pts | +0.42 a +0.92 | 14 |
+| TOTAL | tocadas | 1843 | 98.65c | 99.29% | +0.64 pts | +0.26 a +1.02 | 13 |
 
 Peores casos del registro sombra:
 

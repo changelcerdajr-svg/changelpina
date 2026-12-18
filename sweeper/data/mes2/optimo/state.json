@@ -349,7 +349,9 @@
    "hours": 18.68,
    "liq": 11049,
    "fill_ts": 1797577398.88489,
-   "mark": 0.988
+   "mark": 0.9855,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3447,6 +3449,19 @@
    "placed": 3,
    "shadow_open": 547,
    "shadow_closed": 22
+  },
+  {
+   "ts": "2026-12-18T08:03:44Z",
+   "equity": 971.29,
+   "cash": 176.78,
+   "orders": 13,
+   "positions": 3,
+   "closed": 31,
+   "scanned": 10892,
+   "candidates": 76,
+   "placed": 0,
+   "shadow_open": 524,
+   "shadow_closed": 24
   }
  ],
  "halted": false,
@@ -3562,45 +3577,6 @@
    "touched": 1
   },
   {
-   "id": "7831635",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1058707266970153508433912458049604062901994745971307681288675215253920810497",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Austin be between 64-65°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831644",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1347399714932935258399418511100818267031712477924793910421492626881972798465",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Houston be between 58-59°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831799",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1317388882511031370945156284417933475407555683100220962818956992710755485697",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Dallas be between 62-63°F on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7832584",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3638,110 +3614,6 @@
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be 66°F or higher on December 17?",
    "touched": 1
-  },
-  {
-   "id": "7832617",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356099585",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 16°C or below on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7832618",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356099841",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 17°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7832619",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356100097",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 18°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7832621",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356100609",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 20°C on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831631",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1058707266970153508433912458049604062901994745971307681288675215253920809473",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Austin be between 56-57°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831636",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1058707266970153508433912458049604062901994745971307681288675215253920810753",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Austin be between 66-67°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831795",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1317388882511031370945156284417933475407555683100220962818956992710755484673",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Dallas be between 54-55°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831830",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "953978285701112508292360686206938730053661865445142516596040277957325882881",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Chicago be between 40-41°F on December 17?",
-   "touched": 0
   },
   {
    "id": "7832577",
@@ -3848,58 +3720,6 @@
    "touched": 1
   },
   {
-   "id": "7832620",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356100353",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 19°C on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7832622",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356100865",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 21°C on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831648",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1347399714932935258399418511100818267031712477924793910421492626881972799489",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797429762,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Houston be between 66-67°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831829",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "953978285701112508292360686206938730053661865445142516596040277957325882625",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797429762,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Chicago be between 38-39°F on December 17?",
-   "touched": 1
-  },
-  {
    "id": "7832585",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3926,19 +3746,6 @@
    "touched": 1
   },
   {
-   "id": "7831643",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1347399714932935258399418511100818267031712477924793910421492626881972798209",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797436991,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Houston be between 56-57°F on December 17?",
-   "touched": 1
-  },
-  {
    "id": "7832609",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3952,32 +3759,6 @@
    "touched": 1
   },
   {
-   "id": "7832627",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "943642140784081622000619501143834928892205728837408830729314412073356102145",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797440657,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Mexico City be 26°C or higher on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831798",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1317388882511031370945156284417933475407555683100220962818956992710755485441",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797444154,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Dallas be between 60-61°F on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7832607",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3988,58 +3769,6 @@
    "ts": 1797455036,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be between 48-49°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831629",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1058707266970153508433912458049604062901994745971307681288675215253920808961",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797466500,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Austin be 53°F or below on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831640",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1347399714932935258399418511100818267031712477924793910421492626881972797441",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797466500,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Houston be 51°F or below on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831791",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1317388882511031370945156284417933475407555683100220962818956992710755483649",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797466500,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Dallas be 47°F or below on December 17?",
-   "touched": 0
-  },
-  {
-   "id": "7831824",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "953978285701112508292360686206938730053661865445142516596040277957325881345",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797466500,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Chicago be 29°F or below on December 17?",
    "touched": 1
   },
   {
@@ -4079,19 +3808,6 @@
    "ts": 1797469346,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be 47°F or below on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7831632",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1058707266970153508433912458049604062901994745971307681288675215253920809729",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797473001,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Austin be between 58-59°F on December 17?",
    "touched": 1
   },
   {
@@ -7280,19 +6996,6 @@
    "touched": 0
   },
   {
-   "id": "7860646",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "840297051318310968274006642087922399055237004829608101850323785252400529408",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797530652,
-   "end_ts": 1797541200,
-   "q": "USA 500 Up or Down on December 17?",
-   "touched": 1
-  },
-  {
    "id": "7854638",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7485,7 +7188,7 @@
    "ts": 1797534230,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Karachi be 24°C on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7855208",
@@ -7498,7 +7201,7 @@
    "ts": 1797534230,
    "end_ts": 1797595200,
    "q": "Will the lowest temperature in Karachi be 19°C on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7855209",
@@ -7511,7 +7214,7 @@
    "ts": 1797534230,
    "end_ts": 1797595200,
    "q": "Will the lowest temperature in Karachi be 20°C or higher on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7859151",
@@ -7524,7 +7227,7 @@
    "ts": 1797534230,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Panama City be 29°C on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7860643",
@@ -10566,6 +10269,19 @@
    "ts": 1797577398,
    "end_ts": 1797613207,
    "q": "Will MrBeast's next video get between 46 and 48 million views on day 2?",
+   "touched": null
+  },
+  {
+   "id": "7741671",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "911113148317613355684945473727950656289337183983359134800721053373251454209",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797580987,
+   "end_ts": 1797656340,
+   "q": "Will Trump's approval rating be 39.5 or higher on December 18, 2026?",
    "touched": null
   }
  ]

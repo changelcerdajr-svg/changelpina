@@ -170,69 +170,6 @@
    "end_ts": 1797570000.0,
    "hours": 0.97,
    "liq": 4194
-  },
-  {
-   "oid": "7827340-1797577273",
-   "id": "7827340",
-   "q": "Spread: Al Faisaly Saudi Club (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1563029",
-   "side": 1,
-   "token": "501844479140869858006098596928977265971202633466515465286714787751109066753",
-   "px": 0.971,
-   "tick": 0.001,
-   "mid": 0.9715,
-   "bid": 0.965,
-   "ask": 0.978,
-   "shares": 52.464,
-   "cost": 50.9425,
-   "ts": 1797577273.977682,
-   "end_ts": 1797605100.0,
-   "hours": 7.73,
-   "liq": 4012
-  },
-  {
-   "oid": "7827353-1797577273",
-   "id": "7827353",
-   "q": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1563029",
-   "side": 1,
-   "token": "564800181970020026127749709839418707256434280199278138639486077426118688769",
-   "px": 0.979,
-   "tick": 0.001,
-   "mid": 0.9795,
-   "bid": 0.975,
-   "ask": 0.984,
-   "shares": 52.0353,
-   "cost": 50.9425,
-   "ts": 1797577273.977682,
-   "end_ts": 1797605100.0,
-   "hours": 7.73,
-   "liq": 4058
-  },
-  {
-   "oid": "7747340-1797577273",
-   "id": "7747340",
-   "q": "Will the price of Bitcoin be less than $38,000 on December 18?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1545441",
-   "side": 1,
-   "token": "957416516533834876769232258553855419952508071420629542092024681740590120961",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.997,
-   "ask": 0.998,
-   "shares": 51.0958,
-   "cost": 50.9425,
-   "ts": 1797577273.977682,
-   "end_ts": 1797613200.0,
-   "hours": 9.98,
-   "liq": 23161
   }
  ],
  "positions": [
@@ -257,7 +194,78 @@
    "hours": 1.97,
    "liq": 1419,
    "fill_ts": 1797577273.977682,
-   "mark": 0.996
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7827340-1797577273",
+   "id": "7827340",
+   "q": "Spread: Al Faisaly Saudi Club (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1563029",
+   "side": 1,
+   "token": "501844479140869858006098596928977265971202633466515465286714787751109066753",
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.9715,
+   "bid": 0.965,
+   "ask": 0.978,
+   "shares": 52.464,
+   "cost": 50.9425,
+   "ts": 1797577273.977682,
+   "end_ts": 1797605100.0,
+   "hours": 7.73,
+   "liq": 4012,
+   "fill_ts": 1797580879.105426,
+   "mark": 0.971
+  },
+  {
+   "oid": "7827353-1797577273",
+   "id": "7827353",
+   "q": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1563029",
+   "side": 1,
+   "token": "564800181970020026127749709839418707256434280199278138639486077426118688769",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.9795,
+   "bid": 0.975,
+   "ask": 0.984,
+   "shares": 52.0353,
+   "cost": 50.9425,
+   "ts": 1797577273.977682,
+   "end_ts": 1797605100.0,
+   "hours": 7.73,
+   "liq": 4058,
+   "fill_ts": 1797580879.105426,
+   "mark": 0.979
+  },
+  {
+   "oid": "7747340-1797577273",
+   "id": "7747340",
+   "q": "Will the price of Bitcoin be less than $38,000 on December 18?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1545441",
+   "side": 1,
+   "token": "957416516533834876769232258553855419952508071420629542092024681740590120961",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 51.0958,
+   "cost": 50.9425,
+   "ts": 1797577273.977682,
+   "end_ts": 1797613200.0,
+   "hours": 9.98,
+   "liq": 23161,
+   "fill_ts": 1797580879.105426,
+   "mark": 0.997
   }
  ],
  "closed": [
@@ -3205,12 +3213,25 @@
    "placed": 3,
    "shadow_open": 382,
    "shadow_closed": 9
+  },
+  {
+   "ts": "2026-12-18T08:01:56Z",
+   "equity": 1018.8,
+   "cash": 407.54,
+   "orders": 8,
+   "positions": 4,
+   "closed": 26,
+   "scanned": 10723,
+   "candidates": 187,
+   "placed": 0,
+   "shadow_open": 383,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
   "placed": 240,
-  "filled": 27,
+  "filled": 30,
   "expired": 126,
   "touched_not_filled": 76
  },
@@ -3385,32 +3406,6 @@
    "touched": 1
   },
   {
-   "id": "3009176",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "47684365129387803778771521953842138307188079739004478966902635900301036174435",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797483667,
-   "end_ts": 1797569940,
-   "q": "Will Dune: Part Three be delayed?",
-   "touched": 1
-  },
-  {
-   "id": "7029459",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "71856922817284917826413886707286466523619335543532964689998363790800236191625",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797487173,
-   "end_ts": 1797569940,
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 17, 2026?",
-   "touched": 0
-  },
-  {
    "id": "7359726",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -3486,32 +3481,6 @@
    "ts": 1797490873,
    "end_ts": 1797583200,
    "q": "Sydney FC vs. Perth Glory FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7404137",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "14372053068661454459117812155642695286503963509278913968375420284409641666999",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797508876,
-   "end_ts": 1797569940,
-   "q": "Will the next Claude Opus model (5.6+) be released on December 17, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7681490",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "107646433765049803610425555494865862810416746466509874568519357994742794748419",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797508876,
-   "end_ts": 1797569940,
-   "q": "Next Claude Opus (5.6+) released by December 17, 2026?",
    "touched": 1
   },
   {
@@ -4760,7 +4729,7 @@
    "ts": 1797534075,
    "end_ts": 1797623100,
    "q": "US Lecce vs. FC Internazionale Milano: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7778827",
@@ -4773,7 +4742,7 @@
    "ts": 1797534075,
    "end_ts": 1797623100,
    "q": "Royal Antwerp FC vs. Oud-Heverlee Leuven: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7778828",
@@ -4786,7 +4755,7 @@
    "ts": 1797534075,
    "end_ts": 1797623100,
    "q": "Royal Antwerp FC vs. Oud-Heverlee Leuven: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7826327",
@@ -4799,7 +4768,7 @@
    "ts": 1797534075,
    "end_ts": 1797622200,
    "q": "Hellas Verona FC vs. US Cremonese: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7826328",
@@ -4812,7 +4781,7 @@
    "ts": 1797534075,
    "end_ts": 1797622200,
    "q": "Hellas Verona FC vs. US Cremonese: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7570441",
@@ -4825,7 +4794,7 @@
    "ts": 1797534075,
    "end_ts": 1797640200,
    "q": "South Carolina State Bulldogs vs. Wichita State Shockers",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7570760",
@@ -4838,7 +4807,7 @@
    "ts": 1797534075,
    "end_ts": 1797640200,
    "q": "Alcorn State Braves vs. North Texas Mean Green (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7570767",
@@ -4851,7 +4820,7 @@
    "ts": 1797534075,
    "end_ts": 1797640200,
    "q": "Coppin State Eagles vs. SMU Mustangs (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7881820",
@@ -4864,20 +4833,7 @@
    "ts": 1797534075,
    "end_ts": 1797642000,
    "q": "Anaheim Ducks vs. Minnesota Wild: O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7860643",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "613837882736558423769156694531868367462990879383278381801850717277303865344",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797537672,
-   "end_ts": 1797541200,
-   "q": "SpaceX (SPCX) Up or Down on December 17?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7734268",
@@ -4890,7 +4846,7 @@
    "ts": 1797537672,
    "end_ts": 1797623100,
    "q": "1st Half Spread: US Lecce (-1.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7735105",
@@ -4903,7 +4859,7 @@
    "ts": 1797537672,
    "end_ts": 1797623100,
    "q": "US Lecce vs. FC Internazionale Milano: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7778829",
@@ -4916,7 +4872,7 @@
    "ts": 1797537672,
    "end_ts": 1797623100,
    "q": "Royal Antwerp FC vs. Oud-Heverlee Leuven: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7883671",
@@ -4929,7 +4885,7 @@
    "ts": 1797537672,
    "end_ts": 1797620400,
    "q": "Spread: Willem II Tilburg (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7883686",
@@ -4942,7 +4898,7 @@
    "ts": 1797537672,
    "end_ts": 1797620400,
    "q": "Telstar 1963 vs. Willem II Tilburg: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7883687",
@@ -4955,7 +4911,7 @@
    "ts": 1797537672,
    "end_ts": 1797620400,
    "q": "Telstar 1963 vs. Willem II Tilburg: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7570769",
@@ -4968,7 +4924,7 @@
    "ts": 1797537672,
    "end_ts": 1797643800,
    "q": "Belmont Bruins vs. Vanderbilt Commodores (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7613891",
@@ -8179,6 +8135,84 @@
    "ts": 1797577273,
    "end_ts": 1797685200,
    "q": "Will Boluspor win on 2026-12-19?",
+   "touched": null
+  },
+  {
+   "id": "7827341",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "614512390438193609501318211967197019368322699218020497427270681155677978625",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797580879,
+   "end_ts": 1797605100,
+   "q": "Spread: Al Taawoun Saudi Club (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7892157",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "737354884606200198581585817795725798441661801409785455149993840259440312321",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797580879,
+   "end_ts": 1797638400,
+   "q": "Spread: Raptors (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "7741671",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "911113148317613355684945473727950656289337183983359134800721053373251454209",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797580879,
+   "end_ts": 1797656340,
+   "q": "Will Trump's approval rating be 39.5 or higher on December 18, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7743941",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "896070386446287982212929793702119657037164545327838142767598150166970892289",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797580879,
+   "end_ts": 1797685200,
+   "q": "1st Half Spread: Real Racing Club (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7744605",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "492044333279690864196883452400751074756657739285900612608168718896151396353",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1797580879,
+   "end_ts": 1797688800,
+   "q": "Spread: Parma Calcio 1913 (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7744620",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "564928424058667595281545214478809539313569340641429940131594961569538113537",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797580879,
+   "end_ts": 1797688800,
+   "q": "US Sassuolo Calcio vs. Parma Calcio 1913: O/U 6.5",
    "touched": null
   }
  ]
