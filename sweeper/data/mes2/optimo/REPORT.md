@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.1 de 28 | corridas: 161
-- Capital inicial: $1,000.00 | valor actual: $1,021.66 | P&L: $+21.66 (+2.17%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.1 de 28 | corridas: 162
+- Capital inicial: $1,000.00 | valor actual: $1,020.46 | P&L: $+20.46 (+2.05%)
 - Efectivo libre: $206.84 | en ordenes abiertas: $662.95 (13) | en posiciones: $151.74 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 264 colocadas, 32 llenadas, 52 tocadas sin llenarse (sorteo 30%), 167 expiradas
@@ -29,13 +29,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 99.6c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $50.83 | 98.5c | 98.5c | deportes_ganador |  | Oronde Gadsden: 2+ Touchdowns |
-| $50.73 | 97.8c | 98.2c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
+| $50.73 | 97.8c | 95.9c | clima_cierre |  | Carolina Hurricanes vs. Utah: O/U 2.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2760 | abiertas: 612 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2760 | abiertas: 625 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

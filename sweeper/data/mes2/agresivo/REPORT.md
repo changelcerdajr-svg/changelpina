@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.1 de 28 | corridas: 161
-- Capital inicial: $1,000.00 | valor actual: $861.30 | P&L: $-138.70 (-13.87%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $458.58 (9) | en posiciones: $403.91 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.1 de 28 | corridas: 162
+- Capital inicial: $1,000.00 | valor actual: $861.38 | P&L: $-138.62 (-13.86%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $372.45 (8) | en posiciones: $490.04 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 235 colocadas, 66 llenadas, 73 tocadas sin llenarse (sorteo 30%), 87 expiradas
+- Ordenes virtuales: 236 colocadas, 67 llenadas, 74 tocadas sin llenarse (sorteo 30%), 87 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,16 +31,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $85.85 | 99.7c | 99.2c | otros_cierre |  | Will Dune: Part Three be delayed? |
+| $85.85 | 99.7c | 99.4c | otros_cierre |  | Will Dune: Part Three be delayed? |
 | $80.83 | 99.7c | 99.2c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 17, 2026? |
 | $85.85 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 17? |
 | $50.13 | 99.7c | 99.7c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 17? |
+| $86.13 | 99.7c | 99.7c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8169 | abiertas: 2495 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8171 | abiertas: 2514 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -48,14 +49,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 2104 | 98.89c | 98.67% | -0.22 pts | -0.71 a +0.26 | 28 |
 | cripto_cierre | todas | 1305 | 98.66c | 99.46% | +0.81 pts | +0.41 a +1.21 | 7 |
 | cripto_cierre | tocadas | 1190 | 98.75c | 99.41% | +0.66 pts | +0.23 a +1.10 | 7 |
-| deportes_previo | todas | 3890 | 97.91c | 96.92% | -1.00 pts | -1.54 a -0.46 | 120 |
-| deportes_previo | tocadas | 3809 | 97.94c | 96.90% | -1.04 pts | -1.59 a -0.49 | 118 |
+| deportes_previo | todas | 3892 | 97.91c | 96.92% | -1.00 pts | -1.54 a -0.46 | 120 |
+| deportes_previo | tocadas | 3811 | 97.94c | 96.90% | -1.04 pts | -1.59 a -0.49 | 118 |
 | otros_cierre | todas | 717 | 99.21c | 99.44% | +0.23 pts | -0.32 a +0.77 | 4 |
 | otros_cierre | tocadas | 683 | 99.22c | 99.41% | +0.20 pts | -0.37 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8169 | 98.39c | 98.03% | -0.36 pts | -0.66 a -0.06 | 161 |
-| TOTAL | tocadas | 7814 | 98.42c | 97.97% | -0.46 pts | -0.77 a -0.14 | 159 |
+| TOTAL | todas | 8171 | 98.39c | 98.03% | -0.36 pts | -0.66 a -0.06 | 161 |
+| TOTAL | tocadas | 7816 | 98.42c | 97.97% | -0.45 pts | -0.76 a -0.14 | 159 |
 
 Peores casos del registro sombra:
 
