@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.9 de 28 | corridas: 184
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.0 de 28 | corridas: 185
 - Capital inicial: $1,000.00 | valor actual: $971.02 | P&L: $-28.98 (-2.90%)
-- Efectivo libre: $202.13 | en ordenes abiertas: $576.22 (13) | en posiciones: $193.38 (4)
+- Efectivo libre: $199.71 | en ordenes abiertas: $578.63 (13) | en posiciones: $193.38 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 296 colocadas, 36 llenadas, 67 tocadas sin llenarse (sorteo 30%), 180 expiradas
+- Ordenes virtuales: 297 colocadas, 36 llenadas, 67 tocadas sin llenarse (sorteo 30%), 181 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.18 | 99.7c | 98.6c | otros_cierre |  | Military action against Crimean Bridge by December 15? |
 | $51.07 | 98.8c | 99.2c | deportes_ganador |  | Will US Oberlauterbach-Eberbach win on 2026-12-18? |
-| $43.57 | 97.3c | 97.1c | clima_cierre |  | Carolina Hurricanes vs. Colorado Avalanche: O/U 2.5 |
+| $43.57 | 97.3c | 97.0c | clima_cierre |  | Carolina Hurricanes vs. Colorado Avalanche: O/U 2.5 |
 | $48.56 | 98.3c | 97.8c | clima_cierre |  | Will the highest temperature in London be 9°C on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3155 | abiertas: 692 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3188 | abiertas: 663 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1412 | 98.95c | 98.94% | -0.01 pts | -0.54 a +0.52 | 15 |
-| clima_cierre | tocadas | 725 | 98.67c | 98.07% | -0.60 pts | -1.60 a +0.40 | 14 |
+| clima_cierre | todas | 1426 | 98.95c | 98.95% | -0.01 pts | -0.53 a +0.52 | 15 |
+| clima_cierre | tocadas | 730 | 98.67c | 98.08% | -0.59 pts | -1.58 a +0.40 | 14 |
 | cripto_cierre | todas | 1244 | 98.82c | 99.92% | +1.10 pts | +0.94 a +1.27 | 1 |
 | cripto_cierre | tocadas | 916 | 98.71c | 99.89% | +1.18 pts | +0.96 a +1.40 | 1 |
 | deportes_ganador | todas | 188 | 98.42c | 99.47% | +1.05 pts | +0.01 a +2.09 | 1 |
 | deportes_ganador | tocadas | 136 | 98.27c | 100.00% | +1.73 pts | +1.60 a +1.85 | 0 |
-| otros_cierre | todas | 311 | 98.89c | 100.00% | +1.11 pts | +1.04 a +1.17 | 0 |
-| otros_cierre | tocadas | 199 | 98.67c | 100.00% | +1.33 pts | +1.26 a +1.40 | 0 |
-| TOTAL | todas | 3155 | 98.86c | 99.46% | +0.60 pts | +0.35 a +0.86 | 17 |
-| TOTAL | tocadas | 1976 | 98.66c | 99.24% | +0.58 pts | +0.20 a +0.96 | 15 |
+| otros_cierre | todas | 330 | 98.93c | 100.00% | +1.07 pts | +1.01 a +1.13 | 0 |
+| otros_cierre | tocadas | 212 | 98.72c | 100.00% | +1.28 pts | +1.21 a +1.35 | 0 |
+| TOTAL | todas | 3188 | 98.87c | 99.47% | +0.60 pts | +0.35 a +0.85 | 17 |
+| TOTAL | tocadas | 1994 | 98.67c | 99.25% | +0.58 pts | +0.20 a +0.96 | 15 |
 
 Peores casos del registro sombra:
 
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 32 operaciones cerradas en 7.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 32 operaciones cerradas en 8.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

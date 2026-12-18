@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 202.1277,
+ "cash": 199.7117,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7570441-1797591789",
-   "id": "7570441",
-   "q": "South Carolina State Bulldogs vs. Wichita State Shockers",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1504433",
-   "side": 1,
-   "token": "818739320389463709429857981278013434502924107204767300642566914475944837121",
-   "px": 0.985,
-   "tick": 0.001,
-   "mid": 0.9855,
-   "bid": 0.981,
-   "ask": 0.99,
-   "shares": 44.2349,
-   "cost": 43.5714,
-   "ts": 1797591789.419347,
-   "end_ts": 1797640200.0,
-   "hours": 13.45,
-   "liq": 27014
-  },
   {
    "oid": "7879015-1797595451",
    "id": "7879015",
@@ -275,6 +254,27 @@
    "end_ts": 1797631500.0,
    "hours": 0.01,
    "liq": 1623
+  },
+  {
+   "oid": "7812231-1797635020",
+   "id": "7812231",
+   "q": "Will Boluspor win on 2026-12-19?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1559339",
+   "side": 1,
+   "token": "1017985247232513444462336844295889058887242613617316236059785046088350695937",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.9745,
+   "bid": 0.971,
+   "ask": 0.978,
+   "shares": 47.215,
+   "cost": 45.9874,
+   "ts": 1797635020.61938,
+   "end_ts": 1797685200.0,
+   "hours": 13.94,
+   "liq": 38529
   }
  ],
  "positions": [
@@ -349,7 +349,7 @@
    "hours": 16.95,
    "liq": 14533,
    "fill_ts": 1797620678.021032,
-   "mark": 0.971,
+   "mark": 0.9705,
    "stuck": false,
    "disputed": false
   },
@@ -374,7 +374,7 @@
    "hours": 17.92,
    "liq": 2058,
    "fill_ts": 1797620678.021032,
-   "mark": 0.9775,
+   "mark": 0.978,
    "stuck": false,
    "disputed": false
   }
@@ -3725,13 +3725,26 @@
    "placed": 1,
    "shadow_open": 692,
    "shadow_closed": 29
+  },
+  {
+   "ts": "2026-12-18T23:04:33Z",
+   "equity": 971.02,
+   "cash": 199.71,
+   "orders": 13,
+   "positions": 4,
+   "closed": 32,
+   "scanned": 13192,
+   "candidates": 97,
+   "placed": 1,
+   "shadow_open": 663,
+   "shadow_closed": 33
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 296,
+  "placed": 297,
   "filled": 36,
-  "expired": 180,
+  "expired": 181,
   "touched_not_filled": 67
  },
  "shadow": [
@@ -3931,19 +3944,6 @@
    "touched": 1
   },
   {
-   "id": "7854635",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1235604800704870622090446528626079218324653312873541400450032138619707197441",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Tel Aviv be 20°C on December 18?",
-   "touched": 0
-  },
-  {
    "id": "7854699",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4032,58 +4032,6 @@
    "ts": 1797508975,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Amsterdam be 9°C on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7854873",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1050173131220166025762194907096670155534497096153159711278116024020042252801",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Helsinki be -1°C on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7854874",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1050173131220166025762194907096670155534497096153159711278116024020042253057",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Helsinki be 0°C on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7854882",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1050173131220166025762194907096670155534497096153159711278116024020042254337",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Helsinki be 5°C on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7854947",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1086953152847228632534122713298571276854125547832847364370751417297758324737",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797508975,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Cape Town be 28°C on December 18?",
    "touched": 1
   },
   {
@@ -4620,45 +4568,6 @@
    "touched": 1
   },
   {
-   "id": "7854880",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1050173131220166025762194907096670155534497096153159711278116024020042254081",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797512558,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Helsinki be 4°C on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7854939",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1086953152847228632534122713298571276854125547832847364370751417297758322689",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797512558,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Cape Town be 20°C or below on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7854940",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1086953152847228632534122713298571276854125547832847364370751417297758322945",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797512558,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Cape Town be 21°C on December 18?",
-   "touched": 0
-  },
-  {
    "id": "7857410",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4891,19 +4800,6 @@
    "end_ts": 1797595200,
    "q": "Will the highest temperature in San Francisco be between 64-65°F on December 18?",
    "touched": 1
-  },
-  {
-   "id": "7854631",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1235604800704870622090446528626079218324653312873541400450032138619707196417",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797513607,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Tel Aviv be 16°C on December 18?",
-   "touched": 0
   },
   {
    "id": "7859023",
@@ -5179,19 +5075,6 @@
    "touched": 0
   },
   {
-   "id": "7854630",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1235604800704870622090446528626079218324653312873541400450032138619707196161",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797519830,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Tel Aviv be 15°C on December 18?",
-   "touched": 0
-  },
-  {
    "id": "7854858",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5202,32 +5085,6 @@
    "ts": 1797519830,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Amsterdam be 7°C on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7854871",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1050173131220166025762194907096670155534497096153159711278116024020042252289",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797519830,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Helsinki be -3°C or below on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7854872",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1050173131220166025762194907096670155534497096153159711278116024020042252545",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797519830,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Helsinki be -2°C on December 18?",
    "touched": 0
   },
   {
@@ -6687,19 +6544,6 @@
    "touched": 1
   },
   {
-   "id": "7867181",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "482540703104604272917364628361572385311556129225884896993052568537450676225",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797547964,
-   "end_ts": 1797631200,
-   "q": "Will Gold (XAUUSD) hit (LOW) $3,350 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
    "id": "7854914",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6765,110 +6609,6 @@
    "touched": 1
   },
   {
-   "id": "7747177",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770303489",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"BbY WOW - KAROL G, Judeline, rusowsky\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747178",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770303745",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"Stop The Wedding! - Ashe\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747180",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770304257",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"the cure - Olivia Rodrigo\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747181",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770304513",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"Nicole Kidman - ADÉLA\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747182",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770304769",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747183",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770305025",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747185",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770305537",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"Last Christmas - Wham!\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747187",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770305793",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797552180,
-   "end_ts": 1797638340,
-   "q": "Will \"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard\"",
-   "touched": 1
-  },
-  {
    "id": "7859049",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6921,58 +6661,6 @@
    "touched": 1
   },
   {
-   "id": "7747184",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1158393290663858329385278975573041680584788481661712773245701955721770305280",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797555858,
-   "end_ts": 1797638340,
-   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #2 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7747207",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1179345944316571491866508414727398746521908068942574031575345792384212403713",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797555858,
-   "end_ts": 1797638340,
-   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #2 US song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7747208",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1179345944316571491866508414727398746521908068942574031575345792384212403969",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797555858,
-   "end_ts": 1797638340,
-   "q": "Will \"Last Christmas - Wham!\" be the #2 US song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7747210",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1179345944316571491866508414727398746521908068942574031575345792384212404481",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797555858,
-   "end_ts": 1797638340,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #2 US song this week?",
-   "touched": 0
-  },
-  {
    "id": "7854264",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6997,19 +6685,6 @@
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Munich be 0°C or below on December 18?",
    "touched": 1
-  },
-  {
-   "id": "7854948",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1086953152847228632534122713298571276854125547832847364370751417297758324993",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797559417,
-   "end_ts": 1797595200,
-   "q": "Will the highest temperature in Cape Town be 29°C on December 18?",
-   "touched": 0
   },
   {
    "id": "7859076",
@@ -7048,71 +6723,6 @@
    "ts": 1797559417,
    "end_ts": 1797643800,
    "q": "Belmont Bruins vs. Vanderbilt Commodores (W)",
-   "touched": 1
-  },
-  {
-   "id": "7747165",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1222384320347370430467184861942298176813890168083290054380799675188996210689",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797559417,
-   "end_ts": 1797638340,
-   "q": "Will \"BbY WOW - KAROL G, Judeline, rusowsky\" be the #1 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747167",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1222384320347370430467184861942298176813890168083290054380799675188996211201",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797559417,
-   "end_ts": 1797638340,
-   "q": "Will \"Stop The Wedding! - Ashe\" be the #1 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747170",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1222384320347370430467184861942298176813890168083290054380799675188996211969",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797559417,
-   "end_ts": 1797638340,
-   "q": "Will \"Go Easy - Dua Lipa\" be the #1 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7747174",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1222384320347370430467184861942298176813890168083290054380799675188996212993",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797559417,
-   "end_ts": 1797638340,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7747175",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1222384320347370430467184861942298176813890168083290054380799675188996213249",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797559417,
-   "end_ts": 1797638340,
-   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 song this week?",
    "touched": 1
   },
   {
@@ -7478,19 +7088,6 @@
    "end_ts": 1797656400,
    "q": "Will Bitcoin dip to $37,000 on December 18?",
    "touched": 0
-  },
-  {
-   "id": "7747202",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1098301843852586438004003884785105758234085548765321459342319195772044708609",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797573787,
-   "end_ts": 1797638340,
-   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 US song this week?",
-   "touched": 1
   },
   {
    "id": "7330436",
@@ -7868,19 +7465,6 @@
    "end_ts": 1797656400,
    "q": "Will Bitcoin reach $48,000 on December 18?",
    "touched": 1
-  },
-  {
-   "id": "7747196",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1098301843852586438004003884785105758234085548765321459342319195772044707841",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797588235,
-   "end_ts": 1797638340,
-   "q": "Will \"Last Christmas - Wham!\" be the #1 US song this week?",
-   "touched": 0
   },
   {
    "id": "7879015",
@@ -12729,6 +12313,58 @@
    "ts": 1797631454,
    "end_ts": 1797717600,
    "q": "Rashid Shaheed: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7890871",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "486726395534682219898616704080904101372738916726518998096673451905501888513",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797635020,
+   "end_ts": 1797635100,
+   "q": "XRP Up or Down - December 18, 6:00PM-6:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7890875",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "511873880267594912354398320431188510411079731203799853552871104236421644289",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797635020,
+   "end_ts": 1797635100,
+   "q": "Dogecoin Up or Down - December 18, 6:00PM-6:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7521353",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "595951405385838971401334619068209491862231664845635503249651579410878300160",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797635020,
+   "end_ts": 1797656340,
+   "q": "Will Donald Trump publicly insult someone on December 18, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7640795",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 0,
+   "token": "1240107550547347578455108747151605677400212267188584627165824988495644459520",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797635020,
+   "end_ts": 1797710400,
+   "q": "Will Paris Saint-Germain FC win on 2026-12-19?",
    "touched": null
   }
  ]
