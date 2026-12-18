@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.1 de 28 | corridas: 163
-- Capital inicial: $1,000.00 | valor actual: $860.52 | P&L: $-139.48 (-13.95%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $372.45 (8) | en posiciones: $490.04 (6)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.2 de 28 | corridas: 164
+- Capital inicial: $1,000.00 | valor actual: $860.39 | P&L: $-139.61 (-13.96%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $295.86 (7) | en posiciones: $566.63 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 237 colocadas, 67 llenadas, 75 tocadas sin llenarse (sorteo 30%), 87 expiradas
+- Ordenes virtuales: 237 colocadas, 68 llenadas, 75 tocadas sin llenarse (sorteo 30%), 87 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,32 +31,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $85.85 | 99.7c | 99.1c | otros_cierre |  | Will Dune: Part Three be delayed? |
+| $85.85 | 99.7c | 99.4c | otros_cierre |  | Will Dune: Part Three be delayed? |
 | $80.83 | 99.7c | 99.2c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 17, 2026? |
 | $85.85 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 17? |
 | $50.13 | 99.7c | 99.7c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 17? |
-| $86.13 | 99.7c | 99.0c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
+| $86.13 | 99.7c | 98.5c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
+| $76.59 | 99.7c | 99.7c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8208 | abiertas: 2555 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8277 | abiertas: 2560 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2242 | 98.86c | 98.71% | -0.16 pts | -0.62 a +0.31 | 29 |
-| clima_cierre | tocadas | 2118 | 98.90c | 98.63% | -0.26 pts | -0.75 a +0.22 | 29 |
-| cripto_cierre | todas | 1307 | 98.65c | 99.46% | +0.81 pts | +0.42 a +1.21 | 7 |
-| cripto_cierre | tocadas | 1192 | 98.75c | 99.41% | +0.67 pts | +0.23 a +1.10 | 7 |
-| deportes_previo | todas | 3912 | 97.91c | 96.93% | -0.98 pts | -1.52 a -0.44 | 120 |
-| deportes_previo | tocadas | 3829 | 97.94c | 96.92% | -1.03 pts | -1.57 a -0.48 | 118 |
-| otros_cierre | todas | 717 | 99.21c | 99.44% | +0.23 pts | -0.32 a +0.77 | 4 |
+| clima_cierre | todas | 2258 | 98.86c | 98.67% | -0.19 pts | -0.66 a +0.28 | 30 |
+| clima_cierre | tocadas | 2134 | 98.89c | 98.59% | -0.30 pts | -0.79 a +0.19 | 30 |
+| cripto_cierre | todas | 1313 | 98.65c | 99.47% | +0.82 pts | +0.42 a +1.21 | 7 |
+| cripto_cierre | tocadas | 1198 | 98.74c | 99.42% | +0.67 pts | +0.24 a +1.10 | 7 |
+| deportes_previo | todas | 3958 | 97.91c | 96.94% | -0.97 pts | -1.50 a -0.43 | 121 |
+| deportes_previo | tocadas | 3872 | 97.94c | 96.93% | -1.01 pts | -1.55 a -0.47 | 119 |
+| otros_cierre | todas | 718 | 99.21c | 99.44% | +0.23 pts | -0.31 a +0.78 | 4 |
 | otros_cierre | tocadas | 683 | 99.22c | 99.41% | +0.20 pts | -0.37 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8208 | 98.39c | 98.03% | -0.37 pts | -0.66 a -0.07 | 162 |
-| TOTAL | tocadas | 7850 | 98.42c | 97.96% | -0.46 pts | -0.77 a -0.15 | 160 |
+| TOTAL | todas | 8277 | 98.39c | 98.02% | -0.37 pts | -0.67 a -0.07 | 164 |
+| TOTAL | tocadas | 7915 | 98.41c | 97.95% | -0.46 pts | -0.77 a -0.15 | 162 |
 
 Peores casos del registro sombra:
 
@@ -73,4 +74,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 61 operaciones cerradas en 7.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 61 operaciones cerradas en 7.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
