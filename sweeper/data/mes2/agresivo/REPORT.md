@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.2 de 28 | corridas: 164
-- Capital inicial: $1,000.00 | valor actual: $860.39 | P&L: $-139.61 (-13.96%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.2 de 28 | corridas: 165
+- Capital inicial: $1,000.00 | valor actual: $860.31 | P&L: $-139.69 (-13.97%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $295.86 (7) | en posiciones: $566.63 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 237 colocadas, 68 llenadas, 75 tocadas sin llenarse (sorteo 30%), 87 expiradas
@@ -36,28 +36,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $85.85 | 99.8c | 99.8c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 17? |
 | $50.13 | 99.7c | 99.7c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 17? |
 | $86.13 | 99.7c | 98.5c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
-| $76.59 | 99.7c | 99.7c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
+| $76.59 | 99.7c | 99.6c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8277 | abiertas: 2560 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 8337 | abiertas: 2644 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2258 | 98.86c | 98.67% | -0.19 pts | -0.66 a +0.28 | 30 |
-| clima_cierre | tocadas | 2134 | 98.89c | 98.59% | -0.30 pts | -0.79 a +0.19 | 30 |
+| clima_cierre | todas | 2265 | 98.86c | 98.68% | -0.19 pts | -0.65 a +0.28 | 30 |
+| clima_cierre | tocadas | 2140 | 98.89c | 98.60% | -0.30 pts | -0.79 a +0.20 | 30 |
 | cripto_cierre | todas | 1313 | 98.65c | 99.47% | +0.82 pts | +0.42 a +1.21 | 7 |
 | cripto_cierre | tocadas | 1198 | 98.74c | 99.42% | +0.67 pts | +0.24 a +1.10 | 7 |
-| deportes_previo | todas | 3958 | 97.91c | 96.94% | -0.97 pts | -1.50 a -0.43 | 121 |
-| deportes_previo | tocadas | 3872 | 97.94c | 96.93% | -1.01 pts | -1.55 a -0.47 | 119 |
+| deportes_previo | todas | 4011 | 97.92c | 96.93% | -0.98 pts | -1.51 a -0.45 | 123 |
+| deportes_previo | tocadas | 3923 | 97.94c | 96.92% | -1.03 pts | -1.56 a -0.49 | 121 |
 | otros_cierre | todas | 718 | 99.21c | 99.44% | +0.23 pts | -0.31 a +0.78 | 4 |
 | otros_cierre | tocadas | 683 | 99.22c | 99.41% | +0.20 pts | -0.37 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8277 | 98.39c | 98.02% | -0.37 pts | -0.67 a -0.07 | 164 |
-| TOTAL | tocadas | 7915 | 98.41c | 97.95% | -0.46 pts | -0.77 a -0.15 | 162 |
+| TOTAL | todas | 8337 | 98.39c | 98.01% | -0.38 pts | -0.68 a -0.08 | 166 |
+| TOTAL | tocadas | 7972 | 98.41c | 97.94% | -0.47 pts | -0.78 a -0.16 | 164 |
 
 Peores casos del registro sombra:
 
@@ -70,7 +70,7 @@ Peores casos del registro sombra:
 - 99.4c -> pago 0.0 | deportes_previo | tocada | GKS Katowice vs. Wisla Krakow: O/U 7.5
 - 99.3c -> pago 0.0 | deportes_previo | tocada | Spread: AD Alcorcon (-3.5)
 - 99.3c -> pago 0.0 | clima_cierre | tocada | Will the lowest temperature in Hong Kong be 19°C on December 17?
-- 99.1c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Wellington be 24°C on December 12?
+- 99.3c -> pago 0.0 | deportes_previo | tocada | Spread: Rīga FC (-3.5)
 
 ## Veredicto
 

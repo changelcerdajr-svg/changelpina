@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 34.6 de 28 | corridas: 840
-- Capital inicial: $1,000.00 | valor actual: $1,096.04 | P&L: $+96.04 (+9.60%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 34.7 de 28 | corridas: 841
+- Capital inicial: $1,000.00 | valor actual: $1,095.44 | P&L: $+95.44 (+9.54%)
 - Efectivo libre: $786.33 | en ordenes abiertas: $0.00 (0) | en posiciones: $316.23 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $316.23 en 4 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -34,16 +34,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $94.40 | 99.7c | 99.5c | otros_cierre | si | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
+| $94.40 | 99.7c | 98.6c | otros_cierre | si | Will "The Hunger Games: Sunrise on the Reaping" 3rd Weekend Box Office be betwee |
 | $106.29 | 99.8c | 99.9c | otros_cierre | si | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 97.1c | otros_cierre | si | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 78.3c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $87.92 | 97.9c | 97.2c | otros_cierre | si | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 78.9c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 40230 | abiertas: 28 | abiertas mas de 7 dias despues de su fecha de fin: 24
+- Resueltas: 40230 | abiertas: 28 | abiertas mas de 7 dias despues de su fecha de fin: 25
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -75,4 +75,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.60% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.54% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
