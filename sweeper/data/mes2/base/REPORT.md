@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 7.4 de 28 | corridas: 170
-- Capital inicial: $1,000.00 | valor actual: $1,018.70 | P&L: $+18.70 (+1.87%)
-- Efectivo libre: $407.54 | en ordenes abiertas: $407.54 (8) | en posiciones: $203.77 (4)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 7.4 de 28 | corridas: 171
+- Capital inicial: $1,000.00 | valor actual: $1,018.72 | P&L: $+18.72 (+1.87%)
+- Efectivo libre: $407.59 | en ordenes abiertas: $407.49 (8) | en posiciones: $203.77 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 240 colocadas, 30 llenadas, 76 tocadas sin llenarse (sorteo 30%), 126 expiradas
+- Ordenes virtuales: 242 colocadas, 30 llenadas, 76 tocadas sin llenarse (sorteo 30%), 128 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,13 +30,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.94 | 99.6c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 | $50.94 | 97.1c | 97.0c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
 | $50.94 | 97.9c | 98.0c | deportes_previo |  | Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5 |
-| $50.94 | 99.7c | 99.6c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
+| $50.94 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2668 | abiertas: 447 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2668 | abiertas: 452 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

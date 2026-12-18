@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.4 de 28 | corridas: 170
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 7.4 de 28 | corridas: 171
 - Capital inicial: $1,000.00 | valor actual: $971.44 | P&L: $-28.56 (-2.86%)
 - Efectivo libre: $179.05 | en ordenes abiertas: $640.20 (13) | en posiciones: $152.32 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -36,23 +36,24 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2943 | abiertas: 524 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2944 | abiertas: 530 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 1327 | 98.95c | 99.02% | +0.07 pts | -0.45 a +0.60 | 13 |
 | clima_cierre | tocadas | 686 | 98.66c | 98.10% | -0.56 pts | -1.58 a +0.46 | 13 |
-| cripto_cierre | todas | 1138 | 98.81c | 100.00% | +1.19 pts | +1.14 a +1.24 | 0 |
-| cripto_cierre | tocadas | 849 | 98.70c | 100.00% | +1.30 pts | +1.24 a +1.35 | 0 |
+| cripto_cierre | todas | 1139 | 98.81c | 99.91% | +1.10 pts | +0.92 a +1.28 | 1 |
+| cripto_cierre | tocadas | 850 | 98.71c | 99.88% | +1.18 pts | +0.94 a +1.42 | 1 |
 | deportes_ganador | todas | 182 | 98.42c | 99.45% | +1.03 pts | -0.04 a +2.10 | 1 |
 | deportes_ganador | tocadas | 132 | 98.28c | 100.00% | +1.72 pts | +1.59 a +1.84 | 0 |
 | otros_cierre | todas | 296 | 98.89c | 100.00% | +1.11 pts | +1.05 a +1.18 | 0 |
 | otros_cierre | tocadas | 191 | 98.66c | 100.00% | +1.34 pts | +1.27 a +1.41 | 0 |
-| TOTAL | todas | 2943 | 98.86c | 99.52% | +0.67 pts | +0.42 a +0.92 | 14 |
-| TOTAL | tocadas | 1858 | 98.66c | 99.30% | +0.65 pts | +0.27 a +1.02 | 13 |
+| TOTAL | todas | 2944 | 98.86c | 99.49% | +0.64 pts | +0.38 a +0.89 | 15 |
+| TOTAL | tocadas | 1859 | 98.66c | 99.25% | +0.59 pts | +0.20 a +0.98 | 14 |
 
 Peores casos del registro sombra:
 
+- 99.5c -> pago 0.0 | cripto_cierre | tocada | Solana Up or Down - December 17, 5:00PM-5:05PM ET
 - 99.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Lucknow be 17°C on December 17?
 - 99.2c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Shanghai be 9°C on December 17?
 - 98.7c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Lucknow be 19°C on December 14?
@@ -62,7 +63,6 @@ Peores casos del registro sombra:
 - 98.1c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Wellington be 23°C on December 12?
 - 97.7c -> pago 0.0 | clima_cierre | tocada | Carolina Hurricanes vs. Utah: O/U 2.5
 - 97.6c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Wuhan be 4°C on December 14?
-- 97.4c -> pago 0.0 | deportes_ganador | no tocada | Tarleton State Texans vs. Texas A&M Aggies (W)
 
 ## Veredicto
 
