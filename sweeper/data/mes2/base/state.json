@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 409.6388,
+ "cash": 409.5243,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -86,27 +86,6 @@
    "end_ts": 1797638400.0,
    "hours": 7.98,
    "liq": 14631
-  },
-  {
-   "oid": "7881840-1797613284",
-   "id": "7881840",
-   "q": "Nashville Predators vs. New York Rangers: O/U 2.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1557587",
-   "side": 0,
-   "token": "818696323771625102796776331834074903192834313196631277249411776255392481280",
-   "px": 0.974,
-   "tick": 0.001,
-   "mid": 0.974,
-   "bid": 0.968,
-   "ask": 0.98,
-   "shares": 52.3453,
-   "cost": 50.9843,
-   "ts": 1797613284.015129,
-   "end_ts": 1797638400.0,
-   "hours": 6.98,
-   "liq": 24627
   },
   {
    "oid": "7756292-1797616891",
@@ -233,6 +212,27 @@
    "end_ts": 1797656340.0,
    "hours": 10.96,
    "liq": 1753
+  },
+  {
+   "oid": "7570769-1797620477",
+   "id": "7570769",
+   "q": "Belmont Bruins vs. Vanderbilt Commodores (W)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1504527",
+   "side": 1,
+   "token": "882367239793418087763419696138913699362433895191378767080518966967657299969",
+   "px": 0.988,
+   "tick": 0.001,
+   "mid": 0.9885,
+   "bid": 0.987,
+   "ask": 0.99,
+   "shares": 51.7195,
+   "cost": 51.0988,
+   "ts": 1797620477.922569,
+   "end_ts": 1797643800.0,
+   "hours": 6.48,
+   "liq": 2088
   }
  ],
  "positions": [
@@ -257,7 +257,9 @@
    "hours": 4.68,
    "liq": 3160,
    "fill_ts": 1797616891.375928,
-   "mark": 0.989
+   "mark": 0.989,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3524,14 +3526,27 @@
    "placed": 6,
    "shadow_open": 687,
    "shadow_closed": 76
+  },
+  {
+   "ts": "2026-12-18T19:02:35Z",
+   "equity": 1021.98,
+   "cash": 409.52,
+   "orders": 11,
+   "positions": 1,
+   "closed": 31,
+   "scanned": 14639,
+   "candidates": 245,
+   "placed": 1,
+   "shadow_open": 692,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 263,
+  "placed": 264,
   "filled": 32,
   "expired": 134,
-  "touched_not_filled": 86
+  "touched_not_filled": 87
  },
  "shadow": [
   {
@@ -3740,19 +3755,6 @@
    "ts": 1797508876,
    "end_ts": 1797615000,
    "q": "Frosinone Calcio vs. SS Lazio: O/U 0.5",
-   "touched": 0
-  },
-  {
-   "id": "7570709",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "616613124815986215364691692627544335810243904778528475877268774940340912129",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797512471,
-   "end_ts": 1797606000,
-   "q": "Bucknell Bison vs. Syracuse Orange (W)",
    "touched": 0
   },
   {
@@ -5589,19 +5591,6 @@
    "touched": 1
   },
   {
-   "id": "7882140",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1054000315282481417006743001914176174439482428862665187458992573992281309697",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797555674,
-   "end_ts": 1797609600,
-   "q": "Will AL Hilal (SDN) win on 2026-12-18?",
-   "touched": 1
-  },
-  {
    "id": "7881606",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -7016,7 +7005,7 @@
    "ts": 1797577273,
    "end_ts": 1797615000,
    "q": "1. FC Nürnberg vs. VfL Osnabrück: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7811875",
@@ -7029,7 +7018,7 @@
    "ts": 1797577273,
    "end_ts": 1797620400,
    "q": "RKC Waalwijk vs. Jong Ajax Amsterdam: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7881601",
@@ -7042,7 +7031,7 @@
    "ts": 1797577273,
    "end_ts": 1797613207,
    "q": "Will MrBeast's next video get less than 40 million views on day 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7881605",
@@ -7055,7 +7044,7 @@
    "ts": 1797577273,
    "end_ts": 1797613207,
    "q": "Will MrBeast's next video get between 46 and 48 million views on day 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7883685",
@@ -7068,7 +7057,7 @@
    "ts": 1797577273,
    "end_ts": 1797620400,
    "q": "Telstar 1963 vs. Willem II Tilburg: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7813382",
@@ -7081,7 +7070,7 @@
    "ts": 1797577273,
    "end_ts": 1797624900,
    "q": "Spread: AVS Futebol SAD (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7834750",
@@ -7094,7 +7083,7 @@
    "ts": 1797577273,
    "end_ts": 1797624000,
    "q": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7897073",
@@ -7107,7 +7096,7 @@
    "ts": 1797577273,
    "end_ts": 1797640200,
    "q": "Jaxson Hayes: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7742912",
@@ -7120,7 +7109,7 @@
    "ts": 1797577273,
    "end_ts": 1797683400,
    "q": "Spread: Newcastle United FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7742924",
@@ -7133,7 +7122,7 @@
    "ts": 1797577273,
    "end_ts": 1797683400,
    "q": "Brentford FC vs. Newcastle United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7743159",
@@ -7146,7 +7135,7 @@
    "ts": 1797577273,
    "end_ts": 1797685200,
    "q": "Spread: Real Racing Club (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7743173",
@@ -7159,7 +7148,7 @@
    "ts": 1797577273,
    "end_ts": 1797685200,
    "q": "Sevilla FC vs. Real Racing Club: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7812231",
@@ -7172,7 +7161,7 @@
    "ts": 1797577273,
    "end_ts": 1797685200,
    "q": "Will Boluspor win on 2026-12-19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7827341",
@@ -12463,6 +12452,97 @@
    "ts": 1797616891,
    "end_ts": 1797721200,
    "q": "Fairfield Stags vs. Manhattan Jaspers (W)",
+   "touched": null
+  },
+  {
+   "id": "7906253",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "818769634895326593297342430174476262110047777265225407119336519068584771584",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797627600,
+   "q": "Will SK hynix (SKHY) hit (HIGH) $132 Week of December 14 2026?",
+   "touched": null
+  },
+  {
+   "id": "7681489",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1361877168129259166519603046184917518099516570474496304201656021017460832249",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797656340,
+   "q": "Next Claude Opus (5.6+) released by December 18, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7895395",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "473835214991336744527724805965387958730654744606811100298007764355778609153",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797656400,
+   "q": "Will Bitcoin dip to $43,000 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7596703",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "674651402432791258333009839660860889264307925278797927997313639516578250753",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797703200,
+   "q": "Wagner Seahawks vs. Seton Hall Pirates (W)",
+   "touched": null
+  },
+  {
+   "id": "7596739",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "489096219640027530805232733498597252500959493056081346745170452241214078977",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797703200,
+   "q": "Stonehill Skyhawks vs. Tulane Green Wave (W)",
+   "touched": null
+  },
+  {
+   "id": "7775528",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "731131017656249663103839284741887088980935251386393884758274575218660868097",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797699600,
+   "q": "Will the price of Bitcoin be above $48,000 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7904779",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "576975354352510512474918965281002238883179975757445632770031749095198031872",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797620477,
+   "end_ts": 1797699600,
+   "q": "Boston Bruins vs. New Jersey Devils: O/U 2.5",
    "touched": null
   }
  ]
