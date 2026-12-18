@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 7.5 de 28 | corridas: 174
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 7.6 de 28 | corridas: 175
 - Capital inicial: $1,000.00 | valor actual: $1,018.49 | P&L: $+18.49 (+1.85%)
 - Efectivo libre: $407.73 | en ordenes abiertas: $356.45 (7) | en posiciones: $254.67 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 246 colocadas, 31 llenadas, 77 tocadas sin llenarse (sorteo 30%), 131 expiradas
+- Ordenes virtuales: 248 colocadas, 31 llenadas, 79 tocadas sin llenarse (sorteo 30%), 131 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,14 +30,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.94 | 99.6c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 | $50.94 | 97.1c | 96.5c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
 | $50.94 | 97.9c | 98.0c | deportes_previo |  | Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5 |
-| $50.94 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
-| $50.90 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
+| $50.94 | 99.7c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
+| $50.90 | 99.7c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 2679 | abiertas: 552 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2679 | abiertas: 598 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 26 operaciones cerradas en 7.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 26 operaciones cerradas en 7.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

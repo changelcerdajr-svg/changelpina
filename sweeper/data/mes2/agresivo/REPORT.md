@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.5 de 28 | corridas: 174
-- Capital inicial: $1,000.00 | valor actual: $862.66 | P&L: $-137.34 (-13.73%)
-- Efectivo libre: $0.71 | en ordenes abiertas: $458.12 (9) | en posiciones: $406.61 (6)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.6 de 28 | corridas: 175
+- Capital inicial: $1,000.00 | valor actual: $862.24 | P&L: $-137.76 (-13.78%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $251.29 (6) | en posiciones: $614.14 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 254 colocadas, 73 llenadas, 82 tocadas sin llenarse (sorteo 30%), 90 expiradas
+- Ordenes virtuales: 255 colocadas, 76 llenadas, 82 tocadas sin llenarse (sorteo 30%), 91 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,32 +31,35 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $86.13 | 99.7c | 98.8c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
+| $86.13 | 99.7c | 98.5c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
 | $76.59 | 99.7c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 | $50.35 | 98.3c | 95.7c | deportes_previo |  | Spread: Hapoel Petah Tikva FC (-2.5) |
-| $86.01 | 99.8c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
+| $86.27 | 96.9c | 96.9c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
+| $35.00 | 97.8c | 97.8c | deportes_previo |  | Spread: Al Taawoun Saudi Club (-3.5) |
+| $86.01 | 99.8c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
 | $6.28 | 99.9c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
+| $86.27 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 18? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8607 | abiertas: 2948 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 8633 | abiertas: 2999 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 2389 | 98.87c | 98.66% | -0.21 pts | -0.66 a +0.25 | 32 |
 | clima_cierre | tocadas | 2260 | 98.89c | 98.58% | -0.31 pts | -0.79 a +0.17 | 32 |
-| cripto_cierre | todas | 1367 | 98.67c | 99.49% | +0.82 pts | +0.44 a +1.20 | 7 |
-| cripto_cierre | tocadas | 1244 | 98.75c | 99.44% | +0.68 pts | +0.27 a +1.10 | 7 |
-| deportes_previo | todas | 4096 | 97.92c | 96.97% | -0.94 pts | -1.46 a -0.42 | 125 |
-| deportes_previo | tocadas | 4004 | 97.94c | 96.95% | -0.99 pts | -1.52 a -0.46 | 123 |
+| cripto_cierre | todas | 1370 | 98.66c | 99.49% | +0.83 pts | +0.45 a +1.21 | 7 |
+| cripto_cierre | tocadas | 1246 | 98.75c | 99.44% | +0.69 pts | +0.27 a +1.10 | 7 |
+| deportes_previo | todas | 4119 | 97.92c | 96.99% | -0.93 pts | -1.45 a -0.41 | 125 |
+| deportes_previo | tocadas | 4025 | 97.95c | 96.97% | -0.98 pts | -1.50 a -0.45 | 123 |
 | otros_cierre | todas | 725 | 99.21c | 99.45% | +0.24 pts | -0.30 a +0.78 | 4 |
 | otros_cierre | tocadas | 690 | 99.22c | 99.42% | +0.20 pts | -0.36 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8607 | 98.40c | 98.04% | -0.36 pts | -0.65 a -0.07 | 170 |
-| TOTAL | tocadas | 8226 | 98.42c | 97.97% | -0.45 pts | -0.75 a -0.15 | 168 |
+| TOTAL | todas | 8633 | 98.40c | 98.04% | -0.35 pts | -0.64 a -0.07 | 170 |
+| TOTAL | tocadas | 8249 | 98.42c | 97.98% | -0.45 pts | -0.75 a -0.15 | 168 |
 
 Peores casos del registro sombra:
 
@@ -73,4 +76,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 67 operaciones cerradas en 7.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 67 operaciones cerradas en 7.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
