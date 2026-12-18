@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.3 de 28 | corridas: 168
-- Capital inicial: $1,000.00 | valor actual: $861.72 | P&L: $-138.28 (-13.83%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.4 de 28 | corridas: 169
+- Capital inicial: $1,000.00 | valor actual: $862.18 | P&L: $-137.82 (-13.78%)
 - Efectivo libre: $0.00 | en ordenes abiertas: $478.28 (10) | en posiciones: $385.03 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 244 colocadas, 70 llenadas, 76 tocadas sin llenarse (sorteo 30%), 88 expiradas
+- Ordenes virtuales: 246 colocadas, 70 llenadas, 78 tocadas sin llenarse (sorteo 30%), 88 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,31 +31,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $86.13 | 99.7c | 98.8c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
+| $86.13 | 99.7c | 98.9c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
 | $76.59 | 99.7c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
 | $86.10 | 98.8c | 98.5c | deportes_previo |  | Spread: Persijap Jepara (-2.5) |
-| $34.95 | 97.0c | 97.0c | deportes_previo |  | PSS Sleman vs. Persijap Jepara: O/U 6.5 |
+| $34.95 | 97.0c | 98.2c | deportes_previo |  | PSS Sleman vs. Persijap Jepara: O/U 6.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8516 | abiertas: 2576 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 8534 | abiertas: 2631 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2355 | 98.87c | 98.68% | -0.18 pts | -0.64 a +0.27 | 31 |
-| clima_cierre | tocadas | 2227 | 98.90c | 98.61% | -0.29 pts | -0.77 a +0.19 | 31 |
-| cripto_cierre | todas | 1358 | 98.67c | 99.48% | +0.82 pts | +0.43 a +1.20 | 7 |
-| cripto_cierre | tocadas | 1237 | 98.76c | 99.43% | +0.68 pts | +0.26 a +1.10 | 7 |
-| deportes_previo | todas | 4050 | 97.92c | 96.94% | -0.98 pts | -1.51 a -0.45 | 125 |
-| deportes_previo | tocadas | 3961 | 97.94c | 96.92% | -1.02 pts | -1.56 a -0.49 | 123 |
+| clima_cierre | todas | 2361 | 98.87c | 98.69% | -0.18 pts | -0.64 a +0.27 | 31 |
+| clima_cierre | tocadas | 2233 | 98.90c | 98.61% | -0.29 pts | -0.76 a +0.19 | 31 |
+| cripto_cierre | todas | 1361 | 98.67c | 99.49% | +0.82 pts | +0.43 a +1.20 | 7 |
+| cripto_cierre | tocadas | 1240 | 98.76c | 99.44% | +0.68 pts | +0.26 a +1.10 | 7 |
+| deportes_previo | todas | 4059 | 97.92c | 96.95% | -0.97 pts | -1.50 a -0.44 | 125 |
+| deportes_previo | tocadas | 3970 | 97.94c | 96.93% | -1.01 pts | -1.55 a -0.48 | 123 |
 | otros_cierre | todas | 723 | 99.21c | 99.45% | +0.24 pts | -0.31 a +0.78 | 4 |
 | otros_cierre | tocadas | 688 | 99.22c | 99.42% | +0.20 pts | -0.37 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8516 | 98.40c | 98.03% | -0.37 pts | -0.66 a -0.08 | 169 |
-| TOTAL | tocadas | 8141 | 98.42c | 97.96% | -0.46 pts | -0.77 a -0.16 | 167 |
+| TOTAL | todas | 8534 | 98.40c | 98.03% | -0.37 pts | -0.66 a -0.07 | 169 |
+| TOTAL | tocadas | 8159 | 98.42c | 97.97% | -0.46 pts | -0.76 a -0.15 | 167 |
 
 Peores casos del registro sombra:
 
@@ -72,4 +72,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 65 operaciones cerradas en 7.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 65 operaciones cerradas en 7.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

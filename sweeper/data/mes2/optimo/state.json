@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 176.7846,
+ "cash": 179.0469,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7869618-1797537847",
-   "id": "7869618",
-   "q": "XRP Up or Down - December 17, 3:00PM-3:05PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1573370",
-   "side": 1,
-   "token": "821811938291754424787109977032255460720689728155942664557656271606111010817",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.975,
-   "bid": 0.97,
-   "ask": 0.98,
-   "shares": 52.1433,
-   "cost": 50.8397,
-   "ts": 1797537847.29169,
-   "end_ts": 1797537900.0,
-   "hours": 0.01,
-   "liq": 1062
-  },
   {
    "oid": "7570708-1797547964",
    "id": "7570708",
@@ -256,7 +235,28 @@
    "liq": 1641
   },
   {
-   "oid": "7881810-1797577398",
+   "oid": "7878023-1797584585",
+   "id": "7878023",
+   "q": "XRP Up or Down - December 18, 4:00AM-4:05AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1576186",
+   "side": 1,
+   "token": "735267106665410816688640862806083453279624492797229453165207996125891526657",
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.98,
+   "bid": 0.97,
+   "ask": 0.99,
+   "shares": 49.5634,
+   "cost": 48.5722,
+   "ts": 1797584585.461203,
+   "end_ts": 1797584700.0,
+   "hours": 0.03,
+   "liq": 1319
+  },
+  {
+   "oid": "7881810-1797584585",
    "id": "7881810",
    "q": "Carolina Hurricanes vs. Colorado Avalanche: O/U 2.5",
    "cat": "clima",
@@ -264,17 +264,17 @@
    "event": "1557590",
    "side": 0,
    "token": "557210378936509430272671813117341706266954927048978988125518412318320361472",
-   "px": 0.974,
+   "px": 0.973,
    "tick": 0.001,
-   "mid": 0.9745,
+   "mid": 0.9735,
    "bid": 0.963,
-   "ask": 0.986,
-   "shares": 44.7241,
-   "cost": 43.5612,
-   "ts": 1797577398.88489,
+   "ask": 0.984,
+   "shares": 44.7754,
+   "cost": 43.5664,
+   "ts": 1797584585.461203,
    "end_ts": 1797645600.0,
-   "hours": 18.94,
-   "liq": 13251
+   "hours": 16.95,
+   "liq": 14533
   }
  ],
  "positions": [
@@ -349,7 +349,7 @@
    "hours": 18.68,
    "liq": 11049,
    "fill_ts": 1797577398.88489,
-   "mark": 0.9855,
+   "mark": 0.9885,
    "stuck": false,
    "disputed": false
   }
@@ -3462,14 +3462,27 @@
    "placed": 0,
    "shadow_open": 524,
    "shadow_closed": 24
+  },
+  {
+   "ts": "2026-12-18T09:03:45Z",
+   "equity": 971.44,
+   "cash": 179.05,
+   "orders": 13,
+   "positions": 3,
+   "closed": 31,
+   "scanned": 11793,
+   "candidates": 96,
+   "placed": 2,
+   "shadow_open": 536,
+   "shadow_closed": 7
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 271,
+  "placed": 273,
   "filled": 34,
-  "expired": 169,
-  "touched_not_filled": 55
+  "expired": 170,
+  "touched_not_filled": 56
  },
  "shadow": [
   {
@@ -3577,19 +3590,6 @@
    "touched": 1
   },
   {
-   "id": "7832584",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "953245091310723265152960558744225276857438735362496772238910220278352052225",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797422559,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Denver be 41°F or below on December 17?",
-   "touched": 0
-  },
-  {
    "id": "7832597",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -3639,19 +3639,6 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in Seattle be between 54-55°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7832594",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "953245091310723265152960558744225276857438735362496772238910220278352054785",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797426171,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Denver be 60°F or higher on December 17?",
    "touched": 1
   },
   {
@@ -3717,19 +3704,6 @@
    "ts": 1797426171,
    "end_ts": 1797508800,
    "q": "Will the highest temperature in San Francisco be between 64-65°F on December 17?",
-   "touched": 1
-  },
-  {
-   "id": "7832585",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "953245091310723265152960558744225276857438735362496772238910220278352052481",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797429762,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in Denver be between 42-43°F on December 17?",
    "touched": 1
   },
   {
@@ -7230,58 +7204,6 @@
    "touched": 0
   },
   {
-   "id": "7860643",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "613837882736558423769156694531868367462990879383278381801850717277303865344",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797537847,
-   "end_ts": 1797541200,
-   "q": "SpaceX (SPCX) Up or Down on December 17?",
-   "touched": null
-  },
-  {
-   "id": "7866438",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "885994076290925398688522961030346130061001787460747976380081740032390463488",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797537847,
-   "end_ts": 1797541200,
-   "q": "XRP Up or Down - December 17, 12:00PM-4:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7869618",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "821811938291754424787109977032255460720689728155942664557656271606111010817",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797537847,
-   "end_ts": 1797537900,
-   "q": "XRP Up or Down - December 17, 3:00PM-3:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7869626",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "859086019901099582673438772858055945648622767342860947479182788425282486273",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797537847,
-   "end_ts": 1797537900,
-   "q": "Dogecoin Up or Down - December 17, 3:00PM-3:05PM ET",
-   "touched": null
-  },
-  {
    "id": "7854550",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7292,7 +7214,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in London be 5°C or below on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7854551",
@@ -7305,7 +7227,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in London be 6°C on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7854642",
@@ -7318,7 +7240,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Tokyo be 14°C on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7854938",
@@ -7331,7 +7253,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the lowest temperature in Seoul (Incheon) be 3°C or higher on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7857436",
@@ -7344,7 +7266,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Houston be between 58-59°F on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7859067",
@@ -7357,7 +7279,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Denver be between 40-41°F on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7859068",
@@ -7370,7 +7292,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Denver be between 42-43°F on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7859086",
@@ -7383,7 +7305,7 @@
    "ts": 1797537847,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Los Angeles be between 84-85°F on December 18?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7854802",
@@ -10282,6 +10204,253 @@
    "ts": 1797580987,
    "end_ts": 1797656340,
    "q": "Will Trump's approval rating be 39.5 or higher on December 18, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7878023",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "735267106665410816688640862806083453279624492797229453165207996125891526657",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797584700,
+   "q": "XRP Up or Down - December 18, 4:00AM-4:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7570711",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "653924873200118846391374823142690200048948033979048855597120539994265485313",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797609600,
+   "q": "UMBC Retrievers vs. Maryland Terrapins (W)",
+   "touched": null
+  },
+  {
+   "id": "7747422",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1075307889110169528285988991751195991287654967196105162463720542890469885441",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797613200,
+   "q": "Will the price of XRP be between $0.80 and $0.90 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7741711",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "553701055965078744825128867558407563606349584433147200994794157450113056768",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656340,
+   "q": "Will Trump's approval rating be at least 37.0 on December 18, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7895416",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "495813913181701803420932099208496287061846009885226427474100707995099856897",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana reach $80 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895417",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "878637475899754440485803706027110139684886023329509705912478802587208908801",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana reach $75 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895418",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "882255756228384112580233865101897437179681869741326714174782309848259231745",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana reach $70 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895419",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "841091037931765748368747560031104963535297490227372124066486225614730690561",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana reach $65 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895422",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "810722946018879660586899489252761059473062630895936897501841138898345918465",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana dip to $50 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895423",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "547860161184786216289677531808862867657084504412125383678439535372209750017",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana dip to $45 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895424",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "678383280060489781530130127950042421381717485366689612025084439938308505601",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana dip to $40 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895425",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "472380173047452656501238002051568393286771608879647788510655108263968768001",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will Solana dip to $35 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895446",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "532411221113843154547686138000650809204843150724309959072328879016045969409",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP reach $1.00 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895447",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "545816533747007686350167502957993591685616882048724961073328027290684096513",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP reach $0.95 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895448",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "619761138595304775102844831972148686917285314957509719472844481117821075457",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP reach $0.90 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895459",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "786106906226271957854127132243769951687785267849266811128117279418902118401",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP reach $0.85 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895464",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "705251269637367863971578874523716719446232550854516072129809222923269963777",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP dip to $0.65 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895465",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "772201654299421112004397606954144895043507747530372310749488806408233156609",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP dip to $0.60 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7895466",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "701224932316566451487634646097974209099158269457965537384107133087084707841",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797584585,
+   "end_ts": 1797656400,
+   "q": "Will XRP dip to $0.55 on December 18?",
    "touched": null
   }
  ]
