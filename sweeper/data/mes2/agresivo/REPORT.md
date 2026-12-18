@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.5 de 28 | corridas: 173
-- Capital inicial: $1,000.00 | valor actual: $863.95 | P&L: $-136.05 (-13.61%)
-- Efectivo libre: $0.32 | en ordenes abiertas: $458.51 (9) | en posiciones: $406.61 (6)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.5 de 28 | corridas: 174
+- Capital inicial: $1,000.00 | valor actual: $862.66 | P&L: $-137.34 (-13.73%)
+- Efectivo libre: $0.71 | en ordenes abiertas: $458.12 (9) | en posiciones: $406.61 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 251 colocadas, 73 llenadas, 80 tocadas sin llenarse (sorteo 30%), 89 expiradas
+- Ordenes virtuales: 254 colocadas, 73 llenadas, 82 tocadas sin llenarse (sorteo 30%), 90 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,9 +31,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
-| $86.13 | 99.7c | 99.0c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
+| $86.13 | 99.7c | 98.8c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
 | $76.59 | 99.7c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
-| $50.35 | 98.3c | 97.9c | deportes_previo |  | Spread: Hapoel Petah Tikva FC (-2.5) |
+| $50.35 | 98.3c | 95.7c | deportes_previo |  | Spread: Hapoel Petah Tikva FC (-2.5) |
 | $86.01 | 99.8c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
 | $6.28 | 99.9c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
 
@@ -41,7 +41,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8600 | abiertas: 2857 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 8607 | abiertas: 2948 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -49,14 +49,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 2260 | 98.89c | 98.58% | -0.31 pts | -0.79 a +0.17 | 32 |
 | cripto_cierre | todas | 1367 | 98.67c | 99.49% | +0.82 pts | +0.44 a +1.20 | 7 |
 | cripto_cierre | tocadas | 1244 | 98.75c | 99.44% | +0.68 pts | +0.27 a +1.10 | 7 |
-| deportes_previo | todas | 4089 | 97.91c | 96.97% | -0.95 pts | -1.47 a -0.43 | 125 |
-| deportes_previo | tocadas | 3997 | 97.94c | 96.95% | -0.99 pts | -1.52 a -0.46 | 123 |
+| deportes_previo | todas | 4096 | 97.92c | 96.97% | -0.94 pts | -1.46 a -0.42 | 125 |
+| deportes_previo | tocadas | 4004 | 97.94c | 96.95% | -0.99 pts | -1.52 a -0.46 | 123 |
 | otros_cierre | todas | 725 | 99.21c | 99.45% | +0.24 pts | -0.30 a +0.78 | 4 |
 | otros_cierre | tocadas | 690 | 99.22c | 99.42% | +0.20 pts | -0.36 a +0.77 | 4 |
 | post_fin_90_97 | todas | 30 | 94.29c | 93.33% | -0.95 pts | -9.98 a +8.07 | 2 |
 | post_fin_90_97 | tocadas | 28 | 94.31c | 92.86% | -1.45 pts | -11.10 a +8.20 | 2 |
-| TOTAL | todas | 8600 | 98.40c | 98.03% | -0.36 pts | -0.65 a -0.07 | 170 |
-| TOTAL | tocadas | 8219 | 98.42c | 97.97% | -0.45 pts | -0.76 a -0.15 | 168 |
+| TOTAL | todas | 8607 | 98.40c | 98.04% | -0.36 pts | -0.65 a -0.07 | 170 |
+| TOTAL | tocadas | 8226 | 98.42c | 97.97% | -0.45 pts | -0.75 a -0.15 | 168 |
 
 Peores casos del registro sombra:
 
