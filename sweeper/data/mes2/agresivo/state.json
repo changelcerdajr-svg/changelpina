@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": -0.0,
+ "cash": 0.0001,
  "started": "2026-12-11T00:14:38Z",
  "orders": [
   {
@@ -88,88 +88,25 @@
    "liq": 88821
   },
   {
-   "oid": "7756228-1797626169",
-   "id": "7756228",
-   "q": "Will Tesla, Inc. (TSLA) hit (HIGH) $397.50 Week of December 14 2026?",
+   "oid": "7756882-1797627731",
+   "id": "7756882",
+   "q": "Will Gold (XAUUSD) hit (HIGH) $3,750 Week of December 14 2026?",
    "cat": "otros",
    "rule": "otros_cierre",
-   "event": "1546852",
+   "event": "1546901",
    "side": 1,
-   "token": "727828609708557959306981861271236973765209266607737862375853438911488458753",
-   "px": 0.998,
+   "token": "835895798928445693055727804095231870374482707232817223010832982221214711809",
+   "px": 0.988,
    "tick": 0.001,
-   "mid": 0.9755,
-   "bid": 0.952,
-   "ask": 0.999,
-   "shares": 59.6398,
-   "cost": 59.5206,
-   "ts": 1797626169.5523,
-   "end_ts": 1797627600.0,
-   "hours": 0.4,
-   "liq": 2635
-  },
-  {
-   "oid": "7879520-1797626169",
-   "id": "7879520",
-   "q": "Palantir (PLTR) Up or Down on December 18?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1576934",
-   "side": 0,
-   "token": "565715154375617031752670476629086845202661199514981148476205562093469958144",
-   "px": 0.999,
-   "tick": 0.001,
-   "mid": 0.99,
-   "bid": 0.98,
-   "ask": 1,
-   "shares": 87.1275,
-   "cost": 87.0404,
-   "ts": 1797626169.5523,
-   "end_ts": 1797627600.0,
-   "hours": 0.4,
-   "liq": 801
-  },
-  {
-   "oid": "7882205-1797626169",
-   "id": "7882205",
-   "q": "Solana Up or Down - December 18, 12:00PM-4:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1577851",
-   "side": 0,
-   "token": "751979134629546323053316070343930281589072015630318866140581803806209081344",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9925,
-   "bid": 0.99,
-   "ask": 0.995,
-   "shares": 87.5658,
-   "cost": 87.0404,
-   "ts": 1797626169.5523,
-   "end_ts": 1797627600.0,
-   "hours": 0.4,
-   "liq": 1309
-  },
-  {
-   "oid": "7882207-1797626169",
-   "id": "7882207",
-   "q": "XRP Up or Down - December 18, 12:00PM-4:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1577853",
-   "side": 0,
-   "token": "582361245489582458912421846858840712642782349376799809319583200425248030720",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.9605,
-   "bid": 0.945,
-   "ask": 0.976,
-   "shares": 13.6095,
-   "cost": 13.2693,
-   "ts": 1797626169.5523,
-   "end_ts": 1797627600.0,
-   "hours": 0.4,
-   "liq": 1230
+   "mid": 0.972,
+   "bid": 0.955,
+   "ask": 0.989,
+   "shares": 60.2435,
+   "cost": 59.5205,
+   "ts": 1797627731.544488,
+   "end_ts": 1797631200.0,
+   "hours": 0.96,
+   "liq": 1155
   }
  ],
  "positions": [
@@ -269,7 +206,9 @@
    "hours": 1.96,
    "liq": 763,
    "fill_ts": 1797626169.5523,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7755869-1797620555",
@@ -292,7 +231,78 @@
    "hours": 1.96,
    "liq": 602,
    "fill_ts": 1797626169.5523,
-   "mark": 0.998
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7879520-1797626169",
+   "id": "7879520",
+   "q": "Palantir (PLTR) Up or Down on December 18?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1576934",
+   "side": 0,
+   "token": "565715154375617031752670476629086845202661199514981148476205562093469958144",
+   "px": 0.999,
+   "tick": 0.001,
+   "mid": 0.99,
+   "bid": 0.98,
+   "ask": 1,
+   "shares": 87.1275,
+   "cost": 87.0404,
+   "ts": 1797626169.5523,
+   "end_ts": 1797627600.0,
+   "hours": 0.4,
+   "liq": 801,
+   "fill_ts": 1797627731.544488,
+   "mark": 0.999
+  },
+  {
+   "oid": "7882205-1797626169",
+   "id": "7882205",
+   "q": "Solana Up or Down - December 18, 12:00PM-4:00PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1577851",
+   "side": 0,
+   "token": "751979134629546323053316070343930281589072015630318866140581803806209081344",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.9925,
+   "bid": 0.99,
+   "ask": 0.995,
+   "shares": 87.5658,
+   "cost": 87.0404,
+   "ts": 1797626169.5523,
+   "end_ts": 1797627600.0,
+   "hours": 0.4,
+   "liq": 1309,
+   "fill_ts": 1797627731.544488,
+   "mark": 0.994
+  },
+  {
+   "oid": "7882207-1797626169",
+   "id": "7882207",
+   "q": "XRP Up or Down - December 18, 12:00PM-4:00PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1577853",
+   "side": 0,
+   "token": "582361245489582458912421846858840712642782349376799809319583200425248030720",
+   "px": 0.975,
+   "tick": 0.001,
+   "mid": 0.9605,
+   "bid": 0.945,
+   "ask": 0.976,
+   "shares": 13.6095,
+   "cost": 13.2693,
+   "ts": 1797626169.5523,
+   "end_ts": 1797627600.0,
+   "hours": 0.4,
+   "liq": 1230,
+   "fill_ts": 1797627731.544488,
+   "mark": 0.975
   }
  ],
  "closed": [
@@ -4853,14 +4863,27 @@
    "placed": 4,
    "shadow_open": 3140,
    "shadow_closed": 43
+  },
+  {
+   "ts": "2026-12-18T21:03:40Z",
+   "equity": 870.4,
+   "cash": 0.0,
+   "orders": 5,
+   "positions": 8,
+   "closed": 74,
+   "scanned": 24011,
+   "candidates": 1244,
+   "placed": 1,
+   "shadow_open": 3181,
+   "shadow_closed": 18
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 268,
-  "filled": 79,
+  "placed": 269,
+  "filled": 82,
   "expired": 95,
-  "touched_not_filled": 86
+  "touched_not_filled": 87
  },
  "shadow": [
   {
@@ -5485,19 +5508,6 @@
    "ts": 1797372103,
    "end_ts": 1797627600,
    "q": "Will Micron Technology, Inc. (MU) hit (HIGH) $930 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7808093",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "852291979874421414240829256853003350925793084743446805407202947585619787776",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1797375716,
-   "end_ts": 1797616800,
-   "q": "Blackhawks vs. Senators: O/U 2.5",
    "touched": 1
   },
   {
@@ -22830,227 +22840,6 @@
    "touched": 1
   },
   {
-   "id": "7820201",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "826854610398888262615764703815028914640552693343472505678531010736542449664",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "Map 3 Total Rounds: Over/Under 20.5",
-   "touched": null
-  },
-  {
-   "id": "7820203",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "615709083051928479676604121548316312006496885941182410563869720981111046144",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "Map 3 Total Rounds: Over/Under 21.5",
-   "touched": null
-  },
-  {
-   "id": "7872281",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "820443941388674280039895788560229787525551891457882225234671099354768474113",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "Spread: Liberty Flames (-43.5)",
-   "touched": null
-  },
-  {
-   "id": "7880424",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "498323691151025651632807349379717397818580285049094643184473284671698894849",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "LeBron James: 3-Pointers Made O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7880891",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "851642115479446127152732965085199458119180956973058448439148683740921724929",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "VJ Edgecombe: 3-Pointers Made O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7881087",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "621498897113877475577441816394783988876881032355375026137682796464228532225",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "Zaccharie Risacher: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7881675",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "733148001983094465830899410329748428329032466400705399181893387047445463041",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797552000,
-   "q": "Robert Williams III: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "7871502",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "644641912701710254975639299612767584885076919111511397893004113849113116672",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797559200,
-   "q": "Spread: Iowa Hawkeyes (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7872007",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "495995379053492912668580853105173772595442096892389368799165533943085662208",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797556500,
-   "q": "Counter-Strike: Heroic vs BBL - Map 2 Winner",
-   "touched": null
-  },
-  {
-   "id": "7872009",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "671500870467715441475485371023154813171712192197592500659107124311689789440",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797556500,
-   "q": "Games Total: O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "7879304",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "618409438930517582974913640900785237066514637765850294935085565106666340353",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797558000,
-   "q": "Dota 2: PuckChamp vs Yellow Submarine (BO3) - EPL Masters Group B",
-   "touched": null
-  },
-  {
-   "id": "7881864",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "832346551819190658640108482976642186645596870129674316126038431592938995713",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797559200,
-   "q": "Dyson Daniels: 3-Pointers Made O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7875480",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "840395054023264522697774308986320828495686759133821115651217179147541413889",
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1797541325,
-   "end_ts": 1797570000,
-   "q": "Will Bitcoin dip to $44,000 on December 17?",
-   "touched": null
-  },
-  {
-   "id": "7875509",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "700356721769295969913372052291128947310884107233696107279137952094239064065",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797570000,
-   "q": "Will Solana dip to $55 on December 17?",
-   "touched": null
-  },
-  {
-   "id": "7878888",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "799584345992632467452860198697024974029243681705760878459087107289214091264",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1797541325,
-   "end_ts": 1797582600,
-   "q": "Rans Nusantara vs. Persis Solo: O/U 0.5",
-   "touched": null
-  },
-  {
-   "id": "7854973",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216145456987246059646821589873021065628076949127078895805627809697317781505",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797595200,
-   "q": "Will the lowest temperature in Wellington be 9°C or below on December 18?",
-   "touched": null
-  },
-  {
-   "id": "7770580",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "819113334136387711324889455534356487634873776197382738972076826948542660609",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797541325,
-   "end_ts": 1797615000,
-   "q": "Spread: VfL Osnabrück (-2.5)",
-   "touched": null
-  },
-  {
    "id": "7751673",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -23061,7 +22850,7 @@
    "ts": 1797541325,
    "end_ts": 1797622200,
    "q": "Altamura Societa' Sportiva SRL vs. US Salernitana: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7755909",
@@ -23074,7 +22863,7 @@
    "ts": 1797541325,
    "end_ts": 1797627600,
    "q": "Will Microsoft (MSFT) finish week of December 14 above $420?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7756489",
@@ -23087,7 +22876,7 @@
    "ts": 1797541325,
    "end_ts": 1797627600,
    "q": "Will Palantir (PLTR) finish week of December 14 above $184?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7756573",
@@ -23100,7 +22889,7 @@
    "ts": 1797541325,
    "end_ts": 1797627600,
    "q": "Will Micron (MU) finish week of December 14 above $740?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7756627",
@@ -23113,7 +22902,7 @@
    "ts": 1797541325,
    "end_ts": 1797627600,
    "q": "Will SpaceX (SPCX) finish week of December 14 above $140?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7756843",
@@ -23126,7 +22915,7 @@
    "ts": 1797541325,
    "end_ts": 1797627600,
    "q": "Will SpaceX (SPCX) hit (LOW) $137.50 Week of December 14 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7843091",
@@ -23139,7 +22928,7 @@
    "ts": 1797541325,
    "end_ts": 1797627600,
    "q": "Will South Korea ETF (EWY) hit (LOW) $118 Week of December 14 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7888046",
@@ -23152,7 +22941,7 @@
    "ts": 1797541325,
    "end_ts": 1797624000,
    "q": "Spread: Sheffield United FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7888058",
@@ -23165,7 +22954,7 @@
    "ts": 1797541325,
    "end_ts": 1797624000,
    "q": "West Bromwich Albion FC vs. Sheffield United FC: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7888059",
@@ -23178,7 +22967,7 @@
    "ts": 1797541325,
    "end_ts": 1797624000,
    "q": "West Bromwich Albion FC vs. Sheffield United FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7888060",
@@ -23191,7 +22980,7 @@
    "ts": 1797541325,
    "end_ts": 1797624000,
    "q": "West Bromwich Albion FC vs. Sheffield United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7888061",
@@ -23204,7 +22993,7 @@
    "ts": 1797541325,
    "end_ts": 1797624000,
    "q": "West Bromwich Albion FC vs. Sheffield United FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876120",
@@ -23217,7 +23006,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Istanbul be 10°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876121",
@@ -23230,7 +23019,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Istanbul be 11°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876122",
@@ -23243,7 +23032,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Istanbul be 12°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876127",
@@ -23256,7 +23045,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Istanbul be 16°C or higher on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876272",
@@ -23269,7 +23058,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Qingdao be 5°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876288",
@@ -23282,7 +23071,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Karachi be 25°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876326",
@@ -23295,7 +23084,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the lowest temperature in Tokyo be 11°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877460",
@@ -23308,7 +23097,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Chicago be between 30°F and 31°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877461",
@@ -23321,7 +23110,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Chicago be between 32°F and 33°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877462",
@@ -23334,7 +23123,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Chicago be between 34°F and 35°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877467",
@@ -23347,7 +23136,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Chicago be between 44°F and 45°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877468",
@@ -23360,7 +23149,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Chicago be 46°F or higher on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877482",
@@ -23373,7 +23162,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Houston be between 54°F and 55°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877483",
@@ -23386,7 +23175,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Houston be between 56°F and 57°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877488",
@@ -23399,7 +23188,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Houston be between 66°F and 67°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877489",
@@ -23412,7 +23201,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Houston be between 68°F and 69°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877490",
@@ -23425,7 +23214,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Houston be 70°F or higher on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878275",
@@ -23438,7 +23227,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Sao Paulo be 24°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878331",
@@ -23451,7 +23240,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878336",
@@ -23464,7 +23253,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Los Angeles be between 82°F and 83°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878337",
@@ -23477,7 +23266,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Los Angeles be between 84°F and 85°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878341",
@@ -23490,7 +23279,7 @@
    "ts": 1797541325,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7746007",
@@ -23503,7 +23292,7 @@
    "ts": 1797541325,
    "end_ts": 1797690600,
    "q": "FC Augsburg vs. SC Paderborn 07: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748597",
@@ -23516,7 +23305,7 @@
    "ts": 1797541325,
    "end_ts": 1797701400,
    "q": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748598",
@@ -23529,7 +23318,7 @@
    "ts": 1797541325,
    "end_ts": 1797701400,
    "q": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7751518",
@@ -23542,7 +23331,7 @@
    "ts": 1797541325,
    "end_ts": 1797710400,
    "q": "FC Barcelona vs. Real Sociedad de Fútbol: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7765720",
@@ -23555,7 +23344,7 @@
    "ts": 1797541325,
    "end_ts": 1797766200,
    "q": "Spread: ACF Fiorentina (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7862636",
@@ -23568,7 +23357,7 @@
    "ts": 1797541325,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 405m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7771393",
@@ -23581,7 +23370,7 @@
    "ts": 1797541325,
    "end_ts": 1797775200,
    "q": "Spread: Torino FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7780453",
@@ -23594,7 +23383,7 @@
    "ts": 1797541325,
    "end_ts": 1797795900,
    "q": "Atalanta BC vs. SSC Napoli: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7869379",
@@ -23607,7 +23396,7 @@
    "ts": 1797541325,
    "end_ts": 1797793200,
    "q": "Will PEC Zwolle win on 2026-12-20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7878625",
@@ -45681,6 +45470,773 @@
    "ts": 1797626169,
    "end_ts": 1797883200,
    "q": "Chelsea FC vs. Aston Villa FC: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7892861",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "556225289730768811244554875641649269253338476691152731695449140265251504129",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797638400,
+   "q": "Mikal Bridges: Rebounds O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7893532",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "558940171335681330414180304030991728113400459669115647155417044252083879937",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797638400,
+   "q": "Alexandre Sarr: Points O/U 19.5",
+   "touched": null
+  },
+  {
+   "id": "7894273",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "558638672207652391887652588072924086224731176016390617866277315465873195009",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797636600,
+   "q": "Spread: Niagara Purple Eagles (-24.5)",
+   "touched": null
+  },
+  {
+   "id": "7901988",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "575346248394164428638801225520941639007753892866280572527310344351339511809",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797638400,
+   "q": "1H Spread: Hornets (-14.5)",
+   "touched": null
+  },
+  {
+   "id": "7905324",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "534041375739293529334371319150800393263456140512226076335141923546705428481",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797638400,
+   "q": "Alexandre Sarr: 3-Pointers Made O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7905740",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "479699915923644105621601668270935787408175475268557642631149790528572227585",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797638400,
+   "q": "Ryan Kalkbrenner: Assists O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7668946",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "788828520892542534505466109391363289331292699973539128025234736390242041857",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797642000,
+   "q": "Spread: BYU (-22.5)",
+   "touched": null
+  },
+  {
+   "id": "7889650",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "608150875960549695464721794649148834164106106197807000561028033108177321984",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797649200,
+   "q": "New Mexico Lobos vs. UC Irvine Anteaters: O/U 125.5",
+   "touched": null
+  },
+  {
+   "id": "7892825",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "633709968037764489572972803798809791402482649062379612231203053400567578624",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797643800,
+   "q": "Counter-Strike: Alliance vs EYEBALLERS (BO3) - Svenska Cupen Playoffs",
+   "touched": null
+  },
+  {
+   "id": "7893433",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "761169653970769686139976724382102267752617642031948790275831466083433316353",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797642000,
+   "q": "Kobe Sanders: Assists O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7893548",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "506738659919144090109047534411712682236893759073592051484534934276702994433",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797640200,
+   "q": "Kevin Porter Jr.: 3-Pointers Made O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7875854",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1159224873909961508123728198796482812883169687386915159759186115284269269249",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Paris be 6°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7875855",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1159224873909961508123728198796482812883169687386915159759186115284269269505",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Paris be 7°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7875874",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1234346716852055685431962712959024850113787574216974483508065642652354218497",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Seoul (Incheon) be 6°C or higher on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7875977",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1111104105918900935107039359820957667293973361071826657155879569329963925505",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Milan be 2°C or below on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7875978",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1111104105918900935107039359820957667293973361071826657155879569329963925761",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Milan be 3°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7875980",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1111104105918900935107039359820957667293973361071826657155879569329963926017",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Milan be 4°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7876249",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1158032553168795961017401633548285566659892398270200249465641096769316062465",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Guangzhou be 14°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7876319",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "911834854811502277505170747207975307780701461061294971048427248141455065089",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the lowest temperature in Tokyo be 4°C or below on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7878324",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1115483068888885871808557595785663434542498832091701556901958699338346530561",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Denver be between 64°F and 65°F on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7777486",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "870045934894959042445919346001380297067158531179079437625198914803156910081",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797703200,
+   "q": "AE Kifisia FC vs. Atromitos Athinon: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7792653",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "620407989244737827480619834977926740397046993857021665288636045775354200065",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797699600,
+   "q": "Lausanne-Sport vs. FC St. Gallen 1879: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7800897",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "492165588967159477006338007456773049863302248554289086314725238905113673729",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797699600,
+   "q": "Grasshopper Club Zurich vs. FC Luzern: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7826269",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "584283242155431157104769522001691313307055814245897522779084532932264591360",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Ujpest FC Budapest vs. Ferencvarosi Budapest: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7834692",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "601961119184078548594377979803174731890384328737404402896406128682520805377",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797696000,
+   "q": "Spread: Union Touarga Sports (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7845715",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "763414052042086931578863847818684787532534000819665750658565171843472293889",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Real Sociedad de Fútbol B vs. Córdoba CF: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7845717",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "732336635648558630034921954494684311118848919538821147016444196264010055681",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Real Sociedad de Fútbol B vs. Córdoba CF: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7845910",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "806560072241120689669862526852582131216601049383279993147273104293890097153",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Burgos CF vs. Girona FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7845911",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "747192256520909893253851348142194579679289629994282867784785848057250971649",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Burgos CF vs. Girona FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7845912",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "589437570424554721950193757673445797482177578670446226225902273085134864385",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Burgos CF vs. Girona FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7845913",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "671435974936148696895242774726711705075467681482846779341003775776498122753",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797701400,
+   "q": "Burgos CF vs. Girona FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7896146",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930386219346356706108140325877145009964519864372115891612259015216368453633",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the lowest temperature in Hong Kong be 15°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897382",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440932097",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 46°F and 47°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897383",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440932353",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 48°F and 49°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897384",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440932609",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 50°F and 51°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897385",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440932865",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 52°F and 53°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897386",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440933121",
+   "px": 0.96,
+   "tick": 0.01,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 54°F and 55°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897389",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440933889",
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 60°F and 61°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897390",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "965386937763820565431761915289848348608268539166588442088345891665440934145",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Atlanta be between 62°F and 63°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898338",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1319145491226151357575992449047640643885460297561136817208729289889234813441",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Toronto be 1°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898339",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1319145491226151357575992449047640643885460297561136817208729289889234813697",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Toronto be 2°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898340",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1319145491226151357575992449047640643885460297561136817208729289889234813953",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Toronto be 3°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898345",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1319145491226151357575992449047640643885460297561136817208729289889234815233",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Toronto be 8°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898357",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1129084871112633595606330075202317395050379584700212129497206530473767995905",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Seattle be 50°F or higher on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898369",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834486273",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be 63°F or below on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898370",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834486529",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898371",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834486785",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898375",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834487809",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be between 74°F and 75°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898376",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834488065",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be between 76°F and 77°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898377",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834488321",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be between 78°F and 79°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898394",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1189443415266765137568206773727508178234942621689063577872185198451955335937",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Mexico City be 18°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7899068",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "730127974260082148233860882362861115519562430002204809063927092036853825537",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797793200,
+   "q": "Will it rain in Los Angeles, CA on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7899071",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "694575901436678986005883939994434996475373635163709531697093076112218521601",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797793200,
+   "q": "Will it rain in Philadelphia, PA on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7899072",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "773356226588214497884331942746663833370208690487999861582181895260484927489",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797793200,
+   "q": "Will it rain in Atlanta, GA on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7899075",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "619260486598985874697068041046554542180056503164325901533894296742536413185",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797793200,
+   "q": "Will it rain in New Orleans, LA on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7899076",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "654420284815297472000880550583693696848595806684367131673007051489507540993",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797793200,
+   "q": "Will it rain in San Francisco, CA on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7899687",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "473404482859925892837421344949765254930023491656466012624329962207825625088",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797886800,
+   "q": "Will Apple (AAPL) close above $320 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7899725",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "670294585274438892024125432207954930381508044568162320691320565154529148928",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797886800,
+   "q": "Will Tesla (TSLA) close above $360 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7899726",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "507853971396686749274590160863571085026432576596591917017330176575640961024",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797627731,
+   "end_ts": 1797886800,
+   "q": "Will Tesla (TSLA) close above $370 on December 21?",
    "touched": null
   }
  ]

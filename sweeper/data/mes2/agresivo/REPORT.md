@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.8 de 28 | corridas: 182
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.9 de 28 | corridas: 183
 - Capital inicial: $1,000.00 | valor actual: $870.40 | P&L: $-129.60 (-12.96%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $535.73 (8) | en posiciones: $334.70 (5)
+- Efectivo libre: $0.00 | en ordenes abiertas: $348.38 (5) | en posiciones: $522.05 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 268 colocadas, 79 llenadas, 86 tocadas sin llenarse (sorteo 30%), 95 expiradas
+- Ordenes virtuales: 269 colocadas, 82 llenadas, 87 tocadas sin llenarse (sorteo 30%), 95 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,27 +35,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $14.12 | 99.7c | 99.5c | deportes_previo |  | Piedmont Lions vs. Charleston Southern Buccaneers |
 | $86.98 | 99.7c | 99.7c | otros_cierre |  | Will Apple (AAPL) finish week of December 14 above $345? |
 | $46.22 | 99.8c | 99.8c | otros_cierre |  | Will Apple (AAPL) finish week of December 14 above $365? |
+| $87.04 | 99.9c | 99.9c | cripto_cierre |  | Palantir (PLTR) Up or Down on December 18? |
+| $87.04 | 99.4c | 99.4c | cripto_cierre |  | Solana Up or Down - December 18, 12:00PM-4:00PM ET |
+| $13.27 | 97.5c | 97.5c | cripto_cierre |  | XRP Up or Down - December 18, 12:00PM-4:00PM ET |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9025 | abiertas: 3140 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 9043 | abiertas: 3181 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2533 | 98.87c | 98.58% | -0.29 pts | -0.75 a +0.16 | 36 |
-| clima_cierre | tocadas | 2396 | 98.90c | 98.50% | -0.41 pts | -0.89 a +0.07 | 36 |
-| cripto_cierre | todas | 1481 | 98.65c | 99.53% | +0.87 pts | +0.52 a +1.23 | 7 |
-| cripto_cierre | tocadas | 1352 | 98.73c | 99.48% | +0.75 pts | +0.37 a +1.13 | 7 |
-| deportes_previo | todas | 4213 | 97.93c | 96.96% | -0.96 pts | -1.48 a -0.45 | 129 |
-| deportes_previo | tocadas | 4113 | 97.95c | 96.94% | -1.01 pts | -1.54 a -0.49 | 127 |
+| clima_cierre | todas | 2534 | 98.87c | 98.58% | -0.29 pts | -0.75 a +0.16 | 36 |
+| clima_cierre | tocadas | 2397 | 98.90c | 98.50% | -0.41 pts | -0.89 a +0.07 | 36 |
+| cripto_cierre | todas | 1483 | 98.65c | 99.53% | +0.88 pts | +0.53 a +1.23 | 7 |
+| cripto_cierre | tocadas | 1354 | 98.73c | 99.48% | +0.75 pts | +0.37 a +1.14 | 7 |
+| deportes_previo | todas | 4228 | 97.93c | 96.97% | -0.95 pts | -1.47 a -0.44 | 129 |
+| deportes_previo | tocadas | 4126 | 97.95c | 96.95% | -1.01 pts | -1.53 a -0.48 | 127 |
 | otros_cierre | todas | 760 | 99.23c | 99.34% | +0.12 pts | -0.46 a +0.69 | 5 |
 | otros_cierre | tocadas | 723 | 99.23c | 99.31% | +0.08 pts | -0.52 a +0.68 | 5 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 9025 | 98.40c | 98.03% | -0.38 pts | -0.66 a -0.09 | 179 |
-| TOTAL | tocadas | 8620 | 98.43c | 97.96% | -0.47 pts | -0.77 a -0.17 | 177 |
+| TOTAL | todas | 9043 | 98.40c | 98.03% | -0.37 pts | -0.65 a -0.09 | 179 |
+| TOTAL | tocadas | 8636 | 98.43c | 97.96% | -0.47 pts | -0.76 a -0.17 | 177 |
 
 Peores casos del registro sombra:
 
@@ -72,4 +75,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 74 operaciones cerradas en 7.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 74 operaciones cerradas en 7.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
