@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.6 de 28 | corridas: 175
-- Capital inicial: $1,000.00 | valor actual: $862.24 | P&L: $-137.76 (-13.78%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $251.29 (6) | en posiciones: $614.14 (9)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 7.6 de 28 | corridas: 176
+- Capital inicial: $1,000.00 | valor actual: $865.14 | P&L: $-134.86 (-13.49%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $302.52 (6) | en posiciones: $563.79 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 255 colocadas, 76 llenadas, 82 tocadas sin llenarse (sorteo 30%), 91 expiradas
+- Ordenes virtuales: 256 colocadas, 76 llenadas, 83 tocadas sin llenarse (sorteo 30%), 91 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 16 | 99.00c | 93.06% | 71.7-98.9% | -5.94 pts | $-92.54 | 0.09 |
-| deportes_previo | 30 | 97.50c | 95.99% | 83.3-99.4% | -1.52 pts | $-38.90 | 0.17 |
+| deportes_previo | 31 | 97.52c | 96.07% | 83.8-99.4% | -1.45 pts | $-38.02 | 0.17 |
 | otros_cierre | 19 | 99.78c | 100.00% | 83.2-100.0% | +0.22 pts | $+3.06 | 0.19 |
 | post_fin_90_97 | 2 | 94.43c | 49.53% | 9.5-90.5% | -44.89 pts | $-6.19 | 0.21 |
-| TOTAL | 67 | 98.52c | 96.11% | 87.6-98.5% | -2.41 pts | $-134.56 | 0.16 |
+| TOTAL | 68 | 98.52c | 96.15% | 87.8-98.5% | -2.37 pts | $-133.69 | 0.16 |
 
 ## Peores casos
 
@@ -33,18 +33,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $101.25 | 99.7c | 99.4c | otros_cierre |  | Will the total domestic gross for "Godzilla Minus Zero" be less than $100M by De |
 | $86.13 | 99.7c | 98.5c | deportes_previo |  | Champion Christian College Tigers vs. Arkansas-Pine Bluff Golden Lions |
 | $76.59 | 99.7c | 99.5c | otros_cierre |  | Will UMich Consumer Sentiment be below 44.0 in December? |
-| $50.35 | 98.3c | 95.7c | deportes_previo |  | Spread: Hapoel Petah Tikva FC (-2.5) |
-| $86.27 | 96.9c | 96.9c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
-| $35.00 | 97.8c | 97.8c | deportes_previo |  | Spread: Al Taawoun Saudi Club (-3.5) |
+| $86.27 | 96.9c | 97.5c | deportes_previo |  | Spread: Al Faisaly Saudi Club (-2.5) |
+| $35.00 | 97.8c | 98.6c | deportes_previo |  | Spread: Al Taawoun Saudi Club (-3.5) |
 | $86.01 | 99.8c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be less than $38,000 on December 18? |
-| $6.28 | 99.9c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
-| $86.27 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 18? |
+| $6.28 | 99.9c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,000 on December 18? |
+| $86.27 | 99.8c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 18? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 8633 | abiertas: 2999 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 8633 | abiertas: 3114 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -76,4 +75,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 67 operaciones cerradas en 7.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 68 operaciones cerradas en 7.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
