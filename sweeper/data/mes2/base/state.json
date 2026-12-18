@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 407.7187,
+ "cash": 407.5409,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7860590-1797530488",
-   "id": "7860590",
-   "q": "Amazon (AMZN) Up or Down on December 17?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1571337",
-   "side": 0,
-   "token": "536065881501278705057325275591256464437441116909107362699014383141379899392",
-   "px": 0.98,
-   "tick": 0.001,
-   "mid": 0.9805,
-   "bid": 0.971,
-   "ask": 0.99,
-   "shares": 51.8007,
-   "cost": 50.7647,
-   "ts": 1797530488.723604,
-   "end_ts": 1797541200.0,
-   "hours": 2.98,
-   "liq": 2181
-  },
   {
    "oid": "7029459-1797544869",
    "id": "7029459",
@@ -193,6 +172,71 @@
    "liq": 4194
   },
   {
+   "oid": "7827340-1797577273",
+   "id": "7827340",
+   "q": "Spread: Al Faisaly Saudi Club (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1563029",
+   "side": 1,
+   "token": "501844479140869858006098596928977265971202633466515465286714787751109066753",
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.9715,
+   "bid": 0.965,
+   "ask": 0.978,
+   "shares": 52.464,
+   "cost": 50.9425,
+   "ts": 1797577273.977682,
+   "end_ts": 1797605100.0,
+   "hours": 7.73,
+   "liq": 4012
+  },
+  {
+   "oid": "7827353-1797577273",
+   "id": "7827353",
+   "q": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club: O/U 6.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1563029",
+   "side": 1,
+   "token": "564800181970020026127749709839418707256434280199278138639486077426118688769",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.9795,
+   "bid": 0.975,
+   "ask": 0.984,
+   "shares": 52.0353,
+   "cost": 50.9425,
+   "ts": 1797577273.977682,
+   "end_ts": 1797605100.0,
+   "hours": 7.73,
+   "liq": 4058
+  },
+  {
+   "oid": "7747340-1797577273",
+   "id": "7747340",
+   "q": "Will the price of Bitcoin be less than $38,000 on December 18?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1545441",
+   "side": 1,
+   "token": "957416516533834876769232258553855419952508071420629542092024681740590120961",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 51.0958,
+   "cost": 50.9425,
+   "ts": 1797577273.977682,
+   "end_ts": 1797613200.0,
+   "hours": 9.98,
+   "liq": 23161
+  }
+ ],
+ "positions": [
+  {
    "oid": "7359726-1797566493",
    "id": "7359726",
    "q": "Will UMich Consumer Sentiment be below 44.0 in December?",
@@ -211,52 +255,11 @@
    "ts": 1797566493.493825,
    "end_ts": 1797573600.0,
    "hours": 1.97,
-   "liq": 1419
-  },
-  {
-   "oid": "7827387-1797573669",
-   "id": "7827387",
-   "q": "Spread: Al Khaleej Saudi Club (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1563030",
-   "side": 1,
-   "token": "788245043621792808882787791546690560327654929762580675419579178201523421185",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.983,
-   "bid": 0.98,
-   "ask": 0.986,
-   "shares": 51.8235,
-   "cost": 50.9425,
-   "ts": 1797573669.655006,
-   "end_ts": 1797598800.0,
-   "hours": 6.98,
-   "liq": 3478
-  },
-  {
-   "oid": "7827388-1797573669",
-   "id": "7827388",
-   "q": "Spread: Al Diraiyah Saudi Club (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1563030",
-   "side": 1,
-   "token": "902798655658813529132629652431773157130379182125900027392941046620701589505",
-   "px": 0.974,
-   "tick": 0.001,
-   "mid": 0.974,
-   "bid": 0.97,
-   "ask": 0.978,
-   "shares": 52.3024,
-   "cost": 50.9425,
-   "ts": 1797573669.655006,
-   "end_ts": 1797598800.0,
-   "hours": 6.98,
-   "liq": 3586
+   "liq": 1419,
+   "fill_ts": 1797577273.977682,
+   "mark": 0.996
   }
  ],
- "positions": [],
  "closed": [
   {
    "oid": "7399053-1797307718",
@@ -3189,14 +3192,27 @@
    "placed": 2,
    "shadow_open": 378,
    "shadow_closed": 37
+  },
+  {
+   "ts": "2026-12-18T07:01:51Z",
+   "equity": 1018.85,
+   "cash": 407.54,
+   "orders": 11,
+   "positions": 1,
+   "closed": 26,
+   "scanned": 10103,
+   "candidates": 191,
+   "placed": 3,
+   "shadow_open": 382,
+   "shadow_closed": 9
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 237,
-  "filled": 26,
-  "expired": 125,
-  "touched_not_filled": 74
+  "placed": 240,
+  "filled": 27,
+  "expired": 126,
+  "touched_not_filled": 76
  },
  "shadow": [
   {
@@ -3356,45 +3372,6 @@
    "touched": 1
   },
   {
-   "id": "7552424",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "830913113600457369913835303238243711031503255876158563397718514071838392321",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797451274,
-   "end_ts": 1797559200,
-   "q": "Jackson State Tigers vs. Oklahoma Sooners",
-   "touched": 1
-  },
-  {
-   "id": "7552429",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "493161510456999584015490368873764479915530703597511321394673162100196507649",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797451274,
-   "end_ts": 1797559200,
-   "q": "Bethune-Cookman Wildcats vs. Iowa Hawkeyes",
-   "touched": 1
-  },
-  {
-   "id": "7552426",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "510659773028106175497457375147093138730434604252215504917035049276120498177",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797454874,
-   "end_ts": 1797561000,
-   "q": "Cleveland State Vikings vs. Oregon State Beavers",
-   "touched": 1
-  },
-  {
    "id": "7570514",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3509,19 +3486,6 @@
    "ts": 1797490873,
    "end_ts": 1797583200,
    "q": "Sydney FC vs. Perth Glory FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7552740",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "483887238273053998696274751237927364218033727156389645402372723448693653505",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797505275,
-   "end_ts": 1797562800,
-   "q": "Santa Clara Broncos vs. Washington Huskies (W)",
    "touched": 1
   },
   {
@@ -3730,19 +3694,6 @@
    "ts": 1797516074,
    "end_ts": 1797622200,
    "q": "FC Bayern München vs. SV Werder Bremen: Neither team to score first?",
-   "touched": 1
-  },
-  {
-   "id": "7831741",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "1167647074972223201582750042601836169202797500031567956804881283189445756417",
-   "px": 0.96,
-   "tick": 0.01,
-   "ts": 1797519685,
-   "end_ts": 1797508800,
-   "q": "Will the highest temperature in New York City be between 46-47°F on December 17?",
    "touched": 1
   },
   {
@@ -4669,45 +4620,6 @@
    "touched": 1
   },
   {
-   "id": "7860683",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "839412681099598571826508961073939288050643310579482285293962218940361867264",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797530488,
-   "end_ts": 1797544800,
-   "q": "Gold (XAUUSD) Up or Down on December 17?",
-   "touched": null
-  },
-  {
-   "id": "7552679",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "762896606287763786807827804843180951706042332363706014101605102526870323201",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797530488,
-   "end_ts": 1797566400,
-   "q": "Delaware State Hornets vs. Wisconsin Badgers (W)",
-   "touched": null
-  },
-  {
-   "id": "7875481",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "834162258464924326137937174716163140982132698347438964213141981108908326913",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797530488,
-   "end_ts": 1797570000,
-   "q": "Will Bitcoin dip to $43,000 on December 17?",
-   "touched": null
-  },
-  {
    "id": "7747373",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -4718,7 +4630,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "Will the price of Bitcoin be above $42,000 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747397",
@@ -4731,7 +4643,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "Will the price of Solana be between $40 and $50 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747414",
@@ -4744,7 +4656,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "Will the price of XRP be above $0.30 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747417",
@@ -4757,7 +4669,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "Will the price of XRP be above $0.50 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747419",
@@ -4770,7 +4682,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "Will the price of XRP be above $0.60 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747427",
@@ -4783,7 +4695,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "Will the price of XRP be between $1.10 and $1.20 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7768831",
@@ -4796,7 +4708,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "NK Istra 1961 vs. NK Osijek: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7768832",
@@ -4809,7 +4721,7 @@
    "ts": 1797530488,
    "end_ts": 1797613200,
    "q": "NK Istra 1961 vs. NK Osijek: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7756413",
@@ -4822,7 +4734,7 @@
    "ts": 1797530488,
    "end_ts": 1797627600,
    "q": "Will Netflix, Inc. (NFLX) hit (HIGH) $72.50 Week of December 14 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7570739",
@@ -4835,20 +4747,7 @@
    "ts": 1797530488,
    "end_ts": 1797638400,
    "q": "Western Illinois Leathernecks vs. Illinois Fighting Illini (W)",
-   "touched": null
-  },
-  {
-   "id": "7868013",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "758758268770971329043049115246867670449404821343907071081963253188075192320",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797532144,
-   "end_ts": 1797532200,
-   "q": "Ethereum Up or Down - December 17, 1:25PM-1:30PM ET",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7734288",
@@ -8111,6 +8010,175 @@
    "ts": 1797573669,
    "end_ts": 1797656400,
    "q": "Will Ethereum dip to $1,100 on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7770594",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "710206657089122573486416742097683715961830196307738775639912653074907267073",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797615000,
+   "q": "1. FC Nürnberg vs. VfL Osnabrück: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7811875",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "900550209031711220049318338618883916699774772719046393015128163056357474305",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797620400,
+   "q": "RKC Waalwijk vs. Jong Ajax Amsterdam: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7881601",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1040507444770222864802316182398816662557762998869243798961886616162599436289",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797613207,
+   "q": "Will MrBeast's next video get less than 40 million views on day 2?",
+   "touched": null
+  },
+  {
+   "id": "7881605",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1040507444770222864802316182398816662557762998869243798961886616162599437313",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797613207,
+   "q": "Will MrBeast's next video get between 46 and 48 million views on day 2?",
+   "touched": null
+  },
+  {
+   "id": "7883685",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "773117773800762754103520213315087130213349228868349942375719484891963850753",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797620400,
+   "q": "Telstar 1963 vs. Willem II Tilburg: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7813382",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "776011935490631115871811008627890451485738876437482447809940303633128095745",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797624900,
+   "q": "Spread: AVS Futebol SAD (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7834750",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "744753439901140601076835673708083212032106537024557596466302940801048510465",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797624000,
+   "q": "Fath Union Sport vs. Difaâ Hassani El Jadida: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7897073",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "735126597147573831378072643893255450283222144690842726169615309127894958081",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797640200,
+   "q": "Jaxson Hayes: Assists O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7742912",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "801197323189108448843706211852830980492038769331838131055933500365169754113",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797683400,
+   "q": "Spread: Newcastle United FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7742924",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "861972723465682307063371132294402021161604436074072946395212890803078692865",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797683400,
+   "q": "Brentford FC vs. Newcastle United FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7743159",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "517235337508798218508362841423639239898228370832978060643207325591065853953",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797685200,
+   "q": "Spread: Real Racing Club (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7743173",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "519570110167808277756915528665265302874984207066297352507844530775439441921",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797685200,
+   "q": "Sevilla FC vs. Real Racing Club: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7812231",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1017985247232513444462336844295889058887242613617316236059785046088350695937",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797577273,
+   "end_ts": 1797685200,
+   "q": "Will Boluspor win on 2026-12-19?",
    "touched": null
   }
  ]
