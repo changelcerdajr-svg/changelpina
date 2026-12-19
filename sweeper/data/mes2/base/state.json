@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 409.3137,
+ "cash": 410.1025,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -191,6 +191,27 @@
    "end_ts": 1797690600.0,
    "hours": 6.48,
    "liq": 12148
+  },
+  {
+   "oid": "7775463-1797674472",
+   "id": "7775463",
+   "q": "Will the price of Ethereum be above $1,300 on December 19?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1550313",
+   "side": 0,
+   "token": "871825152809203906308115430908814801699617302907415444006464225871648522240",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 51.3486,
+   "cost": 51.1946,
+   "ts": 1797674472.763015,
+   "end_ts": 1797699600.0,
+   "hours": 6.98,
+   "liq": 22352
   }
  ],
  "positions": [
@@ -243,29 +264,6 @@
    "mark": 0.9885,
    "stuck": false,
    "disputed": false
-  },
-  {
-   "oid": "7895450-1797667268",
-   "id": "7895450",
-   "q": "Ethereum Up or Down - December 19, 12:00AM-4:00AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1580675",
-   "side": 0,
-   "token": "646280776135764239098205910097651938070020061238660326338503354874763149312",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.98,
-   "ask": 0.989,
-   "shares": 51.9834,
-   "cost": 51.1517,
-   "ts": 1797667268.464175,
-   "end_ts": 1797670800.0,
-   "hours": 0.98,
-   "liq": 1428,
-   "fill_ts": 1797670872.758699,
-   "mark": 0.984
   }
  ],
  "closed": [
@@ -1250,6 +1248,34 @@
    "result": 1.0,
    "closed_ts": "2026-12-19T06:01:13Z",
    "days": 0.21
+  },
+  {
+   "oid": "7895450-1797667268",
+   "id": "7895450",
+   "q": "Ethereum Up or Down - December 19, 12:00AM-4:00AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1580675",
+   "side": 0,
+   "token": "646280776135764239098205910097651938070020061238660326338503354874763149312",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.98,
+   "ask": 0.989,
+   "shares": 51.9834,
+   "cost": 51.1517,
+   "ts": 1797667268.464175,
+   "end_ts": 1797670800.0,
+   "hours": 0.98,
+   "liq": 1428,
+   "fill_ts": 1797670872.758699,
+   "mark": 0.984,
+   "payout": 51.9834,
+   "pnl": 0.8317,
+   "result": 1.0,
+   "closed_ts": "2026-12-19T10:01:13Z",
+   "days": 0.04
   }
  ],
  "runs": [
@@ -3813,11 +3839,24 @@
    "placed": 0,
    "shadow_open": 573,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-19T10:01:57Z",
+   "equity": 1023.89,
+   "cash": 410.1,
+   "orders": 10,
+   "positions": 2,
+   "closed": 34,
+   "scanned": 14106,
+   "candidates": 243,
+   "placed": 1,
+   "shadow_open": 579,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 284,
+  "placed": 285,
   "filled": 36,
   "expired": 141,
   "touched_not_filled": 98
@@ -4420,71 +4459,6 @@
    "end_ts": 1797692400,
    "q": "1st Half Spread: Fulham FC (-1.5)",
    "touched": 1
-  },
-  {
-   "id": "7773084",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "840372991024680084835424657656740365533335514152333442077164922164014481409",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797663600,
-   "q": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7773085",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "737342026641478472438515869830548107031493035510028020810564745517869301761",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797663600,
-   "q": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7773086",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "890631497183829362455874312588602330566059203489889524075279984452421287937",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797663600,
-   "q": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7773130",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "849679988326910488427908633295183894859054572978769598330776902281438691329",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797663600,
-   "q": "Kawasaki Frontale vs. Kashiwa Reysol: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7773131",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "506355181950430478790448367784000009431476610769028272090002670110717771777",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797663600,
-   "q": "Kawasaki Frontale vs. Kashiwa Reysol: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7639496",
@@ -7373,19 +7347,6 @@
    "touched": 1
   },
   {
-   "id": "7773491",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "714713676682414757638503767684703916304151410851779157892451544182200205313",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797652800,
-   "q": "Spread: Cerezo Ōsaka (-3.5)",
-   "touched": null
-  },
-  {
    "id": "7613954",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7396,7 +7357,7 @@
    "ts": 1797627675,
    "end_ts": 1797699600,
    "q": "Will Cosne USC Football win on 2026-12-19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7845717",
@@ -7409,7 +7370,7 @@
    "ts": 1797627675,
    "end_ts": 1797701400,
    "q": "Real Sociedad de Fútbol B vs. Córdoba CF: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7845911",
@@ -7422,7 +7383,7 @@
    "ts": 1797627675,
    "end_ts": 1797701400,
    "q": "Burgos CF vs. Girona FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7845912",
@@ -7435,7 +7396,7 @@
    "ts": 1797627675,
    "end_ts": 1797701400,
    "q": "Burgos CF vs. Girona FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7845913",
@@ -7448,7 +7409,7 @@
    "ts": 1797627675,
    "end_ts": 1797701400,
    "q": "Burgos CF vs. Girona FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7862253",
@@ -7461,7 +7422,7 @@
    "ts": 1797627675,
    "end_ts": 1797699600,
    "q": "FC Botoşani vs. FCSB: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7862254",
@@ -7474,7 +7435,7 @@
    "ts": 1797627675,
    "end_ts": 1797699600,
    "q": "FC Botoşani vs. FCSB: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7864050",
@@ -7487,7 +7448,7 @@
    "ts": 1797627675,
    "end_ts": 1797696000,
    "q": "Spread: Alanyaspor (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7864064",
@@ -7500,7 +7461,7 @@
    "ts": 1797627675,
    "end_ts": 1797696000,
    "q": "Galatasaray SK vs. Alanyaspor: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7904794",
@@ -7513,7 +7474,7 @@
    "ts": 1797627675,
    "end_ts": 1797694200,
    "q": "Spread: SBV Excelsior (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7869824",
@@ -7526,7 +7487,7 @@
    "ts": 1797627675,
    "end_ts": 1797710400,
    "q": "UD Almería vs. Real Valladolid CF: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877688",
@@ -7539,7 +7500,7 @@
    "ts": 1797627675,
    "end_ts": 1797717600,
    "q": "Counter-Strike: 9z vs LA FALCONETA (BO3) - Punto Gamers Cup Playoffs",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7744244",
@@ -11270,6 +11231,162 @@
    "ts": 1797670872,
    "end_ts": 1797778800,
    "q": "Will Panaitolikos Agrinio win on 2026-12-20?",
+   "touched": null
+  },
+  {
+   "id": "7765191",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "629709728064000049154089989620479651171805496283158310475512220209159077889",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797703200,
+   "q": "FC Alverca vs. Gil Vicente FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7796006",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "741296700089439818333316760524018425698745294784054604695702855684181721089",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797699600,
+   "q": "Spread: NK Slaven Belupo (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7796040",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "603663520889491623270238801889068778491769229725268174169251112385530298369",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797699600,
+   "q": "HNK Rijeka vs. NK Slaven Belupo: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7826277",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "674119261842286177420288930702006930910329589471791653749205174005773893633",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797701400,
+   "q": "Ujpest FC Budapest vs. Ferencvarosi Budapest: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7752486",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1014744922431534519167958382160446366732821504295607588756069405959582122497",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797710400,
+   "q": "FC Barcelona vs. Real Sociedad de Fútbol: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7765145",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "897811214613386374036971071884051618922302237541863012977855539920907534337",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797712200,
+   "q": "FC Arouca vs. Casa Pia AC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7803331",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "685980554788473939307447471826923914417710745703531333238861256191851364353",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797708600,
+   "q": "FC Basel 1893 vs. FC Zurich: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7831432",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "666652805126807472264012850534787763070405491592005224615421978057256206337",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797712200,
+   "q": "Spread: Deportivo Madryn (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7773939",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "877295840061348744680503430130184648821607398366138025510689135834060292097",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797779700,
+   "q": "Spread: RC Celta de Vigo (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7773942",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "720297045239816924796584143324696915736838129255720015327618850941279666177",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797779700,
+   "q": "Spread: Club Atlético de Madrid (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7773953",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "487086005421816433865428334247895167343907858483330432315772611795296976897",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797779700,
+   "q": "RC Celta de Vigo vs. Club Atlético de Madrid: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7773961",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "523706644607468175370316779960754898332234154180520343854619156170313564161",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797674472,
+   "end_ts": 1797779700,
+   "q": "RC Celta de Vigo vs. Club Atlético de Madrid: 1st Half O/U 3.5",
    "touched": null
   }
  ]
