@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.5 de 28 | corridas: 202
-- Capital inicial: $1,000.00 | valor actual: $974.68 | P&L: $-25.32 (-2.53%)
-- Efectivo libre: $198.34 | en ordenes abiertas: $535.66 (12) | en posiciones: $240.60 (5)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.6 de 28 | corridas: 203
+- Capital inicial: $1,000.00 | valor actual: $972.51 | P&L: $-27.49 (-2.75%)
+- Efectivo libre: $198.32 | en ordenes abiertas: $535.67 (12) | en posiciones: $240.60 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 325 colocadas, 41 llenadas, 76 tocadas sin llenarse (sorteo 30%), 196 expiradas
+- Ordenes virtuales: 327 colocadas, 41 llenadas, 78 tocadas sin llenarse (sorteo 30%), 196 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,15 +30,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $48.56 | 98.3c | 99.4c | clima_cierre |  | Will the highest temperature in London be 9°C on December 19? |
 | $48.63 | 99.1c | 98.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 19? |
-| $45.99 | 97.4c | 98.0c | deportes_ganador |  | Will Boluspor win on 2026-12-19? |
-| $48.71 | 97.4c | 96.5c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
-| $48.71 | 98.6c | 98.9c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 19? |
+| $45.99 | 97.4c | 93.4c | deportes_ganador |  | Will Boluspor win on 2026-12-19? |
+| $48.71 | 97.4c | 96.2c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
+| $48.71 | 98.6c | 99.2c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3532 | abiertas: 553 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3532 | abiertas: 563 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -68,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 36 operaciones cerradas en 8.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 36 operaciones cerradas en 8.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

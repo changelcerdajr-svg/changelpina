@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.5 de 28 | corridas: 202
-- Capital inicial: $1,000.00 | valor actual: $1,023.92 | P&L: $+23.92 (+2.39%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.6 de 28 | corridas: 203
+- Capital inicial: $1,000.00 | valor actual: $1,003.93 | P&L: $+3.93 (+0.39%)
 - Efectivo libre: $409.88 | en ordenes abiertas: $511.67 (10) | en posiciones: $102.29 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 288 colocadas, 36 llenadas, 99 tocadas sin llenarse (sorteo 30%), 143 expiradas
@@ -28,26 +28,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.14 | 98.4c | 98.4c | deportes_previo |  | Spread: NK Rudeš (-3.5) |
-| $51.15 | 98.8c | 99.0c | deportes_previo |  | Spread: Newcastle United FC (-3.5) |
+| $51.15 | 98.8c | 60.4c | deportes_previo |  | Spread: Newcastle United FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3221 | abiertas: 616 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3229 | abiertas: 622 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1204 | 98.77c | 99.83% | +1.06 pts | +0.83 a +1.30 | 2 |
 | cripto_cierre | tocadas | 907 | 98.65c | 99.78% | +1.13 pts | +0.82 a +1.44 | 2 |
-| deportes_previo | todas | 1569 | 98.14c | 98.66% | +0.52 pts | -0.05 a +1.09 | 21 |
-| deportes_previo | tocadas | 1318 | 98.05c | 98.48% | +0.43 pts | -0.23 a +1.09 | 20 |
+| deportes_previo | todas | 1577 | 98.14c | 98.67% | +0.53 pts | -0.04 a +1.09 | 21 |
+| deportes_previo | tocadas | 1324 | 98.05c | 98.49% | +0.44 pts | -0.22 a +1.10 | 20 |
 | otros_cierre | todas | 439 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 300 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
 | post_fin_95_97 | todas | 9 | 96.07c | 100.00% | +3.93 pts | +3.52 a +4.35 | 0 |
 | post_fin_95_97 | tocadas | 9 | 96.07c | 100.00% | +3.93 pts | +3.52 a +4.35 | 0 |
-| TOTAL | todas | 3221 | 98.47c | 99.29% | +0.82 pts | +0.53 a +1.11 | 23 |
-| TOTAL | tocadas | 2534 | 98.33c | 99.13% | +0.80 pts | +0.44 a +1.16 | 22 |
+| TOTAL | todas | 3229 | 98.47c | 99.29% | +0.82 pts | +0.53 a +1.11 | 23 |
+| TOTAL | tocadas | 2540 | 98.33c | 99.13% | +0.80 pts | +0.44 a +1.16 | 22 |
 
 Peores casos del registro sombra:
 
@@ -64,4 +64,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 34 operaciones cerradas en 8.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 34 operaciones cerradas en 8.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
