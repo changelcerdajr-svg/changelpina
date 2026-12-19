@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.2 de 28 | corridas: 192
-- Capital inicial: $1,000.00 | valor actual: $873.73 | P&L: $-126.27 (-12.63%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $680.09 (12) | en posiciones: $196.78 (3)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.2 de 28 | corridas: 193
+- Capital inicial: $1,000.00 | valor actual: $873.78 | P&L: $-126.22 (-12.62%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $611.35 (11) | en posiciones: $265.52 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 290 colocadas, 88 llenadas, 93 tocadas sin llenarse (sorteo 30%), 97 expiradas
+- Ordenes virtuales: 291 colocadas, 89 llenadas, 94 tocadas sin llenarse (sorteo 30%), 97 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,28 +32,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $86.77 | 97.3c | 95.1c | deportes_previo |  | Spread: Auckland FC (-2.5) |
 | $74.19 | 99.7c | 98.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 18, 2026? |
-| $35.82 | 99.7c | 99.0c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
+| $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
+| $68.74 | 96.0c | 96.0c | deportes_previo |  | Spread: Avispa Fukuoka (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9847 | abiertas: 2911 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 9980 | abiertas: 2837 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2680 | 98.88c | 98.62% | -0.26 pts | -0.70 a +0.18 | 37 |
-| clima_cierre | tocadas | 2525 | 98.91c | 98.53% | -0.38 pts | -0.84 a +0.08 | 37 |
-| cripto_cierre | todas | 1522 | 98.64c | 99.54% | +0.90 pts | +0.56 a +1.24 | 7 |
-| cripto_cierre | tocadas | 1372 | 98.73c | 99.49% | +0.76 pts | +0.38 a +1.14 | 7 |
-| deportes_previo | todas | 4470 | 97.92c | 97.05% | -0.87 pts | -1.37 a -0.38 | 133 |
-| deportes_previo | tocadas | 4357 | 97.95c | 97.02% | -0.93 pts | -1.43 a -0.43 | 131 |
-| otros_cierre | todas | 1137 | 99.14c | 98.68% | -0.46 pts | -1.12 a +0.20 | 15 |
-| otros_cierre | tocadas | 1093 | 99.14c | 98.63% | -0.51 pts | -1.20 a +0.18 | 15 |
+| clima_cierre | todas | 2698 | 98.88c | 98.63% | -0.25 pts | -0.68 a +0.18 | 37 |
+| clima_cierre | tocadas | 2542 | 98.91c | 98.54% | -0.37 pts | -0.83 a +0.09 | 37 |
+| cripto_cierre | todas | 1548 | 98.65c | 99.48% | +0.83 pts | +0.48 a +1.19 | 8 |
+| cripto_cierre | tocadas | 1398 | 98.74c | 99.43% | +0.69 pts | +0.29 a +1.08 | 8 |
+| deportes_previo | todas | 4558 | 97.92c | 97.04% | -0.88 pts | -1.37 a -0.39 | 136 |
+| deportes_previo | tocadas | 4444 | 97.95c | 97.01% | -0.94 pts | -1.44 a -0.44 | 134 |
+| otros_cierre | todas | 1138 | 99.14c | 98.68% | -0.46 pts | -1.12 a +0.20 | 15 |
+| otros_cierre | tocadas | 1094 | 99.14c | 98.63% | -0.51 pts | -1.19 a +0.18 | 15 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 9847 | 98.42c | 98.04% | -0.38 pts | -0.65 a -0.11 | 194 |
-| TOTAL | tocadas | 9383 | 98.44c | 97.96% | -0.48 pts | -0.76 a -0.20 | 192 |
+| TOTAL | todas | 9980 | 98.42c | 98.03% | -0.39 pts | -0.66 a -0.12 | 198 |
+| TOTAL | tocadas | 9514 | 98.44c | 97.95% | -0.49 pts | -0.77 a -0.21 | 196 |
 
 Peores casos del registro sombra:
 
