@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.6 de 28 | corridas: 203
-- Capital inicial: $1,000.00 | valor actual: $857.86 | P&L: $-142.14 (-14.21%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $636.89 (11) | en posiciones: $250.53 (5)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.6 de 28 | corridas: 204
+- Capital inicial: $1,000.00 | valor actual: $824.71 | P&L: $-175.29 (-17.53%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $610.80 (11) | en posiciones: $276.61 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 313 colocadas, 96 llenadas, 103 tocadas sin llenarse (sorteo 30%), 103 expiradas
+- Ordenes virtuales: 317 colocadas, 97 llenadas, 106 tocadas sin llenarse (sorteo 30%), 103 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,31 +31,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
-| $88.52 | 97.3c | 65.0c | deportes_previo |  | Spread: Barletta Calcio (-2.5) |
-| $88.52 | 95.0c | 95.0c | deportes_previo |  | Spread: ASD Sorrento 1945 (-2.5) |
-| $22.36 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 19? |
-| $15.29 | 99.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,400 on December 19? |
+| $88.52 | 97.3c | 26.2c | deportes_previo |  | Spread: Barletta Calcio (-2.5) |
+| $88.52 | 95.0c | 97.4c | deportes_previo |  | Spread: ASD Sorrento 1945 (-2.5) |
+| $22.36 | 99.7c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 19? |
+| $15.29 | 99.7c | 99.6c | cripto_cierre |  | Will the price of Ethereum be above $1,400 on December 19? |
+| $26.08 | 99.7c | 99.7c | otros_cierre |  | Will the next Claude Sonnet model (5.6+) be released on December 19, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10359 | abiertas: 2889 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 10417 | abiertas: 2875 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 2803 | 98.89c | 98.61% | -0.28 pts | -0.70 a +0.15 | 39 |
 | clima_cierre | tocadas | 2641 | 98.92c | 98.52% | -0.39 pts | -0.85 a +0.06 | 39 |
-| cripto_cierre | todas | 1568 | 98.64c | 99.43% | +0.78 pts | +0.41 a +1.16 | 9 |
-| cripto_cierre | tocadas | 1414 | 98.74c | 99.36% | +0.63 pts | +0.21 a +1.04 | 9 |
-| deportes_previo | todas | 4797 | 97.94c | 97.10% | -0.84 pts | -1.31 a -0.37 | 140 |
-| deportes_previo | tocadas | 4679 | 97.96c | 97.07% | -0.89 pts | -1.37 a -0.41 | 138 |
+| cripto_cierre | todas | 1576 | 98.64c | 99.30% | +0.66 pts | +0.25 a +1.08 | 11 |
+| cripto_cierre | tocadas | 1421 | 98.73c | 99.23% | +0.50 pts | +0.04 a +0.95 | 11 |
+| deportes_previo | todas | 4847 | 97.94c | 97.05% | -0.89 pts | -1.36 a -0.41 | 144 |
+| deportes_previo | tocadas | 4726 | 97.96c | 97.04% | -0.92 pts | -1.40 a -0.44 | 141 |
 | otros_cierre | todas | 1153 | 99.14c | 98.61% | -0.52 pts | -1.20 a +0.15 | 16 |
 | otros_cierre | tocadas | 1108 | 99.13c | 98.56% | -0.58 pts | -1.28 a +0.12 | 16 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 10359 | 98.42c | 98.02% | -0.40 pts | -0.67 a -0.13 | 206 |
-| TOTAL | tocadas | 9878 | 98.45c | 97.94% | -0.50 pts | -0.78 a -0.22 | 204 |
+| TOTAL | todas | 10417 | 98.42c | 97.97% | -0.44 pts | -0.71 a -0.17 | 212 |
+| TOTAL | tocadas | 9932 | 98.44c | 97.91% | -0.54 pts | -0.82 a -0.26 | 209 |
 
 Peores casos del registro sombra:
 

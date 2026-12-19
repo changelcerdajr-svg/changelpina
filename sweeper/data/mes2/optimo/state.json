@@ -353,7 +353,7 @@
    "hours": 8.95,
    "liq": 6080,
    "fill_ts": 1797667368.348151,
-   "mark": 0.962,
+   "mark": 0.9565,
    "stuck": false,
    "disputed": false
   },
@@ -378,7 +378,7 @@
    "hours": 5.94,
    "liq": 21847,
    "fill_ts": 1797681785.802337,
-   "mark": 0.9915,
+   "mark": 0.993,
    "stuck": false,
    "disputed": false
   }
@@ -4094,6 +4094,19 @@
    "placed": 2,
    "shadow_open": 563,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-19T15:03:59Z",
+   "equity": 972.3,
+   "cash": 198.32,
+   "orders": 12,
+   "positions": 5,
+   "closed": 36,
+   "scanned": 17145,
+   "candidates": 170,
+   "placed": 0,
+   "shadow_open": 568,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
@@ -8483,7 +8496,7 @@
    "ts": 1797645788,
    "end_ts": 1797699600,
    "q": "Will the price of Ethereum be above $1,800 on December 19?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7879086",
@@ -8496,7 +8509,7 @@
    "ts": 1797645788,
    "end_ts": 1797706800,
    "q": "Will it rain in Los Angeles, CA on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830728",
@@ -8509,7 +8522,7 @@
    "ts": 1797645788,
    "end_ts": 1797729600,
    "q": "Dawson Knox: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830745",
@@ -8522,33 +8535,7 @@
    "ts": 1797645788,
    "end_ts": 1797729600,
    "q": "Keon Coleman: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "7894008",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "505069105474725280968839516981166411300323987274673836096063510604404490241",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797649382,
-   "end_ts": 1797649500,
-   "q": "Bitcoin Up or Down - December 18, 10:00PM-10:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7875894",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1240073460479626025018090400996237952657505773445928439126719690690449639424",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797649382,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Wellington be 23°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876002",
@@ -8561,7 +8548,7 @@
    "ts": 1797649382,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Madrid be 16°C on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876078",
@@ -8574,7 +8561,7 @@
    "ts": 1797649382,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Chengdu be 13°C or higher on December 19?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7596751",
@@ -8587,7 +8574,7 @@
    "ts": 1797649382,
    "end_ts": 1797696000,
    "q": "North Carolina Central Eagles vs. Florida International Golden Panthers (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7775533",
@@ -8600,7 +8587,7 @@
    "ts": 1797649382,
    "end_ts": 1797699600,
    "q": "Will the price of Bitcoin be above $54,000 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7892389",
@@ -11421,6 +11408,97 @@
    "ts": 1797688984,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Buenos Aires be 29°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7596962",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "682271999992010340422051315889505552110972683500650515885738690114425454593",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797717600,
+   "q": "Wyoming Cowboys vs. Portland Pilots (W)",
+   "touched": null
+  },
+  {
+   "id": "7511045",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1090751152044606702987808277839382071416709014875783721717260523294179721985",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797768000,
+   "q": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be betw",
+   "touched": null
+  },
+  {
+   "id": "7895764",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1195002741043196829122841397954511717575409230410520005492369784189499737857",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Lucknow be 23°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7895794",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1177538222191960619654204016015349216749722573277463588496392838384323658753",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Tokyo be 9°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7798020",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "670817148753958581660907352842647029472885758740610159303852334833312202753",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797778800,
+   "q": "Will US gas hit $3.54 (High) the week of December 14?",
+   "touched": null
+  },
+  {
+   "id": "7798021",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "707692631859888690643360248324314348935744951766365310089909183067187052545",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797778800,
+   "q": "Will US gas hit $3.52 (High) the week of December 14?",
+   "touched": null
+  },
+  {
+   "id": "7810933",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "920809277557011546736432948836474455098035951760986048465716073795057353217",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797692590,
+   "end_ts": 1797778800,
+   "q": "Will Panaitolikos Agrinio win on 2026-12-20?",
    "touched": null
   }
  ]
