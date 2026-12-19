@@ -1,50 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 410.5128,
+ "cash": 410.269,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7775462-1797661296",
-   "id": "7775462",
-   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 19?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1550312",
-   "side": 1,
-   "token": "1008292108570521554590777982162576383700143738538292680952716193443648373505",
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.989,
-   "ask": 0.99,
-   "shares": 51.7193,
-   "cost": 51.1504,
-   "ts": 1797661296.591492,
-   "end_ts": 1797699600.0,
-   "hours": 10.64,
-   "liq": 24592
-  },
-  {
-   "oid": "7865168-1797661296",
-   "id": "7865168",
-   "q": "Will Delta Goodrem & Kai Widdrington win Strictly Come Dancing 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1572163",
-   "side": 1,
-   "token": "1037080366199899058605745443001644189146733548130135618978554396914187501569",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.9755,
-   "bid": 0.962,
-   "ask": 0.989,
-   "shares": 52.4619,
-   "cost": 51.1504,
-   "ts": 1797661296.591492,
-   "end_ts": 1797742740.0,
-   "hours": 22.62,
-   "liq": 1436
-  },
   {
    "oid": "1087104-1797683529",
    "id": "1087104",
@@ -107,27 +65,6 @@
    "end_ts": 1797724800.0,
    "hours": 7.98,
    "liq": 16336
-  },
-  {
-   "oid": "7904729-1797699674",
-   "id": "7904729",
-   "q": "St. Louis Blues vs. Washington Capitals: O/U 2.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1563110",
-   "side": 0,
-   "token": "521952145934753299776275606151932437305277322972915844098225018637184401408",
-   "px": 0.974,
-   "tick": 0.001,
-   "mid": 0.974,
-   "bid": 0.962,
-   "ask": 0.986,
-   "shares": 52.6396,
-   "cost": 51.271,
-   "ts": 1797699674.559852,
-   "end_ts": 1797724800.0,
-   "hours": 6.98,
-   "liq": 18882
   },
   {
    "oid": "7029462-1797699674",
@@ -254,9 +191,75 @@
    "end_ts": 1797742800.0,
    "hours": 10.98,
    "liq": 29509
+  },
+  {
+   "oid": "7865168-1797706871",
+   "id": "7865168",
+   "q": "Will Delta Goodrem & Kai Widdrington win Strictly Come Dancing 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1572163",
+   "side": 1,
+   "token": "1037080366199899058605745443001644189146733548130135618978554396914187501569",
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.9805,
+   "bid": 0.966,
+   "ask": 0.995,
+   "shares": 52.3187,
+   "cost": 51.2723,
+   "ts": 1797706871.622241,
+   "end_ts": 1797742740.0,
+   "hours": 9.96,
+   "liq": 1148
+  },
+  {
+   "oid": "7916828-1797706871",
+   "id": "7916828",
+   "q": "Will Ethereum reach $1,800 on December 19?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1585133",
+   "side": 1,
+   "token": "665906323308418616142084511097926665347587042138420204266085827228966322177",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.996,
+   "ask": 0.999,
+   "shares": 51.4266,
+   "cost": 51.2723,
+   "ts": 1797706871.622241,
+   "end_ts": 1797742800.0,
+   "hours": 9.98,
+   "liq": 17167
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "oid": "7904729-1797699674",
+   "id": "7904729",
+   "q": "St. Louis Blues vs. Washington Capitals: O/U 2.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1563110",
+   "side": 0,
+   "token": "521952145934753299776275606151932437305277322972915844098225018637184401408",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.974,
+   "bid": 0.962,
+   "ask": 0.986,
+   "shares": 52.6396,
+   "cost": 51.271,
+   "ts": 1797699674.559852,
+   "end_ts": 1797724800.0,
+   "hours": 6.98,
+   "liq": 18882,
+   "fill_ts": 1797706871.622241,
+   "mark": 0.974
+  }
+ ],
  "closed": [
   {
    "oid": "7399053-1797307718",
@@ -4063,13 +4066,26 @@
    "placed": 2,
    "shadow_open": 446,
    "shadow_closed": 18
+  },
+  {
+   "ts": "2026-12-19T19:02:05Z",
+   "equity": 1025.45,
+   "cash": 410.27,
+   "orders": 11,
+   "positions": 1,
+   "closed": 37,
+   "scanned": 15457,
+   "candidates": 120,
+   "placed": 2,
+   "shadow_open": 430,
+   "shadow_closed": 18
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 300,
-  "filled": 37,
-  "expired": 146,
+  "placed": 302,
+  "filled": 38,
+  "expired": 148,
   "touched_not_filled": 105
  },
  "shadow": [
@@ -4477,32 +4493,6 @@
    "touched": 1
   },
   {
-   "id": "7864048",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "521748566815845635253772315358193447097786017358445190842331096145471733761",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797606079,
-   "end_ts": 1797696000,
-   "q": "Spread: Alanyaspor (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7864065",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "797136043992005378048168649917328850649067215914695111027272423537851236353",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797606079,
-   "end_ts": 1797696000,
-   "q": "Galatasaray SK vs. Alanyaspor: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7596728",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4526,58 +4516,6 @@
    "ts": 1797609676,
    "end_ts": 1797699600,
    "q": "Wright State Raiders vs. Butler Bulldogs (W)",
-   "touched": 1
-  },
-  {
-   "id": "7849179",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "782430814970459275865096378754959500678920598500067988114761217946754744321",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797696900,
-   "q": "Spread: Empoli FC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7849209",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "742251966138525947273140940517903638011256019006385171182035852033228013569",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797696900,
-   "q": "Empoli FC vs. UC Sampdoria: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7849211",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "768654659158369155817572954324824981215219088642820871312879607008838287361",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797696900,
-   "q": "Empoli FC vs. UC Sampdoria: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7849213",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "506851006832086805483385171159468805345480576530133630375669687754707435521",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797696900,
-   "q": "Empoli FC vs. UC Sampdoria: O/U 8.5",
    "touched": 1
   },
   {
@@ -4643,19 +4581,6 @@
    "ts": 1797616891,
    "end_ts": 1797699600,
    "q": "Spread: FC Botoşani (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7864057",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "546098492648457373136058602143243951425363614708645495819162297168671277056",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797616891,
-   "end_ts": 1797696000,
-   "q": "Galatasaray SK vs. Alanyaspor: O/U 0.5",
    "touched": 0
   },
   {
@@ -4867,19 +4792,6 @@
    "touched": 1
   },
   {
-   "id": "7904769",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "582210639654698618321793830401618676089424015565127034311763306601905127424",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797703200,
-   "q": "Calgary Flames vs. Florida Panthers: O/U 2.5",
-   "touched": 1
-  },
-  {
    "id": "7613954",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4968,32 +4880,6 @@
    "ts": 1797627675,
    "end_ts": 1797699600,
    "q": "FC Botoşani vs. FCSB: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7864050",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "547081287560240435654748623858975750361516565685028727183527326852489150465",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797696000,
-   "q": "Spread: Alanyaspor (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7864064",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "888304272164539949767949360206702154621142258746471379757708085151794200577",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797696000,
-   "q": "Galatasaray SK vs. Alanyaspor: O/U 7.5",
    "touched": 1
   },
   {
@@ -5296,19 +5182,6 @@
    "touched": 1
   },
   {
-   "id": "7849185",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "785579563101096400687683437490480367618646887638044014613456097611238866945",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797652875,
-   "end_ts": 1797696900,
-   "q": "Spread: UC Sampdoria (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "7596449",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5322,19 +5195,6 @@
    "touched": 1
   },
   {
-   "id": "7774603",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "505697474293273787105400401864406289895938272126685552969800398875561820161",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797696000,
-   "q": "Ironi Tiberias vs. Hapoel Ironi Kiryat Shmona FC: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7776157",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5345,19 +5205,6 @@
    "ts": 1797656472,
    "end_ts": 1797697800,
    "q": "Audace Cerignola vs. SSC Bari: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7776239",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "698340911094868022273306371051817134656342017685401709565556350005056372737",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797697800,
-   "q": "Delfino Pescara vs. Latina Calcio: O/U 6.5",
    "touched": 1
   },
   {
@@ -6411,46 +6258,7 @@
    "ts": 1797661296,
    "end_ts": 1797701400,
    "q": "Liverpool FC vs. Tottenham Hotspur FC: 1st Half O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7882261",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "502384751596224906126960046493965020320037801825360604364537066205980131328",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797661296,
-   "end_ts": 1797699600,
-   "q": "XRP Up or Down on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7904809",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "876280616692242271519608571243895437105763506150804916913686070419477495809",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797661296,
-   "end_ts": 1797694200,
-   "q": "SBV Excelsior vs. AZ: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7904810",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "567220356794112228493157427921720577105623135949353299727450118430237130753",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797661296,
-   "end_ts": 1797694200,
-   "q": "SBV Excelsior vs. AZ: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916599",
@@ -6463,7 +6271,7 @@
    "ts": 1797661296,
    "end_ts": 1797721200,
    "q": "Spread: Hornets (-22.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916824",
@@ -6476,7 +6284,7 @@
    "ts": 1797661296,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,900 on December 19?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7916826",
@@ -6489,7 +6297,7 @@
    "ts": 1797661296,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,850 on December 19?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7748714",
@@ -6502,33 +6310,7 @@
    "ts": 1797663668,
    "end_ts": 1797701400,
    "q": "CA Osasuna vs. Villarreal CF: 1st Half O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7775466",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "621734589081052383774012155421924187894235656611437415553694622329025331200",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797663668,
-   "end_ts": 1797699600,
-   "q": "Will the price of Ethereum be above $1,500 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7775525",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1111450233563421763715470160732493626419250888671467034972456174137611650305",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797663668,
-   "end_ts": 1797699600,
-   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7872770",
@@ -6541,7 +6323,7 @@
    "ts": 1797663668,
    "end_ts": 1797729600,
    "q": "Ty Johnson: 2+ Touchdowns",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7916828",
@@ -6554,7 +6336,7 @@
    "ts": 1797663668,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,800 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916830",
@@ -6567,7 +6349,7 @@
    "ts": 1797663668,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,750 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916831",
@@ -6580,7 +6362,7 @@
    "ts": 1797663668,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,700 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7767169",
@@ -6593,7 +6375,7 @@
    "ts": 1797663668,
    "end_ts": 1797771600,
    "q": "Spread: Málaga CF (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7769142",
@@ -6606,7 +6388,7 @@
    "ts": 1797663668,
    "end_ts": 1797771600,
    "q": "1st Half Spread: Málaga CF (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7863917",
@@ -6619,7 +6401,7 @@
    "ts": 1797663668,
    "end_ts": 1797771600,
    "q": "Spread: Gaziantep FK (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7869778",
@@ -6632,7 +6414,7 @@
    "ts": 1797663668,
    "end_ts": 1797771600,
    "q": "Albacete Balompié vs. RCD Mallorca: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7873599",
@@ -6645,7 +6427,7 @@
    "ts": 1797663668,
    "end_ts": 1797768000,
    "q": "Spread: Aberdeen FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7895450",
@@ -9869,6 +9651,32 @@
    "ts": 1797703286,
    "end_ts": 1797811200,
    "q": "The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Box Office",
+   "touched": null
+  },
+  {
+   "id": "7798022",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "814878503231641485114630809441868532615208700315357175892564343410785255425",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797706871,
+   "end_ts": 1797778800,
+   "q": "Will US gas hit $3.50 (High) the week of December 14?",
+   "touched": null
+  },
+  {
+   "id": "7923741",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1282924739588476953356398405739038749618071325101539620508362949500875046913",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797706871,
+   "end_ts": 1797778800,
+   "q": "Will the US national average gas price be less than $3.3300 on December 20?",
    "touched": null
   }
  ]

@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 197.0916,
+ "cash": 197.1227,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7865168-1797661466",
-   "id": "7865168",
-   "q": "Will Delta Goodrem & Kai Widdrington win Strictly Come Dancing 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1572163",
-   "side": 1,
-   "token": "1037080366199899058605745443001644189146733548130135618978554396914187501569",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.9755,
-   "bid": 0.962,
-   "ask": 0.989,
-   "shares": 49.9626,
-   "cost": 48.7136,
-   "ts": 1797661466.438486,
-   "end_ts": 1797742740.0,
-   "hours": 22.58,
-   "liq": 1436
-  },
   {
    "oid": "7775462-1797674585",
    "id": "7775462",
@@ -275,6 +254,27 @@
    "end_ts": 1797703500.0,
    "hours": 0.0,
    "liq": 84831
+  },
+  {
+   "oid": "6439049-1797706995",
+   "id": "6439049",
+   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be at least 130m?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1285837",
+   "side": 1,
+   "token": "995177572438954646862757588060814965833891142258098001823273571831368364532",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.998,
+   "ask": 0.999,
+   "shares": 48.7801,
+   "cost": 48.6825,
+   "ts": 1797706995.349966,
+   "end_ts": 1797768000.0,
+   "hours": 16.95,
+   "liq": 8074
   }
  ],
  "positions": [
@@ -374,7 +374,9 @@
    "hours": 18.29,
    "liq": 20356,
    "fill_ts": 1797703486.777553,
-   "mark": 0.977
+   "mark": 0.977,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -4213,13 +4215,26 @@
    "placed": 1,
    "shadow_open": 526,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-19T19:04:12Z",
+   "equity": 975.22,
+   "cash": 197.12,
+   "orders": 13,
+   "positions": 4,
+   "closed": 38,
+   "scanned": 15598,
+   "candidates": 132,
+   "placed": 1,
+   "shadow_open": 536,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 335,
+  "placed": 336,
   "filled": 42,
-  "expired": 198,
+  "expired": 199,
   "touched_not_filled": 82
  },
  "shadow": [
@@ -7172,7 +7187,7 @@
    "ts": 1797661466,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,900 on December 19?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7916826",
@@ -7185,7 +7200,7 @@
    "ts": 1797661466,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,850 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916828",
@@ -7198,7 +7213,7 @@
    "ts": 1797661466,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,800 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916830",
@@ -7211,7 +7226,7 @@
    "ts": 1797661466,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,750 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916831",
@@ -7224,7 +7239,7 @@
    "ts": 1797661466,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,700 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7916839",
@@ -7237,46 +7252,7 @@
    "ts": 1797661466,
    "end_ts": 1797742800,
    "q": "Will Ethereum dip to $1,300 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7775466",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "621734589081052383774012155421924187894235656611437415553694622329025331200",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797663775,
-   "end_ts": 1797699600,
-   "q": "Will the price of Ethereum be above $1,500 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7775525",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1111450233563421763715470160732493626419250888671467034972456174137611650305",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797663775,
-   "end_ts": 1797699600,
-   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7882261",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "502384751596224906126960046493965020320037801825360604364537066205980131328",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797663775,
-   "end_ts": 1797699600,
-   "q": "XRP Up or Down on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7877688",
@@ -7289,7 +7265,7 @@
    "ts": 1797663775,
    "end_ts": 1797717600,
    "q": "Counter-Strike: 9z vs LA FALCONETA (BO3) - Punto Gamers Cup Playoffs",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7872770",
@@ -7302,7 +7278,7 @@
    "ts": 1797663775,
    "end_ts": 1797729600,
    "q": "Ty Johnson: 2+ Touchdowns",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7916836",
@@ -7315,7 +7291,7 @@
    "ts": 1797663775,
    "end_ts": 1797742800,
    "q": "Will Ethereum dip to $1,450 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7895450",
@@ -11059,6 +11035,175 @@
    "ts": 1797703486,
    "end_ts": 1797789600,
    "q": "Valparaiso Beacons vs. Illinois State Redbirds (W)",
+   "touched": null
+  },
+  {
+   "id": "7907375",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "520546712968706585977526989194326630764663327641963303805052914670728380416",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797707100,
+   "q": "Bitcoin Up or Down - December 19, 2:00PM-2:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7907378",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "806443960643644922202998172348875133498975691541028650391667443687818788864",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797707100,
+   "q": "Solana Up or Down - December 19, 2:00PM-2:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7907389",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "676466019901805692119975267743172641583406430234768937916846630682100760576",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797707100,
+   "q": "Ethereum Up or Down - December 19, 2:00PM-2:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7895718",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1138885840238200153717430717313984920997494467571666622874272706262122628353",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Paris be 8°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7895969",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1076425765379159474543153252140697444479533356506788937596792081757008561921",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Busan be 9°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7896137",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1196462935264736447302802856982888813796460465186574937263844412205798787585",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the lowest temperature in Tokyo be 8°C or higher on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7896145",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930386219346356706108140325877145009964519864372115891612259015216368453377",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the lowest temperature in Hong Kong be 14°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7896146",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930386219346356706108140325877145009964519864372115891612259015216368453633",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the lowest temperature in Hong Kong be 15°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7896147",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930386219346356706108140325877145009964519864372115891612259015216368453889",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the lowest temperature in Hong Kong be 16°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7896148",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930386219346356706108140325877145009964519864372115891612259015216368454145",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the lowest temperature in Hong Kong be 17°C or higher on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898359",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1067830399521035090797594907848476540287250387196301487501789945384077885697",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Denver be between 54°F and 55°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898388",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1184453743800199314420177215981211857789938363154487305999585532693712996353",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in San Francisco be between 64°F and 65°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7626181",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "512533006514123804748517926370691229717317539454027098583041423157411971073",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797706995,
+   "end_ts": 1797789600,
+   "q": "Chattanooga Mocs vs. Alabama Crimson Tide (W)",
    "touched": null
   }
  ]
