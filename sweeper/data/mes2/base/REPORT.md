@@ -2,51 +2,45 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.7 de 28 | corridas: 206
-- Capital inicial: $1,000.00 | valor actual: $1,025.42 | P&L: $+25.42 (+2.54%)
-- Efectivo libre: $410.63 | en ordenes abiertas: $563.46 (11) | en posiciones: $51.19 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.7 de 28 | corridas: 207
+- Capital inicial: $1,000.00 | valor actual: $1,025.45 | P&L: $+25.45 (+2.54%)
+- Efectivo libre: $410.63 | en ordenes abiertas: $614.81 (12) | en posiciones: $0.00 (0)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 296 colocadas, 37 llenadas, 103 tocadas sin llenarse (sorteo 30%), 145 expiradas
+- Ordenes virtuales: 298 colocadas, 37 llenadas, 104 tocadas sin llenarse (sorteo 30%), 145 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 12 | 98.93c | 100.00% | 75.7-100.0% | +1.07 pts | $+6.57 | 0.21 |
+| cripto_cierre | 13 | 98.99c | 100.00% | 77.2-100.0% | +1.01 pts | $+6.72 | 0.20 |
 | deportes_previo | 10 | 97.98c | 100.00% | 72.2-100.0% | +2.02 pts | $+10.45 | 0.28 |
 | otros_cierre | 13 | 99.07c | 100.00% | 77.2-100.0% | +0.93 pts | $+6.18 | 0.21 |
 | post_fin_95_97 | 1 | 96.00c | 100.00% | 20.7-100.0% | +4.00 pts | $+2.09 | 1.00 |
-| TOTAL | 36 | 98.64c | 100.00% | 90.4-100.0% | +1.36 pts | $+25.29 | 0.25 |
+| TOTAL | 37 | 98.67c | 100.00% | 90.6-100.0% | +1.33 pts | $+25.45 | 0.25 |
 
 ## Peores casos
 
 | P&L | Precio | Pago | Regla | Mercado |
 |---|---|---|---|---|
 
-## Posiciones abiertas
-
-| Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
-|---|---|---|---|---|---|
-| $51.19 | 99.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 19? |
-
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3360 | abiertas: 552 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3474 | abiertas: 463 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1206 | 98.77c | 99.83% | +1.06 pts | +0.83 a +1.30 | 2 |
-| cripto_cierre | tocadas | 907 | 98.65c | 99.78% | +1.13 pts | +0.82 a +1.44 | 2 |
-| deportes_previo | todas | 1705 | 98.16c | 98.77% | +0.61 pts | +0.08 a +1.13 | 21 |
-| deportes_previo | tocadas | 1410 | 98.06c | 98.58% | +0.53 pts | -0.09 a +1.14 | 20 |
+| cripto_cierre | todas | 1265 | 98.78c | 99.84% | +1.06 pts | +0.84 a +1.28 | 2 |
+| cripto_cierre | tocadas | 946 | 98.66c | 99.79% | +1.13 pts | +0.83 a +1.42 | 2 |
+| deportes_previo | todas | 1760 | 98.17c | 98.81% | +0.63 pts | +0.13 a +1.14 | 21 |
+| deportes_previo | tocadas | 1462 | 98.07c | 98.63% | +0.56 pts | -0.03 a +1.16 | 20 |
 | otros_cierre | todas | 439 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 300 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
 | post_fin_95_97 | todas | 10 | 96.14c | 100.00% | +3.86 pts | +3.46 a +4.26 | 0 |
 | post_fin_95_97 | tocadas | 10 | 96.14c | 100.00% | +3.86 pts | +3.46 a +4.26 | 0 |
-| TOTAL | todas | 3360 | 98.47c | 99.32% | +0.85 pts | +0.57 a +1.13 | 23 |
-| TOTAL | tocadas | 2627 | 98.33c | 99.16% | +0.84 pts | +0.49 a +1.19 | 22 |
+| TOTAL | todas | 3474 | 98.47c | 99.34% | +0.86 pts | +0.59 a +1.13 | 23 |
+| TOTAL | tocadas | 2718 | 98.34c | 99.19% | +0.86 pts | +0.52 a +1.19 | 22 |
 
 Peores casos del registro sombra:
 
@@ -63,4 +57,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 36 operaciones cerradas en 8.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 37 operaciones cerradas en 8.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
