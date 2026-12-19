@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.2496,
+ "cash": 198.0,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7775462-1797674585",
-   "id": "7775462",
-   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 19?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1550312",
-   "side": 1,
-   "token": "1008292108570521554590777982162576383700143738538292680952716193443648373505",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.9965,
-   "bid": 0.995,
-   "ask": 0.998,
-   "shares": 48.8534,
-   "cost": 48.658,
-   "ts": 1797674585.311204,
-   "end_ts": 1797699600.0,
-   "hours": 6.95,
-   "liq": 24670
-  },
   {
    "oid": "7775464-1797678205",
    "id": "7775464",
@@ -254,6 +233,27 @@
    "end_ts": 1797742799.999,
    "hours": 7.93,
    "liq": 11354
+  },
+  {
+   "oid": "7687803-1797717839",
+   "id": "7687803",
+   "q": "Will the next GPT Sol model (6.3+) be released on December 19, 2026?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1529882",
+   "side": 1,
+   "token": "965315004198592078205055392026943842061526797159398540270804522803646171649",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.998,
+   "ask": 0.999,
+   "shares": 49.0057,
+   "cost": 48.9076,
+   "ts": 1797717839.989924,
+   "end_ts": 1797742740.0,
+   "hours": 6.92,
+   "liq": 2961
   }
  ],
  "positions": [
@@ -328,7 +328,7 @@
    "hours": 18.29,
    "liq": 20356,
    "fill_ts": 1797703486.777553,
-   "mark": 0.9685,
+   "mark": 0.9675,
    "stuck": false,
    "disputed": false
   },
@@ -353,7 +353,7 @@
    "hours": 16.95,
    "liq": 8074,
    "fill_ts": 1797710623.107323,
-   "mark": 0.9985,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -4301,13 +4301,26 @@
    "placed": 0,
    "shadow_open": 529,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-19T22:05:18Z",
+   "equity": 978.15,
+   "cash": 198.0,
+   "orders": 12,
+   "positions": 5,
+   "closed": 39,
+   "scanned": 15796,
+   "candidates": 154,
+   "placed": 1,
+   "shadow_open": 534,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 338,
+  "placed": 339,
   "filled": 44,
-  "expired": 199,
+  "expired": 200,
   "touched_not_filled": 83
  },
  "shadow": [
@@ -4570,19 +4583,6 @@
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Paris be 15°C or higher on December 19?",
    "touched": 0
-  },
-  {
-   "id": "7875879",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1020306081554495156530278419903803090352977921452109535061156383587938862081",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Ankara be 2°C on December 19?",
-   "touched": 1
   },
   {
    "id": "7875916",
@@ -5950,19 +5950,6 @@
    "touched": 0
   },
   {
-   "id": "7875878",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1020306081554495156530278419903803090352977921452109535061156383587938861825",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797606217,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Ankara be 1°C on December 19?",
-   "touched": 0
-  },
-  {
    "id": "7877442",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6080,32 +6067,6 @@
    "touched": 1
   },
   {
-   "id": "7876121",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1075653902500113185383322495780087178178548927700645713349622298245242815745",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797617078,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Istanbul be 11°C on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7876122",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1075653902500113185383322495780087178178548927700645713349622298245242816001",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797617078,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Istanbul be 12°C on December 19?",
-   "touched": 0
-  },
-  {
    "id": "7876241",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6194,19 +6155,6 @@
    "ts": 1797620678,
    "end_ts": 1797705000,
    "q": "Eastern Michigan Eagles vs. Louisville Cardinals",
-   "touched": 1
-  },
-  {
-   "id": "7596739",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "489096219640027530805232733498597252500959493056081346745170452241214078977",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797620678,
-   "end_ts": 1797703200,
-   "q": "Stonehill Skyhawks vs. Tulane Green Wave (W)",
    "touched": 1
   },
   {
@@ -6325,19 +6273,6 @@
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Milan be 4°C on December 19?",
    "touched": 0
-  },
-  {
-   "id": "7876127",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1075653902500113185383322495780087178178548927700645713349622298245242817025",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797627820,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Istanbul be 16°C or higher on December 19?",
-   "touched": 1
   },
   {
    "id": "7876154",
@@ -11186,6 +11121,149 @@
    "ts": 1797715618,
    "end_ts": 1797800700,
    "q": "Kenyon Sadiq: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7895754",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1295541665400068791940626644712622085049833500063382718449370078840700798977",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Wellington be 22°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7895796",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "1177538222191960619654204016015349216749722573277463588496392838384323659264",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Tokyo be 11°C on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897425",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1252038203245365360128280449617095533626521487298626556632064736116760117249",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Houston be 51°F or below on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7897426",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1252038203245365360128280449617095533626521487298626556632064736116760117505",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Houston be between 52°F and 53°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7898349",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1129084871112633595606330075202317395050379584700212129497206530473767993857",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Seattle be between 34°F and 35°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7626245",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "758763718026300648854211008486763750357448157709353879919496794365593911297",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797782400,
+   "q": "Grambling State Tigers vs. Minnesota Golden Gophers (W)",
+   "touched": null
+  },
+  {
+   "id": "7626335",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "655190600407194969339399045929848069889611230373418030908737341808145596417",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797796800,
+   "q": "Wright State Raiders vs. Illinois Fighting Illini (W)",
+   "touched": null
+  },
+  {
+   "id": "7626427",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "607809198961926410028771792552984477465518897163337479322639881257267232769",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797804000,
+   "q": "Portland State Vikings vs. Washington Huskies (W)",
+   "touched": null
+  },
+  {
+   "id": "7626428",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "476304736670019469708491376849997902549472390714296318894532192851573342209",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797804000,
+   "q": "Texas A&M-Corpus Christi Islanders vs. Fresno State Bulldogs (W)",
+   "touched": null
+  },
+  {
+   "id": "7848477",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "481011960527582750057012807666585322198873689527671453392916409517892173825",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797801900,
+   "q": "Mike Washington Jr.: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7872644",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "562037715563098520169463406605742709074948489575239093767497093162385539073",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797717839,
+   "end_ts": 1797801900,
+   "q": "Nate Adkins: 2+ Touchdowns",
    "touched": null
   }
  ]
