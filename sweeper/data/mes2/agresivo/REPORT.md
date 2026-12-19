@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.0 de 28 | corridas: 188
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.1 de 28 | corridas: 189
 - Capital inicial: $1,000.00 | valor actual: $867.71 | P&L: $-132.29 (-13.23%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $726.83 (12) | en posiciones: $147.47 (2)
+- Efectivo libre: $0.00 | en ordenes abiertas: $691.00 (11) | en posiciones: $183.29 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 282 colocadas, 86 llenadas, 89 tocadas sin llenarse (sorteo 30%), 95 expiradas
+- Ordenes virtuales: 284 colocadas, 87 llenadas, 91 tocadas sin llenarse (sorteo 30%), 95 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,12 +32,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $73.28 | 96.6c | 89.1c | deportes_previo |  | Evansville Purple Aces vs. Drake Bulldogs (W) |
 | $74.19 | 99.7c | 98.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 18, 2026? |
+| $35.82 | 99.7c | 99.7c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9639 | abiertas: 2782 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 9641 | abiertas: 2819 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -45,13 +46,13 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 2506 | 98.91c | 98.52% | -0.39 pts | -0.85 a +0.08 | 37 |
 | cripto_cierre | todas | 1502 | 98.64c | 99.53% | +0.89 pts | +0.55 a +1.24 | 7 |
 | cripto_cierre | tocadas | 1365 | 98.73c | 99.49% | +0.76 pts | +0.38 a +1.14 | 7 |
-| deportes_previo | todas | 4325 | 97.94c | 97.02% | -0.92 pts | -1.43 a -0.42 | 130 |
+| deportes_previo | todas | 4327 | 97.94c | 97.02% | -0.92 pts | -1.42 a -0.42 | 130 |
 | deportes_previo | tocadas | 4219 | 97.97c | 96.99% | -0.98 pts | -1.49 a -0.46 | 128 |
 | otros_cierre | todas | 1119 | 99.14c | 98.66% | -0.48 pts | -1.15 a +0.19 | 15 |
 | otros_cierre | tocadas | 1077 | 99.14c | 98.61% | -0.53 pts | -1.23 a +0.17 | 15 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 9639 | 98.43c | 98.03% | -0.40 pts | -0.68 a -0.13 | 191 |
+| TOTAL | todas | 9641 | 98.43c | 98.03% | -0.40 pts | -0.68 a -0.13 | 191 |
 | TOTAL | tocadas | 9203 | 98.46c | 97.96% | -0.50 pts | -0.79 a -0.22 | 189 |
 
 Peores casos del registro sombra:
@@ -69,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 84 operaciones cerradas en 8.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 84 operaciones cerradas en 8.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

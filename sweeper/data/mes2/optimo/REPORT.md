@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.0 de 28 | corridas: 188
-- Capital inicial: $1,000.00 | valor actual: $973.11 | P&L: $-26.89 (-2.69%)
-- Efectivo libre: $197.64 | en ordenes abiertas: $682.72 (16) | en posiciones: $92.13 (2)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.1 de 28 | corridas: 189
+- Capital inicial: $1,000.00 | valor actual: $973.13 | P&L: $-26.87 (-2.69%)
+- Efectivo libre: $197.64 | en ordenes abiertas: $682.73 (16) | en posiciones: $92.13 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 304 colocadas, 36 llenadas, 68 tocadas sin llenarse (sorteo 30%), 184 expiradas
+- Ordenes virtuales: 305 colocadas, 36 llenadas, 69 tocadas sin llenarse (sorteo 30%), 184 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,7 +35,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3311 | abiertas: 557 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3311 | abiertas: 561 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -65,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 34 operaciones cerradas en 8.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 34 operaciones cerradas en 8.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

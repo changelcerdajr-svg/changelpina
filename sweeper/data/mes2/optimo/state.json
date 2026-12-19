@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 197.6439,
+ "cash": 197.6372,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -298,27 +298,6 @@
    "liq": 1429
   },
   {
-   "oid": "7596752-1797640686",
-   "id": "7596752",
-   "q": "South Dakota State Jackrabbits vs. IU Indy Jaguars (W)",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1509845",
-   "side": 0,
-   "token": "484176346296806585379410739689887145034987054346443842430351199750416498688",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.9755,
-   "bid": 0.961,
-   "ask": 0.99,
-   "shares": 49.8971,
-   "cost": 48.6497,
-   "ts": 1797640686.092736,
-   "end_ts": 1797696000.0,
-   "hours": 15.36,
-   "liq": 10993
-  },
-  {
    "oid": "7613960-1797640686",
    "id": "7613960",
    "q": "Will Lannion FC win on 2026-12-19?",
@@ -338,6 +317,27 @@
    "end_ts": 1797699600.0,
    "hours": 16.36,
    "liq": 10433
+  },
+  {
+   "oid": "7613963-1797645788",
+   "id": "7613963",
+   "q": "Will FC Saint-Paul-en-Jarez win on 2026-12-19?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1512766",
+   "side": 1,
+   "token": "974353453045592294090751445164056934144369036762622823403250230215101644801",
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.971,
+   "bid": 0.962,
+   "ask": 0.98,
+   "shares": 50.1096,
+   "cost": 48.6564,
+   "ts": 1797645788.108274,
+   "end_ts": 1797699600.0,
+   "hours": 14.95,
+   "liq": 5013
   }
  ],
  "positions": [
@@ -362,7 +362,7 @@
    "hours": 16.95,
    "liq": 14533,
    "fill_ts": 1797620678.021032,
-   "mark": 0.9745,
+   "mark": 0.975,
    "stuck": false,
    "disputed": false
   },
@@ -3850,14 +3850,27 @@
    "placed": 0,
    "shadow_open": 557,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-19T02:03:51Z",
+   "equity": 973.13,
+   "cash": 197.64,
+   "orders": 16,
+   "positions": 2,
+   "closed": 34,
+   "scanned": 13274,
+   "candidates": 79,
+   "placed": 1,
+   "shadow_open": 561,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 304,
+  "placed": 305,
   "filled": 36,
   "expired": 184,
-  "touched_not_filled": 68
+  "touched_not_filled": 69
  },
  "shadow": [
   {
@@ -11099,6 +11112,58 @@
    "ts": 1797640686,
    "end_ts": 1797699600,
    "q": "Will the price of Solana be above $65 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7775473",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "872034806091831855938194046504618396361946387217715631096970669710274199553",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797645788,
+   "end_ts": 1797699600,
+   "q": "Will the price of Ethereum be above $1,800 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7879086",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "881045561339398658735986835164250065393868424402819950402456053004638355457",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797645788,
+   "end_ts": 1797706800,
+   "q": "Will it rain in Los Angeles, CA on December 18?",
+   "touched": null
+  },
+  {
+   "id": "7830728",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "698551643242183642358032379231992650688678460197369534094232995857870880769",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797645788,
+   "end_ts": 1797729600,
+   "q": "Dawson Knox: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7830745",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "698849884032903115195923119378321186842582756537372227266129075716082368513",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797645788,
+   "end_ts": 1797729600,
+   "q": "Keon Coleman: 2+ Touchdowns",
    "touched": null
   }
  ]

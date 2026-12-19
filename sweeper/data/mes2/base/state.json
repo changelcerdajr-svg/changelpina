@@ -257,7 +257,9 @@
    "hours": 6.98,
    "liq": 31891,
    "fill_ts": 1797642084.971306,
-   "mark": 0.991
+   "mark": 0.9825,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3658,6 +3660,19 @@
    "placed": 0,
    "shadow_open": 510,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-19T02:01:56Z",
+   "equity": 1022.11,
+   "cash": 409.74,
+   "orders": 11,
+   "positions": 1,
+   "closed": 32,
+   "scanned": 13355,
+   "candidates": 227,
+   "placed": 0,
+   "shadow_open": 512,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -3887,19 +3902,6 @@
    "ts": 1797537672,
    "end_ts": 1797643800,
    "q": "Belmont Bruins vs. Vanderbilt Commodores (W)",
-   "touched": 1
-  },
-  {
-   "id": "7881840",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "818696323771625102796776331834074903192834313196631277249411776255392481280",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797638400,
-   "q": "Nashville Predators vs. New York Rangers: O/U 2.5",
    "touched": 1
   },
   {
@@ -10296,6 +10298,45 @@
    "ts": 1797642084,
    "end_ts": 1797724800,
    "q": "Montreal Canadiens vs. Minnesota Wild: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7775473",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "872034806091831855938194046504618396361946387217715631096970669710274199553",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797645675,
+   "end_ts": 1797699600,
+   "q": "Will the price of Ethereum be above $1,800 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7830728",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "698551643242183642358032379231992650688678460197369534094232995857870880769",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797645675,
+   "end_ts": 1797729600,
+   "q": "Dawson Knox: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7830745",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "698849884032903115195923119378321186842582756537372227266129075716082368513",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797645675,
+   "end_ts": 1797729600,
+   "q": "Keon Coleman: 2+ Touchdowns",
    "touched": null
   }
  ]
