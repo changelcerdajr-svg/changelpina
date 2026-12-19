@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.3 de 28 | corridas: 196
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.4 de 28 | corridas: 197
 - Capital inicial: $1,000.00 | valor actual: $882.17 | P&L: $-117.83 (-11.78%)
-- Efectivo libre: $0.00 | en ordenes abiertas: $758.52 (14) | en posiciones: $123.85 (2)
+- Efectivo libre: $1.21 | en ordenes abiertas: $735.04 (12) | en posiciones: $146.12 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 299 colocadas, 90 llenadas, 96 tocadas sin llenarse (sorteo 30%), 99 expiradas
+- Ordenes virtuales: 301 colocadas, 91 llenadas, 99 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,27 +32,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $88.03 | 96.9c | 96.9c | deportes_previo |  | Spread: Melbourne Victory FC (-2.5) |
+| $22.27 | 98.9c | 98.9c | cripto_cierre |  | Dogecoin Up or Down - December 19, 12:00AM-4:00AM ET |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10088 | abiertas: 2820 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 10110 | abiertas: 2852 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2763 | 98.88c | 98.62% | -0.26 pts | -0.69 a +0.17 | 38 |
-| clima_cierre | tocadas | 2604 | 98.91c | 98.54% | -0.37 pts | -0.83 a +0.08 | 38 |
-| cripto_cierre | todas | 1552 | 98.65c | 99.48% | +0.84 pts | +0.48 a +1.19 | 8 |
-| cripto_cierre | tocadas | 1401 | 98.74c | 99.43% | +0.69 pts | +0.30 a +1.08 | 8 |
-| deportes_previo | todas | 4584 | 97.92c | 97.01% | -0.91 pts | -1.40 a -0.42 | 138 |
-| deportes_previo | tocadas | 4470 | 97.94c | 96.98% | -0.96 pts | -1.46 a -0.47 | 136 |
-| otros_cierre | todas | 1151 | 99.14c | 98.61% | -0.53 pts | -1.20 a +0.14 | 16 |
-| otros_cierre | tocadas | 1106 | 99.14c | 98.55% | -0.58 pts | -1.28 a +0.12 | 16 |
+| clima_cierre | todas | 2771 | 98.88c | 98.63% | -0.25 pts | -0.68 a +0.17 | 38 |
+| clima_cierre | tocadas | 2611 | 98.91c | 98.54% | -0.37 pts | -0.82 a +0.08 | 38 |
+| cripto_cierre | todas | 1554 | 98.64c | 99.49% | +0.84 pts | +0.48 a +1.20 | 8 |
+| cripto_cierre | tocadas | 1402 | 98.74c | 99.43% | +0.69 pts | +0.30 a +1.09 | 8 |
+| deportes_previo | todas | 4595 | 97.92c | 97.02% | -0.90 pts | -1.39 a -0.41 | 138 |
+| deportes_previo | tocadas | 4481 | 97.94c | 96.99% | -0.96 pts | -1.45 a -0.46 | 136 |
+| otros_cierre | todas | 1152 | 99.14c | 98.61% | -0.53 pts | -1.20 a +0.15 | 16 |
+| otros_cierre | tocadas | 1107 | 99.13c | 98.55% | -0.58 pts | -1.28 a +0.12 | 16 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 10088 | 98.42c | 98.01% | -0.41 pts | -0.68 a -0.14 | 202 |
-| TOTAL | tocadas | 9617 | 98.44c | 97.93% | -0.51 pts | -0.80 a -0.23 | 200 |
+| TOTAL | todas | 10110 | 98.42c | 98.01% | -0.41 pts | -0.68 a -0.14 | 202 |
+| TOTAL | tocadas | 9637 | 98.44c | 97.94% | -0.51 pts | -0.79 a -0.23 | 200 |
 
 Peores casos del registro sombra:
 
@@ -69,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 88 operaciones cerradas en 8.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 88 operaciones cerradas en 8.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
