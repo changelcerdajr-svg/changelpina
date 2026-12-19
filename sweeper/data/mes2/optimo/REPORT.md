@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.7 de 28 | corridas: 207
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.7 de 28 | corridas: 208
 - Capital inicial: $1,000.00 | valor actual: $975.22 | P&L: $-24.78 (-2.48%)
-- Efectivo libre: $197.09 | en ordenes abiertas: $633.52 (14) | en posiciones: $145.90 (3)
+- Efectivo libre: $197.09 | en ordenes abiertas: $584.76 (13) | en posiciones: $194.66 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 334 colocadas, 41 llenadas, 81 tocadas sin llenarse (sorteo 30%), 198 expiradas
+- Ordenes virtuales: 335 colocadas, 42 llenadas, 82 tocadas sin llenarse (sorteo 30%), 198 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,12 +31,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.56 | 98.3c | 99.4c | clima_cierre |  | Will the highest temperature in London be 9°C on December 19? |
 | $48.63 | 99.1c | 98.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 19? |
 | $48.71 | 97.4c | 94.5c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
+| $48.76 | 97.7c | 97.7c | deportes_ganador |  | Will Charlton Athletic win on 2026-12-20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3672 | abiertas: 520 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3672 | abiertas: 526 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
