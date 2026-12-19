@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 410.9834,
+ "cash": 410.977,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -193,27 +193,6 @@
    "liq": 12679
   },
   {
-   "oid": "7596962-1797692476",
-   "id": "7596962",
-   "q": "Wyoming Cowboys vs. Portland Pilots (W)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1509902",
-   "side": 1,
-   "token": "682271999992010340422051315889505552110972683500650515885738690114425454593",
-   "px": 0.976,
-   "tick": 0.001,
-   "mid": 0.9765,
-   "bid": 0.97,
-   "ask": 0.983,
-   "shares": 52.5252,
-   "cost": 51.2646,
-   "ts": 1797692476.351263,
-   "end_ts": 1797717600.0,
-   "hours": 6.98,
-   "liq": 3863
-  },
-  {
    "oid": "7681992-1797692476",
    "id": "7681992",
    "q": "Spread: Eagles (-10.5)",
@@ -233,6 +212,27 @@
    "end_ts": 1797717600.0,
    "hours": 6.98,
    "liq": 21132
+  },
+  {
+   "oid": "7904719-1797696067",
+   "id": "7904719",
+   "q": "Tampa Bay Lightning vs. Toronto Maple Leafs: O/U 2.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1563111",
+   "side": 0,
+   "token": "843637760971884860279717360957673499652476315023515556011998025535499272192",
+   "px": 0.972,
+   "tick": 0.001,
+   "mid": 0.9725,
+   "bid": 0.964,
+   "ask": 0.981,
+   "shares": 52.748,
+   "cost": 51.271,
+   "ts": 1797696067.688054,
+   "end_ts": 1797724800.0,
+   "hours": 7.98,
+   "liq": 16336
   }
  ],
  "positions": [
@@ -257,7 +257,9 @@
    "hours": 6.98,
    "liq": 22352,
    "fill_ts": 1797692476.351263,
-   "mark": 0.997
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3984,14 +3986,27 @@
    "placed": 3,
    "shadow_open": 599,
    "shadow_closed": 29
+  },
+  {
+   "ts": "2026-12-19T16:02:08Z",
+   "equity": 1025.42,
+   "cash": 410.98,
+   "orders": 11,
+   "positions": 1,
+   "closed": 36,
+   "scanned": 17206,
+   "candidates": 141,
+   "placed": 1,
+   "shadow_open": 586,
+   "shadow_closed": 21
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 291,
+  "placed": 292,
   "filled": 37,
   "expired": 143,
-  "touched_not_filled": 100
+  "touched_not_filled": 101
  },
  "shadow": [
   {
@@ -4070,58 +4085,6 @@
    "ts": 1797573669,
    "end_ts": 1797656340,
    "q": "Will the Fear & Greed Index be between 56 and 65 on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7743159",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "517235337508798218508362841423639239898228370832978060643207325591065853953",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797577273,
-   "end_ts": 1797685200,
-   "q": "Spread: Real Racing Club (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7743173",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "519570110167808277756915528665265302874984207066297352507844530775439441921",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797577273,
-   "end_ts": 1797685200,
-   "q": "Sevilla FC vs. Real Racing Club: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7812231",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1017985247232513444462336844295889058887242613617316236059785046088350695937",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797577273,
-   "end_ts": 1797685200,
-   "q": "Will Boluspor win on 2026-12-19?",
-   "touched": 1
-  },
-  {
-   "id": "7743941",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "896070386446287982212929793702119657037164545327838142767598150166970892289",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797580879,
-   "end_ts": 1797685200,
-   "q": "1st Half Spread: Real Racing Club (-1.5)",
    "touched": 1
   },
   {
@@ -4593,19 +4556,6 @@
    "touched": 1
   },
   {
-   "id": "7743174",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "529342373145131252679265427710628721274765502783300074341648943728115580929",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797685200,
-   "q": "Sevilla FC vs. Real Racing Club: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7744609",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4734,123 +4684,6 @@
    "end_ts": 1797701400,
    "q": "CA Osasuna vs. Villarreal CF: O/U 6.5",
    "touched": 1
-  },
-  {
-   "id": "7796149",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "733309703093202024393903601834412352684058129390550933084830480413105324033",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797683400,
-   "q": "Nyiregyhaza Spartacus FC vs. Vasas FC: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7796150",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "749891260446578299195445972925667484539758874344238909859811112785413144577",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797683400,
-   "q": "Nyiregyhaza Spartacus FC vs. Vasas FC: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7835827",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "648172924855000724961032217125503994605622896297324651243763573330681004033",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "Spread: Erzurumspor FK (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7835841",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "572550679888617731384658956434934261229343137893418567390193648214812393473",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "Rams Başakşehir FK vs. Erzurumspor FK: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7835842",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "504218241479589856357056722711931692400657483147501667624758798155258003457",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "Rams Başakşehir FK vs. Erzurumspor FK: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7845990",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "870549297311321601766366567651493822112475992793783404406058223612219883521",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "Spread: UD Las Palmas (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7846003",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "656377672922634827849334498604493179162946657956899915515234494676809547777",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "CE Sabadell FC vs. UD Las Palmas: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7846004",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "806356605789575590303753026342553570078335625993161653513257835160118755329",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "CE Sabadell FC vs. UD Las Palmas: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7846005",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "626183014010824742403778986128358998308615426806738529511055637086962974721",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797685200,
-   "q": "CE Sabadell FC vs. UD Las Palmas: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7849474",
@@ -5644,84 +5477,6 @@
    "end_ts": 1797712200,
    "q": "Texas State Bobcats vs. Arkansas-Pine Bluff Golden Lions (W)",
    "touched": 1
-  },
-  {
-   "id": "7899442",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "737908419544089025114723114997166754053570087973655670409315913263378071553",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797683400,
-   "q": "Watford FC vs. Bolton Wanderers FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7899443",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "780938285808060167906261598320576244309918181453665364535444936465429037057",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797683400,
-   "q": "Watford FC vs. Bolton Wanderers FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7899444",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "680946315180774517492453106600216933875016941925849091968019391358347247617",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797683400,
-   "q": "Watford FC vs. Bolton Wanderers FC: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7899488",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "858841797758906443377926465819159211756648892749347337642311354656764198913",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797683400,
-   "q": "Birmingham City FC vs. West Ham United FC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7899489",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "645958941354195813020673490745675263165748936484649573935969320511284969473",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797683400,
-   "q": "Birmingham City FC vs. West Ham United FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7899490",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "586367134336928312187370390652160138080637642510864969654730955770965262337",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797609676,
-   "end_ts": 1797683400,
-   "q": "Birmingham City FC vs. West Ham United FC: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7772752",
@@ -7112,19 +6867,6 @@
    "ts": 1797627675,
    "end_ts": 1797717600,
    "q": "Counter-Strike: 9z vs LA FALCONETA (BO3) - Punto Gamers Cup Playoffs",
-   "touched": 1
-  },
-  {
-   "id": "7744244",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "916416578874450723537804497597208147827311792751703784374903370066104943105",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797631276,
-   "end_ts": 1797685200,
-   "q": "Sevilla FC vs. Real Racing Club: Neither team to score first?",
    "touched": 1
   },
   {
@@ -11779,6 +11521,110 @@
    "ts": 1797692476,
    "end_ts": 1797796800,
    "q": "RC Deportivo A Coruña vs. Real Madrid CF: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7775467",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "1008292108570521554590777982162576383700143738538292680952716193443648374016",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797699600,
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7775527",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "1111450233563421763715470160732493626419250888671467034972456174137611650560",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797699600,
+   "q": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7916651",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "871288664928490230643592824799942387524744136969900061803107521919497273345",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797732000,
+   "q": "Spread: Lakers (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "7916781",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "858533187793301331586771309224880349452911059308782321685907935682138996737",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797742800,
+   "q": "Will Bitcoin reach $50,000 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7920783",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "904109742149144467265950873004113074667501889585007617909472275193407733761",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797765300,
+   "q": "Spread: ADO Den Haag (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7920790",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "853231888022449363364338255138982262369126757399205210074349504914580832256",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797765300,
+   "q": "NEC vs. ADO Den Haag: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7626428",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "476304736670019469708491376849997902549472390714296318894532192851573342209",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797804000,
+   "q": "Texas A&M-Corpus Christi Islanders vs. Fresno State Bulldogs (W)",
+   "touched": null
+  },
+  {
+   "id": "7780144",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "813845286581100097111303826018710384065161197761016184388514004065100759041",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797696067,
+   "end_ts": 1797796800,
+   "q": "RC Deportivo A Coruña vs. Real Madrid CF: O/U 7.5",
    "touched": null
   }
  ]

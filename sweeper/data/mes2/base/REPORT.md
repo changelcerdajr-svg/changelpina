@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.6 de 28 | corridas: 204
-- Capital inicial: $1,000.00 | valor actual: $1,025.29 | P&L: $+25.29 (+2.53%)
-- Efectivo libre: $410.98 | en ordenes abiertas: $563.11 (11) | en posiciones: $51.19 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.7 de 28 | corridas: 205
+- Capital inicial: $1,000.00 | valor actual: $1,025.42 | P&L: $+25.42 (+2.54%)
+- Efectivo libre: $410.98 | en ordenes abiertas: $563.12 (11) | en posiciones: $51.19 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 291 colocadas, 37 llenadas, 100 tocadas sin llenarse (sorteo 30%), 143 expiradas
+- Ordenes virtuales: 292 colocadas, 37 llenadas, 101 tocadas sin llenarse (sorteo 30%), 143 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,26 +27,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.19 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 19? |
+| $51.19 | 99.7c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3258 | abiertas: 599 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3279 | abiertas: 586 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1204 | 98.77c | 99.83% | +1.06 pts | +0.83 a +1.30 | 2 |
 | cripto_cierre | tocadas | 907 | 98.65c | 99.78% | +1.13 pts | +0.82 a +1.44 | 2 |
-| deportes_previo | todas | 1606 | 98.15c | 98.69% | +0.54 pts | -0.01 a +1.10 | 21 |
-| deportes_previo | tocadas | 1336 | 98.05c | 98.50% | +0.45 pts | -0.20 a +1.10 | 20 |
+| deportes_previo | todas | 1627 | 98.16c | 98.71% | +0.55 pts | +0.00 a +1.10 | 21 |
+| deportes_previo | tocadas | 1351 | 98.05c | 98.52% | +0.46 pts | -0.18 a +1.11 | 20 |
 | otros_cierre | todas | 439 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 300 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
 | post_fin_95_97 | todas | 9 | 96.07c | 100.00% | +3.93 pts | +3.52 a +4.35 | 0 |
 | post_fin_95_97 | tocadas | 9 | 96.07c | 100.00% | +3.93 pts | +3.52 a +4.35 | 0 |
-| TOTAL | todas | 3258 | 98.47c | 99.29% | +0.83 pts | +0.54 a +1.11 | 23 |
-| TOTAL | tocadas | 2552 | 98.33c | 99.14% | +0.81 pts | +0.45 a +1.16 | 22 |
+| TOTAL | todas | 3279 | 98.47c | 99.30% | +0.83 pts | +0.54 a +1.11 | 23 |
+| TOTAL | tocadas | 2567 | 98.33c | 99.14% | +0.81 pts | +0.46 a +1.17 | 22 |
 
 Peores casos del registro sombra:
 
@@ -63,4 +63,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 36 operaciones cerradas en 8.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 36 operaciones cerradas en 8.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
