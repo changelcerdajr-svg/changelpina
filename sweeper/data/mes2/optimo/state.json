@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 295.0998,
+ "cash": 295.7147,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7890489-1797631454",
-   "id": "7890489",
-   "q": "Dogecoin Up or Down - December 18, 5:00PM-5:05PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1579479",
-   "side": 0,
-   "token": "490362882154441867079175767148732772124783194298504337653078925892823023616",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.997,
-   "ask": 1,
-   "shares": 48.593,
-   "cost": 48.4958,
-   "ts": 1797631454.381607,
-   "end_ts": 1797631500.0,
-   "hours": 0.01,
-   "liq": 1623
-  },
   {
    "oid": "7891411-1797638665",
    "id": "7891411",
@@ -212,6 +191,48 @@
    "end_ts": 1797699600.0,
    "hours": 6.95,
    "liq": 24670
+  },
+  {
+   "oid": "7775464-1797678205",
+   "id": "7775464",
+   "q": "Will the price of Ethereum be above $1,400 on December 19?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1550313",
+   "side": 0,
+   "token": "894767288122366315829332310715542163457059373987711798578391527407208103936",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.9945,
+   "bid": 0.991,
+   "ask": 0.998,
+   "shares": 49.0062,
+   "cost": 48.7122,
+   "ts": 1797678205.530676,
+   "end_ts": 1797699600.0,
+   "hours": 5.94,
+   "liq": 20742
+  },
+  {
+   "oid": "7775466-1797678205",
+   "id": "7775466",
+   "q": "Will the price of Ethereum be above $1,500 on December 19?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1550313",
+   "side": 0,
+   "token": "621734589081052383774012155421924187894235656611437415553694622329025331200",
+   "px": 0.986,
+   "tick": 0.001,
+   "mid": 0.986,
+   "bid": 0.979,
+   "ask": 0.993,
+   "shares": 49.4039,
+   "cost": 48.7122,
+   "ts": 1797678205.530676,
+   "end_ts": 1797699600.0,
+   "hours": 5.94,
+   "liq": 21847
   }
  ],
  "positions": [
@@ -261,7 +282,7 @@
    "hours": 13.94,
    "liq": 38529,
    "fill_ts": 1797656576.108774,
-   "mark": 0.972,
+   "mark": 0.975,
    "stuck": false,
    "disputed": false
   },
@@ -311,32 +332,9 @@
    "hours": 8.95,
    "liq": 6080,
    "fill_ts": 1797667368.348151,
-   "mark": 0.9625,
+   "mark": 0.9635,
    "stuck": false,
    "disputed": false
-  },
-  {
-   "oid": "7898060-1797670976",
-   "id": "7898060",
-   "q": "XRP Up or Down - December 19, 4:00AM-4:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1581383",
-   "side": 0,
-   "token": "840613313300787975415000189626287231186746405931785145606571439974183337984",
-   "px": 0.982,
-   "tick": 0.001,
-   "mid": 0.982,
-   "bid": 0.975,
-   "ask": 0.989,
-   "shares": 49.5435,
-   "cost": 48.6517,
-   "ts": 1797670976.77324,
-   "end_ts": 1797671100.0,
-   "hours": 0.03,
-   "liq": 1255,
-   "fill_ts": 1797674585.311204,
-   "mark": 0.982
   }
  ],
  "closed": [
@@ -1381,6 +1379,34 @@
    "result": 1.0,
    "closed_ts": "2026-12-19T05:02:57Z",
    "days": 0.42
+  },
+  {
+   "oid": "7898060-1797670976",
+   "id": "7898060",
+   "q": "XRP Up or Down - December 19, 4:00AM-4:05AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1581383",
+   "side": 0,
+   "token": "840613313300787975415000189626287231186746405931785145606571439974183337984",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.982,
+   "bid": 0.975,
+   "ask": 0.989,
+   "shares": 49.5435,
+   "cost": 48.6517,
+   "ts": 1797670976.77324,
+   "end_ts": 1797671100.0,
+   "hours": 0.03,
+   "liq": 1255,
+   "fill_ts": 1797674585.311204,
+   "mark": 0.982,
+   "payout": 49.5435,
+   "pnl": 0.8918,
+   "result": 1.0,
+   "closed_ts": "2026-12-19T11:03:27Z",
+   "days": 0.04
   }
  ],
  "runs": [
@@ -3957,13 +3983,26 @@
    "placed": 1,
    "shadow_open": 410,
    "shadow_closed": 21
+  },
+  {
+   "ts": "2026-12-19T11:04:18Z",
+   "equity": 974.24,
+   "cash": 295.71,
+   "orders": 11,
+   "positions": 4,
+   "closed": 36,
+   "scanned": 14291,
+   "candidates": 70,
+   "placed": 2,
+   "shadow_open": 408,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 315,
+  "placed": 317,
   "filled": 40,
-  "expired": 191,
+  "expired": 192,
   "touched_not_filled": 74
  },
  "shadow": [
@@ -8167,32 +8206,6 @@
    "touched": 1
   },
   {
-   "id": "7890489",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "490362882154441867079175767148732772124783194298504337653078925892823023616",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797631454,
-   "end_ts": 1797631500,
-   "q": "Dogecoin Up or Down - December 18, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7890502",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "746278854511964060593769783448828198837784922854215035041793198486263431168",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797631454,
-   "end_ts": 1797631500,
-   "q": "Ethereum Up or Down - December 18, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
    "id": "7752861",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -8203,7 +8216,7 @@
    "ts": 1797631454,
    "end_ts": 1797656340,
    "q": "Will Gambit die in Avengers: Doomsday?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7596442",
@@ -8216,7 +8229,7 @@
    "ts": 1797631454,
    "end_ts": 1797706800,
    "q": "Coppin State Eagles vs. Saint Joseph's Hawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7775462",
@@ -8229,7 +8242,7 @@
    "ts": 1797631454,
    "end_ts": 1797699600,
    "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7775524",
@@ -8242,7 +8255,7 @@
    "ts": 1797631454,
    "end_ts": 1797699600,
    "q": "Will the price of Bitcoin be above $44,000 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7828176",
@@ -8255,7 +8268,7 @@
    "ts": 1797631454,
    "end_ts": 1797717600,
    "q": "Cooper Kupp: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7828184",
@@ -8268,7 +8281,7 @@
    "ts": 1797631454,
    "end_ts": 1797717600,
    "q": "Joe Milton III: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7828186",
@@ -8281,7 +8294,7 @@
    "ts": 1797631454,
    "end_ts": 1797717600,
    "q": "Rashid Shaheed: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7890871",

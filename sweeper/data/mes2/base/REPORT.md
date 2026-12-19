@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.4 de 28 | corridas: 198
-- Capital inicial: $1,000.00 | valor actual: $1,023.89 | P&L: $+23.89 (+2.39%)
-- Efectivo libre: $410.10 | en ordenes abiertas: $511.45 (10) | en posiciones: $102.29 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 8.5 de 28 | corridas: 199
+- Capital inicial: $1,000.00 | valor actual: $1,023.84 | P&L: $+23.84 (+2.38%)
+- Efectivo libre: $461.20 | en ordenes abiertas: $460.35 (9) | en posiciones: $102.29 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 285 colocadas, 36 llenadas, 98 tocadas sin llenarse (sorteo 30%), 141 expiradas
+- Ordenes virtuales: 285 colocadas, 36 llenadas, 98 tocadas sin llenarse (sorteo 30%), 142 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,14 +27,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.14 | 98.4c | 98.5c | deportes_previo |  | Spread: NK Rudeš (-3.5) |
+| $51.14 | 98.4c | 98.4c | deportes_previo |  | Spread: NK Rudeš (-3.5) |
 | $51.15 | 98.8c | 98.9c | deportes_previo |  | Spread: Newcastle United FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3206 | abiertas: 579 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3206 | abiertas: 594 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -64,4 +64,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 34 operaciones cerradas en 8.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 34 operaciones cerradas en 8.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

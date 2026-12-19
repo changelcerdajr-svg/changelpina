@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.4 de 28 | corridas: 198
-- Capital inicial: $1,000.00 | valor actual: $973.16 | P&L: $-26.84 (-2.68%)
-- Efectivo libre: $295.10 | en ordenes abiertas: $438.06 (10) | en posiciones: $240.54 (5)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.4 de 28 | corridas: 199
+- Capital inicial: $1,000.00 | valor actual: $974.24 | P&L: $-25.76 (-2.58%)
+- Efectivo libre: $295.71 | en ordenes abiertas: $486.99 (11) | en posiciones: $191.89 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 315 colocadas, 40 llenadas, 74 tocadas sin llenarse (sorteo 30%), 191 expiradas
+- Ordenes virtuales: 317 colocadas, 40 llenadas, 74 tocadas sin llenarse (sorteo 30%), 192 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 3 | 97.55c | 64.90% | 20.8-93.9% | -32.65 pts | $-48.23 | 0.61 |
-| cripto_cierre | 9 | 98.98c | 100.00% | 70.1-100.0% | +1.02 pts | $+4.71 | 0.24 |
+| cripto_cierre | 10 | 98.90c | 100.00% | 72.2-100.0% | +1.10 pts | $+5.60 | 0.22 |
 | deportes_ganador | 14 | 98.16c | 100.00% | 78.5-100.0% | +1.84 pts | $+13.26 | 0.45 |
 | otros_cierre | 9 | 99.13c | 100.00% | 70.1-100.0% | +0.87 pts | $+3.97 | 0.51 |
-| TOTAL | 35 | 98.57c | 97.11% | 85.5-99.5% | -1.46 pts | $-26.30 | 0.42 |
+| TOTAL | 36 | 98.56c | 97.19% | 85.8-99.5% | -1.37 pts | $-25.40 | 0.41 |
 
 ## Peores casos
 
@@ -28,29 +28,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $48.65 | 98.2c | 98.2c | cripto_cierre |  | XRP Up or Down - December 19, 4:00AM-4:05AM ET |
 | $48.56 | 98.3c | 99.4c | clima_cierre |  | Will the highest temperature in London be 9°C on December 19? |
 | $48.63 | 99.1c | 98.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 19? |
-| $45.99 | 97.4c | 97.2c | deportes_ganador |  | Will Boluspor win on 2026-12-19? |
-| $48.71 | 97.4c | 96.2c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
+| $45.99 | 97.4c | 97.5c | deportes_ganador |  | Will Boluspor win on 2026-12-19? |
+| $48.71 | 97.4c | 96.4c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3515 | abiertas: 410 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3517 | abiertas: 408 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 1573 | 98.97c | 98.92% | -0.05 pts | -0.55 a +0.46 | 17 |
 | clima_cierre | tocadas | 799 | 98.68c | 98.00% | -0.68 pts | -1.65 a +0.29 | 16 |
-| cripto_cierre | todas | 1309 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
+| cripto_cierre | todas | 1311 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
 | cripto_cierre | tocadas | 968 | 98.70c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
 | deportes_ganador | todas | 205 | 98.41c | 99.51% | +1.10 pts | +0.15 a +2.05 | 1 |
 | deportes_ganador | tocadas | 153 | 98.28c | 100.00% | +1.72 pts | +1.60 a +1.84 | 0 |
 | otros_cierre | todas | 428 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 292 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3515 | 98.86c | 99.46% | +0.60 pts | +0.36 a +0.84 | 19 |
+| TOTAL | todas | 3517 | 98.86c | 99.46% | +0.60 pts | +0.36 a +0.84 | 19 |
 | TOTAL | tocadas | 2212 | 98.66c | 99.23% | +0.57 pts | +0.21 a +0.94 | 17 |
 
 Peores casos del registro sombra:
@@ -68,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 35 operaciones cerradas en 8.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 36 operaciones cerradas en 8.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

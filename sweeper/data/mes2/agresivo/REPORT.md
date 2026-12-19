@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.4 de 28 | corridas: 198
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.5 de 28 | corridas: 199
 - Capital inicial: $1,000.00 | valor actual: $882.42 | P&L: $-117.58 (-11.76%)
-- Efectivo libre: $1.36 | en ordenes abiertas: $669.18 (12) | en posiciones: $212.07 (3)
+- Efectivo libre: $1.34 | en ordenes abiertas: $646.84 (11) | en posiciones: $234.43 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 302 colocadas, 92 llenadas, 99 tocadas sin llenarse (sorteo 30%), 99 expiradas
+- Ordenes virtuales: 303 colocadas, 93 llenadas, 100 tocadas sin llenarse (sorteo 30%), 99 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,27 +33,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $88.03 | 96.9c | 96.9c | deportes_previo |  | Spread: Melbourne Victory FC (-2.5) |
 | $88.22 | 97.8c | 97.8c | deportes_previo |  | Spread: Batman Petrolspor (-3.5) |
+| $22.36 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10204 | abiertas: 2793 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 10293 | abiertas: 2718 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 2795 | 98.88c | 98.64% | -0.24 pts | -0.67 a +0.18 | 38 |
 | clima_cierre | tocadas | 2633 | 98.92c | 98.56% | -0.36 pts | -0.81 a +0.09 | 38 |
-| cripto_cierre | todas | 1565 | 98.65c | 99.42% | +0.78 pts | +0.40 a +1.15 | 9 |
+| cripto_cierre | todas | 1567 | 98.64c | 99.43% | +0.78 pts | +0.41 a +1.16 | 9 |
 | cripto_cierre | tocadas | 1413 | 98.74c | 99.36% | +0.62 pts | +0.21 a +1.04 | 9 |
-| deportes_previo | todas | 4653 | 97.92c | 97.06% | -0.87 pts | -1.35 a -0.39 | 138 |
-| deportes_previo | tocadas | 4536 | 97.95c | 97.02% | -0.92 pts | -1.42 a -0.43 | 136 |
+| deportes_previo | todas | 4740 | 97.93c | 97.09% | -0.85 pts | -1.32 a -0.37 | 139 |
+| deportes_previo | tocadas | 4623 | 97.96c | 97.06% | -0.90 pts | -1.38 a -0.42 | 137 |
 | otros_cierre | todas | 1153 | 99.14c | 98.61% | -0.52 pts | -1.20 a +0.15 | 16 |
 | otros_cierre | tocadas | 1108 | 99.13c | 98.56% | -0.58 pts | -1.28 a +0.12 | 16 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 10204 | 98.42c | 98.02% | -0.40 pts | -0.67 a -0.13 | 203 |
-| TOTAL | tocadas | 9726 | 98.45c | 97.94% | -0.50 pts | -0.78 a -0.22 | 201 |
+| TOTAL | todas | 10293 | 98.42c | 98.03% | -0.39 pts | -0.66 a -0.13 | 204 |
+| TOTAL | tocadas | 9813 | 98.45c | 97.95% | -0.49 pts | -0.77 a -0.22 | 202 |
 
 Peores casos del registro sombra:
 
@@ -70,4 +71,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 89 operaciones cerradas en 8.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 89 operaciones cerradas en 8.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
