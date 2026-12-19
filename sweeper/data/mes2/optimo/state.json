@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 194.6224,
+ "cash": 197.6439,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -298,7 +298,7 @@
    "liq": 1429
   },
   {
-   "oid": "7596752-1797638665",
+   "oid": "7596752-1797640686",
    "id": "7596752",
    "q": "South Dakota State Jackrabbits vs. IU Indy Jaguars (W)",
    "cat": "deportes",
@@ -306,45 +306,41 @@
    "event": "1509845",
    "side": 0,
    "token": "484176346296806585379410739689887145034987054346443842430351199750416498688",
-   "px": 0.977,
+   "px": 0.975,
    "tick": 0.001,
-   "mid": 0.9775,
-   "bid": 0.965,
+   "mid": 0.9755,
+   "bid": 0.961,
    "ask": 0.99,
-   "shares": 49.7728,
-   "cost": 48.6281,
-   "ts": 1797638665.067102,
+   "shares": 49.8971,
+   "cost": 48.6497,
+   "ts": 1797640686.092736,
    "end_ts": 1797696000.0,
-   "hours": 15.93,
-   "liq": 3597
+   "hours": 15.36,
+   "liq": 10993
+  },
+  {
+   "oid": "7613960-1797640686",
+   "id": "7613960",
+   "q": "Will Lannion FC win on 2026-12-19?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1512765",
+   "side": 1,
+   "token": "956475333146196323401314614061550142997670662043516588372227109643320557569",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.979,
+   "bid": 0.976,
+   "ask": 0.982,
+   "shares": 49.6932,
+   "cost": 48.6497,
+   "ts": 1797640686.092736,
+   "end_ts": 1797699600.0,
+   "hours": 16.36,
+   "liq": 10433
   }
  ],
  "positions": [
-  {
-   "oid": "7613891-1797555858",
-   "id": "7613891",
-   "q": "Will US Oberlauterbach-Eberbach win on 2026-12-18?",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1512749",
-   "side": 1,
-   "token": "1254385220566895163115101529177259687312864532320618647273946323266224259073",
-   "px": 0.988,
-   "tick": 0.001,
-   "mid": 0.9885,
-   "bid": 0.987,
-   "ask": 0.99,
-   "shares": 51.6928,
-   "cost": 51.0725,
-   "ts": 1797555858.425682,
-   "end_ts": 1797623100.0,
-   "hours": 18.68,
-   "liq": 11049,
-   "fill_ts": 1797577398.88489,
-   "mark": 0.9925,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7881810-1797584585",
    "id": "7881810",
@@ -366,7 +362,7 @@
    "hours": 16.95,
    "liq": 14533,
    "fill_ts": 1797620678.021032,
-   "mark": 0.971,
+   "mark": 0.972,
    "stuck": false,
    "disputed": false
   },
@@ -1378,6 +1374,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-19T00:04:28Z",
    "days": 2.79
+  },
+  {
+   "oid": "7613891-1797555858",
+   "id": "7613891",
+   "q": "Will US Oberlauterbach-Eberbach win on 2026-12-18?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1512749",
+   "side": 1,
+   "token": "1254385220566895163115101529177259687312864532320618647273946323266224259073",
+   "px": 0.988,
+   "tick": 0.001,
+   "mid": 0.9885,
+   "bid": 0.987,
+   "ask": 0.99,
+   "shares": 51.6928,
+   "cost": 51.0725,
+   "ts": 1797555858.425682,
+   "end_ts": 1797623100.0,
+   "hours": 18.68,
+   "liq": 11049,
+   "fill_ts": 1797577398.88489,
+   "mark": 0.9925,
+   "stuck": false,
+   "disputed": false,
+   "payout": 51.6928,
+   "pnl": 0.6203,
+   "result": 1.0,
+   "closed_ts": "2026-12-19T00:38:06Z",
+   "days": 0.73
   }
  ],
  "runs": [
@@ -3798,14 +3824,27 @@
    "placed": 5,
    "shadow_open": 561,
    "shadow_closed": 107
+  },
+  {
+   "ts": "2026-12-19T00:38:48Z",
+   "equity": 972.99,
+   "cash": 197.64,
+   "orders": 16,
+   "positions": 2,
+   "closed": 34,
+   "scanned": 14333,
+   "candidates": 172,
+   "placed": 2,
+   "shadow_open": 567,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 302,
+  "placed": 304,
   "filled": 36,
   "expired": 184,
-  "touched_not_filled": 67
+  "touched_not_filled": 68
  },
  "shadow": [
   {
@@ -3858,19 +3897,6 @@
    "ts": 1797386541,
    "end_ts": 1797472800,
    "q": "Will CS Cartaginés win on 2026-12-16?",
-   "touched": 1
-  },
-  {
-   "id": "7550169",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "778657344931097404622076507523766716954800951235678248041423576088862261248",
-   "px": 0.999,
-   "tick": 0.001,
-   "ts": 1797393749,
-   "end_ts": 1797397140,
-   "q": "U.S. anti-cartel operation outside of the U.S. by December 15, 2026?",
    "touched": 1
   },
   {
@@ -5213,19 +5239,6 @@
    "touched": 0
   },
   {
-   "id": "7613891",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1254385220566895163115101529177259687312864532320618647273946323266224259073",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797541391,
-   "end_ts": 1797623100,
-   "q": "Will US Oberlauterbach-Eberbach win on 2026-12-18?",
-   "touched": 1
-  },
-  {
    "id": "7859032",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5262,45 +5275,6 @@
    "ts": 1797544994,
    "end_ts": 1797595200,
    "q": "Will the highest temperature in Panama City be 30°C on December 18?",
-   "touched": 1
-  },
-  {
-   "id": "7756877",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "543947839474091947808274760083895878071839789604791812565112430305239629825",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797544994,
-   "end_ts": 1797631200,
-   "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 Week of December 14 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7756888",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "859577497243122026113465908805449149702325713820537930168899998900526514177",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797544994,
-   "end_ts": 1797631200,
-   "q": "Will Gold (XAUUSD) hit (LOW) $3,450 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756889",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "794258070198406308428138673110114708264326671510962533487815717493743288321",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797544994,
-   "end_ts": 1797631200,
-   "q": "Will Gold (XAUUSD) hit (LOW) $3,400 Week of December 14 2026?",
    "touched": 1
   },
   {
@@ -5548,19 +5522,6 @@
    "ts": 1797563053,
    "end_ts": 1797595200,
    "q": "Will the lowest temperature in Sao Paulo be 24°C or higher on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7756892",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "742188488727098729638452232020313246507214170885028386375270530807255531521",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797563053,
-   "end_ts": 1797631200,
-   "q": "Will Silver (XAGUSD) hit (HIGH) $48 Week of December 14 2026?",
    "touched": 0
   },
   {
@@ -11099,6 +11060,162 @@
    "ts": 1797638665,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Guangzhou be 14°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7889053",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "610221767561066574149007185957668475270825007296437131920178225387497586688",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797642000,
+   "q": "Solana Up or Down - December 18, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7891420",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "859055565059117506884239373282639664723327930546957993776307937729994293248",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797642000,
+   "q": "Ethereum Up or Down - December 18, 7:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7891960",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "835777631743183312294335431747457975109869538367035223735230282245204869120",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797641100,
+   "q": "Bitcoin Up or Down - December 18, 7:30PM-7:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "7891962",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "608904268775528860202865647194511269212230815936929736636084660509152903168",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797641100,
+   "q": "Ethereum Up or Down - December 18, 7:30PM-7:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "7891963",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "821253782767780063394362322165650703558741325590297486313779571267458826240",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797641100,
+   "q": "Solana Up or Down - December 18, 7:30PM-7:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "7891969",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "612996878442772959904745764868926266703733168296046507527557022345915793408",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797641100,
+   "q": "XRP Up or Down - December 18, 7:30PM-7:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "7876110",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "919479350449383178098833042165398163531576622783535601116730219567654111233",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Moscow be 2°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7878276",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "962872005676946618105746098186224352948238033906510209025166117755116585729",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Sao Paulo be 25°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7878277",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "962872005676946618105746098186224352948238033906510209025166117755116585985",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797681600,
+   "q": "Will the highest temperature in Sao Paulo be 26°C on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7775531",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1111450233563421763715470160732493626419250888671467034972456174137611651073",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797699600,
+   "q": "Will the price of Ethereum be between $1,700 and $1,800 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7775548",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "863329130520958717041851570578946547217219858503202593712180976420074291200",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797699600,
+   "q": "Will the price of Solana be above $55 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7775553",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "556552361614671301621024043211074727492375938659530076047776102725575507969",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797640686,
+   "end_ts": 1797699600,
+   "q": "Will the price of Solana be above $65 on December 19?",
    "touched": null
   }
  ]
