@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.7 de 28 | corridas: 205
-- Capital inicial: $1,000.00 | valor actual: $975.07 | P&L: $-24.93 (-2.49%)
-- Efectivo libre: $196.66 | en ordenes abiertas: $584.55 (13) | en posiciones: $194.61 (4)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.7 de 28 | corridas: 206
+- Capital inicial: $1,000.00 | valor actual: $975.19 | P&L: $-24.81 (-2.48%)
+- Efectivo libre: $196.48 | en ordenes abiertas: $584.74 (13) | en posiciones: $194.61 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 329 colocadas, 41 llenadas, 79 tocadas sin llenarse (sorteo 30%), 196 expiradas
+- Ordenes virtuales: 332 colocadas, 41 llenadas, 80 tocadas sin llenarse (sorteo 30%), 198 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,26 +31,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.56 | 98.3c | 99.4c | clima_cierre |  | Will the highest temperature in London be 9°C on December 19? |
 | $48.63 | 99.1c | 98.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 19? |
 | $48.71 | 97.4c | 94.5c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
-| $48.71 | 98.6c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 19? |
+| $48.71 | 98.6c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3554 | abiertas: 567 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3613 | abiertas: 564 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1596 | 98.97c | 98.93% | -0.04 pts | -0.54 a +0.46 | 17 |
-| clima_cierre | tocadas | 810 | 98.69c | 98.02% | -0.66 pts | -1.62 a +0.29 | 16 |
-| cripto_cierre | todas | 1323 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
-| cripto_cierre | tocadas | 971 | 98.70c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
+| clima_cierre | todas | 1652 | 98.97c | 98.91% | -0.06 pts | -0.56 a +0.44 | 18 |
+| clima_cierre | tocadas | 841 | 98.68c | 97.98% | -0.71 pts | -1.65 a +0.24 | 17 |
+| cripto_cierre | todas | 1326 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
+| cripto_cierre | tocadas | 973 | 98.70c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
 | deportes_ganador | todas | 206 | 98.41c | 99.51% | +1.11 pts | +0.16 a +2.06 | 1 |
 | deportes_ganador | tocadas | 154 | 98.27c | 100.00% | +1.73 pts | +1.61 a +1.84 | 0 |
 | otros_cierre | todas | 429 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 292 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3554 | 98.86c | 99.47% | +0.60 pts | +0.36 a +0.84 | 19 |
-| TOTAL | tocadas | 2227 | 98.66c | 99.24% | +0.58 pts | +0.21 a +0.94 | 17 |
+| TOTAL | todas | 3613 | 98.86c | 99.45% | +0.58 pts | +0.34 a +0.82 | 20 |
+| TOTAL | tocadas | 2260 | 98.66c | 99.20% | +0.54 pts | +0.18 a +0.91 | 18 |
 
 Peores casos del registro sombra:
 
