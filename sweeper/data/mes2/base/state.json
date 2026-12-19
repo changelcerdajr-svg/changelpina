@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 410.269,
+ "cash": 410.2664,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -193,27 +193,6 @@
    "liq": 29509
   },
   {
-   "oid": "7865168-1797706871",
-   "id": "7865168",
-   "q": "Will Delta Goodrem & Kai Widdrington win Strictly Come Dancing 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1572163",
-   "side": 1,
-   "token": "1037080366199899058605745443001644189146733548130135618978554396914187501569",
-   "px": 0.98,
-   "tick": 0.001,
-   "mid": 0.9805,
-   "bid": 0.966,
-   "ask": 0.995,
-   "shares": 52.3187,
-   "cost": 51.2723,
-   "ts": 1797706871.622241,
-   "end_ts": 1797742740.0,
-   "hours": 9.96,
-   "liq": 1148
-  },
-  {
    "oid": "7916828-1797706871",
    "id": "7916828",
    "q": "Will Ethereum reach $1,800 on December 19?",
@@ -233,6 +212,27 @@
    "end_ts": 1797742800.0,
    "hours": 9.98,
    "liq": 17167
+  },
+  {
+   "oid": "6439049-1797710467",
+   "id": "6439049",
+   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be at least 130m?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1285837",
+   "side": 1,
+   "token": "995177572438954646862757588060814965833891142258098001823273571831368364532",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 51.4292,
+   "cost": 51.2749,
+   "ts": 1797710467.677012,
+   "end_ts": 1797768000.0,
+   "hours": 15.98,
+   "liq": 7429
   }
  ],
  "positions": [
@@ -257,7 +257,9 @@
    "hours": 6.98,
    "liq": 18882,
    "fill_ts": 1797706871.622241,
-   "mark": 0.974
+   "mark": 0.975,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -4079,14 +4081,27 @@
    "placed": 2,
    "shadow_open": 430,
    "shadow_closed": 18
+  },
+  {
+   "ts": "2026-12-19T20:02:19Z",
+   "equity": 1025.5,
+   "cash": 410.27,
+   "orders": 11,
+   "positions": 1,
+   "closed": 37,
+   "scanned": 15515,
+   "candidates": 154,
+   "placed": 1,
+   "shadow_open": 393,
+   "shadow_closed": 42
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 302,
+  "placed": 303,
   "filled": 38,
   "expired": 148,
-  "touched_not_filled": 105
+  "touched_not_filled": 106
  },
  "shadow": [
   {
@@ -4168,149 +4183,6 @@
    "touched": 1
   },
   {
-   "id": "7748196",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "713231517413375123251212049356907464923331486245999010379225841198792966145",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797699600,
-   "q": "Spread: AC Milan (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7748198",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "842989178210769312613444823086862115667986298182988116665378091127187439617",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797699600,
-   "q": "Spread: Como 1907 (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7748209",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "729252543509702728896092979728784372151121473156148230685497648902924402689",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797699600,
-   "q": "AC Milan vs. Como 1907: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7748453",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "608976560931135506618123218177325513560665821445577966902650737340069183489",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "Spread: Tottenham Hotspur FC (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7748467",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "865727967896816145207113464425544302295575818008944035704597564051783942145",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "Liverpool FC vs. Tottenham Hotspur FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7748584",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "601698977435278303359681104138734735924949886002807094382722611860692008961",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "Spread: BV Borussia 09 Dortmund (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7748590",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "623570049740519488056244963930122424178420638197196771161589437141058846720",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7748598",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "702207923081398360326585381332260609085687080263137059364571238467979182081",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7748693",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "573390656367894710556737340521725421290397481499806360071858167477467873281",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "Spread: CA Osasuna (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7748694",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "455093496392990656660426718747483418056262708560761770082777395508728037377",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "Spread: Villarreal CF (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7748705",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "559356553994503650401580340606702108608207682462956519854149700796635152385",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797701400,
-   "q": "CA Osasuna vs. Villarreal CF: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7596365",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4334,19 +4206,6 @@
    "ts": 1797602496,
    "end_ts": 1797656340,
    "q": "Will Gambit die in Avengers: Doomsday?",
-   "touched": 1
-  },
-  {
-   "id": "7596752",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "484176346296806585379410739689887145034987054346443842430351199750416498688",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797602496,
-   "end_ts": 1797696000,
-   "q": "South Dakota State Jackrabbits vs. IU Indy Jaguars (W)",
    "touched": 1
   },
   {
@@ -4558,32 +4417,6 @@
    "touched": 1
   },
   {
-   "id": "7749319",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1348889081258866124385307233937268264314350322303049221595511159785420489217",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797616891,
-   "end_ts": 1797701400,
-   "q": "RB Leipzig vs. BV Borussia 09 Dortmund: Neither team to score first?",
-   "touched": 1
-  },
-  {
-   "id": "7862230",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "618851172633389682739626905865229102446522638970776385015006514326324379649",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797616891,
-   "end_ts": 1797699600,
-   "q": "Spread: FC Botoşani (-2.5)",
-   "touched": 0
-  },
-  {
    "id": "7596717",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4620,97 +4453,6 @@
    "ts": 1797620477,
    "end_ts": 1797703200,
    "q": "Stonehill Skyhawks vs. Tulane Green Wave (W)",
-   "touched": 1
-  },
-  {
-   "id": "7748210",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "776165054138868191191024139677924566704749780546925282685131659711248072705",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797699600,
-   "q": "AC Milan vs. Como 1907: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7748211",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "473274309287787967099259765626327548732276582419808561107288126484325072897",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797699600,
-   "q": "AC Milan vs. Como 1907: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7748468",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "701619346912641269545860287715527688076811124003970184548595444052098285569",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797701400,
-   "q": "Liverpool FC vs. Tottenham Hotspur FC: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7748706",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "725094823300445453008956651697654190638570648806301328926534001343590301697",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797701400,
-   "q": "CA Osasuna vs. Villarreal CF: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7748707",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "771889690473231178831298850351230306004754412351194285090578446767540404225",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797701400,
-   "q": "CA Osasuna vs. Villarreal CF: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7781749",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "627245653729840999999491590773043070007807970546772862246765310725012324353",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797700500,
-   "q": "Cercle Brugge vs. SV Zulte Waregem: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7800890",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "731817037539829268227198263822438648851084469094742537377545237514367795200",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797626129,
-   "end_ts": 1797699600,
-   "q": "Grasshopper Club Zurich vs. FC Luzern: O/U 0.5",
    "touched": 1
   },
   {
@@ -4805,19 +4547,6 @@
    "touched": 1
   },
   {
-   "id": "7845717",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "732336635648558630034921954494684311118848919538821147016444196264010055681",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797701400,
-   "q": "Real Sociedad de Fútbol B vs. Córdoba CF: O/U 7.5",
-   "touched": 0
-  },
-  {
    "id": "7845911",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4831,19 +4560,6 @@
    "touched": 0
   },
   {
-   "id": "7845912",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "589437570424554721950193757673445797482177578670446226225902273085134864385",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797701400,
-   "q": "Burgos CF vs. Girona FC: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7845913",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4854,32 +4570,6 @@
    "ts": 1797627675,
    "end_ts": 1797701400,
    "q": "Burgos CF vs. Girona FC: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7862253",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "735762415136206122823661643829818285566575988201961796235405795195590017025",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797699600,
-   "q": "FC Botoşani vs. FCSB: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7862254",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "548696324689775580417732239703728707632381038763677074309536480700749840385",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797627675,
-   "end_ts": 1797699600,
-   "q": "FC Botoşani vs. FCSB: O/U 8.5",
    "touched": 1
   },
   {
@@ -5117,32 +4807,6 @@
    "touched": 1
   },
   {
-   "id": "7845718",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "707019769946459269272679567195134261221936222415472132834429127093737488385",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797649268,
-   "end_ts": 1797701400,
-   "q": "Real Sociedad de Fútbol B vs. Córdoba CF: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7845899",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "474417718356059691406966541586891517628415199280602892671540504731112701953",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797649268,
-   "end_ts": 1797701400,
-   "q": "Spread: Girona FC (-3.5)",
-   "touched": 0
-  },
-  {
    "id": "7831445",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5192,45 +4856,6 @@
    "ts": 1797652875,
    "end_ts": 1797715800,
    "q": "Jacksonville Dolphins vs. USC Trojans",
-   "touched": 1
-  },
-  {
-   "id": "7776157",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "603674870828821726424961369591093371416967163422643785085546049270804643841",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797697800,
-   "q": "Audace Cerignola vs. SSC Bari: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7776306",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "472931958460156127615955596324114449277104814665127941592108546436003528705",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797697800,
-   "q": "Spread: Reggiana 1919 (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7792641",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "583211852437114930178016534742722204514765108981487236579667891723477975041",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797699600,
-   "q": "Spread: Lausanne-Sport (-3.5)",
    "touched": 1
   },
   {
@@ -5403,58 +5028,6 @@
    "touched": 1
   },
   {
-   "id": "7781737",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "452532130871535778248937496566458761065546927765327073134427836321936441345",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797700500,
-   "q": "Spread: Cercle Brugge (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7781738",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "603665157723388524051527500912807168416582329471061954095605213525968945153",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797700500,
-   "q": "Spread: SV Zulte Waregem (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7781750",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "583284033985000831171231104583872008958298670731612651362491757886825299969",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797700500,
-   "q": "Cercle Brugge vs. SV Zulte Waregem: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7781751",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "782705040929368322997369220333342768458943777214785055188945939022062026753",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797700500,
-   "q": "Cercle Brugge vs. SV Zulte Waregem: O/U 8.5",
-   "touched": 1
-  },
-  {
    "id": "7793745",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5504,19 +5077,6 @@
    "ts": 1797656472,
    "end_ts": 1797701400,
    "q": "Altrincham FC vs. Boreham Wood FC: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7793868",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "574468124454082642818386071547845119827462329354051072808746402888365899777",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797701400,
-   "q": "Worthing FC vs. Gateshead FC: O/U 7.5",
    "touched": 1
   },
   {
@@ -5634,32 +5194,6 @@
    "ts": 1797656472,
    "end_ts": 1797701400,
    "q": "Ujpest FC Budapest vs. Ferencvarosi Budapest: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7845678",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "657308179591836203341269504984338755817543039225999033488826071582597185537",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797701400,
-   "q": "Spread: Real Sociedad de Fútbol B (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7845898",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "858307419445139349916521933514665144744980163134862522893751750276925095937",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797656472,
-   "end_ts": 1797701400,
-   "q": "Spread: Burgos CF (-3.5)",
    "touched": 1
   },
   {
@@ -5988,45 +5522,6 @@
    "touched": 1
   },
   {
-   "id": "7748455",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "886325034404023205585945389410179375182305131564114367996181157412786405377",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797660071,
-   "end_ts": 1797701400,
-   "q": "Spread: Tottenham Hotspur FC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7792654",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "691064588923111233513350113085795044408378526452718745130493854827866488833",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797660071,
-   "end_ts": 1797699600,
-   "q": "Lausanne-Sport vs. FC St. Gallen 1879: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7796039",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "638046277553695346610546530319293679844152475358263687110786618845248356353",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797660071,
-   "end_ts": 1797699600,
-   "q": "HNK Rijeka vs. NK Slaven Belupo: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7865168",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6248,19 +5743,6 @@
    "touched": 1
   },
   {
-   "id": "7748475",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "475373691649079605480356510232891944732962769936888515751920877221105893377",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797661296,
-   "end_ts": 1797701400,
-   "q": "Liverpool FC vs. Tottenham Hotspur FC: 1st Half O/U 4.5",
-   "touched": 1
-  },
-  {
    "id": "7916599",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6298,19 +5780,6 @@
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,850 on December 19?",
    "touched": 0
-  },
-  {
-   "id": "7748714",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "538932894078773093694402312788182582587289574804824130337471946301938597889",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797663668,
-   "end_ts": 1797701400,
-   "q": "CA Osasuna vs. Villarreal CF: 1st Half O/U 4.5",
-   "touched": 1
   },
   {
    "id": "7872770",
@@ -9677,6 +9146,71 @@
    "ts": 1797706871,
    "end_ts": 1797778800,
    "q": "Will the US national average gas price be less than $3.3300 on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7668992",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "502466937146163770908877784288656706067495017227479932449271764994979004417",
+   "px": 0.964,
+   "tick": 0.001,
+   "ts": 1797710467,
+   "end_ts": 1797699600,
+   "q": "Spread: Tennessee (-11.5)",
+   "touched": null
+  },
+  {
+   "id": "7905946",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "852764111080001182919265918235599439905188154962063591343927383979401936897",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797710467,
+   "end_ts": 1797714000,
+   "q": "XRP Up or Down - December 19, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7843653",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "805441222685946414816194079603525630667690244694677906871164074669421625344",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797710467,
+   "end_ts": 1797742799,
+   "q": "Reese Lynch vs. Paddy Walsh",
+   "touched": null
+  },
+  {
+   "id": "7491736",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1336790321650000617095067980169748016963345837300421385207005774020662525952",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797710467,
+   "end_ts": 1797768000,
+   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+   "touched": null
+  },
+  {
+   "id": "7924711",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "847997570038480271379276148295323866250920118855406048797112445698870083585",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797710467,
+   "end_ts": 1797781500,
+   "q": "Spread: Go Ahead Eagles (-2.5)",
    "touched": null
   }
  ]
