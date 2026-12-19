@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.2 de 28 | corridas: 193
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.3 de 28 | corridas: 194
 - Capital inicial: $1,000.00 | valor actual: $974.27 | P&L: $-25.73 (-2.57%)
-- Efectivo libre: $246.87 | en ordenes abiertas: $632.29 (14) | en posiciones: $94.55 (2)
+- Efectivo libre: $295.27 | en ordenes abiertas: $583.88 (13) | en posiciones: $94.55 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 310 colocadas, 37 llenadas, 72 tocadas sin llenarse (sorteo 30%), 187 expiradas
+- Ordenes virtuales: 311 colocadas, 37 llenadas, 72 tocadas sin llenarse (sorteo 30%), 189 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,20 +35,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3423 | abiertas: 475 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3442 | abiertas: 462 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1496 | 98.96c | 98.93% | -0.03 pts | -0.55 a +0.49 | 16 |
-| clima_cierre | tocadas | 758 | 98.68c | 98.02% | -0.66 pts | -1.64 a +0.33 | 15 |
-| cripto_cierre | todas | 1303 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
-| cripto_cierre | tocadas | 963 | 98.70c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
+| clima_cierre | todas | 1513 | 98.97c | 98.94% | -0.02 pts | -0.53 a +0.49 | 16 |
+| clima_cierre | tocadas | 766 | 98.68c | 98.04% | -0.64 pts | -1.62 a +0.34 | 15 |
+| cripto_cierre | todas | 1305 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
+| cripto_cierre | tocadas | 964 | 98.69c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
 | deportes_ganador | todas | 203 | 98.41c | 99.51% | +1.10 pts | +0.14 a +2.06 | 1 |
 | deportes_ganador | tocadas | 151 | 98.28c | 100.00% | +1.72 pts | +1.61 a +1.84 | 0 |
 | otros_cierre | todas | 421 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 290 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
-| TOTAL | todas | 3423 | 98.86c | 99.47% | +0.62 pts | +0.38 a +0.86 | 18 |
-| TOTAL | tocadas | 2162 | 98.66c | 99.26% | +0.60 pts | +0.24 a +0.96 | 16 |
+| TOTAL | todas | 3442 | 98.86c | 99.48% | +0.62 pts | +0.38 a +0.86 | 18 |
+| TOTAL | tocadas | 2171 | 98.66c | 99.26% | +0.60 pts | +0.24 a +0.96 | 16 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 35 operaciones cerradas en 8.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 35 operaciones cerradas en 8.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
