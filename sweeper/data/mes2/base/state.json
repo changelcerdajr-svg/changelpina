@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 409.999,
+ "cash": 409.9304,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7521353-1797638483",
-   "id": "7521353",
-   "q": "Will Donald Trump publicly insult someone on December 18, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1492767",
-   "side": 0,
-   "token": "595951405385838971401334619068209491862231664845635503249651579410878300160",
-   "px": 0.999,
-   "tick": 0.001,
-   "mid": 0.999,
-   "bid": 0.998,
-   "ask": 1,
-   "shares": 51.1783,
-   "cost": 51.1272,
-   "ts": 1797638483.444504,
-   "end_ts": 1797656340.0,
-   "hours": 4.96,
-   "liq": 3024
-  },
   {
    "oid": "7775457-1797656472",
    "id": "7775457",
@@ -212,6 +191,27 @@
    "end_ts": 1797768000.0,
    "hours": 23.98,
    "liq": 2342
+  },
+  {
+   "oid": "1087104-1797683529",
+   "id": "1087104",
+   "q": "Will Dune 3 or Avengers: Doomsday gross more on their opening weekend?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "138774",
+   "side": 1,
+   "token": "10929803792579394812588164769315078924618263870728384735881929060301477251567",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 51.2984,
+   "cost": 51.1958,
+   "ts": 1797683529.543429,
+   "end_ts": 1797724800.0,
+   "hours": 11.46,
+   "liq": 28868
   }
  ],
  "positions": [
@@ -261,7 +261,7 @@
    "hours": 6.48,
    "liq": 18702,
    "fill_ts": 1797661296.591492,
-   "mark": 0.9925,
+   "mark": 0.99,
    "stuck": false,
    "disputed": false
   }
@@ -3878,13 +3878,26 @@
    "placed": 1,
    "shadow_open": 614,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-19T12:33:20Z",
+   "equity": 1023.92,
+   "cash": 409.93,
+   "orders": 10,
+   "positions": 2,
+   "closed": 34,
+   "scanned": 16457,
+   "candidates": 208,
+   "placed": 1,
+   "shadow_open": 621,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 286,
+  "placed": 287,
   "filled": 36,
-  "expired": 142,
+  "expired": 143,
   "touched_not_filled": 98
  },
  "shadow": [
@@ -7646,19 +7659,6 @@
    "touched": 1
   },
   {
-   "id": "7889085",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "547433994464924254434461487706235914313449747376342982020164174018338881536",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797638483,
-   "end_ts": 1797642000,
-   "q": "Ethereum Up or Down - December 18, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
    "id": "7902971",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7669,7 +7669,7 @@
    "ts": 1797638483,
    "end_ts": 1797679800,
    "q": "Spread: Rasisalai United (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7742932",
@@ -7682,7 +7682,7 @@
    "ts": 1797638483,
    "end_ts": 1797683400,
    "q": "Brentford FC vs. Newcastle United FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7889053",
@@ -11868,6 +11868,110 @@
    "ts": 1797681676,
    "end_ts": 1797787800,
    "q": "Spread: Getafe CF (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7882250",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "599393348089668841000204510097824636302887311176067085300680294896102277120",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797699600,
+   "q": "Bitcoin Up or Down on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7882252",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "502430801507120841700384513446500038571283508630592735997132186855569096704",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797699600,
+   "q": "Ethereum Up or Down on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7870127",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "882463843123628684736600763616215563740821904607099745644373731590109396993",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797706800,
+   "q": "Spread: Club NXT (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "1087104",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "10929803792579394812588164769315078924618263870728384735881929060301477251567",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797724800,
+   "q": "Will Dune 3 or Avengers: Doomsday gross more on their opening weekend?",
+   "touched": null
+  },
+  {
+   "id": "7837209",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "950508835743549559015868641596581393875972373808716362750085674551606247425",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797768000,
+   "q": "Will Charlton Athletic win on 2026-12-20?",
+   "touched": null
+  },
+  {
+   "id": "7869731",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "768687483013782265054248051545941744260044454028023152344083784652394856449",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797779700,
+   "q": "CD Tenerife vs. Real Oviedo: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7777091",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "686698322717594086218174274905815451903536019983936961148983798355187466241",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797787800,
+   "q": "Getafe CF vs. Levante UD: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7777100",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "779695399409210840432413899932591356833302116365609031724297795924825997313",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797683529,
+   "end_ts": 1797787800,
+   "q": "Getafe CF vs. Levante UD: 1st Half O/U 3.5",
    "touched": null
   }
  ]

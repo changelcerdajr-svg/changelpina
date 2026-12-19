@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.5 de 28 | corridas: 200
-- Capital inicial: $1,000.00 | valor actual: $885.25 | P&L: $-114.75 (-11.48%)
-- Efectivo libre: $0.91 | en ordenes abiertas: $738.11 (12) | en posiciones: $146.41 (3)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.5 de 28 | corridas: 201
+- Capital inicial: $1,000.00 | valor actual: $885.23 | P&L: $-114.77 (-11.48%)
+- Efectivo libre: $0.91 | en ordenes abiertas: $634.30 (10) | en posiciones: $250.22 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 307 colocadas, 93 llenadas, 101 tocadas sin llenarse (sorteo 30%), 101 expiradas
+- Ordenes virtuales: 308 colocadas, 95 llenadas, 102 tocadas sin llenarse (sorteo 30%), 101 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,13 +32,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $88.22 | 97.8c | 97.8c | deportes_previo |  | Spread: Batman Petrolspor (-3.5) |
-| $22.36 | 99.7c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 19? |
+| $88.52 | 97.3c | 97.3c | deportes_previo |  | Spread: Barletta Calcio (-2.5) |
+| $22.36 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 19? |
+| $15.29 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,400 on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10305 | abiertas: 2781 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 10335 | abiertas: 2862 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -46,14 +48,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 2641 | 98.92c | 98.52% | -0.39 pts | -0.85 a +0.06 | 39 |
 | cripto_cierre | todas | 1567 | 98.64c | 99.43% | +0.78 pts | +0.41 a +1.16 | 9 |
 | cripto_cierre | tocadas | 1413 | 98.74c | 99.36% | +0.62 pts | +0.21 a +1.04 | 9 |
-| deportes_previo | todas | 4744 | 97.93c | 97.09% | -0.84 pts | -1.32 a -0.37 | 139 |
-| deportes_previo | tocadas | 4627 | 97.96c | 97.06% | -0.90 pts | -1.38 a -0.41 | 137 |
+| deportes_previo | todas | 4774 | 97.94c | 97.09% | -0.85 pts | -1.32 a -0.38 | 140 |
+| deportes_previo | tocadas | 4656 | 97.96c | 97.06% | -0.90 pts | -1.39 a -0.42 | 138 |
 | otros_cierre | todas | 1153 | 99.14c | 98.61% | -0.52 pts | -1.20 a +0.15 | 16 |
 | otros_cierre | tocadas | 1108 | 99.13c | 98.56% | -0.58 pts | -1.28 a +0.12 | 16 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 10305 | 98.42c | 98.02% | -0.40 pts | -0.67 a -0.13 | 205 |
-| TOTAL | tocadas | 9825 | 98.45c | 97.94% | -0.50 pts | -0.78 a -0.22 | 203 |
+| TOTAL | todas | 10335 | 98.42c | 98.02% | -0.40 pts | -0.67 a -0.14 | 206 |
+| TOTAL | tocadas | 9854 | 98.45c | 97.94% | -0.51 pts | -0.78 a -0.23 | 204 |
 
 Peores casos del registro sombra:
 
