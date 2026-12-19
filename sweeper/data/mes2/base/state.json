@@ -193,27 +193,6 @@
    "liq": 2949
   },
   {
-   "oid": "7895388-1797631276",
-   "id": "7895388",
-   "q": "Will Bitcoin reach $50,000 on December 18?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1580650",
-   "side": 1,
-   "token": "830772156002014696621450764782829539667627469558070017602618061683666452481",
-   "px": 0.991,
-   "tick": 0.001,
-   "mid": 0.991,
-   "bid": 0.984,
-   "ask": 0.998,
-   "shares": 51.5629,
-   "cost": 51.0988,
-   "ts": 1797631276.272407,
-   "end_ts": 1797656400.0,
-   "hours": 6.98,
-   "liq": 31891
-  },
-  {
    "oid": "7521353-1797638483",
    "id": "7521353",
    "q": "Will Donald Trump publicly insult someone on December 18, 2026?",
@@ -256,7 +235,31 @@
    "liq": 2142
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "oid": "7895388-1797631276",
+   "id": "7895388",
+   "q": "Will Bitcoin reach $50,000 on December 18?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1580650",
+   "side": 1,
+   "token": "830772156002014696621450764782829539667627469558070017602618061683666452481",
+   "px": 0.991,
+   "tick": 0.001,
+   "mid": 0.991,
+   "bid": 0.984,
+   "ask": 0.998,
+   "shares": 51.5629,
+   "cost": 51.0988,
+   "ts": 1797631276.272407,
+   "end_ts": 1797656400.0,
+   "hours": 6.98,
+   "liq": 31891,
+   "fill_ts": 1797642084.971306,
+   "mark": 0.991
+  }
+ ],
  "closed": [
   {
    "oid": "7399053-1797307718",
@@ -3642,12 +3645,25 @@
    "placed": 1,
    "shadow_open": 510,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-19T01:02:31Z",
+   "equity": 1022.54,
+   "cash": 409.74,
+   "orders": 11,
+   "positions": 1,
+   "closed": 32,
+   "scanned": 13844,
+   "candidates": 218,
+   "placed": 0,
+   "shadow_open": 510,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
   "placed": 271,
-  "filled": 32,
+  "filled": 33,
   "expired": 135,
   "touched_not_filled": 92
  },
@@ -3936,19 +3952,6 @@
    "ts": 1797548472,
    "end_ts": 1797642000,
    "q": "Spread: Lakers (-25.5)",
-   "touched": 1
-  },
-  {
-   "id": "7881860",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "574356565750824771767206401046840710859353990200912497103100425071916744704",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797555674,
-   "end_ts": 1797638400,
-   "q": "Seattle Kraken vs. Pittsburgh Penguins: O/U 2.5",
    "touched": 1
   },
   {
@@ -6331,58 +6334,6 @@
    "touched": 1
   },
   {
-   "id": "7747399",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1073314037897874669587807262485314088046695455894291260334370493051091027200",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797613200,
-   "q": "Will the price of Solana be between $50 and $60 on December 18?",
-   "touched": null
-  },
-  {
-   "id": "7866491",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "540639448204133743673430075380596091941848738200323581835165444403164610561",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797613200,
-   "q": "Solana Up or Down on December 18?",
-   "touched": null
-  },
-  {
-   "id": "7834738",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "684154817334610056405712301765107463857595699850684729108106729246624317441",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797624000,
-   "q": "Spread: Difaâ Hassani El Jadida (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7834739",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "756523350272678800703173501998393492665257633307453814715754884788719190017",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797598876,
-   "end_ts": 1797624000,
-   "q": "Spread: Fath Union Sport (-3.5)",
-   "touched": null
-  },
-  {
    "id": "7887838",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6393,7 +6344,7 @@
    "ts": 1797598876,
    "end_ts": 1797642000,
    "q": "Spread: Grizzlies (-23.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7893356",
@@ -6406,7 +6357,7 @@
    "ts": 1797598876,
    "end_ts": 1797645600,
    "q": "Vancouver Whitecaps FC vs. New England Revolution: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7029460",
@@ -6419,7 +6370,7 @@
    "ts": 1797598876,
    "end_ts": 1797656340,
    "q": "Will the next Gemini Carbon model (4.1+) be released on December 18, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7768778",
@@ -6432,7 +6383,7 @@
    "ts": 1797598876,
    "end_ts": 1797679800,
    "q": "NK Rudeš vs. HNK Gorica: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7791129",
@@ -6445,7 +6396,7 @@
    "ts": 1797598876,
    "end_ts": 1797683400,
    "q": "Sheffield Wednesday FC vs. Luton Town FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7791130",
@@ -6458,7 +6409,7 @@
    "ts": 1797598876,
    "end_ts": 1797683400,
    "q": "Sheffield Wednesday FC vs. Luton Town FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7791166",
@@ -6471,7 +6422,7 @@
    "ts": 1797598876,
    "end_ts": 1797683400,
    "q": "Barnsley FC vs. Huddersfield Town AFC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7796149",
@@ -6484,7 +6435,7 @@
    "ts": 1797598876,
    "end_ts": 1797683400,
    "q": "Nyiregyhaza Spartacus FC vs. Vasas FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7796150",
@@ -6497,7 +6448,7 @@
    "ts": 1797598876,
    "end_ts": 1797683400,
    "q": "Nyiregyhaza Spartacus FC vs. Vasas FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7835827",
@@ -6510,7 +6461,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "Spread: Erzurumspor FK (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7835841",
@@ -6523,7 +6474,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "Rams Başakşehir FK vs. Erzurumspor FK: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7835842",
@@ -6536,7 +6487,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "Rams Başakşehir FK vs. Erzurumspor FK: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7845990",
@@ -6549,7 +6500,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "Spread: UD Las Palmas (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7846003",
@@ -6562,7 +6513,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "CE Sabadell FC vs. UD Las Palmas: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7846004",
@@ -6575,7 +6526,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "CE Sabadell FC vs. UD Las Palmas: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7846005",
@@ -6588,7 +6539,7 @@
    "ts": 1797598876,
    "end_ts": 1797685200,
    "q": "CE Sabadell FC vs. UD Las Palmas: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7849474",
@@ -6601,7 +6552,7 @@
    "ts": 1797598876,
    "end_ts": 1797688800,
    "q": "SS Juve Stabia vs. Mantova 1911: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7596365",
@@ -6614,7 +6565,7 @@
    "ts": 1797598876,
    "end_ts": 1797705000,
    "q": "Eastern Michigan Eagles vs. Louisville Cardinals",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747355",
@@ -10280,6 +10231,71 @@
    "ts": 1797640575,
    "end_ts": 1797699600,
    "q": "Will the price of Solana be above $55 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7746007",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "1025874779854989853936045093810525076128662892268539336034550703900936110593",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797642084,
+   "end_ts": 1797690600,
+   "q": "FC Augsburg vs. SC Paderborn 07: Neither team to score first?",
+   "touched": null
+  },
+  {
+   "id": "7777524",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "523225663854360959848037149190869101749849682104979512722334514933191933953",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797642084,
+   "end_ts": 1797701400,
+   "q": "Asteras Tripolis vs. PAOK Thessaloniki: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7681992",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "583460174905267434980855718007374903453938789726082465148409696136191803393",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797642084,
+   "end_ts": 1797717600,
+   "q": "Spread: Eagles (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "7904739",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "731428048321147010810964697214569400018204596491584123654941256287040569344",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797642084,
+   "end_ts": 1797724800,
+   "q": "Dallas Stars vs. Winnipeg Jets: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7906202",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "607741346957429823036980249793451107417758719513702985961261572170838966272",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797642084,
+   "end_ts": 1797724800,
+   "q": "Montreal Canadiens vs. Minnesota Wild: O/U 2.5",
    "touched": null
   }
  ]

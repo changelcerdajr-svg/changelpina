@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.0 de 28 | corridas: 187
-- Capital inicial: $1,000.00 | valor actual: $872.42 | P&L: $-127.58 (-12.76%)
-- Efectivo libre: $1.83 | en ordenes abiertas: $652.17 (10) | en posiciones: $220.22 (3)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.0 de 28 | corridas: 188
+- Capital inicial: $1,000.00 | valor actual: $867.71 | P&L: $-132.29 (-13.23%)
+- Efectivo libre: $-0.00 | en ordenes abiertas: $726.83 (12) | en posiciones: $147.47 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 280 colocadas, 86 llenadas, 89 tocadas sin llenarse (sorteo 30%), 95 expiradas
+- Ordenes virtuales: 282 colocadas, 86 llenadas, 89 tocadas sin llenarse (sorteo 30%), 95 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 23 | 99.07c | 94.68% | 79.0-99.2% | -4.39 pts | $-89.36 | 0.10 |
+| cripto_cierre | 24 | 99.10c | 94.87% | 79.8-99.3% | -4.23 pts | $-89.29 | 0.10 |
 | deportes_previo | 35 | 97.59c | 96.40% | 85.5-99.5% | -1.19 pts | $-34.18 | 0.19 |
 | otros_cierre | 23 | 99.77c | 100.00% | 85.7-100.0% | +0.23 pts | $+3.95 | 0.32 |
 | post_fin_90_97 | 2 | 94.43c | 49.53% | 9.5-90.5% | -44.89 pts | $-6.19 | 0.21 |
-| TOTAL | 83 | 98.63c | 96.75% | 89.9-98.8% | -1.88 pts | $-125.78 | 0.20 |
+| TOTAL | 84 | 98.64c | 96.79% | 90.0-98.8% | -1.86 pts | $-125.71 | 0.20 |
 
 ## Peores casos
 
@@ -30,30 +30,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $73.28 | 96.6c | 95.5c | deportes_previo |  | Evansville Purple Aces vs. Drake Bulldogs (W) |
-| $72.75 | 99.9c | 99.9c | cripto_cierre |  | Solana Up or Down - December 18, 7:00PM-7:05PM ET |
+| $73.28 | 96.6c | 89.1c | deportes_previo |  | Evansville Purple Aces vs. Drake Bulldogs (W) |
 | $74.19 | 99.7c | 98.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 18, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 9615 | abiertas: 2799 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 9639 | abiertas: 2782 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2641 | 98.88c | 98.60% | -0.28 pts | -0.72 a +0.16 | 37 |
-| clima_cierre | tocadas | 2495 | 98.91c | 98.52% | -0.39 pts | -0.86 a +0.07 | 37 |
-| cripto_cierre | todas | 1498 | 98.65c | 99.53% | +0.89 pts | +0.54 a +1.23 | 7 |
+| clima_cierre | todas | 2655 | 98.88c | 98.61% | -0.27 pts | -0.71 a +0.17 | 37 |
+| clima_cierre | tocadas | 2506 | 98.91c | 98.52% | -0.39 pts | -0.85 a +0.08 | 37 |
+| cripto_cierre | todas | 1502 | 98.64c | 99.53% | +0.89 pts | +0.55 a +1.24 | 7 |
 | cripto_cierre | tocadas | 1365 | 98.73c | 99.49% | +0.76 pts | +0.38 a +1.14 | 7 |
-| deportes_previo | todas | 4323 | 97.94c | 97.02% | -0.93 pts | -1.43 a -0.42 | 130 |
-| deportes_previo | tocadas | 4218 | 97.97c | 96.99% | -0.98 pts | -1.49 a -0.46 | 128 |
-| otros_cierre | todas | 1115 | 99.14c | 98.65% | -0.49 pts | -1.16 a +0.18 | 15 |
-| otros_cierre | tocadas | 1073 | 99.14c | 98.60% | -0.54 pts | -1.24 a +0.16 | 15 |
+| deportes_previo | todas | 4325 | 97.94c | 97.02% | -0.92 pts | -1.43 a -0.42 | 130 |
+| deportes_previo | tocadas | 4219 | 97.97c | 96.99% | -0.98 pts | -1.49 a -0.46 | 128 |
+| otros_cierre | todas | 1119 | 99.14c | 98.66% | -0.48 pts | -1.15 a +0.19 | 15 |
+| otros_cierre | tocadas | 1077 | 99.14c | 98.61% | -0.53 pts | -1.23 a +0.17 | 15 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 9615 | 98.43c | 98.02% | -0.41 pts | -0.68 a -0.13 | 191 |
-| TOTAL | tocadas | 9187 | 98.46c | 97.95% | -0.50 pts | -0.79 a -0.22 | 189 |
+| TOTAL | todas | 9639 | 98.43c | 98.03% | -0.40 pts | -0.68 a -0.13 | 191 |
+| TOTAL | tocadas | 9203 | 98.46c | 97.96% | -0.50 pts | -0.79 a -0.22 | 189 |
 
 Peores casos del registro sombra:
 
@@ -70,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 83 operaciones cerradas en 8.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 84 operaciones cerradas en 8.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
