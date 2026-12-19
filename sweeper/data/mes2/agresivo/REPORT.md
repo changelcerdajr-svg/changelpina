@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.3 de 28 | corridas: 194
-- Capital inicial: $1,000.00 | valor actual: $875.90 | P&L: $-124.10 (-12.41%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $611.35 (11) | en posiciones: $265.52 (4)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 8.3 de 28 | corridas: 195
+- Capital inicial: $1,000.00 | valor actual: $880.27 | P&L: $-119.73 (-11.97%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $700.53 (12) | en posiciones: $178.75 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 293 colocadas, 89 llenadas, 95 tocadas sin llenarse (sorteo 30%), 98 expiradas
+- Ordenes virtuales: 295 colocadas, 89 llenadas, 96 tocadas sin llenarse (sorteo 30%), 98 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 24 | 99.10c | 94.87% | 79.8-99.3% | -4.23 pts | $-89.29 | 0.10 |
-| deportes_previo | 36 | 97.56c | 96.50% | 85.8-99.5% | -1.06 pts | $-31.60 | 0.19 |
+| deportes_previo | 37 | 97.55c | 96.61% | 86.2-99.5% | -0.94 pts | $-29.19 | 0.19 |
 | otros_cierre | 23 | 99.77c | 100.00% | 85.7-100.0% | +0.23 pts | $+3.95 | 0.32 |
 | post_fin_90_97 | 2 | 94.43c | 49.53% | 9.5-90.5% | -44.89 pts | $-6.19 | 0.21 |
-| TOTAL | 85 | 98.62c | 96.83% | 90.1-98.8% | -1.80 pts | $-123.13 | 0.20 |
+| TOTAL | 86 | 98.60c | 96.87% | 90.2-98.8% | -1.74 pts | $-120.72 | 0.20 |
 
 ## Peores casos
 
@@ -30,7 +30,6 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $86.77 | 97.3c | 95.1c | deportes_previo |  | Spread: Auckland FC (-2.5) |
 | $74.19 | 99.7c | 98.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 18, 2026? |
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $68.74 | 96.0c | 99.0c | deportes_previo |  | Spread: Avispa Fukuoka (-2.5) |
@@ -39,7 +38,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 10014 | abiertas: 2825 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 10016 | abiertas: 2851 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -47,14 +46,14 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 2569 | 98.91c | 98.56% | -0.35 pts | -0.81 a +0.10 | 37 |
 | cripto_cierre | todas | 1548 | 98.65c | 99.48% | +0.83 pts | +0.48 a +1.19 | 8 |
 | cripto_cierre | tocadas | 1398 | 98.74c | 99.43% | +0.69 pts | +0.29 a +1.08 | 8 |
-| deportes_previo | todas | 4562 | 97.92c | 97.04% | -0.88 pts | -1.37 a -0.39 | 136 |
-| deportes_previo | tocadas | 4448 | 97.95c | 97.01% | -0.94 pts | -1.43 a -0.44 | 134 |
+| deportes_previo | todas | 4564 | 97.92c | 97.04% | -0.88 pts | -1.37 a -0.39 | 136 |
+| deportes_previo | tocadas | 4450 | 97.95c | 97.01% | -0.94 pts | -1.43 a -0.44 | 134 |
 | otros_cierre | todas | 1138 | 99.14c | 98.68% | -0.46 pts | -1.12 a +0.20 | 15 |
 | otros_cierre | tocadas | 1094 | 99.14c | 98.63% | -0.51 pts | -1.19 a +0.18 | 15 |
 | post_fin_90_97 | todas | 38 | 93.99c | 94.74% | +0.75 pts | -6.43 a +7.93 | 2 |
 | post_fin_90_97 | tocadas | 36 | 93.99c | 94.44% | +0.46 pts | -7.12 a +8.03 | 2 |
-| TOTAL | todas | 10014 | 98.42c | 98.03% | -0.39 pts | -0.66 a -0.12 | 198 |
-| TOTAL | tocadas | 9545 | 98.44c | 97.96% | -0.49 pts | -0.77 a -0.21 | 196 |
+| TOTAL | todas | 10016 | 98.42c | 98.03% | -0.39 pts | -0.66 a -0.12 | 198 |
+| TOTAL | tocadas | 9547 | 98.44c | 97.96% | -0.49 pts | -0.77 a -0.20 | 196 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 85 operaciones cerradas en 8.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 86 operaciones cerradas en 8.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

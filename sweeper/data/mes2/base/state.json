@@ -261,7 +261,9 @@
    "hours": 6.48,
    "liq": 18702,
    "fill_ts": 1797661296.591492,
-   "mark": 0.988
+   "mark": 0.9865,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -3770,6 +3772,19 @@
    "placed": 4,
    "shadow_open": 517,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-19T07:01:48Z",
+   "equity": 1022.93,
+   "cash": 409.34,
+   "orders": 10,
+   "positions": 2,
+   "closed": 33,
+   "scanned": 13128,
+   "candidates": 199,
+   "placed": 0,
+   "shadow_open": 525,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
@@ -3844,19 +3859,6 @@
    "end_ts": 1797649200,
    "q": "Iona Gaels vs. Saint Mary's Gaels",
    "touched": 1
-  },
-  {
-   "id": "7570454",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "780227490069416710947195605747142198176178083738102635791089809127079149568",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797647400,
-   "q": "Iowa State Cyclones vs. Missouri State Bears",
-   "touched": 0
   },
   {
    "id": "2772255",
@@ -4481,45 +4483,6 @@
    "end_ts": 1797692400,
    "q": "1st Half Spread: Fulham FC (-1.5)",
    "touched": 1
-  },
-  {
-   "id": "7639706",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "780810553934644813438432536861990312924068777422977027377143118901186396161",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797652800,
-   "q": "Wellington Phoenix FC vs. Auckland FC: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7639708",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "471443692198109875718776718502893424606765306209369727365585927470730706945",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797652800,
-   "q": "Wellington Phoenix FC vs. Auckland FC: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7639711",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "665635522504620218534869993536850494577379713618746063983540451389938335745",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797652800,
-   "q": "Wellington Phoenix FC vs. Auckland FC: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7773354",
@@ -10499,6 +10462,162 @@
    "ts": 1797661296,
    "end_ts": 1797742800,
    "q": "Will Ethereum reach $1,850 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7748714",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "538932894078773093694402312788182582587289574804824130337471946301938597889",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797701400,
+   "q": "CA Osasuna vs. Villarreal CF: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7775466",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "621734589081052383774012155421924187894235656611437415553694622329025331200",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797699600,
+   "q": "Will the price of Ethereum be above $1,500 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7775525",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1111450233563421763715470160732493626419250888671467034972456174137611650305",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797699600,
+   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7872770",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "563949379035241667214794357384824283519575534976916032903198983088834084865",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797729600,
+   "q": "Ty Johnson: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7916828",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "665906323308418616142084511097926665347587042138420204266085827228966322177",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797742800,
+   "q": "Will Ethereum reach $1,800 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7916830",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "600701394226910851603095673767408742120628764327775157205274029615164162049",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797742800,
+   "q": "Will Ethereum reach $1,750 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7916831",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "712609101409117147089800612384122698853262395708776979020193249640354676737",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797742800,
+   "q": "Will Ethereum reach $1,700 on December 19?",
+   "touched": null
+  },
+  {
+   "id": "7767169",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "584020170249892064992974017655953554499595995304175243216770634433337229313",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797771600,
+   "q": "Spread: Málaga CF (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7769142",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "771188613993517382292609960052011457493436539783968653859415900260436803585",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797771600,
+   "q": "1st Half Spread: Málaga CF (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7863917",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "623686151596861153309542250603272340238678717390786232015434009487945498625",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797771600,
+   "q": "Spread: Gaziantep FK (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7869778",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "631651413518473412690985624751237674866992070346287452005731116383257755649",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797771600,
+   "q": "Albacete Balompié vs. RCD Mallorca: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7873599",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "618262122863679980611000399436504541165290725512846610242757987965912219649",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797663668,
+   "end_ts": 1797768000,
+   "q": "Spread: Aberdeen FC (-2.5)",
    "touched": null
   }
  ]
