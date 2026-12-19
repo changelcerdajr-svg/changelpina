@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.5 de 28 | corridas: 201
-- Capital inicial: $1,000.00 | valor actual: $974.52 | P&L: $-25.48 (-2.55%)
-- Efectivo libre: $198.43 | en ordenes abiertas: $535.57 (12) | en posiciones: $240.60 (5)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 8.5 de 28 | corridas: 202
+- Capital inicial: $1,000.00 | valor actual: $974.68 | P&L: $-25.32 (-2.53%)
+- Efectivo libre: $198.34 | en ordenes abiertas: $535.66 (12) | en posiciones: $240.60 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 323 colocadas, 41 llenadas, 75 tocadas sin llenarse (sorteo 30%), 195 expiradas
+- Ordenes virtuales: 325 colocadas, 41 llenadas, 76 tocadas sin llenarse (sorteo 30%), 196 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,28 +30,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $48.56 | 98.3c | 99.4c | clima_cierre |  | Will the highest temperature in London be 9°C on December 19? |
 | $48.63 | 99.1c | 98.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 19? |
-| $45.99 | 97.4c | 97.4c | deportes_ganador |  | Will Boluspor win on 2026-12-19? |
+| $45.99 | 97.4c | 98.0c | deportes_ganador |  | Will Boluspor win on 2026-12-19? |
 | $48.71 | 97.4c | 96.5c | deportes_ganador |  | North Carolina Central Eagles vs. Florida International Golden Panthers (W) |
-| $48.71 | 98.6c | 99.1c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 19? |
+| $48.71 | 98.6c | 98.9c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 19? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3526 | abiertas: 557 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3532 | abiertas: 553 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 1577 | 98.97c | 98.92% | -0.05 pts | -0.55 a +0.46 | 17 |
 | clima_cierre | tocadas | 803 | 98.68c | 98.01% | -0.67 pts | -1.64 a +0.29 | 16 |
-| cripto_cierre | todas | 1315 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
-| cripto_cierre | tocadas | 969 | 98.70c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
+| cripto_cierre | todas | 1321 | 98.80c | 99.92% | +1.12 pts | +0.96 a +1.28 | 1 |
+| cripto_cierre | tocadas | 970 | 98.70c | 99.90% | +1.20 pts | +0.99 a +1.41 | 1 |
 | deportes_ganador | todas | 205 | 98.41c | 99.51% | +1.10 pts | +0.15 a +2.05 | 1 |
 | deportes_ganador | tocadas | 153 | 98.28c | 100.00% | +1.72 pts | +1.60 a +1.84 | 0 |
 | otros_cierre | todas | 429 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 292 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3526 | 98.86c | 99.46% | +0.60 pts | +0.36 a +0.84 | 19 |
-| TOTAL | tocadas | 2217 | 98.66c | 99.23% | +0.57 pts | +0.21 a +0.94 | 17 |
+| TOTAL | todas | 3532 | 98.86c | 99.46% | +0.60 pts | +0.36 a +0.84 | 19 |
+| TOTAL | tocadas | 2218 | 98.66c | 99.23% | +0.57 pts | +0.21 a +0.94 | 17 |
 
 Peores casos del registro sombra:
 
