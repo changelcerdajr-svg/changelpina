@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 409.3423,
+ "cash": 409.7665,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -233,35 +233,30 @@
    "end_ts": 1797656400.0,
    "hours": 6.98,
    "liq": 31891
-  }
- ],
- "positions": [
+  },
   {
-   "oid": "7756347-1797610735",
-   "id": "7756347",
-   "q": "Will NVIDIA (NVDA) hit (HIGH) $152 Week of December 14 2026?",
+   "oid": "7521353-1797638483",
+   "id": "7521353",
+   "q": "Will Donald Trump publicly insult someone on December 18, 2026?",
    "cat": "otros",
    "rule": "otros_cierre",
-   "event": "1546878",
-   "side": 1,
-   "token": "692448423412579637272697493488677460969650766513914605450000854592864124929",
-   "px": 0.989,
+   "event": "1492767",
+   "side": 0,
+   "token": "595951405385838971401334619068209491862231664845635503249651579410878300160",
+   "px": 0.999,
    "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.98,
-   "ask": 0.999,
-   "shares": 51.5514,
-   "cost": 50.9843,
-   "ts": 1797610735.544411,
-   "end_ts": 1797627600.0,
-   "hours": 4.68,
-   "liq": 3160,
-   "fill_ts": 1797616891.375928,
-   "mark": 0.989,
-   "stuck": false,
-   "disputed": false
+   "mid": 0.999,
+   "bid": 0.998,
+   "ask": 1,
+   "shares": 51.1783,
+   "cost": 51.1272,
+   "ts": 1797638483.444504,
+   "end_ts": 1797656340.0,
+   "hours": 4.96,
+   "liq": 3024
   }
  ],
+ "positions": [],
  "closed": [
   {
    "oid": "7399053-1797307718",
@@ -1184,6 +1179,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-18T18:01:36Z",
    "days": 0.21
+  },
+  {
+   "oid": "7756347-1797610735",
+   "id": "7756347",
+   "q": "Will NVIDIA (NVDA) hit (HIGH) $152 Week of December 14 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1546878",
+   "side": 1,
+   "token": "692448423412579637272697493488677460969650766513914605450000854592864124929",
+   "px": 0.989,
+   "tick": 0.001,
+   "mid": 0.9895,
+   "bid": 0.98,
+   "ask": 0.999,
+   "shares": 51.5514,
+   "cost": 50.9843,
+   "ts": 1797610735.544411,
+   "end_ts": 1797627600.0,
+   "hours": 4.68,
+   "liq": 3160,
+   "fill_ts": 1797616891.375928,
+   "mark": 0.989,
+   "stuck": false,
+   "disputed": false,
+   "payout": 51.5514,
+   "pnl": 0.5671,
+   "result": 1.0,
+   "closed_ts": "2026-12-19T00:01:27Z",
+   "days": 0.25
   }
  ],
  "runs": [
@@ -3591,11 +3616,24 @@
    "placed": 0,
    "shadow_open": 600,
    "shadow_closed": 41
+  },
+  {
+   "ts": "2026-12-19T00:02:31Z",
+   "equity": 1022.54,
+   "cash": 409.77,
+   "orders": 12,
+   "positions": 0,
+   "closed": 32,
+   "scanned": 12851,
+   "candidates": 214,
+   "placed": 1,
+   "shadow_open": 507,
+   "shadow_closed": 96
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 269,
+  "placed": 270,
   "filled": 32,
   "expired": 135,
   "touched_not_filled": 91
@@ -3625,19 +3663,6 @@
    "ts": 1797138514,
    "end_ts": 1797224340,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 7 and December 13, 20",
-   "touched": 0
-  },
-  {
-   "id": "7337257",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "120408646274950791673739449973815241797844105714480573701466355755838733976",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797350386,
-   "end_ts": 1797397140,
-   "q": "Military action against Crimean Bridge by December 15?",
    "touched": 0
   },
   {
@@ -3771,279 +3796,6 @@
    "touched": 1
   },
   {
-   "id": "7756306",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382492673",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at <$20 on the final day of trading of the week of Dec 14 – Dec ",
-   "touched": 1
-  },
-  {
-   "id": "7756308",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382492929",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $20-$30 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756311",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382493185",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $30-$40 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756314",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382493441",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $40-$50 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756323",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382494209",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $70-$80 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756326",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382494465",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $80-$90 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756328",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382494721",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $90-$100 on the final day of trading of the week of Dec 14 – ",
-   "touched": 1
-  },
-  {
-   "id": "7756331",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382494977",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at $100-$110 on the final day of trading of the week of Dec 14 –",
-   "touched": 1
-  },
-  {
-   "id": "7756335",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1099226993605774289829861001848095615911960106436305955257084558736382495233",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) close at >$110 on the final day of trading of the week of Dec 14 – Dec",
-   "touched": 1
-  },
-  {
-   "id": "7756400",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "698428568016620738848600980612230426411249694092654845411942462928417980416",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $10?",
-   "touched": 1
-  },
-  {
-   "id": "7756402",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "869955007340488920045342013533808142728005036290474192444874202336964116480",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $20?",
-   "touched": 1
-  },
-  {
-   "id": "7756404",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "544570369782207840055974917433870143278380220118334896202817696424108490752",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $30?",
-   "touched": 1
-  },
-  {
-   "id": "7756406",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "663636465832595559703094984056109225258118278814104448745909295118362345472",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $40?",
-   "touched": 1
-  },
-  {
-   "id": "7756409",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "513733990385799187929494531472428767330277276210207056653516409665587511296",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $50?",
-   "touched": 1
-  },
-  {
-   "id": "7756416",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "759610230475277098833506489564334810034687171249281758996904929566537023489",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $70?",
-   "touched": 1
-  },
-  {
-   "id": "7756417",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "739602610570465236907540258668120013469140645910526141323084573452751863809",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix, Inc. (NFLX) hit (HIGH) $70 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756420",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "705172078253612512198398569054739526623324747459547403322795629112027250689",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $80?",
-   "touched": 1
-  },
-  {
-   "id": "7756423",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "525056791914984443653562029201563998247181431780302253244747596906289430529",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $90?",
-   "touched": 1
-  },
-  {
-   "id": "7756427",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "662390980534007530262727140641249596609326953781296140909773572927817515009",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $100?",
-   "touched": 1
-  },
-  {
-   "id": "7756430",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "805877966214821123015088246617662778096090145762821050254750794403811426305",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $110?",
-   "touched": 1
-  },
-  {
-   "id": "7756435",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "882021549219623695253991611277960628731469657090191914818247392973950025729",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797519685,
-   "end_ts": 1797627600,
-   "q": "Will Netflix (NFLX) finish week of December 14 above $120?",
-   "touched": 1
-  },
-  {
    "id": "7570738",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4054,19 +3806,6 @@
    "ts": 1797526882,
    "end_ts": 1797634800,
    "q": "Dartmouth Big Green vs. Rhode Island Rams (W)",
-   "touched": 1
-  },
-  {
-   "id": "7756413",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "826357975881416577530771772287241679837157092373053362174047846374012092417",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797530488,
-   "end_ts": 1797627600,
-   "q": "Will Netflix, Inc. (NFLX) hit (HIGH) $72.50 Week of December 14 2026?",
    "touched": 1
   },
   {
@@ -4159,799 +3898,6 @@
    "end_ts": 1797623100,
    "q": "Will US Oberlauterbach-Eberbach win on 2026-12-18?",
    "touched": 1
-  },
-  {
-   "id": "7755825",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "496845119031290132356248579061942606514426692965690410350511532868921982977",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) hit (HIGH) $360 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7755855",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "856432211144763596985642806622169290162182905143738711271662553459878526977",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) finish week of December 14 above $345?",
-   "touched": 1
-  },
-  {
-   "id": "7755857",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1245389068436739871593418381668419726168814329396856236624969194817928038401",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) close at $350-$355 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7755858",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "481556369770957263369147547736580783552229494970455336921511959950826405889",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) finish week of December 14 above $350?",
-   "touched": 1
-  },
-  {
-   "id": "7755862",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "486178631767679386231524287328824697604135587423282213768442045843007078401",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) finish week of December 14 above $355?",
-   "touched": 1
-  },
-  {
-   "id": "7755864",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1245389068436739871593418381668419726168814329396856236624969194817928038913",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) close at >$360 on the final day of trading of the week of Dec 14 – Dec 1",
-   "touched": 1
-  },
-  {
-   "id": "7755869",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "580347507479878391418715587328831063540096137569501342802989953051617394689",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) finish week of December 14 above $365?",
-   "touched": 1
-  },
-  {
-   "id": "7755872",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "708449269806544390053446810651843864809928114310973400080687073415101677569",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Apple (AAPL) finish week of December 14 above $370?",
-   "touched": 1
-  },
-  {
-   "id": "7755882",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1329854102996150266397905238338752118762897399196484986659215505116048130049",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Microsoft (MSFT) close at <$400 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7755898",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "877704123490028133088766013242547140843449467731172807897424457265361977344",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Microsoft (MSFT) finish week of December 14 above $390?",
-   "touched": 1
-  },
-  {
-   "id": "7755901",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "771638977711728068119939482093719175636757909997506850766754377096532852736",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Microsoft (MSFT) finish week of December 14 above $400?",
-   "touched": 1
-  },
-  {
-   "id": "7755910",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1329854102996150266397905238338752118762897399196484986659215505116048132353",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Microsoft (MSFT) close at $480-$490 on the final day of trading of the week of Dec 14",
-   "touched": 1
-  },
-  {
-   "id": "7755914",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1329854102996150266397905238338752118762897399196484986659215505116048132609",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Microsoft (MSFT) close at >$490 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7755935",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "875479740138800689599401505560923261918427085963972432560507540515428761601",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Microsoft (MSFT) finish week of December 14 above $500?",
-   "touched": 1
-  },
-  {
-   "id": "7755940",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1202806808248509906637414748816443748570688391173876220602087998217405857793",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Amazon (AMZN) close at <$230 on the final day of trading of the week of Dec 14 – Dec ",
-   "touched": 1
-  },
-  {
-   "id": "7755963",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "834255987474240289981572205454278319669256964207535410489268526761212116992",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Amazon (AMZN) finish week of December 14 above $225?",
-   "touched": 1
-  },
-  {
-   "id": "7755974",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "733254358059397657301014869263957433686121315690299296718291224672757350400",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Amazon (AMZN) finish week of December 14 above $240?",
-   "touched": 1
-  },
-  {
-   "id": "7756011",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "815133512430653949055987987148446442411886863517484172691770712446231117825",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Amazon (AMZN) finish week of December 14 above $285?",
-   "touched": 1
-  },
-  {
-   "id": "7756017",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "707868804195801245403152019387080501472198614344598641043541970039403970561",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $236 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756021",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "486509596363428232697557648401714577187937080198998665568551661173964013569",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $232 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756082",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1068862785036623775051507831195616054753574142267492476640376003636444004609",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Meta (META) close at $640-$650 on the final day of trading of the week of Dec 14 – De",
-   "touched": 1
-  },
-  {
-   "id": "7756137",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1202929723183479892489856883960658805424022979070097171809072536672391921665",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) close at <$330 on the final day of trading of the week of Dec 14 – Dec 1",
-   "touched": 1
-  },
-  {
-   "id": "7756139",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1202929723183479892489856883960658805424022979070097171809072536672391921921",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) close at $330-$335 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756142",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1202929723183479892489856883960658805424022979070097171809072536672391922177",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) close at $335-$340 on the final day of trading of the week of Dec 14 – D",
-   "touched": 1
-  },
-  {
-   "id": "7756205",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1146654785880476125434441592352654601887315613086723283938002883205870387201",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) close at <$105 on the final day of trading of the week of Dec 14 – Dec ",
-   "touched": 1
-  },
-  {
-   "id": "7756207",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1146654785880476125434441592352654601887315613086723283938002883205870387457",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) close at $105-$110 on the final day of trading of the week of Dec 14 – ",
-   "touched": 1
-  },
-  {
-   "id": "7756210",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1146654785880476125434441592352654601887315613086723283938002883205870387713",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) close at $110-$115 on the final day of trading of the week of Dec 14 – ",
-   "touched": 1
-  },
-  {
-   "id": "7756213",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1146654785880476125434441592352654601887315613086723283938002883205870387969",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) close at $115-$120 on the final day of trading of the week of Dec 14 – ",
-   "touched": 1
-  },
-  {
-   "id": "7756216",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "674906693079576417798948228892681395730254965116375731679597204950889791488",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) finish week of December 14 above $320?",
-   "touched": 1
-  },
-  {
-   "id": "7756224",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "797076016179919529731725863118565393439990260501533579027508023917023330304",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) finish week of December 14 above $330?",
-   "touched": 1
-  },
-  {
-   "id": "7756229",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "814570152387654756286859837813732162833449387895655619820860253996664750080",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) finish week of December 14 above $335?",
-   "touched": 1
-  },
-  {
-   "id": "7756272",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "868157490622068857491966680256456375240348521963068948825071488310790062081",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $337.50 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756300",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "816059504854865359559190309262851440042205959949392932761474982179592208385",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $300 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756339",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "555533290603628215036566357392477562671444929566710180507625209813276819456",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) finish week of December 14 above $110?",
-   "touched": 1
-  },
-  {
-   "id": "7756342",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "645015851728833683276081323382282550960857628379551335262849225897680044032",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) finish week of December 14 above $115?",
-   "touched": 1
-  },
-  {
-   "id": "7756350",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "623890532348254485383509826942245317090643890094024977884826366785536131072",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) finish week of December 14 above $125?",
-   "touched": 1
-  },
-  {
-   "id": "7756373",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "950233867088820370211522711169540753911720147785672116830857666630543998977",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir (PLTR) close at <$170 on the final day of trading of the week of Dec 14 – De",
-   "touched": 1
-  },
-  {
-   "id": "7756377",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "785597758664860774305823884420247700358308437664638893451558873850288537601",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) hit (LOW) $116 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756378",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "950233867088820370211522711169540753911720147785672116830857666630543999489",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir (PLTR) close at $172-$174 on the final day of trading of the week of Dec 14 ",
-   "touched": 1
-  },
-  {
-   "id": "7756381",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "950233867088820370211522711169540753911720147785672116830857666630543999745",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir (PLTR) close at $174-$176 on the final day of trading of the week of Dec 14 ",
-   "touched": 1
-  },
-  {
-   "id": "7756382",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "826216459712916030718352720583495961599378743600940408597130573401689161729",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) hit (LOW) $108 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756383",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "950233867088820370211522711169540753911720147785672116830857666630544000001",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir (PLTR) close at $176-$178 on the final day of trading of the week of Dec 14 ",
-   "touched": 1
-  },
-  {
-   "id": "7756384",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "563905506425300200462096630215012963683785565146670813979671852259087482881",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will NVIDIA (NVDA) hit (LOW) $104 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756385",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "950233867088820370211522711169540753911720147785672116830857666630544000257",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir (PLTR) close at $178-$180 on the final day of trading of the week of Dec 14 ",
-   "touched": 1
-  },
-  {
-   "id": "7756460",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "834070005761119600391832796207975595204890552387776950332162160622095564800",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir (PLTR) finish week of December 14 above $174?",
-   "touched": 1
-  },
-  {
-   "id": "7756510",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "689863787618494662427482442116258896991575950205580526374513102648802017281",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $168 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756512",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "632933361322389149212314106792583368397636854630038751625629961518820884481",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $165 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756514",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "722993611225058791416669059974161709793008206518058317613098433607070908417",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $162 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756519",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "940716995095391201435184594163223451423905479343364891478799713066859626497",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will SpaceX (SPCX) close at <$120 on the final day of trading of the week of Dec 14 – Dec ",
-   "touched": 1
-  },
-  {
-   "id": "7756617",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "456640882737889849281841464737282734702138063852412960947709964948613365760",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will SpaceX (SPCX) finish week of December 14 above $115?",
-   "touched": 1
-  },
-  {
-   "id": "7756619",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "791293159959652030366847051057044471703189233690295072215633145471753519104",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will SpaceX (SPCX) finish week of December 14 above $120?",
-   "touched": 1
-  },
-  {
-   "id": "7756623",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "749972995124910437223001335800326692889279156319195065628598151849464299520",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will SpaceX (SPCX) finish week of December 14 above $130?",
-   "touched": 1
-  },
-  {
-   "id": "7756737",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "727983289048424986760264977538760686758652046142529561839772173648799989761",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $60 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756739",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "505653108757287401993837937541767471330959274723969651820406145948340715521",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $57.50 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756848",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "459148420552476208162941791607817911864414523426801856173702261220197793793",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $149 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756849",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "474573017377259846841478232150728866969245695316171044545190320548077371393",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $148 Week of December 14 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7756850",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "511658969672938171921137824073485800477212328286006272720584049193782345729",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $147 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7756851",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "498581480134132094130084359977478531527330547070938658382132537484843679745",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $146 Week of December 14 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7756852",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "741209472488239893042635099496968901458929473607819465128978473971183779841",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $145 Week of December 14 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7819832",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "490590819369595726438049926355006176785538970481779228351153673517070811137",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will Meta Platforms, Inc. (META) hit (LOW) $610 Week of December 14 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7819878",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "594152870071720158559749097141400710985203424877078392083961346163398934529",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797541291,
-   "end_ts": 1797627600,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $144 Week of December 14 2026?",
-   "touched": 0
   },
   {
    "id": "7881840",
@@ -6332,19 +5278,6 @@
    "touched": 1
   },
   {
-   "id": "7756249",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "591361885833845202036694041791327876683048803364665037804017760365216530432",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797587067,
-   "end_ts": 1797627600,
-   "q": "Will Tesla (TSLA) finish week of December 14 above $355?",
-   "touched": 1
-  },
-  {
    "id": "7885744",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6462,110 +5395,6 @@
    "touched": 1
   },
   {
-   "id": "7764881",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "745861754574722323287776802497150914657682282601626948607564706401090535425",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797623100,
-   "q": "Cambridge United FC vs. Stevenage FC: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7764882",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "782454413752798193035236811121653320827327469824510373379973050933134229505",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797623100,
-   "q": "Cambridge United FC vs. Stevenage FC: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7770595",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "726101955884490328836603312626118045459870214157316153867377673050876018689",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797615000,
-   "q": "1. FC Nürnberg vs. VfL Osnabrück: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7770656",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "887903780478432197475203191124847961533867407174486743123711947825047666689",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797615000,
-   "q": "FC Energie Cottbus vs. Holstein Kiel: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7821663",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "774342457851517341524720606202514449510535358848521082844782092628816560129",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797620400,
-   "q": "Spread: RSC Anderlecht Futures (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7834862",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "877716212361148585463691719552256526648204477791699004024304039257970835457",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797616800,
-   "q": "FC CFR 1907 Cluj vs. FC Corvinul 1921 Hunedoara: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7813396",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "523744851767153918881747926846878041622149222169683806501930439618649391105",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797624900,
-   "q": "Academica de Coimbra vs. AVS Futebol SAD: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7813397",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "460338026995313752899505732446948242062046797588110627291828296413802921985",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797591684,
-   "end_ts": 1797624900,
-   "q": "Academica de Coimbra vs. AVS Futebol SAD: O/U 8.5",
-   "touched": null
-  },
-  {
    "id": "7887510",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6576,7 +5405,7 @@
    "ts": 1797591684,
    "end_ts": 1797640200,
    "q": "Spread: Pistons (-26.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7893358",
@@ -6589,7 +5418,7 @@
    "ts": 1797591684,
    "end_ts": 1797645600,
    "q": "Vancouver Whitecaps FC vs. New England Revolution: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7639706",
@@ -6602,7 +5431,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "Wellington Phoenix FC vs. Auckland FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7639708",
@@ -6615,7 +5444,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "Wellington Phoenix FC vs. Auckland FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7639711",
@@ -6628,7 +5457,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "Wellington Phoenix FC vs. Auckland FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773354",
@@ -6641,7 +5470,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "FC Mito Holly Hock vs. FC Tōkyō: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773355",
@@ -6654,7 +5483,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "FC Mito Holly Hock vs. FC Tōkyō: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773356",
@@ -6667,7 +5496,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "FC Mito Holly Hock vs. FC Tōkyō: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773400",
@@ -6680,7 +5509,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "Nagoya Grampus vs. Sanfrecce Hiroshima: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773401",
@@ -6693,7 +5522,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "Nagoya Grampus vs. Sanfrecce Hiroshima: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773451",
@@ -6706,7 +5535,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "Kyōto Sanga FC vs. Fagiano Okayama: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773452",
@@ -6719,7 +5548,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "Kyōto Sanga FC vs. Fagiano Okayama: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773453",
@@ -6732,7 +5561,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "Kyōto Sanga FC vs. Fagiano Okayama: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773502",
@@ -6745,7 +5574,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "JEF United Ichihara Chiba vs. Cerezo Ōsaka: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773503",
@@ -6758,7 +5587,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "JEF United Ichihara Chiba vs. Cerezo Ōsaka: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773504",
@@ -6771,7 +5600,7 @@
    "ts": 1797591684,
    "end_ts": 1797652800,
    "q": "JEF United Ichihara Chiba vs. Cerezo Ōsaka: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7895411",
@@ -6784,7 +5613,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "Will Ethereum dip to $1,300 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7895463",
@@ -6797,7 +5626,7 @@
    "ts": 1797591684,
    "end_ts": 1797656400,
    "q": "Will XRP dip to $0.70 on December 18?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7639588",
@@ -6810,7 +5639,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Brisbane Roar FC vs. Western Sydney Wanderers FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7639591",
@@ -6823,7 +5652,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Brisbane Roar FC vs. Western Sydney Wanderers FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773084",
@@ -6836,7 +5665,7 @@
    "ts": 1797591684,
    "end_ts": 1797663600,
    "q": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773085",
@@ -6849,7 +5678,7 @@
    "ts": 1797591684,
    "end_ts": 1797663600,
    "q": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773086",
@@ -6862,7 +5691,7 @@
    "ts": 1797591684,
    "end_ts": 1797663600,
    "q": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773130",
@@ -6875,7 +5704,7 @@
    "ts": 1797591684,
    "end_ts": 1797663600,
    "q": "Kawasaki Frontale vs. Kashiwa Reysol: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773131",
@@ -6888,7 +5717,7 @@
    "ts": 1797591684,
    "end_ts": 1797663600,
    "q": "Kawasaki Frontale vs. Kashiwa Reysol: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773174",
@@ -6901,7 +5730,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Vissel Kōbe vs. Yokohama F·Marinos: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773175",
@@ -6914,7 +5743,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Vissel Kōbe vs. Yokohama F·Marinos: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773176",
@@ -6927,7 +5756,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Vissel Kōbe vs. Yokohama F·Marinos: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773219",
@@ -6940,7 +5769,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Kashima Antlers vs. Tōkyō Verdy: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773220",
@@ -6953,7 +5782,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Kashima Antlers vs. Tōkyō Verdy: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773221",
@@ -6966,7 +5795,7 @@
    "ts": 1797591684,
    "end_ts": 1797660000,
    "q": "Kashima Antlers vs. Tōkyō Verdy: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773263",
@@ -6979,7 +5808,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "Avispa Fukuoka vs. Shimizu S-Pulse: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773264",
@@ -6992,7 +5821,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "Avispa Fukuoka vs. Shimizu S-Pulse: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773265",
@@ -7005,7 +5834,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "Avispa Fukuoka vs. Shimizu S-Pulse: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773266",
@@ -7018,7 +5847,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "Avispa Fukuoka vs. Shimizu S-Pulse: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7773309",
@@ -7031,7 +5860,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "V-Varen Nagasaki vs. Urawa Red Diamonds: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773310",
@@ -7044,7 +5873,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "V-Varen Nagasaki vs. Urawa Red Diamonds: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7773311",
@@ -7057,7 +5886,7 @@
    "ts": 1797591684,
    "end_ts": 1797658200,
    "q": "V-Varen Nagasaki vs. Urawa Red Diamonds: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7639496",
@@ -7070,7 +5899,7 @@
    "ts": 1797591684,
    "end_ts": 1797669600,
    "q": "Melbourne City FC vs. Melbourne Victory FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7639499",
@@ -7083,7 +5912,7 @@
    "ts": 1797591684,
    "end_ts": 1797669600,
    "q": "Melbourne City FC vs. Melbourne Victory FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7639501",
@@ -7096,7 +5925,7 @@
    "ts": 1797591684,
    "end_ts": 1797669600,
    "q": "Melbourne City FC vs. Melbourne Victory FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7835893",
@@ -7109,7 +5938,7 @@
    "ts": 1797591684,
    "end_ts": 1797676200,
    "q": "Spread: Eyüpspor (-1.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7835904",
@@ -7122,7 +5951,7 @@
    "ts": 1797591684,
    "end_ts": 1797676200,
    "q": "Spread: Eyüpspor (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7835935",
@@ -7135,7 +5964,7 @@
    "ts": 1797591684,
    "end_ts": 1797676200,
    "q": "Konyaspor vs. Eyüpspor: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7835937",
@@ -7148,7 +5977,7 @@
    "ts": 1797591684,
    "end_ts": 1797676200,
    "q": "Konyaspor vs. Eyüpspor: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7834794",
@@ -7161,7 +5990,7 @@
    "ts": 1797591684,
    "end_ts": 1797679800,
    "q": "Spread: FK Csíkszereda Miercurea Ciuc (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7834818",
@@ -7174,7 +6003,7 @@
    "ts": 1797591684,
    "end_ts": 1797679800,
    "q": "Sepsi OSK vs. FK Csíkszereda Miercurea Ciuc: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7834821",
@@ -7187,7 +6016,7 @@
    "ts": 1797591684,
    "end_ts": 1797679800,
    "q": "Sepsi OSK vs. FK Csíkszereda Miercurea Ciuc: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7834823",
@@ -7200,7 +6029,7 @@
    "ts": 1797591684,
    "end_ts": 1797679800,
    "q": "Sepsi OSK vs. FK Csíkszereda Miercurea Ciuc: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7748196",
@@ -7213,7 +6042,7 @@
    "ts": 1797591684,
    "end_ts": 1797699600,
    "q": "Spread: AC Milan (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748198",
@@ -7226,7 +6055,7 @@
    "ts": 1797591684,
    "end_ts": 1797699600,
    "q": "Spread: Como 1907 (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748209",
@@ -7239,46 +6068,7 @@
    "ts": 1797591684,
    "end_ts": 1797699600,
    "q": "AC Milan vs. Como 1907: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7882523",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "559455410787968405232045799770497003093241239860595889572201737429511569409",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797620400,
-   "q": "Esperance Sportive de Tunis vs. Atletico Petroleos de Luanda: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7890280",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "681438512832328543572643354508504818788828246525785250416256302279089455105",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797624900,
-   "q": "Spread: UD Ibiza (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "7890292",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "700104215624116563469504544344483721502726085745802580364382086393017401345",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797595274,
-   "end_ts": 1797624900,
-   "q": "UD Ibiza vs. Real Murcia CF: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7897523",
@@ -7291,7 +6081,7 @@
    "ts": 1797595274,
    "end_ts": 1797638400,
    "q": "Jared McCain: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7886925",
@@ -7304,7 +6094,7 @@
    "ts": 1797595274,
    "end_ts": 1797642000,
    "q": "Spread: Kings (-18.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7887291",
@@ -7317,7 +6107,7 @@
    "ts": 1797595274,
    "end_ts": 1797640200,
    "q": "Spread: Nets (-24.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7768779",
@@ -7330,7 +6120,7 @@
    "ts": 1797595274,
    "end_ts": 1797679800,
    "q": "NK Rudeš vs. HNK Gorica: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7768780",
@@ -7343,7 +6133,7 @@
    "ts": 1797595274,
    "end_ts": 1797679800,
    "q": "NK Rudeš vs. HNK Gorica: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7770483",
@@ -7356,7 +6146,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "Karlsruher SC vs. SG Dynamo Dresden: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7770484",
@@ -7369,7 +6159,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "Karlsruher SC vs. SG Dynamo Dresden: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7770506",
@@ -7382,7 +6172,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "Spread: DSC Arminia Bielefeld (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7770519",
@@ -7395,7 +6185,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "VfL Wolfsburg vs. DSC Arminia Bielefeld: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7770520",
@@ -7408,7 +6198,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "VfL Wolfsburg vs. DSC Arminia Bielefeld: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7770521",
@@ -7421,7 +6211,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "VfL Wolfsburg vs. DSC Arminia Bielefeld: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7770557",
@@ -7434,7 +6224,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "FC St. Pauli 1910 vs. Hertha BSC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7770558",
@@ -7447,7 +6237,7 @@
    "ts": 1797595274,
    "end_ts": 1797681600,
    "q": "FC St. Pauli 1910 vs. Hertha BSC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7742925",
@@ -7460,7 +6250,7 @@
    "ts": 1797595274,
    "end_ts": 1797683400,
    "q": "Brentford FC vs. Newcastle United FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7743174",
@@ -7473,7 +6263,7 @@
    "ts": 1797595274,
    "end_ts": 1797685200,
    "q": "Sevilla FC vs. Real Racing Club: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7744609",
@@ -7486,7 +6276,7 @@
    "ts": 1797595274,
    "end_ts": 1797688800,
    "q": "Spread: Parma Calcio 1913 (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7791167",
@@ -7499,7 +6289,7 @@
    "ts": 1797595274,
    "end_ts": 1797683400,
    "q": "Barnsley FC vs. Huddersfield Town AFC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7746551",
@@ -7512,7 +6302,7 @@
    "ts": 1797595274,
    "end_ts": 1797693300,
    "q": "Spread: RCD Espanyol de Barcelona (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748453",
@@ -7525,7 +6315,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "Spread: Tottenham Hotspur FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748467",
@@ -7538,7 +6328,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "Liverpool FC vs. Tottenham Hotspur FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748584",
@@ -7551,7 +6341,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "Spread: BV Borussia 09 Dortmund (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748590",
@@ -7564,7 +6354,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748598",
@@ -7577,7 +6367,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748693",
@@ -7590,7 +6380,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "Spread: CA Osasuna (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748694",
@@ -7603,7 +6393,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "Spread: Villarreal CF (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7748705",
@@ -7616,7 +6406,7 @@
    "ts": 1797595274,
    "end_ts": 1797701400,
    "q": "CA Osasuna vs. Villarreal CF: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7747399",
@@ -11399,6 +10189,45 @@
    "ts": 1797634875,
    "end_ts": 1797724800,
    "q": "St. Louis Blues vs. Washington Capitals: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7889085",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "547433994464924254434461487706235914313449747376342982020164174018338881536",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797638483,
+   "end_ts": 1797642000,
+   "q": "Ethereum Up or Down - December 18, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7902971",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "610464681481737173317455436382485802393819349636816971520367182903521574913",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797638483,
+   "end_ts": 1797679800,
+   "q": "Spread: Rasisalai United (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7742932",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "886737890041125048480206967647965621351715745815252331092232860850349670401",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1797638483,
+   "end_ts": 1797683400,
+   "q": "Brentford FC vs. Newcastle United FC: 1st Half O/U 4.5",
    "touched": null
   }
  ]
