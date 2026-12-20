@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 198.8607,
+ "cash": 198.7378,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -44,27 +44,6 @@
    "end_ts": 1797854400.0,
    "hours": 23.96,
    "liq": 1377
-  },
-  {
-   "oid": "7625918-1797775343",
-   "id": "7625918",
-   "q": "Marist Red Foxes vs. Tennessee Volunteers",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1515311",
-   "side": 1,
-   "token": "520959080928122756093911633211821425844247288947854633829859367860786167809",
-   "px": 0.986,
-   "tick": 0.001,
-   "mid": 0.9865,
-   "bid": 0.98,
-   "ask": 0.993,
-   "shares": 49.797,
-   "cost": 49.0998,
-   "ts": 1797775343.938943,
-   "end_ts": 1797800400.0,
-   "hours": 6.96,
-   "liq": 14554
   },
   {
    "oid": "7807906-1797778926",
@@ -212,6 +191,27 @@
    "end_ts": 1797872400.0,
    "hours": 20.47,
    "liq": 12483
+  },
+  {
+   "oid": "7843656-1797804141",
+   "id": "7843656",
+   "q": "Jonathan Tetteh vs. Elvis Ahorgah",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1567161",
+   "side": 0,
+   "token": "558401485387549294638814232357838818902660703695450390623565741466910195712",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.99,
+   "ask": 1,
+   "shares": 49.47,
+   "cost": 49.2227,
+   "ts": 1797804141.459783,
+   "end_ts": 1797829199.999,
+   "hours": 6.96,
+   "liq": 3059
   }
  ],
  "positions": [
@@ -386,7 +386,7 @@
    "hours": 9.94,
    "liq": 2845,
    "fill_ts": 1797735779.685724,
-   "mark": 0.9945,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   }
@@ -4868,14 +4868,27 @@
    "placed": 0,
    "shadow_open": 601,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-20T22:03:14Z",
+   "equity": 984.45,
+   "cash": 198.74,
+   "orders": 10,
+   "positions": 7,
+   "closed": 46,
+   "scanned": 11694,
+   "candidates": 207,
+   "placed": 1,
+   "shadow_open": 597,
+   "shadow_closed": 16
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 376,
+  "placed": 377,
   "filled": 53,
   "expired": 210,
-  "touched_not_filled": 103
+  "touched_not_filled": 104
  },
  "shadow": [
   {
@@ -5399,19 +5412,6 @@
    "touched": 0
   },
   {
-   "id": "7895961",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "930164294509251200321556029509385216020291887890064403437215400294604605953",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Istanbul be 19°C or higher on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7895977",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5659,32 +5659,6 @@
    "touched": 1
   },
   {
-   "id": "7895736",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1320307074392586906032340630848900685650925573698215787429642467111361052929",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Ankara be 4°C on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7895744",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1320307074392586906032340630848900685650925573698215787429642467111361054977",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Ankara be 12°C on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7895769",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5893,19 +5867,6 @@
    "touched": 0
   },
   {
-   "id": "7895948",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1275290248592364954608435421642417269936574387433360859467916946080287164417",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Moscow be 2°C on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7895981",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5942,58 +5903,6 @@
    "ts": 1797683708,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Helsinki be 5°C on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7896009",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1134064244933649322213511174207240228721509766110517964062183910309802017537",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Jeddah be 29°C on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7896010",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1134064244933649322213511174207240228721509766110517964062183910309802017793",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Jeddah be 30°C on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7896011",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1134064244933649322213511174207240228721509766110517964062183910309802018049",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Jeddah be 31°C on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7896016",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1134064244933649322213511174207240228721509766110517964062183910309802019329",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Jeddah be 36°C or higher on December 20?",
    "touched": 1
   },
   {
@@ -6517,19 +6426,6 @@
    "touched": 0
   },
   {
-   "id": "7895743",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1320307074392586906032340630848900685650925573698215787429642467111361054721",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797688984,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Ankara be 11°C on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7895768",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6881,19 +6777,6 @@
    "touched": 0
   },
   {
-   "id": "7626230",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "855916301005306517598585097199169695572847596152118714388556079596700696577",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797703486,
-   "end_ts": 1797789600,
-   "q": "Valparaiso Beacons vs. Illinois State Redbirds (W)",
-   "touched": 1
-  },
-  {
    "id": "7895718",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7167,19 +7050,6 @@
    "touched": 0
   },
   {
-   "id": "7626298",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "577564121746850672992557979385254290166391024948806573311840113248222314497",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797789600,
-   "q": "Central Connecticut State Blue Devils vs. Rhode Island Rams (W)",
-   "touched": 0
-  },
-  {
    "id": "7626195",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -7190,32 +7060,6 @@
    "ts": 1797714235,
    "end_ts": 1797796800,
    "q": "Prairie View A&M Panthers vs. Rice Owls (W)",
-   "touched": 0
-  },
-  {
-   "id": "7896100",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1247647954402243466953531782945872026132643752598371309093918099657581397505",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797715618,
-   "end_ts": 1797768000,
-   "q": "Will the lowest temperature in Ankara be 0°C on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7896104",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1247647954402243466953531782945872026132643752598371309093918099657581398529",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797715618,
-   "end_ts": 1797768000,
-   "q": "Will the lowest temperature in Ankara be 4°C or higher on December 20?",
    "touched": 0
   },
   {
@@ -7490,19 +7334,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
    "touched": 0
-  },
-  {
-   "id": "7626184",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "653914367127388225863101558309826411897843452447915138496869227142754336769",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797732224,
-   "end_ts": 1797786000,
-   "q": "UC Davis Aggies vs. Harvard Crimson (W)",
-   "touched": 1
   },
   {
    "id": "7626455",
@@ -8701,32 +8532,6 @@
    "touched": 1
   },
   {
-   "id": "7919739",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "779990735636714190485690704296461792716516044016749043478928761970984222720",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797757408,
-   "end_ts": 1797757500,
-   "q": "Solana Up or Down - December 20, 4:00AM-4:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7919755",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "551584016723581624660063051600516106575683593720775907767130670113258209280",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797757408,
-   "end_ts": 1797757500,
-   "q": "Ethereum Up or Down - December 20, 4:00AM-4:05AM ET",
-   "touched": null
-  },
-  {
    "id": "7872642",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -8737,7 +8542,7 @@
    "ts": 1797757408,
    "end_ts": 1797801900,
    "q": "Marvin Mims Jr.: 2+ Touchdowns",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7935527",
@@ -8750,7 +8555,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Bitcoin reach $50,000 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935534",
@@ -8763,7 +8568,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Bitcoin dip to $43,000 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935553",
@@ -8776,7 +8581,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana reach $80 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935554",
@@ -8789,7 +8594,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana reach $75 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935555",
@@ -8802,7 +8607,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana reach $70 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935569",
@@ -8815,7 +8620,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana dip to $50 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935575",
@@ -8828,7 +8633,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana dip to $45 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935581",
@@ -8841,7 +8646,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana dip to $40 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935582",
@@ -8854,7 +8659,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will Solana dip to $35 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935606",
@@ -8867,7 +8672,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP reach $1.00 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935607",
@@ -8880,7 +8685,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP reach $0.95 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935608",
@@ -8893,7 +8698,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP reach $0.90 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935609",
@@ -8906,7 +8711,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP reach $0.85 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935612",
@@ -8919,7 +8724,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP dip to $0.70 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935613",
@@ -8932,7 +8737,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP dip to $0.65 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935614",
@@ -8945,7 +8750,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP dip to $0.60 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935615",
@@ -8958,7 +8763,7 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP dip to $0.55 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7889542",
@@ -12689,6 +12494,162 @@
    "ts": 1797800540,
    "end_ts": 1797886800,
    "q": "Norfolk State Spartans vs. North Carolina Tar Heels (W)",
+   "touched": null
+  },
+  {
+   "id": "7807893",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "541844460798721606707416099130735307492909950127744142702149738893682933761",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829200,
+   "q": "Will Bitcoin reach $62,000 December 14-20?",
+   "touched": null
+  },
+  {
+   "id": "7807897",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "788039657105162016766624062912949247454561526520681112287325787579828142081",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829200,
+   "q": "Will Bitcoin reach $60,000 December 14-20?",
+   "touched": null
+  },
+  {
+   "id": "7807938",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "519725538991766624154614644049744922571586117983340438591352018104049729537",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829200,
+   "q": "Will Bitcoin dip to $34,000 December 14-20?",
+   "touched": null
+  },
+  {
+   "id": "7833027",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "59864035342025365015135559127977086237721303781563157426313994024698137626805",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829140,
+   "q": "Will SpaceX Starship Flight Test 16 launch by December 20, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7843656",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 0,
+   "token": "558401485387549294638814232357838818902660703695450390623565741466910195712",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829199,
+   "q": "Jonathan Tetteh vs. Elvis Ahorgah",
+   "touched": null
+  },
+  {
+   "id": "7935528",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "802474195158176464942467514559773390626865044086225686134335081934019887105",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829200,
+   "q": "Will Bitcoin reach $49,000 on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7935543",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "499850261246366910525073507711382338562997099494746252207382249945729859585",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797829200,
+   "q": "Will Ethereum reach $1,650 on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7917247",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1218431923586770573508798507972421929601567680786448007114469544569362973953",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in London be 8°C on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7917318",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1343831236706806776470211169999421875031502392643953128536022668172299602177",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Wellington be 23°C on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7917993",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1247027817037888503832705992573016132898927666435355482615331373111020882433",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797854400,
+   "q": "Will the lowest temperature in Karachi be 24°C or higher on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7944285",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1029548434574189736739020770245380749153106288978027785064129446449692804353",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797865200,
+   "q": "Will the US national average gas price be $3.3600+ on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819098",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1012655951528966991655818980176271673824299478541664526324783310703798781697",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797804141,
+   "end_ts": 1797872400,
+   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 21?",
    "touched": null
   }
  ]
