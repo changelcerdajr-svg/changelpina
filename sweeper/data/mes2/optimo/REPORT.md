@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.8 de 28 | corridas: 237
-- Capital inicial: $1,000.00 | valor actual: $983.87 | P&L: $-16.13 (-1.61%)
-- Efectivo libre: $197.71 | en ordenes abiertas: $442.16 (9) | en posiciones: $342.16 (8)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.8 de 28 | corridas: 238
+- Capital inicial: $1,000.00 | valor actual: $984.40 | P&L: $-15.60 (-1.56%)
+- Efectivo libre: $198.86 | en ordenes abiertas: $491.41 (10) | en posiciones: $293.13 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 374 colocadas, 53 llenadas, 102 tocadas sin llenarse (sorteo 30%), 210 expiradas
+- Ordenes virtuales: 376 colocadas, 53 llenadas, 103 tocadas sin llenarse (sorteo 30%), 210 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,9 +14,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 5 | 98.01c | 79.01% | 37.6-96.4% | -19.00 pts | $-46.95 | 0.76 |
 | cripto_cierre | 13 | 98.92c | 100.00% | 77.2-100.0% | +1.08 pts | $+7.09 | 0.20 |
-| deportes_ganador | 18 | 98.04c | 100.00% | 82.4-100.0% | +1.96 pts | $+17.93 | 0.47 |
+| deportes_ganador | 19 | 98.01c | 100.00% | 83.2-100.0% | +1.99 pts | $+19.29 | 0.47 |
 | otros_cierre | 9 | 99.13c | 100.00% | 70.1-100.0% | +0.87 pts | $+3.97 | 0.51 |
-| TOTAL | 45 | 98.52c | 97.73% | 88.4-99.6% | -0.78 pts | $-17.96 | 0.43 |
+| TOTAL | 46 | 98.49c | 97.78% | 88.7-99.6% | -0.71 pts | $-16.60 | 0.43 |
 
 ## Peores casos
 
@@ -34,27 +34,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
 | $48.95 | 99.3c | 99.1c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
 | $48.96 | 99.0c | 99.9c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
-| $48.96 | 99.2c | 99.7c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
-| $49.03 | 97.3c | 98.8c | deportes_ganador |  | Will Riviera FC win on 2026-12-20? |
+| $48.96 | 99.2c | 99.5c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4077 | abiertas: 594 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4085 | abiertas: 604 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1885 | 98.98c | 98.99% | +0.01 pts | -0.44 a +0.46 | 19 |
-| clima_cierre | tocadas | 964 | 98.70c | 98.13% | -0.57 pts | -1.42 a +0.28 | 18 |
-| cripto_cierre | todas | 1514 | 98.81c | 99.93% | +1.13 pts | +0.99 a +1.27 | 1 |
+| clima_cierre | todas | 1887 | 98.98c | 98.99% | +0.01 pts | -0.44 a +0.46 | 19 |
+| clima_cierre | tocadas | 965 | 98.70c | 98.13% | -0.57 pts | -1.42 a +0.28 | 18 |
+| cripto_cierre | todas | 1517 | 98.81c | 99.93% | +1.13 pts | +0.99 a +1.27 | 1 |
 | cripto_cierre | tocadas | 1099 | 98.69c | 99.91% | +1.22 pts | +1.03 a +1.40 | 1 |
-| deportes_ganador | todas | 238 | 98.38c | 99.58% | +1.20 pts | +0.38 a +2.02 | 1 |
-| deportes_ganador | tocadas | 180 | 98.26c | 100.00% | +1.75 pts | +1.64 a +1.85 | 0 |
-| otros_cierre | todas | 440 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
-| otros_cierre | tocadas | 295 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 4077 | 98.87c | 99.48% | +0.62 pts | +0.40 a +0.84 | 21 |
-| TOTAL | tocadas | 2538 | 98.66c | 99.25% | +0.59 pts | +0.25 a +0.92 | 19 |
+| deportes_ganador | todas | 240 | 98.38c | 99.58% | +1.21 pts | +0.39 a +2.02 | 1 |
+| deportes_ganador | tocadas | 181 | 98.25c | 100.00% | +1.75 pts | +1.64 a +1.86 | 0 |
+| otros_cierre | todas | 441 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
+| otros_cierre | tocadas | 296 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
+| TOTAL | todas | 4085 | 98.87c | 99.49% | +0.62 pts | +0.40 a +0.84 | 21 |
+| TOTAL | tocadas | 2541 | 98.66c | 99.25% | +0.59 pts | +0.26 a +0.92 | 19 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 45 operaciones cerradas en 9.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 46 operaciones cerradas en 9.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
