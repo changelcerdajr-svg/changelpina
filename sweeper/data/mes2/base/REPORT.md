@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 9.0 de 28 | corridas: 215
-- Capital inicial: $1,000.00 | valor actual: $1,025.47 | P&L: $+25.47 (+2.55%)
-- Efectivo libre: $410.27 | en ordenes abiertas: $563.91 (11) | en posiciones: $51.27 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 9.0 de 28 | corridas: 216
+- Capital inicial: $1,000.00 | valor actual: $1,021.63 | P&L: $+21.63 (+2.16%)
+- Efectivo libre: $411.71 | en ordenes abiertas: $562.46 (11) | en posiciones: $51.27 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 306 colocadas, 38 llenadas, 109 tocadas sin llenarse (sorteo 30%), 148 expiradas
+- Ordenes virtuales: 310 colocadas, 38 llenadas, 113 tocadas sin llenarse (sorteo 30%), 148 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,26 +27,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.27 | 97.4c | 97.5c | deportes_previo |  | St. Louis Blues vs. Washington Capitals: O/U 2.5 |
+| $51.27 | 97.4c | 90.1c | deportes_previo |  | St. Louis Blues vs. Washington Capitals: O/U 2.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3680 | abiertas: 300 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3685 | abiertas: 301 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1270 | 98.78c | 99.84% | +1.07 pts | +0.85 a +1.29 | 2 |
-| cripto_cierre | tocadas | 950 | 98.65c | 99.79% | +1.13 pts | +0.84 a +1.43 | 2 |
-| deportes_previo | todas | 1961 | 98.18c | 98.88% | +0.70 pts | +0.23 a +1.17 | 22 |
-| deportes_previo | tocadas | 1635 | 98.08c | 98.72% | +0.64 pts | +0.09 a +1.18 | 21 |
+| cripto_cierre | todas | 1272 | 98.77c | 99.84% | +1.07 pts | +0.85 a +1.29 | 2 |
+| cripto_cierre | tocadas | 951 | 98.65c | 99.79% | +1.14 pts | +0.84 a +1.43 | 2 |
+| deportes_previo | todas | 1964 | 98.18c | 98.88% | +0.70 pts | +0.24 a +1.17 | 22 |
+| deportes_previo | tocadas | 1638 | 98.08c | 98.72% | +0.64 pts | +0.09 a +1.18 | 21 |
 | otros_cierre | todas | 439 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 300 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
 | post_fin_95_97 | todas | 10 | 96.14c | 100.00% | +3.86 pts | +3.46 a +4.26 | 0 |
 | post_fin_95_97 | tocadas | 10 | 96.14c | 100.00% | +3.86 pts | +3.46 a +4.26 | 0 |
-| TOTAL | todas | 3680 | 98.46c | 99.35% | +0.89 pts | +0.63 a +1.15 | 24 |
-| TOTAL | tocadas | 2895 | 98.32c | 99.21% | +0.88 pts | +0.56 a +1.20 | 23 |
+| TOTAL | todas | 3685 | 98.46c | 99.35% | +0.89 pts | +0.63 a +1.15 | 24 |
+| TOTAL | tocadas | 2899 | 98.32c | 99.21% | +0.88 pts | +0.56 a +1.21 | 23 |
 
 Peores casos del registro sombra:
 
