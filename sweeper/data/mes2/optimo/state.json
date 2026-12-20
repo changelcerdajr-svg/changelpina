@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 197.5471,
+ "cash": 197.5337,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -130,27 +130,6 @@
    "liq": 1486
   },
   {
-   "oid": "7895709-1797735779",
-   "id": "7895709",
-   "q": "Will the highest temperature in London be 10°C on December 20?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1580718",
-   "side": 1,
-   "token": "1158824056101359628784241905944894201190031847997450496782902461891405154049",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.991,
-   "ask": 0.998,
-   "shares": 49.2839,
-   "cost": 48.9882,
-   "ts": 1797735779.685724,
-   "end_ts": 1797768000.0,
-   "hours": 8.95,
-   "liq": 2307
-  },
-  {
    "oid": "7810933-1797735779",
    "id": "7810933",
    "q": "Will Panaitolikos Agrinio win on 2026-12-20?",
@@ -170,6 +149,27 @@
    "end_ts": 1797778800.0,
    "hours": 11.95,
    "liq": 5216
+  },
+  {
+   "oid": "7895709-1797739424",
+   "id": "7895709",
+   "q": "Will the highest temperature in London be 10°C on December 20?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1580718",
+   "side": 1,
+   "token": "1158824056101359628784241905944894201190031847997450496782902461891405154049",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.9855,
+   "bid": 0.973,
+   "ask": 0.998,
+   "shares": 49.7478,
+   "cost": 49.0016,
+   "ts": 1797739424.105225,
+   "end_ts": 1797768000.0,
+   "hours": 7.94,
+   "liq": 1965
   }
  ],
  "positions": [
@@ -194,7 +194,7 @@
    "hours": 18.29,
    "liq": 20356,
    "fill_ts": 1797703486.777553,
-   "mark": 0.9725,
+   "mark": 0.9715,
    "stuck": false,
    "disputed": false
   },
@@ -244,7 +244,7 @@
    "hours": 15.94,
    "liq": 3635,
    "fill_ts": 1797714235.508485,
-   "mark": 0.9875,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
   },
@@ -294,7 +294,7 @@
    "hours": 23.41,
    "liq": 9762,
    "fill_ts": 1797728563.191696,
-   "mark": 0.997,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -344,7 +344,9 @@
    "hours": 2.94,
    "liq": 30490,
    "fill_ts": 1797735779.685724,
-   "mark": 0.995
+   "mark": 0.9975,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7895494-1797732224",
@@ -367,7 +369,9 @@
    "hours": 9.94,
    "liq": 1006,
    "fill_ts": 1797735779.685724,
-   "mark": 0.99
+   "mark": 0.9925,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7895708-1797732224",
@@ -390,7 +394,9 @@
    "hours": 9.94,
    "liq": 2845,
    "fill_ts": 1797735779.685724,
-   "mark": 0.992
+   "mark": 0.989,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -4477,14 +4483,27 @@
    "placed": 3,
    "shadow_open": 518,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-20T04:04:44Z",
+   "equity": 980.03,
+   "cash": 197.53,
+   "orders": 8,
+   "positions": 9,
+   "closed": 42,
+   "scanned": 12040,
+   "candidates": 120,
+   "placed": 1,
+   "shadow_open": 507,
+   "shadow_closed": 17
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 353,
+  "placed": 354,
   "filled": 51,
   "expired": 203,
-  "touched_not_filled": 91
+  "touched_not_filled": 92
  },
  "shadow": [
   {
@@ -4928,84 +4947,6 @@
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Houston be 70°F or higher on December 19?",
    "touched": 0
-  },
-  {
-   "id": "7878273",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962872005676946618105746098186224352948238033906510209025166117755116584961",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Sao Paulo be 22°C or below on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878274",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962872005676946618105746098186224352948238033906510209025166117755116585217",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Sao Paulo be 23°C on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878284",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1082811681677570846054401886618616101552172083531618449432054021357475725313",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Buenos Aires be 23°C or below on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878285",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1082811681677570846054401886618616101552172083531618449432054021357475725569",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Buenos Aires be 24°C on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878286",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1082811681677570846054401886618616101552172083531618449432054021357475725825",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Buenos Aires be 25°C on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878287",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1082811681677570846054401886618616101552172083531618449432054021357475726081",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Buenos Aires be 26°C on December 19?",
-   "touched": 1
   },
   {
    "id": "7878295",
@@ -5762,19 +5703,6 @@
    "touched": 0
   },
   {
-   "id": "7878289",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1082811681677570846054401886618616101552172083531618449432054021357475726593",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797606217,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Buenos Aires be 28°C on December 19?",
-   "touched": 1
-  },
-  {
    "id": "7878317",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5811,19 +5739,6 @@
    "ts": 1797610845,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Hong Kong be 21°C on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878288",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1082811681677570846054401886618616101552172083531618449432054021357475726337",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797610845,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Buenos Aires be 27°C on December 19?",
    "touched": 1
   },
   {
@@ -5957,32 +5872,6 @@
    "touched": 1
   },
   {
-   "id": "7878276",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962872005676946618105746098186224352948238033906510209025166117755116585729",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797640686,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Sao Paulo be 25°C on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878277",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962872005676946618105746098186224352948238033906510209025166117755116585985",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797640686,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Sao Paulo be 26°C on December 19?",
-   "touched": 1
-  },
-  {
    "id": "7830728",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -6046,19 +5935,6 @@
    "end_ts": 1797742800,
    "q": "Will Bitcoin dip to $44,000 on December 19?",
    "touched": 1
-  },
-  {
-   "id": "7865168",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1037080366199899058605745443001644189146733548130135618978554396914187501569",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797660253,
-   "end_ts": 1797742740,
-   "q": "Will Delta Goodrem & Kai Widdrington win Strictly Come Dancing 2026?",
-   "touched": 0
   },
   {
    "id": "7916770",
@@ -8622,19 +8498,6 @@
    "touched": 1
   },
   {
-   "id": "7596962",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "682271999992010340422051315889505552110972683500650515885738690114425454593",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797692590,
-   "end_ts": 1797717600,
-   "q": "Wyoming Cowboys vs. Portland Pilots (W)",
-   "touched": null
-  },
-  {
    "id": "7511045",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -8645,7 +8508,7 @@
    "ts": 1797692590,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be betw",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7895764",
@@ -8658,7 +8521,7 @@
    "ts": 1797692590,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Lucknow be 23°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7895794",
@@ -8671,7 +8534,7 @@
    "ts": 1797692590,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Tokyo be 9°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7798020",
@@ -8684,7 +8547,7 @@
    "ts": 1797692590,
    "end_ts": 1797778800,
    "q": "Will US gas hit $3.54 (High) the week of December 14?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7798021",
@@ -8697,7 +8560,7 @@
    "ts": 1797692590,
    "end_ts": 1797778800,
    "q": "Will US gas hit $3.52 (High) the week of December 14?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7810933",
@@ -8710,72 +8573,7 @@
    "ts": 1797692590,
    "end_ts": 1797778800,
    "q": "Will Panaitolikos Agrinio win on 2026-12-20?",
-   "touched": null
-  },
-  {
-   "id": "7775467",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1008292108570521554590777982162576383700143738538292680952716193443648374016",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797699600,
-   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7775527",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1111450233563421763715470160732493626419250888671467034972456174137611650560",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797699600,
-   "q": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7904287",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "640837511625775595890689781401115351231714703882737494121289385089785921537",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797696300,
-   "q": "Bitcoin Up or Down - December 19, 11:00AM-11:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7904294",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "711736098355886936811250826337439526878828855359994441886558128276842217473",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797696300,
-   "q": "Dogecoin Up or Down - December 19, 11:00AM-11:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7904306",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "830567567721352131344031396639523846688120462330204327910003217535023972353",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797696300,
-   "q": "Solana Up or Down - December 19, 11:00AM-11:05AM ET",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7916781",
@@ -8788,7 +8586,7 @@
    "ts": 1797696210,
    "end_ts": 1797742800,
    "q": "Will Bitcoin reach $50,000 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7895709",
@@ -8801,7 +8599,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in London be 10°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7895731",
@@ -8814,7 +8612,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Seoul (Incheon) be 5°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7895759",
@@ -8827,7 +8625,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Lucknow be 18°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7896086",
@@ -8840,7 +8638,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Karachi be 26°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7896144",
@@ -8853,7 +8651,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Hong Kong be 13°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7897412",
@@ -8866,7 +8664,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Chicago be between 52°F and 53°F on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7897424",
@@ -8879,7 +8677,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Austin be 70°F or higher on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7898318",
@@ -8892,7 +8690,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Sao Paulo be 26°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7898354",
@@ -8905,7 +8703,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7898355",
@@ -8918,7 +8716,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Seattle be between 46°F and 47°F on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7898358",
@@ -8931,7 +8729,7 @@
    "ts": 1797696210,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Denver be 53°F or below on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7796232",
@@ -8944,7 +8742,7 @@
    "ts": 1797696210,
    "end_ts": 1797775200,
    "q": "Will Watford LFC win on 2026-12-20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7798022",
@@ -8957,7 +8755,7 @@
    "ts": 1797696210,
    "end_ts": 1797778800,
    "q": "Will US gas hit $3.50 (High) the week of December 14?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "6439064",
@@ -11219,6 +11017,84 @@
    "ts": 1797735779,
    "end_ts": 1797816600,
    "q": "Stanford Cardinal vs. Ohio State Buckeyes (W)",
+   "touched": null
+  },
+  {
+   "id": "7914494",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "467299031253394346120749326333082746270285726261469692255162145437126754305",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797739424,
+   "end_ts": 1797742800,
+   "q": "Bitcoin Up or Down - December 19, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7914495",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "705904286137951684759006216387423312993282326851645811232155945695549849601",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797739424,
+   "end_ts": 1797742800,
+   "q": "Ethereum Up or Down - December 19, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7916424",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "759816645092054217495275670172843540975919642080232094757714136570513063937",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797739424,
+   "end_ts": 1797739500,
+   "q": "Bitcoin Up or Down - December 19, 11:00PM-11:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7916440",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "600805095035271553560228119933177982508461616513382458402424409099056709633",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797739424,
+   "end_ts": 1797739500,
+   "q": "Ethereum Up or Down - December 19, 11:00PM-11:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7895917",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1119095733651100871022158662140413596488223378259894647863377176166425168385",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797739424,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Wuhan be 9°C or higher on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7625918",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "520959080928122756093911633211821425844247288947854633829859367860786167809",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797739424,
+   "end_ts": 1797800400,
+   "q": "Marist Red Foxes vs. Tennessee Volunteers",
    "touched": null
   }
  ]
