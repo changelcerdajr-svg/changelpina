@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.6 de 28 | corridas: 232
-- Capital inicial: $1,000.00 | valor actual: $981.47 | P&L: $-18.53 (-1.85%)
-- Efectivo libre: $197.59 | en ordenes abiertas: $392.29 (8) | en posiciones: $391.15 (9)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.7 de 28 | corridas: 233
+- Capital inicial: $1,000.00 | valor actual: $983.30 | P&L: $-16.70 (-1.67%)
+- Efectivo libre: $197.41 | en ordenes abiertas: $392.47 (8) | en posiciones: $391.15 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 368 colocadas, 53 llenadas, 100 tocadas sin llenarse (sorteo 30%), 207 expiradas
+- Ordenes virtuales: 369 colocadas, 53 llenadas, 100 tocadas sin llenarse (sorteo 30%), 208 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,28 +34,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
 | $48.95 | 99.3c | 99.1c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
 | $48.96 | 99.0c | 99.9c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
-| $48.96 | 99.2c | 98.9c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
-| $48.99 | 98.0c | 97.5c | deportes_ganador |  | Will Panaitolikos Agrinio win on 2026-12-20? |
-| $49.03 | 97.3c | 97.2c | deportes_ganador |  | Will Riviera FC win on 2026-12-20? |
+| $48.96 | 99.2c | 99.0c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
+| $48.99 | 98.0c | 99.5c | deportes_ganador |  | Will Panaitolikos Agrinio win on 2026-12-20? |
+| $49.03 | 97.3c | 98.8c | deportes_ganador |  | Will Riviera FC win on 2026-12-20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3945 | abiertas: 639 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3965 | abiertas: 627 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1824 | 98.98c | 99.01% | +0.04 pts | -0.41 a +0.49 | 18 |
-| clima_cierre | tocadas | 921 | 98.69c | 98.15% | -0.54 pts | -1.40 a +0.33 | 17 |
-| cripto_cierre | todas | 1453 | 98.81c | 99.93% | +1.13 pts | +0.98 a +1.27 | 1 |
-| cripto_cierre | tocadas | 1068 | 98.70c | 99.91% | +1.21 pts | +1.02 a +1.40 | 1 |
+| clima_cierre | todas | 1837 | 98.98c | 99.02% | +0.04 pts | -0.41 a +0.49 | 18 |
+| clima_cierre | tocadas | 928 | 98.69c | 98.17% | -0.52 pts | -1.38 a +0.33 | 17 |
+| cripto_cierre | todas | 1460 | 98.80c | 99.93% | +1.13 pts | +0.99 a +1.27 | 1 |
+| cripto_cierre | tocadas | 1070 | 98.69c | 99.91% | +1.21 pts | +1.02 a +1.40 | 1 |
 | deportes_ganador | todas | 235 | 98.39c | 99.57% | +1.18 pts | +0.35 a +2.01 | 1 |
 | deportes_ganador | tocadas | 178 | 98.27c | 100.00% | +1.73 pts | +1.63 a +1.84 | 0 |
 | otros_cierre | todas | 433 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.21 | 0 |
 | otros_cierre | tocadas | 294 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3945 | 98.87c | 99.49% | +0.63 pts | +0.41 a +0.85 | 20 |
-| TOTAL | tocadas | 2461 | 98.66c | 99.27% | +0.61 pts | +0.27 a +0.95 | 18 |
+| TOTAL | todas | 3965 | 98.87c | 99.50% | +0.63 pts | +0.41 a +0.85 | 20 |
+| TOTAL | tocadas | 2470 | 98.66c | 99.27% | +0.61 pts | +0.28 a +0.95 | 18 |
 
 Peores casos del registro sombra:
 
@@ -72,4 +72,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 44 operaciones cerradas en 9.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 44 operaciones cerradas en 9.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

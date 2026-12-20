@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 197.59,
+ "cash": 197.4131,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7916138-1797735779",
-   "id": "7916138",
-   "q": "Solana Up or Down - December 19, 10:00PM-10:05PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1584823",
-   "side": 1,
-   "token": "579837060170223789052497045237524416450031491005225166425444469633970077697",
-   "px": 0.992,
-   "tick": 0.001,
-   "mid": 0.9925,
-   "bid": 0.99,
-   "ask": 0.995,
-   "shares": 49.3833,
-   "cost": 48.9882,
-   "ts": 1797735779.685724,
-   "end_ts": 1797735900.0,
-   "hours": 0.03,
-   "liq": 1486
-  },
   {
    "oid": "6439061-1797746552",
    "id": "6439061",
@@ -170,6 +149,27 @@
    "end_ts": 1797829200.0,
    "hours": 13.96,
    "liq": 49411
+  },
+  {
+   "oid": "7807964-1797782507",
+   "id": "7807964",
+   "q": "Will Ethereum reach $2,200 December 14-20?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1558485",
+   "side": 1,
+   "token": "601404641827111385059974781070272738353642855683652386381284404150562455553",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.9965,
+   "bid": 0.994,
+   "ask": 0.999,
+   "shares": 49.3626,
+   "cost": 49.1651,
+   "ts": 1797782507.063588,
+   "end_ts": 1797829200.0,
+   "hours": 12.97,
+   "liq": 20858
   }
  ],
  "positions": [
@@ -344,7 +344,7 @@
    "hours": 9.94,
    "liq": 2845,
    "fill_ts": 1797735779.685724,
-   "mark": 0.9885,
+   "mark": 0.99,
    "stuck": false,
    "disputed": false
   },
@@ -369,7 +369,7 @@
    "hours": 11.95,
    "liq": 5216,
    "fill_ts": 1797760953.292146,
-   "mark": 0.9755,
+   "mark": 0.995,
    "stuck": false,
    "disputed": false
   },
@@ -394,7 +394,7 @@
    "hours": 6.46,
    "liq": 7012,
    "fill_ts": 1797764519.283931,
-   "mark": 0.972,
+   "mark": 0.9875,
    "stuck": false,
    "disputed": false
   }
@@ -4725,13 +4725,26 @@
    "placed": 2,
    "shadow_open": 639,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-20T16:02:25Z",
+   "equity": 983.3,
+   "cash": 197.41,
+   "orders": 8,
+   "positions": 9,
+   "closed": 44,
+   "scanned": 12606,
+   "candidates": 193,
+   "placed": 1,
+   "shadow_open": 627,
+   "shadow_closed": 20
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 368,
+  "placed": 369,
   "filled": 53,
-  "expired": 207,
+  "expired": 208,
   "touched_not_filled": 100
  },
  "shadow": [
@@ -5204,19 +5217,6 @@
    "touched": 0
   },
   {
-   "id": "7895726",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1047792233536433054240452734011915799542148359749841764242495244393590555137",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seoul (Incheon) be 0°C on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7895757",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5253,19 +5253,6 @@
    "ts": 1797681785,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Tel Aviv be 23°C or higher on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7895797",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1177538222191960619654204016015349216749722573277463588496392838384323659521",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Tokyo be 12°C on December 20?",
    "touched": 1
   },
   {
@@ -5646,19 +5633,6 @@
    "touched": 1
   },
   {
-   "id": "7895730",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1047792233536433054240452734011915799542148359749841764242495244393590556161",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seoul (Incheon) be 4°C on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7895736",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5773,32 +5747,6 @@
    "ts": 1797683708,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Tel Aviv be 22°C on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7895793",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1177538222191960619654204016015349216749722573277463588496392838384323658497",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Tokyo be 8°C on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7895798",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1177538222191960619654204016015349216749722573277463588496392838384323659777",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Tokyo be 13°C on December 20?",
    "touched": 1
   },
   {
@@ -6202,19 +6150,6 @@
    "ts": 1797683708,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Moscow be 2°C on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7895970",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1076425765379159474543153252140697444479533356506788937596792081757008562177",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Busan be 10°C on December 20?",
    "touched": 1
   },
   {
@@ -7102,19 +7037,6 @@
    "touched": 0
   },
   {
-   "id": "7895794",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1177538222191960619654204016015349216749722573277463588496392838384323658753",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797692590,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Tokyo be 9°C on December 20?",
-   "touched": 0
-  },
-  {
    "id": "7798020",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -7165,19 +7087,6 @@
    "end_ts": 1797768000,
    "q": "Will the highest temperature in London be 10°C on December 20?",
    "touched": 1
-  },
-  {
-   "id": "7895731",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1047792233536433054240452734011915799542148359749841764242495244393590556417",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seoul (Incheon) be 5°C on December 20?",
-   "touched": 0
   },
   {
    "id": "7895759",
@@ -8259,32 +8168,6 @@
    "touched": 1
   },
   {
-   "id": "7895969",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1076425765379159474543153252140697444479533356506788937596792081757008561921",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797706995,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Busan be 9°C on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7896137",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1196462935264736447302802856982888813796460465186574937263844412205798787585",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797706995,
-   "end_ts": 1797768000,
-   "q": "Will the lowest temperature in Tokyo be 8°C or higher on December 20?",
-   "touched": 0
-  },
-  {
    "id": "7896145",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8387,19 +8270,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
    "touched": 1
-  },
-  {
-   "id": "7896070",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1074433341888665950025254911433534529520186345086652955086253758350318634753",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797710623,
-   "end_ts": 1797768000,
-   "q": "Will the lowest temperature in Seoul (Incheon) be -3°C on December 20?",
-   "touched": 0
   },
   {
    "id": "7896143",
@@ -8672,19 +8542,6 @@
    "ts": 1797715618,
    "end_ts": 1797800700,
    "q": "Kenyon Sadiq: 2+ Touchdowns",
-   "touched": 0
-  },
-  {
-   "id": "7895796",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1177538222191960619654204016015349216749722573277463588496392838384323659264",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797717839,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Tokyo be 11°C on December 20?",
    "touched": 0
   },
   {
@@ -9065,97 +8922,6 @@
    "touched": 0
   },
   {
-   "id": "7914503",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "547740837282524727768248108065931021128292086070050517536827606338757459969",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797742800,
-   "q": "Solana Up or Down - December 19, 8:00PM-12:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7914506",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "879936620240560692785219195521870840633397784568473983436974750686951505921",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797742800,
-   "q": "XRP Up or Down - December 19, 8:00PM-12:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7916138",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "579837060170223789052497045237524416450031491005225166425444469633970077697",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797735900,
-   "q": "Solana Up or Down - December 19, 10:00PM-10:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7916140",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "774492304315753085198238315953802980951932636012239172139049053608979988481",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797735900,
-   "q": "XRP Up or Down - December 19, 10:00PM-10:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7916787",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "593123106032873169453736630075749536913163851251573376969026065722031210497",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797742800,
-   "q": "Will Bitcoin reach $48,000 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7916833",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "734475232565983139776814736341989483428710875898686970338042389469465673729",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797742800,
-   "q": "Will Ethereum reach $1,600 on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7916887",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "515944545940227166383245438446576259910573314621762065532386710635226857473",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797742800,
-   "q": "Will XRP dip to $0.75 on December 19?",
-   "touched": null
-  },
-  {
    "id": "7895807",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9166,20 +8932,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Hong Kong be 16°C on December 20?",
-   "touched": null
-  },
-  {
-   "id": "7895968",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1076425765379159474543153252140697444479533356506788937596792081757008561665",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Busan be 8°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7897418",
@@ -9192,7 +8945,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Austin be between 58°F and 59°F on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7897592",
@@ -9205,7 +8958,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Dallas be between 64°F and 65°F on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7898253",
@@ -9218,7 +8971,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Sao Paulo be 21°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7898254",
@@ -9231,7 +8984,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Sao Paulo be 22°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7898255",
@@ -9244,7 +8997,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Sao Paulo be 23°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7898256",
@@ -9257,7 +9010,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Sao Paulo be 24°C or higher on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7898371",
@@ -9270,7 +9023,7 @@
    "ts": 1797735779,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7626457",
@@ -9283,7 +9036,7 @@
    "ts": 1797735779,
    "end_ts": 1797816600,
    "q": "Stanford Cardinal vs. Ohio State Buckeyes (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7914494",
@@ -13040,6 +12793,110 @@
    "ts": 1797778926,
    "end_ts": 1797865200,
    "q": "Will \"Avengers: Doomsday\" score at least 90 on the Rotten Tomatoes Popcornmeter?",
+   "touched": null
+  },
+  {
+   "id": "7917297",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1238818939983508007126225831027863885117410801746458524410340569182097113857",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Ankara be 5°C on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7917640",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "959375168854847422216300529387791702623566127934504917647331720323099789825",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Helsinki be 8°C or higher on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7918959",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1280641127886325473632957293874352779766410378658875330022108714721286816257",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Dallas be between 62°F and 63°F on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7919010",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1124973743018686484411539255088499576349697132426141326713002295344570042625",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Austin be between 78°F and 79°F on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7919013",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1113266343276643036490965888670092358621583594823644172194032126854508314881",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Houston be between 62°F and 63°F on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7919019",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1113266343276643036490965888670092358621583594823644172194032126854508316417",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Houston be between 74°F and 75°F on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7919020",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1113266343276643036490965888670092358621583594823644172194032126854508316673",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Houston be between 76°F and 77°F on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7920050",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1067683657463150906864166844818182751732463425864911263721194303859466437377",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797782507,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Seattle be between 34°F and 35°F on December 21?",
    "touched": null
   }
  ]
