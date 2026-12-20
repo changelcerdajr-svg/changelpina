@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 9.7 de 28 | corridas: 234
-- Capital inicial: $1,000.00 | valor actual: $1,026.97 | P&L: $+26.97 (+2.70%)
-- Efectivo libre: $410.79 | en ordenes abiertas: $564.83 (11) | en posiciones: $51.35 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 9.7 de 28 | corridas: 235
+- Capital inicial: $1,000.00 | valor actual: $1,024.98 | P&L: $+24.98 (+2.50%)
+- Efectivo libre: $411.58 | en ordenes abiertas: $461.34 (9) | en posiciones: $154.05 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 338 colocadas, 40 llenadas, 131 tocadas sin llenarse (sorteo 30%), 156 expiradas
+- Ordenes virtuales: 341 colocadas, 42 llenadas, 132 tocadas sin llenarse (sorteo 30%), 158 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,26 +27,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.35 | 99.3c | 99.3c | deportes_previo |  | Portland State Vikings vs. Washington Huskies (W) |
+| $51.35 | 99.3c | 99.3c | deportes_previo |  | Spread: Elche CF (-3.5) |
+| $51.35 | 99.1c | 99.1c | deportes_previo |  | Spread: Levante UD (-3.5) |
+| $51.35 | 99.3c | 95.5c | deportes_previo |  | Portland State Vikings vs. Washington Huskies (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3875 | abiertas: 477 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 3956 | abiertas: 404 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1329 | 98.76c | 99.85% | +1.08 pts | +0.87 a +1.30 | 2 |
-| cripto_cierre | tocadas | 991 | 98.65c | 99.80% | +1.15 pts | +0.87 a +1.43 | 2 |
-| deportes_previo | todas | 2090 | 98.16c | 98.95% | +0.79 pts | +0.35 a +1.23 | 22 |
-| deportes_previo | tocadas | 1751 | 98.06c | 98.80% | +0.74 pts | +0.23 a +1.25 | 21 |
-| otros_cierre | todas | 443 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.21 | 0 |
-| otros_cierre | tocadas | 302 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.39 | 0 |
+| cripto_cierre | todas | 1379 | 98.77c | 99.85% | +1.08 pts | +0.88 a +1.29 | 2 |
+| cripto_cierre | tocadas | 1025 | 98.65c | 99.80% | +1.15 pts | +0.88 a +1.42 | 2 |
+| deportes_previo | todas | 2114 | 98.15c | 98.96% | +0.80 pts | +0.37 a +1.24 | 22 |
+| deportes_previo | tocadas | 1773 | 98.06c | 98.82% | +0.76 pts | +0.25 a +1.26 | 21 |
+| otros_cierre | todas | 450 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
+| otros_cierre | tocadas | 303 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.39 | 0 |
 | post_fin_95_97 | todas | 13 | 96.22c | 100.00% | +3.78 pts | +3.47 a +4.10 | 0 |
 | post_fin_95_97 | tocadas | 13 | 96.22c | 100.00% | +3.78 pts | +3.47 a +4.10 | 0 |
-| TOTAL | todas | 3875 | 98.44c | 99.38% | +0.94 pts | +0.69 a +1.19 | 24 |
-| TOTAL | tocadas | 3057 | 98.31c | 99.25% | +0.94 pts | +0.64 a +1.25 | 23 |
+| TOTAL | todas | 3956 | 98.44c | 99.39% | +0.95 pts | +0.71 a +1.19 | 24 |
+| TOTAL | tocadas | 3114 | 98.31c | 99.26% | +0.95 pts | +0.65 a +1.26 | 23 |
 
 Peores casos del registro sombra:
 

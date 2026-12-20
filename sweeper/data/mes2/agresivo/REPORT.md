@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 9.7 de 28 | corridas: 234
-- Capital inicial: $1,000.00 | valor actual: $653.44 | P&L: $-346.56 (-34.66%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 9.7 de 28 | corridas: 235
+- Capital inicial: $1,000.00 | valor actual: $653.45 | P&L: $-346.55 (-34.66%)
 - Efectivo libre: $458.56 | en ordenes abiertas: $0.00 (0) | en posiciones: $194.97 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 365 colocadas, 118 llenadas, 129 tocadas sin llenarse (sorteo 30%), 113 expiradas
@@ -38,29 +38,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $51.06 | 99.8c | 99.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
-| $73.51 | 99.7c | 99.8c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be between 300m and 340m? |
+| $73.51 | 99.7c | 99.9c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be between 300m and 340m? |
 | $34.57 | 99.2c | 99.2c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 12261 | abiertas: 2189 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 12400 | abiertas: 2050 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 3336 | 98.91c | 98.68% | -0.23 pts | -0.61 a +0.15 | 44 |
 | clima_cierre | tocadas | 3157 | 98.94c | 98.61% | -0.34 pts | -0.74 a +0.07 | 44 |
-| cripto_cierre | todas | 1763 | 98.62c | 99.09% | +0.47 pts | +0.03 a +0.91 | 16 |
-| cripto_cierre | tocadas | 1594 | 98.73c | 99.00% | +0.27 pts | -0.22 a +0.76 | 16 |
-| deportes_previo | todas | 5902 | 97.92c | 97.22% | -0.70 pts | -1.12 a -0.28 | 165 |
-| deportes_previo | tocadas | 5750 | 97.95c | 97.22% | -0.73 pts | -1.15 a -0.31 | 161 |
-| otros_cierre | todas | 1211 | 99.15c | 98.68% | -0.47 pts | -1.11 a +0.17 | 16 |
-| otros_cierre | tocadas | 1160 | 99.14c | 98.62% | -0.52 pts | -1.19 a +0.15 | 16 |
+| cripto_cierre | todas | 1852 | 98.64c | 98.97% | +0.34 pts | -0.12 a +0.79 | 19 |
+| cripto_cierre | tocadas | 1682 | 98.74c | 98.87% | +0.13 pts | -0.37 a +0.64 | 19 |
+| deportes_previo | todas | 5946 | 97.92c | 97.23% | -0.69 pts | -1.11 a -0.28 | 166 |
+| deportes_previo | tocadas | 5792 | 97.95c | 97.22% | -0.73 pts | -1.15 a -0.31 | 162 |
+| otros_cierre | todas | 1217 | 99.15c | 98.69% | -0.47 pts | -1.10 a +0.17 | 16 |
+| otros_cierre | tocadas | 1166 | 99.15c | 98.63% | -0.52 pts | -1.18 a +0.15 | 16 |
 | post_fin_90_97 | todas | 49 | 93.91c | 95.92% | +2.00 pts | -3.59 a +7.60 | 2 |
 | post_fin_90_97 | tocadas | 46 | 93.89c | 95.65% | +1.76 pts | -4.19 a +7.72 | 2 |
-| TOTAL | todas | 12261 | 98.40c | 98.03% | -0.37 pts | -0.61 a -0.13 | 243 |
-| TOTAL | tocadas | 11707 | 98.42c | 97.97% | -0.46 pts | -0.71 a -0.20 | 239 |
+| TOTAL | todas | 12400 | 98.40c | 98.02% | -0.38 pts | -0.63 a -0.14 | 247 |
+| TOTAL | tocadas | 11843 | 98.43c | 97.96% | -0.47 pts | -0.72 a -0.22 | 243 |
 
 Peores casos del registro sombra:
 
