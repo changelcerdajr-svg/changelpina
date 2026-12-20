@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.3 de 28 | corridas: 223
-- Capital inicial: $1,000.00 | valor actual: $979.67 | P&L: $-20.33 (-2.03%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.3 de 28 | corridas: 224
+- Capital inicial: $1,000.00 | valor actual: $980.44 | P&L: $-19.56 (-1.96%)
 - Efectivo libre: $246.29 | en ordenes abiertas: $391.71 (8) | en posiciones: $341.89 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 357 colocadas, 51 llenadas, 93 tocadas sin llenarse (sorteo 30%), 205 expiradas
@@ -29,32 +29,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $48.73 | 99.8c | 99.8c | otros_cierre |  | Will Dune 3 or Avengers: Doomsday gross more on their opening weekend? |
-| $48.76 | 97.7c | 96.5c | deportes_ganador |  | Will Charlton Athletic win on 2026-12-20? |
+| $48.76 | 97.7c | 97.7c | deportes_ganador |  | Will Charlton Athletic win on 2026-12-20? |
 | $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $48.95 | 99.3c | 98.8c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
-| $48.96 | 99.0c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
+| $48.95 | 99.3c | 99.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
+| $48.96 | 99.0c | 99.5c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
 | $48.96 | 99.2c | 98.9c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3869 | abiertas: 513 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3904 | abiertas: 480 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1764 | 98.97c | 98.98% | +0.01 pts | -0.46 a +0.47 | 18 |
-| clima_cierre | tocadas | 898 | 98.69c | 98.11% | -0.58 pts | -1.47 a +0.31 | 17 |
-| cripto_cierre | todas | 1443 | 98.81c | 99.93% | +1.12 pts | +0.98 a +1.27 | 1 |
+| clima_cierre | todas | 1796 | 98.97c | 99.00% | +0.02 pts | -0.43 a +0.48 | 18 |
+| clima_cierre | tocadas | 910 | 98.69c | 98.13% | -0.55 pts | -1.43 a +0.32 | 17 |
+| cripto_cierre | todas | 1444 | 98.81c | 99.93% | +1.12 pts | +0.98 a +1.27 | 1 |
 | cripto_cierre | tocadas | 1063 | 98.70c | 99.91% | +1.21 pts | +1.02 a +1.40 | 1 |
 | deportes_ganador | todas | 231 | 98.38c | 99.57% | +1.19 pts | +0.34 a +2.03 | 1 |
 | deportes_ganador | tocadas | 176 | 98.26c | 100.00% | +1.74 pts | +1.63 a +1.84 | 0 |
-| otros_cierre | todas | 431 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
-| otros_cierre | tocadas | 292 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3869 | 98.86c | 99.48% | +0.62 pts | +0.40 a +0.85 | 20 |
-| TOTAL | tocadas | 2429 | 98.66c | 99.26% | +0.60 pts | +0.26 a +0.94 | 18 |
+| otros_cierre | todas | 433 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.21 | 0 |
+| otros_cierre | tocadas | 294 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
+| TOTAL | todas | 3904 | 98.86c | 99.49% | +0.62 pts | +0.40 a +0.85 | 20 |
+| TOTAL | tocadas | 2443 | 98.66c | 99.26% | +0.60 pts | +0.27 a +0.94 | 18 |
 
 Peores casos del registro sombra:
 
