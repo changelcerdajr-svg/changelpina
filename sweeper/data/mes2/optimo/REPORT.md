@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.4 de 28 | corridas: 226
-- Capital inicial: $1,000.00 | valor actual: $980.69 | P&L: $-19.31 (-1.93%)
-- Efectivo libre: $246.07 | en ordenes abiertas: $342.94 (7) | en posiciones: $390.88 (9)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.4 de 28 | corridas: 227
+- Capital inicial: $1,000.00 | valor actual: $980.70 | P&L: $-19.30 (-1.93%)
+- Efectivo libre: $245.94 | en ordenes abiertas: $294.04 (6) | en posiciones: $439.91 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 359 colocadas, 52 llenadas, 94 tocadas sin llenarse (sorteo 30%), 206 expiradas
+- Ordenes virtuales: 361 colocadas, 53 llenadas, 95 tocadas sin llenarse (sorteo 30%), 207 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,12 +37,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.96 | 99.0c | 99.7c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
 | $48.96 | 99.2c | 98.9c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
 | $48.99 | 98.0c | 98.0c | deportes_ganador |  | Will Panaitolikos Agrinio win on 2026-12-20? |
+| $49.03 | 97.3c | 97.3c | deportes_ganador |  | Will Riviera FC win on 2026-12-20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3937 | abiertas: 469 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3937 | abiertas: 472 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
