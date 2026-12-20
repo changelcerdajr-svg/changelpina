@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 196.8514,
+ "cash": 196.8489,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -130,7 +130,7 @@
    "liq": 1377
   },
   {
-   "oid": "7625908-1797771710",
+   "oid": "7625908-1797773297",
    "id": "7625908",
    "q": "Southern Jaguars vs. California Golden Bears",
    "cat": "deportes",
@@ -143,12 +143,12 @@
    "mid": 0.9895,
    "bid": 0.98,
    "ask": 0.999,
-   "shares": 49.628,
-   "cost": 49.0821,
-   "ts": 1797771710.696851,
+   "shares": 49.6305,
+   "cost": 49.0846,
+   "ts": 1797773297.770008,
    "end_ts": 1797796800.0,
-   "hours": 6.97,
-   "liq": 14286
+   "hours": 6.53,
+   "liq": 14299
   }
  ],
  "positions": [
@@ -348,7 +348,7 @@
    "hours": 9.94,
    "liq": 2845,
    "fill_ts": 1797735779.685724,
-   "mark": 0.993,
+   "mark": 0.9935,
    "stuck": false,
    "disputed": false
   },
@@ -398,7 +398,7 @@
    "hours": 6.46,
    "liq": 7012,
    "fill_ts": 1797764519.283931,
-   "mark": 0.971,
+   "mark": 0.9715,
    "stuck": false,
    "disputed": false
   }
@@ -4660,14 +4660,27 @@
    "placed": 1,
    "shadow_open": 618,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-20T13:28:56Z",
+   "equity": 981.69,
+   "cash": 196.85,
+   "orders": 7,
+   "positions": 10,
+   "closed": 43,
+   "scanned": 12856,
+   "candidates": 165,
+   "placed": 1,
+   "shadow_open": 619,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 364,
+  "placed": 365,
   "filled": 53,
   "expired": 207,
-  "touched_not_filled": 97
+  "touched_not_filled": 98
  },
  "shadow": [
   {
@@ -8870,19 +8883,6 @@
    "touched": 1
   },
   {
-   "id": "7914490",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "679467725697960157545651754290704062574106397492824935757575193962754342912",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797728563,
-   "end_ts": 1797728700,
-   "q": "Hyperliquid Up or Down - December 19, 8:00PM-8:05PM ET",
-   "touched": null
-  },
-  {
    "id": "7895496",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8893,7 +8893,7 @@
    "ts": 1797728563,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Warsaw be 14°C or higher on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7895708",
@@ -8906,20 +8906,7 @@
    "ts": 1797728563,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in London be 9°C on December 20?",
-   "touched": null
-  },
-  {
-   "id": "7895753",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1295541665400068791940626644712622085049833500063382718449370078840700798721",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797728563,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Wellington be 21°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7798024",
@@ -8932,7 +8919,7 @@
    "ts": 1797728563,
    "end_ts": 1797778800,
    "q": "Will US gas hit $3.46 (High) the week of December 14?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7747106",
@@ -8945,7 +8932,7 @@
    "ts": 1797728563,
    "end_ts": 1797811140,
    "q": "Will there be 3 earthquakes of 6.5 or above magnitude worldwide?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7747132",
@@ -8958,7 +8945,7 @@
    "ts": 1797728563,
    "end_ts": 1797811140,
    "q": "Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7747135",
@@ -8971,7 +8958,7 @@
    "ts": 1797728563,
    "end_ts": 1797811140,
    "q": "Will there be 7 earthquakes of 5.5 or above magnitude worldwide?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7491739",
@@ -12702,6 +12689,45 @@
    "ts": 1797771710,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Mexico City be 26°C or higher on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7917771",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1038754457261319998070137660088987048263704746222247318129615251557241062145",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797773297,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Karachi be 24°C on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7917823",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "972022725269690373021717642821510466042225664423505775414815803596181866497",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797773297,
+   "end_ts": 1797854400,
+   "q": "Will the lowest temperature in Hong Kong be 14°C on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7918976",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "940224218257305804062304453766472880498954160554118645471608605845946894337",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797773297,
+   "end_ts": 1797854400,
+   "q": "Will the highest temperature in Atlanta be between 66°F and 67°F on December 21?",
    "touched": null
   }
  ]
