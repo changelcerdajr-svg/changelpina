@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.2 de 28 | corridas: 219
-- Capital inicial: $1,000.00 | valor actual: $980.03 | P&L: $-19.97 (-2.00%)
-- Efectivo libre: $197.53 | en ordenes abiertas: $391.26 (8) | en posiciones: $390.85 (9)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.2 de 28 | corridas: 220
+- Capital inicial: $1,000.00 | valor actual: $980.02 | P&L: $-19.98 (-2.00%)
+- Efectivo libre: $246.54 | en ordenes abiertas: $342.25 (7) | en posiciones: $390.85 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 354 colocadas, 51 llenadas, 92 tocadas sin llenarse (sorteo 30%), 203 expiradas
+- Ordenes virtuales: 354 colocadas, 51 llenadas, 93 tocadas sin llenarse (sorteo 30%), 203 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,17 +32,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.96 | 99.5c | 99.8c | cripto_cierre |  | Will Bitcoin reach $50,000 on December 19? |
 | $48.76 | 97.7c | 97.2c | deportes_ganador |  | Will Charlton Athletic win on 2026-12-20? |
 | $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
-| $42.23 | 98.2c | 99.2c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
+| $42.23 | 98.2c | 99.5c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $48.95 | 99.3c | 99.5c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
-| $48.96 | 99.0c | 99.2c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
+| $48.95 | 99.3c | 99.2c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
+| $48.96 | 99.0c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
 | $48.96 | 99.2c | 98.9c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3794 | abiertas: 507 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3794 | abiertas: 554 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
