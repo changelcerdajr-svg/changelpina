@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 36.4 de 28 | corridas: 890
-- Capital inicial: $1,000.00 | valor actual: $1,096.17 | P&L: $+96.17 (+9.62%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 36.4 de 28 | corridas: 891
+- Capital inicial: $1,000.00 | valor actual: $1,096.78 | P&L: $+96.78 (+9.68%)
 - Efectivo libre: $881.01 | en ordenes abiertas: $0.00 (0) | en posiciones: $221.83 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $221.83 en 3 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -36,7 +36,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $106.29 | 99.8c | 99.9c | otros_cierre | si | Will Sadie Sink be the #1 searched actor on Google this year? |
 | $87.92 | 97.9c | 97.1c | otros_cierre | si | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
-| $27.61 | 98.3c | 76.9c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $27.61 | 98.3c | 79.1c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
@@ -74,4 +74,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.62% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+Positivo en papel: edge +0.25 pts por dolar invertido y +9.68% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
