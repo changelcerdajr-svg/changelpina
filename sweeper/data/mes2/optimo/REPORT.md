@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.7 de 28 | corridas: 235
-- Capital inicial: $1,000.00 | valor actual: $983.87 | P&L: $-16.13 (-1.61%)
-- Efectivo libre: $198.11 | en ordenes abiertas: $441.76 (9) | en posiciones: $342.16 (8)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.8 de 28 | corridas: 236
+- Capital inicial: $1,000.00 | valor actual: $983.85 | P&L: $-16.15 (-1.62%)
+- Efectivo libre: $197.71 | en ordenes abiertas: $442.16 (9) | en posiciones: $342.16 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 371 colocadas, 53 llenadas, 101 tocadas sin llenarse (sorteo 30%), 208 expiradas
+- Ordenes virtuales: 374 colocadas, 53 llenadas, 102 tocadas sin llenarse (sorteo 30%), 210 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,14 +34,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
 | $48.95 | 99.3c | 99.1c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
 | $48.96 | 99.0c | 99.9c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
-| $48.96 | 99.2c | 99.7c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
+| $48.96 | 99.2c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
 | $49.03 | 97.3c | 98.8c | deportes_ganador |  | Will Riviera FC win on 2026-12-20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4072 | abiertas: 589 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4072 | abiertas: 592 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -71,4 +71,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 45 operaciones cerradas en 9.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 45 operaciones cerradas en 9.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 411.584,
+ "cash": 411.5775,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7918717-1797748128",
-   "id": "7918717",
-   "q": "Ethereum Up or Down - December 20, 1:15AM-1:30AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1585680",
-   "side": 0,
-   "token": "557152376941175688819897198258819264467261536992697470103793926124488097792",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.993,
-   "ask": 0.999,
-   "shares": 51.5547,
-   "cost": 51.3484,
-   "ts": 1797748128.561778,
-   "end_ts": 1797748200.0,
-   "hours": 0.02,
-   "liq": 3862
-  },
   {
    "oid": "6439060-1797760874",
    "id": "6439060",
@@ -191,6 +170,27 @@
    "end_ts": 1797829200.0,
    "hours": 10.98,
    "liq": 51026
+  },
+  {
+   "oid": "7807992-1797791472",
+   "id": "7807992",
+   "q": "Will Ethereum reach $1,700 December 14-20?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1558485",
+   "side": 1,
+   "token": "737277775167065582074514319905692430848020425629846310255403652521280929793",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.9825,
+   "bid": 0.976,
+   "ask": 0.989,
+   "shares": 52.2962,
+   "cost": 51.3549,
+   "ts": 1797791472.05093,
+   "end_ts": 1797829200.0,
+   "hours": 10.48,
+   "liq": 24554
   }
  ],
  "positions": [
@@ -215,7 +215,7 @@
    "hours": 6.98,
    "liq": 1844,
    "fill_ts": 1797786089.806497,
-   "mark": 0.9545,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   },
@@ -240,7 +240,9 @@
    "hours": 6.48,
    "liq": 8133,
    "fill_ts": 1797789670.379581,
-   "mark": 0.993
+   "mark": 0.993,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7777081-1797764471",
@@ -263,7 +265,9 @@
    "hours": 6.48,
    "liq": 21701,
    "fill_ts": 1797789670.379581,
-   "mark": 0.991
+   "mark": 0.991,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -4483,13 +4487,26 @@
    "placed": 3,
    "shadow_open": 404,
    "shadow_closed": 81
+  },
+  {
+   "ts": "2026-12-20T18:31:48Z",
+   "equity": 1027.1,
+   "cash": 411.58,
+   "orders": 9,
+   "positions": 3,
+   "closed": 39,
+   "scanned": 11754,
+   "candidates": 118,
+   "placed": 1,
+   "shadow_open": 379,
+   "shadow_closed": 26
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 341,
+  "placed": 342,
   "filled": 42,
-  "expired": 158,
+  "expired": 159,
   "touched_not_filled": 132
  },
  "shadow": [
@@ -4725,19 +4742,6 @@
    "ts": 1797678073,
    "end_ts": 1797786000,
    "q": "Genoa CFC vs. Udinese Calcio: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7776543",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "817744445611534773409042503637887365312739028971963356171931935541601239041",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797678073,
-   "end_ts": 1797786000,
-   "q": "Genoa CFC vs. Udinese Calcio: 1st Half O/U 3.5",
    "touched": 1
   },
   {
@@ -5443,32 +5447,6 @@
    "touched": 1
   },
   {
-   "id": "7881204",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "808030802407955455347185385161245495927834845245000035674514405899043340289",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797702040,
-   "end_ts": 1797782400,
-   "q": "Spread: Çaykur Rizespor (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7881211",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "667903425576623443324676482143208609172660244194527027077735474825128837120",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797702040,
-   "end_ts": 1797782400,
-   "q": "Beşiktaş JK vs. Çaykur Rizespor: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "6765409",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5492,19 +5470,6 @@
    "ts": 1797710467,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "touched": 1
-  },
-  {
-   "id": "7924711",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "847997570038480271379276148295323866250920118855406048797112445698870083585",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797710467,
-   "end_ts": 1797781500,
-   "q": "Spread: Go Ahead Eagles (-2.5)",
    "touched": 1
   },
   {
@@ -5833,32 +5798,6 @@
    "touched": 0
   },
   {
-   "id": "7866337",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1224731195670437261750719282531637903993231010835529037144470801987384902145",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797732070,
-   "end_ts": 1797781500,
-   "q": "Go Ahead Eagles vs. AFC Ajax: Neither team to score first?",
-   "touched": 1
-  },
-  {
-   "id": "7924719",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "888282422480167002371400953780760323153717125922100392664744893182921146368",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797732070,
-   "end_ts": 1797781500,
-   "q": "Go Ahead Eagles vs. AFC Ajax: O/U 0.5",
-   "touched": 1
-  },
-  {
    "id": "7777030",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5950,19 +5889,6 @@
    "touched": 1
   },
   {
-   "id": "7775716",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "583864097145998325813904040478536131469526194566886304846243744547195584513",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797739289,
-   "end_ts": 1797784200,
-   "q": "Arsenal FC vs. Manchester United FC: 1st Half O/U 4.5",
-   "touched": 1
-  },
-  {
    "id": "7625918",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6015,32 +5941,6 @@
    "touched": 1
   },
   {
-   "id": "7791498",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "560543897709070405541567827101027964120751042687661669482157923268498030593",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797780600,
-   "q": "Spread: CD Nacional (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7791509",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "602858036355733475610826684800584552701475446963313547642021659878541492225",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797780600,
-   "q": "CD Nacional vs. Moreirense FC: O/U 5.5",
-   "touched": 1
-  },
-  {
    "id": "7800065",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6051,32 +5951,6 @@
    "ts": 1797742870,
    "end_ts": 1797784200,
    "q": "Calcio Lecco 1912 vs. AC Renate: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7811669",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "585470581891222569813387430748959969271534642287584398521926558037898690561",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797780600,
-   "q": "Spread: Servette Geneva (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7811684",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "775927275907980945947329301843981272205287259845731129754157131818923458561",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797780600,
-   "q": "Servette Geneva vs. Young Boys Bern: O/U 7.5",
    "touched": 1
   },
   {
@@ -6116,58 +5990,6 @@
    "ts": 1797742870,
    "end_ts": 1797784200,
    "q": "OFI Crete vs. PAE PS Kalamata: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7815134",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "578043724943533266845211119725123659234651770332428484478515535765049442305",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797780600,
-   "q": "Spread: TSV Havelse (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7815141",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "676756943435552971294211061464926597086627454093105501567018534986150051840",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797780600,
-   "q": "SC Verl vs. TSV Havelse: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7815719",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "876923257663485074995893644450298915456389454705709115898366458921291350017",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797782400,
-   "q": "Spread: Aldershot Town FC (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7815728",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "607364365499000719550659408321528764140180191115103998137543020153189433344",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797782400,
-   "q": "Carlisle United FC vs. Aldershot Town FC: O/U 0.5",
    "touched": 1
   },
   {
@@ -6236,19 +6058,6 @@
    "touched": 1
   },
   {
-   "id": "7881218",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "560911332162932868841588530556778213986844060979248134012048869870637416449",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797782400,
-   "q": "Beşiktaş JK vs. Çaykur Rizespor: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7919593",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6259,19 +6068,6 @@
    "ts": 1797742870,
    "end_ts": 1797782400,
    "q": "Colombe Sportive Du Dja Et Lobo vs. Orlando Pirates FC: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7924726",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "847044434827978630256545721322877761842319349659489063033891349357519699969",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797781500,
-   "q": "Go Ahead Eagles vs. AFC Ajax: O/U 7.5",
    "touched": 1
   },
   {
@@ -7367,123 +7163,6 @@
    "touched": 0
   },
   {
-   "id": "7918717",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "557152376941175688819897198258819264467261536992697470103793926124488097792",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797748200,
-   "q": "Ethereum Up or Down - December 20, 1:15AM-1:30AM ET",
-   "touched": null
-  },
-  {
-   "id": "7918794",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "822019299303425431382310838062444956658495382120861159264654490968103321600",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797748200,
-   "q": "Solana Up or Down - December 20, 1:25AM-1:30AM ET",
-   "touched": null
-  },
-  {
-   "id": "7918796",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "792808178257007911857066389297538932357838933974945453167538553961970663424",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797748200,
-   "q": "Bitcoin Up or Down - December 20, 1:25AM-1:30AM ET",
-   "touched": null
-  },
-  {
-   "id": "7767207",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "856879151440792085991960592426172466346139508693170110312357195543864147969",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797771600,
-   "q": "Rayo Vallecano de Madrid vs. Málaga CF: Rayo Vallecano de Madrid 1st Half O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "7771368",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "491376002756530125412536241581992304352208280822090899197467561211633598465",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797775200,
-   "q": "Venezia FC vs. AC Monza: Venezia FC O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7796804",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "693236420181452948072869472422312858061343688476806184864063057304404099073",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797773400,
-   "q": "Perugia Calcio Spa vs. Atalanta BC U23: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7796841",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "792284989487676164252813122030618348685469887392179336821322248112301932545",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797773400,
-   "q": "Union Brescia vs. AC Lumezzane: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7796920",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "690796050633269684423851021063826389480448543898169901931002582593316061185",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797773400,
-   "q": "Pro Vercelli 1892 vs. US Albinoleffe: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7797071",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "766227868689688151873630680806140975702348827530227809226455978015631343617",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797748128,
-   "end_ts": 1797773400,
-   "q": "Spread: US Folgore Caratese (-2.5)",
-   "touched": null
-  },
-  {
    "id": "7931348",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7494,7 +7173,7 @@
    "ts": 1797748128,
    "end_ts": 1797800400,
    "q": "Spread: Grizzlies (-30.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7931601",
@@ -7507,7 +7186,7 @@
    "ts": 1797748128,
    "end_ts": 1797798600,
    "q": "Spread: Raptors (-18.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7931605",
@@ -7520,7 +7199,7 @@
    "ts": 1797748128,
    "end_ts": 1797811200,
    "q": "Spread: Pelicans (-15.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935541",
@@ -7533,7 +7212,7 @@
    "ts": 1797748128,
    "end_ts": 1797829200,
    "q": "Will Ethereum reach $1,750 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935551",
@@ -7546,7 +7225,7 @@
    "ts": 1797748128,
    "end_ts": 1797829200,
    "q": "Will Ethereum dip to $1,250 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935552",
@@ -7559,7 +7238,7 @@
    "ts": 1797748128,
    "end_ts": 1797829200,
    "q": "Will Ethereum dip to $1,200 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7771419",
@@ -9743,6 +9422,19 @@
    "ts": 1797789670,
    "end_ts": 1797886800,
    "q": "Norfolk State Spartans vs. North Carolina Tar Heels (W)",
+   "touched": null
+  },
+  {
+   "id": "7651107",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "874799024339230935605015226467147907596024508391135682601497078468173627393",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797791472,
+   "end_ts": 1797897600,
+   "q": "Cleveland State Vikings vs. Pittsburgh Panthers",
    "touched": null
   }
  ]
