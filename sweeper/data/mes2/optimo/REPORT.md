@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.0 de 28 | corridas: 216
-- Capital inicial: $1,000.00 | valor actual: $979.13 | P&L: $-20.87 (-2.09%)
-- Efectivo libre: $197.89 | en ordenes abiertas: $537.24 (11) | en posiciones: $243.96 (6)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.1 de 28 | corridas: 217
+- Capital inicial: $1,000.00 | valor actual: $979.27 | P&L: $-20.73 (-2.07%)
+- Efectivo libre: $197.29 | en ordenes abiertas: $488.89 (10) | en posiciones: $292.92 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 345 colocadas, 47 llenadas, 85 tocadas sin llenarse (sorteo 30%), 202 expiradas
+- Ordenes virtuales: 350 colocadas, 48 llenadas, 89 tocadas sin llenarse (sorteo 30%), 203 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,30 +29,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $48.73 | 99.8c | 99.8c | otros_cierre |  | Will Dune 3 or Avengers: Doomsday gross more on their opening weekend? |
-| $48.76 | 97.7c | 96.9c | deportes_ganador |  | Will Charlton Athletic win on 2026-12-20? |
-| $48.68 | 99.8c | 99.5c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
+| $48.96 | 98.9c | 98.9c | cripto_cierre |  | Hyperliquid Up or Down - December 19, 8:00PM-8:05PM ET |
+| $48.76 | 97.7c | 96.8c | deportes_ganador |  | Will Charlton Athletic win on 2026-12-20? |
+| $48.68 | 99.8c | 99.7c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
 | $42.23 | 98.2c | 99.6c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.5c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $48.95 | 99.3c | 99.3c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
+| $48.95 | 99.3c | 99.5c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3770 | abiertas: 503 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3776 | abiertas: 502 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 1726 | 98.97c | 98.96% | -0.02 pts | -0.49 a +0.46 | 18 |
 | clima_cierre | tocadas | 876 | 98.68c | 98.06% | -0.62 pts | -1.53 a +0.28 | 17 |
-| cripto_cierre | todas | 1393 | 98.81c | 99.93% | +1.12 pts | +0.97 a +1.27 | 1 |
-| cripto_cierre | tocadas | 1027 | 98.70c | 99.90% | +1.20 pts | +1.01 a +1.40 | 1 |
-| deportes_ganador | todas | 222 | 98.37c | 99.55% | +1.18 pts | +0.30 a +2.06 | 1 |
-| deportes_ganador | tocadas | 168 | 98.25c | 100.00% | +1.75 pts | +1.64 a +1.86 | 0 |
+| cripto_cierre | todas | 1395 | 98.81c | 99.93% | +1.12 pts | +0.97 a +1.27 | 1 |
+| cripto_cierre | tocadas | 1029 | 98.70c | 99.90% | +1.21 pts | +1.01 a +1.40 | 1 |
+| deportes_ganador | todas | 226 | 98.38c | 99.56% | +1.18 pts | +0.31 a +2.04 | 1 |
+| deportes_ganador | tocadas | 172 | 98.26c | 100.00% | +1.74 pts | +1.63 a +1.85 | 0 |
 | otros_cierre | todas | 429 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 292 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3770 | 98.86c | 99.47% | +0.61 pts | +0.38 a +0.84 | 20 |
-| TOTAL | tocadas | 2363 | 98.66c | 99.24% | +0.58 pts | +0.23 a +0.93 | 18 |
+| TOTAL | todas | 3776 | 98.86c | 99.47% | +0.61 pts | +0.38 a +0.84 | 20 |
+| TOTAL | tocadas | 2369 | 98.66c | 99.24% | +0.58 pts | +0.23 a +0.93 | 18 |
 
 Peores casos del registro sombra:
 
@@ -69,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 41 operaciones cerradas en 9.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 41 operaciones cerradas en 9.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
