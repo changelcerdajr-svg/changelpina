@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 413.1559,
+ "cash": 361.7111,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -191,6 +191,27 @@
    "end_ts": 1797829200.0,
    "hours": 6.98,
    "liq": 22246
+  },
+  {
+   "oid": "7898374-1797805773",
+   "id": "7898374",
+   "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 20?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1581550",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834487553",
+   "px": 0.963,
+   "tick": 0.001,
+   "mid": 0.963,
+   "bid": 0.957,
+   "ask": 0.969,
+   "shares": 53.4214,
+   "cost": 51.4448,
+   "ts": 1797805773.379309,
+   "end_ts": 1797768000.0,
+   "hours": -10.49,
+   "liq": 2269
   }
  ],
  "positions": [
@@ -240,7 +261,7 @@
    "hours": 6.98,
    "liq": 13115,
    "fill_ts": 1797798656.624257,
-   "mark": 0.9675,
+   "mark": 0.974,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +286,9 @@
    "hours": 11.48,
    "liq": 2326,
    "fill_ts": 1797804079.157357,
-   "mark": 0.97
+   "mark": 0.9705,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -4638,11 +4661,24 @@
    "placed": 2,
    "shadow_open": 336,
    "shadow_closed": 17
+  },
+  {
+   "ts": "2026-12-20T22:30:06Z",
+   "equity": 1028.9,
+   "cash": 361.71,
+   "orders": 10,
+   "positions": 3,
+   "closed": 42,
+   "scanned": 10460,
+   "candidates": 130,
+   "placed": 1,
+   "shadow_open": 323,
+   "shadow_closed": 18
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 347,
+  "placed": 348,
   "filled": 45,
   "expired": 160,
   "touched_not_filled": 133
@@ -4909,19 +4945,6 @@
    "touched": 1
   },
   {
-   "id": "7626181",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "512533006514123804748517926370691229717317539454027098583041423157411971073",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797789600,
-   "q": "Chattanooga Mocs vs. Alabama Crimson Tide (W)",
-   "touched": 1
-  },
-  {
    "id": "1087104",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -4974,71 +4997,6 @@
    "touched": 1
   },
   {
-   "id": "7780127",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "795908348532854419443401373166122638610736211888792790162449088177705582593",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797688875,
-   "end_ts": 1797796800,
-   "q": "Spread: RC Deportivo A Coruña (-1.5)",
-   "touched": 0
-  },
-  {
-   "id": "7780137",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "624870925580263289286015343960976372520659065481676366627174850332429647872",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797688875,
-   "end_ts": 1797796800,
-   "q": "RC Deportivo A Coruña vs. Real Madrid CF: O/U 0.5",
-   "touched": 1
-  },
-  {
-   "id": "7780437",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "597906756143673447556154808597497294625834210782081706929625999611481030657",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797688875,
-   "end_ts": 1797795900,
-   "q": "Spread: Atalanta BC (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7780443",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "542498453760940336211475206730882427914821281051547840939083644329380544513",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797688875,
-   "end_ts": 1797796800,
-   "q": "1st Half Spread: RC Deportivo A Coruña (-1.5)",
-   "touched": 1
-  },
-  {
-   "id": "7780454",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "771289324525496785584441683778155661266261927374774891282048061217943060481",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797688875,
-   "end_ts": 1797795900,
-   "q": "Atalanta BC vs. SSC Napoli: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7511045",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5052,19 +5010,6 @@
    "touched": 1
   },
   {
-   "id": "7780641",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "1240147046511125577347267036288239198435963939933028773168626686044183462401",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797692476,
-   "end_ts": 1797796800,
-   "q": "RC Deportivo A Coruña vs. Real Madrid CF: Neither team to score first?",
-   "touched": 1
-  },
-  {
    "id": "7626428",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5075,19 +5020,6 @@
    "ts": 1797696067,
    "end_ts": 1797804000,
    "q": "Texas A&M-Corpus Christi Islanders vs. Fresno State Bulldogs (W)",
-   "touched": 1
-  },
-  {
-   "id": "7780144",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "813845286581100097111303826018710384065161197761016184388514004065100759041",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797696067,
-   "end_ts": 1797796800,
-   "q": "RC Deportivo A Coruña vs. Real Madrid CF: O/U 7.5",
    "touched": 1
   },
   {
@@ -5221,19 +5153,6 @@
    "touched": 1
   },
   {
-   "id": "7626290",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "685635171402448132133036898886525219707038565138077687023657320356916494337",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797714070,
-   "end_ts": 1797789600,
-   "q": "Maryland Eastern Shore Hawks vs. George Mason Patriots (W)",
-   "touched": 0
-  },
-  {
    "id": "7626427",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5349,19 +5268,6 @@
    "end_ts": 1797811200,
    "q": "Nashville Predators vs. New Jersey Devils: O/U 2.5",
    "touched": 1
-  },
-  {
-   "id": "7887190",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "705398526770891556180617511484287771856031369568918338399046154886087442433",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797724875,
-   "end_ts": 1797796800,
-   "q": "CD Castellón vs. Granada CF: O/U 6.5",
-   "touched": 0
   },
   {
    "id": "7747132",
@@ -5543,19 +5449,6 @@
    "ts": 1797739289,
    "end_ts": 1797800400,
    "q": "Marist Red Foxes vs. Tennessee Volunteers",
-   "touched": 1
-  },
-  {
-   "id": "7780145",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "600577585019860268551393571317996698854758160774746895741345321652259389441",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797739289,
-   "end_ts": 1797796800,
-   "q": "RC Deportivo A Coruña vs. Real Madrid CF: O/U 8.5",
    "touched": 1
   },
   {
@@ -6729,84 +6622,6 @@
    "touched": 1
   },
   {
-   "id": "7780129",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "672717625051856485339840624718793763577448731611584058060648865407956942849",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797796800,
-   "q": "Spread: RC Deportivo A Coruña (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7780455",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "707156473086127854460467869928744099173125066273834065208697130066334711809",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797795900,
-   "q": "Atalanta BC vs. SSC Napoli: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7887177",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "719218642166602626021084580104373540729576402253301732610483863879432536065",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797796800,
-   "q": "Spread: Granada CF (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7887191",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "456285498194551299202998273315371240196026716914570596557321709915547369473",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797796800,
-   "q": "CD Castellón vs. Granada CF: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7930615",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "808273185859482076064476982151889683862091108751031848883670175083697012737",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797795000,
-   "q": "Spread: UE Sant Andreu (-2.5)",
-   "touched": 1
-  },
-  {
-   "id": "7930628",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "825493955373299225505828392449301556703492693219375523529170061518136410113",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797795000,
-   "q": "Villarreal CF B vs. UE Sant Andreu: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7872642",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7077,19 +6892,6 @@
    "ts": 1797757273,
    "end_ts": 1797829200,
    "q": "Will XRP dip to $0.55 on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7780462",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "641530724195252232084824356356016356780541266137914957323163340531520503809",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797760874,
-   "end_ts": 1797795900,
-   "q": "Atalanta BC vs. SSC Napoli: 1st Half O/U 4.5",
    "touched": 1
   },
   {
@@ -9014,6 +8816,71 @@
    "ts": 1797804079,
    "end_ts": 1797879600,
    "q": "Washington Capitals vs. Toronto Maple Leafs: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7898374",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1030545968388085825982500452597365078759047990072814294912653571552834487553",
+   "px": 0.963,
+   "tick": 0.001,
+   "ts": 1797805773,
+   "end_ts": 1797768000,
+   "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7801778",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "582332968929612638911212676036515198673009774605349133744017887441813766144",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797805773,
+   "end_ts": 1797829199,
+   "q": "Theophilous Kpakpo Allotey vs. Charlie Edwards",
+   "touched": null
+  },
+  {
+   "id": "7807935",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "609631955523528523949291626693143540748285467565607428129607820571645575169",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797805773,
+   "end_ts": 1797829200,
+   "q": "Will Bitcoin dip to $36,000 December 14-20?",
+   "touched": null
+  },
+  {
+   "id": "7743328",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "657963876320502462159362431800024001902461066528298190359315065824094453760",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797805773,
+   "end_ts": 1797847200,
+   "q": "UTR: Mihai Alexandru Coman vs. Karim Al-Amin",
+   "touched": null
+  },
+  {
+   "id": "7819145",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "591257710782550603256176134191566874592699693169590807160007832556319801345",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797805773,
+   "end_ts": 1797872400,
+   "q": "Will the price of Solana be above $65 on December 21?",
    "touched": null
   }
  ]

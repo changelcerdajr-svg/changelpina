@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.9 de 28 | corridas: 240
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.9 de 28 | corridas: 241
 - Capital inicial: $1,000.00 | valor actual: $984.45 | P&L: $-15.55 (-1.55%)
 - Efectivo libre: $198.74 | en ordenes abiertas: $491.53 (10) | en posiciones: $293.13 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -40,7 +40,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4106 | abiertas: 597 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4108 | abiertas: 599 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -48,12 +48,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 972 | 98.70c | 98.15% | -0.55 pts | -1.40 a +0.29 | 18 |
 | cripto_cierre | todas | 1519 | 98.81c | 99.93% | +1.13 pts | +0.99 a +1.26 | 1 |
 | cripto_cierre | tocadas | 1099 | 98.69c | 99.91% | +1.22 pts | +1.03 a +1.40 | 1 |
-| deportes_ganador | todas | 248 | 98.38c | 99.60% | +1.21 pts | +0.43 a +2.00 | 1 |
-| deportes_ganador | tocadas | 185 | 98.24c | 100.00% | +1.76 pts | +1.65 a +1.86 | 0 |
+| deportes_ganador | todas | 250 | 98.38c | 99.20% | +0.82 pts | -0.29 a +1.93 | 2 |
+| deportes_ganador | tocadas | 186 | 98.25c | 99.46% | +1.22 pts | +0.15 a +2.28 | 1 |
 | otros_cierre | todas | 441 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 296 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 4106 | 98.87c | 99.49% | +0.62 pts | +0.40 a +0.84 | 21 |
-| TOTAL | tocadas | 2552 | 98.66c | 99.26% | +0.59 pts | +0.26 a +0.93 | 19 |
+| TOTAL | todas | 4108 | 98.87c | 99.46% | +0.60 pts | +0.38 a +0.82 | 22 |
+| TOTAL | tocadas | 2553 | 98.66c | 99.22% | +0.56 pts | +0.21 a +0.90 | 20 |
 
 Peores casos del registro sombra:
 
@@ -62,11 +62,11 @@ Peores casos del registro sombra:
 - 99.2c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Shanghai be 9°C on December 17?
 - 98.9c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Guangzhou be 10°C on December 20?
 - 98.7c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Lucknow be 19°C on December 14?
+- 98.7c -> pago 0.0 | deportes_ganador | tocada | Chattanooga Mocs vs. Alabama Crimson Tide (W)
 - 98.5c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Wellington be 24°C on December 12?
 - 98.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Karachi be 28°C on December 11?
 - 98.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Seoul (Incheon) be 7°C on December 18?
 - 98.3c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Munich be 2°C on December 18?
-- 98.2c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Buenos Aires be 32°C on December 17?
 
 ## Veredicto
 
