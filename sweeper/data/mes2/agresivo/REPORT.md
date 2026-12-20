@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 9.3 de 28 | corridas: 224
-- Capital inicial: $1,000.00 | valor actual: $735.14 | P&L: $-264.86 (-26.49%)
-- Efectivo libre: $-0.00 | en ordenes abiertas: $389.82 (9) | en posiciones: $345.28 (6)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 9.4 de 28 | corridas: 225
+- Capital inicial: $1,000.00 | valor actual: $726.85 | P&L: $-273.15 (-27.31%)
+- Efectivo libre: $0.00 | en ordenes abiertas: $281.73 (6) | en posiciones: $453.36 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 359 colocadas, 114 llenadas, 123 tocadas sin llenarse (sorteo 30%), 113 expiradas
+- Ordenes virtuales: 361 colocadas, 116 llenadas, 126 tocadas sin llenarse (sorteo 30%), 113 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,30 +35,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $73.16 | 99.7c | 100.0c | deportes_previo |  | Anthony Cacace vs. Nick Ball |
 | $72.01 | 99.9c | 100.0c | deportes_previo |  | Henry Turner vs. Tyrone Mckenna |
-| $73.38 | 97.9c | 97.9c | deportes_previo |  | Spread: Arema FC (-2.5) |
-| $39.83 | 97.6c | 97.6c | deportes_previo |  | Arema FC vs. Persib Bandung: O/U 6.5 |
+| $73.38 | 97.9c | 95.2c | deportes_previo |  | Spread: Arema FC (-2.5) |
+| $39.83 | 97.6c | 82.3c | deportes_previo |  | Arema FC vs. Persib Bandung: O/U 6.5 |
 | $51.06 | 99.8c | 99.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
+| $73.51 | 99.7c | 99.7c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be between 300m and 340m? |
+| $34.57 | 99.2c | 99.2c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 11848 | abiertas: 2505 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 11897 | abiertas: 2524 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3179 | 98.91c | 98.65% | -0.26 pts | -0.65 a +0.14 | 43 |
-| clima_cierre | tocadas | 3004 | 98.94c | 98.57% | -0.37 pts | -0.79 a +0.05 | 43 |
-| cripto_cierre | todas | 1758 | 98.63c | 99.09% | +0.46 pts | +0.02 a +0.91 | 16 |
-| cripto_cierre | tocadas | 1589 | 98.73c | 98.99% | +0.27 pts | -0.22 a +0.75 | 16 |
-| deportes_previo | todas | 5653 | 97.93c | 97.17% | -0.76 pts | -1.19 a -0.33 | 161 |
-| deportes_previo | tocadas | 5509 | 97.96c | 97.17% | -0.79 pts | -1.22 a -0.35 | 157 |
-| otros_cierre | todas | 1210 | 99.15c | 98.68% | -0.47 pts | -1.11 a +0.17 | 16 |
-| otros_cierre | tocadas | 1159 | 99.14c | 98.62% | -0.52 pts | -1.19 a +0.14 | 16 |
+| clima_cierre | todas | 3187 | 98.90c | 98.65% | -0.25 pts | -0.65 a +0.14 | 43 |
+| clima_cierre | tocadas | 3012 | 98.94c | 98.57% | -0.37 pts | -0.78 a +0.05 | 43 |
+| cripto_cierre | todas | 1761 | 98.63c | 99.09% | +0.46 pts | +0.02 a +0.91 | 16 |
+| cripto_cierre | tocadas | 1592 | 98.73c | 98.99% | +0.27 pts | -0.22 a +0.75 | 16 |
+| deportes_previo | todas | 5690 | 97.93c | 97.19% | -0.74 pts | -1.17 a -0.31 | 161 |
+| deportes_previo | tocadas | 5546 | 97.95c | 97.19% | -0.77 pts | -1.20 a -0.33 | 157 |
+| otros_cierre | todas | 1211 | 99.15c | 98.68% | -0.47 pts | -1.11 a +0.17 | 16 |
+| otros_cierre | tocadas | 1160 | 99.14c | 98.62% | -0.52 pts | -1.19 a +0.15 | 16 |
 | post_fin_90_97 | todas | 48 | 93.90c | 95.83% | +1.93 pts | -3.78 a +7.65 | 2 |
 | post_fin_90_97 | tocadas | 45 | 93.87c | 95.56% | +1.68 pts | -4.41 a +7.77 | 2 |
-| TOTAL | todas | 11848 | 98.40c | 98.00% | -0.40 pts | -0.65 a -0.15 | 238 |
-| TOTAL | tocadas | 11306 | 98.43c | 97.94% | -0.49 pts | -0.75 a -0.23 | 234 |
+| TOTAL | todas | 11897 | 98.40c | 98.01% | -0.39 pts | -0.64 a -0.14 | 238 |
+| TOTAL | tocadas | 11355 | 98.43c | 97.95% | -0.48 pts | -0.74 a -0.22 | 234 |
 
 Peores casos del registro sombra:
 
@@ -75,4 +77,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 108 operaciones cerradas en 9.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 108 operaciones cerradas en 9.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
