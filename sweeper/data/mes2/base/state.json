@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 361.7111,
+ "cash": 413.1559,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -170,48 +170,6 @@
    "end_ts": 1797829140.0,
    "hours": 6.96,
    "liq": 1815
-  },
-  {
-   "oid": "7807992-1797804079",
-   "id": "7807992",
-   "q": "Will Ethereum reach $1,700 December 14-20?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1558485",
-   "side": 1,
-   "token": "737277775167065582074514319905692430848020425629846310255403652521280929793",
-   "px": 0.987,
-   "tick": 0.001,
-   "mid": 0.9875,
-   "bid": 0.98,
-   "ask": 0.995,
-   "shares": 52.1039,
-   "cost": 51.4265,
-   "ts": 1797804079.157357,
-   "end_ts": 1797829200.0,
-   "hours": 6.98,
-   "liq": 22246
-  },
-  {
-   "oid": "7898374-1797805773",
-   "id": "7898374",
-   "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 20?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1581550",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834487553",
-   "px": 0.963,
-   "tick": 0.001,
-   "mid": 0.963,
-   "bid": 0.957,
-   "ask": 0.969,
-   "shares": 53.4214,
-   "cost": 51.4448,
-   "ts": 1797805773.379309,
-   "end_ts": 1797768000.0,
-   "hours": -10.49,
-   "liq": 2269
   }
  ],
  "positions": [
@@ -261,7 +219,7 @@
    "hours": 6.98,
    "liq": 13115,
    "fill_ts": 1797798656.624257,
-   "mark": 0.974,
+   "mark": 0.975,
    "stuck": false,
    "disputed": false
   },
@@ -289,6 +247,29 @@
    "mark": 0.9705,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7807992-1797804079",
+   "id": "7807992",
+   "q": "Will Ethereum reach $1,700 December 14-20?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1558485",
+   "side": 1,
+   "token": "737277775167065582074514319905692430848020425629846310255403652521280929793",
+   "px": 0.987,
+   "tick": 0.001,
+   "mid": 0.9875,
+   "bid": 0.98,
+   "ask": 0.995,
+   "shares": 52.1039,
+   "cost": 51.4265,
+   "ts": 1797804079.157357,
+   "end_ts": 1797829200.0,
+   "hours": 6.98,
+   "liq": 22246,
+   "fill_ts": 1797807687.821825,
+   "mark": 0.987
   }
  ],
  "closed": [
@@ -4674,14 +4655,27 @@
    "placed": 1,
    "shadow_open": 323,
    "shadow_closed": 18
+  },
+  {
+   "ts": "2026-12-20T23:02:14Z",
+   "equity": 1028.95,
+   "cash": 413.16,
+   "orders": 8,
+   "positions": 4,
+   "closed": 42,
+   "scanned": 10155,
+   "candidates": 124,
+   "placed": 0,
+   "shadow_open": 312,
+   "shadow_closed": 17
   }
  ],
  "halted": false,
  "stats": {
   "placed": 348,
-  "filled": 45,
+  "filled": 46,
   "expired": 160,
-  "touched_not_filled": 133
+  "touched_not_filled": 134
  },
  "shadow": [
   {
@@ -5296,19 +5290,6 @@
    "touched": 0
   },
   {
-   "id": "7889545",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872032769",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797724875,
-   "end_ts": 1797811200,
-   "q": "Will Lee Trevino and Daniel Trevino win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
    "id": "7747106",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5501,84 +5482,6 @@
    "ts": 1797742870,
    "end_ts": 1797798600,
    "q": "CD Santa Clara vs. Vitória SC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7889536",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872030721",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797811200,
-   "q": "Will Brooks Koepka and Bob Koepka win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7889539",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872031489",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797811200,
-   "q": "Will Gary Player and Alex Hall win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7889541",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872032001",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797811200,
-   "q": "Will Jim Furyk and Tanner Furyk win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7889546",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872033025",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797811200,
-   "q": "Will Mark O'Meara and Shaun O'Meara win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7889550",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872034049",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797811200,
-   "q": "Will Padraig Harrington and Paddy Harrington win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
-   "id": "7889553",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872034817",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797742870,
-   "end_ts": 1797811200,
-   "q": "Will Trevor Immelman and Jacob Immelman win the 2026 PNC Championship?",
    "touched": 1
   },
   {
@@ -6505,19 +6408,6 @@
    "touched": 1
   },
   {
-   "id": "7934742",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "509215301571641196104104973881655101321690384824481828950347435686504693761",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797750071,
-   "end_ts": 1797796800,
-   "q": "Spread: Nets (-29.5)",
-   "touched": 1
-  },
-  {
    "id": "7747138",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6583,19 +6473,6 @@
    "touched": 1
   },
   {
-   "id": "7889534",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872030209",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797753671,
-   "end_ts": 1797811200,
-   "q": "Will Annika Sorenstam and Will McGee win the 2026 PNC Championship?",
-   "touched": 1
-  },
-  {
    "id": "7935322",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6633,19 +6510,6 @@
    "end_ts": 1797801900,
    "q": "Marvin Mims Jr.: 2+ Touchdowns",
    "touched": 0
-  },
-  {
-   "id": "7889542",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "970756209067064638917129355622899217232517543700246550877325328432872032257",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797757273,
-   "end_ts": 1797811200,
-   "q": "Will John Daly and John Daly II win the 2026 PNC Championship?",
-   "touched": 1
   },
   {
    "id": "7931351",
@@ -6908,97 +6772,6 @@
    "touched": 1
   },
   {
-   "id": "7799396",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1234625932301071867002964685770722815535363087945745335509686395173999740417",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797786000,
-   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 20?",
-   "touched": null
-  },
-  {
-   "id": "7799435",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "571011262599970830380544239300069609561712454572387649187515731448365580289",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797786000,
-   "q": "Will the price of Bitcoin be above $48,000 on December 20?",
-   "touched": null
-  },
-  {
-   "id": "7777042",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "527431893008056254435027590448727163165533085834809766642876753454909358081",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797787800,
-   "q": "Deportivo Alavés vs. Elche CF: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7777043",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "787976008148620214964793014725981495894414798234156127843426899703206248449",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797787800,
-   "q": "Deportivo Alavés vs. Elche CF: O/U 8.5",
-   "touched": null
-  },
-  {
-   "id": "7777055",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "546732409340084136187850972259933522255714254413621522922444179117623476225",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797787800,
-   "q": "Deportivo Alavés vs. Elche CF: Deportivo Alavés O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7777093",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "804415562746201862912915966497032361946680018910091754267204491799496228865",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797787800,
-   "q": "Getafe CF vs. Levante UD: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7777094",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "581047584149353398907503112956171372526928890485119046192154552132907827201",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797764471,
-   "end_ts": 1797787800,
-   "q": "Getafe CF vs. Levante UD: O/U 8.5",
-   "touched": null
-  },
-  {
    "id": "7791417",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7009,7 +6782,7 @@
    "ts": 1797764471,
    "end_ts": 1797798600,
    "q": "CD Santa Clara vs. Vitória SC: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935568",
@@ -7022,7 +6795,7 @@
    "ts": 1797764471,
    "end_ts": 1797829200,
    "q": "Will Solana dip to $55 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7626225",
@@ -8881,6 +8654,84 @@
    "ts": 1797805773,
    "end_ts": 1797872400,
    "q": "Will the price of Solana be above $65 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7930317",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "465335722389856572485516344005638314683004329527854785818517559049166258177",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797807687,
+   "end_ts": 1797814800,
+   "q": "Solana Up or Down - December 20, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7819101",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "733417710755877081887711495946757892623306856377716068358033507319759765505",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797807687,
+   "end_ts": 1797872400,
+   "q": "Will the price of Ethereum be above $1,700 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7802725",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "453744150116857487708864867503543508002437230290748840280280039313857576961",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797807687,
+   "end_ts": 1797883200,
+   "q": "Athletic Club vs. Real Betis Balompié: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7948016",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "802824178816170338889745119337046352460650884045475143762130964002006630400",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797807687,
+   "end_ts": 1797897600,
+   "q": "Columbus Blue Jackets vs. Philadelphia Flyers: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7948026",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "676471597042834416916782755125992223148918674873485661247490526788920016896",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797807687,
+   "end_ts": 1797897600,
+   "q": "St. Louis Blues vs. Florida Panthers: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7791677",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "591003985801603993039589009088219757548552570856757372972223957468769681408",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797807687,
+   "end_ts": 1797915540,
+   "q": "Dune vs. Doomsday: Higher Rotten Tomatoes score?",
    "touched": null
   }
  ]

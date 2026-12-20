@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 9.9 de 28 | corridas: 241
-- Capital inicial: $1,000.00 | valor actual: $1,028.90 | P&L: $+28.90 (+2.89%)
-- Efectivo libre: $361.71 | en ordenes abiertas: $513.39 (10) | en posiciones: $153.70 (3)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.0 de 28 | corridas: 242
+- Capital inicial: $1,000.00 | valor actual: $1,028.95 | P&L: $+28.95 (+2.89%)
+- Efectivo libre: $413.16 | en ordenes abiertas: $410.52 (8) | en posiciones: $205.12 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 348 colocadas, 45 llenadas, 133 tocadas sin llenarse (sorteo 30%), 160 expiradas
+- Ordenes virtuales: 348 colocadas, 46 llenadas, 134 tocadas sin llenarse (sorteo 30%), 160 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,27 +28,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.35 | 99.3c | 99.6c | deportes_previo |  | Portland State Vikings vs. Washington Huskies (W) |
-| $50.95 | 97.5c | 97.4c | deportes_previo |  | Spread: Seattle Kraken (-3.5) |
+| $50.95 | 97.5c | 97.5c | deportes_previo |  | Spread: Seattle Kraken (-3.5) |
+| $51.43 | 98.7c | 98.7c | cripto_cierre |  | Will Ethereum reach $1,700 December 14-20? |
 | $51.40 | 97.0c | 97.0c | deportes_previo |  | Spread: Central Coast Mariners FC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4079 | abiertas: 323 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4096 | abiertas: 312 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1382 | 98.77c | 99.86% | +1.08 pts | +0.88 a +1.29 | 2 |
-| cripto_cierre | tocadas | 1026 | 98.65c | 99.81% | +1.15 pts | +0.88 a +1.42 | 2 |
-| deportes_previo | todas | 2233 | 98.15c | 98.84% | +0.69 pts | +0.25 a +1.13 | 26 |
-| deportes_previo | tocadas | 1875 | 98.05c | 98.67% | +0.61 pts | +0.09 a +1.13 | 25 |
-| otros_cierre | todas | 451 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
-| otros_cierre | tocadas | 304 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
+| cripto_cierre | todas | 1384 | 98.77c | 99.86% | +1.08 pts | +0.88 a +1.29 | 2 |
+| cripto_cierre | tocadas | 1028 | 98.65c | 99.81% | +1.15 pts | +0.88 a +1.42 | 2 |
+| deportes_previo | todas | 2239 | 98.15c | 98.84% | +0.69 pts | +0.25 a +1.13 | 26 |
+| deportes_previo | tocadas | 1881 | 98.06c | 98.67% | +0.61 pts | +0.10 a +1.13 | 25 |
+| otros_cierre | todas | 460 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
+| otros_cierre | tocadas | 313 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
 | post_fin_95_97 | todas | 13 | 96.22c | 100.00% | +3.78 pts | +3.47 a +4.10 | 0 |
 | post_fin_95_97 | tocadas | 13 | 96.22c | 100.00% | +3.78 pts | +3.47 a +4.10 | 0 |
-| TOTAL | todas | 4079 | 98.43c | 99.31% | +0.88 pts | +0.63 a +1.14 | 28 |
-| TOTAL | tocadas | 3218 | 98.30c | 99.16% | +0.86 pts | +0.55 a +1.18 | 27 |
+| TOTAL | todas | 4096 | 98.43c | 99.32% | +0.89 pts | +0.63 a +1.14 | 28 |
+| TOTAL | tocadas | 3235 | 98.30c | 99.17% | +0.87 pts | +0.55 a +1.18 | 27 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 42 operaciones cerradas en 9.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 42 operaciones cerradas en 10.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
