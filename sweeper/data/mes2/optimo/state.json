@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 246.2148,
+ "cash": 246.0659,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7779034-1797714235",
-   "id": "7779034",
-   "q": "Henry Turner vs. Tyrone Mckenna",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1550917",
-   "side": 0,
-   "token": "756978890842089302864956071483162642548873495216369820179271900843040833536",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.99,
-   "ask": 1,
-   "shares": 49.1315,
-   "cost": 48.8858,
-   "ts": 1797714235.508485,
-   "end_ts": 1797742799.999,
-   "hours": 7.93,
-   "liq": 11354
-  },
   {
    "oid": "7687803-1797717839",
    "id": "7687803",
@@ -65,27 +44,6 @@
    "end_ts": 1797735900.0,
    "hours": 0.03,
    "liq": 1486
-  },
-  {
-   "oid": "7810933-1797735779",
-   "id": "7810933",
-   "q": "Will Panaitolikos Agrinio win on 2026-12-20?",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1559037",
-   "side": 1,
-   "token": "920809277557011546736432948836474455098035951760986048465716073795057353217",
-   "px": 0.98,
-   "tick": 0.001,
-   "mid": 0.98,
-   "bid": 0.978,
-   "ask": 0.982,
-   "shares": 49.988,
-   "cost": 48.9882,
-   "ts": 1797735779.685724,
-   "end_ts": 1797778800.0,
-   "hours": 11.95,
-   "liq": 5216
   },
   {
    "oid": "6439061-1797746552",
@@ -170,6 +128,27 @@
    "end_ts": 1797782400.0,
    "hours": 6.94,
    "liq": 2023
+  },
+  {
+   "oid": "7640811-1797760953",
+   "id": "7640811",
+   "q": "Will Riviera FC win on 2026-12-20?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1518387",
+   "side": 1,
+   "token": "997437692513709070372752358164019187162790897628462029559847272404706394113",
+   "px": 0.973,
+   "tick": 0.001,
+   "mid": 0.973,
+   "bid": 0.968,
+   "ask": 0.978,
+   "shares": 50.3954,
+   "cost": 49.0347,
+   "ts": 1797760953.292146,
+   "end_ts": 1797784200.0,
+   "hours": 6.46,
+   "liq": 7012
   }
  ],
  "positions": [
@@ -372,6 +351,29 @@
    "mark": 0.9885,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7810933-1797735779",
+   "id": "7810933",
+   "q": "Will Panaitolikos Agrinio win on 2026-12-20?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1559037",
+   "side": 1,
+   "token": "920809277557011546736432948836474455098035951760986048465716073795057353217",
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.98,
+   "bid": 0.978,
+   "ask": 0.982,
+   "shares": 49.988,
+   "cost": 48.9882,
+   "ts": 1797735779.685724,
+   "end_ts": 1797778800.0,
+   "hours": 11.95,
+   "liq": 5216,
+   "fill_ts": 1797760953.292146,
+   "mark": 0.98
   }
  ],
  "closed": [
@@ -4579,13 +4581,26 @@
    "placed": 1,
    "shadow_open": 492,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-20T10:03:07Z",
+   "equity": 980.69,
+   "cash": 246.07,
+   "orders": 7,
+   "positions": 9,
+   "closed": 43,
+   "scanned": 11960,
+   "candidates": 132,
+   "placed": 1,
+   "shadow_open": 469,
+   "shadow_closed": 25
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 358,
-  "filled": 51,
-  "expired": 205,
+  "placed": 359,
+  "filled": 52,
+  "expired": 206,
   "touched_not_filled": 94
  },
  "shadow": [
@@ -4772,123 +4787,6 @@
    "touched": 1
   },
   {
-   "id": "7878306",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1199821589144549747391807499526153016935830375219314968742230320770887712769",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Seattle be 35°F or below on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878328",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397868033",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be 67°F or below on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878329",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397868289",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878330",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397868545",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878331",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397868801",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878336",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397870081",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be between 82°F and 83°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878339",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1087643067909130397069630982659285963371583992465052318117330233944463900673",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in San Francisco be 51°F or below on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878348",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1087643067909130397069630982659285963371583992465052318117330233944463902977",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in San Francisco be between 68°F and 69°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878349",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1087643067909130397069630982659285963371583992465052318117330233944463903233",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797595451,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in San Francisco be 70°F or higher on December 19?",
-   "touched": 0
-  },
-  {
    "id": "7875944",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -4912,110 +4810,6 @@
    "ts": 1797599024,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Hong Kong be 19°C on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878307",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1199821589144549747391807499526153016935830375219314968742230320770887713025",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Seattle be between 36°F and 37°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878308",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1199821589144549747391807499526153016935830375219314968742230320770887713281",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878309",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1199821589144549747391807499526153016935830375219314968742230320770887713537",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Seattle be between 40°F and 41°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878313",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1199821589144549747391807499526153016935830375219314968742230320770887714561",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Seattle be between 48°F and 49°F on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878314",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1199821589144549747391807499526153016935830375219314968742230320770887714817",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Seattle be between 50°F and 51°F on December 19?",
-   "touched": 0
-  },
-  {
-   "id": "7878337",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397870337",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be between 84°F and 85°F on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878340",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1087643067909130397069630982659285963371583992465052318117330233944463900929",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in San Francisco be between 52°F and 53°F on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878347",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1087643067909130397069630982659285963371583992465052318117330233944463902721",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797599024,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in San Francisco be between 66°F and 67°F on December 19?",
    "touched": 1
   },
   {
@@ -5055,32 +4849,6 @@
    "ts": 1797610845,
    "end_ts": 1797681600,
    "q": "Will the highest temperature in Hong Kong be 21°C on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878335",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1171752202128796467884672898101634359533913703876240326456939299674397869825",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797617078,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in Los Angeles be between 80°F and 81°F on December 19?",
-   "touched": 1
-  },
-  {
-   "id": "7878346",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1087643067909130397069630982659285963371583992465052318117330233944463902465",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797627820,
-   "end_ts": 1797681600,
-   "q": "Will the highest temperature in San Francisco be between 64°F and 65°F on December 19?",
    "touched": 1
   },
   {
@@ -8516,32 +8284,6 @@
    "touched": 1
   },
   {
-   "id": "7779034",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "756978890842089302864956071483162642548873495216369820179271900843040833536",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797710623,
-   "end_ts": 1797742799,
-   "q": "Henry Turner vs. Tyrone Mckenna",
-   "touched": 1
-  },
-  {
-   "id": "7843653",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "805441222685946414816194079603525630667690244694677906871164074669421625344",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797710623,
-   "end_ts": 1797742799,
-   "q": "Reese Lynch vs. Paddy Walsh",
-   "touched": 0
-  },
-  {
    "id": "7491736",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -8607,45 +8349,6 @@
    "touched": 1
   },
   {
-   "id": "7909236",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "810935175669543721935804336222496196134964754805611759157683378938030587904",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797714300,
-   "q": "Ethereum Up or Down - December 19, 4:00PM-4:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7909250",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "689564057938553840193136061523110145076979426121074988249759326940489056256",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797714300,
-   "q": "BNB Up or Down - December 19, 4:00PM-4:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7821309",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "490700555315551310501698197864287365306683762687343167454111687201901248512",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797742799,
-   "q": "Steven Cairns vs. Josh Blenkiron",
-   "touched": null
-  },
-  {
    "id": "6439046",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -8656,7 +8359,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 70m and 90m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6439047",
@@ -8669,7 +8372,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 90m and 110m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7862629",
@@ -8682,7 +8385,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 385m and 395m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7862633",
@@ -8695,7 +8398,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 395m and 405m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7896142",
@@ -8708,7 +8411,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Hong Kong be 11°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7897433",
@@ -8721,7 +8424,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Houston be between 66°F and 67°F on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7898330",
@@ -8734,7 +8437,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Buenos Aires be 30°C on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7898353",
@@ -8747,7 +8450,7 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7626165",
@@ -8760,7 +8463,7 @@
    "ts": 1797714235,
    "end_ts": 1797786000,
    "q": "Charleston Southern Buccaneers vs. Florida Gators (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7626200",
@@ -8773,7 +8476,7 @@
    "ts": 1797714235,
    "end_ts": 1797786000,
    "q": "Navy Midshipmen vs. North Carolina State Wolfpack (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7626266",
@@ -8786,7 +8489,7 @@
    "ts": 1797714235,
    "end_ts": 1797786000,
    "q": "Omaha Mavericks vs. Wisconsin Badgers (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7626290",
@@ -8799,7 +8502,7 @@
    "ts": 1797714235,
    "end_ts": 1797789600,
    "q": "Maryland Eastern Shore Hawks vs. George Mason Patriots (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7626298",
@@ -8812,7 +8515,7 @@
    "ts": 1797714235,
    "end_ts": 1797789600,
    "q": "Central Connecticut State Blue Devils vs. Rhode Island Rams (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7626195",
@@ -8825,7 +8528,7 @@
    "ts": 1797714235,
    "end_ts": 1797796800,
    "q": "Prairie View A&M Panthers vs. Rice Owls (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7899078",
@@ -8838,20 +8541,7 @@
    "ts": 1797714235,
    "end_ts": 1797793200,
    "q": "Will it rain in Orlando, FL on December 19?",
-   "touched": null
-  },
-  {
-   "id": "7916796",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "533664937743692150954818310700496695003091590593998427090709694315457675265",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797715618,
-   "end_ts": 1797742800,
-   "q": "Will Bitcoin dip to $45,000 on December 19?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7896100",
@@ -8864,7 +8554,7 @@
    "ts": 1797715618,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Ankara be 0°C on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7896104",
@@ -8877,7 +8567,7 @@
    "ts": 1797715618,
    "end_ts": 1797768000,
    "q": "Will the lowest temperature in Ankara be 4°C or higher on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7865507",
@@ -8890,7 +8580,7 @@
    "ts": 1797715618,
    "end_ts": 1797800700,
    "q": "Kenyon Sadiq: 2+ Touchdowns",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7895754",
@@ -10983,6 +10673,32 @@
    "ts": 1797757408,
    "end_ts": 1797829200,
    "q": "Will XRP dip to $0.55 on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7889542",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "970756209067064638917129355622899217232517543700246550877325328432872032257",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797760953,
+   "end_ts": 1797811200,
+   "q": "Will John Daly and John Daly II win the 2026 PNC Championship?",
+   "touched": null
+  },
+  {
+   "id": "7807919",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "850081314281799548361773590873866975539015393626668131130033259274991304705",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1797760953,
+   "end_ts": 1797829200,
+   "q": "Will Bitcoin reach $50,000 December 14-20?",
    "touched": null
   }
  ]

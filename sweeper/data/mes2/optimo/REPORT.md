@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.4 de 28 | corridas: 225
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 9.4 de 28 | corridas: 226
 - Capital inicial: $1,000.00 | valor actual: $980.69 | P&L: $-19.31 (-1.93%)
-- Efectivo libre: $246.21 | en ordenes abiertas: $391.78 (8) | en posiciones: $341.89 (8)
+- Efectivo libre: $246.07 | en ordenes abiertas: $342.94 (7) | en posiciones: $390.88 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 358 colocadas, 51 llenadas, 94 tocadas sin llenarse (sorteo 30%), 205 expiradas
+- Ordenes virtuales: 359 colocadas, 52 llenadas, 94 tocadas sin llenarse (sorteo 30%), 206 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,25 +36,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.95 | 99.3c | 99.1c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 20? |
 | $48.96 | 99.0c | 99.7c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 20? |
 | $48.96 | 99.2c | 98.9c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
+| $48.99 | 98.0c | 98.0c | deportes_ganador |  | Will Panaitolikos Agrinio win on 2026-12-20? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 3912 | abiertas: 492 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 3937 | abiertas: 469 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1801 | 98.97c | 99.00% | +0.03 pts | -0.43 a +0.48 | 18 |
-| clima_cierre | tocadas | 911 | 98.69c | 98.13% | -0.55 pts | -1.43 a +0.32 | 17 |
-| cripto_cierre | todas | 1447 | 98.81c | 99.93% | +1.12 pts | +0.98 a +1.27 | 1 |
-| cripto_cierre | tocadas | 1064 | 98.70c | 99.91% | +1.21 pts | +1.02 a +1.40 | 1 |
-| deportes_ganador | todas | 231 | 98.38c | 99.57% | +1.19 pts | +0.34 a +2.03 | 1 |
-| deportes_ganador | tocadas | 176 | 98.26c | 100.00% | +1.74 pts | +1.63 a +1.84 | 0 |
+| clima_cierre | todas | 1820 | 98.98c | 99.01% | +0.04 pts | -0.42 a +0.49 | 18 |
+| clima_cierre | tocadas | 918 | 98.69c | 98.15% | -0.54 pts | -1.41 a +0.33 | 17 |
+| cripto_cierre | todas | 1450 | 98.81c | 99.93% | +1.12 pts | +0.98 a +1.27 | 1 |
+| cripto_cierre | tocadas | 1065 | 98.70c | 99.91% | +1.21 pts | +1.02 a +1.40 | 1 |
+| deportes_ganador | todas | 234 | 98.39c | 99.57% | +1.18 pts | +0.34 a +2.01 | 1 |
+| deportes_ganador | tocadas | 177 | 98.27c | 100.00% | +1.73 pts | +1.62 a +1.84 | 0 |
 | otros_cierre | todas | 433 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.21 | 0 |
 | otros_cierre | tocadas | 294 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 3912 | 98.86c | 99.49% | +0.63 pts | +0.40 a +0.85 | 20 |
-| TOTAL | tocadas | 2445 | 98.66c | 99.26% | +0.60 pts | +0.27 a +0.94 | 18 |
+| TOTAL | todas | 3937 | 98.87c | 99.49% | +0.63 pts | +0.41 a +0.85 | 20 |
+| TOTAL | tocadas | 2454 | 98.66c | 99.27% | +0.61 pts | +0.27 a +0.94 | 18 |
 
 Peores casos del registro sombra:
 
