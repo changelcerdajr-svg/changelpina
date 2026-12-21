@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.2 de 28 | corridas: 248
-- Capital inicial: $1,000.00 | valor actual: $984.39 | P&L: $-15.61 (-1.56%)
-- Efectivo libre: $198.59 | en ordenes abiertas: $492.17 (10) | en posiciones: $293.88 (7)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.2 de 28 | corridas: 249
+- Capital inicial: $1,000.00 | valor actual: $984.61 | P&L: $-15.39 (-1.54%)
+- Efectivo libre: $198.57 | en ordenes abiertas: $492.19 (10) | en posiciones: $293.88 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 385 colocadas, 56 llenadas, 105 tocadas sin llenarse (sorteo 30%), 214 expiradas
+- Ordenes virtuales: 387 colocadas, 56 llenadas, 107 tocadas sin llenarse (sorteo 30%), 214 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,14 +33,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
 | $49.17 | 99.4c | 99.2c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
-| $49.23 | 97.0c | 95.8c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
-| $49.23 | 99.7c | 99.5c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
+| $49.23 | 97.0c | 97.4c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
+| $49.23 | 99.7c | 98.3c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4221 | abiertas: 564 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4223 | abiertas: 567 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -48,11 +48,11 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 1023 | 98.71c | 98.24% | -0.47 pts | -1.28 a +0.33 | 18 |
 | cripto_cierre | todas | 1523 | 98.81c | 99.93% | +1.13 pts | +0.99 a +1.26 | 1 |
 | cripto_cierre | tocadas | 1101 | 98.69c | 99.91% | +1.22 pts | +1.03 a +1.40 | 1 |
-| deportes_ganador | todas | 268 | 98.40c | 99.25% | +0.86 pts | -0.17 a +1.89 | 2 |
+| deportes_ganador | todas | 270 | 98.40c | 99.26% | +0.86 pts | -0.16 a +1.89 | 2 |
 | deportes_ganador | tocadas | 195 | 98.25c | 99.49% | +1.24 pts | +0.22 a +2.25 | 1 |
 | otros_cierre | todas | 453 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
 | otros_cierre | tocadas | 308 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.39 | 0 |
-| TOTAL | todas | 4221 | 98.87c | 99.48% | +0.61 pts | +0.39 a +0.83 | 22 |
+| TOTAL | todas | 4223 | 98.87c | 99.48% | +0.61 pts | +0.39 a +0.83 | 22 |
 | TOTAL | tocadas | 2627 | 98.67c | 99.24% | +0.57 pts | +0.24 a +0.91 | 20 |
 
 Peores casos del registro sombra:
