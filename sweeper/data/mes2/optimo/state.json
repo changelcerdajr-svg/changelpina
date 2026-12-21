@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 198.7192,
+ "cash": 198.6817,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -65,27 +65,6 @@
    "end_ts": 1797807900.0,
    "hours": 0.05,
    "liq": 1184
-  },
-  {
-   "oid": "7917250-1797811327",
-   "id": "7917250",
-   "q": "Will the highest temperature in London be 11°C on December 21?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1585262",
-   "side": 1,
-   "token": "1218431923586770573508798507972421929601567680786448007114469544569362974721",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.997,
-   "bid": 0.996,
-   "ask": 0.998,
-   "shares": 49.3744,
-   "cost": 49.2263,
-   "ts": 1797811327.512257,
-   "end_ts": 1797854400.0,
-   "hours": 11.96,
-   "liq": 1700
   },
   {
    "oid": "7917282-1797818494",
@@ -191,6 +170,27 @@
    "end_ts": 1797872400.0,
    "hours": 9.97,
    "liq": 22690
+  },
+  {
+   "oid": "7875602-1797840096",
+   "id": "7875602",
+   "q": "Carolina Hurricanes vs. Vegas Golden Knights: O/U 2.5",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1574377",
+   "side": 0,
+   "token": "593421115080229022587019751095192755260937918372890542782363329541403836416",
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.971,
+   "bid": 0.962,
+   "ask": 0.98,
+   "shares": 50.7352,
+   "cost": 49.2638,
+   "ts": 1797840096.503357,
+   "end_ts": 1797908400.0,
+   "hours": 18.97,
+   "liq": 6014
   }
  ],
  "positions": [
@@ -315,7 +315,7 @@
    "hours": 6.96,
    "liq": 3618,
    "fill_ts": 1797807737.582801,
-   "mark": 0.9955,
+   "mark": 0.9985,
    "stuck": false,
    "disputed": false
   },
@@ -340,7 +340,7 @@
    "hours": 10.97,
    "liq": 1470,
    "fill_ts": 1797818494.205694,
-   "mark": 0.9745,
+   "mark": 0.976,
    "stuck": false,
    "disputed": false
   },
@@ -365,7 +365,7 @@
    "hours": 11.96,
    "liq": 1162,
    "fill_ts": 1797819281.293483,
-   "mark": 0.959,
+   "mark": 0.988,
    "stuck": false,
    "disputed": false
   },
@@ -5118,14 +5118,27 @@
    "placed": 2,
    "shadow_open": 523,
    "shadow_closed": 14
+  },
+  {
+   "ts": "2026-12-21T08:02:02Z",
+   "equity": 985.28,
+   "cash": 198.68,
+   "orders": 9,
+   "positions": 8,
+   "closed": 49,
+   "scanned": 8011,
+   "candidates": 81,
+   "placed": 1,
+   "shadow_open": 495,
+   "shadow_closed": 30
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 389,
+  "placed": 390,
   "filled": 57,
   "expired": 216,
-  "touched_not_filled": 107
+  "touched_not_filled": 108
  },
  "shadow": [
   {
@@ -5337,58 +5350,6 @@
    "touched": 1
   },
   {
-   "id": "7897404",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1258303846234834340294720963593788889603281472244556383852017897678642872577",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Chicago be between 36°F and 37°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897427",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760117761",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be between 54°F and 55°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897587",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757564929",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be 55°F or below on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897588",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757565185",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be between 56°F and 57°F on December 20?",
-   "touched": 0
-  },
-  {
    "id": "7898347",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5441,19 +5402,6 @@
    "touched": 1
   },
   {
-   "id": "7898393",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1189443415266765137568206773727508178234942621689063577872185198451955335681",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Mexico City be 17°C on December 20?",
-   "touched": 0
-  },
-  {
    "id": "1087104",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5465,162 +5413,6 @@
    "end_ts": 1797724800,
    "q": "Will Dune 3 or Avengers: Doomsday gross more on their opening weekend?",
    "touched": 1
-  },
-  {
-   "id": "7897405",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1258303846234834340294720963593788889603281472244556383852017897678642872833",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Chicago be between 38°F and 39°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897406",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1258303846234834340294720963593788889603281472244556383852017897678642873089",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Chicago be between 40°F and 41°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897407",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1258303846234834340294720963593788889603281472244556383852017897678642873345",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Chicago be between 42°F and 43°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897413",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1258303846234834340294720963593788889603281472244556383852017897678642874881",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Chicago be 54°F or higher on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897428",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760118017",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be between 56°F and 57°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897434",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760119553",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be between 68°F and 69°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897435",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760119809",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be 70°F or higher on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897589",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757565441",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be between 58°F and 59°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897590",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757565697",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be between 60°F and 61°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897591",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757565953",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be between 62°F and 63°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897596",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757567233",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be between 72°F and 73°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897597",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757567489",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be 74°F or higher on December 20?",
-   "touched": 0
   },
   {
    "id": "7898348",
@@ -5740,32 +5532,6 @@
    "touched": 0
   },
   {
-   "id": "7898394",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1189443415266765137568206773727508178234942621689063577872185198451955335937",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Mexico City be 18°C on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897417",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1091338300315123747295356877434672227110931563245229990021122962012585853697",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797688984,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Austin be between 56°F and 57°F on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7511045",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5776,32 +5542,6 @@
    "ts": 1797692590,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be betw",
-   "touched": 1
-  },
-  {
-   "id": "7897412",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1258303846234834340294720963593788889603281472244556383852017897678642874625",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Chicago be between 52°F and 53°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897424",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1091338300315123747295356877434672227110931563245229990021122962012585855489",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Austin be 70°F or higher on December 20?",
    "touched": 1
   },
   {
@@ -6000,19 +5740,6 @@
    "touched": 1
   },
   {
-   "id": "7897433",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760119297",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be between 66°F and 67°F on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7898353",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6024,32 +5751,6 @@
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 20?",
    "touched": 1
-  },
-  {
-   "id": "7897425",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760117249",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797717839,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be 51°F or below on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897426",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252038203245365360128280449617095533626521487298626556632064736116760117505",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797717839,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Houston be between 52°F and 53°F on December 20?",
-   "touched": 0
   },
   {
    "id": "7898349",
@@ -6065,19 +5766,6 @@
    "touched": 1
   },
   {
-   "id": "7898401",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1189443415266765137568206773727508178234942621689063577872185198451955337729",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797725041,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Mexico City be 25°C or higher on December 20?",
-   "touched": 1
-  },
-  {
    "id": "6765409",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -6088,19 +5776,6 @@
    "ts": 1797725041,
    "end_ts": 1797811200,
    "q": "The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Box Office",
-   "touched": 0
-  },
-  {
-   "id": "7747106",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1003761481997438519745707993599119473805910995065010332592040220540132131585",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797728563,
-   "end_ts": 1797811140,
-   "q": "Will there be 3 earthquakes of 6.5 or above magnitude worldwide?",
    "touched": 0
   },
   {
@@ -6143,32 +5818,6 @@
    "touched": 0
   },
   {
-   "id": "7897418",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1091338300315123747295356877434672227110931563245229990021122962012585853953",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Austin be between 58°F and 59°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897592",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1025096727254886169185425686422021467163361251884332518015916458489757566209",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Dallas be between 64°F and 65°F on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7898371",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6193,19 +5842,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be less than 75m?",
    "touched": 1
-  },
-  {
-   "id": "7404156",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "10439726552774163600001541049849704389304158898622742055639428667960853030213",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829140,
-   "q": "Will the next Claude Opus model (5.6+) be released between December 14 and December 20, 20",
-   "touched": 0
   },
   {
    "id": "7519054",
@@ -6881,19 +6517,6 @@
    "ts": 1797760953,
    "end_ts": 1797829200,
    "q": "Will Bitcoin reach $50,000 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7433827",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "9029794220600034409443083486609797738733115812625783530059448328240962658739",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797829140,
-   "q": "Will the next Claude Sonnet model (5.6+) be released between December 14 and December 20, ",
    "touched": 1
   },
   {
@@ -10092,7 +9715,7 @@
    "ts": 1797793320,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Seoul (Incheon) be 7°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917639",
@@ -10105,7 +9728,7 @@
    "ts": 1797793320,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Helsinki be 7°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920068",
@@ -10118,7 +9741,7 @@
    "ts": 1797793320,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Denver be 70°F or higher on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651392",
@@ -10131,7 +9754,7 @@
    "ts": 1797793320,
    "end_ts": 1797879600,
    "q": "Alabama State Hornets vs. Georgia Bulldogs (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651399",
@@ -10144,7 +9767,7 @@
    "ts": 1797793320,
    "end_ts": 1797879600,
    "q": "Morehead State Eagles vs. Tennessee Volunteers (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651472",
@@ -10157,7 +9780,7 @@
    "ts": 1797793320,
    "end_ts": 1797879600,
    "q": "Louisiana-Monroe Warhawks vs. Oklahoma Sooners (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7920774",
@@ -10170,7 +9793,7 @@
    "ts": 1797793320,
    "end_ts": 1797879600,
    "q": "Will it rain in Seattle, WA on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7926611",
@@ -11925,6 +11548,32 @@
    "ts": 1797836508,
    "end_ts": 1797915600,
    "q": "Will Ethereum reach $1,850 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957360",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "515046143853284936228819367579888053402995240286144608996150195797738127361",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797840096,
+   "end_ts": 1797915600,
+   "q": "Will Bitcoin reach $50,000 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957397",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "577062748734267583302421218336184407693795033641557327216934928012577603585",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797840096,
+   "end_ts": 1797915600,
+   "q": "Will Bitcoin dip to $38,000 on December 21?",
    "touched": null
   }
  ]
