@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.7 de 28 | corridas: 261
-- Capital inicial: $1,000.00 | valor actual: $983.51 | P&L: $-16.49 (-1.65%)
-- Efectivo libre: $199.05 | en ordenes abiertas: $295.01 (6) | en posiciones: $490.57 (11)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.7 de 28 | corridas: 262
+- Capital inicial: $1,000.00 | valor actual: $983.76 | P&L: $-16.24 (-1.62%)
+- Efectivo libre: $199.78 | en ordenes abiertas: $393.42 (8) | en posiciones: $392.08 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 398 colocadas, 60 llenadas, 111 tocadas sin llenarse (sorteo 30%), 221 expiradas
+- Ordenes virtuales: 401 colocadas, 60 llenadas, 112 tocadas sin llenarse (sorteo 30%), 221 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 8 | 98.45c | 86.95% | 52.9-97.8% | -11.50 pts | $-45.72 | 0.82 |
-| cripto_cierre | 13 | 98.92c | 100.00% | 77.2-100.0% | +1.08 pts | $+7.09 | 0.20 |
+| cripto_cierre | 15 | 98.98c | 100.00% | 79.6-100.0% | +1.02 pts | $+7.73 | 0.22 |
 | deportes_ganador | 19 | 98.01c | 100.00% | 83.2-100.0% | +1.99 pts | $+19.29 | 0.47 |
 | otros_cierre | 9 | 99.13c | 100.00% | 70.1-100.0% | +0.87 pts | $+3.97 | 0.51 |
-| TOTAL | 49 | 98.53c | 97.92% | 89.3-99.6% | -0.61 pts | $-15.37 | 0.46 |
+| TOTAL | 51 | 98.56c | 98.00% | 89.7-99.7% | -0.56 pts | $-14.72 | 0.46 |
 
 ## Peores casos
 
@@ -35,8 +35,6 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $49.17 | 99.4c | 99.9c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
 | $49.23 | 97.0c | 96.8c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
 | $49.23 | 99.7c | 99.6c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
-| $49.23 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 21? |
-| $49.27 | 98.9c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $40,000 and $42,000 on December 21? |
 | $49.27 | 98.9c | 98.9c | deportes_ganador |  | Kentucky Christian Knights vs. Morehead State Eagles |
 | $48.93 | 97.9c | 98.5c | deportes_ganador |  | VMI Keydets vs. Virginia Tech Hokies |
 
@@ -44,20 +42,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4480 | abiertas: 590 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4546 | abiertas: 539 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2112 | 99.00c | 99.01% | +0.01 pts | -0.41 a +0.43 | 21 |
+| clima_cierre | todas | 2113 | 99.00c | 99.01% | +0.01 pts | -0.41 a +0.43 | 21 |
 | clima_cierre | tocadas | 1085 | 98.73c | 98.16% | -0.57 pts | -1.37 a +0.23 | 20 |
-| cripto_cierre | todas | 1629 | 98.80c | 99.94% | +1.14 pts | +1.01 a +1.27 | 1 |
-| cripto_cierre | tocadas | 1176 | 98.69c | 99.91% | +1.23 pts | +1.05 a +1.40 | 1 |
+| cripto_cierre | todas | 1688 | 98.80c | 99.94% | +1.14 pts | +1.02 a +1.26 | 1 |
+| cripto_cierre | tocadas | 1217 | 98.69c | 99.92% | +1.23 pts | +1.06 a +1.40 | 1 |
 | deportes_ganador | todas | 277 | 98.41c | 99.28% | +0.86 pts | -0.14 a +1.86 | 2 |
 | deportes_ganador | tocadas | 197 | 98.25c | 99.49% | +1.24 pts | +0.24 a +2.25 | 1 |
-| otros_cierre | todas | 462 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
-| otros_cierre | tocadas | 311 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 4480 | 98.88c | 99.46% | +0.59 pts | +0.38 a +0.80 | 24 |
-| TOTAL | tocadas | 2769 | 98.67c | 99.21% | +0.54 pts | +0.20 a +0.87 | 22 |
+| otros_cierre | todas | 468 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.19 | 0 |
+| otros_cierre | tocadas | 315 | 98.68c | 100.00% | +1.32 pts | +1.27 a +1.38 | 0 |
+| TOTAL | todas | 4546 | 98.88c | 99.47% | +0.60 pts | +0.39 a +0.81 | 24 |
+| TOTAL | tocadas | 2814 | 98.67c | 99.22% | +0.55 pts | +0.22 a +0.87 | 22 |
 
 Peores casos del registro sombra:
 
@@ -74,4 +72,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 49 operaciones cerradas en 10.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 51 operaciones cerradas en 10.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
