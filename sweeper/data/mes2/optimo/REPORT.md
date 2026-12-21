@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.2 de 28 | corridas: 250
-- Capital inicial: $1,000.00 | valor actual: $984.14 | P&L: $-15.86 (-1.59%)
-- Efectivo libre: $198.57 | en ordenes abiertas: $442.96 (9) | en posiciones: $343.11 (8)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.3 de 28 | corridas: 251
+- Capital inicial: $1,000.00 | valor actual: $983.62 | P&L: $-16.38 (-1.64%)
+- Efectivo libre: $198.72 | en ordenes abiertas: $442.80 (9) | en posiciones: $343.11 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 387 colocadas, 57 llenadas, 107 tocadas sin llenarse (sorteo 30%), 214 expiradas
+- Ordenes virtuales: 389 colocadas, 57 llenadas, 107 tocadas sin llenarse (sorteo 30%), 216 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,32 +32,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $49.17 | 99.4c | 99.5c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
-| $49.23 | 97.0c | 97.3c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
-| $49.23 | 99.7c | 97.2c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
+| $49.17 | 99.4c | 99.6c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
+| $49.23 | 97.0c | 97.5c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
+| $49.23 | 99.7c | 95.9c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
 | $49.23 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 21? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4269 | abiertas: 535 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4283 | abiertas: 523 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1985 | 98.99c | 99.04% | +0.06 pts | -0.37 a +0.48 | 19 |
-| clima_cierre | tocadas | 1027 | 98.72c | 98.25% | -0.47 pts | -1.27 a +0.33 | 18 |
+| clima_cierre | todas | 1999 | 98.99c | 99.00% | +0.01 pts | -0.42 a +0.45 | 20 |
+| clima_cierre | tocadas | 1034 | 98.72c | 98.16% | -0.56 pts | -1.37 a +0.26 | 19 |
 | cripto_cierre | todas | 1558 | 98.80c | 99.94% | +1.14 pts | +1.00 a +1.27 | 1 |
 | cripto_cierre | tocadas | 1134 | 98.69c | 99.91% | +1.22 pts | +1.04 a +1.40 | 1 |
 | deportes_ganador | todas | 272 | 98.39c | 99.26% | +0.87 pts | -0.15 a +1.89 | 2 |
 | deportes_ganador | tocadas | 197 | 98.25c | 99.49% | +1.24 pts | +0.24 a +2.25 | 1 |
 | otros_cierre | todas | 454 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.20 | 0 |
 | otros_cierre | tocadas | 308 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.39 | 0 |
-| TOTAL | todas | 4269 | 98.87c | 99.48% | +0.62 pts | +0.40 a +0.83 | 22 |
-| TOTAL | tocadas | 2666 | 98.66c | 99.25% | +0.59 pts | +0.26 a +0.91 | 20 |
+| TOTAL | todas | 4283 | 98.87c | 99.46% | +0.60 pts | +0.38 a +0.81 | 23 |
+| TOTAL | tocadas | 2673 | 98.66c | 99.21% | +0.55 pts | +0.22 a +0.88 | 21 |
 
 Peores casos del registro sombra:
 
+- 99.7c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Miami be between 70°F and 71°F on December 20?
 - 99.5c -> pago 0.0 | cripto_cierre | tocada | Solana Up or Down - December 17, 5:00PM-5:05PM ET
 - 99.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Lucknow be 17°C on December 17?
 - 99.2c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Shanghai be 9°C on December 17?
@@ -67,8 +68,7 @@ Peores casos del registro sombra:
 - 98.5c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Wellington be 24°C on December 12?
 - 98.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Karachi be 28°C on December 11?
 - 98.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Seoul (Incheon) be 7°C on December 18?
-- 98.3c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Munich be 2°C on December 18?
 
 ## Veredicto
 
-Aun no hay veredicto: van 49 operaciones cerradas en 10.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 49 operaciones cerradas en 10.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

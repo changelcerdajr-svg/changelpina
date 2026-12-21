@@ -1,50 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.5659,
+ "cash": 198.7192,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7747132-1797791511",
-   "id": "7747132",
-   "q": "Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1545420",
-   "side": 1,
-   "token": "942283985279751975540413188833446554311970971747082800717009792049480728577",
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.98,
-   "ask": 0.999,
-   "shares": 49.7396,
-   "cost": 49.1924,
-   "ts": 1797791511.378706,
-   "end_ts": 1797811140.0,
-   "hours": 5.45,
-   "liq": 2808
-  },
-  {
-   "oid": "7807911-1797791511",
-   "id": "7807911",
-   "q": "Will Bitcoin reach $54,000 December 14-20?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1558463",
-   "side": 1,
-   "token": "542558219279487633249591575687677116075353629707362552192819687390774820865",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.9965,
-   "bid": 0.995,
-   "ask": 0.998,
-   "shares": 49.39,
-   "cost": 49.1924,
-   "ts": 1797791511.378706,
-   "end_ts": 1797829200.0,
-   "hours": 10.47,
-   "liq": 51078
-  },
   {
    "oid": "7843654-1797798694",
    "id": "7843654",
@@ -191,6 +149,48 @@
    "end_ts": 1797872400.0,
    "hours": 11.96,
    "liq": 5651
+  },
+  {
+   "oid": "7206137-1797836508",
+   "id": "7206137",
+   "q": "Will \"Avengers: Doomsday\" score at least 75 on the Rotten Tomatoes Popcornmeter?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1433199",
+   "side": 0,
+   "token": "47256343878139061567392272290811482702874622615033435945360588896216192682524",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.993,
+   "ask": 0.998,
+   "shares": 49.4282,
+   "cost": 49.181,
+   "ts": 1797836508.356239,
+   "end_ts": 1797865200.0,
+   "hours": 7.97,
+   "liq": 1862
+  },
+  {
+   "oid": "7819088-1797836508",
+   "id": "7819088",
+   "q": "Will the price of Ethereum be above $1,100 on December 21?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1561070",
+   "side": 0,
+   "token": "779953109197717188138282152512027673778088952389094527964538261161675587584",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 49.1488,
+   "cost": 49.0505,
+   "ts": 1797836508.356239,
+   "end_ts": 1797872400.0,
+   "hours": 9.97,
+   "liq": 22690
   }
  ],
  "positions": [
@@ -315,7 +315,7 @@
    "hours": 6.96,
    "liq": 3618,
    "fill_ts": 1797807737.582801,
-   "mark": 0.9945,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   },
@@ -340,7 +340,7 @@
    "hours": 10.97,
    "liq": 1470,
    "fill_ts": 1797818494.205694,
-   "mark": 0.973,
+   "mark": 0.9745,
    "stuck": false,
    "disputed": false
   },
@@ -365,7 +365,7 @@
    "hours": 11.96,
    "liq": 1162,
    "fill_ts": 1797819281.293483,
-   "mark": 0.972,
+   "mark": 0.959,
    "stuck": false,
    "disputed": false
   },
@@ -390,7 +390,9 @@
    "hours": 11.96,
    "liq": 21284,
    "fill_ts": 1797832908.280043,
-   "mark": 0.998
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5103,13 +5105,26 @@
    "placed": 0,
    "shadow_open": 535,
    "shadow_closed": 46
+  },
+  {
+   "ts": "2026-12-21T07:02:18Z",
+   "equity": 983.62,
+   "cash": 198.72,
+   "orders": 9,
+   "positions": 8,
+   "closed": 49,
+   "scanned": 7980,
+   "candidates": 90,
+   "placed": 2,
+   "shadow_open": 523,
+   "shadow_closed": 14
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 387,
+  "placed": 389,
   "filled": 57,
-  "expired": 214,
+  "expired": 216,
   "touched_not_filled": 107
  },
  "shadow": [
@@ -5348,19 +5363,6 @@
    "touched": 1
   },
   {
-   "id": "7897521",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "933607354303667005605491956598160258717343876945166723124769679525690738945",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in New York City be between 52°F and 53°F on December 20?",
-   "touched": 0
-  },
-  {
    "id": "7897587",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5465,71 +5467,6 @@
    "touched": 1
   },
   {
-   "id": "7897386",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "965386937763820565431761915289848348608268539166588442088345891665440933121",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Atlanta be between 54°F and 55°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897389",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "965386937763820565431761915289848348608268539166588442088345891665440933889",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Atlanta be between 60°F and 61°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897395",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1038178236408931997096275837606646567860004001163327374861949093008927359745",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Miami be between 70°F and 71°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897398",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1038178236408931997096275837606646567860004001163327374861949093008927360513",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Miami be between 76°F and 77°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7897399",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1038178236408931997096275837606646567860004001163327374861949093008927360769",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Miami be between 78°F and 79°F on December 20?",
-   "touched": 0
-  },
-  {
    "id": "7897405",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5619,71 +5556,6 @@
    "end_ts": 1797768000,
    "q": "Will the highest temperature in Houston be 70°F or higher on December 20?",
    "touched": 0
-  },
-  {
-   "id": "7897513",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "933607354303667005605491956598160258717343876945166723124769679525690736897",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in New York City be between 36°F and 37°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897514",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "933607354303667005605491956598160258717343876945166723124769679525690737153",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in New York City be between 38°F and 39°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897515",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "933607354303667005605491956598160258717343876945166723124769679525690737409",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in New York City be between 40°F and 41°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897519",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "933607354303667005605491956598160258717343876945166723124769679525690738433",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in New York City be between 48°F and 49°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897520",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "933607354303667005605491956598160258717343876945166723124769679525690738689",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in New York City be between 50°F and 51°F on December 20?",
-   "touched": 1
   },
   {
    "id": "7897589",
@@ -5881,19 +5753,6 @@
    "touched": 0
   },
   {
-   "id": "7897394",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1038178236408931997096275837606646567860004001163327374861949093008927359489",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797688984,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Miami be between 68°F and 69°F on December 20?",
-   "touched": 1
-  },
-  {
    "id": "7897417",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6047,32 +5906,6 @@
    "ts": 1797702145,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-   "touched": 1
-  },
-  {
-   "id": "7897392",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1038178236408931997096275837606646567860004001163327374861949093008927358977",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797702145,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Miami be 65°F or below on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7897393",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1038178236408931997096275837606646567860004001163327374861949093008927359233",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797702145,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Miami be between 66°F and 67°F on December 20?",
    "touched": 1
   },
   {
@@ -10038,7 +9871,7 @@
    "ts": 1797789714,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Paris be 8°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920018",
@@ -10051,7 +9884,7 @@
    "ts": 1797789714,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Sao Paulo be 30°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920030",
@@ -10064,7 +9897,7 @@
    "ts": 1797789714,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Buenos Aires be 33°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920031",
@@ -10077,7 +9910,7 @@
    "ts": 1797789714,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Buenos Aires be 34°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920049",
@@ -10090,7 +9923,7 @@
    "ts": 1797789714,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Seattle be between 32°F and 33°F on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920060",
@@ -10103,7 +9936,7 @@
    "ts": 1797789714,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Denver be between 54°F and 55°F on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7944262",
@@ -10116,7 +9949,7 @@
    "ts": 1797789714,
    "end_ts": 1797865200,
    "q": "Will the US national average gas price be less than $3.3200 on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651376",
@@ -10129,7 +9962,7 @@
    "ts": 1797789714,
    "end_ts": 1797872400,
    "q": "Radford Highlanders vs. Virginia Tech Hokies (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7651461",
@@ -10142,7 +9975,7 @@
    "ts": 1797789714,
    "end_ts": 1797876000,
    "q": "Tennessee State Tigers vs. Vanderbilt Commodores (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7819103",
@@ -10155,7 +9988,7 @@
    "ts": 1797789714,
    "end_ts": 1797872400,
    "q": "Will the price of Ethereum be above $1,800 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819152",
@@ -10168,7 +10001,7 @@
    "ts": 1797789714,
    "end_ts": 1797872400,
    "q": "Will the price of XRP be between $0.40 and $0.50 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819154",
@@ -10181,7 +10014,7 @@
    "ts": 1797789714,
    "end_ts": 1797872400,
    "q": "Will the price of XRP be between $0.50 and $0.60 on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7819163",
@@ -10194,7 +10027,7 @@
    "ts": 1797789714,
    "end_ts": 1797872400,
    "q": "Will the price of XRP be between $1.00 and $1.10 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819165",
@@ -10207,7 +10040,7 @@
    "ts": 1797789714,
    "end_ts": 1797872400,
    "q": "Will the price of XRP be between $1.10 and $1.20 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917699",
@@ -10220,7 +10053,7 @@
    "ts": 1797791511,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Cape Town be 22°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920023",
@@ -10233,7 +10066,7 @@
    "ts": 1797791511,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Sao Paulo be 35°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920061",
@@ -10246,7 +10079,7 @@
    "ts": 1797791511,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Denver be between 56°F and 57°F on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917283",
@@ -12066,6 +11899,32 @@
    "ts": 1797832908,
    "end_ts": 1797915600,
    "q": "Will Ethereum dip to $1,200 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7920776",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "580998027981177175187538241390962636327629529913654910982006659903320489984",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797836508,
+   "end_ts": 1797879600,
+   "q": "Will it rain in San Francisco, CA on December 20?",
+   "touched": null
+  },
+  {
+   "id": "7957401",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "771183883710674012105949364271904976768367470921214375416760859899526643713",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797836508,
+   "end_ts": 1797915600,
+   "q": "Will Ethereum reach $1,850 on December 21?",
    "touched": null
   }
  ]

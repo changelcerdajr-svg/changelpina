@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.2 de 28 | corridas: 250
-- Capital inicial: $1,000.00 | valor actual: $1,031.69 | P&L: $+31.69 (+3.17%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.3 de 28 | corridas: 251
+- Capital inicial: $1,000.00 | valor actual: $1,031.74 | P&L: $+31.74 (+3.17%)
 - Efectivo libre: $417.63 | en ordenes abiertas: $358.75 (7) | en posiciones: $254.08 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 356 colocadas, 49 llenadas, 135 tocadas sin llenarse (sorteo 30%), 165 expiradas
+- Ordenes virtuales: 357 colocadas, 49 llenadas, 136 tocadas sin llenarse (sorteo 30%), 165 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,14 +30,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.35 | 98.9c | 98.9c | otros_cierre |  | Will there be 3 earthquakes of 6.5 or above magnitude worldwide? |
 | $51.43 | 98.7c | 99.6c | cripto_cierre |  | Will Ethereum reach $1,700 December 14-20? |
 | $49.99 | 99.7c | 99.7c | cripto_cierre |  | Will Ethereum reach $1,600 December 14-20? |
-| $51.40 | 97.0c | 97.9c | deportes_previo |  | Spread: Central Coast Mariners FC (-2.5) |
-| $49.92 | 97.3c | 97.9c | deportes_previo |  | Spread: Imisli FK (-1.5) |
+| $51.40 | 97.0c | 97.8c | deportes_previo |  | Spread: Central Coast Mariners FC (-2.5) |
+| $49.92 | 97.3c | 98.0c | deportes_previo |  | Spread: Imisli FK (-1.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4192 | abiertas: 297 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4192 | abiertas: 301 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 44 operaciones cerradas en 10.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 44 operaciones cerradas en 10.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
