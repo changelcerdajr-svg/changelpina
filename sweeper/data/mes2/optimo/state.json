@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.6635,
+ "cash": 198.6165,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7843656-1797804141",
-   "id": "7843656",
-   "q": "Jonathan Tetteh vs. Elvis Ahorgah",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1567161",
-   "side": 0,
-   "token": "558401485387549294638814232357838818902660703695450390623565741466910195712",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.99,
-   "ask": 1,
-   "shares": 49.47,
-   "cost": 49.2227,
-   "ts": 1797804141.459783,
-   "end_ts": 1797829199.999,
-   "hours": 6.96,
-   "liq": 3059
-  },
   {
    "oid": "7931941-1797807737",
    "id": "7931941",
@@ -191,6 +170,27 @@
    "end_ts": 1797872400.0,
    "hours": 7.97,
    "liq": 26437
+  },
+  {
+   "oid": "7651125-1797850917",
+   "id": "7651125",
+   "q": "Kentucky Christian Knights vs. Morehead State Eagles",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1521045",
+   "side": 1,
+   "token": "565023329403233291367578387803079245068803309678597221577400724633667239937",
+   "px": 0.989,
+   "tick": 0.001,
+   "mid": 0.989,
+   "bid": 0.979,
+   "ask": 0.999,
+   "shares": 49.8177,
+   "cost": 49.2697,
+   "ts": 1797850917.494911,
+   "end_ts": 1797876000.0,
+   "hours": 6.97,
+   "liq": 6446
   }
  ],
  "positions": [
@@ -340,7 +340,7 @@
    "hours": 10.97,
    "liq": 1470,
    "fill_ts": 1797818494.205694,
-   "mark": 0.9435,
+   "mark": 0.971,
    "stuck": false,
    "disputed": false
   },
@@ -365,7 +365,7 @@
    "hours": 11.96,
    "liq": 1162,
    "fill_ts": 1797819281.293483,
-   "mark": 0.995,
+   "mark": 0.996,
    "stuck": false,
    "disputed": false
   },
@@ -5157,13 +5157,26 @@
    "placed": 0,
    "shadow_open": 498,
    "shadow_closed": 20
+  },
+  {
+   "ts": "2026-12-21T11:02:32Z",
+   "equity": 985.39,
+   "cash": 198.62,
+   "orders": 9,
+   "positions": 8,
+   "closed": 49,
+   "scanned": 8793,
+   "candidates": 96,
+   "placed": 1,
+   "shadow_open": 467,
+   "shadow_closed": 34
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 391,
+  "placed": 392,
   "filled": 57,
-  "expired": 217,
+  "expired": 218,
   "touched_not_filled": 108
  },
  "shadow": [
@@ -5179,32 +5192,6 @@
    "end_ts": 1797224340,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 7 and December 13, 20",
    "touched": 0
-  },
-  {
-   "id": "7330437",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "7499364098582526339479324329034231983386361365331194244114940086692213017725",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797570243,
-   "end_ts": 1797656340,
-   "q": "Will the Fear & Greed Index be between 66 and 75 on December 18?",
-   "touched": 0
-  },
-  {
-   "id": "7330436",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "114939214316925849312694824496856064103326328528052552192070216211322326459389",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797573787,
-   "end_ts": 1797656340,
-   "q": "Will the Fear & Greed Index be between 56 and 65 on December 18?",
-   "touched": 1
   },
   {
    "id": "6439045",
@@ -5688,58 +5675,6 @@
    "touched": 0
   },
   {
-   "id": "7807916",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "897205557763457495030176084594727556311235674894548491928867538339125788673",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin reach $52,000 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7807926",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "585927660457044809244270555760337211388267610357985080454601508679747371009",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin dip to $42,000 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7807929",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "865373842424705254901236302873652327546272220795547331218002359251858620417",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin dip to $40,000 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7807932",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "661022053991688951748469513589903966926096534362141124100283084350523703297",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin dip to $38,000 December 14-20?",
-   "touched": 0
-  },
-  {
    "id": "7807964",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -5766,45 +5701,6 @@
    "touched": 1
   },
   {
-   "id": "7807976",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "600324221522292119734411150385044484161423079301190745123012779622262636545",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum reach $2,000 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7807978",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "831712951648779482400430161815738917661536000440658172185517142116682170369",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum reach $1,900 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7807990",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "837208111865485078017703392820933522321924097662201947260550024738358951937",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum reach $1,800 December 14-20?",
-   "touched": 1
-  },
-  {
    "id": "7807992",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -5815,84 +5711,6 @@
    "ts": 1797742953,
    "end_ts": 1797829200,
    "q": "Will Ethereum reach $1,700 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7808001",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "681423152585483689654421700234298624242706718383476185679003020183155507201",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $1,300 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7808003",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "826237103955544185575498418144880375834029238113650358396299851789049528321",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $1,200 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7808005",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "461306336667552243693958819752781753999865077222515025482638856253780000769",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $1,100 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7808007",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "592512032668262749106301566505385113052217464670707437642898526641856708609",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $1,000 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7808009",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "707353271107663410410115172859206347765390343143717090640948622709284143105",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $900 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7808011",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "734622184330857416361854180559233560683505313095501396090166172810183966721",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $800 December 14-20?",
    "touched": 1
   },
   {
@@ -5909,58 +5727,6 @@
    "touched": 0
   },
   {
-   "id": "7808016",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "465836983415299441196608901370409852158439184317878879120306630242267561985",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Solana reach $120 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7808017",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "659720177813915225623776670084105005849155788925941160941635152410203652097",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Solana reach $110 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7808019",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "772186501661473819345153430376685047579645255897704968930399480116682948609",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Solana reach $100 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7808021",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "568215350546262459438965796490394476648229088772485935104994253722865369089",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Solana reach $90 December 14-20?",
-   "touched": 0
-  },
-  {
    "id": "7808023",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -5971,32 +5737,6 @@
    "ts": 1797742953,
    "end_ts": 1797829200,
    "q": "Will Solana reach $80 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7808031",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "649312027114894080833558779624426271778885568560451452523484814593327366145",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Solana dip to $30 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7808033",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "730605959660893481467804024045590672737163430146155139973743896833747320833",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will Solana dip to $20 December 14-20?",
    "touched": 0
   },
   {
@@ -6036,19 +5776,6 @@
    "ts": 1797742953,
    "end_ts": 1797829200,
    "q": "Will XRP reach $1.30 December 14-20?",
-   "touched": 1
-  },
-  {
-   "id": "7808043",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "510050303739706372294467825281436682263343555379595803082401014583765499905",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will XRP reach $1.20 December 14-20?",
    "touched": 1
   },
   {
@@ -6143,19 +5870,6 @@
    "touched": 1
   },
   {
-   "id": "7808059",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "593951815126420679355898121007228812647770919956722809218955805066029694977",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829200,
-   "q": "Will XRP dip to $0.20 December 14-20?",
-   "touched": 1
-  },
-  {
    "id": "7808060",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -6208,19 +5922,6 @@
    "touched": 1
   },
   {
-   "id": "7883005",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "571336010363349274662254009244080960934694182098402144227464984464730357761",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797748275,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum dip to $1,400 December 14-20?",
-   "touched": 1
-  },
-  {
    "id": "7747138",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6231,19 +5932,6 @@
    "ts": 1797750203,
    "end_ts": 1797811140,
    "q": "Will there be 8 earthquakes of 5.5 or above magnitude worldwide?",
-   "touched": 1
-  },
-  {
-   "id": "7808027",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "560096613221546411873619375207423001878382722718722137084417878403594584065",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797750203,
-   "end_ts": 1797829200,
-   "q": "Will Solana dip to $50 December 14-20?",
    "touched": 1
   },
   {
@@ -9523,32 +9211,6 @@
    "touched": 1
   },
   {
-   "id": "7808029",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "901381757864572540135685567541945137489898671972967865946716318134999973889",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797829200,
-   "q": "Will Solana dip to $40 December 14-20?",
-   "touched": 0
-  },
-  {
-   "id": "7906392",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "714926782164839703525148562676511262118813619238956685972233618578798018561",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin dip to $44,000 December 14-20?",
-   "touched": 1
-  },
-  {
    "id": "7917368",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9728,7 +9390,7 @@
    "ts": 1797804141,
    "end_ts": 1797829200,
    "q": "Will Bitcoin reach $62,000 December 14-20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7807897",
@@ -9741,7 +9403,7 @@
    "ts": 1797804141,
    "end_ts": 1797829200,
    "q": "Will Bitcoin reach $60,000 December 14-20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7807938",
@@ -9754,59 +9416,7 @@
    "ts": 1797804141,
    "end_ts": 1797829200,
    "q": "Will Bitcoin dip to $34,000 December 14-20?",
-   "touched": null
-  },
-  {
-   "id": "7833027",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "59864035342025365015135559127977086237721303781563157426313994024698137626805",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797804141,
-   "end_ts": 1797829140,
-   "q": "Will SpaceX Starship Flight Test 16 launch by December 20, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7843656",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "558401485387549294638814232357838818902660703695450390623565741466910195712",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797804141,
-   "end_ts": 1797829199,
-   "q": "Jonathan Tetteh vs. Elvis Ahorgah",
-   "touched": null
-  },
-  {
-   "id": "7935528",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "802474195158176464942467514559773390626865044086225686134335081934019887105",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797804141,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin reach $49,000 on December 20?",
-   "touched": null
-  },
-  {
-   "id": "7935543",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "499850261246366910525073507711382338562997099494746252207382249945729859585",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797804141,
-   "end_ts": 1797829200,
-   "q": "Will Ethereum reach $1,650 on December 20?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917247",
@@ -9819,7 +9429,7 @@
    "ts": 1797804141,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in London be 8°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917318",
@@ -9832,7 +9442,7 @@
    "ts": 1797804141,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Wellington be 23°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917993",
@@ -9845,7 +9455,7 @@
    "ts": 1797804141,
    "end_ts": 1797854400,
    "q": "Will the lowest temperature in Karachi be 24°C or higher on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7944285",
@@ -9858,7 +9468,7 @@
    "ts": 1797804141,
    "end_ts": 1797865200,
    "q": "Will the US national average gas price be $3.3600+ on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819098",
@@ -9871,46 +9481,7 @@
    "ts": 1797804141,
    "end_ts": 1797872400,
    "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7801778",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "582332968929612638911212676036515198673009774605349133744017887441813766144",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797805809,
-   "end_ts": 1797829199,
-   "q": "Theophilous Kpakpo Allotey vs. Charlie Edwards",
-   "touched": null
-  },
-  {
-   "id": "7807935",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "609631955523528523949291626693143540748285467565607428129607820571645575169",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797805809,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin dip to $36,000 December 14-20?",
-   "touched": null
-  },
-  {
-   "id": "7743328",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "657963876320502462159362431800024001902461066528298190359315065824094453760",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797805809,
-   "end_ts": 1797847200,
-   "q": "UTR: Mihai Alexandru Coman vs. Karim Al-Amin",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917813",
@@ -9923,7 +9494,7 @@
    "ts": 1797805809,
    "end_ts": 1797854400,
    "q": "Will the lowest temperature in Hong Kong be 6°C or below on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7931941",
@@ -11639,6 +11210,45 @@
    "ts": 1797847321,
    "end_ts": 1797915600,
    "q": "Will Bitcoin reach $49,000 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7651391",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "746311353275393398458574700181904383062079994253644147067875692152711282689",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797850917,
+   "end_ts": 1797883200,
+   "q": "Coastal Carolina Chanticleers vs. Alabama Crimson Tide (W)",
+   "touched": null
+  },
+  {
+   "id": "7651407",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "549972110474409089300626841082678154168173448480449622910840225292600999937",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797850917,
+   "end_ts": 1797876000,
+   "q": "West Georgia Wolves vs. Georgia Tech Yellow Jackets (W)",
+   "touched": null
+  },
+  {
+   "id": "7957444",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "762337998257581225035641769457592475792553924235438057616062062016369524737",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797850917,
+   "end_ts": 1797915600,
+   "q": "Will Solana reach $65 on December 21?",
    "touched": null
   }
  ]
