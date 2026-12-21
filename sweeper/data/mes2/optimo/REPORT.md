@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.4 de 28 | corridas: 255
-- Capital inicial: $1,000.00 | valor actual: $985.39 | P&L: $-14.61 (-1.46%)
-- Efectivo libre: $198.62 | en ordenes abiertas: $442.91 (9) | en posiciones: $343.11 (8)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.5 de 28 | corridas: 256
+- Capital inicial: $1,000.00 | valor actual: $985.37 | P&L: $-14.63 (-1.46%)
+- Efectivo libre: $198.53 | en ordenes abiertas: $442.99 (9) | en posiciones: $343.11 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 392 colocadas, 57 llenadas, 108 tocadas sin llenarse (sorteo 30%), 218 expiradas
+- Ordenes virtuales: 395 colocadas, 57 llenadas, 110 tocadas sin llenarse (sorteo 30%), 219 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,7 +33,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
 | $49.17 | 99.4c | 99.9c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
-| $49.23 | 97.0c | 97.1c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
+| $49.23 | 97.0c | 97.0c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
 | $49.23 | 99.7c | 99.6c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
 | $49.23 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 21? |
 
@@ -41,20 +41,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4375 | abiertas: 467 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4404 | abiertas: 466 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2047 | 98.99c | 99.02% | +0.03 pts | -0.39 a +0.46 | 20 |
-| clima_cierre | tocadas | 1059 | 98.72c | 98.21% | -0.51 pts | -1.31 a +0.28 | 19 |
-| cripto_cierre | todas | 1590 | 98.80c | 99.94% | +1.14 pts | +1.01 a +1.27 | 1 |
-| cripto_cierre | tocadas | 1154 | 98.69c | 99.91% | +1.22 pts | +1.05 a +1.40 | 1 |
+| clima_cierre | todas | 2049 | 98.99c | 99.02% | +0.03 pts | -0.39 a +0.46 | 20 |
+| clima_cierre | tocadas | 1060 | 98.72c | 98.21% | -0.51 pts | -1.31 a +0.28 | 19 |
+| cripto_cierre | todas | 1617 | 98.80c | 99.94% | +1.14 pts | +1.01 a +1.26 | 1 |
+| cripto_cierre | tocadas | 1171 | 98.69c | 99.91% | +1.23 pts | +1.05 a +1.40 | 1 |
 | deportes_ganador | todas | 277 | 98.41c | 99.28% | +0.86 pts | -0.14 a +1.86 | 2 |
 | deportes_ganador | tocadas | 197 | 98.25c | 99.49% | +1.24 pts | +0.24 a +2.25 | 1 |
 | otros_cierre | todas | 461 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 311 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 4375 | 98.87c | 99.47% | +0.60 pts | +0.39 a +0.82 | 23 |
-| TOTAL | tocadas | 2721 | 98.67c | 99.23% | +0.56 pts | +0.23 a +0.89 | 21 |
+| TOTAL | todas | 4404 | 98.87c | 99.48% | +0.61 pts | +0.39 a +0.82 | 23 |
+| TOTAL | tocadas | 2739 | 98.67c | 99.23% | +0.57 pts | +0.24 a +0.89 | 21 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +71,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 49 operaciones cerradas en 10.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 49 operaciones cerradas en 10.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

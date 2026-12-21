@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 10.4 de 28 | corridas: 255
-- Capital inicial: $1,000.00 | valor actual: $653.64 | P&L: $-346.36 (-34.64%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 10.5 de 28 | corridas: 256
+- Capital inicial: $1,000.00 | valor actual: $653.55 | P&L: $-346.45 (-34.64%)
 - Efectivo libre: $458.56 | en ordenes abiertas: $0.00 (0) | en posiciones: $194.97 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 365 colocadas, 118 llenadas, 129 tocadas sin llenarse (sorteo 30%), 113 expiradas
@@ -39,28 +39,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
 | $51.06 | 99.8c | 99.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $73.51 | 99.7c | 99.9c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be between 300m and 340m? |
-| $34.57 | 99.2c | 99.7c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? |
+| $34.57 | 99.2c | 99.5c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 13660 | abiertas: 790 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 13693 | abiertas: 757 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3647 | 98.92c | 98.71% | -0.21 pts | -0.57 a +0.15 | 47 |
-| clima_cierre | tocadas | 3451 | 98.95c | 98.64% | -0.31 pts | -0.70 a +0.07 | 47 |
-| cripto_cierre | todas | 1971 | 98.64c | 98.99% | +0.35 pts | -0.09 a +0.79 | 20 |
-| cripto_cierre | tocadas | 1772 | 98.74c | 98.87% | +0.13 pts | -0.36 a +0.62 | 20 |
+| clima_cierre | todas | 3653 | 98.92c | 98.71% | -0.21 pts | -0.57 a +0.16 | 47 |
+| clima_cierre | tocadas | 3457 | 98.95c | 98.64% | -0.31 pts | -0.69 a +0.07 | 47 |
+| cripto_cierre | todas | 1998 | 98.65c | 99.00% | +0.35 pts | -0.08 a +0.79 | 20 |
+| cripto_cierre | tocadas | 1798 | 98.75c | 98.89% | +0.14 pts | -0.34 a +0.62 | 20 |
 | deportes_previo | todas | 6719 | 97.90c | 97.34% | -0.56 pts | -0.94 a -0.18 | 180 |
 | deportes_previo | tocadas | 6547 | 97.93c | 97.33% | -0.60 pts | -0.99 a -0.21 | 176 |
 | otros_cierre | todas | 1266 | 99.16c | 98.74% | -0.42 pts | -1.04 a +0.19 | 16 |
 | otros_cierre | tocadas | 1206 | 99.15c | 98.67% | -0.48 pts | -1.12 a +0.17 | 16 |
 | post_fin_90_97 | todas | 57 | 94.01c | 96.49% | +2.48 pts | -2.34 a +7.30 | 2 |
 | post_fin_90_97 | tocadas | 53 | 94.05c | 96.23% | +2.18 pts | -3.00 a +7.35 | 2 |
-| TOTAL | todas | 13660 | 98.38c | 98.07% | -0.31 pts | -0.54 a -0.08 | 265 |
-| TOTAL | tocadas | 13029 | 98.41c | 98.00% | -0.40 pts | -0.64 a -0.16 | 261 |
+| TOTAL | todas | 13693 | 98.38c | 98.07% | -0.31 pts | -0.54 a -0.08 | 265 |
+| TOTAL | tocadas | 13061 | 98.41c | 98.01% | -0.40 pts | -0.64 a -0.16 | 261 |
 
 Peores casos del registro sombra:
 
@@ -77,4 +77,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 114 operaciones cerradas en 10.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 114 operaciones cerradas en 10.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
