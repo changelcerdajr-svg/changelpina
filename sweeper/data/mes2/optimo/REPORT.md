@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.0 de 28 | corridas: 243
-- Capital inicial: $1,000.00 | valor actual: $984.53 | P&L: $-15.47 (-1.55%)
-- Efectivo libre: $198.85 | en ordenes abiertas: $541.00 (11) | en posiciones: $244.38 (6)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.0 de 28 | corridas: 244
+- Capital inicial: $1,000.00 | valor actual: $984.67 | P&L: $-15.33 (-1.53%)
+- Efectivo libre: $198.78 | en ordenes abiertas: $590.43 (12) | en posiciones: $195.42 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 380 colocadas, 54 llenadas, 104 tocadas sin llenarse (sorteo 30%), 211 expiradas
+- Ordenes virtuales: 382 colocadas, 54 llenadas, 104 tocadas sin llenarse (sorteo 30%), 212 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | 7 | 98.34c | 85.06% | 48.7-97.4% | -13.28 pts | $-46.11 | 0.80 |
+| clima_cierre | 8 | 98.45c | 86.95% | 52.9-97.8% | -11.50 pts | $-45.72 | 0.82 |
 | cripto_cierre | 13 | 98.92c | 100.00% | 77.2-100.0% | +1.08 pts | $+7.09 | 0.20 |
 | deportes_ganador | 19 | 98.01c | 100.00% | 83.2-100.0% | +1.99 pts | $+19.29 | 0.47 |
 | otros_cierre | 9 | 99.13c | 100.00% | 70.1-100.0% | +0.87 pts | $+3.97 | 0.51 |
-| TOTAL | 48 | 98.52c | 97.87% | 89.1-99.6% | -0.64 pts | $-15.76 | 0.45 |
+| TOTAL | 49 | 98.53c | 97.92% | 89.3-99.6% | -0.61 pts | $-15.37 | 0.46 |
 
 ## Peores casos
 
@@ -32,27 +32,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $48.96 | 99.2c | 100.0c | clima_cierre |  | Will the highest temperature in London be 9°C on December 20? |
-| $49.17 | 99.4c | 98.1c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
+| $49.17 | 99.4c | 98.4c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4153 | abiertas: 577 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4171 | abiertas: 574 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1930 | 98.98c | 99.02% | +0.03 pts | -0.40 a +0.47 | 19 |
-| clima_cierre | tocadas | 997 | 98.71c | 98.19% | -0.52 pts | -1.34 a +0.31 | 18 |
+| clima_cierre | todas | 1936 | 98.98c | 99.02% | +0.04 pts | -0.40 a +0.47 | 19 |
+| clima_cierre | tocadas | 1002 | 98.71c | 98.20% | -0.51 pts | -1.33 a +0.31 | 18 |
 | cripto_cierre | todas | 1521 | 98.80c | 99.93% | +1.13 pts | +0.99 a +1.27 | 1 |
 | cripto_cierre | tocadas | 1101 | 98.69c | 99.91% | +1.22 pts | +1.03 a +1.40 | 1 |
-| deportes_ganador | todas | 252 | 98.39c | 99.21% | +0.82 pts | -0.28 a +1.92 | 2 |
-| deportes_ganador | tocadas | 186 | 98.25c | 99.46% | +1.22 pts | +0.15 a +2.28 | 1 |
+| deportes_ganador | todas | 264 | 98.38c | 99.24% | +0.86 pts | -0.19 a +1.91 | 2 |
+| deportes_ganador | tocadas | 193 | 98.24c | 99.48% | +1.24 pts | +0.21 a +2.26 | 1 |
 | otros_cierre | todas | 450 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
 | otros_cierre | tocadas | 305 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
-| TOTAL | todas | 4153 | 98.87c | 99.47% | +0.60 pts | +0.38 a +0.82 | 22 |
-| TOTAL | tocadas | 2589 | 98.66c | 99.23% | +0.56 pts | +0.23 a +0.90 | 20 |
+| TOTAL | todas | 4171 | 98.86c | 99.47% | +0.61 pts | +0.39 a +0.83 | 22 |
+| TOTAL | tocadas | 2601 | 98.66c | 99.23% | +0.57 pts | +0.23 a +0.90 | 20 |
 
 Peores casos del registro sombra:
 
@@ -69,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 48 operaciones cerradas en 10.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 49 operaciones cerradas en 10.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
