@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.5293,
+ "cash": 198.6433,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7917282-1797818494",
-   "id": "7917282",
-   "q": "Will the highest temperature in Seoul (Incheon) be 6°C on December 21?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1585274",
-   "side": 1,
-   "token": "913216140010846855958670982843049969739307671503670548735159676983685679105",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.98,
-   "ask": 0.989,
-   "shares": 50.0305,
-   "cost": 49.23,
-   "ts": 1797818494.205694,
-   "end_ts": 1797854400.0,
-   "hours": 9.97,
-   "liq": 1108
-  },
   {
    "oid": "7807919-1797825714",
    "id": "7807919",
@@ -170,6 +149,27 @@
    "end_ts": 1797908400.0,
    "hours": 14.97,
    "liq": 6079
+  },
+  {
+   "oid": "7935642-1797861733",
+   "id": "7935642",
+   "q": "Will the highest temperature in Warsaw be 9°C on December 22?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1590066",
+   "side": 1,
+   "token": "949930226069918981962481340993347578142339935145332936810653431790816986625",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 49.2638,
+   "cost": 49.116,
+   "ts": 1797861733.354183,
+   "end_ts": 1797940800.0,
+   "hours": 21.96,
+   "liq": 1951
   }
  ],
  "positions": [
@@ -394,7 +394,9 @@
    "hours": 4.97,
    "liq": 20903,
    "fill_ts": 1797858128.0164,
-   "mark": 0.989
+   "mark": 0.993,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5198,13 +5200,26 @@
    "placed": 0,
    "shadow_open": 482,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-21T14:03:06Z",
+   "equity": 984.22,
+   "cash": 198.64,
+   "orders": 8,
+   "positions": 9,
+   "closed": 49,
+   "scanned": 9049,
+   "candidates": 172,
+   "placed": 1,
+   "shadow_open": 521,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 395,
+  "placed": 396,
   "filled": 58,
-  "expired": 219,
+  "expired": 220,
   "touched_not_filled": 110
  },
  "shadow": [
@@ -9551,19 +9566,6 @@
    "touched": 1
   },
   {
-   "id": "7678937",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1095981759116641071905616824579860302291552344641085533842699599687610008576",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797818494,
-   "end_ts": 1797829140,
-   "q": "Will OpenRouter process 280T or more tokens the week of December 14?",
-   "touched": null
-  },
-  {
    "id": "7917282",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9574,7 +9576,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Seoul (Incheon) be 6°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917295",
@@ -9587,33 +9589,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Ankara be 4°C on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7917316",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1343831236706806776470211169999421875031502392643953128536022668172299601664",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797818494,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Wellington be 21°C on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7917317",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1343831236706806776470211169999421875031502392643953128536022668172299601921",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797818494,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Wellington be 22°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917373",
@@ -9626,7 +9602,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Tokyo be 7°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917495",
@@ -9639,7 +9615,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Chongqing be 12°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917496",
@@ -9652,7 +9628,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Chongqing be 13°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917537",
@@ -9665,7 +9641,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Chengdu be 6°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917656",
@@ -9678,7 +9654,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the lowest temperature in London be 0°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917681",
@@ -9691,7 +9667,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Jeddah be 35°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7919008",
@@ -9704,7 +9680,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Austin be between 74°F and 75°F on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920051",
@@ -9717,7 +9693,7 @@
    "ts": 1797818494,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Seattle be between 36°F and 37°F on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819121",
@@ -9730,7 +9706,7 @@
    "ts": 1797818494,
    "end_ts": 1797872400,
    "q": "Will the price of Bitcoin be above $50,000 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819144",
@@ -9743,7 +9719,7 @@
    "ts": 1797818494,
    "end_ts": 1797872400,
    "q": "Will the price of Solana be between $90 and $100 on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7819147",
@@ -9756,7 +9732,7 @@
    "ts": 1797818494,
    "end_ts": 1797872400,
    "q": "Will the price of Solana be greater than $100 on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7819150",
@@ -9769,7 +9745,7 @@
    "ts": 1797818494,
    "end_ts": 1797872400,
    "q": "Will the price of XRP be less than $0.30 on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7819167",
@@ -9782,7 +9758,7 @@
    "ts": 1797818494,
    "end_ts": 1797872400,
    "q": "Will the price of XRP be greater than $1.20 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7179199",
@@ -9795,7 +9771,7 @@
    "ts": 1797818494,
    "end_ts": 1797897540,
    "q": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7179200",
@@ -9808,7 +9784,7 @@
    "ts": 1797818494,
    "end_ts": 1797897540,
    "q": "Will \"Dune: Part Three\" score at least 87 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651106",
@@ -9821,7 +9797,7 @@
    "ts": 1797818494,
    "end_ts": 1797904800,
    "q": "Northern Illinois Huskies vs. Arizona Wildcats",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651543",
@@ -9834,7 +9810,7 @@
    "ts": 1797818494,
    "end_ts": 1797901200,
    "q": "Eastern Illinois Panthers vs. Northwestern Wildcats (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7850566",
@@ -9847,7 +9823,7 @@
    "ts": 1797818494,
    "end_ts": 1797897540,
    "q": "Will \"Avengers: Doomsday\" score at least 46 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7850567",
@@ -9860,7 +9836,7 @@
    "ts": 1797818494,
    "end_ts": 1797897540,
    "q": "Will \"Avengers: Doomsday\" score at least 48 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7891186",
@@ -9873,7 +9849,7 @@
    "ts": 1797818494,
    "end_ts": 1797897540,
    "q": "Will \"Avengers: Doomsday\" score at least 42 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7741692",
@@ -11472,6 +11448,552 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in San Francisco be 62°F or higher on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7926654",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "536709574664102459862619050105872387496373668251868508057795805194242490369",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797872400,
+   "q": "XRP Up or Down on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7943056",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "582751522950796100206081386377983964190865928742228832074330248214099263488",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797861900,
+   "q": "Bitcoin Up or Down - December 21, 9:00AM-9:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7891187",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "24820972234274712310926164025774740690520427877004604605213687085835991609227",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797897540,
+   "q": "Will \"Avengers: Doomsday\" score at least 41 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7935722",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1100135475974733333719255962900373560040767426809501584094584552998689572097",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in London be 7°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935752",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1188288821762787142348858865841793276603525093168452073589305164399785280001",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Ankara be 2°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935769",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1144598973649131159508591163655211438233735572169425220393430172681300346881",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Wellington be 19°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935782",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1056830741239952286666673776458823367088041161133472603646694979183365327361",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Lucknow be 26°C or higher on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935791",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1146020259131863289538925076092492788027389292591928125657897319391496767489",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Munich be 7°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935820",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1220831830755641179857638097608952865439242136675295550731461707620579017729",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Hong Kong be 17°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935824",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1220831830755641179857638097608952865439242136675295550731461707620579018753",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Hong Kong be 21°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935858",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1355810845174750065467240296789248959126769369117843245315057343016852259585",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Milan be 5°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935860",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1355810845174750065467240296789248959126769369117843245315057343016852259841",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Milan be 6°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935873",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "935176506994465402707823564914879612037726358560119611449120823899242627841",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Madrid be 9°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935879",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "935176506994465402707823564914879612037726358560119611449120823899242629121",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Madrid be 14°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935881",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "935176506994465402707823564914879612037726358560119611449120823899242629377",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Madrid be 15°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935921",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1053799034593481159980180753762961686170734655424166744847454270847300142337",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Beijing be 1°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936027",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1250828373003560632461362529358880669465203624908544039052798409157686331393",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Amsterdam be 10°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936058",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1215356809969582844563667451038245306972204448612851037686391340151859054849",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the lowest temperature in London be 8°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936067",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "951476395632149168279669311011302239099834049681529472398010055816367833601",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Jeddah be 30°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936080",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "951476395632149168279669311011302239099834049681529472398010055816367835393",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Jeddah be 37°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936103",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1109383222030604493637083179198223189575346082720505769259757870070435415809",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the lowest temperature in Seoul (Incheon) be 4°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936126",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1113261176940819749211856003418465319232172164585245311653664501922522989313",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Qingdao be 5°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936897",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1013378635505576756370534350060160571080958460393798478048838170667080745729",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in New York City be between 42°F and 43°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936898",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1013378635505576756370534350060160571080958460393798478048838170667080745985",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in New York City be between 44°F and 45°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936901",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1013378635505576756370534350060160571080958460393798478048838170667080746753",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in New York City be between 50°F and 51°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936955",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1336764265334425650376933166062323152440218150783203065978094877336081006849",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Dallas be between 64°F and 65°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936956",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1336764265334425650376933166062323152440218150783203065978094877336081007105",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936978",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1211042320096671730877471888558138936486644222023196977087468394942199497217",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Miami be between 72°F and 73°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936979",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1211042320096671730877471888558138936486644222023196977087468394942199497473",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Miami be between 74°F and 75°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936984",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1211042320096671730877471888558138936486644222023196977087468394942199498753",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Miami be between 84°F and 85°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7937011",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1033352727575018106936416748795408992498014860583123541067353634103871144449",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Houston be between 68°F and 69°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7937017",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1033352727575018106936416748795408992498014860583123541067353634103871145985",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Houston be between 80°F and 81°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938228",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1145427677436152232226938130254297998362710955028500175960402050756949049857",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Sao Paulo be 28°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938239",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1029015637841136570788246942192786328416752322201780267481488468168578957825",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Buenos Aires be 27°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938240",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1029015637841136570788246942192786328416752322201780267481488468168578958081",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Buenos Aires be 28°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938258",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1066090480728536703577908596933604071647898428336110882332468886283650861569",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Toronto be 8°C or higher on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938282",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "932210514844360683668145204205609383165886960569388966363157310667260690689",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Los Angeles be between 54°F and 55°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938283",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "932210514844360683668145204205609383165886960569388966363157310667260690945",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Los Angeles be between 56°F and 57°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938286",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "932210514844360683668145204205609383165886960569388966363157310667260691713",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938287",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "932210514844360683668145204205609383165886960569388966363157310667260691969",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938305",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930177175609158438689986281032015223237331707056202629447132725493945598465",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Mexico City be 20°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938313",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "930177175609158438689986281032015223237331707056202629447132725493945600513",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797861733,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Mexico City be 28°C or higher on December 22?",
    "touched": null
   }
  ]
