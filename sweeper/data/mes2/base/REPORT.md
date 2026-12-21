@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.8 de 28 | corridas: 264
-- Capital inicial: $1,000.00 | valor actual: $1,034.44 | P&L: $+34.44 (+3.44%)
-- Efectivo libre: $414.49 | en ordenes abiertas: $517.42 (10) | en posiciones: $103.55 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.8 de 28 | corridas: 265
+- Capital inicial: $1,000.00 | valor actual: $1,030.37 | P&L: $+30.37 (+3.04%)
+- Efectivo libre: $415.56 | en ordenes abiertas: $516.36 (10) | en posiciones: $103.55 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 386 colocadas, 52 llenadas, 153 tocadas sin llenarse (sorteo 30%), 171 expiradas
+- Ordenes virtuales: 388 colocadas, 52 llenadas, 154 tocadas sin llenarse (sorteo 30%), 172 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,27 +27,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.77 | 96.0c | 94.1c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 70°F and 71°F on December 21? |
+| $51.77 | 96.0c | 86.6c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 70°F and 71°F on December 21? |
 | $51.77 | 99.7c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 21, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4357 | abiertas: 345 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4363 | abiertas: 344 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1549 | 98.77c | 99.87% | +1.10 pts | +0.92 a +1.28 | 2 |
 | cripto_cierre | tocadas | 1143 | 98.65c | 99.83% | +1.18 pts | +0.93 a +1.42 | 2 |
-| deportes_previo | todas | 2306 | 98.14c | 98.87% | +0.73 pts | +0.30 a +1.16 | 26 |
-| deportes_previo | tocadas | 1933 | 98.05c | 98.71% | +0.66 pts | +0.16 a +1.16 | 25 |
+| deportes_previo | todas | 2312 | 98.14c | 98.83% | +0.69 pts | +0.25 a +1.13 | 27 |
+| deportes_previo | tocadas | 1939 | 98.05c | 98.66% | +0.61 pts | +0.10 a +1.12 | 26 |
 | otros_cierre | todas | 478 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.19 | 0 |
 | otros_cierre | tocadas | 322 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
 | post_fin_95_97 | todas | 24 | 96.27c | 100.00% | +3.73 pts | +3.52 a +3.95 | 0 |
 | post_fin_95_97 | tocadas | 20 | 96.20c | 100.00% | +3.80 pts | +3.55 a +4.04 | 0 |
-| TOTAL | todas | 4357 | 98.43c | 99.36% | +0.92 pts | +0.69 a +1.16 | 28 |
-| TOTAL | tocadas | 3418 | 98.30c | 99.21% | +0.91 pts | +0.62 a +1.21 | 27 |
+| TOTAL | todas | 4363 | 98.43c | 99.34% | +0.90 pts | +0.66 a +1.14 | 29 |
+| TOTAL | tocadas | 3424 | 98.30c | 99.18% | +0.88 pts | +0.58 a +1.19 | 28 |
 
 Peores casos del registro sombra:
 
@@ -60,7 +60,7 @@ Peores casos del registro sombra:
 - 98.5c -> pago 0.0 | cripto_cierre | tocada | Bitcoin Up or Down - December 10, 7:10PM-7:15PM ET
 - 98.2c -> pago 0.0 | deportes_previo | tocada | Spread: Amed Sportif (-3.5)
 - 98.0c -> pago 0.0 | deportes_previo | tocada | Spread: Magic (-25.5)
-- 97.9c -> pago 0.0 | deportes_previo | tocada | Spread: Holstein Kiel (-3.5)
+- 98.0c -> pago 0.0 | deportes_previo | tocada | Manisa Futbol Kulubu vs. Sariyer SK: O/U 6.5
 
 ## Veredicto
 

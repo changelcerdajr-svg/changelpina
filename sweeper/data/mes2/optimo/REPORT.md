@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.8 de 28 | corridas: 264
-- Capital inicial: $1,000.00 | valor actual: $983.81 | P&L: $-16.19 (-1.62%)
-- Efectivo libre: $199.63 | en ordenes abiertas: $393.57 (8) | en posiciones: $392.08 (9)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.8 de 28 | corridas: 265
+- Capital inicial: $1,000.00 | valor actual: $983.83 | P&L: $-16.17 (-1.62%)
+- Efectivo libre: $199.63 | en ordenes abiertas: $344.38 (7) | en posiciones: $441.27 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 404 colocadas, 60 llenadas, 113 tocadas sin llenarse (sorteo 30%), 223 expiradas
+- Ordenes virtuales: 405 colocadas, 61 llenadas, 114 tocadas sin llenarse (sorteo 30%), 223 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,26 +36,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $49.23 | 97.0c | 96.8c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
 | $49.23 | 99.7c | 99.6c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
 | $49.27 | 98.9c | 98.9c | deportes_ganador |  | Kentucky Christian Knights vs. Morehead State Eagles |
-| $48.93 | 97.9c | 98.6c | deportes_ganador |  | VMI Keydets vs. Virginia Tech Hokies |
+| $49.19 | 98.9c | 98.9c | cripto_cierre |  | Gold (XAUUSD) Up or Down on December 21? |
+| $48.93 | 97.9c | 98.7c | deportes_ganador |  | VMI Keydets vs. Virginia Tech Hokies |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4551 | abiertas: 558 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4561 | abiertas: 554 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2117 | 99.00c | 99.01% | +0.01 pts | -0.41 a +0.43 | 21 |
-| clima_cierre | tocadas | 1089 | 98.73c | 98.16% | -0.57 pts | -1.36 a +0.23 | 20 |
+| clima_cierre | todas | 2127 | 99.00c | 99.01% | +0.01 pts | -0.40 a +0.43 | 21 |
+| clima_cierre | tocadas | 1096 | 98.73c | 98.18% | -0.55 pts | -1.34 a +0.23 | 20 |
 | cripto_cierre | todas | 1688 | 98.80c | 99.94% | +1.14 pts | +1.02 a +1.26 | 1 |
 | cripto_cierre | tocadas | 1217 | 98.69c | 99.92% | +1.23 pts | +1.06 a +1.40 | 1 |
 | deportes_ganador | todas | 278 | 98.41c | 99.28% | +0.87 pts | -0.13 a +1.87 | 2 |
 | deportes_ganador | tocadas | 198 | 98.25c | 99.49% | +1.25 pts | +0.25 a +2.25 | 1 |
 | otros_cierre | todas | 468 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.19 | 0 |
 | otros_cierre | tocadas | 315 | 98.68c | 100.00% | +1.32 pts | +1.27 a +1.38 | 0 |
-| TOTAL | todas | 4551 | 98.87c | 99.47% | +0.60 pts | +0.39 a +0.81 | 24 |
-| TOTAL | tocadas | 2819 | 98.67c | 99.22% | +0.55 pts | +0.22 a +0.87 | 22 |
+| TOTAL | todas | 4561 | 98.88c | 99.47% | +0.60 pts | +0.39 a +0.81 | 24 |
+| TOTAL | tocadas | 2826 | 98.67c | 99.22% | +0.55 pts | +0.23 a +0.87 | 22 |
 
 Peores casos del registro sombra:
 
