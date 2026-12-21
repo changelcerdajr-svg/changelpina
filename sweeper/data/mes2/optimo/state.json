@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.6817,
+ "cash": 198.6635,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7843654-1797798694",
-   "id": "7843654",
-   "q": "Samuel Takyi vs. Reece Bellotti",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1567159",
-   "side": 0,
-   "token": "642044440189167176524631841247837421484551853561025394882266432585078931456",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.99,
-   "ask": 1,
-   "shares": 49.4676,
-   "cost": 49.2202,
-   "ts": 1797798694.383281,
-   "end_ts": 1797829199.999,
-   "hours": 8.47,
-   "liq": 7880
-  },
   {
    "oid": "7843656-1797804141",
    "id": "7843656",
@@ -191,6 +170,27 @@
    "end_ts": 1797908400.0,
    "hours": 18.97,
    "liq": 6014
+  },
+  {
+   "oid": "7651376-1797843701",
+   "id": "7651376",
+   "q": "Radford Highlanders vs. Virginia Tech Hokies (W)",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1521102",
+   "side": 1,
+   "token": "853544802704395397914041642297542545972334742563293356603779019923211157505",
+   "px": 0.989,
+   "tick": 0.001,
+   "mid": 0.989,
+   "bid": 0.979,
+   "ask": 0.999,
+   "shares": 49.786,
+   "cost": 49.2384,
+   "ts": 1797843701.740537,
+   "end_ts": 1797872400.0,
+   "hours": 7.97,
+   "liq": 26437
   }
  ],
  "positions": [
@@ -340,7 +340,7 @@
    "hours": 10.97,
    "liq": 1470,
    "fill_ts": 1797818494.205694,
-   "mark": 0.976,
+   "mark": 0.9645,
    "stuck": false,
    "disputed": false
   },
@@ -365,7 +365,7 @@
    "hours": 11.96,
    "liq": 1162,
    "fill_ts": 1797819281.293483,
-   "mark": 0.988,
+   "mark": 0.9895,
    "stuck": false,
    "disputed": false
   },
@@ -5131,13 +5131,26 @@
    "placed": 1,
    "shadow_open": 495,
    "shadow_closed": 30
+  },
+  {
+   "ts": "2026-12-21T09:02:08Z",
+   "equity": 984.77,
+   "cash": 198.66,
+   "orders": 9,
+   "positions": 8,
+   "closed": 49,
+   "scanned": 8430,
+   "candidates": 113,
+   "placed": 1,
+   "shadow_open": 516,
+   "shadow_closed": 8
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 390,
+  "placed": 391,
   "filled": 57,
-  "expired": 216,
+  "expired": 217,
   "touched_not_filled": 108
  },
  "shadow": [
@@ -5571,19 +5584,6 @@
    "touched": 0
   },
   {
-   "id": "7898358",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067830399521035090797594907848476540287250387196301487501789945384077885441",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Denver be 53°F or below on December 20?",
-   "touched": 1
-  },
-  {
    "id": "6439064",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5646,19 +5646,6 @@
    "ts": 1797702145,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-   "touched": 1
-  },
-  {
-   "id": "7898359",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067830399521035090797594907848476540287250387196301487501789945384077885697",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797706995,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Denver be between 54°F and 55°F on December 20?",
    "touched": 1
   },
   {
@@ -8431,19 +8418,6 @@
    "touched": 1
   },
   {
-   "id": "7743343",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "755483894170412467594164143931064657092653872797475798968520263265941454848",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797775343,
-   "end_ts": 1797847200,
-   "q": "UTR: Miguel Avendano Cadena vs. Arsene Pougault",
-   "touched": 0
-  },
-  {
    "id": "7917672",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9796,45 +9770,6 @@
    "touched": 1
   },
   {
-   "id": "7926611",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "772837526328392458827097725990618010587884584666819856022423237929635676160",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797800400,
-   "q": "BNB Up or Down - December 20, 12:00PM-4:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7926613",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "499609738008201964721725140823272300871404485278702855166925590742108733440",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797800400,
-   "q": "XRP Up or Down - December 20, 12:00PM-4:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7926634",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "817416155833334733561660570236313420519671379477275182827730332744557789184",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797800400,
-   "q": "Ethereum Up or Down - December 20, 12:00PM-4:00PM ET",
-   "touched": null
-  },
-  {
    "id": "7808029",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -9845,20 +9780,7 @@
    "ts": 1797798694,
    "end_ts": 1797829200,
    "q": "Will Solana dip to $40 December 14-20?",
-   "touched": null
-  },
-  {
-   "id": "7843654",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "642044440189167176524631841247837421484551853561025394882266432585078931456",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797829199,
-   "q": "Samuel Takyi vs. Reece Bellotti",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7906392",
@@ -9871,20 +9793,7 @@
    "ts": 1797798694,
    "end_ts": 1797829200,
    "q": "Will Bitcoin dip to $44,000 December 14-20?",
-   "touched": null
-  },
-  {
-   "id": "7935533",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "787320514708416323865509947497687273978725335352954184704377488691171426305",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797829200,
-   "q": "Will Bitcoin dip to $44,000 on December 20?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917368",
@@ -9897,7 +9806,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Tokyo be 3°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917387",
@@ -9910,7 +9819,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Hong Kong be 13°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917452",
@@ -9923,7 +9832,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Madrid be 7°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917531",
@@ -9936,7 +9845,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Wuhan be 11°C or higher on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917602",
@@ -9949,7 +9858,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Busan be 5°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917713",
@@ -9962,7 +9871,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the lowest temperature in Seoul (Incheon) be -3°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917811",
@@ -9975,7 +9884,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Manila be 35°C or higher on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7920019",
@@ -9988,7 +9897,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Sao Paulo be 31°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920032",
@@ -10001,7 +9910,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Buenos Aires be 35°C on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7920085",
@@ -10014,7 +9923,7 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7206145",
@@ -10027,7 +9936,7 @@
    "ts": 1797798694,
    "end_ts": 1797865200,
    "q": "Will \"Dune: Part Three\" score at least 95 on the Rotten Tomatoes Popcornmeter?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917908",
@@ -11574,6 +11483,383 @@
    "ts": 1797840096,
    "end_ts": 1797915600,
    "q": "Will Bitcoin dip to $38,000 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7206139",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "25176438400708509508600676760052188830799002041585806186695468560834879962318",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797865200,
+   "q": "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Popcornmeter?",
+   "touched": null
+  },
+  {
+   "id": "7651125",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "565023329403233291367578387803079245068803309678597221577400724633667239937",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797876000,
+   "q": "Kentucky Christian Knights vs. Morehead State Eagles",
+   "touched": null
+  },
+  {
+   "id": "7651188",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "770248093433810972662418948285785330081770785892179988083598280866943467521",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797876000,
+   "q": "William Carey Crusaders vs. Troy Trojans",
+   "touched": null
+  },
+  {
+   "id": "7651189",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "686650956854419161255775658266700861432494558789985375161546493286345080833",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797876000,
+   "q": "Arlington Baptist Patriots vs. UT Arlington Mavericks",
+   "touched": null
+  },
+  {
+   "id": "7819096",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1012655951528966991655818980176271673824299478541664526324783310703798781441",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797872400,
+   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819099",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "728643798074706627260923673900589050569353325185022584166175003703175544833",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797872400,
+   "q": "Will the price of Ethereum be above $1,600 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819119",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "849185349408595364944455792247824428988463108482145578453923818921651077121",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797872400,
+   "q": "Will the price of Bitcoin be above $48,000 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819120",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1024516768728070709267930248700313036592208815312223731432832892939005855489",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797872400,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819164",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "747084584061720326693982520362666229240496820943956971944674175512492376065",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797872400,
+   "q": "Will the price of XRP be above $0.80 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7651122",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "649910353056090578675954359229804330708354825360003751107006168284102918145",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797879600,
+   "q": "IU Columbus Crimson Pride vs. Bellarmine Knights",
+   "touched": null
+  },
+  {
+   "id": "7651136",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "583316098037925295325695893110653235462729082579859458706858875320235196417",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797879600,
+   "q": "North Florida Ospreys vs. Texas A&M Aggies",
+   "touched": null
+  },
+  {
+   "id": "7651181",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "816430301761286623746208487003086074014121521443811190611288358827862261761",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797886800,
+   "q": "Detroit Titans vs. Michigan Wolverines",
+   "touched": null
+  },
+  {
+   "id": "7651149",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "624872366674069929371042720810475109820348345570651181605861228327288700929",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797890400,
+   "q": "Milwaukee Panthers vs. Vanderbilt Commodores",
+   "touched": null
+  },
+  {
+   "id": "7651186",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "821581724700350103951549147996616472375221852835434947443080307178813259777",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797890400,
+   "q": "East-West Phantoms vs. Western Illinois Leathernecks",
+   "touched": null
+  },
+  {
+   "id": "7957409",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "519453548412229510756861474186664837739615110283223340250341983376390488065",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Ethereum reach $1,650 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957428",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "817663520852088691233690361761966635605420255239338838740391522142630445057",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana reach $80 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957430",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "646388768232703596821650022699229912160324590111234089547682392313937526785",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana reach $75 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957433",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "640306506135335639077906464737824473277328996371605463913653096230313525249",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana reach $70 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957459",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "508128020156989502133053947714728222579374627715178899064774430418016403457",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana dip to $50 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957462",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "554711911183837553453398892268262651460877979711882446493036834855000735745",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana dip to $45 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957465",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "510507177407445634548559438024159314212775672546281729335457132157471817729",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana dip to $40 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957475",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "550004357595477641508492895208749251116886547437643082832311459794831540225",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will Solana dip to $35 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957491",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "624927046712445058011387417333094699195724499304459958982681663600576167937",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP reach $1.00 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957493",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "751675761771495404221332718391156529754946109035475841503085600738518237185",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP reach $0.95 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957495",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "509726368097292686888023791448095603729761555728442335527364302414310014977",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP reach $0.90 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957497",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "759019874708547404125038105008838263174582267386435119347947886184658632705",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP reach $0.85 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957505",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "777935369937974258034579541262940098890065625403308726484491550258198740993",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP dip to $0.65 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957508",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "651615697628185674074756457708309004589300797707127741021848307980145000449",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP dip to $0.60 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957510",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "605318004850959197626481910290713903424359973651442452365247417569981235201",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797843701,
+   "end_ts": 1797915600,
+   "q": "Will XRP dip to $0.55 on December 21?",
    "touched": null
   }
  ]
