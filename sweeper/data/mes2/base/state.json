@@ -194,7 +194,7 @@
    "hours": 6.98,
    "liq": 13115,
    "fill_ts": 1797798656.624257,
-   "mark": 0.9735,
+   "mark": 0.754,
    "stuck": false,
    "disputed": false
   },
@@ -219,7 +219,7 @@
    "hours": 11.48,
    "liq": 2326,
    "fill_ts": 1797804079.157357,
-   "mark": 0.9755,
+   "mark": 0.9745,
    "stuck": false,
    "disputed": false
   },
@@ -4739,6 +4739,19 @@
    "placed": 1,
    "shadow_open": 305,
    "shadow_closed": 9
+  },
+  {
+   "ts": "2026-12-21T02:14:38Z",
+   "equity": 1018.31,
+   "cash": 413.37,
+   "orders": 8,
+   "positions": 4,
+   "closed": 43,
+   "scanned": 8648,
+   "candidates": 152,
+   "placed": 0,
+   "shadow_open": 307,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
@@ -6661,32 +6674,6 @@
    "touched": 1
   },
   {
-   "id": "7799394",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "779068698299589639532981290257233843378174845234785839516424629114231586816",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797775280,
-   "end_ts": 1797786000,
-   "q": "Will the price of Ethereum be above $1,500 on December 20?",
-   "touched": null
-  },
-  {
-   "id": "7799436",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1126995031188468657830856509154780705088335172839369852454792683295088837889",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797775280,
-   "end_ts": 1797786000,
-   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 20?",
-   "touched": null
-  },
-  {
    "id": "7741696",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6697,7 +6684,7 @@
    "ts": 1797775280,
    "end_ts": 1797829140,
    "q": "Will 2+ ships transit the Strait of Hormuz on any day week of December 14?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7802711",
@@ -6710,7 +6697,7 @@
    "ts": 1797775280,
    "end_ts": 1797883200,
    "q": "Spread: Real Betis Balompié (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7802713",
@@ -6723,7 +6710,7 @@
    "ts": 1797775280,
    "end_ts": 1797883200,
    "q": "Spread: Real Betis Balompié (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7802724",
@@ -6736,7 +6723,7 @@
    "ts": 1797775280,
    "end_ts": 1797883200,
    "q": "Athletic Club vs. Real Betis Balompié: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7803120",
@@ -6749,7 +6736,7 @@
    "ts": 1797775280,
    "end_ts": 1797883200,
    "q": "Spread: Aston Villa FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7803133",
@@ -6762,7 +6749,7 @@
    "ts": 1797775280,
    "end_ts": 1797883200,
    "q": "Chelsea FC vs. Aston Villa FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7887158",
@@ -6775,7 +6762,7 @@
    "ts": 1797775280,
    "end_ts": 1797881400,
    "q": "Celta Fortuna vs. CD Eldense: Celta Fortuna O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7878927",
@@ -8712,6 +8699,58 @@
    "ts": 1797818469,
    "end_ts": 1797897540,
    "q": "Will \"Avengers: Doomsday\" score at least 42 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7741692",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "528946044620233709654766616395945825600271364832691861642340785880439980032",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797819254,
+   "end_ts": 1797829140,
+   "q": "Will 185+ ships transit the Panama Canal week of December 14?",
+   "touched": null
+  },
+  {
+   "id": "7934533",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "523614256393799330214662333671369458346494415379404688011094228877529055233",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797819254,
+   "end_ts": 1797819300,
+   "q": "Solana Up or Down - December 20, 9:00PM-9:15PM ET",
+   "touched": null
+  },
+  {
+   "id": "7934545",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "720248910706644133538994993699779507648562826520023602202608320309406728192",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797819254,
+   "end_ts": 1797819300,
+   "q": "Hyperliquid Up or Down - December 20, 9:00PM-9:15PM ET",
+   "touched": null
+  },
+  {
+   "id": "7934686",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "533913099946028482583135679307081099931579503984141648333838906363444461568",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797819254,
+   "end_ts": 1797819300,
+   "q": "Solana Up or Down - December 20, 9:10PM-9:15PM ET",
    "touched": null
   }
  ]

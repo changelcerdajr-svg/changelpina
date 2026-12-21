@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.1 de 28 | corridas: 245
-- Capital inicial: $1,000.00 | valor actual: $984.60 | P&L: $-15.40 (-1.54%)
-- Efectivo libre: $198.79 | en ordenes abiertas: $541.19 (11) | en posiciones: $244.65 (6)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.1 de 28 | corridas: 246
+- Capital inicial: $1,000.00 | valor actual: $983.93 | P&L: $-16.07 (-1.61%)
+- Efectivo libre: $198.79 | en ordenes abiertas: $491.97 (10) | en posiciones: $293.88 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 383 colocadas, 55 llenadas, 105 tocadas sin llenarse (sorteo 30%), 212 expiradas
+- Ordenes virtuales: 383 colocadas, 56 llenadas, 105 tocadas sin llenarse (sorteo 30%), 212 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,14 +32,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $49.17 | 99.4c | 98.2c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
-| $49.23 | 97.0c | 97.0c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
+| $49.17 | 99.4c | 98.8c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
+| $49.23 | 97.0c | 95.1c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
+| $49.23 | 99.7c | 99.7c | clima_cierre |  | Will the highest temperature in Warsaw be 12°C on December 21? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4179 | abiertas: 591 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4179 | abiertas: 596 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
