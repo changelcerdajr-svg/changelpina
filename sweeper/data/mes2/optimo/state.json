@@ -340,7 +340,7 @@
    "hours": 10.97,
    "liq": 1470,
    "fill_ts": 1797818494.205694,
-   "mark": 0.9645,
+   "mark": 0.9435,
    "stuck": false,
    "disputed": false
   },
@@ -365,7 +365,7 @@
    "hours": 11.96,
    "liq": 1162,
    "fill_ts": 1797819281.293483,
-   "mark": 0.9895,
+   "mark": 0.995,
    "stuck": false,
    "disputed": false
   },
@@ -390,7 +390,7 @@
    "hours": 11.96,
    "liq": 21284,
    "fill_ts": 1797832908.280043,
-   "mark": 0.998,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   }
@@ -5144,6 +5144,19 @@
    "placed": 1,
    "shadow_open": 516,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-21T10:02:44Z",
+   "equity": 983.95,
+   "cash": 198.66,
+   "orders": 9,
+   "positions": 8,
+   "closed": 49,
+   "scanned": 8833,
+   "candidates": 114,
+   "placed": 0,
+   "shadow_open": 498,
+   "shadow_closed": 20
   }
  ],
  "halted": false,
@@ -5363,58 +5376,6 @@
    "touched": 1
   },
   {
-   "id": "7898347",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767993345",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be 31°F or below on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898357",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767995905",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be 50°F or higher on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898369",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834486273",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Los Angeles be 63°F or below on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898377",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834488321",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Los Angeles be between 78°F and 79°F on December 20?",
-   "touched": 1
-  },
-  {
    "id": "1087104",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5428,123 +5389,6 @@
    "touched": 1
   },
   {
-   "id": "7898348",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767993601",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be between 32°F and 33°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7898370",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834486529",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898375",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834487809",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Los Angeles be between 74°F and 75°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898376",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834488065",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Los Angeles be between 76°F and 77°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7898382",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1184453743800199314420177215981211857789938363154487305999585532693712994817",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in San Francisco be between 52°F and 53°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7898383",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1184453743800199314420177215981211857789938363154487305999585532693712995073",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7898384",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1184453743800199314420177215981211857789938363154487305999585532693712995329",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7898389",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1184453743800199314420177215981211857789938363154487305999585532693712996609",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in San Francisco be between 66°F and 67°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898390",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1184453743800199314420177215981211857789938363154487305999585532693712996865",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797683708,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in San Francisco be 68°F or higher on December 20?",
-   "touched": 0
-  },
-  {
    "id": "7511045",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5556,32 +5400,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be betw",
    "touched": 1
-  },
-  {
-   "id": "7898354",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767995137",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 20?",
-   "touched": 0
-  },
-  {
-   "id": "7898355",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767995393",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797696210,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be between 46°F and 47°F on December 20?",
-   "touched": 0
   },
   {
    "id": "6439064",
@@ -5646,19 +5464,6 @@
    "ts": 1797702145,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-   "touched": 1
-  },
-  {
-   "id": "7898388",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1184453743800199314420177215981211857789938363154487305999585532693712996353",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797706995,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in San Francisco be between 64°F and 65°F on December 20?",
    "touched": 1
   },
   {
@@ -5727,32 +5532,6 @@
    "touched": 1
   },
   {
-   "id": "7898353",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767994881",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 20?",
-   "touched": 1
-  },
-  {
-   "id": "7898349",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1129084871112633595606330075202317395050379584700212129497206530473767993857",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797717839,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Seattle be between 34°F and 35°F on December 20?",
-   "touched": 1
-  },
-  {
    "id": "6765409",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -5803,19 +5582,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
    "touched": 0
-  },
-  {
-   "id": "7898371",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1030545968388085825982500452597365078759047990072814294912653571552834486785",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797735779,
-   "end_ts": 1797768000,
-   "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on December 20?",
-   "touched": 1
   },
   {
    "id": "7862716",
@@ -5880,19 +5646,6 @@
    "ts": 1797742953,
    "end_ts": 1797829140,
    "q": "Will 14+ ships transit the Strait of Hormuz week of December 14?",
-   "touched": 1
-  },
-  {
-   "id": "7779144",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "657944889544049759557764468166940697457454552851443208756335377563460304897",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797742953,
-   "end_ts": 1797829140,
-   "q": "Trump declassifies new UFO files by December 20, 2026?",
    "touched": 1
   },
   {
@@ -9949,7 +9702,7 @@
    "ts": 1797800540,
    "end_ts": 1797854400,
    "q": "Will the lowest temperature in Chengdu be 3°C on December 21?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7651372",
@@ -9962,7 +9715,7 @@
    "ts": 1797800540,
    "end_ts": 1797886800,
    "q": "Norfolk State Spartans vs. North Carolina Tar Heels (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7807893",
@@ -11860,6 +11613,32 @@
    "ts": 1797843701,
    "end_ts": 1797915600,
    "q": "Will XRP dip to $0.55 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819160",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1180885845351688822408615540638276588081025609837992513614176418129948706305",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797847321,
+   "end_ts": 1797872400,
+   "q": "Will the price of XRP be between $0.80 and $0.90 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7957364",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "536707357959097176999761546456577084212024734012115680040679233104012902401",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797847321,
+   "end_ts": 1797915600,
+   "q": "Will Bitcoin reach $49,000 on December 21?",
    "touched": null
   }
  ]
