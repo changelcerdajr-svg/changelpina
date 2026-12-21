@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 413.1559,
+ "cash": 413.3745,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -149,34 +149,30 @@
    "end_ts": 1797829140.0,
    "hours": 6.96,
    "liq": 1815
+  },
+  {
+   "oid": "7939491-1797818469",
+   "id": "7939491",
+   "q": "Spread: Imisli FK (-1.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1591387",
+   "side": 1,
+   "token": "588634315200649684223484869134831409513103187530946942898049736192131334145",
+   "px": 0.973,
+   "tick": 0.001,
+   "mid": 0.973,
+   "bid": 0.96,
+   "ask": 0.986,
+   "shares": 52.9207,
+   "cost": 51.4918,
+   "ts": 1797818469.239386,
+   "end_ts": 1797849000.0,
+   "hours": 8.48,
+   "liq": 1906
   }
  ],
  "positions": [
-  {
-   "oid": "7626427-1797778883",
-   "id": "7626427",
-   "q": "Portland State Vikings vs. Washington Huskies (W)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1515446",
-   "side": 1,
-   "token": "607809198961926410028771792552984477465518897163337479322639881257267232769",
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.9935,
-   "bid": 0.988,
-   "ask": 0.999,
-   "shares": 51.7104,
-   "cost": 51.3484,
-   "ts": 1797778883.682777,
-   "end_ts": 1797804000.0,
-   "hours": 6.98,
-   "liq": 1844,
-   "fill_ts": 1797786089.806497,
-   "mark": 0.9955,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7925040-1797789670",
    "id": "7925040",
@@ -223,7 +219,7 @@
    "hours": 11.48,
    "liq": 2326,
    "fill_ts": 1797804079.157357,
-   "mark": 0.971,
+   "mark": 0.9755,
    "stuck": false,
    "disputed": false
   },
@@ -248,7 +244,7 @@
    "hours": 6.98,
    "liq": 22246,
    "fill_ts": 1797807687.821825,
-   "mark": 0.9945,
+   "mark": 0.996,
    "stuck": false,
    "disputed": false
   },
@@ -273,7 +269,9 @@
    "hours": 10.96,
    "liq": 1166,
    "fill_ts": 1797814869.468995,
-   "mark": 0.989
+   "mark": 0.989,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -1524,6 +1522,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-20T22:01:20Z",
    "days": 0.04
+  },
+  {
+   "oid": "7626427-1797778883",
+   "id": "7626427",
+   "q": "Portland State Vikings vs. Washington Huskies (W)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1515446",
+   "side": 1,
+   "token": "607809198961926410028771792552984477465518897163337479322639881257267232769",
+   "px": 0.993,
+   "tick": 0.001,
+   "mid": 0.9935,
+   "bid": 0.988,
+   "ask": 0.999,
+   "shares": 51.7104,
+   "cost": 51.3484,
+   "ts": 1797778883.682777,
+   "end_ts": 1797804000.0,
+   "hours": 6.98,
+   "liq": 1844,
+   "fill_ts": 1797786089.806497,
+   "mark": 0.9955,
+   "stuck": false,
+   "disputed": false,
+   "payout": 51.7104,
+   "pnl": 0.362,
+   "result": 1.0,
+   "closed_ts": "2026-12-21T02:01:10Z",
+   "days": 0.37
   }
  ],
  "runs": [
@@ -4698,11 +4726,24 @@
    "placed": 0,
    "shadow_open": 302,
    "shadow_closed": 21
+  },
+  {
+   "ts": "2026-12-21T02:01:32Z",
+   "equity": 1029.84,
+   "cash": 413.37,
+   "orders": 8,
+   "positions": 4,
+   "closed": 43,
+   "scanned": 8236,
+   "candidates": 146,
+   "placed": 1,
+   "shadow_open": 305,
+   "shadow_closed": 9
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 348,
+  "placed": 349,
   "filled": 47,
   "expired": 160,
   "touched_not_filled": 134
@@ -4995,19 +5036,6 @@
    "touched": 1
   },
   {
-   "id": "7626428",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "476304736670019469708491376849997902549472390714296318894532192851573342209",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797696067,
-   "end_ts": 1797804000,
-   "q": "Texas A&M-Corpus Christi Islanders vs. Fresno State Bulldogs (W)",
-   "touched": 1
-  },
-  {
    "id": "6439064",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5138,19 +5166,6 @@
    "touched": 1
   },
   {
-   "id": "7626427",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "607809198961926410028771792552984477465518897163337479322639881257267232769",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797714070,
-   "end_ts": 1797804000,
-   "q": "Portland State Vikings vs. Washington Huskies (W)",
-   "touched": 0
-  },
-  {
    "id": "7626455",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5174,19 +5189,6 @@
    "ts": 1797721281,
    "end_ts": 1797804000,
    "q": "Lafayette Leopards vs. Rutgers Scarlet Knights (W)",
-   "touched": 1
-  },
-  {
-   "id": "7925061",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "633201949988295527947505900684929245086851626252777095334061193377444003840",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797721281,
-   "end_ts": 1797811200,
-   "q": "Nashville Predators vs. New Jersey Devils: O/U 2.5",
    "touched": 1
   },
   {
@@ -5281,19 +5283,6 @@
    "touched": 0
   },
   {
-   "id": "7925041",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "604523868884712369415396114104027417246704507902269268469834814240346603520",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797732070,
-   "end_ts": 1797814800,
-   "q": "Seattle Kraken vs. Colorado Avalanche: O/U 2.5",
-   "touched": 1
-  },
-  {
    "id": "6439046",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5317,32 +5306,6 @@
    "ts": 1797739289,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be less than 75m?",
-   "touched": 1
-  },
-  {
-   "id": "7625918",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "520959080928122756093911633211821425844247288947854633829859367860786167809",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797739289,
-   "end_ts": 1797800400,
-   "q": "Marist Red Foxes vs. Tennessee Volunteers",
-   "touched": 1
-  },
-  {
-   "id": "7931349",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "729654084859027404613872995631320436384694929898445561730290112958618927105",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797739289,
-   "end_ts": 1797807600,
-   "q": "Spread: Jazz (-18.5)",
    "touched": 1
   },
   {
@@ -6282,19 +6245,6 @@
    "touched": 1
   },
   {
-   "id": "7931603",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "660856816989174193176974772450581413486615418732381154763173629729540407297",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797753671,
-   "end_ts": 1797807600,
-   "q": "Spread: Cavaliers (-33.5)",
-   "touched": 1
-  },
-  {
    "id": "7935322",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6709,32 +6659,6 @@
    "end_ts": 1797872400,
    "q": "Trabzonspor vs. Kocaelispor: O/U 6.5",
    "touched": 1
-  },
-  {
-   "id": "7931350",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "815175439473960533794654793735207900957969202721151768503432028021650882561",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797773254,
-   "end_ts": 1797807600,
-   "q": "Spread: Kings (-13.5)",
-   "touched": null
-  },
-  {
-   "id": "7931615",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "859082606796599232377992607506490776337403953745674656146110771161238339585",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797773254,
-   "end_ts": 1797807600,
-   "q": "Spread: Heat (-40.5)",
-   "touched": null
   },
   {
    "id": "7799394",
@@ -8632,6 +8556,162 @@
    "ts": 1797814869,
    "end_ts": 1797897540,
    "q": "Will \"Dune: Part Three\" score at least 90 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7678937",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1095981759116641071905616824579860302291552344641085533842699599687610008576",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797829140,
+   "q": "Will OpenRouter process 280T or more tokens the week of December 14?",
+   "touched": null
+  },
+  {
+   "id": "7819121",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "517345480652008059298953447882718373646310942128572911897768597127956529153",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797872400,
+   "q": "Will the price of Bitcoin be above $50,000 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819144",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1263422213715439309445616159847113493563454365612923165580874981083736705281",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797872400,
+   "q": "Will the price of Solana be between $90 and $100 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819147",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1263422213715439309445616159847113493563454365612923165580874981083736705537",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797872400,
+   "q": "Will the price of Solana be greater than $100 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819150",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1180885845351688822408615540638276588081025609837992513614176418129948704769",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797872400,
+   "q": "Will the price of XRP be less than $0.30 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7819167",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1180885845351688822408615540638276588081025609837992513614176418129948707329",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797872400,
+   "q": "Will the price of XRP be greater than $1.20 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7179199",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "57335008984366337526507154050806711116074623067345227035623871698612719029724",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797897540,
+   "q": "Will \"Avengers: Doomsday\" score at least 65 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7179200",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "78373343313634640078982630194988275191519090436191626425631267067407117994015",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797897540,
+   "q": "Will \"Dune: Part Three\" score at least 87 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7651543",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "554042807898599745152392097615428314761788890682360651546826344014991589377",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797901200,
+   "q": "Eastern Illinois Panthers vs. Northwestern Wildcats (W)",
+   "touched": null
+  },
+  {
+   "id": "7850566",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "96467706389532895155373347574219230073071533842108272568811204138631881820960",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797897540,
+   "q": "Will \"Avengers: Doomsday\" score at least 46 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7850567",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "53359507068958270871841913227840664692466299267779859701188034087229343279557",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797897540,
+   "q": "Will \"Avengers: Doomsday\" score at least 48 on the Rotten Tomatoes Tomatometer?",
+   "touched": null
+  },
+  {
+   "id": "7891186",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "85575901342845168718948546606522539698309461642413571970426109699732798331897",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797818469,
+   "end_ts": 1797897540,
+   "q": "Will \"Avengers: Doomsday\" score at least 42 on the Rotten Tomatoes Tomatometer?",
    "touched": null
   }
  ]

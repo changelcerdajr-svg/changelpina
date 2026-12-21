@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.0 de 28 | corridas: 244
-- Capital inicial: $1,000.00 | valor actual: $984.67 | P&L: $-15.33 (-1.53%)
-- Efectivo libre: $198.78 | en ordenes abiertas: $590.43 (12) | en posiciones: $195.42 (5)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 10.1 de 28 | corridas: 245
+- Capital inicial: $1,000.00 | valor actual: $984.60 | P&L: $-15.40 (-1.54%)
+- Efectivo libre: $198.79 | en ordenes abiertas: $541.19 (11) | en posiciones: $244.65 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 382 colocadas, 54 llenadas, 104 tocadas sin llenarse (sorteo 30%), 212 expiradas
+- Ordenes virtuales: 383 colocadas, 55 llenadas, 105 tocadas sin llenarse (sorteo 30%), 212 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,26 +32,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
 | $42.23 | 98.2c | 99.4c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $49.17 | 99.4c | 98.4c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
+| $49.17 | 99.4c | 98.2c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
+| $49.23 | 97.0c | 97.0c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4171 | abiertas: 574 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4179 | abiertas: 591 | abiertas mas de 7 dias despues de su fecha de fin: 0
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 1936 | 98.98c | 99.02% | +0.04 pts | -0.40 a +0.47 | 19 |
-| clima_cierre | tocadas | 1002 | 98.71c | 98.20% | -0.51 pts | -1.33 a +0.31 | 18 |
+| clima_cierre | todas | 1939 | 98.98c | 99.02% | +0.04 pts | -0.40 a +0.47 | 19 |
+| clima_cierre | tocadas | 1004 | 98.71c | 98.21% | -0.51 pts | -1.32 a +0.31 | 18 |
 | cripto_cierre | todas | 1521 | 98.80c | 99.93% | +1.13 pts | +0.99 a +1.27 | 1 |
 | cripto_cierre | tocadas | 1101 | 98.69c | 99.91% | +1.22 pts | +1.03 a +1.40 | 1 |
-| deportes_ganador | todas | 264 | 98.38c | 99.24% | +0.86 pts | -0.19 a +1.91 | 2 |
-| deportes_ganador | tocadas | 193 | 98.24c | 99.48% | +1.24 pts | +0.21 a +2.26 | 1 |
-| otros_cierre | todas | 450 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
-| otros_cierre | tocadas | 305 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
-| TOTAL | todas | 4171 | 98.86c | 99.47% | +0.61 pts | +0.39 a +0.83 | 22 |
-| TOTAL | tocadas | 2601 | 98.66c | 99.23% | +0.57 pts | +0.23 a +0.90 | 20 |
+| deportes_ganador | todas | 267 | 98.39c | 99.25% | +0.86 pts | -0.18 a +1.90 | 2 |
+| deportes_ganador | tocadas | 194 | 98.25c | 99.48% | +1.24 pts | +0.22 a +2.26 | 1 |
+| otros_cierre | todas | 452 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
+| otros_cierre | tocadas | 307 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
+| TOTAL | todas | 4179 | 98.86c | 99.47% | +0.61 pts | +0.39 a +0.83 | 22 |
+| TOTAL | tocadas | 2606 | 98.66c | 99.23% | +0.57 pts | +0.23 a +0.90 | 20 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +69,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 49 operaciones cerradas en 10.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 49 operaciones cerradas en 10.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
