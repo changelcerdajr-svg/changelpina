@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.6 de 28 | corridas: 258
-- Capital inicial: $1,000.00 | valor actual: $1,035.10 | P&L: $+35.10 (+3.51%)
-- Efectivo libre: $416.82 | en ordenes abiertas: $566.33 (11) | en posiciones: $51.69 (1)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.6 de 28 | corridas: 259
+- Capital inicial: $1,000.00 | valor actual: $1,035.15 | P&L: $+35.15 (+3.51%)
+- Efectivo libre: $416.64 | en ordenes abiertas: $566.51 (11) | en posiciones: $51.69 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 371 colocadas, 50 llenadas, 143 tocadas sin llenarse (sorteo 30%), 167 expiradas
+- Ordenes virtuales: 375 colocadas, 50 llenadas, 147 tocadas sin llenarse (sorteo 30%), 167 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,26 +27,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.69 | 98.8c | 99.3c | cripto_cierre |  | Will the price of Bitcoin be between $40,000 and $42,000 on December 21? |
+| $51.69 | 98.8c | 99.4c | cripto_cierre |  | Will the price of Bitcoin be between $40,000 and $42,000 on December 21? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4280 | abiertas: 276 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4284 | abiertas: 280 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1484 | 98.77c | 99.87% | +1.10 pts | +0.91 a +1.29 | 2 |
-| cripto_cierre | tocadas | 1103 | 98.65c | 99.82% | +1.17 pts | +0.92 a +1.42 | 2 |
+| cripto_cierre | todas | 1488 | 98.77c | 99.87% | +1.10 pts | +0.91 a +1.29 | 2 |
+| cripto_cierre | tocadas | 1104 | 98.65c | 99.82% | +1.17 pts | +0.92 a +1.43 | 2 |
 | deportes_previo | todas | 2300 | 98.14c | 98.87% | +0.73 pts | +0.29 a +1.16 | 26 |
 | deportes_previo | tocadas | 1927 | 98.05c | 98.70% | +0.65 pts | +0.15 a +1.16 | 25 |
 | otros_cierre | todas | 472 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 318 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
 | post_fin_95_97 | todas | 24 | 96.27c | 100.00% | +3.73 pts | +3.52 a +3.95 | 0 |
 | post_fin_95_97 | tocadas | 20 | 96.20c | 100.00% | +3.80 pts | +3.55 a +4.04 | 0 |
-| TOTAL | todas | 4280 | 98.43c | 99.35% | +0.92 pts | +0.68 a +1.16 | 28 |
-| TOTAL | tocadas | 3368 | 98.29c | 99.20% | +0.91 pts | +0.60 a +1.21 | 27 |
+| TOTAL | todas | 4284 | 98.43c | 99.35% | +0.92 pts | +0.68 a +1.16 | 28 |
+| TOTAL | tocadas | 3369 | 98.29c | 99.20% | +0.91 pts | +0.60 a +1.21 | 27 |
 
 Peores casos del registro sombra:
 

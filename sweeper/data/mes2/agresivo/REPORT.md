@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 10.6 de 28 | corridas: 258
-- Capital inicial: $1,000.00 | valor actual: $653.65 | P&L: $-346.35 (-34.63%)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 10.6 de 28 | corridas: 259
+- Capital inicial: $1,000.00 | valor actual: $650.56 | P&L: $-349.44 (-34.94%)
 - Efectivo libre: $458.56 | en ordenes abiertas: $0.00 (0) | en posiciones: $194.97 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 365 colocadas, 118 llenadas, 129 tocadas sin llenarse (sorteo 30%), 113 expiradas
@@ -37,7 +37,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
-| $51.06 | 99.8c | 99.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
+| $51.06 | 99.8c | 93.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 | $73.51 | 99.7c | 99.9c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be between 300m and 340m? |
 | $34.57 | 99.2c | 99.8c | otros_cierre |  | Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? |
 
