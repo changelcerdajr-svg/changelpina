@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.2 de 28 | corridas: 249
-- Capital inicial: $1,000.00 | valor actual: $1,031.66 | P&L: $+31.66 (+3.17%)
-- Efectivo libre: $418.73 | en ordenes abiertas: $357.65 (7) | en posiciones: $254.08 (5)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 10.2 de 28 | corridas: 250
+- Capital inicial: $1,000.00 | valor actual: $1,031.69 | P&L: $+31.69 (+3.17%)
+- Efectivo libre: $417.63 | en ordenes abiertas: $358.75 (7) | en posiciones: $254.08 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 353 colocadas, 49 llenadas, 135 tocadas sin llenarse (sorteo 30%), 162 expiradas
+- Ordenes virtuales: 356 colocadas, 49 llenadas, 135 tocadas sin llenarse (sorteo 30%), 165 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,27 +30,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.35 | 98.9c | 98.9c | otros_cierre |  | Will there be 3 earthquakes of 6.5 or above magnitude worldwide? |
 | $51.43 | 98.7c | 99.6c | cripto_cierre |  | Will Ethereum reach $1,700 December 14-20? |
 | $49.99 | 99.7c | 99.7c | cripto_cierre |  | Will Ethereum reach $1,600 December 14-20? |
-| $51.40 | 97.0c | 98.0c | deportes_previo |  | Spread: Central Coast Mariners FC (-2.5) |
-| $49.92 | 97.3c | 97.8c | deportes_previo |  | Spread: Imisli FK (-1.5) |
+| $51.40 | 97.0c | 97.9c | deportes_previo |  | Spread: Central Coast Mariners FC (-2.5) |
+| $49.92 | 97.3c | 97.9c | deportes_previo |  | Spread: Imisli FK (-1.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4152 | abiertas: 321 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4192 | abiertas: 297 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1386 | 98.77c | 99.86% | +1.08 pts | +0.88 a +1.29 | 2 |
-| cripto_cierre | tocadas | 1030 | 98.65c | 99.81% | +1.15 pts | +0.88 a +1.42 | 2 |
-| deportes_previo | todas | 2290 | 98.14c | 98.86% | +0.72 pts | +0.29 a +1.16 | 26 |
-| deportes_previo | tocadas | 1922 | 98.05c | 98.70% | +0.65 pts | +0.14 a +1.16 | 25 |
-| otros_cierre | todas | 463 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
+| cripto_cierre | todas | 1421 | 98.77c | 99.86% | +1.09 pts | +0.89 a +1.29 | 2 |
+| cripto_cierre | tocadas | 1063 | 98.65c | 99.81% | +1.16 pts | +0.90 a +1.42 | 2 |
+| deportes_previo | todas | 2294 | 98.14c | 98.87% | +0.72 pts | +0.29 a +1.16 | 26 |
+| deportes_previo | tocadas | 1925 | 98.05c | 98.70% | +0.65 pts | +0.15 a +1.16 | 25 |
+| otros_cierre | todas | 464 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 316 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
 | post_fin_95_97 | todas | 13 | 96.22c | 100.00% | +3.78 pts | +3.47 a +4.10 | 0 |
 | post_fin_95_97 | tocadas | 13 | 96.22c | 100.00% | +3.78 pts | +3.47 a +4.10 | 0 |
-| TOTAL | todas | 4152 | 98.43c | 99.33% | +0.90 pts | +0.65 a +1.15 | 28 |
-| TOTAL | tocadas | 3281 | 98.29c | 99.18% | +0.88 pts | +0.58 a +1.19 | 27 |
+| TOTAL | todas | 4192 | 98.43c | 99.33% | +0.91 pts | +0.66 a +1.15 | 28 |
+| TOTAL | tocadas | 3317 | 98.29c | 99.19% | +0.89 pts | +0.59 a +1.20 | 27 |
 
 Peores casos del registro sombra:
 
