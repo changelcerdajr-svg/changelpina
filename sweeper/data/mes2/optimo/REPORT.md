@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.2 de 28 | corridas: 274
-- Capital inicial: $1,000.00 | valor actual: $990.49 | P&L: $-9.51 (-0.95%)
-- Efectivo libre: $349.10 | en ordenes abiertas: $493.54 (10) | en posiciones: $147.75 (3)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.2 de 28 | corridas: 275
+- Capital inicial: $1,000.00 | valor actual: $990.14 | P&L: $-9.86 (-0.99%)
+- Efectivo libre: $200.60 | en ordenes abiertas: $642.05 (13) | en posiciones: $147.75 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 422 colocadas, 64 llenadas, 122 tocadas sin llenarse (sorteo 30%), 226 expiradas
+- Ordenes virtuales: 426 colocadas, 64 llenadas, 123 tocadas sin llenarse (sorteo 30%), 226 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,13 +30,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $49.28 | 99.7c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 21, 2026? |
 | $49.19 | 99.8c | 99.9c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 21? |
-| $49.28 | 99.2c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
+| $49.28 | 99.2c | 98.7c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4726 | abiertas: 461 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4727 | abiertas: 467 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -44,12 +44,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | clima_cierre | tocadas | 1143 | 98.73c | 98.16% | -0.57 pts | -1.34 a +0.21 | 21 |
 | cripto_cierre | todas | 1708 | 98.80c | 99.94% | +1.14 pts | +1.02 a +1.27 | 1 |
 | cripto_cierre | tocadas | 1233 | 98.69c | 99.92% | +1.23 pts | +1.07 a +1.40 | 1 |
-| deportes_ganador | todas | 303 | 98.42c | 99.34% | +0.92 pts | +0.01 a +1.83 | 2 |
-| deportes_ganador | tocadas | 215 | 98.26c | 99.53% | +1.28 pts | +0.36 a +2.20 | 1 |
+| deportes_ganador | todas | 304 | 98.42c | 99.34% | +0.92 pts | +0.01 a +1.83 | 2 |
+| deportes_ganador | tocadas | 216 | 98.26c | 99.54% | +1.28 pts | +0.36 a +2.20 | 1 |
 | otros_cierre | todas | 506 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 338 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
-| TOTAL | todas | 4726 | 98.87c | 99.47% | +0.60 pts | +0.39 a +0.80 | 25 |
-| TOTAL | tocadas | 2929 | 98.67c | 99.21% | +0.55 pts | +0.23 a +0.87 | 23 |
+| TOTAL | todas | 4727 | 98.87c | 99.47% | +0.60 pts | +0.39 a +0.80 | 25 |
+| TOTAL | tocadas | 2930 | 98.67c | 99.22% | +0.55 pts | +0.23 a +0.87 | 23 |
 
 Peores casos del registro sombra:
 
