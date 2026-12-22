@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 199.6896,
+ "cash": 199.6449,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -235,27 +235,6 @@
    "liq": 2341
   },
   {
-   "oid": "7837722-1797930142",
-   "id": "7837722",
-   "q": "Will the price of Bitcoin be between $38,000 and $40,000 on December 22?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1566735",
-   "side": 1,
-   "token": "955348278060210464647298392377653122994498740685134472855239014145855586817",
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.993,
-   "bid": 0.991,
-   "ask": 0.995,
-   "shares": 49.8598,
-   "cost": 49.5108,
-   "ts": 1797930142.719989,
-   "end_ts": 1797958800.0,
-   "hours": 7.96,
-   "liq": 19080
-  },
-  {
    "oid": "7837723-1797930142",
    "id": "7837723",
    "q": "Will the price of Ethereum be above $1,100 on December 22?",
@@ -277,7 +256,28 @@
    "liq": 22190
   },
   {
-   "oid": "7837725-1797930142",
+   "oid": "7837722-1797933703",
+   "id": "7837722",
+   "q": "Will the price of Bitcoin be between $38,000 and $40,000 on December 22?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1566735",
+   "side": 1,
+   "token": "955348278060210464647298392377653122994498740685134472855239014145855586817",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.9945,
+   "bid": 0.992,
+   "ask": 0.997,
+   "shares": 49.8322,
+   "cost": 49.5332,
+   "ts": 1797933703.48639,
+   "end_ts": 1797958800.0,
+   "hours": 6.97,
+   "liq": 20499
+  },
+  {
+   "oid": "7837725-1797933703",
    "id": "7837725",
    "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 22?",
    "cat": "cripto",
@@ -285,17 +285,17 @@
    "event": "1566735",
    "side": 1,
    "token": "955348278060210464647298392377653122994498740685134472855239014145855587073",
-   "px": 0.99,
+   "px": 0.988,
    "tick": 0.001,
-   "mid": 0.99,
-   "bid": 0.987,
-   "ask": 0.993,
-   "shares": 50.0109,
-   "cost": 49.5108,
-   "ts": 1797930142.719989,
+   "mid": 0.9885,
+   "bid": 0.986,
+   "ask": 0.991,
+   "shares": 50.1347,
+   "cost": 49.5331,
+   "ts": 1797933703.48639,
    "end_ts": 1797958800.0,
-   "hours": 7.96,
-   "liq": 21121
+   "hours": 6.97,
+   "liq": 22227
   }
  ],
  "positions": [
@@ -320,7 +320,7 @@
    "hours": 11.97,
    "liq": 1317,
    "fill_ts": 1797901309.859791,
-   "mark": 0.9835,
+   "mark": 0.994,
    "stuck": false,
    "disputed": false
   },
@@ -345,7 +345,9 @@
    "hours": 20.95,
    "liq": 1184,
    "fill_ts": 1797930142.719989,
-   "mark": 0.994
+   "mark": 0.9925,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5855,14 +5857,27 @@
    "placed": 3,
    "shadow_open": 418,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-22T10:02:14Z",
+   "equity": 990.66,
+   "cash": 199.64,
+   "orders": 14,
+   "positions": 2,
+   "closed": 63,
+   "scanned": 9729,
+   "candidates": 94,
+   "placed": 2,
+   "shadow_open": 401,
+   "shadow_closed": 17
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 438,
+  "placed": 440,
   "filled": 65,
   "expired": 228,
-  "touched_not_filled": 131
+  "touched_not_filled": 133
  },
  "shadow": [
   {
@@ -6087,162 +6102,6 @@
    "touched": 1
   },
   {
-   "id": "7920047",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466436609",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be 29°F or below on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7920048",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466436865",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be between 30°F and 31°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920081",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584249089",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be between 42°F and 43°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920083",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584249601",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be between 46°F and 47°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920089",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584251137",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920056",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466438913",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be between 46°F and 47°F on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7920072",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1333132618961404693452290174498398913233960678179965926775343876768559792897",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Los Angeles be between 60°F and 61°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920075",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1333132618961404693452290174498398913233960678179965926775343876768559793665",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7920076",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1333132618961404693452290174498398913233960678179965926775343876768559793921",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7920084",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584249857",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be between 48°F and 49°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920088",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584250881",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7920090",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584251393",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be 60°F or higher on December 21?",
-   "touched": 0
-  },
-  {
    "id": "7741696",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6253,32 +6112,6 @@
    "ts": 1797775343,
    "end_ts": 1797829140,
    "q": "Will 2+ ships transit the Strait of Hormuz on any day week of December 14?",
-   "touched": 1
-  },
-  {
-   "id": "7920055",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466438657",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797775343,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7920050",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466437377",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797782507,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be between 34°F and 35°F on December 21?",
    "touched": 1
   },
   {
@@ -6295,32 +6128,6 @@
    "touched": 1
   },
   {
-   "id": "7920049",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466437121",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797789714,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be between 32°F and 33°F on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7920085",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1236773767078757638778102425609490481795987054171841807393357796437584250113",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 21?",
-   "touched": 0
-  },
-  {
    "id": "7741691",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6331,19 +6138,6 @@
    "ts": 1797814904,
    "end_ts": 1797829140,
    "q": "Will 180+ ships transit the Panama Canal week of December 14?",
-   "touched": 1
-  },
-  {
-   "id": "7920051",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1067683657463150906864166844818182751732463425864911263721194303859466437633",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797818494,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Seattle be between 36°F and 37°F on December 21?",
    "touched": 1
   },
   {

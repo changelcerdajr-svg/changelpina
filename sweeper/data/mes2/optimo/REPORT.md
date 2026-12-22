@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.4 de 28 | corridas: 279
-- Capital inicial: $1,000.00 | valor actual: $990.22 | P&L: $-9.78 (-0.98%)
-- Efectivo libre: $199.69 | en ordenes abiertas: $692.17 (14) | en posiciones: $98.78 (2)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.4 de 28 | corridas: 280
+- Capital inicial: $1,000.00 | valor actual: $990.66 | P&L: $-9.34 (-0.93%)
+- Efectivo libre: $199.64 | en ordenes abiertas: $692.22 (14) | en posiciones: $98.78 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 438 colocadas, 65 llenadas, 131 tocadas sin llenarse (sorteo 30%), 228 expiradas
+- Ordenes virtuales: 440 colocadas, 65 llenadas, 133 tocadas sin llenarse (sorteo 30%), 228 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,27 +28,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.28 | 99.2c | 98.4c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
-| $49.50 | 99.4c | 99.4c | otros_cierre |  | Will "Dr. Seuss' The Grinch" be the top global Netflix movie this week? |
+| $49.28 | 99.2c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
+| $49.50 | 99.4c | 99.2c | otros_cierre |  | Will "Dr. Seuss' The Grinch" be the top global Netflix movie this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4834 | abiertas: 418 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4851 | abiertas: 401 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2265 | 99.00c | 99.03% | +0.03 pts | -0.37 a +0.43 | 22 |
-| clima_cierre | tocadas | 1179 | 98.73c | 98.22% | -0.51 pts | -1.27 a +0.24 | 21 |
+| clima_cierre | todas | 2282 | 99.00c | 99.04% | +0.04 pts | -0.36 a +0.44 | 22 |
+| clima_cierre | tocadas | 1187 | 98.73c | 98.23% | -0.50 pts | -1.25 a +0.25 | 21 |
 | cripto_cierre | todas | 1754 | 98.79c | 99.89% | +1.10 pts | +0.94 a +1.26 | 2 |
 | cripto_cierre | tocadas | 1270 | 98.68c | 99.84% | +1.16 pts | +0.94 a +1.39 | 2 |
 | deportes_ganador | todas | 306 | 98.42c | 99.35% | +0.93 pts | +0.02 a +1.83 | 2 |
 | deportes_ganador | tocadas | 217 | 98.26c | 99.54% | +1.28 pts | +0.37 a +2.19 | 1 |
 | otros_cierre | todas | 509 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 339 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
-| TOTAL | todas | 4834 | 98.87c | 99.46% | +0.59 pts | +0.39 a +0.80 | 26 |
-| TOTAL | tocadas | 3005 | 98.67c | 99.20% | +0.53 pts | +0.22 a +0.85 | 24 |
+| TOTAL | todas | 4851 | 98.87c | 99.46% | +0.59 pts | +0.39 a +0.80 | 26 |
+| TOTAL | tocadas | 3013 | 98.67c | 99.20% | +0.54 pts | +0.22 a +0.85 | 24 |
 
 Peores casos del registro sombra:
 

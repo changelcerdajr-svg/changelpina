@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.4 de 28 | corridas: 279
-- Capital inicial: $1,000.00 | valor actual: $1,041.82 | P&L: $+41.82 (+4.18%)
-- Efectivo libre: $416.12 | en ordenes abiertas: $416.38 (8) | en posiciones: $207.69 (4)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.4 de 28 | corridas: 280
+- Capital inicial: $1,000.00 | valor actual: $1,043.31 | P&L: $+43.31 (+4.33%)
+- Efectivo libre: $417.25 | en ordenes abiertas: $468.69 (9) | en posiciones: $155.74 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 413 colocadas, 59 llenadas, 168 tocadas sin llenarse (sorteo 30%), 178 expiradas
+- Ordenes virtuales: 416 colocadas, 59 llenadas, 170 tocadas sin llenarse (sorteo 30%), 178 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 20 | 99.00c | 100.00% | 83.9-100.0% | +1.00 pts | $+10.27 | 0.21 |
+| cripto_cierre | 21 | 98.92c | 100.00% | 84.5-100.0% | +1.08 pts | $+11.77 | 0.21 |
 | deportes_previo | 18 | 98.00c | 100.00% | 82.4-100.0% | +2.00 pts | $+18.76 | 0.29 |
 | otros_cierre | 15 | 99.10c | 100.00% | 79.6-100.0% | +0.90 pts | $+6.91 | 0.24 |
 | post_fin_95_97 | 2 | 96.00c | 100.00% | 34.2-100.0% | +4.00 pts | $+4.25 | 0.77 |
-| TOTAL | 55 | 98.59c | 100.00% | 93.5-100.0% | +1.41 pts | $+40.19 | 0.27 |
+| TOTAL | 56 | 98.57c | 100.00% | 93.6-100.0% | +1.43 pts | $+41.68 | 0.26 |
 
 ## Peores casos
 
@@ -29,14 +29,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.89 | 97.0c | 100.0c | deportes_previo |  | Java United FC vs. PSS Sleman: O/U 0.5 |
 | $51.90 | 97.7c | 97.7c | deportes_previo |  | Spread: PSS Sleman (-2.5) |
-| $51.95 | 97.2c | 97.2c | cripto_cierre |  | Bitcoin Up or Down - December 22, 12:00AM-4:00AM ET |
 | $51.95 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4572 | abiertas: 278 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4572 | abiertas: 281 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -66,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 55 operaciones cerradas en 11.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 56 operaciones cerradas en 11.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
