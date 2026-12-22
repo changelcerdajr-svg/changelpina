@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 418.8832,
+ "cash": 314.4272,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7922094-1797919279",
-   "id": "7922094",
-   "q": "Spread: Asyut Petroleum SC (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1586818",
-   "side": 1,
-   "token": "778264086381690591673727636022891516974366476563024499976900193725691461633",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.9835,
-   "bid": 0.978,
-   "ask": 0.989,
-   "shares": 52.8469,
-   "cost": 51.9485,
-   "ts": 1797919279.827863,
-   "end_ts": 1797951600.0,
-   "hours": 8.98,
-   "liq": 3626
-  },
   {
    "oid": "7837723-1797930094",
    "id": "7837723",
@@ -191,6 +170,48 @@
    "end_ts": 1797958800.0,
    "hours": 2.98,
    "liq": 23696
+  },
+  {
+   "oid": "7936898-1797951682",
+   "id": "7936898",
+   "q": "Will the highest temperature in New York City be between 44°F and 45°F on December 22?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1590541",
+   "side": 1,
+   "token": "1013378635505576756370534350060160571080958460393798478048838170667080745985",
+   "px": 0.969,
+   "tick": 0.001,
+   "mid": 0.9695,
+   "bid": 0.969,
+   "ask": 0.97,
+   "shares": 53.8989,
+   "cost": 52.228,
+   "ts": 1797951682.156087,
+   "end_ts": 1797940800.0,
+   "hours": -3.02,
+   "liq": 1023
+  },
+  {
+   "oid": "7936994-1797951682",
+   "id": "7936994",
+   "q": "Will the highest temperature in Chicago be between 62°F and 63°F on December 22?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1590555",
+   "side": 1,
+   "token": "1316615337006377494248360017246579274291073145555539032455109926838067005185",
+   "px": 0.963,
+   "tick": 0.001,
+   "mid": 0.963,
+   "bid": 0.961,
+   "ask": 0.965,
+   "shares": 54.2347,
+   "cost": 52.228,
+   "ts": 1797951682.156087,
+   "end_ts": 1797940800.0,
+   "hours": -3.02,
+   "liq": 1220
   }
  ],
  "positions": [
@@ -215,7 +236,7 @@
    "hours": 22.96,
    "liq": 2228,
    "fill_ts": 1797922891.754562,
-   "mark": 0.996,
+   "mark": 0.997,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +286,32 @@
    "hours": 4.98,
    "liq": 19998,
    "fill_ts": 1797948074.86511,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7922094-1797919279",
+   "id": "7922094",
+   "q": "Spread: Asyut Petroleum SC (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1586818",
+   "side": 1,
+   "token": "778264086381690591673727636022891516974366476563024499976900193725691461633",
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.978,
+   "ask": 0.989,
+   "shares": 52.8469,
+   "cost": 51.9485,
+   "ts": 1797919279.827863,
+   "end_ts": 1797951600.0,
+   "hours": 8.98,
+   "liq": 3626,
+   "fill_ts": 1797951682.156087,
+   "mark": 0.983
   }
  ],
  "closed": [
@@ -5686,12 +5732,25 @@
    "placed": 1,
    "shadow_open": 312,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-22T15:02:14Z",
+   "equity": 1044.56,
+   "cash": 314.43,
+   "orders": 10,
+   "positions": 4,
+   "closed": 58,
+   "scanned": 10970,
+   "candidates": 138,
+   "placed": 2,
+   "shadow_open": 318,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 424,
-  "filled": 61,
+  "placed": 426,
+  "filled": 62,
   "expired": 179,
   "touched_not_filled": 175
  },
@@ -6279,32 +6338,6 @@
    "ts": 1797868877,
    "end_ts": 1797972300,
    "q": "Sporting CP vs. Estoril Praia: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7907263",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "759034504864182204635623621389659355874265058104319122587385511165128867841",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797872478,
-   "end_ts": 1797940800,
-   "q": "Spread: Persebaya Surabaya (-3.5)",
-   "touched": 1
-  },
-  {
-   "id": "7907275",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "621803282928327425232744751576656722118505676362746627070367484264109309953",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797872478,
-   "end_ts": 1797940800,
-   "q": "Persebaya Surabaya vs. Persik Kediri: O/U 6.5",
    "touched": 1
   },
   {
@@ -7322,19 +7355,6 @@
    "touched": 1
   },
   {
-   "id": "7965242",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "584231313583345287407184123164839506013025918164883281613384200339608043521",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797879678,
-   "end_ts": 1797940800,
-   "q": "Bangkok United FC vs. Chiangrai United: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "7673558",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7699,32 +7719,6 @@
    "touched": 1
   },
   {
-   "id": "7957382",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "718033678478259818166265251533807287434639362715669703063502426774303670273",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797908469,
-   "end_ts": 1797915600,
-   "q": "Will Bitcoin dip to $44,000 on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7957417",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "547232148049429669139309473202034198451048041649615690540021391955133988865",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797908469,
-   "end_ts": 1797915600,
-   "q": "Will Ethereum dip to $1,450 on December 21?",
-   "touched": null
-  },
-  {
    "id": "7837732",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -7735,7 +7729,7 @@
    "ts": 1797908469,
    "end_ts": 1797958800,
    "q": "Will the price of Ethereum be above $1,400 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7837771",
@@ -7748,7 +7742,7 @@
    "ts": 1797908469,
    "end_ts": 1797958800,
    "q": "Will the price of Ethereum be between $1,300 and $1,400 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7969941",
@@ -7761,7 +7755,7 @@
    "ts": 1797908469,
    "end_ts": 1797973200,
    "q": "Spread: Brown Bears (-16.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7955142",
@@ -9750,6 +9744,149 @@
    "ts": 1797948074,
    "end_ts": 1798041600,
    "q": "RS Berkane vs. Wydad Sportif Témara: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7936898",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1013378635505576756370534350060160571080958460393798478048838170667080745985",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in New York City be between 44°F and 45°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7936994",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1316615337006377494248360017246579274291073145555539032455109926838067005185",
+   "px": 0.963,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Chicago be between 62°F and 63°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7837728",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "955348278060210464647298392377653122994498740685134472855239014145855587329",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797958800,
+   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7837776",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "796583854865055451011483809145603139154716451660077884664933572760727191552",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797958800,
+   "q": "Will the price of Bitcoin be above $44,000 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7837824",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "623741243784556457169853782966109486824647030834252167223030960998299205632",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797958800,
+   "q": "Will the price of Solana be above $55 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7962252",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "762112180429014811643559324581769498882177921906364682738808382647443652609",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797973200,
+   "q": "Will Microsoft (MSFT) close above $470 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7962267",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "581848544226278780147566934371106339706291555558715612015387090936395726849",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797973200,
+   "q": "Will Google (GOOGL) close above $300 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7973783",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "809241494936984358076419755085960295463349937009335847237548830516301529089",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797994800,
+   "q": "Spread: CSUN Matadors (-29.5)",
+   "touched": null
+  },
+  {
+   "id": "7977020",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "745768213355867447229145997549927508360490128807504815534990142900245889024",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1797987600,
+   "q": "Spread: Missouri Tigers (-6.5)",
+   "touched": null
+  },
+  {
+   "id": "7978177",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "746260300030402452784274946643656018292904204739180647427793784861500637185",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1798002000,
+   "q": "Will Ethereum dip to $1,350 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7864811",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "516436153740457616674841109552586134957959137398295996623909616958920720385",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797951682,
+   "end_ts": 1798038000,
+   "q": "AE Kifisiás vs. PS Kalamáta: O/U 6.5",
    "touched": null
   }
  ]
