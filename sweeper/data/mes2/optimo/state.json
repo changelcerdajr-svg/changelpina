@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 300.2127,
+ "cash": 300.2288,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -151,27 +151,6 @@
    "liq": 2238
   },
   {
-   "oid": "7935742-1797901309",
-   "id": "7935742",
-   "q": "Will the highest temperature in Seoul (Incheon) be 5°C on December 22?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1590104",
-   "side": 1,
-   "token": "1005420880268388279096969341103482456530105940402289163574520730828039783169",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.983,
-   "bid": 0.974,
-   "ask": 0.992,
-   "shares": 50.357,
-   "cost": 49.5009,
-   "ts": 1797901309.859791,
-   "end_ts": 1797940800.0,
-   "hours": 10.97,
-   "liq": 1035
-  },
-  {
    "oid": "7673655-1797901309",
    "id": "7673655",
    "q": "Sacred Heart Pioneers vs. Kentucky Wildcats",
@@ -191,6 +170,27 @@
    "end_ts": 1797962400.0,
    "hours": 16.97,
    "liq": 14350
+  },
+  {
+   "oid": "7935737-1797903067",
+   "id": "7935737",
+   "q": "Will the highest temperature in Paris be 11°C on December 22?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1590103",
+   "side": 1,
+   "token": "966474725479356457329247013391257018376357230325336890428297227262461217025",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.992,
+   "ask": 0.998,
+   "shares": 49.7335,
+   "cost": 49.4848,
+   "ts": 1797903067.784889,
+   "end_ts": 1797940800.0,
+   "hours": 10.48,
+   "liq": 1160
   }
  ],
  "positions": [
@@ -290,7 +290,9 @@
    "hours": 4.95,
    "liq": 1841,
    "fill_ts": 1797901309.859791,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7935641-1797897706",
@@ -313,7 +315,9 @@
    "hours": 11.97,
    "liq": 1317,
    "fill_ts": 1797901309.859791,
-   "mark": 0.992
+   "mark": 0.9855,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5586,14 +5590,27 @@
    "placed": 3,
    "shadow_open": 485,
    "shadow_closed": 16
+  },
+  {
+   "ts": "2026-12-22T01:31:42Z",
+   "equity": 989.7,
+   "cash": 300.23,
+   "orders": 9,
+   "positions": 5,
+   "closed": 59,
+   "scanned": 8765,
+   "candidates": 150,
+   "placed": 1,
+   "shadow_open": 486,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 418,
+  "placed": 419,
   "filled": 64,
   "expired": 225,
-  "touched_not_filled": 120
+  "touched_not_filled": 121
  },
  "shadow": [
   {
@@ -7521,19 +7538,6 @@
    "touched": 1
   },
   {
-   "id": "7651181",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "816430301761286623746208487003086074014121521443811190611288358827862261761",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797843701,
-   "end_ts": 1797886800,
-   "q": "Detroit Titans vs. Michigan Wolverines",
-   "touched": 1
-  },
-  {
    "id": "7651149",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -8145,19 +8149,6 @@
    "touched": 0
   },
   {
-   "id": "7926655",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "707291133680909397342109271735708073305699856917252937144069495167091998721",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797872400,
-   "q": "Solana Up or Down on December 21?",
-   "touched": null
-  },
-  {
    "id": "7935725",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8168,7 +8159,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in London be 10°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935772",
@@ -8181,7 +8172,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Lucknow be 16°C or below on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935774",
@@ -8194,7 +8185,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Lucknow be 18°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935867",
@@ -8207,7 +8198,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Milan be 12°C or higher on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7935887",
@@ -8220,7 +8211,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Taipei be 19°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7935920",
@@ -8233,7 +8224,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Beijing be 0°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936024",
@@ -8246,7 +8237,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Amsterdam be 7°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936041",
@@ -8259,7 +8250,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in London be -1°C or below on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936056",
@@ -8272,7 +8263,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in London be 7°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936086",
@@ -8285,7 +8276,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Cape Town be 16°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936114",
@@ -8298,7 +8289,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Guangzhou be 20°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936124",
@@ -8311,7 +8302,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Qingdao be 4°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936158",
@@ -8324,7 +8315,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Karachi be 28°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936189",
@@ -8337,7 +8328,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Hong Kong be 15°C on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936190",
@@ -8350,7 +8341,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Hong Kong be 16°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936191",
@@ -8363,7 +8354,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Hong Kong be 17°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936192",
@@ -8376,7 +8367,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Hong Kong be 18°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936194",
@@ -8389,7 +8380,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Hong Kong be 20°C or higher on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936967",
@@ -8402,7 +8393,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Atlanta be between 52°F and 53°F on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7937007",
@@ -8415,7 +8406,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Austin be between 82°F and 83°F on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7938253",
@@ -8428,7 +8419,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Toronto be 3°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7938302",
@@ -8441,7 +8432,7 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in San Francisco be 62°F or higher on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7926654",
@@ -11899,6 +11890,45 @@
    "ts": 1797901309,
    "end_ts": 1797987600,
    "q": "Purdue Fort Wayne Mastodons vs. Wisconsin Badgers",
+   "touched": null
+  },
+  {
+   "id": "7935771",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1144598973649131159508591163655211438233735572169425220393430172681300347393",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797903067,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Wellington be 21°C or higher on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7935818",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1220831830755641179857638097608952865439242136675295550731461707620579017217",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797903067,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Hong Kong be 15°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7673632",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "731018363757039535531495963700867984157181058675849427988590621347461201921",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797903067,
+   "end_ts": 1797984000,
+   "q": "Bryant Bulldogs vs. George Mason Patriots",
    "touched": null
   }
  ]
