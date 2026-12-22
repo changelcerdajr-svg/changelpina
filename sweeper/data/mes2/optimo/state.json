@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.7111,
+ "cash": 198.6615,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7935737-1797903067",
-   "id": "7935737",
-   "q": "Will the highest temperature in Paris be 11°C on December 22?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1590103",
-   "side": 1,
-   "token": "966474725479356457329247013391257018376357230325336890428297227262461217025",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.992,
-   "ask": 0.998,
-   "shares": 49.7335,
-   "cost": 49.4848,
-   "ts": 1797903067.784889,
-   "end_ts": 1797940800.0,
-   "hours": 10.48,
-   "liq": 1160
-  },
   {
    "oid": "7935752-1797908508",
    "id": "7935752",
@@ -254,6 +233,27 @@
    "end_ts": 1797958800.0,
    "hours": 3.97,
    "liq": 21427
+  },
+  {
+   "oid": "7957537-1797948133",
+   "id": "7957537",
+   "q": "Will the highest temperature in Warsaw be 4°C on December 23?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1595229",
+   "side": 1,
+   "token": "944815947418698007753652100192147583724804551538625587994921993539311108865",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 49.6337,
+   "cost": 49.5344,
+   "ts": 1797948133.661919,
+   "end_ts": 1798027200.0,
+   "hours": 21.96,
+   "liq": 1405
   }
  ],
  "positions": [
@@ -303,7 +303,7 @@
    "hours": 20.95,
    "liq": 1184,
    "fill_ts": 1797930142.719989,
-   "mark": 0.994,
+   "mark": 0.9945,
    "stuck": false,
    "disputed": false
   },
@@ -328,7 +328,7 @@
    "hours": 5.97,
    "liq": 19800,
    "fill_ts": 1797940930.117423,
-   "mark": 0.997,
+   "mark": 0.992,
    "stuck": false,
    "disputed": false
   },
@@ -353,7 +353,9 @@
    "hours": 4.96,
    "liq": 26207,
    "fill_ts": 1797944525.391134,
-   "mark": 0.998
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5915,14 +5917,27 @@
    "placed": 1,
    "shadow_open": 524,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-22T14:03:17Z",
+   "equity": 990.69,
+   "cash": 198.66,
+   "orders": 12,
+   "positions": 4,
+   "closed": 63,
+   "scanned": 10621,
+   "candidates": 222,
+   "placed": 1,
+   "shadow_open": 549,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 447,
+  "placed": 448,
   "filled": 67,
   "expired": 231,
-  "touched_not_filled": 137
+  "touched_not_filled": 138
  },
  "shadow": [
   {
@@ -9787,19 +9802,6 @@
    "touched": 1
   },
   {
-   "id": "7935771",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1144598973649131159508591163655211438233735572169425220393430172681300347393",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797903067,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Wellington be 21°C or higher on December 22?",
-   "touched": null
-  },
-  {
    "id": "7935818",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9810,7 +9812,7 @@
    "ts": 1797903067,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Hong Kong be 15°C on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7673632",
@@ -9823,7 +9825,7 @@
    "ts": 1797903067,
    "end_ts": 1797984000,
    "q": "Bryant Bulldogs vs. George Mason Patriots",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673659",
@@ -9836,7 +9838,7 @@
    "ts": 1797904921,
    "end_ts": 1797991200,
    "q": "La Salle Explorers vs. BYU Cougars",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7957382",
@@ -12735,6 +12737,344 @@
    "ts": 1797944525,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Mexico City be 27°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7837811",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "1128984597380553025415273975466082404590291278783779891017116815834918946048",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1797958800,
+   "q": "Will the price of Solana be between $50 and $60 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7837814",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1128984597380553025415273975466082404590291278783779891017116815834918946305",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1797958800,
+   "q": "Will the price of Solana be between $60 and $70 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7964447",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "564497489745464181099003833005958737650327838487876360389008301372114731008",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1797948300,
+   "q": "Solana Up or Down - December 22, 9:00AM-9:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7964453",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "850285121689359275648609596998272460651023279429497942876801992431029452800",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1797948300,
+   "q": "XRP Up or Down - December 22, 9:00AM-9:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7964456",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "774446978160304648773633007501018578062444884681841087826748347745147289600",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1797948300,
+   "q": "Bitcoin Up or Down - December 22, 9:00AM-9:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7964467",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "789337218585948063475486895404930888859239145522599515033623065612238454784",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1797948300,
+   "q": "Ethereum Up or Down - December 22, 9:00AM-9:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7710261",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "838891280871432830427322284818180354629662380472776962760915186860074991616",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798001940,
+   "q": "Shipping targeted in Hormuz on December 22, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7978198",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "776790222016828778336373168181384180862398272853202498190954623468505661441",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798002000,
+   "q": "Will XRP dip to $0.70 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7359573",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "15396968597484198219922571011526416231495840144934931242037672182757806349428",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE MoM be 0.0% or less in November?",
+   "touched": null
+  },
+  {
+   "id": "7359586",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "49832915640261735368254854926072046177349004608406272152609069158474786340922",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE MoM be 0.1% in November?",
+   "touched": null
+  },
+  {
+   "id": "7359610",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "64896815059271193954642189703037211202275675667639874755889444654472403875981",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE MoM be 0.4% in November?",
+   "touched": null
+  },
+  {
+   "id": "7359666",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "41703841570847668792695183182503635678678139227583088274147788758175738332333",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE YoY be 3.0% or less in November?",
+   "touched": null
+  },
+  {
+   "id": "7359667",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "104199578964907500606807555927864656691481638164125863357179833467305465748084",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE YoY be 3.1% in November?",
+   "touched": null
+  },
+  {
+   "id": "7359672",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "100727130869238680762173888795069630000061239686799981265854277505957190319912",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE YoY be 3.6% or more in November?",
+   "touched": null
+  },
+  {
+   "id": "7957847",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1059564149608555666339259002384815709549859130459554951944014498932761561089",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Lucknow be 26°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7957854",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1334819870886322941264849018937937803817110115836107599186826728487212024833",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Munich be 3°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7957892",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1146392877098884257591886083499957309597385693035504234893098334073661688065",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Hong Kong be 25°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7957906",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "952770902168203311870263933985642699738011707325385661505283953295508898049",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Singapore be 27°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7957936",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1248286725119754159821115777340135512585250951485746018163344071618165998593",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Madrid be 10°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960119",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1216921049840220426440150870077235069548748038230494595454113685645847169025",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Chicago be between 64°F and 65°F on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960125",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1141685894293730138627753440329824168507363884215840502636839723450452935425",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Austin be between 56°F and 57°F on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960135",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1123919228901960059130311236625805674401194222690479352405369058933421900289",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Houston be between 64°F and 65°F on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960141",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1123919228901960059130311236625805674401194222690479352405369058933421901825",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Houston be between 76°F and 77°F on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7961116",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1057880599920046962701046986029126296695922743833552260886102022991401452801",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Toronto be 9°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7961117",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1057880599920046962701046986029126296695922743833552260886102022991401453057",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Toronto be 10°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7961126",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1105469637473083955858962552472070055295323466730032451168303852421010949121",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797948133,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 23?",
    "touched": null
   }
  ]

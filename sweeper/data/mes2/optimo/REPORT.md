@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.5 de 28 | corridas: 283
-- Capital inicial: $1,000.00 | valor actual: $991.01 | P&L: $-8.99 (-0.90%)
-- Efectivo libre: $198.71 | en ordenes abiertas: $594.09 (12) | en posiciones: $197.83 (4)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.6 de 28 | corridas: 284
+- Capital inicial: $1,000.00 | valor actual: $990.69 | P&L: $-9.31 (-0.93%)
+- Efectivo libre: $198.66 | en ordenes abiertas: $594.14 (12) | en posiciones: $197.83 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 447 colocadas, 67 llenadas, 137 tocadas sin llenarse (sorteo 30%), 231 expiradas
+- Ordenes virtuales: 448 colocadas, 67 llenadas, 138 tocadas sin llenarse (sorteo 30%), 231 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,19 +29,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $49.28 | 99.2c | 99.9c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
-| $49.52 | 99.6c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 22? |
-| $49.54 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 22? |
-| $49.50 | 99.4c | 99.4c | otros_cierre |  | Will "Dr. Seuss' The Grinch" be the top global Netflix movie this week? |
+| $49.52 | 99.6c | 99.2c | cripto_cierre |  | Will the price of Bitcoin be between $38,000 and $40,000 on December 22? |
+| $49.54 | 99.8c | 99.6c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 22? |
+| $49.50 | 99.4c | 99.5c | otros_cierre |  | Will "Dr. Seuss' The Grinch" be the top global Netflix movie this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4862 | abiertas: 524 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4863 | abiertas: 549 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2284 | 99.00c | 99.04% | +0.04 pts | -0.36 a +0.44 | 22 |
+| clima_cierre | todas | 2285 | 99.00c | 99.04% | +0.04 pts | -0.36 a +0.44 | 22 |
 | clima_cierre | tocadas | 1189 | 98.73c | 98.23% | -0.50 pts | -1.24 a +0.25 | 21 |
 | cripto_cierre | todas | 1763 | 98.78c | 99.89% | +1.10 pts | +0.94 a +1.26 | 2 |
 | cripto_cierre | tocadas | 1277 | 98.67c | 99.84% | +1.17 pts | +0.95 a +1.39 | 2 |
@@ -49,7 +49,7 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | deportes_ganador | tocadas | 217 | 98.26c | 99.54% | +1.28 pts | +0.37 a +2.19 | 1 |
 | otros_cierre | todas | 509 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.20 | 0 |
 | otros_cierre | tocadas | 339 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
-| TOTAL | todas | 4862 | 98.87c | 99.47% | +0.60 pts | +0.39 a +0.80 | 26 |
+| TOTAL | todas | 4863 | 98.87c | 99.47% | +0.60 pts | +0.39 a +0.80 | 26 |
 | TOTAL | tocadas | 3022 | 98.67c | 99.21% | +0.54 pts | +0.22 a +0.86 | 24 |
 
 Peores casos del registro sombra:
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 63 operaciones cerradas en 11.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 63 operaciones cerradas en 11.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
