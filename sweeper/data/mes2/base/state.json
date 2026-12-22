@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 364.424,
+ "cash": 364.2916,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7819096-1797865280",
-   "id": "7819096",
-   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 21?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1561069",
-   "side": 1,
-   "token": "1012655951528966991655818980176271673824299478541664526324783310703798781441",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.993,
-   "ask": 0.999,
-   "shares": 51.9653,
-   "cost": 51.7574,
-   "ts": 1797865280.315088,
-   "end_ts": 1797872400.0,
-   "hours": 1.98,
-   "liq": 19394
-  },
   {
    "oid": "7881967-1797872478",
    "id": "7881967",
@@ -191,6 +170,27 @@
    "end_ts": 1797928200.0,
    "hours": 6.48,
    "liq": 3159
+  },
+  {
+   "oid": "7955142-1797912074",
+   "id": "7955142",
+   "q": "Bitcoin Up or Down - December 21, 8:00PM-12:00AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1594488",
+   "side": 0,
+   "token": "637524088347980960593777816467039378529385107783163288376443907950493302784",
+   "px": 0.991,
+   "tick": 0.001,
+   "mid": 0.9915,
+   "bid": 0.99,
+   "ask": 0.993,
+   "shares": 52.361,
+   "cost": 51.8898,
+   "ts": 1797912074.687761,
+   "end_ts": 1797915600.0,
+   "hours": 0.98,
+   "liq": 10234
   }
  ],
  "positions": [
@@ -290,7 +290,7 @@
    "hours": 6.98,
    "liq": 18037,
    "fill_ts": 1797894087.801673,
-   "mark": 0.9745,
+   "mark": 0.979,
    "stuck": false,
    "disputed": false
   }
@@ -5334,13 +5334,26 @@
    "placed": 0,
    "shadow_open": 281,
    "shadow_closed": 14
+  },
+  {
+   "ts": "2026-12-22T04:01:57Z",
+   "equity": 1037.8,
+   "cash": 364.29,
+   "orders": 9,
+   "positions": 4,
+   "closed": 50,
+   "scanned": 9517,
+   "candidates": 111,
+   "placed": 1,
+   "shadow_open": 269,
+   "shadow_closed": 22
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 397,
+  "placed": 398,
   "filled": 54,
-  "expired": 173,
+  "expired": 174,
   "touched_not_filled": 161
  },
  "shadow": [
@@ -5644,32 +5657,6 @@
    "touched": 1
   },
   {
-   "id": "7651118",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "822991319353574685084320741339475800964085552637595912040352564443300757505",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797786089,
-   "end_ts": 1797894000,
-   "q": "VMI Keydets vs. Virginia Tech Hokies",
-   "touched": 1
-  },
-  {
-   "id": "7651119",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "685827098541190194022970027505413219055124936725491312249659971512454610945",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797786089,
-   "end_ts": 1797894000,
-   "q": "California Baptist Lancers vs. Purdue Boilermakers",
-   "touched": 1
-  },
-  {
    "id": "7651107",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5761,32 +5748,6 @@
    "touched": 1
   },
   {
-   "id": "7791677",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "591003985801603993039589009088219757548552570856757372972223957468769681408",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797807687,
-   "end_ts": 1797915540,
-   "q": "Dune vs. Doomsday: Higher Rotten Tomatoes score?",
-   "touched": 0
-  },
-  {
-   "id": "7651516",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "469053846325509583960346594625356437148404058937678413985281951789922385920",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797811273,
-   "end_ts": 1797895800,
-   "q": "Eastern Kentucky Colonels vs. Bellarmine Knights (W)",
-   "touched": 1
-  },
-  {
    "id": "7741691",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5798,19 +5759,6 @@
    "end_ts": 1797829140,
    "q": "Will 180+ ships transit the Panama Canal week of December 14?",
    "touched": 1
-  },
-  {
-   "id": "7651543",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "554042807898599745152392097615428314761788890682360651546826344014991589377",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797818469,
-   "end_ts": 1797901200,
-   "q": "Eastern Illinois Panthers vs. Northwestern Wildcats (W)",
-   "touched": 0
   },
   {
    "id": "7741692",
@@ -5826,45 +5774,6 @@
    "touched": 0
   },
   {
-   "id": "7651105",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "720395072046908083164451167239266930582229682715374291065421686695599800321",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797829272,
-   "end_ts": 1797894000,
-   "q": "Northern Arizona Lumberjacks vs. Iowa State Cyclones",
-   "touched": 1
-  },
-  {
-   "id": "7956058",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "882361210215084865742293440015384473587620046846360647985452532300049809409",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797829272,
-   "end_ts": 1797901200,
-   "q": "Spread: Timberwolves (-34.5)",
-   "touched": 1
-  },
-  {
-   "id": "7956521",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "565986100328045706659306984617785415889971507982635743513377866658816720897",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797829272,
-   "end_ts": 1797899400,
-   "q": "Spread: Nets (-21.5)",
-   "touched": 1
-  },
-  {
    "id": "7029466",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5876,19 +5785,6 @@
    "end_ts": 1797915540,
    "q": "Will the next Gemini Carbon model (4.1+) be released on December 21, 2026?",
    "touched": 1
-  },
-  {
-   "id": "7736545",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "923158651755979517982021223464784434685011450703837993591146750206489395457",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797832872,
-   "end_ts": 1797915540,
-   "q": "Will Gemini 4 Argon (High) be the best AI model on December 21, 2026?",
-   "touched": 0
   },
   {
    "id": "7957348",
@@ -6060,32 +5956,6 @@
    "touched": 0
   },
   {
-   "id": "7955814",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "734815644434071729186828060813659902620028972054622315188366677365498052609",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797836474,
-   "end_ts": 1797899400,
-   "q": "Spread: Heat (-33.5)",
-   "touched": 1
-  },
-  {
-   "id": "7955999",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "801843191084495887399176626217301366465779748236328541740364054877746233345",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797836474,
-   "end_ts": 1797901200,
-   "q": "Spread: Suns (-17.5)",
-   "touched": 1
-  },
-  {
    "id": "7957401",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -6097,45 +5967,6 @@
    "end_ts": 1797915600,
    "q": "Will Ethereum reach $1,850 on December 21?",
    "touched": 0
-  },
-  {
-   "id": "7956462",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "461293852498960613490039564358999113175062153815464853761252636083603111937",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797840072,
-   "end_ts": 1797899400,
-   "q": "Spread: Trail Blazers (-32.5)",
-   "touched": 1
-  },
-  {
-   "id": "7956514",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "548102062926620349292583993463372258002482522506877017092891052187938979841",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797840072,
-   "end_ts": 1797899400,
-   "q": "Spread: Nets (-19.5)",
-   "touched": 1
-  },
-  {
-   "id": "7958917",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "892341868043143127945397937396300727069686484877309632694202961615164276737",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797840072,
-   "end_ts": 1797901200,
-   "q": "Spread: Bucks (-11.5)",
-   "touched": 1
   },
   {
    "id": "7957360",
@@ -6398,19 +6229,6 @@
    "touched": 1
   },
   {
-   "id": "7956614",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "714208533799828446550655279056387429276441690832593980870584962444454526977",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797850878,
-   "end_ts": 1797901200,
-   "q": "Spread: Pelicans (-22.5)",
-   "touched": 1
-  },
-  {
    "id": "7956547",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6460,19 +6278,6 @@
    "ts": 1797850878,
    "end_ts": 1797915600,
    "q": "Will Solana reach $65 on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7956676",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "873678571275188675019951143829237433124701472233447397823225494112464535553",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797854477,
-   "end_ts": 1797901200,
-   "q": "Spread: Pelicans (-24.5)",
    "touched": 1
   },
   {
@@ -6528,19 +6333,6 @@
    "touched": 1
   },
   {
-   "id": "7956101",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "632604845942237241357044761023136981857600746869801494038146342930794676225",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797861683,
-   "end_ts": 1797899400,
-   "q": "Spread: Heat (-35.5)",
-   "touched": 1
-  },
-  {
    "id": "7957091",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6554,71 +6346,6 @@
    "touched": 1
   },
   {
-   "id": "7819137",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1263422213715439309445616159847113493563454365612923165580874981083736704256",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797872400,
-   "q": "Will the price of Solana be between $50 and $60 on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7819139",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1263422213715439309445616159847113493563454365612923165580874981083736704513",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797872400,
-   "q": "Will the price of Solana be between $60 and $70 on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7926651",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "528026770548865645869940737047716759252930111351530142541446259843526557697",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797872400,
-   "q": "Bitcoin Up or Down on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7926652",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "458863382090502375740297744092087230662461918905347633381276739996517138433",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797872400,
-   "q": "Ethereum Up or Down on December 21?",
-   "touched": null
-  },
-  {
-   "id": "7956613",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "603435183708980207756023873565971874264748189909870636516594846576748265473",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797901200,
-   "q": "Spread: Grizzlies (-29.5)",
-   "touched": null
-  },
-  {
    "id": "7957411",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -6629,7 +6356,7 @@
    "ts": 1797865280,
    "end_ts": 1797915600,
    "q": "Will Ethereum reach $1,600 on December 21?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673593",
@@ -6642,7 +6369,7 @@
    "ts": 1797865280,
    "end_ts": 1797973200,
    "q": "Binghamton Bearcats vs. Syracuse Orange",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673714",
@@ -6655,7 +6382,7 @@
    "ts": 1797865280,
    "end_ts": 1797973200,
    "q": "Southern Miss Golden Eagles vs. Ole Miss Rebels",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819091",
@@ -8995,6 +8722,136 @@
    "ts": 1797908469,
    "end_ts": 1797973200,
    "q": "Spread: Brown Bears (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "7955142",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "637524088347980960593777816467039378529385107783163288376443907950493302784",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797915600,
+   "q": "Bitcoin Up or Down - December 21, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7955143",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "513396065243317539525759790019417584529953308284934679516594045685659074560",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797915600,
+   "q": "Ethereum Up or Down - December 21, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7907262",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "689368663471443989887201613417828469850962487541761222013926747959061381121",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797940800,
+   "q": "Spread: Persik Kediri (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7673577",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "794043736883333564831500587315916110442108085473785643494632122988235849729",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797984000,
+   "q": "Central Michigan Chippewas vs. Arkansas Razorbacks",
+   "touched": null
+  },
+  {
+   "id": "7673654",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "568564829399063302861000466684484038136854941681881742917800341388658737153",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797980400,
+   "q": "Louisiana-Lafayette Ragin' Cajuns vs. LSU Tigers",
+   "touched": null
+  },
+  {
+   "id": "7966657",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "858389029315936554721996532005752528666509053231423225566071393796629725185",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797987600,
+   "q": "Spread: Calgary Flames (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7972450",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "834074511527289998197901580917829579960203790588007626103451050634221977601",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797984000,
+   "q": "Spread: South Florida Bulls (-24.5)",
+   "touched": null
+  },
+  {
+   "id": "7973650",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "857810644488187991814641180297928435843288297138598890284256711410469306368",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797984000,
+   "q": "Spread: Cincinnati Bearcats (-7.5)",
+   "touched": null
+  },
+  {
+   "id": "7974767",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "741560056232189534910304795995864000105102527001751175651477738644859518977",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797991200,
+   "q": "Spread: Valparaiso Beacons (-32.5)",
+   "touched": null
+  },
+  {
+   "id": "7974918",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "767134117059239039799098321429077419944148569369363961434083950975057395713",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797912074,
+   "end_ts": 1797994800,
+   "q": "Spread: Seattle Redhawks (-37.5)",
    "touched": null
   }
  ]
