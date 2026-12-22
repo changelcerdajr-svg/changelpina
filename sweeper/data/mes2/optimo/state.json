@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 198.5866,
+ "cash": 198.5408,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7029468-1797922935",
-   "id": "7029468",
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 22, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1383747",
-   "side": 1,
-   "token": "115514157035594239198515395649324229700678347842812748071728937256777084948519",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.99,
-   "ask": 0.999,
-   "shares": 49.7947,
-   "cost": 49.496,
-   "ts": 1797922935.764317,
-   "end_ts": 1798001940.0,
-   "hours": 21.95,
-   "liq": 2341
-  },
   {
    "oid": "7837723-1797930142",
    "id": "7837723",
@@ -275,6 +254,27 @@
    "end_ts": 1798027200.0,
    "hours": 16.96,
    "liq": 1345
+  },
+  {
+   "oid": "7962262-1797969707",
+   "id": "7962262",
+   "q": "Will Google (GOOGL) close above $280 on December 22?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1596674",
+   "side": 0,
+   "token": "647022787279647307199901964546299368488053928829020192500172588348365340672",
+   "px": 0.989,
+   "tick": 0.001,
+   "mid": 0.9895,
+   "bid": 0.98,
+   "ask": 0.999,
+   "shares": 50.0928,
+   "cost": 49.5418,
+   "ts": 1797969707.006825,
+   "end_ts": 1797973200.0,
+   "hours": 0.97,
+   "liq": 1096
   }
  ],
  "positions": [
@@ -349,7 +349,9 @@
    "hours": 17.96,
    "liq": 1438,
    "fill_ts": 1797966131.495788,
-   "mark": 0.996
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -6062,13 +6064,26 @@
    "placed": 4,
    "shadow_open": 551,
    "shadow_closed": 6
+  },
+  {
+   "ts": "2026-12-22T20:02:27Z",
+   "equity": 990.84,
+   "cash": 198.54,
+   "orders": 13,
+   "positions": 3,
+   "closed": 65,
+   "scanned": 10484,
+   "candidates": 217,
+   "placed": 1,
+   "shadow_open": 550,
+   "shadow_closed": 15
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 467,
+  "placed": 468,
   "filled": 68,
-  "expired": 236,
+  "expired": 237,
   "touched_not_filled": 150
  },
  "shadow": [
@@ -6603,19 +6618,6 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Cape Town be 16°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936158",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252092705887982293776522397438548128018874947322623829991094251320948819969",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Karachi be 28°C on December 22?",
    "touched": 0
   },
   {
@@ -7227,19 +7229,6 @@
    "ts": 1797868909,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Moscow be 6°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7936150",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252092705887982293776522397438548128018874947322623829991094251320948818945",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797868909,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Karachi be 24°C on December 22?",
    "touched": 1
   },
   {
@@ -7919,71 +7908,6 @@
    "touched": 0
   },
   {
-   "id": "7936320",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1173452585725325806593075336264537842472391205847410598302847646945010255361",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Karachi be 18°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936321",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1173452585725325806593075336264537842472391205847410598302847646945010255617",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Karachi be 19°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936322",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1173452585725325806593075336264537842472391205847410598302847646945010255873",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Karachi be 20°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7936323",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1173452585725325806593075336264537842472391205847410598302847646945010256129",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Karachi be 21°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7936324",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1173452585725325806593075336264537842472391205847410598302847646945010256385",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Karachi be 22°C or higher on December 22?",
-   "touched": 1
-  },
-  {
    "id": "7938299",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8036,19 +7960,6 @@
    "touched": 1
   },
   {
-   "id": "7939584",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "562341604750674248988270886172157008756905748586699287022895830862682652672",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797883320,
-   "end_ts": 1797966000,
-   "q": "Will it rain in San Francisco, CA on December 21?",
-   "touched": 1
-  },
-  {
    "id": "7935641",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8072,19 +7983,6 @@
    "ts": 1797886923,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Jeddah be 29°C or higher on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936318",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1173452585725325806593075336264537842472391205847410598302847646945010255105",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797886923,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Karachi be 17°C on December 22?",
    "touched": 0
   },
   {
@@ -8163,19 +8061,6 @@
    "ts": 1797890515,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in London be 11°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936148",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1252092705887982293776522397438548128018874947322623829991094251320948818689",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797890515,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Karachi be 23°C on December 22?",
    "touched": 0
   },
   {
@@ -8280,32 +8165,6 @@
    "ts": 1797901309,
    "end_ts": 1797940800,
    "q": "Will the lowest temperature in Hong Kong be 13°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7939585",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "770211197880768229981409890136925853917494439587970429693814927481460752384",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797901309,
-   "end_ts": 1797966000,
-   "q": "Will it rain in Tampa, FL on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7939587",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "496747076141962450096484013878911533261552878978070256293932392538836041728",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797901309,
-   "end_ts": 1797966000,
-   "q": "Will it rain in San Antonio, TX on December 21?",
    "touched": 0
   },
   {
@@ -8632,19 +8491,6 @@
    "end_ts": 1798001940,
    "q": "Will \"Ray Gunn\" be the #2 US Netflix movie this week?",
    "touched": 0
-  },
-  {
-   "id": "7939576",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "786308874110567522319496727019357903742826018350771588410359808845101924352",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797919323,
-   "end_ts": 1797966000,
-   "q": "Will it rain in Los Angeles, CA on December 21?",
-   "touched": 1
   },
   {
    "id": "7867869",
@@ -9024,32 +8870,6 @@
    "touched": 1
   },
   {
-   "id": "7957477",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "748967295405531817046011751898244587632378930653842941229217121970413371393",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797922935,
-   "end_ts": 1797930000,
-   "q": "Ethereum Up or Down - December 22, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7673898",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "641914640267298741096509247155078846560911369709842217685854163377932206081",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797922935,
-   "end_ts": 1797955200,
-   "q": "Campbell Fighting Camels vs. Richmond Spiders (W)",
-   "touched": null
-  },
-  {
    "id": "7673881",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -9060,7 +8880,7 @@
    "ts": 1797922935,
    "end_ts": 1797962400,
    "q": "Gardner-Webb Runnin' Bulldogs vs. UNCW Seahawks (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673919",
@@ -9073,7 +8893,7 @@
    "ts": 1797922935,
    "end_ts": 1797958800,
    "q": "Old Dominion Monarchs vs. Illinois Fighting Illini (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673580",
@@ -9086,7 +8906,7 @@
    "ts": 1797922935,
    "end_ts": 1797980400,
    "q": "Indiana State Sycamores vs. Kansas Jayhawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7867876",
@@ -9099,7 +8919,7 @@
    "ts": 1797922935,
    "end_ts": 1798001940,
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 global Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7867937",
@@ -9112,7 +8932,7 @@
    "ts": 1797922935,
    "end_ts": 1798001940,
    "q": "Will \"Pride and Prejudice: Limited Series\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978172",
@@ -9125,7 +8945,7 @@
    "ts": 1797922935,
    "end_ts": 1798002000,
    "q": "Will Ethereum reach $1,600 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673658",
@@ -13233,6 +13053,188 @@
    "ts": 1797966131,
    "end_ts": 1798052400,
    "q": "Will it rain in Los Angeles, CA on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7962262",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "647022787279647307199901964546299368488053928829020192500172588348365340672",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1797973200,
+   "q": "Will Google (GOOGL) close above $280 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7867916",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1270451433072750917619654605404223506674253979920279400638289717362612502784",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798001940,
+   "q": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the top global Netflix show this w",
+   "touched": null
+  },
+  {
+   "id": "7867934",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1044119133839464942234767427070510707148611546634213869162558131736040965120",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798001940,
+   "q": "Will \"Trinity: Season 1\" be the #2 global Netflix show this week?",
+   "touched": null
+  },
+  {
+   "id": "7978187",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "713266010304959834477609789654436957289307380261395968659691681124196548609",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798002000,
+   "q": "Will Solana dip to $55 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7359671",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "35389268666617854763039048032219667283035493071929175232053620161042917937565",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE YoY be 3.5% in November?",
+   "touched": null
+  },
+  {
+   "id": "7957805",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "958809504007966370837694798322742794239093148066738452370256647171149400577",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Paris be 13°C or higher on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7957881",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1208542129842447358650228100230917508511445064466748167597369022368916179201",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Tokyo be 16°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7958126",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1109132576324689593764902448207619382166261338102172138113163557036122701825",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Guangzhou be 15°C or below on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7958176",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "996871661193332316752738438987791387058222777799479968250979420614757976321",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Karachi be 28°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7961152",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1006888959239863519583429596672725327167622714905246313840558746907824883713",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7866401",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1126105072594496097966027258578782443143950905304863352082593423282300518657",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798045200,
+   "q": "Will the price of Solana be between $10 and $20 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7866415",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1126105072594496097966027258578782443143950905304863352082593423282300520961",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798045200,
+   "q": "Will the price of Solana be greater than $100 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7866458",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "852730656208760206819342548358742867332894724773455212005898882326661693440",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798045200,
+   "q": "Will the price of XRP be above $0.70 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7961962",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "886667310587388967293662216357390697514290875666083959905066267070863245312",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797969707,
+   "end_ts": 1798052400,
+   "q": "Will it rain in San Antonio, TX on December 22?",
    "touched": null
   }
  ]

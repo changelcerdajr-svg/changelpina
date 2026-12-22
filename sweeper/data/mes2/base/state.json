@@ -215,7 +215,7 @@
    "hours": 22.96,
    "liq": 2228,
    "fill_ts": 1797922891.754562,
-   "mark": 0.995,
+   "mark": 0.997,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +265,7 @@
    "hours": -4.02,
    "liq": 1421,
    "fill_ts": 1797958399.734822,
-   "mark": 0.843,
+   "mark": 0.845,
    "stuck": false,
    "disputed": false
   },
@@ -290,7 +290,9 @@
    "hours": 19.96,
    "liq": 1607,
    "fill_ts": 1797966072.972687,
-   "mark": 0.996
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7673558-1797937279",
@@ -313,7 +315,9 @@
    "hours": 6.98,
    "liq": 20682,
    "fill_ts": 1797966072.972687,
-   "mark": 0.986
+   "mark": 0.986,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7832748-1797940876",
@@ -336,7 +340,9 @@
    "hours": 6.73,
    "liq": 3692,
    "fill_ts": 1797966072.972687,
-   "mark": 0.982
+   "mark": 0.982,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5925,6 +5931,19 @@
    "placed": 3,
    "shadow_open": 328,
    "shadow_closed": 2
+  },
+  {
+   "ts": "2026-12-22T20:01:46Z",
+   "equity": 1039.3,
+   "cash": 266.02,
+   "orders": 9,
+   "positions": 6,
+   "closed": 61,
+   "scanned": 10499,
+   "candidates": 144,
+   "placed": 0,
+   "shadow_open": 332,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
@@ -7470,71 +7489,6 @@
    "touched": 1
   },
   {
-   "id": "7957434",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "793411996165046858695037291780703600980988180573058262097392818898486689793",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1797930000,
-   "q": "Solana Up or Down - December 22, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7957473",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "687351479050266612403630317227727324069562789541874298027269084026129874945",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1797930000,
-   "q": "Bitcoin Up or Down - December 22, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7957477",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "748967295405531817046011751898244587632378930653842941229217121970413371393",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1797930000,
-   "q": "Ethereum Up or Down - December 22, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7673898",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "641914640267298741096509247155078846560911369709842217685854163377932206081",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1797955200,
-   "q": "Campbell Fighting Camels vs. Richmond Spiders (W)",
-   "touched": null
-  },
-  {
-   "id": "7692027",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "474167309953973737580911524078559079455799186365581085450599880363566170113",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1797948000,
-   "q": "FC Goa vs. Mohun Bagan Super Giant: O/U 6.5",
-   "touched": null
-  },
-  {
    "id": "7673881",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7545,7 +7499,7 @@
    "ts": 1797922891,
    "end_ts": 1797962400,
    "q": "Gardner-Webb Runnin' Bulldogs vs. UNCW Seahawks (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673919",
@@ -7558,7 +7512,7 @@
    "ts": 1797922891,
    "end_ts": 1797958800,
    "q": "Old Dominion Monarchs vs. Illinois Fighting Illini (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673580",
@@ -7571,7 +7525,7 @@
    "ts": 1797922891,
    "end_ts": 1797980400,
    "q": "Indiana State Sycamores vs. Kansas Jayhawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7867876",
@@ -7584,7 +7538,7 @@
    "ts": 1797922891,
    "end_ts": 1798001940,
    "q": "Will \"Dr. Seuss' The Grinch\" be the #2 global Netflix movie this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7867937",
@@ -7597,7 +7551,7 @@
    "ts": 1797922891,
    "end_ts": 1798001940,
    "q": "Will \"Pride and Prejudice: Limited Series\" be the #2 global Netflix show this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978172",
@@ -7610,7 +7564,7 @@
    "ts": 1797922891,
    "end_ts": 1798002000,
    "q": "Will Ethereum reach $1,600 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7864836",
@@ -7623,7 +7577,7 @@
    "ts": 1797922891,
    "end_ts": 1798030200,
    "q": "Spread: Ittihad Kalba FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7864837",
@@ -7636,7 +7590,7 @@
    "ts": 1797922891,
    "end_ts": 1798030200,
    "q": "Spread: Baniyas Club (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7961048",
@@ -10197,6 +10151,123 @@
    "ts": 1797966072,
    "end_ts": 1798048800,
    "q": "Spread: Zamalek SC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7962262",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "647022787279647307199901964546299368488053928829020192500172588348365340672",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1797973200,
+   "q": "Will Google (GOOGL) close above $280 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7867916",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1270451433072750917619654605404223506674253979920279400638289717362612502784",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798001940,
+   "q": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the top global Netflix show this w",
+   "touched": null
+  },
+  {
+   "id": "7867934",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1044119133839464942234767427070510707148611546634213869162558131736040965120",
+   "px": 0.999,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798001940,
+   "q": "Will \"Trinity: Season 1\" be the #2 global Netflix show this week?",
+   "touched": null
+  },
+  {
+   "id": "7978187",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "713266010304959834477609789654436957289307380261395968659691681124196548609",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798002000,
+   "q": "Will Solana dip to $55 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7359671",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "35389268666617854763039048032219667283035493071929175232053620161042917937565",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798032600,
+   "q": "Will Core PCE YoY be 3.5% in November?",
+   "touched": null
+  },
+  {
+   "id": "7866401",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1126105072594496097966027258578782443143950905304863352082593423282300518657",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798045200,
+   "q": "Will the price of Solana be between $10 and $20 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7866415",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1126105072594496097966027258578782443143950905304863352082593423282300520961",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798045200,
+   "q": "Will the price of Solana be greater than $100 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7866458",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "852730656208760206819342548358742867332894724773455212005898882326661693440",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798045200,
+   "q": "Will the price of XRP be above $0.70 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7697220",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "782697292159010205643743686356508264259022565653649283559126760651980013569",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797969669,
+   "end_ts": 1798074000,
+   "q": "Idaho Vandals vs. Arizona State Sun Devils",
    "touched": null
   }
  ]
