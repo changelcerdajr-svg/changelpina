@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 314.4272,
+ "cash": 209.9712,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -172,27 +172,6 @@
    "liq": 23696
   },
   {
-   "oid": "7936898-1797951682",
-   "id": "7936898",
-   "q": "Will the highest temperature in New York City be between 44°F and 45°F on December 22?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1590541",
-   "side": 1,
-   "token": "1013378635505576756370534350060160571080958460393798478048838170667080745985",
-   "px": 0.969,
-   "tick": 0.001,
-   "mid": 0.9695,
-   "bid": 0.969,
-   "ask": 0.97,
-   "shares": 53.8989,
-   "cost": 52.228,
-   "ts": 1797951682.156087,
-   "end_ts": 1797940800.0,
-   "hours": -3.02,
-   "liq": 1023
-  },
-  {
    "oid": "7936994-1797951682",
    "id": "7936994",
    "q": "Will the highest temperature in Chicago be between 62°F and 63°F on December 22?",
@@ -212,6 +191,69 @@
    "end_ts": 1797940800.0,
    "hours": -3.02,
    "liq": 1220
+  },
+  {
+   "oid": "7936961-1797955275",
+   "id": "7936961",
+   "q": "Will the highest temperature in Dallas be between 76°F and 77°F on December 22?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1590552",
+   "side": 1,
+   "token": "1336764265334425650376933166062323152440218150783203065978094877336081008385",
+   "px": 0.969,
+   "tick": 0.001,
+   "mid": 0.9695,
+   "bid": 0.962,
+   "ask": 0.977,
+   "shares": 53.8989,
+   "cost": 52.228,
+   "ts": 1797955275.397659,
+   "end_ts": 1797940800.0,
+   "hours": -4.02,
+   "liq": 1204
+  },
+  {
+   "oid": "7937005-1797955275",
+   "id": "7937005",
+   "q": "Will the highest temperature in Austin be between 78°F and 79°F on December 22?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1590556",
+   "side": 1,
+   "token": "1023376684151754893278803188636440474958549003978771301669874918175102994177",
+   "px": 0.957,
+   "tick": 0.001,
+   "mid": 0.957,
+   "bid": 0.951,
+   "ask": 0.963,
+   "shares": 54.5747,
+   "cost": 52.228,
+   "ts": 1797955275.397659,
+   "end_ts": 1797940800.0,
+   "hours": -4.02,
+   "liq": 1098
+  },
+  {
+   "oid": "7938286-1797955275",
+   "id": "7938286",
+   "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 22?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1591042",
+   "side": 1,
+   "token": "932210514844360683668145204205609383165886960569388966363157310667260691713",
+   "px": 0.969,
+   "tick": 0.001,
+   "mid": 0.9695,
+   "bid": 0.96,
+   "ask": 0.979,
+   "shares": 53.8989,
+   "cost": 52.228,
+   "ts": 1797955275.397659,
+   "end_ts": 1797940800.0,
+   "hours": -4.02,
+   "liq": 1421
   }
  ],
  "positions": [
@@ -311,7 +353,9 @@
    "hours": 8.98,
    "liq": 3626,
    "fill_ts": 1797951682.156087,
-   "mark": 0.983
+   "mark": 0.983,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5745,14 +5789,27 @@
    "placed": 2,
    "shadow_open": 318,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-22T16:01:46Z",
+   "equity": 1044.56,
+   "cash": 209.97,
+   "orders": 12,
+   "positions": 4,
+   "closed": 58,
+   "scanned": 10420,
+   "candidates": 145,
+   "placed": 3,
+   "shadow_open": 323,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 426,
+  "placed": 429,
   "filled": 62,
   "expired": 179,
-  "touched_not_filled": 175
+  "touched_not_filled": 176
  },
  "shadow": [
   {
@@ -7641,19 +7698,6 @@
    "touched": 1
   },
   {
-   "id": "7902056",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "842805595842740316144571037330968941528230278311290892976751953332431486977",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797901272,
-   "end_ts": 1797940800,
-   "q": "Spread: Persijap Jepara (-1.5)",
-   "touched": 1
-  },
-  {
    "id": "7922058",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7758,45 +7802,6 @@
    "touched": 1
   },
   {
-   "id": "7955142",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "637524088347980960593777816467039378529385107783163288376443907950493302784",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797912074,
-   "end_ts": 1797915600,
-   "q": "Bitcoin Up or Down - December 21, 8:00PM-12:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7955143",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "513396065243317539525759790019417584529953308284934679516594045685659074560",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797912074,
-   "end_ts": 1797915600,
-   "q": "Ethereum Up or Down - December 21, 8:00PM-12:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7907262",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "689368663471443989887201613417828469850962487541761222013926747959061381121",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797912074,
-   "end_ts": 1797940800,
-   "q": "Spread: Persik Kediri (-2.5)",
-   "touched": null
-  },
-  {
    "id": "7673577",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7807,7 +7812,7 @@
    "ts": 1797912074,
    "end_ts": 1797984000,
    "q": "Central Michigan Chippewas vs. Arkansas Razorbacks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7673654",
@@ -7820,7 +7825,7 @@
    "ts": 1797912074,
    "end_ts": 1797980400,
    "q": "Louisiana-Lafayette Ragin' Cajuns vs. LSU Tigers",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966657",
@@ -7833,7 +7838,7 @@
    "ts": 1797912074,
    "end_ts": 1797987600,
    "q": "Spread: Calgary Flames (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7972450",
@@ -7846,7 +7851,7 @@
    "ts": 1797912074,
    "end_ts": 1797984000,
    "q": "Spread: South Florida Bulls (-24.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7973650",
@@ -7859,7 +7864,7 @@
    "ts": 1797912074,
    "end_ts": 1797984000,
    "q": "Spread: Cincinnati Bearcats (-7.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7974767",
@@ -7872,7 +7877,7 @@
    "ts": 1797912074,
    "end_ts": 1797991200,
    "q": "Spread: Valparaiso Beacons (-32.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7974918",
@@ -7885,7 +7890,7 @@
    "ts": 1797912074,
    "end_ts": 1797994800,
    "q": "Spread: Seattle Redhawks (-37.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7692108",
@@ -9887,6 +9892,123 @@
    "ts": 1797951682,
    "end_ts": 1798038000,
    "q": "AE Kifisiás vs. PS Kalamáta: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7936961",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1336764265334425650376933166062323152440218150783203065978094877336081008385",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Dallas be between 76°F and 77°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7937005",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1023376684151754893278803188636440474958549003978771301669874918175102994177",
+   "px": 0.957,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Austin be between 78°F and 79°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7938286",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "932210514844360683668145204205609383165886960569388966363157310667260691713",
+   "px": 0.969,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7962275",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "625140275554286509435784969663607703415517454639451297735631225132521881601",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797973200,
+   "q": "Will Meta (META) close above $750 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7971862",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "768133568603348800000936749754452969348974963454977706928159360671086018560",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797980400,
+   "q": "Spread: LSU Tigers (-6.5)",
+   "touched": null
+  },
+  {
+   "id": "7972590",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "888681800096629340858800900571137049651989152434471493256502798895015788545",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797980400,
+   "q": "Spread: Charlotte 49ers (-38.5)",
+   "touched": null
+  },
+  {
+   "id": "7979213",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "766093267955984747167907668632936357831387555112803688057936579179359240193",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1797996600,
+   "q": "Spread: Warriors (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "7873412",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "849309733851878054533181910165732977722009974432725660518033034137013583873",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1798056900,
+   "q": "CD Tondela vs. SL Benfica B: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7873414",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "724431705503190495479635838379469539225940144806042208450701624362930274305",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1797955275,
+   "end_ts": 1798056900,
+   "q": "CD Tondela vs. SL Benfica B: O/U 8.5",
    "touched": null
   }
  ]
