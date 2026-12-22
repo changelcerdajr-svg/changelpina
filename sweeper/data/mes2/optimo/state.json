@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 200.7364,
+ "cash": 200.7985,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -151,7 +151,7 @@
    "liq": 1126
   },
   {
-   "oid": "7029466-1797894131",
+   "oid": "7029466-1797897706",
    "id": "7029466",
    "q": "Will the next Gemini Carbon model (4.1+) be released on December 21, 2026?",
    "cat": "otros",
@@ -159,17 +159,38 @@
    "event": "1383747",
    "side": 1,
    "token": "2760552891439059058550641465376877931438466346893599116840885196570260818918",
-   "px": 0.996,
+   "px": 0.997,
    "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.994,
+   "mid": 0.997,
+   "bid": 0.996,
    "ask": 0.998,
-   "shares": 49.4428,
-   "cost": 49.2451,
-   "ts": 1797894131.300959,
+   "shares": 49.427,
+   "cost": 49.2787,
+   "ts": 1797897706.416148,
    "end_ts": 1797915540.0,
-   "hours": 5.95,
-   "liq": 2113
+   "hours": 4.95,
+   "liq": 1841
+  },
+  {
+   "oid": "7935641-1797897706",
+   "id": "7935641",
+   "q": "Will the highest temperature in Warsaw be 8°C on December 22?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1590066",
+   "side": 1,
+   "token": "949930226069918981962481340993347578142339935145332936810653431790816986369",
+   "px": 0.992,
+   "tick": 0.001,
+   "mid": 0.992,
+   "bid": 0.99,
+   "ask": 0.994,
+   "shares": 49.6761,
+   "cost": 49.2787,
+   "ts": 1797897706.416148,
+   "end_ts": 1797940800.0,
+   "hours": 11.97,
+   "liq": 1317
   }
  ],
  "positions": [
@@ -324,31 +345,6 @@
    "disputed": false
   },
   {
-   "oid": "7916919-1797811327",
-   "id": "7916919",
-   "q": "Will the highest temperature in Warsaw be 12°C on December 21?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1585176",
-   "side": 1,
-   "token": "1227308986250784849659198620280689783554108152915604848133686941267703891713",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.997,
-   "bid": 0.996,
-   "ask": 0.998,
-   "shares": 49.3744,
-   "cost": 49.2263,
-   "ts": 1797811327.512257,
-   "end_ts": 1797854400.0,
-   "hours": 11.96,
-   "liq": 1162,
-   "fill_ts": 1797819281.293483,
-   "mark": 0.996,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7651118-1797865311",
    "id": "7651118",
    "q": "VMI Keydets vs. Virginia Tech Hokies",
@@ -369,7 +365,7 @@
    "hours": 7.97,
    "liq": 40662,
    "fill_ts": 1797868909.984078,
-   "mark": 0.9845,
+   "mark": 0.994,
    "stuck": false,
    "disputed": false
   },
@@ -1977,6 +1973,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-21T23:02:13Z",
    "days": 0.13
+  },
+  {
+   "oid": "7916919-1797811327",
+   "id": "7916919",
+   "q": "Will the highest temperature in Warsaw be 12°C on December 21?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1585176",
+   "side": 1,
+   "token": "1227308986250784849659198620280689783554108152915604848133686941267703891713",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.996,
+   "ask": 0.998,
+   "shares": 49.3744,
+   "cost": 49.2263,
+   "ts": 1797811327.512257,
+   "end_ts": 1797854400.0,
+   "hours": 11.96,
+   "liq": 1162,
+   "fill_ts": 1797819281.293483,
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false,
+   "payout": 49.3744,
+   "pnl": 0.1481,
+   "result": 1.0,
+   "closed_ts": "2026-12-22T00:01:47Z",
+   "days": 0.91
   }
  ],
  "runs": [
@@ -5463,14 +5489,27 @@
    "placed": 2,
    "shadow_open": 522,
    "shadow_closed": 33
+  },
+  {
+   "ts": "2026-12-22T00:02:13Z",
+   "equity": 985.57,
+   "cash": 200.8,
+   "orders": 9,
+   "positions": 8,
+   "closed": 54,
+   "scanned": 8650,
+   "candidates": 167,
+   "placed": 2,
+   "shadow_open": 488,
+   "shadow_closed": 39
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 413,
+  "placed": 415,
   "filled": 62,
   "expired": 224,
-  "touched_not_filled": 119
+  "touched_not_filled": 120
  },
  "shadow": [
   {
@@ -5524,45 +5563,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be at least 130m?",
    "touched": 0
-  },
-  {
-   "id": "6439059",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "48471913311060856535132913561256005502548334173693485376835501739507912050517",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 260m?",
-   "touched": 1
-  },
-  {
-   "id": "6439060",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "48417190095293935060548808832045147027794222201794983759857367261015250881456",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 260m and 300m?",
-   "touched": 0
-  },
-  {
-   "id": "6439061",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "76676806297549848119384260801559653480457030747400424500778988200069972987124",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 300m and 340m?",
-   "touched": 1
   },
   {
    "id": "7491738",
@@ -5643,19 +5643,6 @@
    "touched": 1
   },
   {
-   "id": "7862636",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1188798982240256167316615911513322384572489881331520905506605811080810726913",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797681785,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 405m?",
-   "touched": 1
-  },
-  {
    "id": "1087104",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5679,19 +5666,6 @@
    "ts": 1797692590,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be betw",
-   "touched": 1
-  },
-  {
-   "id": "6439064",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "102099090191458873601697483855498695051033941202198357559085820987859962648270",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797699863,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
    "touched": 1
   },
   {
@@ -5770,32 +5744,6 @@
    "ts": 1797714235,
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 90m and 110m?",
-   "touched": 1
-  },
-  {
-   "id": "7862629",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1188798982240256167316615911513322384572489881331520905506605811080810726401",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 385m and 395m?",
-   "touched": 1
-  },
-  {
-   "id": "7862633",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1188798982240256167316615911513322384572489881331520905506605811080810726657",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797714235,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 395m and 405m?",
    "touched": 1
   },
   {
@@ -5916,19 +5864,6 @@
    "touched": 1
   },
   {
-   "id": "7862614",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1188798982240256167316615911513322384572489881331520905506605811080810725377",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797746552,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 355m?",
-   "touched": 1
-  },
-  {
    "id": "7741698",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5955,32 +5890,6 @@
    "touched": 1
   },
   {
-   "id": "7916914",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227308986250784849659198620280689783554108152915604848133686941267703890433",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Warsaw be 7°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7916921",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227308986250784849659198620280689783554108152915604848133686941267703891969",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Warsaw be 13°C on December 21?",
-   "touched": 1
-  },
-  {
    "id": "7917250",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -5992,162 +5901,6 @@
    "end_ts": 1797854400,
    "q": "Will the highest temperature in London be 11°C on December 21?",
    "touched": 1
-  },
-  {
-   "id": "7917265",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "909899066748773661326688914535776673017354815346376256961306608980264486913",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Paris be 11°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917337",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1200531951963277930020460824259371546450331821954410822672893188503184080897",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Munich be 1°C or below on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917347",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1200531951963277930020460824259371546450331821954410822672893188503184082945",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Munich be 9°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917348",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1200531951963277930020460824259371546450331821954410822672893188503184083201",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Munich be 10°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917440",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957207218993205584240769975378031873972994387876258864546718768260563601409",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Milan be 13°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917441",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957207218993205584240769975378031873972994387876258864546718768260563601665",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Milan be 14°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917443",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957207218993205584240769975378031873972994387876258864546718768260563601921",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Milan be 15°C or higher on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917449",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189074177",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 5°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917460",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189076225",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 13°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917462",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189076481",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 14°C or higher on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917622",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018910391589250914427575069934663744305693625907158525259303581725315041281",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Amsterdam be 11°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917624",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018910391589250914427575069934663744305693625907158525259303581725315041537",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797768136,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Amsterdam be 12°C on December 21?",
-   "touched": 0
   },
   {
    "id": "7917652",
@@ -6473,110 +6226,6 @@
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Panama City be 36°C on December 21?",
    "touched": 0
-  },
-  {
-   "id": "7916915",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227308986250784849659198620280689783554108152915604848133686941267703890689",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Warsaw be 8°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917339",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1200531951963277930020460824259371546450331821954410822672893188503184081153",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Munich be 2°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917340",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1200531951963277930020460824259371546450331821954410822672893188503184081409",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Munich be 3°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917432",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957207218993205584240769975378031873972994387876258864546718768260563599873",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Milan be 7°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917451",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189074433",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 6°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917457",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189075713",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 11°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917459",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189075969",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 12°C on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7917618",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018910391589250914427575069934663744305693625907158525259303581725315040257",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797771710,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Amsterdam be 7°C on December 21?",
-   "touched": 1
   },
   {
    "id": "7917654",
@@ -6956,19 +6605,6 @@
    "touched": 1
   },
   {
-   "id": "7917693",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "922211305928864032824800163176803953904237879099955692945490249541230791169",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797775343,
-   "end_ts": 1797854400,
-   "q": "Will the lowest temperature in Paris be 10°C or higher on December 21?",
-   "touched": 1
-  },
-  {
    "id": "7918970",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7203,19 +6839,6 @@
    "touched": 1
   },
   {
-   "id": "7916919",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227308986250784849659198620280689783554108152915604848133686941267703891713",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797786151,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Warsaw be 12°C on December 21?",
-   "touched": 1
-  },
-  {
    "id": "7917818",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7278,19 +6901,6 @@
    "ts": 1797786151,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Panama City be 35°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917262",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "909899066748773661326688914535776673017354815346376256961306608980264486145",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797789714,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Paris be 8°C on December 21?",
    "touched": 1
   },
   {
@@ -7398,32 +7008,6 @@
    "touched": 0
   },
   {
-   "id": "7651392",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "879755477190400880164069929569986739565015958972264933937479219924848082945",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797793320,
-   "end_ts": 1797879600,
-   "q": "Alabama State Hornets vs. Georgia Bulldogs (W)",
-   "touched": 0
-  },
-  {
-   "id": "7651472",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "725355095063524370446827095391969721685194439458265101693901479759147171841",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797793320,
-   "end_ts": 1797879600,
-   "q": "Louisiana-Monroe Warhawks vs. Oklahoma Sooners (W)",
-   "touched": 0
-  },
-  {
    "id": "7917387",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7434,19 +7018,6 @@
    "ts": 1797798694,
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Hong Kong be 13°C on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7917452",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "982211287488886037167498828863342606382644344058722352525432504671189074689",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797798694,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Madrid be 7°C on December 21?",
    "touched": 1
   },
   {
@@ -7525,19 +7096,6 @@
    "ts": 1797805809,
    "end_ts": 1797854400,
    "q": "Will the lowest temperature in Hong Kong be 6°C or below on December 21?",
-   "touched": 0
-  },
-  {
-   "id": "7916916",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227308986250784849659198620280689783554108152915604848133686941267703890945",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797807737,
-   "end_ts": 1797854400,
-   "q": "Will the highest temperature in Warsaw be 9°C on December 21?",
    "touched": 0
   },
   {
@@ -7708,19 +7266,6 @@
    "end_ts": 1797854400,
    "q": "Will the highest temperature in Denver be between 58°F and 59°F on December 21?",
    "touched": 1
-  },
-  {
-   "id": "7651117",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "537264767388538532866754946536431906434681991828818407043451666643720077313",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797814904,
-   "end_ts": 1797879600,
-   "q": "Le Moyne Dolphins vs. Notre Dame Fighting Irish",
-   "touched": 0
   },
   {
    "id": "7651101",
@@ -8084,19 +7629,6 @@
    "ts": 1797840096,
    "end_ts": 1797915600,
    "q": "Will Bitcoin dip to $38,000 on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7651136",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "token": "583316098037925295325695893110653235462729082579859458706858875320235196417",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797843701,
-   "end_ts": 1797879600,
-   "q": "North Florida Ospreys vs. Texas A&M Aggies",
    "touched": 1
   },
   {
@@ -12257,6 +11789,71 @@
    "ts": 1797894131,
    "end_ts": 1797980400,
    "q": "Oakland Golden Grizzlies vs. Michigan State Spartans",
+   "touched": null
+  },
+  {
+   "id": "7951826",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "667979600237333070987982996970072027570372636297356839443440100302357790720",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1797897706,
+   "end_ts": 1797901200,
+   "q": "Ethereum Up or Down - December 21, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7936037",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1021333181499392115043613604542344346989936304355494390105989702648988698369",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1797897706,
+   "end_ts": 1797940800,
+   "q": "Will the highest temperature in Helsinki be 6°C on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7837899",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "644721001156433934378604643408998118641477031752913724908384927734713810944",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797897706,
+   "end_ts": 1797958800,
+   "q": "Will the price of XRP be above $0.70 on December 22?",
+   "touched": null
+  },
+  {
+   "id": "7673873",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "848916199641283115691088223464545639710945543248446435524351096487166345217",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797897706,
+   "end_ts": 1797969600,
+   "q": "Southern Utah Thunderbirds vs. California Golden Bears (W)",
+   "touched": null
+  },
+  {
+   "id": "7673993",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "token": "548787880154204500339759807473431545432196664694416316476717560759060529153",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797897706,
+   "end_ts": 1797984000,
+   "q": "Coppin State Eagles vs. Dayton Flyers (W)",
    "touched": null
   }
  ]
