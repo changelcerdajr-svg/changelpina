@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.4 de 28 | corridas: 280
-- Capital inicial: $1,000.00 | valor actual: $1,043.31 | P&L: $+43.31 (+4.33%)
-- Efectivo libre: $417.25 | en ordenes abiertas: $468.69 (9) | en posiciones: $155.74 (3)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.4 de 28 | corridas: 281
+- Capital inicial: $1,000.00 | valor actual: $1,043.26 | P&L: $+43.26 (+4.33%)
+- Efectivo libre: $417.18 | en ordenes abiertas: $468.76 (9) | en posiciones: $155.74 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 416 colocadas, 59 llenadas, 170 tocadas sin llenarse (sorteo 30%), 178 expiradas
+- Ordenes virtuales: 419 colocadas, 59 llenadas, 173 tocadas sin llenarse (sorteo 30%), 178 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,13 +29,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $51.89 | 97.0c | 100.0c | deportes_previo |  | Java United FC vs. PSS Sleman: O/U 0.5 |
 | $51.90 | 97.7c | 97.7c | deportes_previo |  | Spread: PSS Sleman (-2.5) |
-| $51.95 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
+| $51.95 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4572 | abiertas: 281 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4572 | abiertas: 290 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

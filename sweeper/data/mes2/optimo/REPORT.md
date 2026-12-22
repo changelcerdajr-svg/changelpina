@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.4 de 28 | corridas: 280
-- Capital inicial: $1,000.00 | valor actual: $990.66 | P&L: $-9.34 (-0.93%)
-- Efectivo libre: $199.64 | en ordenes abiertas: $692.22 (14) | en posiciones: $98.78 (2)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.4 de 28 | corridas: 281
+- Capital inicial: $1,000.00 | valor actual: $990.37 | P&L: $-9.63 (-0.96%)
+- Efectivo libre: $199.06 | en ordenes abiertas: $692.81 (14) | en posiciones: $98.78 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 440 colocadas, 65 llenadas, 133 tocadas sin llenarse (sorteo 30%), 228 expiradas
+- Ordenes virtuales: 444 colocadas, 65 llenadas, 135 tocadas sin llenarse (sorteo 30%), 230 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,14 +28,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.28 | 99.2c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
-| $49.50 | 99.4c | 99.2c | otros_cierre |  | Will "Dr. Seuss' The Grinch" be the top global Netflix movie this week? |
+| $49.28 | 99.2c | 98.8c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
+| $49.50 | 99.4c | 99.3c | otros_cierre |  | Will "Dr. Seuss' The Grinch" be the top global Netflix movie this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4851 | abiertas: 401 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4851 | abiertas: 406 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
