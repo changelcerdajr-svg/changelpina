@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.0 de 28 | corridas: 269
-- Capital inicial: $1,000.00 | valor actual: $985.57 | P&L: $-14.43 (-1.44%)
-- Efectivo libre: $200.80 | en ordenes abiertas: $442.95 (9) | en posiciones: $342.77 (8)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 11.0 de 28 | corridas: 270
+- Capital inicial: $1,000.00 | valor actual: $990.02 | P&L: $-9.98 (-1.00%)
+- Efectivo libre: $300.21 | en ordenes abiertas: $443.63 (9) | en posiciones: $245.40 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 415 colocadas, 62 llenadas, 120 tocadas sin llenarse (sorteo 30%), 224 expiradas
+- Ordenes virtuales: 418 colocadas, 64 llenadas, 120 tocadas sin llenarse (sorteo 30%), 225 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | 9 | 98.59c | 88.41% | 56.5-98.0% | -10.17 pts | $-45.57 | 0.83 |
+| clima_cierre | 10 | 98.43c | 89.58% | 59.6-98.2% | -8.84 pts | $-44.05 | 0.84 |
 | cripto_cierre | 16 | 98.98c | 100.00% | 80.6-100.0% | +1.02 pts | $+8.28 | 0.21 |
-| deportes_ganador | 20 | 98.05c | 100.00% | 83.9-100.0% | +1.95 pts | $+19.84 | 0.46 |
-| otros_cierre | 9 | 99.13c | 100.00% | 70.1-100.0% | +0.87 pts | $+3.97 | 0.51 |
-| TOTAL | 54 | 98.60c | 98.11% | 90.2-99.7% | -0.49 pts | $-13.48 | 0.46 |
+| deportes_ganador | 21 | 98.11c | 100.00% | 84.5-100.0% | +1.89 pts | $+20.14 | 0.49 |
+| otros_cierre | 12 | 99.13c | 100.00% | 75.7-100.0% | +0.87 pts | $+4.87 | 0.91 |
+| TOTAL | 59 | 98.60c | 98.24% | 91.0-99.7% | -0.36 pts | $-10.76 | 0.56 |
 
 ## Peores casos
 
@@ -29,32 +29,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $48.73 | 99.8c | 99.8c | otros_cierre |  | Will Dune 3 or Avengers: Doomsday gross more on their opening weekend? |
-| $48.68 | 99.8c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be at least 130m? |
-| $42.23 | 98.2c | 93.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
-| $6.61 | 99.5c | 99.9c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be between 110m and 130m? |
-| $49.17 | 99.4c | 100.0c | deportes_ganador |  | The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Bo |
-| $49.23 | 97.0c | 96.8c | clima_cierre |  | Will the highest temperature in London be 8°C on December 21? |
 | $48.93 | 97.9c | 99.4c | deportes_ganador |  | VMI Keydets vs. Virginia Tech Hokies |
+| $49.28 | 99.7c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 21, 2026? |
 | $49.19 | 99.8c | 99.9c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 21? |
+| $49.28 | 99.2c | 99.2c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 22? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4658 | abiertas: 488 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 4674 | abiertas: 485 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2180 | 99.00c | 99.04% | +0.04 pts | -0.37 a +0.44 | 21 |
-| clima_cierre | tocadas | 1126 | 98.73c | 98.22% | -0.51 pts | -1.28 a +0.26 | 20 |
+| clima_cierre | todas | 2186 | 99.00c | 99.04% | +0.04 pts | -0.37 a +0.44 | 21 |
+| clima_cierre | tocadas | 1128 | 98.73c | 98.23% | -0.51 pts | -1.27 a +0.26 | 20 |
 | cripto_cierre | todas | 1694 | 98.80c | 99.94% | +1.14 pts | +1.02 a +1.26 | 1 |
 | cripto_cierre | tocadas | 1222 | 98.69c | 99.92% | +1.23 pts | +1.07 a +1.40 | 1 |
-| deportes_ganador | todas | 291 | 98.42c | 99.31% | +0.89 pts | -0.06 a +1.84 | 2 |
-| deportes_ganador | tocadas | 206 | 98.26c | 99.51% | +1.26 pts | +0.30 a +2.22 | 1 |
-| otros_cierre | todas | 493 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.19 | 0 |
-| otros_cierre | tocadas | 330 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 4658 | 98.88c | 99.48% | +0.61 pts | +0.40 a +0.81 | 24 |
-| TOTAL | tocadas | 2884 | 98.67c | 99.24% | +0.57 pts | +0.25 a +0.88 | 22 |
+| deportes_ganador | todas | 294 | 98.42c | 99.32% | +0.90 pts | -0.04 a +1.84 | 2 |
+| deportes_ganador | tocadas | 208 | 98.26c | 99.52% | +1.26 pts | +0.31 a +2.22 | 1 |
+| otros_cierre | todas | 500 | 98.85c | 100.00% | +1.15 pts | +1.09 a +1.20 | 0 |
+| otros_cierre | tocadas | 335 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
+| TOTAL | todas | 4674 | 98.88c | 99.49% | +0.61 pts | +0.41 a +0.81 | 24 |
+| TOTAL | tocadas | 2893 | 98.67c | 99.24% | +0.57 pts | +0.25 a +0.89 | 22 |
 
 Peores casos del registro sombra:
 
@@ -71,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 54 operaciones cerradas en 11.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 59 operaciones cerradas en 11.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

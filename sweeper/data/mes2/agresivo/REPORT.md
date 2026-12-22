@@ -2,9 +2,9 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 11.0 de 28 | corridas: 269
-- Capital inicial: $1,000.00 | valor actual: $650.76 | P&L: $-349.24 (-34.92%)
-- Efectivo libre: $567.15 | en ordenes abiertas: $0.00 (0) | en posiciones: $86.89 (2)
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 11.0 de 28 | corridas: 270
+- Capital inicial: $1,000.00 | valor actual: $653.95 | P&L: $-346.05 (-34.60%)
+- Efectivo libre: $618.31 | en ordenes abiertas: $0.00 (0) | en posiciones: $35.82 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 365 colocadas, 118 llenadas, 129 tocadas sin llenarse (sorteo 30%), 113 expiradas
 
@@ -16,9 +16,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 31 | 99.04c | 90.25% | 75.1-96.7% | -8.79 pts | $-212.59 | 0.10 |
 | deportes_previo | 55 | 97.61c | 94.40% | 85.1-98.1% | -3.21 pts | $-133.46 | 0.18 |
-| otros_cierre | 27 | 99.75c | 100.00% | 87.5-100.0% | +0.25 pts | $+4.75 | 0.43 |
+| otros_cierre | 28 | 99.75c | 100.00% | 87.9-100.0% | +0.25 pts | $+4.85 | 0.48 |
 | post_fin_90_97 | 3 | 94.54c | 83.70% | 20.8-93.9% | -10.85 pts | $-4.67 | 0.36 |
-| TOTAL | 116 | 98.50c | 94.48% | 88.1-97.0% | -4.02 pts | $-345.97 | 0.22 |
+| TOTAL | 117 | 98.51c | 94.51% | 88.2-97.1% | -3.99 pts | $-345.87 | 0.24 |
 
 ## Peores casos
 
@@ -37,28 +37,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $35.82 | 99.7c | 99.2c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 18, 2026? |
-| $51.06 | 99.8c | 93.8c | otros_cierre |  | Will "Dune: Part Three" Opening Weekend Box Office be less than 70m? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 14046 | abiertas: 404 | abiertas mas de 7 dias despues de su fecha de fin: 4
+- Resueltas: 14066 | abiertas: 384 | abiertas mas de 7 dias despues de su fecha de fin: 4
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3851 | 98.92c | 98.75% | -0.16 pts | -0.51 a +0.18 | 48 |
-| clima_cierre | tocadas | 3654 | 98.95c | 98.69% | -0.26 pts | -0.63 a +0.10 | 48 |
+| clima_cierre | todas | 3859 | 98.92c | 98.76% | -0.16 pts | -0.51 a +0.18 | 48 |
+| clima_cierre | tocadas | 3661 | 98.95c | 98.69% | -0.26 pts | -0.63 a +0.10 | 48 |
 | cripto_cierre | todas | 2069 | 98.66c | 99.03% | +0.38 pts | -0.04 a +0.80 | 20 |
 | cripto_cierre | tocadas | 1866 | 98.76c | 98.93% | +0.17 pts | -0.29 a +0.64 | 20 |
-| deportes_previo | todas | 6761 | 97.89c | 97.32% | -0.57 pts | -0.95 a -0.19 | 182 |
-| deportes_previo | tocadas | 6587 | 97.92c | 97.31% | -0.61 pts | -1.00 a -0.22 | 178 |
-| otros_cierre | todas | 1308 | 99.15c | 98.78% | -0.37 pts | -0.96 a +0.22 | 16 |
-| otros_cierre | tocadas | 1241 | 99.13c | 98.71% | -0.42 pts | -1.05 a +0.20 | 16 |
+| deportes_previo | todas | 6763 | 97.89c | 97.32% | -0.57 pts | -0.95 a -0.19 | 182 |
+| deportes_previo | tocadas | 6589 | 97.92c | 97.31% | -0.61 pts | -1.00 a -0.22 | 178 |
+| otros_cierre | todas | 1318 | 99.14c | 98.71% | -0.43 pts | -1.03 a +0.18 | 17 |
+| otros_cierre | tocadas | 1251 | 99.12c | 98.64% | -0.48 pts | -1.12 a +0.16 | 17 |
 | post_fin_90_97 | todas | 57 | 94.01c | 96.49% | +2.48 pts | -2.34 a +7.30 | 2 |
 | post_fin_90_97 | tocadas | 53 | 94.05c | 96.23% | +2.18 pts | -3.00 a +7.35 | 2 |
-| TOTAL | todas | 14046 | 98.39c | 98.10% | -0.29 pts | -0.51 a -0.06 | 268 |
-| TOTAL | tocadas | 13401 | 98.42c | 98.04% | -0.38 pts | -0.61 a -0.15 | 264 |
+| TOTAL | todas | 14066 | 98.39c | 98.09% | -0.29 pts | -0.52 a -0.07 | 269 |
+| TOTAL | tocadas | 13420 | 98.42c | 98.03% | -0.38 pts | -0.62 a -0.15 | 265 |
 
 Peores casos del registro sombra:
 
@@ -75,4 +74,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 116 operaciones cerradas en 11.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 117 operaciones cerradas en 11.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 364.5435,
+ "cash": 364.5553,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -130,27 +130,6 @@
    "liq": 10526
   },
   {
-   "oid": "7951826-1797897678",
-   "id": "7951826",
-   "q": "Ethereum Up or Down - December 21, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1593792",
-   "side": 0,
-   "token": "667979600237333070987982996970072027570372636297356839443440100302357790720",
-   "px": 0.987,
-   "tick": 0.001,
-   "mid": 0.987,
-   "bid": 0.985,
-   "ask": 0.989,
-   "shares": 52.5734,
-   "cost": 51.89,
-   "ts": 1797897678.617552,
-   "end_ts": 1797901200.0,
-   "hours": 0.98,
-   "liq": 1638
-  },
-  {
    "oid": "7902096-1797897678",
    "id": "7902096",
    "q": "Spread: PSS Sleman (-2.5)",
@@ -191,6 +170,27 @@
    "end_ts": 1797928200.0,
    "hours": 8.48,
    "liq": 2540
+  },
+  {
+   "oid": "7955129-1797901272",
+   "id": "7955129",
+   "q": "XRP Up or Down - December 21, 8:00PM-8:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1594476",
+   "side": 1,
+   "token": "483214335145166657489654822428337364718680329184450532804889277976425791489",
+   "px": 0.97,
+   "tick": 0.001,
+   "mid": 0.97,
+   "bid": 0.96,
+   "ask": 0.98,
+   "shares": 53.4827,
+   "cost": 51.8782,
+   "ts": 1797901272.83898,
+   "end_ts": 1797901500.0,
+   "hours": 0.06,
+   "liq": 1103
   }
  ],
  "positions": [
@@ -290,7 +290,7 @@
    "hours": 6.98,
    "liq": 18037,
    "fill_ts": 1797894087.801673,
-   "mark": 0.9765,
+   "mark": 0.972,
    "stuck": false,
    "disputed": false
   }
@@ -5282,14 +5282,27 @@
    "placed": 3,
    "shadow_open": 297,
    "shadow_closed": 14
+  },
+  {
+   "ts": "2026-12-22T01:01:48Z",
+   "equity": 1037.56,
+   "cash": 364.56,
+   "orders": 9,
+   "positions": 4,
+   "closed": 50,
+   "scanned": 9158,
+   "candidates": 113,
+   "placed": 1,
+   "shadow_open": 294,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 393,
+  "placed": 394,
   "filled": 54,
   "expired": 173,
-  "touched_not_filled": 157
+  "touched_not_filled": 158
  },
  "shadow": [
   {
@@ -5356,45 +5369,6 @@
    "end_ts": 1797708600,
    "q": "FC Basel 1893 vs. FC Zurich: O/U 8.5",
    "touched": 1
-  },
-  {
-   "id": "6439045",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "78239925606493360754320985777534502081403601000693183590864506411123630195954",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be less than 70m?",
-   "touched": 1
-  },
-  {
-   "id": "6439048",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "40903164502868782388774684711664951224758768024483817678857958914696125494661",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 110m and 130m?",
-   "touched": 0
-  },
-  {
-   "id": "6439049",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "995177572438954646862757588060814965833891142258098001823273571831368364532",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be at least 130m?",
-   "touched": 0
   },
   {
    "id": "7491738",
@@ -5514,19 +5488,6 @@
    "touched": 1
   },
   {
-   "id": "7862732",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1195621501162047451180903484863213281185464226070992987349641698898901730561",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797699674,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be at least 95m?",
-   "touched": 1
-  },
-  {
    "id": "7491737",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5540,19 +5501,6 @@
    "touched": 1
   },
   {
-   "id": "6765409",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "24949654376257613352920482209948160943386705372086915445606790664664378999033",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797703286,
-   "end_ts": 1797811200,
-   "q": "The Hunger Games: Sunrise on the Reaping vs. Dune: Part Three Opening Weekend Box Office",
-   "touched": 0
-  },
-  {
    "id": "7491736",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -5563,19 +5511,6 @@
    "ts": 1797710467,
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "touched": 1
-  },
-  {
-   "id": "6439047",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "84079475554145641730762823423819703553644500572947365770890373175718330752665",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797714070,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 90m and 110m?",
    "touched": 1
   },
   {
@@ -5616,32 +5551,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
    "touched": 0
-  },
-  {
-   "id": "6439046",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "93530817472539127892942962646710574902400823212453254237040451621223218426102",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797739289,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 70m and 90m?",
-   "touched": 0
-  },
-  {
-   "id": "7862716",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1195621501162047451180903484863213281185464226070992987349641698898901729281",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797739289,
-   "end_ts": 1797768000,
-   "q": "Will \"Dune: Part Three\" Opening Weekend Box Office be less than 75m?",
-   "touched": 1
   },
   {
    "id": "7519054",
@@ -5771,19 +5680,6 @@
    "ts": 1797786089,
    "end_ts": 1797894000,
    "q": "California Baptist Lancers vs. Purdue Boilermakers",
-   "touched": 1
-  },
-  {
-   "id": "7651372",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "642321444479908700085739524602307352852458155419782510898397761607267516417",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797789670,
-   "end_ts": 1797886800,
-   "q": "Norfolk State Spartans vs. North Carolina Tar Heels (W)",
    "touched": 1
   },
   {
@@ -6642,19 +6538,6 @@
    "ts": 1797847276,
    "end_ts": 1797915600,
    "q": "Will Bitcoin reach $49,000 on December 21?",
-   "touched": 1
-  },
-  {
-   "id": "7651391",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "746311353275393398458574700181904383062079994253644147067875692152711282689",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797850878,
-   "end_ts": 1797883200,
-   "q": "Coastal Carolina Chanticleers vs. Alabama Crimson Tide (W)",
    "touched": 1
   },
   {
@@ -9151,6 +9034,97 @@
    "ts": 1797897678,
    "end_ts": 1797969600,
    "q": "Southern Utah Thunderbirds vs. California Golden Bears (W)",
+   "touched": null
+  },
+  {
+   "id": "7955129",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "483214335145166657489654822428337364718680329184450532804889277976425791489",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797901500,
+   "q": "XRP Up or Down - December 21, 8:00PM-8:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7955148",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "712668518246084951558683757532014572173792274941421613552476967791644114945",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797901500,
+   "q": "Ethereum Up or Down - December 21, 8:00PM-8:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7957413",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "575034623724623671476256766340542417164745551845552458166624436887681499137",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797915600,
+   "q": "Will Ethereum reach $1,550 on December 21?",
+   "touched": null
+  },
+  {
+   "id": "7902056",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "842805595842740316144571037330968941528230278311290892976751953332431486977",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797940800,
+   "q": "Spread: Persijap Jepara (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7922058",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "814399221121158415362828995859840702166210807211196627242335258022942605313",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797962400,
+   "q": "Spread: El Qanah SC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7673605",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "675797381531739484267802191984864014815892848122216133549114830430131978241",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797984000,
+   "q": "Stonehill Skyhawks vs. Boston College Eagles",
+   "touched": null
+  },
+  {
+   "id": "7673709",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "782662142091769668831763889044933807167078598678035616097450528003049127937",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797901272,
+   "end_ts": 1797994800,
+   "q": "Western Michigan Broncos vs. USC Trojans",
    "touched": null
   }
  ]
