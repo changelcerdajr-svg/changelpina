@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.9 de 28 | corridas: 293
-- Capital inicial: $1,000.00 | valor actual: $1,048.94 | P&L: $+48.94 (+4.89%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.9 de 28 | corridas: 294
+- Capital inicial: $1,000.00 | valor actual: $1,046.81 | P&L: $+46.81 (+4.68%)
 - Efectivo libre: $265.82 | en ordenes abiertas: $521.85 (10) | en posiciones: $260.06 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 446 colocadas, 69 llenadas, 186 tocadas sin llenarse (sorteo 30%), 181 expiradas
@@ -27,30 +27,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $52.23 | 96.9c | 99.1c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
+| $52.23 | 96.9c | 99.0c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
 | $52.16 | 98.6c | 98.6c | deportes_previo |  | Alabama A&M Bulldogs vs. North Carolina State Wolfpack |
-| $51.95 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
+| $51.95 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
 | $52.01 | 99.4c | 99.4c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
-| $51.71 | 99.5c | 99.5c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
+| $51.71 | 99.5c | 95.5c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4712 | abiertas: 322 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4713 | abiertas: 322 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1699 | 98.76c | 99.82% | +1.06 pts | +0.86 a +1.27 | 3 |
 | cripto_cierre | tocadas | 1251 | 98.64c | 99.76% | +1.12 pts | +0.85 a +1.40 | 3 |
-| deportes_previo | todas | 2462 | 98.13c | 98.76% | +0.63 pts | +0.20 a +1.07 | 32 |
-| deportes_previo | tocadas | 2067 | 98.03c | 98.57% | +0.54 pts | +0.03 a +1.04 | 31 |
+| deportes_previo | todas | 2463 | 98.13c | 98.76% | +0.64 pts | +0.20 a +1.07 | 32 |
+| deportes_previo | tocadas | 2068 | 98.03c | 98.57% | +0.54 pts | +0.04 a +1.04 | 31 |
 | otros_cierre | todas | 525 | 98.84c | 100.00% | +1.16 pts | +1.10 a +1.21 | 0 |
 | otros_cierre | tocadas | 349 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
 | post_fin_95_97 | todas | 26 | 96.21c | 100.00% | +3.79 pts | +3.57 a +4.01 | 0 |
 | post_fin_95_97 | tocadas | 21 | 96.20c | 100.00% | +3.80 pts | +3.57 a +4.04 | 0 |
-| TOTAL | todas | 4712 | 98.42c | 99.29% | +0.86 pts | +0.63 a +1.10 | 35 |
-| TOTAL | tocadas | 3688 | 98.29c | 99.12% | +0.83 pts | +0.53 a +1.13 | 34 |
+| TOTAL | todas | 4713 | 98.42c | 99.29% | +0.86 pts | +0.63 a +1.10 | 35 |
+| TOTAL | tocadas | 3689 | 98.29c | 99.12% | +0.83 pts | +0.53 a +1.13 | 34 |
 
 Peores casos del registro sombra:
 
