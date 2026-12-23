@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 368.7704,
+ "cash": 368.7731,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -172,27 +172,6 @@
    "liq": 20977
   },
   {
-   "oid": "7978211-1798012870",
-   "id": "7978211",
-   "q": "XRP Up or Down - December 23, 12:00AM-4:00AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1600273",
-   "side": 0,
-   "token": "897855361029866422737408177018760477410181561196319027168346903572941635584",
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.975,
-   "bid": 0.964,
-   "ask": 0.986,
-   "shares": 54.0199,
-   "cost": 52.6694,
-   "ts": 1798012870.630713,
-   "end_ts": 1798016400.0,
-   "hours": 0.98,
-   "liq": 3244
-  },
-  {
    "oid": "7359667-1798012870",
    "id": "7359667",
    "q": "Will Core PCE YoY be 3.1% in November?",
@@ -212,6 +191,27 @@
    "end_ts": 1798032600.0,
    "hours": 5.48,
    "liq": 1394
+  },
+  {
+   "oid": "7866364-1798016476",
+   "id": "7866364",
+   "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 23?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1572327",
+   "side": 1,
+   "token": "926554494173687294185288049103036396722017640747635733533133659746143831041",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 52.8251,
+   "cost": 52.6667,
+   "ts": 1798016476.378685,
+   "end_ts": 1798045200.0,
+   "hours": 7.98,
+   "liq": 21521
   }
  ],
  "positions": [
@@ -286,7 +286,7 @@
    "hours": 12.48,
    "liq": 1752,
    "fill_ts": 1797998480.422761,
-   "mark": 0.9735,
+   "mark": 0.9725,
    "stuck": false,
    "disputed": false
   }
@@ -6340,14 +6340,27 @@
    "placed": 2,
    "shadow_open": 232,
    "shadow_closed": 15
+  },
+  {
+   "ts": "2026-12-23T09:01:40Z",
+   "equity": 1053.33,
+   "cash": 368.77,
+   "orders": 10,
+   "positions": 3,
+   "closed": 70,
+   "scanned": 8056,
+   "candidates": 133,
+   "placed": 1,
+   "shadow_open": 243,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 458,
+  "placed": 459,
   "filled": 73,
   "expired": 184,
-  "touched_not_filled": 191
+  "touched_not_filled": 192
  },
  "shadow": [
   {
@@ -8106,45 +8119,6 @@
    "touched": 1
   },
   {
-   "id": "7867908",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1131163246258089437399363296307377042780291967657598008921237793718721839872",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797973274,
-   "end_ts": 1798001940,
-   "q": "Will \"Give Me Some Sugah\" be the #2 US Netflix movie this week?",
-   "touched": null
-  },
-  {
-   "id": "7978137",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "766901527597882067888661556951657048662514760420232059819734419327103795201",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797973274,
-   "end_ts": 1798002000,
-   "q": "Will Bitcoin dip to $44,000 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7978498",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "470640072020139703653320529829506517724020067990788934891332337262135345153",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797973274,
-   "end_ts": 1797996600,
-   "q": "Spread: Warriors (-25.5)",
-   "touched": null
-  },
-  {
    "id": "7866416",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -8155,7 +8129,7 @@
    "ts": 1797973274,
    "end_ts": 1798045200,
    "q": "Will the price of Solana be above $55 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7866426",
@@ -8168,7 +8142,7 @@
    "ts": 1797973274,
    "end_ts": 1798045200,
    "q": "Will the price of XRP be between $0.60 and $0.70 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7873399",
@@ -8181,7 +8155,7 @@
    "ts": 1797973274,
    "end_ts": 1798056900,
    "q": "Spread: SL Benfica B (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7866367",
@@ -9364,6 +9338,188 @@
    "ts": 1798012870,
    "end_ts": 1798116600,
    "q": "Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "7966466",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "838744587782980510468350653940322461204715291422935470155127781052540518400",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798045200,
+   "q": "XRP Up or Down on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7992820",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "684482548394126772899726848456110854035615498663465319625416938722546417665",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798052400,
+   "q": "Spread: Robert Morris Colonials (-12.5)",
+   "touched": null
+  },
+  {
+   "id": "7994311",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "769427269935436812583193534131272604468004466069013090670259596840369389569",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798070400,
+   "q": "Spread: Magic (-30.5)",
+   "touched": null
+  },
+  {
+   "id": "7999527",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "705569832530724053691537147276136855091575907764737627321140498495851986945",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798070400,
+   "q": "Spread: Wizards (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "7996427",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "744436256380498812445226262010718628482159467618515383235735359224570445825",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798074000,
+   "q": "Spread: Timberwolves (-37.5)",
+   "touched": null
+  },
+  {
+   "id": "7999344",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "657752273054027683111390560487193412477933880122971329398616640826002898945",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798074000,
+   "q": "Spread: Pelicans (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "8000720",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "841307498628893424758593462210651286502953408899395850939538929548645105665",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798088400,
+   "q": "Will XRP reach $0.95 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8000721",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "456326115399505540879242441556978684105034476470822491586249581412627775489",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798088400,
+   "q": "Will XRP reach $0.90 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8000726",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "475129415901710647891532089468338957168007331806123750951660789812676263937",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798088400,
+   "q": "Will XRP dip to $0.65 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8000727",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "458750241970816246654429301836537701742156243377772706165285191219633192961",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798088400,
+   "q": "Will XRP dip to $0.60 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8000728",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "515091401405548518919438523645590084537800074833950030511298727052526485505",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798088400,
+   "q": "Will XRP dip to $0.55 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7964176",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "739085110523841499202882996416883610229008933076159041662031133450686169089",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798124400,
+   "q": "El Ittihad SC El Iskandary vs. ZED FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7964177",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "903554027031328124669851972754243473373578666992656521695531012252000845825",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798124400,
+   "q": "El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7964184",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "859335082814810969736310741579946966143405481652223947585754873545931882497",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798016476,
+   "end_ts": 1798124400,
+   "q": "El Ittihad SC El Iskandary vs. ZED FC: 1st Half O/U 3.5",
    "touched": null
   }
  ]
