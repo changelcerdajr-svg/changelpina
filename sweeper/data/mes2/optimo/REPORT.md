@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.1 de 28 | corridas: 300
-- Capital inicial: $1,000.00 | valor actual: $992.86 | P&L: $-7.14 (-0.71%)
-- Efectivo libre: $250.30 | en ordenes abiertas: $595.03 (12) | en posiciones: $148.68 (3)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.2 de 28 | corridas: 301
+- Capital inicial: $1,000.00 | valor actual: $993.08 | P&L: $-6.92 (-0.69%)
+- Efectivo libre: $299.87 | en ordenes abiertas: $545.46 (11) | en posiciones: $148.68 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 492 colocadas, 73 llenadas, 168 tocadas sin llenarse (sorteo 30%), 239 expiradas
+- Ordenes virtuales: 493 colocadas, 73 llenadas, 170 tocadas sin llenarse (sorteo 30%), 239 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,26 +30,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $49.54 | 98.5c | 99.6c | deportes_ganador |  | La Salle Explorers vs. BYU Cougars |
 | $49.57 | 99.4c | 96.7c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
-| $49.57 | 99.6c | 99.0c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
+| $49.57 | 99.6c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5110 | abiertas: 504 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5156 | abiertas: 462 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2419 | 99.00c | 99.09% | +0.09 pts | -0.29 a +0.46 | 22 |
-| clima_cierre | tocadas | 1257 | 98.73c | 98.33% | -0.40 pts | -1.11 a +0.30 | 21 |
-| cripto_cierre | todas | 1849 | 98.79c | 99.89% | +1.10 pts | +0.95 a +1.26 | 2 |
-| cripto_cierre | tocadas | 1329 | 98.67c | 99.85% | +1.18 pts | +0.96 a +1.39 | 2 |
-| deportes_ganador | todas | 321 | 98.42c | 99.38% | +0.96 pts | +0.09 a +1.82 | 2 |
-| deportes_ganador | tocadas | 230 | 98.27c | 99.57% | +1.29 pts | +0.43 a +2.15 | 1 |
-| otros_cierre | todas | 521 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
-| otros_cierre | tocadas | 346 | 98.65c | 100.00% | +1.35 pts | +1.29 a +1.41 | 0 |
-| TOTAL | todas | 5110 | 98.87c | 99.49% | +0.62 pts | +0.42 a +0.81 | 26 |
-| TOTAL | tocadas | 3162 | 98.66c | 99.24% | +0.58 pts | +0.27 a +0.88 | 24 |
+| clima_cierre | todas | 2427 | 99.00c | 99.09% | +0.09 pts | -0.28 a +0.47 | 22 |
+| clima_cierre | tocadas | 1260 | 98.73c | 98.33% | -0.40 pts | -1.10 a +0.31 | 21 |
+| cripto_cierre | todas | 1859 | 98.78c | 99.73% | +0.95 pts | +0.71 a +1.18 | 5 |
+| cripto_cierre | tocadas | 1339 | 98.67c | 99.63% | +0.96 pts | +0.63 a +1.29 | 5 |
+| deportes_ganador | todas | 327 | 98.42c | 99.39% | +0.97 pts | +0.12 a +1.82 | 2 |
+| deportes_ganador | tocadas | 236 | 98.27c | 99.58% | +1.31 pts | +0.47 a +2.15 | 1 |
+| otros_cierre | todas | 543 | 98.86c | 100.00% | +1.14 pts | +1.09 a +1.19 | 0 |
+| otros_cierre | tocadas | 362 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
+| TOTAL | todas | 5156 | 98.87c | 99.44% | +0.57 pts | +0.36 a +0.77 | 29 |
+| TOTAL | tocadas | 3197 | 98.66c | 99.16% | +0.49 pts | +0.18 a +0.81 | 27 |
 
 Peores casos del registro sombra:
 
@@ -59,11 +59,11 @@ Peores casos del registro sombra:
 - 99.2c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Shanghai be 9°C on December 17?
 - 98.9c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Guangzhou be 10°C on December 20?
 - 98.9c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Guangzhou be 11°C on December 21?
+- 98.8c -> pago 0.0 | cripto_cierre | tocada | Will XRP reach $0.80 on December 22?
 - 98.7c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Lucknow be 19°C on December 14?
 - 98.7c -> pago 0.0 | deportes_ganador | tocada | Chattanooga Mocs vs. Alabama Crimson Tide (W)
-- 98.5c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Wellington be 24°C on December 12?
-- 98.4c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Karachi be 28°C on December 11?
+- 98.6c -> pago 0.0 | cripto_cierre | tocada | Will Bitcoin reach $49,000 on December 22?
 
 ## Veredicto
 
-Aun no hay veredicto: van 70 operaciones cerradas en 12.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 70 operaciones cerradas en 12.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

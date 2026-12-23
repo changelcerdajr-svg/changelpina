@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 370.4955,
+ "cash": 370.2111,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -44,27 +44,6 @@
    "end_ts": 1798032600.0,
    "hours": 15.48,
    "liq": 1992
-  },
-  {
-   "oid": "7983278-1797980473",
-   "id": "7983278",
-   "q": "Spread: BG Pathum United (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1601976",
-   "side": 1,
-   "token": "895833553902772986184979902213987728699935162155766064375389439336715911169",
-   "px": 0.97,
-   "tick": 0.001,
-   "mid": 0.9705,
-   "bid": 0.964,
-   "ask": 0.977,
-   "shares": 53.7858,
-   "cost": 52.1722,
-   "ts": 1797980473.194863,
-   "end_ts": 1798025400.0,
-   "hours": 12.48,
-   "liq": 1752
   },
   {
    "oid": "7359586-1797984078",
@@ -149,6 +128,27 @@
    "end_ts": 1798025400.0,
    "hours": 9.01,
    "liq": 1686
+  },
+  {
+   "oid": "7359666-1797998480",
+   "id": "7359666",
+   "q": "Will Core PCE YoY be 3.0% or less in November?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1460858",
+   "side": 1,
+   "token": "41703841570847668792695183182503635678678139227583088274147788758175738332333",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.993,
+   "ask": 0.999,
+   "shares": 52.7109,
+   "cost": 52.5001,
+   "ts": 1797998480.422761,
+   "end_ts": 1798032600.0,
+   "hours": 9.48,
+   "liq": 1771
   }
  ],
  "positions": [
@@ -253,31 +253,6 @@
    "disputed": false
   },
   {
-   "oid": "7710261-1797973274",
-   "id": "7710261",
-   "q": "Shipping targeted in Hormuz on December 22, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1536137",
-   "side": 0,
-   "token": "838891280871432830427322284818180354629662380472776962760915186860074991616",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.99,
-   "ask": 0.999,
-   "shares": 52.2157,
-   "cost": 51.9024,
-   "ts": 1797973274.046447,
-   "end_ts": 1798001940.0,
-   "hours": 7.96,
-   "liq": 3049,
-   "fill_ts": 1797987687.905992,
-   "mark": 0.9995,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7673697-1797976870",
    "id": "7673697",
    "q": "Alabama State Hornets vs. Hawaii Rainbow Warriors",
@@ -298,9 +273,32 @@
    "hours": 6.96,
    "liq": 21357,
    "fill_ts": 1797987687.905992,
-   "mark": 0.9725,
+   "mark": 0.968,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7983278-1797980473",
+   "id": "7983278",
+   "q": "Spread: BG Pathum United (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1601976",
+   "side": 1,
+   "token": "895833553902772986184979902213987728699935162155766064375389439336715911169",
+   "px": 0.97,
+   "tick": 0.001,
+   "mid": 0.9705,
+   "bid": 0.964,
+   "ask": 0.977,
+   "shares": 53.7858,
+   "cost": 52.1722,
+   "ts": 1797980473.194863,
+   "end_ts": 1798025400.0,
+   "hours": 12.48,
+   "liq": 1752,
+   "fill_ts": 1797998480.422761,
+   "mark": 0.97
   }
  ],
  "closed": [
@@ -2265,6 +2263,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-23T02:01:08Z",
    "days": 0.04
+  },
+  {
+   "oid": "7710261-1797973274",
+   "id": "7710261",
+   "q": "Shipping targeted in Hormuz on December 22, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1536137",
+   "side": 0,
+   "token": "838891280871432830427322284818180354629662380472776962760915186860074991616",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.9945,
+   "bid": 0.99,
+   "ask": 0.999,
+   "shares": 52.2157,
+   "cost": 51.9024,
+   "ts": 1797973274.046447,
+   "end_ts": 1798001940.0,
+   "hours": 7.96,
+   "liq": 3049,
+   "fill_ts": 1797987687.905992,
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false,
+   "payout": 52.2157,
+   "pnl": 0.3133,
+   "result": 1.0,
+   "closed_ts": "2026-12-23T04:01:21Z",
+   "days": 0.12
   }
  ],
  "runs": [
@@ -6167,12 +6195,25 @@
    "placed": 0,
    "shadow_open": 311,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-23T04:01:47Z",
+   "equity": 1050.0,
+   "cash": 370.21,
+   "orders": 7,
+   "positions": 6,
+   "closed": 67,
+   "scanned": 9133,
+   "candidates": 114,
+   "placed": 1,
+   "shadow_open": 275,
+   "shadow_closed": 42
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 453,
-  "filled": 72,
+  "placed": 454,
+  "filled": 73,
   "expired": 184,
   "touched_not_filled": 190
  },
@@ -6334,19 +6375,6 @@
    "touched": 0
   },
   {
-   "id": "7673993",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "548787880154204500339759807473431545432196664694416316476717560759060529153",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797876081,
-   "end_ts": 1797984000,
-   "q": "Coppin State Eagles vs. Dayton Flyers (W)",
-   "touched": 1
-  },
-  {
    "id": "7673554",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6409,19 +6437,6 @@
    "ts": 1797883282,
    "end_ts": 1797991200,
    "q": "La Salle Explorers vs. BYU Cougars",
-   "touched": 1
-  },
-  {
-   "id": "7673691",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "813550301665552071953185534513819307947875142837179768096031040234372202497",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797886879,
-   "end_ts": 1797980400,
-   "q": "Oakland Golden Grizzlies vs. Michigan State Spartans",
    "touched": 1
   },
   {
@@ -6594,19 +6609,6 @@
    "touched": 1
   },
   {
-   "id": "7673654",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "568564829399063302861000466684484038136854941681881742917800341388658737153",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797912074,
-   "end_ts": 1797980400,
-   "q": "Louisiana-Lafayette Ragin' Cajuns vs. LSU Tigers",
-   "touched": 1
-  },
-  {
    "id": "7966657",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6672,45 +6674,6 @@
    "touched": 1
   },
   {
-   "id": "7673628",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "785830930230334104661396336444470910545893343876207395495702151372589760513",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797915671,
-   "end_ts": 1797980400,
-   "q": "LIU Sharks vs. San Diego State Aztecs",
-   "touched": 1
-  },
-  {
-   "id": "7968615",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "812159863001878842159601220295979450690677454925853090704116118908347351041",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797915671,
-   "end_ts": 1797984000,
-   "q": "Spread: Raptors (-27.5)",
-   "touched": 1
-  },
-  {
-   "id": "7969041",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "648546166595328178409205373120887984122886276071438667985830414914708045825",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797915671,
-   "end_ts": 1797984000,
-   "q": "Spread: Wizards (-26.5)",
-   "touched": 1
-  },
-  {
    "id": "7972291",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6763,45 +6726,6 @@
    "touched": 0
   },
   {
-   "id": "7867872",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1346861253692658861807565671784867780126228185109283166000289679539477413889",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797915671,
-   "end_ts": 1798001940,
-   "q": "Will \"Ray Gunn\" be the #2 global Netflix movie this week?",
-   "touched": 0
-  },
-  {
-   "id": "7867895",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "904894360607799390057787548432294130651964393323344962685377636739837854977",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797915671,
-   "end_ts": 1798001940,
-   "q": "Will \"A Deadly Affair: The Pamela Smart Story\" be the top US Netflix movie this week?",
-   "touched": 0
-  },
-  {
-   "id": "7867900",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1131163246258089437399363296307377042780291967657598008921237793718721839105",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797915671,
-   "end_ts": 1798001940,
-   "q": "Will \"Ray Gunn\" be the #2 US Netflix movie this week?",
-   "touched": 0
-  },
-  {
    "id": "7966805",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6838,149 +6762,6 @@
    "ts": 1797915671,
    "end_ts": 1797994800,
    "q": "Spread: Sacramento State Hornets (-20.5)",
-   "touched": 1
-  },
-  {
-   "id": "7867869",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1034702613428369153520501710426794478251502054542107131471113771120114794753",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Dr. Seuss' The Grinch\" be the top global Netflix movie this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867871",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1034702613428369153520501710426794478251502054542107131471113771120114795265",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Give Me Some Sugah\" be the top global Netflix movie this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867877",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1034702613428369153520501710426794478251502054542107131471113771120114796289",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Kung Fu Panda 3\" be the top global Netflix movie this week?",
-   "touched": 0
-  },
-  {
-   "id": "7867880",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1346861253692658861807565671784867780126228185109283166000289679539477414656",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Give Me Some Sugah\" be the #2 global Netflix movie this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867887",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "904894360607799390057787548432294130651964393323344962685377636739837853952",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
-   "touched": 0
-  },
-  {
-   "id": "7867911",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1131163246258089437399363296307377042780291967657598008921237793718721840129",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Secret Lives of Sister Wives\" be the #2 US Netflix movie this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867932",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1044119133839464942234767427070510707148611546634213869162558131736040964609",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"The Hunting Wives: Season 2\" be the #2 global Netflix show this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867936",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1044119133839464942234767427070510707148611546634213869162558131736040965633",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Unaccustomed Earth: Season 1\" be the #2 global Netflix show this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867938",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1044119133839464942234767427070510707148611546634213869162558131736040966145",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"Selling Sunset: Season 10\" be the #2 global Netflix show this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867949",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1333496129219668609684464128215120678776540766766464618928596907958923690241",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the #2 US Netflix show this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867951",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1333496129219668609684464128215120678776540766766464618928596907958923690497",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798001940,
-   "q": "Will \"The Hunting Wives: Season 2\" be the #2 US Netflix show this week?",
    "touched": 1
   },
   {
@@ -7033,19 +6814,6 @@
    "ts": 1797919279,
    "end_ts": 1798002000,
    "q": "Will Bitcoin reach $50,000 on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7978122",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "527147563712313762906267266574449298658227399961155234040634284572244180993",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797919279,
-   "end_ts": 1798002000,
-   "q": "Will Bitcoin reach $49,000 on December 22?",
    "touched": 1
   },
   {
@@ -7218,45 +6986,6 @@
    "touched": 1
   },
   {
-   "id": "7673580",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "464128853559317453005721194168055648134664209928282047818273914205019045889",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1797980400,
-   "q": "Indiana State Sycamores vs. Kansas Jayhawks",
-   "touched": 1
-  },
-  {
-   "id": "7867876",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1346861253692658861807565671784867780126228185109283166000289679539477414145",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1798001940,
-   "q": "Will \"Dr. Seuss' The Grinch\" be the #2 global Netflix movie this week?",
-   "touched": 1
-  },
-  {
-   "id": "7867937",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1044119133839464942234767427070510707148611546634213869162558131736040965889",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797922891,
-   "end_ts": 1798001940,
-   "q": "Will \"Pride and Prejudice: Limited Series\" be the #2 global Netflix show this week?",
-   "touched": 1
-  },
-  {
    "id": "7978172",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -7332,45 +7061,6 @@
    "ts": 1797926474,
    "end_ts": 1797987600,
    "q": "Spread: Wisconsin Badgers (-4.5)",
-   "touched": 1
-  },
-  {
-   "id": "7978358",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "602198524755408501523314552839142536445292599339867896750701073203330023425",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1797926474,
-   "end_ts": 1797987600,
-   "q": "Spread: Thunder (-28.5)",
-   "touched": 1
-  },
-  {
-   "id": "7867875",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1034702613428369153520501710426794478251502054542107131471113771120114796032",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797926474,
-   "end_ts": 1798001940,
-   "q": "Will \"Bad Day\" be the top global Netflix movie this week?",
-   "touched": 1
-  },
-  {
-   "id": "7978125",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "682343990250379058245839803096133442789357080692407173097814181016141561857",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797926474,
-   "end_ts": 1798002000,
-   "q": "Will Bitcoin reach $48,000 on December 22?",
    "touched": 1
   },
   {
@@ -7686,19 +7376,6 @@
    "touched": 1
   },
   {
-   "id": "7867891",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "904894360607799390057787548432294130651964393323344962685377636739837854465",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797937279,
-   "end_ts": 1798001940,
-   "q": "Will \"Give Me Some Sugah\" be the top US Netflix movie this week?",
-   "touched": 1
-  },
-  {
    "id": "7978142",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -7762,32 +7439,6 @@
    "end_ts": 1798040100,
    "q": "Ajman Club vs. Al Wasl FC: O/U 8.5",
    "touched": 0
-  },
-  {
-   "id": "7673599",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "808362587569099321907606983294343233445027244504417663049545466113907752961",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797940876,
-   "end_ts": 1797980400,
-   "q": "Bethune-Cookman Wildcats vs. Florida State Seminoles",
-   "touched": 1
-  },
-  {
-   "id": "7978362",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "526163327351857289182296771546298057500014666394664215189389212145231593473",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797940876,
-   "end_ts": 1797987600,
-   "q": "Spread: Pistons (-25.5)",
-   "touched": 1
   },
   {
    "id": "7673697",
@@ -7894,19 +7545,6 @@
    "touched": 1
   },
   {
-   "id": "7978196",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "716708280974218237823750327667495382153207757059990312617454529890230468609",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797944478,
-   "end_ts": 1798002000,
-   "q": "Will XRP reach $0.80 on December 22?",
-   "touched": 1
-  },
-  {
    "id": "7864886",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7982,45 +7620,6 @@
    "ts": 1797944478,
    "end_ts": 1798048800,
    "q": "Olympiacos Piraeus vs. AEK Athens: O/U 8.5",
-   "touched": 0
-  },
-  {
-   "id": "7971938",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "646158885017990009649034748768792348477874046961041079019253242669259816961",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1797948074,
-   "end_ts": 1797980400,
-   "q": "Spread: Loyola Marymount Lions (-11.5)",
-   "touched": 1
-  },
-  {
-   "id": "7972116",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "789954688437426453073510299595144069490924725153687635776036391517392207873",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797948074,
-   "end_ts": 1797980400,
-   "q": "Spread: Western Carolina Catamounts (-20.5)",
-   "touched": 1
-  },
-  {
-   "id": "7710261",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "838891280871432830427322284818180354629662380472776962760915186860074991616",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797948074,
-   "end_ts": 1798001940,
-   "q": "Shipping targeted in Hormuz on December 22, 2026?",
    "touched": 0
   },
   {
@@ -8177,7 +7776,7 @@
    "ts": 1797951682,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in New York City be between 44°F and 45°F on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936994",
@@ -8190,72 +7789,7 @@
    "ts": 1797951682,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Chicago be between 62°F and 63°F on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7837728",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "955348278060210464647298392377653122994498740685134472855239014145855587329",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1797951682,
-   "end_ts": 1797958800,
-   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7837776",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "796583854865055451011483809145603139154716451660077884664933572760727191552",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797951682,
-   "end_ts": 1797958800,
-   "q": "Will the price of Bitcoin be above $44,000 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7837824",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "623741243784556457169853782966109486824647030834252167223030960998299205632",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797951682,
-   "end_ts": 1797958800,
-   "q": "Will the price of Solana be above $55 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7962252",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "762112180429014811643559324581769498882177921906364682738808382647443652609",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797951682,
-   "end_ts": 1797973200,
-   "q": "Will Microsoft (MSFT) close above $470 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7962267",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "581848544226278780147566934371106339706291555558715612015387090936395726849",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797951682,
-   "end_ts": 1797973200,
-   "q": "Will Google (GOOGL) close above $300 on December 22?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7973783",
@@ -8268,7 +7802,7 @@
    "ts": 1797951682,
    "end_ts": 1797994800,
    "q": "Spread: CSUN Matadors (-29.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7977020",
@@ -8281,7 +7815,7 @@
    "ts": 1797951682,
    "end_ts": 1797987600,
    "q": "Spread: Missouri Tigers (-6.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978177",
@@ -8294,7 +7828,7 @@
    "ts": 1797951682,
    "end_ts": 1798002000,
    "q": "Will Ethereum dip to $1,350 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7864811",
@@ -8307,7 +7841,7 @@
    "ts": 1797951682,
    "end_ts": 1798038000,
    "q": "AE Kifisiás vs. PS Kalamáta: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7936961",
@@ -8320,7 +7854,7 @@
    "ts": 1797955275,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Dallas be between 76°F and 77°F on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7937005",
@@ -8333,7 +7867,7 @@
    "ts": 1797955275,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Austin be between 78°F and 79°F on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7938286",
@@ -8346,46 +7880,7 @@
    "ts": 1797955275,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7962275",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "625140275554286509435784969663607703415517454639451297735631225132521881601",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797955275,
-   "end_ts": 1797973200,
-   "q": "Will Meta (META) close above $750 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7971862",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "768133568603348800000936749754452969348974963454977706928159360671086018560",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797955275,
-   "end_ts": 1797980400,
-   "q": "Spread: LSU Tigers (-6.5)",
-   "touched": null
-  },
-  {
-   "id": "7972590",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "888681800096629340858800900571137049651989152434471493256502798895015788545",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797955275,
-   "end_ts": 1797980400,
-   "q": "Spread: Charlotte 49ers (-38.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7979213",
@@ -8398,7 +7893,7 @@
    "ts": 1797955275,
    "end_ts": 1797996600,
    "q": "Spread: Warriors (-27.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7873412",
@@ -8411,7 +7906,7 @@
    "ts": 1797955275,
    "end_ts": 1798056900,
    "q": "CD Tondela vs. SL Benfica B: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7873414",
@@ -8424,7 +7919,7 @@
    "ts": 1797955275,
    "end_ts": 1798056900,
    "q": "CD Tondela vs. SL Benfica B: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7837731",
@@ -10218,6 +9713,84 @@
    "ts": 1797994871,
    "end_ts": 1798072200,
    "q": "Spread: Celtics (-35.5)",
+   "touched": null
+  },
+  {
+   "id": "7975318",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "594537552799630528259470492211723522538778529741075672654872042076777742337",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1797998480,
+   "end_ts": 1798002000,
+   "q": "Solana Up or Down - December 22, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7994214",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "653732126518423690798516200570213529178367882657284605304553496445141909505",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1797998480,
+   "end_ts": 1798070400,
+   "q": "Spread: Hornets (-23.5)",
+   "touched": null
+  },
+  {
+   "id": "7994669",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "621005476929439462742296701117403092357384804144507268199261873237590540289",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797998480,
+   "end_ts": 1798072200,
+   "q": "Spread: Nets (-14.5)",
+   "touched": null
+  },
+  {
+   "id": "7994908",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "785185708156181192529774889499960672135177051818716330510566873866421927937",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797998480,
+   "end_ts": 1798077600,
+   "q": "Spread: Pacers (-23.5)",
+   "touched": null
+  },
+  {
+   "id": "7994910",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "517780426234158992653091446587193840546356298219282494539944112524011503617",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1797998480,
+   "end_ts": 1798077600,
+   "q": "Spread: Suns (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "7994911",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "606665673948882046027695699051278531021976437848588093498805813676439764993",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797998480,
+   "end_ts": 1798081200,
+   "q": "Spread: Lakers (-30.5)",
    "touched": null
   }
  ]
