@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.1 de 28 | corridas: 299
-- Capital inicial: $1,000.00 | valor actual: $1,050.27 | P&L: $+50.27 (+5.03%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.1 de 28 | corridas: 300
+- Capital inicial: $1,000.00 | valor actual: $1,050.22 | P&L: $+50.22 (+5.02%)
 - Efectivo libre: $370.50 | en ordenes abiertas: $366.91 (7) | en posiciones: $312.24 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 453 colocadas, 72 llenadas, 190 tocadas sin llenarse (sorteo 30%), 184 expiradas
@@ -31,14 +31,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $51.95 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
 | $52.01 | 99.4c | 96.7c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
 | $51.90 | 99.4c | 100.0c | otros_cierre |  | Shipping targeted in Hormuz on December 22, 2026? |
-| $52.45 | 97.3c | 97.4c | deportes_previo |  | Alabama State Hornets vs. Hawaii Rainbow Warriors |
+| $52.45 | 97.3c | 97.2c | deportes_previo |  | Alabama State Hornets vs. Hawaii Rainbow Warriors |
 | $51.71 | 99.5c | 99.8c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4744 | abiertas: 310 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4744 | abiertas: 311 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 299.9427,
+ "cash": 250.2997,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -233,6 +233,27 @@
    "end_ts": 1798002000.0,
    "hours": 2.97,
    "liq": 16879
+  },
+  {
+   "oid": "7697220-1797994920",
+   "id": "7697220",
+   "q": "Idaho Vandals vs. Arizona State Sun Devils",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1532458",
+   "side": 1,
+   "token": "782697292159010205643743686356508264259022565653649283559126760651980013569",
+   "px": 0.975,
+   "tick": 0.001,
+   "mid": 0.975,
+   "bid": 0.97,
+   "ask": 0.98,
+   "shares": 50.9159,
+   "cost": 49.643,
+   "ts": 1797994920.088919,
+   "end_ts": 1798074000.0,
+   "hours": 21.97,
+   "liq": 15155
   }
  ],
  "positions": [
@@ -257,7 +278,7 @@
    "hours": 17.96,
    "liq": 1438,
    "fill_ts": 1797966131.495788,
-   "mark": 0.9885,
+   "mark": 0.9895,
    "stuck": false,
    "disputed": false
   },
@@ -307,7 +328,9 @@
    "hours": 6.96,
    "liq": 47397,
    "fill_ts": 1797992990.437415,
-   "mark": 0.985
+   "mark": 0.9955,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -6283,11 +6306,24 @@
    "placed": 0,
    "shadow_open": 515,
    "shadow_closed": 6
+  },
+  {
+   "ts": "2026-12-23T03:02:44Z",
+   "equity": 992.86,
+   "cash": 250.3,
+   "orders": 12,
+   "positions": 3,
+   "closed": 70,
+   "scanned": 9897,
+   "candidates": 149,
+   "placed": 1,
+   "shadow_open": 504,
+   "shadow_closed": 15
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 491,
+  "placed": 492,
   "filled": 73,
   "expired": 239,
   "touched_not_filled": 168
@@ -6515,71 +6551,6 @@
    "touched": 0
   },
   {
-   "id": "7936189",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390323969",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 15°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7936190",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390324225",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 16°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936191",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390324481",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 17°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936192",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390324737",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 18°C on December 22?",
-   "touched": 0
-  },
-  {
-   "id": "7936194",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390325249",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797858128,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 20°C or higher on December 22?",
-   "touched": 0
-  },
-  {
    "id": "7936967",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6629,32 +6600,6 @@
    "ts": 1797858128,
    "end_ts": 1797940800,
    "q": "Will the highest temperature in San Francisco be 62°F or higher on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7935820",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1220831830755641179857638097608952865439242136675295550731461707620579017729",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797861733,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Hong Kong be 17°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7935824",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1220831830755641179857638097608952865439242136675295550731461707620579018753",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797861733,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Hong Kong be 21°C on December 22?",
    "touched": 1
   },
   {
@@ -6918,19 +6863,6 @@
    "touched": 1
   },
   {
-   "id": "7936186",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390323201",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797865311,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 12°C on December 22?",
-   "touched": 1
-  },
-  {
    "id": "7936968",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7059,19 +6991,6 @@
    "end_ts": 1797940800,
    "q": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 22?",
    "touched": 0
-  },
-  {
-   "id": "7935825",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1220831830755641179857638097608952865439242136675295550731461707620579019009",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797872509,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Hong Kong be 22°C on December 22?",
-   "touched": 1
   },
   {
    "id": "7936957",
@@ -7386,45 +7305,6 @@
    "touched": 1
   },
   {
-   "id": "7935819",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1220831830755641179857638097608952865439242136675295550731461707620579017473",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Hong Kong be 16°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7936185",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390322945",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 11°C on December 22?",
-   "touched": 1
-  },
-  {
-   "id": "7936193",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390324993",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797879727,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 19°C on December 22?",
-   "touched": 0
-  },
-  {
    "id": "7938299",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7436,19 +7316,6 @@
    "end_ts": 1797940800,
    "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 22?",
    "touched": 1
-  },
-  {
-   "id": "7936184",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390322689",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797880030,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 10°C or below on December 22?",
-   "touched": 0
   },
   {
    "id": "7938263",
@@ -7542,19 +7409,6 @@
    "touched": 1
   },
   {
-   "id": "7936187",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1111784420967256133000747386968006565993539625412872381752951808535390323456",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797901309,
-   "end_ts": 1797940800,
-   "q": "Will the lowest temperature in Hong Kong be 13°C on December 22?",
-   "touched": 0
-  },
-  {
    "id": "7673554",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -7618,19 +7472,6 @@
    "end_ts": 1797987600,
    "q": "Purdue Fort Wayne Mastodons vs. Wisconsin Badgers",
    "touched": 1
-  },
-  {
-   "id": "7935818",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1220831830755641179857638097608952865439242136675295550731461707620579017217",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797903067,
-   "end_ts": 1797940800,
-   "q": "Will the highest temperature in Hong Kong be 15°C on December 22?",
-   "touched": 0
   },
   {
    "id": "7673632",
@@ -12986,6 +12827,58 @@
    "ts": 1797992990,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Qingdao be 12°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7957949",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1240567082504062390588781174969863430513994774031508843277973851719621149441",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797994920,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Taipei be 25°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960971",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1111367305462545042081237009436576662247090422785905608539661490258955995137",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797994920,
+   "end_ts": 1798027200,
+   "q": "Will the lowest temperature in Sao Paulo be 24°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960972",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1111367305462545042081237009436576662247090422785905608539661490258955995393",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797994920,
+   "end_ts": 1798027200,
+   "q": "Will the lowest temperature in Sao Paulo be 25°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7960973",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1111367305462545042081237009436576662247090422785905608539661490258955995649",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797994920,
+   "end_ts": 1798027200,
+   "q": "Will the lowest temperature in Sao Paulo be 26°C or higher on December 23?",
    "touched": null
   }
  ]
