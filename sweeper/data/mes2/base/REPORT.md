@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 11.9 de 28 | corridas: 295
-- Capital inicial: $1,000.00 | valor actual: $1,043.44 | P&L: $+43.44 (+4.34%)
-- Efectivo libre: $266.83 | en ordenes abiertas: $573.75 (11) | en posiciones: $207.89 (4)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.0 de 28 | corridas: 296
+- Capital inicial: $1,000.00 | valor actual: $1,047.53 | P&L: $+47.53 (+4.75%)
+- Efectivo libre: $371.05 | en ordenes abiertas: $469.53 (9) | en posiciones: $207.89 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 448 colocadas, 69 llenadas, 187 tocadas sin llenarse (sorteo 30%), 181 expiradas
+- Ordenes virtuales: 450 colocadas, 69 llenadas, 189 tocadas sin llenarse (sorteo 30%), 183 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,29 +27,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $52.23 | 96.9c | 99.2c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
+| $52.23 | 96.9c | 99.5c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
 | $51.95 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
 | $52.01 | 99.4c | 97.5c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
-| $51.71 | 99.5c | 89.3c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
+| $51.71 | 99.5c | 97.0c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4719 | abiertas: 319 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4729 | abiertas: 310 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1699 | 98.76c | 99.82% | +1.06 pts | +0.86 a +1.27 | 3 |
 | cripto_cierre | tocadas | 1251 | 98.64c | 99.76% | +1.12 pts | +0.85 a +1.40 | 3 |
-| deportes_previo | todas | 2469 | 98.13c | 98.76% | +0.64 pts | +0.21 a +1.07 | 32 |
-| deportes_previo | tocadas | 2073 | 98.03c | 98.58% | +0.54 pts | +0.04 a +1.05 | 31 |
+| deportes_previo | todas | 2479 | 98.13c | 98.77% | +0.64 pts | +0.21 a +1.07 | 32 |
+| deportes_previo | tocadas | 2083 | 98.04c | 98.58% | +0.55 pts | +0.05 a +1.05 | 31 |
 | otros_cierre | todas | 525 | 98.84c | 100.00% | +1.16 pts | +1.10 a +1.21 | 0 |
 | otros_cierre | tocadas | 349 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
 | post_fin_95_97 | todas | 26 | 96.21c | 100.00% | +3.79 pts | +3.57 a +4.01 | 0 |
 | post_fin_95_97 | tocadas | 21 | 96.20c | 100.00% | +3.80 pts | +3.57 a +4.04 | 0 |
-| TOTAL | todas | 4719 | 98.42c | 99.29% | +0.87 pts | +0.63 a +1.10 | 35 |
-| TOTAL | tocadas | 3694 | 98.29c | 99.12% | +0.83 pts | +0.54 a +1.13 | 34 |
+| TOTAL | todas | 4729 | 98.42c | 99.29% | +0.87 pts | +0.63 a +1.10 | 35 |
+| TOTAL | tocadas | 3704 | 98.29c | 99.12% | +0.84 pts | +0.54 a +1.13 | 34 |
 
 Peores casos del registro sombra:
 
@@ -66,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 65 operaciones cerradas en 11.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 65 operaciones cerradas en 12.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
