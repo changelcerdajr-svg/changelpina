@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 348.7,
+ "cash": 348.6771,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -109,27 +109,6 @@
    "liq": 1294
   },
   {
-   "oid": "7697220-1798030910",
-   "id": "7697220",
-   "q": "Idaho Vandals vs. Arizona State Sun Devils",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1532458",
-   "side": 1,
-   "token": "782697292159010205643743686356508264259022565653649283559126760651980013569",
-   "px": 0.973,
-   "tick": 0.001,
-   "mid": 0.9735,
-   "bid": 0.971,
-   "ask": 0.976,
-   "shares": 51.163,
-   "cost": 49.7816,
-   "ts": 1798030910.241016,
-   "end_ts": 1798074000.0,
-   "hours": 11.97,
-   "liq": 19773
-  },
-  {
    "oid": "7866364-1798034507",
    "id": "7866364",
    "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 23?",
@@ -191,6 +170,27 @@
    "end_ts": 1798113600.0,
    "hours": 21.97,
    "liq": 1826
+  },
+  {
+   "oid": "7982543-1798041714",
+   "id": "7982543",
+   "q": "Will Google (GOOGL) close above $275 on December 23?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1601852",
+   "side": 0,
+   "token": "473229596020883839776030271187717354207707541472655926161410354672467705856",
+   "px": 0.986,
+   "tick": 0.001,
+   "mid": 0.986,
+   "bid": 0.973,
+   "ask": 0.999,
+   "shares": 50.5127,
+   "cost": 49.8055,
+   "ts": 1798041714.113775,
+   "end_ts": 1798059600.0,
+   "hours": 4.97,
+   "liq": 2789
   }
  ],
  "positions": [
@@ -240,32 +240,7 @@
    "hours": 7.97,
    "liq": 1385,
    "fill_ts": 1798002102.311677,
-   "mark": 0.995,
-   "stuck": false,
-   "disputed": false
-  },
-  {
-   "oid": "7359672-1798009328",
-   "id": "7359672",
-   "q": "Will Core PCE YoY be 3.6% or more in November?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1460858",
-   "side": 1,
-   "token": "100727130869238680762173888795069630000061239686799981265854277505957190319912",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 49.7826,
-   "cost": 49.683,
-   "ts": 1798009328.273021,
-   "end_ts": 1798032600.0,
-   "hours": 6.46,
-   "liq": 1595,
-   "fill_ts": 1798030910.241016,
-   "mark": 0.998,
+   "mark": 0.9985,
    "stuck": false,
    "disputed": false
   },
@@ -290,7 +265,32 @@
    "hours": 2.97,
    "liq": 18762,
    "fill_ts": 1798038131.304481,
-   "mark": 0.99
+   "mark": 0.99,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7697220-1798030910",
+   "id": "7697220",
+   "q": "Idaho Vandals vs. Arizona State Sun Devils",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1532458",
+   "side": 1,
+   "token": "782697292159010205643743686356508264259022565653649283559126760651980013569",
+   "px": 0.973,
+   "tick": 0.001,
+   "mid": 0.9735,
+   "bid": 0.971,
+   "ask": 0.976,
+   "shares": 51.163,
+   "cost": 49.7816,
+   "ts": 1798030910.241016,
+   "end_ts": 1798074000.0,
+   "hours": 11.97,
+   "liq": 19773,
+   "fill_ts": 1798041714.113775,
+   "mark": 0.973
   }
  ],
  "closed": [
@@ -2465,6 +2465,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-23T08:01:47Z",
    "days": 0.46
+  },
+  {
+   "oid": "7359672-1798009328",
+   "id": "7359672",
+   "q": "Will Core PCE YoY be 3.6% or more in November?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1460858",
+   "side": 1,
+   "token": "100727130869238680762173888795069630000061239686799981265854277505957190319912",
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 49.7826,
+   "cost": 49.683,
+   "ts": 1798009328.273021,
+   "end_ts": 1798032600.0,
+   "hours": 6.46,
+   "liq": 1595,
+   "fill_ts": 1798030910.241016,
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false,
+   "payout": 49.7826,
+   "pnl": 0.0996,
+   "result": 1.0,
+   "closed_ts": "2026-12-23T16:01:56Z",
+   "days": 0.13
   }
  ],
  "runs": [
@@ -6536,12 +6566,25 @@
    "placed": 0,
    "shadow_open": 548,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-23T16:02:38Z",
+   "equity": 996.11,
+   "cash": 348.68,
+   "orders": 9,
+   "positions": 4,
+   "closed": 74,
+   "scanned": 8732,
+   "candidates": 171,
+   "placed": 1,
+   "shadow_open": 533,
+   "shadow_closed": 30
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 508,
-  "filled": 77,
+  "placed": 509,
+  "filled": 78,
   "expired": 247,
   "touched_not_filled": 175
  },
@@ -6755,32 +6798,6 @@
    "touched": 0
   },
   {
-   "id": "7957814",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208658950844994500698408250726616932980646753312412766054555538001424812033",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 11°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957815",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208658950844994500698408250726616932980646753312412766054555538001424812289",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 12°C on December 23?",
-   "touched": 0
-  },
-  {
    "id": "7957839",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6831,58 +6848,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Munich be 7°C on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7957874",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208542129842447358650228100230917508511445064466748167597369022368916177409",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Tokyo be 9°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7957875",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208542129842447358650228100230917508511445064466748167597369022368916177665",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Tokyo be 10°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957879",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208542129842447358650228100230917508511445064466748167597369022368916178689",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Tokyo be 14°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957880",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208542129842447358650228100230917508511445064466748167597369022368916178945",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Tokyo be 15°C on December 23?",
-   "touched": 0
   },
   {
    "id": "7957887",
@@ -7236,19 +7201,6 @@
    "touched": 1
   },
   {
-   "id": "7958037",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1167467843409412326264696340043431433744282681078007548911827166894382645505",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Busan be 6°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7958056",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7415,19 +7367,6 @@
    "ts": 1797940930,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Manila be 35°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958213",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962553762227765700332290407331915219636498880958597189687086053036115626497",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Tokyo be 10°C or higher on December 23?",
    "touched": 0
   },
   {
@@ -7821,32 +7760,6 @@
    "touched": 0
   },
   {
-   "id": "7957809",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208658950844994500698408250726616932980646753312412766054555538001424810753",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 6°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957810",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208658950844994500698408250726616932980646753312412766054555538001424811009",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 7°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7957819",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8013,19 +7926,6 @@
    "ts": 1797944525,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Istanbul be 18°C or higher on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7958042",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1167467843409412326264696340043431433744282681078007548911827166894382646785",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Busan be 11°C on December 23?",
    "touched": 1
   },
   {
@@ -8276,84 +8176,6 @@
    "touched": 1
   },
   {
-   "id": "7359573",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "15396968597484198219922571011526416231495840144934931242037672182757806349428",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE MoM be 0.0% or less in November?",
-   "touched": 0
-  },
-  {
-   "id": "7359586",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "49832915640261735368254854926072046177349004608406272152609069158474786340922",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE MoM be 0.1% in November?",
-   "touched": 1
-  },
-  {
-   "id": "7359610",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "64896815059271193954642189703037211202275675667639874755889444654472403875981",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE MoM be 0.4% in November?",
-   "touched": 0
-  },
-  {
-   "id": "7359666",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "41703841570847668792695183182503635678678139227583088274147788758175738332333",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE YoY be 3.0% or less in November?",
-   "touched": 1
-  },
-  {
-   "id": "7359667",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "104199578964907500606807555927864656691481638164125863357179833467305465748084",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE YoY be 3.1% in November?",
-   "touched": 0
-  },
-  {
-   "id": "7359672",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "100727130869238680762173888795069630000061239686799981265854277505957190319912",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE YoY be 3.6% or more in November?",
-   "touched": 0
-  },
-  {
    "id": "7957847",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8510,19 +8332,6 @@
    "touched": 1
   },
   {
-   "id": "7957808",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208658950844994500698408250726616932980646753312412766054555538001424810497",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seoul (Incheon) be 5°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7957851",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8534,19 +8343,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Munich be 0°C on December 23?",
    "touched": 0
-  },
-  {
-   "id": "7957873",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208542129842447358650228100230917508511445064466748167597369022368916177153",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Tokyo be 8°C on December 23?",
-   "touched": 1
   },
   {
    "id": "7957885",
@@ -8599,84 +8395,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Kuala Lumpur be 35°C on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7958144",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "950681732598829480585451810663011124019421948802925330292932180799467292417",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 6°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958145",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "950681732598829480585451810663011124019421948802925330292932180799467292673",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 7°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958146",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "950681732598829480585451810663011124019421948802925330292932180799467292929",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 8°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958147",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "950681732598829480585451810663011124019421948802925330292932180799467293185",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Seoul (Incheon) be 9°C or higher on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958210",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962553762227765700332290407331915219636498880958597189687086053036115625729",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Tokyo be 7°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958212",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "962553762227765700332290407331915219636498880958597189687086053036115626241",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Tokyo be 9°C on December 23?",
-   "touched": 0
   },
   {
    "id": "7958309",
@@ -8742,19 +8460,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7958044",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1167467843409412326264696340043431433744282681078007548911827166894382647297",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797955307,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Busan be 13°C on December 23?",
-   "touched": 0
   },
   {
    "id": "7958149",
@@ -8835,19 +8540,6 @@
    "touched": 0
   },
   {
-   "id": "7359668",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "44403280014698174754390098764220692885398815008141997734506260169964530480424",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797958444,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE YoY be 3.2% in November?",
-   "touched": 1
-  },
-  {
    "id": "7957789",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8911,19 +8603,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Shenzhen be 26°C or higher on December 23?",
    "touched": 0
-  },
-  {
-   "id": "7958043",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1167467843409412326264696340043431433744282681078007548911827166894382647041",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797958444,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Busan be 12°C on December 23?",
-   "touched": 1
   },
   {
    "id": "7958095",
@@ -9953,19 +9632,6 @@
    "touched": 1
   },
   {
-   "id": "7359671",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "35389268666617854763039048032219667283035493071929175232053620161042917937565",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797969707,
-   "end_ts": 1798032600,
-   "q": "Will Core PCE YoY be 3.5% in November?",
-   "touched": 1
-  },
-  {
    "id": "7957805",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9976,19 +9642,6 @@
    "ts": 1797969707,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Paris be 13°C or higher on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7957881",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1208542129842447358650228100230917508511445064466748167597369022368916179201",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797969707,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Tokyo be 16°C on December 23?",
    "touched": 0
   },
   {
@@ -10587,7 +10240,7 @@
    "ts": 1797998508,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Chongqing be 12°C on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7958052",
@@ -10600,7 +10253,7 @@
    "ts": 1797998508,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Amsterdam be 9°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7960081",
@@ -10613,7 +10266,7 @@
    "ts": 1797998508,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Dallas be between 56°F and 57°F on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7960122",
@@ -10626,7 +10279,7 @@
    "ts": 1797998508,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Austin be 51°F or below on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7957816",
@@ -13668,6 +13321,201 @@
    "ts": 1798038131,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Wuhan be 6°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7866407",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1126105072594496097966027258578782443143950905304863352082593423282300519937",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798045200,
+   "q": "Will the price of Solana be between $60 and $70 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7966458",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "721496986149553478399412551142017989791145690039040869106125130526313414656",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798045200,
+   "q": "Bitcoin Up or Down on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7966460",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "572246248711083475553553742798504972198221041217508181623419787160796004352",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798045200,
+   "q": "Ethereum Up or Down on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982508",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "558139603817472837142223784910337277172383679526925509306095577853283270657",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798045200,
+   "q": "Ethereum Up or Down - December 23, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7982547",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "567538926303123013110764825694329471546323985126897214558975562408406286337",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798059600,
+   "q": "Will Google (GOOGL) close above $295 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8000641",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "875857114989286707710300135289686929104075094165859734335196258450637062145",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798088400,
+   "q": "Will Bitcoin reach $50,000 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8000690",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "806754994928385266458619405093652707321929212435937668340870149092442898433",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798088400,
+   "q": "Will Ethereum reach $1,600 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7978245",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1319239794654298629020430523065323816591245474749515288368843172220262940673",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Munich be -2°C or below on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7978638",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "950355090549309209066333464411360962293506254718191112522925283556288627457",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Wellington be 17°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7978945",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1264397365264437498052971684591956808345456943276133838722624714171446462465",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Seoul (Incheon) be 4°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7978958",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1253483741653153170167964026086554470090774703514489758463814487285719632385",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Guangzhou be 25°C or higher on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7979006",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1062068463834724181486377920277203574452676752407712708714796297325408944129",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Tokyo be 2°C or below on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7979034",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1332336563567149547396567092668525116367452344772214952242627211639216146689",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Hong Kong be 24°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7980176",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1028914183227897690182184438580771197799717007260849846584029669754845267713",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Atlanta be between 68°F and 69°F on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7981109",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1126832417576764316393683643595034111132025135107839472130271503991781197825",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798041714,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Denver be between 48°F and 49°F on December 24?",
    "touched": null
   }
  ]

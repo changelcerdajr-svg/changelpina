@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.6 de 28 | corridas: 313
-- Capital inicial: $1,000.00 | valor actual: $1,054.12 | P&L: $+54.12 (+5.41%)
-- Efectivo libre: $423.49 | en ordenes abiertas: $474.25 (9) | en posiciones: $157.74 (3)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.7 de 28 | corridas: 314
+- Capital inicial: $1,000.00 | valor actual: $1,055.61 | P&L: $+55.61 (+5.56%)
+- Efectivo libre: $423.97 | en ordenes abiertas: $474.30 (9) | en posiciones: $158.17 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 470 colocadas, 76 llenadas, 198 tocadas sin llenarse (sorteo 30%), 187 expiradas
+- Ordenes virtuales: 471 colocadas, 77 llenadas, 198 tocadas sin llenarse (sorteo 30%), 187 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -14,9 +14,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 26 | 98.96c | 100.00% | 87.1-100.0% | +1.04 pts | $+14.10 | 0.21 |
 | deportes_previo | 26 | 97.96c | 100.00% | 87.1-100.0% | +2.04 pts | $+27.83 | 0.27 |
-| otros_cierre | 18 | 99.17c | 100.00% | 82.4-100.0% | +0.83 pts | $+7.64 | 0.27 |
+| otros_cierre | 19 | 99.12c | 100.00% | 83.2-100.0% | +0.88 pts | $+8.60 | 0.27 |
 | post_fin_95_97 | 3 | 96.30c | 100.00% | 43.8-100.0% | +3.70 pts | $+5.92 | 0.75 |
-| TOTAL | 73 | 98.54c | 100.00% | 95.0-100.0% | +1.46 pts | $+55.49 | 0.27 |
+| TOTAL | 74 | 98.54c | 100.00% | 95.1-100.0% | +1.46 pts | $+56.45 | 0.27 |
 
 ## Peores casos
 
@@ -27,28 +27,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $52.31 | 98.2c | 96.7c | otros_cierre |  | Will Core PCE MoM be 0.1% in November? |
-| $52.72 | 97.6c | 96.8c | deportes_previo |  | Georgetown Hoyas vs. Connecticut Huskies: O/U 183.5 |
+| $52.72 | 97.6c | 96.2c | deportes_previo |  | Georgetown Hoyas vs. Connecticut Huskies: O/U 183.5 |
 | $52.72 | 99.0c | 98.9c | deportes_previo |  | CD Tondela vs. SL Benfica B: O/U 7.5 |
+| $52.73 | 99.4c | 99.4c | deportes_previo |  | CD Tondela vs. SL Benfica B: O/U 8.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4908 | abiertas: 271 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4926 | abiertas: 266 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 1762 | 98.75c | 99.55% | +0.80 pts | +0.48 a +1.11 | 8 |
 | cripto_cierre | tocadas | 1299 | 98.63c | 99.38% | +0.76 pts | +0.33 a +1.18 | 8 |
-| deportes_previo | todas | 2550 | 98.11c | 98.80% | +0.69 pts | +0.27 a +1.11 | 32 |
-| deportes_previo | tocadas | 2147 | 98.02c | 98.63% | +0.60 pts | +0.12 a +1.09 | 31 |
-| otros_cierre | todas | 563 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
-| otros_cierre | tocadas | 370 | 98.68c | 100.00% | +1.32 pts | +1.26 a +1.38 | 0 |
+| deportes_previo | todas | 2560 | 98.12c | 98.81% | +0.69 pts | +0.28 a +1.11 | 32 |
+| deportes_previo | tocadas | 2153 | 98.02c | 98.63% | +0.61 pts | +0.12 a +1.09 | 31 |
+| otros_cierre | todas | 571 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
+| otros_cierre | tocadas | 374 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
 | post_fin_95_97 | todas | 33 | 96.22c | 100.00% | +3.78 pts | +3.59 a +3.98 | 0 |
 | post_fin_95_97 | tocadas | 27 | 96.20c | 100.00% | +3.80 pts | +3.58 a +4.02 | 0 |
-| TOTAL | todas | 4908 | 98.42c | 99.22% | +0.80 pts | +0.56 a +1.04 | 40 |
-| TOTAL | tocadas | 3843 | 98.28c | 99.02% | +0.75 pts | +0.44 a +1.05 | 39 |
+| TOTAL | todas | 4926 | 98.42c | 99.22% | +0.80 pts | +0.56 a +1.05 | 40 |
+| TOTAL | tocadas | 3853 | 98.28c | 99.03% | +0.75 pts | +0.44 a +1.06 | 39 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 73 operaciones cerradas en 12.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 74 operaciones cerradas en 12.7 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
