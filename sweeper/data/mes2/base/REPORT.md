@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.0 de 28 | corridas: 296
-- Capital inicial: $1,000.00 | valor actual: $1,047.53 | P&L: $+47.53 (+4.75%)
-- Efectivo libre: $371.05 | en ordenes abiertas: $469.53 (9) | en posiciones: $207.89 (4)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.0 de 28 | corridas: 297
+- Capital inicial: $1,000.00 | valor actual: $1,048.20 | P&L: $+48.20 (+4.82%)
+- Efectivo libre: $371.05 | en ordenes abiertas: $312.80 (6) | en posiciones: $364.62 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 450 colocadas, 69 llenadas, 189 tocadas sin llenarse (sorteo 30%), 183 expiradas
+- Ordenes virtuales: 450 colocadas, 72 llenadas, 189 tocadas sin llenarse (sorteo 30%), 183 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,29 +27,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $52.23 | 96.9c | 99.5c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
+| $52.23 | 96.9c | 99.7c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
+| $52.38 | 97.8c | 97.8c | cripto_cierre |  | XRP Up or Down - December 22, 4:00PM-8:00PM ET |
 | $51.95 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 22, 2026? |
-| $52.01 | 99.4c | 97.5c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
-| $51.71 | 99.5c | 97.0c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
+| $52.01 | 99.4c | 96.7c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
+| $51.90 | 99.4c | 99.4c | otros_cierre |  | Shipping targeted in Hormuz on December 22, 2026? |
+| $52.45 | 97.3c | 97.3c | deportes_previo |  | Alabama State Hornets vs. Hawaii Rainbow Warriors |
+| $51.71 | 99.5c | 98.9c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 22? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4729 | abiertas: 310 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4732 | abiertas: 313 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1699 | 98.76c | 99.82% | +1.06 pts | +0.86 a +1.27 | 3 |
-| cripto_cierre | tocadas | 1251 | 98.64c | 99.76% | +1.12 pts | +0.85 a +1.40 | 3 |
-| deportes_previo | todas | 2479 | 98.13c | 98.77% | +0.64 pts | +0.21 a +1.07 | 32 |
-| deportes_previo | tocadas | 2083 | 98.04c | 98.58% | +0.55 pts | +0.05 a +1.05 | 31 |
+| cripto_cierre | todas | 1700 | 98.76c | 99.82% | +1.06 pts | +0.86 a +1.27 | 3 |
+| cripto_cierre | tocadas | 1252 | 98.64c | 99.76% | +1.12 pts | +0.85 a +1.40 | 3 |
+| deportes_previo | todas | 2481 | 98.13c | 98.77% | +0.64 pts | +0.21 a +1.07 | 32 |
+| deportes_previo | tocadas | 2085 | 98.04c | 98.59% | +0.55 pts | +0.05 a +1.05 | 31 |
 | otros_cierre | todas | 525 | 98.84c | 100.00% | +1.16 pts | +1.10 a +1.21 | 0 |
 | otros_cierre | tocadas | 349 | 98.66c | 100.00% | +1.34 pts | +1.28 a +1.40 | 0 |
 | post_fin_95_97 | todas | 26 | 96.21c | 100.00% | +3.79 pts | +3.57 a +4.01 | 0 |
 | post_fin_95_97 | tocadas | 21 | 96.20c | 100.00% | +3.80 pts | +3.57 a +4.04 | 0 |
-| TOTAL | todas | 4729 | 98.42c | 99.29% | +0.87 pts | +0.63 a +1.10 | 35 |
-| TOTAL | tocadas | 3704 | 98.29c | 99.12% | +0.84 pts | +0.54 a +1.13 | 34 |
+| TOTAL | todas | 4732 | 98.42c | 99.29% | +0.87 pts | +0.63 a +1.10 | 35 |
+| TOTAL | tocadas | 3707 | 98.29c | 99.12% | +0.84 pts | +0.54 a +1.13 | 34 |
 
 Peores casos del registro sombra:
 
