@@ -1,50 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 372.0935,
+ "cash": 370.4955,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7837729-1797948074",
-   "id": "7837729",
-   "q": "Will the price of Ethereum be above $1,300 on December 22?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1566734",
-   "side": 0,
-   "token": "597383913298882938940670071635683959550369319009832947169521968753313579008",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.994,
-   "ask": 0.998,
-   "shares": 52.4351,
-   "cost": 52.2254,
-   "ts": 1797948074.86511,
-   "end_ts": 1797958800.0,
-   "hours": 2.98,
-   "liq": 23696
-  },
-  {
-   "oid": "7673659-1797966072",
-   "id": "7673659",
-   "q": "La Salle Explorers vs. BYU Cougars",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1526818",
-   "side": 1,
-   "token": "870833279077886427080197262504255950951581744190728412311266665016055562241",
-   "px": 0.985,
-   "tick": 0.001,
-   "mid": 0.985,
-   "bid": 0.981,
-   "ask": 0.989,
-   "shares": 51.9836,
-   "cost": 51.2038,
-   "ts": 1797966072.972687,
-   "end_ts": 1797991200.0,
-   "hours": 6.98,
-   "liq": 47397
-  },
   {
    "oid": "7982047-1797976870",
    "id": "7982047",
@@ -149,6 +107,48 @@
    "end_ts": 1798002000.0,
    "hours": 2.98,
    "liq": 34902
+  },
+  {
+   "oid": "7978169-1797992958",
+   "id": "7978169",
+   "q": "Will Ethereum reach $1,750 on December 22?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1600263",
+   "side": 1,
+   "token": "562914692557051990058809828838139630178098555897357017858611181293781647361",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 52.6716,
+   "cost": 52.5136,
+   "ts": 1797992958.115468,
+   "end_ts": 1798002000.0,
+   "hours": 2.51,
+   "liq": 15836
+  },
+  {
+   "oid": "7983289-1797992958",
+   "id": "7983289",
+   "q": "Sukhothai FC vs. BG Pathum United: O/U 6.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1601976",
+   "side": 1,
+   "token": "899504356213884033968471654724479818092979836100859482771818835192215240705",
+   "px": 0.972,
+   "tick": 0.001,
+   "mid": 0.9725,
+   "bid": 0.96,
+   "ask": 0.985,
+   "shares": 54.0263,
+   "cost": 52.5136,
+   "ts": 1797992958.115468,
+   "end_ts": 1798025400.0,
+   "hours": 9.01,
+   "liq": 1686
   }
  ],
  "positions": [
@@ -6141,14 +6141,27 @@
    "placed": 1,
    "shadow_open": 307,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-23T02:29:49Z",
+   "equity": 1050.27,
+   "cash": 370.5,
+   "orders": 7,
+   "positions": 6,
+   "closed": 66,
+   "scanned": 9680,
+   "candidates": 110,
+   "placed": 2,
+   "shadow_open": 310,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 451,
+  "placed": 453,
   "filled": 72,
-  "expired": 183,
-  "touched_not_filled": 189
+  "expired": 184,
+  "touched_not_filled": 190
  },
  "shadow": [
   {
@@ -7959,32 +7972,6 @@
    "touched": 0
   },
   {
-   "id": "7837811",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1128984597380553025415273975466082404590291278783779891017116815834918946048",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797948074,
-   "end_ts": 1797958800,
-   "q": "Will the price of Solana be between $50 and $60 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7837814",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1128984597380553025415273975466082404590291278783779891017116815834918946305",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1797948074,
-   "end_ts": 1797958800,
-   "q": "Will the price of Solana be between $60 and $70 on December 22?",
-   "touched": null
-  },
-  {
    "id": "7971938",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7995,7 +7982,7 @@
    "ts": 1797948074,
    "end_ts": 1797980400,
    "q": "Spread: Loyola Marymount Lions (-11.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7972116",
@@ -8008,7 +7995,7 @@
    "ts": 1797948074,
    "end_ts": 1797980400,
    "q": "Spread: Western Carolina Catamounts (-20.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7710261",
@@ -8021,7 +8008,7 @@
    "ts": 1797948074,
    "end_ts": 1798001940,
    "q": "Shipping targeted in Hormuz on December 22, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7974911",
@@ -8034,7 +8021,7 @@
    "ts": 1797948074,
    "end_ts": 1797994800,
    "q": "Spread: Seattle Redhawks (-34.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978198",
@@ -8047,7 +8034,7 @@
    "ts": 1797948074,
    "end_ts": 1798002000,
    "q": "Will XRP dip to $0.70 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7982047",
@@ -8060,7 +8047,7 @@
    "ts": 1797948074,
    "end_ts": 1798023600,
    "q": "Spread: Rasisalai United (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359573",
@@ -8073,7 +8060,7 @@
    "ts": 1797948074,
    "end_ts": 1798032600,
    "q": "Will Core PCE MoM be 0.0% or less in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359586",
@@ -8086,7 +8073,7 @@
    "ts": 1797948074,
    "end_ts": 1798032600,
    "q": "Will Core PCE MoM be 0.1% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359610",
@@ -8099,7 +8086,7 @@
    "ts": 1797948074,
    "end_ts": 1798032600,
    "q": "Will Core PCE MoM be 0.4% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359666",
@@ -8112,7 +8099,7 @@
    "ts": 1797948074,
    "end_ts": 1798032600,
    "q": "Will Core PCE YoY be 3.0% or less in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359667",
@@ -8125,7 +8112,7 @@
    "ts": 1797948074,
    "end_ts": 1798032600,
    "q": "Will Core PCE YoY be 3.1% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359672",
@@ -8138,7 +8125,7 @@
    "ts": 1797948074,
    "end_ts": 1798032600,
    "q": "Will Core PCE YoY be 3.6% or more in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7880529",
@@ -8151,7 +8138,7 @@
    "ts": 1797948074,
    "end_ts": 1798041600,
    "q": "Spread: Wydad Sportif Témara (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7880552",
@@ -8164,7 +8151,7 @@
    "ts": 1797948074,
    "end_ts": 1798041600,
    "q": "RS Berkane vs. Wydad Sportif Témara: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7936898",
@@ -10140,6 +10127,71 @@
    "ts": 1797991267,
    "end_ts": 1798081200,
    "q": "Spread: Nuggets (-21.5)",
+   "touched": null
+  },
+  {
+   "id": "7994310",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "622389800047717520332020732586954225438482277474410011010724187794120376321",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797992958,
+   "end_ts": 1798072200,
+   "q": "Spread: Rockets (-31.5)",
+   "touched": null
+  },
+  {
+   "id": "7996414",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "576257769456437210462934861050065284757815750569462370333991925161410953217",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1797992958,
+   "end_ts": 1798074000,
+   "q": "Spread: Bucks (-14.5)",
+   "touched": null
+  },
+  {
+   "id": "7996418",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "492970281621357604913842426395279013480188619611229417377353357676964216833",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797992958,
+   "end_ts": 1798074000,
+   "q": "Spread: Timberwolves (-35.5)",
+   "touched": null
+  },
+  {
+   "id": "7997289",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "881585922345741248749163165506568743497412443819832278199141804353525907457",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797992958,
+   "end_ts": 1798072200,
+   "q": "Spread: Bulls (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "7997295",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "883792420714047239649167280932886780123128045859206462716672242494935662593",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1797992958,
+   "end_ts": 1798072200,
+   "q": "Spread: Heat (-34.5)",
    "touched": null
   }
  ]

@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 39.5 de 28 | corridas: 974
-- Capital inicial: $1,000.00 | valor actual: $1,097.76 | P&L: $+97.76 (+9.78%)
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 39.6 de 28 | corridas: 975
+- Capital inicial: $1,000.00 | valor actual: $1,097.81 | P&L: $+97.81 (+9.78%)
 - Efectivo libre: $881.01 | en ordenes abiertas: $0.00 (0) | en posiciones: $221.83 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $221.83 en 3 posiciones
 - Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
@@ -35,7 +35,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $106.29 | 99.8c | 99.9c | otros_cierre | si | Will Sadie Sink be the #1 searched actor on Google this year? |
-| $87.92 | 97.9c | 98.0c | otros_cierre | si | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
+| $87.92 | 97.9c | 98.1c | otros_cierre | si | Will Inde Navarrette rank in Google’s Top 5 Most Searched Actors of 2026? |
 | $27.61 | 98.3c | 79.5c | otros_cierre | si | Will Jaafar Jackson rank in Google’s Top 5 Most Searched Actors of 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital

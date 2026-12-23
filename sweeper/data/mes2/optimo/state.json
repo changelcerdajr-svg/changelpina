@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 250.3274,
+ "cash": 299.9427,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -65,27 +65,6 @@
    "end_ts": 1798001940.0,
    "hours": 10.95,
    "liq": 3024
-  },
-  {
-   "oid": "7673659-1797966131",
-   "id": "7673659",
-   "q": "La Salle Explorers vs. BYU Cougars",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1526818",
-   "side": 1,
-   "token": "870833279077886427080197262504255950951581744190728412311266665016055562241",
-   "px": 0.985,
-   "tick": 0.001,
-   "mid": 0.985,
-   "bid": 0.981,
-   "ask": 0.989,
-   "shares": 50.2963,
-   "cost": 49.5418,
-   "ts": 1797966131.495788,
-   "end_ts": 1797991200.0,
-   "hours": 6.96,
-   "liq": 47397
   },
   {
    "oid": "7359573-1797976912",
@@ -254,27 +233,6 @@
    "end_ts": 1798002000.0,
    "hours": 2.97,
    "liq": 16879
-  },
-  {
-   "oid": "7697220-1797991299",
-   "id": "7697220",
-   "q": "Idaho Vandals vs. Arizona State Sun Devils",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1532458",
-   "side": 1,
-   "token": "782697292159010205643743686356508264259022565653649283559126760651980013569",
-   "px": 0.97,
-   "tick": 0.001,
-   "mid": 0.9705,
-   "bid": 0.961,
-   "ask": 0.98,
-   "shares": 51.1498,
-   "cost": 49.6153,
-   "ts": 1797991299.427048,
-   "end_ts": 1798074000.0,
-   "hours": 22.97,
-   "liq": 15556
   }
  ],
  "positions": [
@@ -299,7 +257,7 @@
    "hours": 17.96,
    "liq": 1438,
    "fill_ts": 1797966131.495788,
-   "mark": 0.989,
+   "mark": 0.9885,
    "stuck": false,
    "disputed": false
   },
@@ -327,6 +285,29 @@
    "mark": 0.967,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7673659-1797966131",
+   "id": "7673659",
+   "q": "La Salle Explorers vs. BYU Cougars",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1526818",
+   "side": 1,
+   "token": "870833279077886427080197262504255950951581744190728412311266665016055562241",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.985,
+   "bid": 0.981,
+   "ask": 0.989,
+   "shares": 50.2963,
+   "cost": 49.5418,
+   "ts": 1797966131.495788,
+   "end_ts": 1797991200.0,
+   "hours": 6.96,
+   "liq": 47397,
+   "fill_ts": 1797992990.437415,
+   "mark": 0.985
   }
  ],
  "closed": [
@@ -6289,14 +6270,27 @@
    "placed": 2,
    "shadow_open": 516,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-23T02:30:22Z",
+   "equity": 992.28,
+   "cash": 299.94,
+   "orders": 11,
+   "positions": 3,
+   "closed": 70,
+   "scanned": 9695,
+   "candidates": 150,
+   "placed": 0,
+   "shadow_open": 515,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
   "placed": 491,
-  "filled": 72,
+  "filled": 73,
   "expired": 239,
-  "touched_not_filled": 167
+  "touched_not_filled": 168
  },
  "shadow": [
   {
@@ -10161,84 +10155,6 @@
    "touched": 1
   },
   {
-   "id": "7837811",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1128984597380553025415273975466082404590291278783779891017116815834918946048",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1797958800,
-   "q": "Will the price of Solana be between $50 and $60 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7837814",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1128984597380553025415273975466082404590291278783779891017116815834918946305",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1797958800,
-   "q": "Will the price of Solana be between $60 and $70 on December 22?",
-   "touched": null
-  },
-  {
-   "id": "7964447",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "564497489745464181099003833005958737650327838487876360389008301372114731008",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1797948300,
-   "q": "Solana Up or Down - December 22, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7964453",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "850285121689359275648609596998272460651023279429497942876801992431029452800",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1797948300,
-   "q": "XRP Up or Down - December 22, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7964456",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "774446978160304648773633007501018578062444884681841087826748347745147289600",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1797948300,
-   "q": "Bitcoin Up or Down - December 22, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7964467",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "789337218585948063475486895404930888859239145522599515033623065612238454784",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1797948300,
-   "q": "Ethereum Up or Down - December 22, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
    "id": "7710261",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -10249,7 +10165,7 @@
    "ts": 1797948133,
    "end_ts": 1798001940,
    "q": "Shipping targeted in Hormuz on December 22, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978198",
@@ -10262,7 +10178,7 @@
    "ts": 1797948133,
    "end_ts": 1798002000,
    "q": "Will XRP dip to $0.70 on December 22?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359573",
@@ -10275,7 +10191,7 @@
    "ts": 1797948133,
    "end_ts": 1798032600,
    "q": "Will Core PCE MoM be 0.0% or less in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359586",
@@ -10288,7 +10204,7 @@
    "ts": 1797948133,
    "end_ts": 1798032600,
    "q": "Will Core PCE MoM be 0.1% in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359610",
@@ -10301,7 +10217,7 @@
    "ts": 1797948133,
    "end_ts": 1798032600,
    "q": "Will Core PCE MoM be 0.4% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359666",
@@ -10314,7 +10230,7 @@
    "ts": 1797948133,
    "end_ts": 1798032600,
    "q": "Will Core PCE YoY be 3.0% or less in November?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7359667",
@@ -10327,7 +10243,7 @@
    "ts": 1797948133,
    "end_ts": 1798032600,
    "q": "Will Core PCE YoY be 3.1% in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7359672",
@@ -10340,7 +10256,7 @@
    "ts": 1797948133,
    "end_ts": 1798032600,
    "q": "Will Core PCE YoY be 3.6% or more in November?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7957847",
@@ -10353,7 +10269,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Lucknow be 26°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7957854",
@@ -10366,7 +10282,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Munich be 3°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7957892",
@@ -10379,7 +10295,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Hong Kong be 25°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7957906",
@@ -10392,7 +10308,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Singapore be 27°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7957936",
@@ -10405,7 +10321,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Madrid be 10°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7960119",
@@ -10418,7 +10334,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Chicago be between 64°F and 65°F on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7960125",
@@ -10431,7 +10347,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Austin be between 56°F and 57°F on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7960135",
@@ -10444,7 +10360,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Houston be between 64°F and 65°F on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7960141",
@@ -10457,7 +10373,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Houston be between 76°F and 77°F on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7961116",
@@ -10470,7 +10386,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Toronto be 9°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7961117",
@@ -10483,7 +10399,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Toronto be 10°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7961126",
@@ -10496,7 +10412,7 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7837728",
@@ -13005,6 +12921,71 @@
    "ts": 1797991299,
    "end_ts": 1798027200,
    "q": "Will the lowest temperature in Amsterdam be 1°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7975568",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "479822220133899938573186827409003557877293429189804891917954808438878896129",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1797992990,
+   "end_ts": 1797994800,
+   "q": "Ethereum Up or Down - December 22, 9:00PM-10:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7957899",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1007894261246532763906572427312299815086848454468562892736951475143031391489",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1797992990,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Shanghai be 13°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7958022",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1079426910928152569186053876218292832683500198198488515771999435609128044545",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1797992990,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Moscow be 4°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7958065",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "917914195386301910960159254640509994015780608559286675058784051131544765697",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1797992990,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Helsinki be 2°C on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7958156",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "915845680682804488712019777065069631266578379835993370467021686092639242241",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1797992990,
+   "end_ts": 1798027200,
+   "q": "Will the highest temperature in Qingdao be 12°C on December 23?",
    "touched": null
   }
  ]

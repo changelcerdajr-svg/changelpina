@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.1 de 28 | corridas: 298
-- Capital inicial: $1,000.00 | valor actual: $992.31 | P&L: $-7.69 (-0.77%)
-- Efectivo libre: $250.33 | en ordenes abiertas: $644.54 (13) | en posiciones: $99.13 (2)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.1 de 28 | corridas: 299
+- Capital inicial: $1,000.00 | valor actual: $992.28 | P&L: $-7.72 (-0.77%)
+- Efectivo libre: $299.94 | en ordenes abiertas: $545.38 (11) | en posiciones: $148.68 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 491 colocadas, 72 llenadas, 167 tocadas sin llenarse (sorteo 30%), 239 expiradas
+- Ordenes virtuales: 491 colocadas, 73 llenadas, 168 tocadas sin llenarse (sorteo 30%), 239 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,6 +28,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
+| $49.54 | 98.5c | 98.5c | deportes_ganador |  | La Salle Explorers vs. BYU Cougars |
 | $49.57 | 99.4c | 96.7c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 22, 2026? |
 | $49.57 | 99.6c | 98.9c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
 
@@ -35,20 +36,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5089 | abiertas: 516 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5095 | abiertas: 515 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 2404 | 99.00c | 99.08% | +0.08 pts | -0.29 a +0.46 | 22 |
 | clima_cierre | tocadas | 1250 | 98.73c | 98.32% | -0.41 pts | -1.12 a +0.30 | 21 |
-| cripto_cierre | todas | 1843 | 98.79c | 99.89% | +1.10 pts | +0.95 a +1.26 | 2 |
-| cripto_cierre | tocadas | 1327 | 98.67c | 99.85% | +1.18 pts | +0.96 a +1.39 | 2 |
+| cripto_cierre | todas | 1849 | 98.79c | 99.89% | +1.10 pts | +0.95 a +1.26 | 2 |
+| cripto_cierre | tocadas | 1329 | 98.67c | 99.85% | +1.18 pts | +0.96 a +1.39 | 2 |
 | deportes_ganador | todas | 321 | 98.42c | 99.38% | +0.96 pts | +0.09 a +1.82 | 2 |
 | deportes_ganador | tocadas | 230 | 98.27c | 99.57% | +1.29 pts | +0.43 a +2.15 | 1 |
 | otros_cierre | todas | 521 | 98.85c | 100.00% | +1.15 pts | +1.10 a +1.21 | 0 |
 | otros_cierre | tocadas | 346 | 98.65c | 100.00% | +1.35 pts | +1.29 a +1.41 | 0 |
-| TOTAL | todas | 5089 | 98.87c | 99.49% | +0.62 pts | +0.42 a +0.81 | 26 |
-| TOTAL | tocadas | 3153 | 98.66c | 99.24% | +0.58 pts | +0.27 a +0.88 | 24 |
+| TOTAL | todas | 5095 | 98.87c | 99.49% | +0.62 pts | +0.42 a +0.81 | 26 |
+| TOTAL | tocadas | 3155 | 98.66c | 99.24% | +0.58 pts | +0.27 a +0.88 | 24 |
 
 Peores casos del registro sombra:
 
