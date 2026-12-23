@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.4 de 28 | corridas: 307
-- Capital inicial: $1,000.00 | valor actual: $995.23 | P&L: $-4.77 (-0.48%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.4 de 28 | corridas: 308
+- Capital inicial: $1,000.00 | valor actual: $995.35 | P&L: $-4.65 (-0.46%)
 - Efectivo libre: $349.86 | en ordenes abiertas: $546.18 (11) | en posiciones: $99.22 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 501 colocadas, 75 llenadas, 172 tocadas sin llenarse (sorteo 30%), 243 expiradas
@@ -29,26 +29,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $49.57 | 99.6c | 99.8c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
-| $49.65 | 98.5c | 98.2c | clima_cierre |  | Will the highest temperature in London be 14°C on December 23? |
+| $49.65 | 98.5c | 98.5c | clima_cierre |  | Will the highest temperature in London be 14°C on December 23? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5292 | abiertas: 373 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5294 | abiertas: 373 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 2494 | 99.00c | 99.08% | +0.08 pts | -0.29 a +0.45 | 23 |
 | clima_cierre | tocadas | 1305 | 98.73c | 98.31% | -0.41 pts | -1.11 a +0.28 | 22 |
-| cripto_cierre | todas | 1908 | 98.78c | 99.69% | +0.91 pts | +0.66 a +1.16 | 6 |
-| cripto_cierre | tocadas | 1374 | 98.66c | 99.56% | +0.90 pts | +0.55 a +1.25 | 6 |
+| cripto_cierre | todas | 1910 | 98.78c | 99.69% | +0.91 pts | +0.66 a +1.16 | 6 |
+| cripto_cierre | tocadas | 1376 | 98.66c | 99.56% | +0.90 pts | +0.56 a +1.25 | 6 |
 | deportes_ganador | todas | 338 | 98.40c | 99.41% | +1.01 pts | +0.19 a +1.83 | 2 |
 | deportes_ganador | tocadas | 246 | 98.25c | 99.59% | +1.34 pts | +0.53 a +2.14 | 1 |
 | otros_cierre | todas | 552 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
 | otros_cierre | tocadas | 366 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 5292 | 98.87c | 99.41% | +0.55 pts | +0.34 a +0.75 | 31 |
-| TOTAL | tocadas | 3291 | 98.66c | 99.12% | +0.46 pts | +0.14 a +0.78 | 29 |
+| TOTAL | todas | 5294 | 98.87c | 99.41% | +0.55 pts | +0.34 a +0.75 | 31 |
+| TOTAL | tocadas | 3293 | 98.66c | 99.12% | +0.46 pts | +0.14 a +0.78 | 29 |
 
 Peores casos del registro sombra:
 
