@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.5 de 28 | corridas: 310
-- Capital inicial: $1,000.00 | valor actual: $1,055.14 | P&L: $+55.14 (+5.51%)
-- Efectivo libre: $423.15 | en ordenes abiertas: $526.25 (10) | en posiciones: $104.48 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 12.5 de 28 | corridas: 311
+- Capital inicial: $1,000.00 | valor actual: $1,054.36 | P&L: $+54.36 (+5.44%)
+- Efectivo libre: $422.88 | en ordenes abiertas: $526.52 (10) | en posiciones: $104.48 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 463 colocadas, 74 llenadas, 193 tocadas sin llenarse (sorteo 30%), 186 expiradas
+- Ordenes virtuales: 466 colocadas, 74 llenadas, 196 tocadas sin llenarse (sorteo 30%), 186 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,14 +27,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $52.17 | 97.0c | 99.4c | deportes_previo |  | Spread: BG Pathum United (-3.5) |
-| $52.31 | 98.2c | 98.2c | otros_cierre |  | Will Core PCE MoM be 0.1% in November? |
+| $52.17 | 97.0c | 99.5c | deportes_previo |  | Spread: BG Pathum United (-3.5) |
+| $52.31 | 98.2c | 96.7c | otros_cierre |  | Will Core PCE MoM be 0.1% in November? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 4899 | abiertas: 258 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 4899 | abiertas: 262 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
