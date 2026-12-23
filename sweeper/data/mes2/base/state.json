@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 423.4628,
+ "cash": 423.4897,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -130,27 +130,6 @@
    "liq": 1294
   },
   {
-   "oid": "7866367-1798034474",
-   "id": "7866367",
-   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 23?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1572327",
-   "side": 1,
-   "token": "926554494173687294185288049103036396722017640747635733533133659746143831297",
-   "px": 0.99,
-   "tick": 0.001,
-   "mid": 0.9905,
-   "bid": 0.984,
-   "ask": 0.997,
-   "shares": 53.2657,
-   "cost": 52.733,
-   "ts": 1798034474.771654,
-   "end_ts": 1798045200.0,
-   "hours": 2.98,
-   "liq": 18762
-  },
-  {
    "oid": "7866368-1798034474",
    "id": "7866368",
    "q": "Will the price of Ethereum be above $1,400 on December 23?",
@@ -191,6 +170,27 @@
    "end_ts": 1798056900.0,
    "hours": 6.23,
    "liq": 3231
+  },
+  {
+   "oid": "7983954-1798038080",
+   "id": "7983954",
+   "q": "Ethereum Up or Down - December 23, 10:00AM-10:05AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1602263",
+   "side": 0,
+   "token": "765916712984002501600591885286103801531929034604643698611694911213935788032",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.99,
+   "ask": 1,
+   "shares": 52.9709,
+   "cost": 52.7061,
+   "ts": 1798038080.000171,
+   "end_ts": 1798038300.0,
+   "hours": 0.06,
+   "liq": 4839
   }
  ],
  "positions": [
@@ -240,7 +240,9 @@
    "hours": 6.98,
    "liq": 2644,
    "fill_ts": 1798034474.771654,
-   "mark": 0.976
+   "mark": 0.9675,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7873413-1798030875",
@@ -263,7 +265,9 @@
    "hours": 7.23,
    "liq": 4674,
    "fill_ts": 1798034474.771654,
-   "mark": 0.99
+   "mark": 0.9885,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -6496,14 +6500,27 @@
    "placed": 3,
    "shadow_open": 257,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-23T15:02:10Z",
+   "equity": 1054.12,
+   "cash": 423.49,
+   "orders": 9,
+   "positions": 3,
+   "closed": 73,
+   "scanned": 8817,
+   "candidates": 94,
+   "placed": 1,
+   "shadow_open": 271,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 469,
+  "placed": 470,
   "filled": 76,
   "expired": 187,
-  "touched_not_filled": 197
+  "touched_not_filled": 198
  },
  "shadow": [
   {
@@ -7898,19 +7915,6 @@
    "touched": 1
   },
   {
-   "id": "7944179",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "560601565443275611011346099480292804584111578249413117915410952491332796417",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797962474,
-   "end_ts": 1798027200,
-   "q": "Spread: Bhayangkara Presisi Lampung FC (-2.5)",
-   "touched": 0
-  },
-  {
    "id": "7862789",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -8363,7 +8367,7 @@
    "ts": 1797992958,
    "end_ts": 1798072200,
    "q": "Spread: Rockets (-31.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7996414",
@@ -8376,7 +8380,7 @@
    "ts": 1797992958,
    "end_ts": 1798074000,
    "q": "Spread: Bucks (-14.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7996418",
@@ -8389,7 +8393,7 @@
    "ts": 1797992958,
    "end_ts": 1798074000,
    "q": "Spread: Timberwolves (-35.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7997289",
@@ -8402,7 +8406,7 @@
    "ts": 1797992958,
    "end_ts": 1798072200,
    "q": "Spread: Bulls (-17.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7997295",
@@ -8415,7 +8419,7 @@
    "ts": 1797992958,
    "end_ts": 1798072200,
    "q": "Spread: Heat (-34.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7994788",
@@ -8428,7 +8432,7 @@
    "ts": 1797994871,
    "end_ts": 1798072200,
    "q": "Spread: Celtics (-35.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7975318",
@@ -9845,6 +9849,201 @@
    "ts": 1798034474,
    "end_ts": 1798088400,
    "q": "Will Ethereum reach $1,650 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7983954",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "765916712984002501600591885286103801531929034604643698611694911213935788032",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798038300,
+   "q": "Ethereum Up or Down - December 23, 10:00AM-10:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7982523",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "456170044236923792646036307406391000829283057724372950215737619753342074880",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Apple (AAPL) close above $335 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982526",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "692315724376343375733934405850709394820259351786520801069943900200453013505",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Apple (AAPL) close above $350 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982527",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "772123451610274959828434665171202110581001433665738309547484212253205463041",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Apple (AAPL) close above $355 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982533",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "597649129424978042473773349890388563765616511291087670796190662547627573249",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Microsoft (MSFT) close above $470 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982536",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "609390019175098052320381727721511263972512956379543879930931684060690382848",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Amazon (AMZN) close above $260 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982537",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "812186960827307535693641604622924116411248049332036305505709161080355291136",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Amazon (AMZN) close above $265 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982543",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "473229596020883839776030271187717354207707541472655926161410354672467705856",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Google (GOOGL) close above $275 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982544",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "729403082054026709441133516901270509616694135620675559362854753944398200832",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will Google (GOOGL) close above $280 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982568",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "617482863456754244698888802956578387246490740199641635061375698606739161088",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "SpaceX (SPCX) Up or Down on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982569",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "567685602332579853709569369511740046075883305648195410073682814783690113024",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will NVIDIA (NVDA) close above $125 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982570",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "701559180716476781232480442802945032524303052819256714994796964420180246528",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will NVIDIA (NVDA) close above $130 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982574",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "481467032696277041719451439646312156054358236060798272644011645482244767745",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798059600,
+   "q": "Will NVIDIA (NVDA) close above $145 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7999839",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "779777854776598572467307603689964695772528987951622619273444436710717915137",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798070400,
+   "q": "Spread: Pistons (-24.5)",
+   "touched": null
+  },
+  {
+   "id": "7999328",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "511856820641505063939002125803860429326006391876386579148326991469570162688",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798038080,
+   "end_ts": 1798074000,
+   "q": "Thunder vs. Pelicans: O/U 197.5",
    "touched": null
   }
  ]

@@ -151,27 +151,6 @@
    "liq": 19154
   },
   {
-   "oid": "7866367-1798034507",
-   "id": "7866367",
-   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 23?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1572327",
-   "side": 1,
-   "token": "926554494173687294185288049103036396722017640747635733533133659746143831297",
-   "px": 0.99,
-   "tick": 0.001,
-   "mid": 0.9905,
-   "bid": 0.984,
-   "ask": 0.997,
-   "shares": 50.2768,
-   "cost": 49.774,
-   "ts": 1798034507.38596,
-   "end_ts": 1798045200.0,
-   "hours": 2.97,
-   "liq": 18762
-  },
-  {
    "oid": "7866368-1798034507",
    "id": "7866368",
    "q": "Will the price of Ethereum be above $1,400 on December 23?",
@@ -236,7 +215,7 @@
    "hours": 17.96,
    "liq": 1438,
    "fill_ts": 1797966131.495788,
-   "mark": 0.9965,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -261,7 +240,7 @@
    "hours": 7.97,
    "liq": 1385,
    "fill_ts": 1798002102.311677,
-   "mark": 0.989,
+   "mark": 0.995,
    "stuck": false,
    "disputed": false
   },
@@ -289,6 +268,29 @@
    "mark": 0.998,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7866367-1798034507",
+   "id": "7866367",
+   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 23?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1572327",
+   "side": 1,
+   "token": "926554494173687294185288049103036396722017640747635733533133659746143831297",
+   "px": 0.99,
+   "tick": 0.001,
+   "mid": 0.9905,
+   "bid": 0.984,
+   "ask": 0.997,
+   "shares": 50.2768,
+   "cost": 49.774,
+   "ts": 1798034507.38596,
+   "end_ts": 1798045200.0,
+   "hours": 2.97,
+   "liq": 18762,
+   "fill_ts": 1798038131.304481,
+   "mark": 0.99
   }
  ],
  "closed": [
@@ -6521,12 +6523,25 @@
    "placed": 4,
    "shadow_open": 533,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-23T15:02:59Z",
+   "equity": 995.83,
+   "cash": 348.7,
+   "orders": 9,
+   "positions": 4,
+   "closed": 73,
+   "scanned": 8902,
+   "candidates": 143,
+   "placed": 0,
+   "shadow_open": 548,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
   "placed": 508,
-  "filled": 76,
+  "filled": 77,
   "expired": 247,
   "touched_not_filled": 175
  },
@@ -10458,19 +10473,6 @@
    "touched": 1
   },
   {
-   "id": "7975568",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "479822220133899938573186827409003557877293429189804891917954808438878896129",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797992990,
-   "end_ts": 1797994800,
-   "q": "Ethereum Up or Down - December 22, 9:00PM-10:00PM ET",
-   "touched": null
-  },
-  {
    "id": "7957899",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10481,7 +10483,7 @@
    "ts": 1797992990,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Shanghai be 13°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7958022",
@@ -10494,7 +10496,7 @@
    "ts": 1797992990,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Moscow be 4°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7958065",
@@ -10507,7 +10509,7 @@
    "ts": 1797992990,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Helsinki be 2°C on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7958156",
@@ -10520,7 +10522,7 @@
    "ts": 1797992990,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Qingdao be 12°C on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7957949",
@@ -10533,7 +10535,7 @@
    "ts": 1797994920,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Taipei be 25°C on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7960971",
@@ -10546,7 +10548,7 @@
    "ts": 1797994920,
    "end_ts": 1798027200,
    "q": "Will the lowest temperature in Sao Paulo be 24°C on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7960972",
@@ -10559,7 +10561,7 @@
    "ts": 1797994920,
    "end_ts": 1798027200,
    "q": "Will the lowest temperature in Sao Paulo be 25°C on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7960973",
@@ -10572,7 +10574,7 @@
    "ts": 1797994920,
    "end_ts": 1798027200,
    "q": "Will the lowest temperature in Sao Paulo be 26°C or higher on December 23?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7957966",
@@ -13458,6 +13460,214 @@
    "ts": 1798034507,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Buenos Aires be 27°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7983938",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "793094138361769362828971455657923258743994771416620271592123096754439585792",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798038300,
+   "q": "Solana Up or Down - December 23, 10:00AM-10:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7983941",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "584220638687917160620480034015233551478528542456372029303982717327772745728",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798038300,
+   "q": "Bitcoin Up or Down - December 23, 10:00AM-10:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7983954",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "765916712984002501600591885286103801531929034604643698611694911213935788032",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798038300,
+   "q": "Ethereum Up or Down - December 23, 10:00AM-10:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7982523",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "456170044236923792646036307406391000829283057724372950215737619753342074880",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Apple (AAPL) close above $335 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982526",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "692315724376343375733934405850709394820259351786520801069943900200453013505",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Apple (AAPL) close above $350 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982527",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "772123451610274959828434665171202110581001433665738309547484212253205463041",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Apple (AAPL) close above $355 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982533",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "597649129424978042473773349890388563765616511291087670796190662547627573249",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Microsoft (MSFT) close above $470 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982536",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "609390019175098052320381727721511263972512956379543879930931684060690382848",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Amazon (AMZN) close above $260 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982537",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "812186960827307535693641604622924116411248049332036305505709161080355291136",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Amazon (AMZN) close above $265 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982543",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "473229596020883839776030271187717354207707541472655926161410354672467705856",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Google (GOOGL) close above $275 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982544",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "729403082054026709441133516901270509616694135620675559362854753944398200832",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will Google (GOOGL) close above $280 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982568",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "617482863456754244698888802956578387246490740199641635061375698606739161088",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "SpaceX (SPCX) Up or Down on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982569",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "567685602332579853709569369511740046075883305648195410073682814783690113024",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will NVIDIA (NVDA) close above $125 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982570",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "701559180716476781232480442802945032524303052819256714994796964420180246528",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will NVIDIA (NVDA) close above $130 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7982574",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "481467032696277041719451439646312156054358236060798272644011645482244767745",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798059600,
+   "q": "Will NVIDIA (NVDA) close above $145 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7978795",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1048208653347976563523146048869897902822139925155792739874647210146761016321",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798038131,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Wuhan be 6°C on December 24?",
    "touched": null
   }
  ]

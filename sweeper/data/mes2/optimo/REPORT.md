@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.6 de 28 | corridas: 312
-- Capital inicial: $1,000.00 | valor actual: $995.48 | P&L: $-4.52 (-0.45%)
-- Efectivo libre: $348.70 | en ordenes abiertas: $497.65 (10) | en posiciones: $148.90 (3)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.6 de 28 | corridas: 313
+- Capital inicial: $1,000.00 | valor actual: $995.83 | P&L: $-4.17 (-0.42%)
+- Efectivo libre: $348.70 | en ordenes abiertas: $447.88 (9) | en posiciones: $198.68 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 508 colocadas, 76 llenadas, 175 tocadas sin llenarse (sorteo 30%), 247 expiradas
+- Ordenes virtuales: 508 colocadas, 77 llenadas, 175 tocadas sin llenarse (sorteo 30%), 247 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,28 +28,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.57 | 99.6c | 99.7c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
-| $49.65 | 98.5c | 98.9c | clima_cierre |  | Will the highest temperature in London be 14°C on December 23? |
+| $49.57 | 99.6c | 99.8c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
+| $49.65 | 98.5c | 99.5c | clima_cierre |  | Will the highest temperature in London be 14°C on December 23? |
 | $49.68 | 99.8c | 99.8c | otros_cierre |  | Will Core PCE YoY be 3.6% or more in November? |
+| $49.77 | 99.0c | 99.0c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 23? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5303 | abiertas: 533 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5304 | abiertas: 548 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 2498 | 99.00c | 99.08% | +0.08 pts | -0.29 a +0.45 | 23 |
 | clima_cierre | tocadas | 1308 | 98.73c | 98.32% | -0.41 pts | -1.11 a +0.28 | 22 |
-| cripto_cierre | todas | 1914 | 98.77c | 99.63% | +0.86 pts | +0.59 a +1.13 | 7 |
-| cripto_cierre | tocadas | 1380 | 98.66c | 99.49% | +0.84 pts | +0.46 a +1.21 | 7 |
+| cripto_cierre | todas | 1915 | 98.77c | 99.58% | +0.81 pts | +0.52 a +1.10 | 8 |
+| cripto_cierre | tocadas | 1381 | 98.66c | 99.42% | +0.76 pts | +0.36 a +1.16 | 8 |
 | deportes_ganador | todas | 338 | 98.40c | 99.41% | +1.01 pts | +0.19 a +1.83 | 2 |
 | deportes_ganador | tocadas | 246 | 98.25c | 99.59% | +1.34 pts | +0.53 a +2.14 | 1 |
 | otros_cierre | todas | 553 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
 | otros_cierre | tocadas | 366 | 98.67c | 100.00% | +1.33 pts | +1.27 a +1.39 | 0 |
-| TOTAL | todas | 5303 | 98.87c | 99.40% | +0.53 pts | +0.32 a +0.74 | 32 |
-| TOTAL | tocadas | 3300 | 98.66c | 99.09% | +0.43 pts | +0.11 a +0.76 | 30 |
+| TOTAL | todas | 5304 | 98.87c | 99.38% | +0.51 pts | +0.30 a +0.72 | 33 |
+| TOTAL | tocadas | 3301 | 98.66c | 99.06% | +0.40 pts | +0.08 a +0.73 | 31 |
 
 Peores casos del registro sombra:
 
