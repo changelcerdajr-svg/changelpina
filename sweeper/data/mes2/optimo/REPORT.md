@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.8 de 28 | corridas: 319
-- Capital inicial: $1,000.00 | valor actual: $996.79 | P&L: $-3.21 (-0.32%)
-- Efectivo libre: $349.55 | en ordenes abiertas: $448.06 (9) | en posiciones: $198.81 (4)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 12.9 de 28 | corridas: 320
+- Capital inicial: $1,000.00 | valor actual: $997.90 | P&L: $-2.10 (-0.21%)
+- Efectivo libre: $349.35 | en ordenes abiertas: $448.25 (9) | en posiciones: $198.81 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 512 colocadas, 80 llenadas, 175 tocadas sin llenarse (sorteo 30%), 248 expiradas
+- Ordenes virtuales: 514 colocadas, 80 llenadas, 176 tocadas sin llenarse (sorteo 30%), 249 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,15 +29,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $49.57 | 99.6c | 99.8c | clima_cierre |  | Will the highest temperature in Warsaw be 8°C on December 23? |
-| $49.65 | 98.5c | 99.9c | clima_cierre |  | Will the highest temperature in London be 14°C on December 23? |
-| $49.81 | 98.6c | 97.5c | otros_cierre |  | Will Google (GOOGL) close above $275 on December 23? |
-| $49.78 | 97.3c | 97.7c | deportes_ganador |  | Idaho Vandals vs. Arizona State Sun Devils |
+| $49.65 | 98.5c | 99.8c | clima_cierre |  | Will the highest temperature in London be 14°C on December 23? |
+| $49.81 | 98.6c | 100.0c | otros_cierre |  | Will Google (GOOGL) close above $275 on December 23? |
+| $49.78 | 97.3c | 97.5c | deportes_ganador |  | Idaho Vandals vs. Arizona State Sun Devils |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5483 | abiertas: 480 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5483 | abiertas: 490 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -67,4 +67,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 76 operaciones cerradas en 12.8 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 76 operaciones cerradas en 12.9 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
