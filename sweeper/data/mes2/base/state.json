@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 371.0525,
+ "cash": 372.0935,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -128,6 +128,27 @@
    "end_ts": 1798032600.0,
    "hours": 13.48,
    "liq": 1792
+  },
+  {
+   "oid": "7978114-1797991267",
+   "id": "7978114",
+   "q": "Will Bitcoin reach $52,000 on December 22?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1600261",
+   "side": 1,
+   "token": "843161856056934071332656747026179809803402402379620423826897253685690105857",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.996,
+   "ask": 0.998,
+   "shares": 52.6716,
+   "cost": 52.5136,
+   "ts": 1797991267.330316,
+   "end_ts": 1798002000.0,
+   "hours": 2.98,
+   "liq": 34902
   }
  ],
  "positions": [
@@ -177,7 +198,7 @@
    "hours": -4.02,
    "liq": 1421,
    "fill_ts": 1797958399.734822,
-   "mark": 0.9965,
+   "mark": 0.9985,
    "stuck": false,
    "disputed": false
   },
@@ -227,7 +248,7 @@
    "hours": 7.98,
    "liq": 29232,
    "fill_ts": 1797976870.732843,
-   "mark": 0.9885,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -252,7 +273,9 @@
    "hours": 7.96,
    "liq": 3049,
    "fill_ts": 1797987687.905992,
-   "mark": 0.994
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7673697-1797976870",
@@ -275,30 +298,9 @@
    "hours": 6.96,
    "liq": 21357,
    "fill_ts": 1797987687.905992,
-   "mark": 0.973
-  },
-  {
-   "oid": "7969987-1797984078",
-   "id": "7969987",
-   "q": "XRP Up or Down - December 22, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1598821",
-   "side": 0,
-   "token": "517918435375139402894658860084935966036083888020293221373637098425689309184",
-   "px": 0.978,
-   "tick": 0.001,
-   "mid": 0.978,
-   "bid": 0.966,
-   "ask": 0.99,
-   "shares": 53.5546,
-   "cost": 52.3764,
-   "ts": 1797984078.040225,
-   "end_ts": 1797987600.0,
-   "hours": 0.98,
-   "liq": 2858,
-   "fill_ts": 1797987687.905992,
-   "mark": 0.978
+   "mark": 0.9735,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2235,6 +2237,34 @@
    "result": 1.0,
    "closed_ts": "2026-12-22T23:01:13Z",
    "days": 0.17
+  },
+  {
+   "oid": "7969987-1797984078",
+   "id": "7969987",
+   "q": "XRP Up or Down - December 22, 4:00PM-8:00PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1598821",
+   "side": 0,
+   "token": "517918435375139402894658860084935966036083888020293221373637098425689309184",
+   "px": 0.978,
+   "tick": 0.001,
+   "mid": 0.978,
+   "bid": 0.966,
+   "ask": 0.99,
+   "shares": 53.5546,
+   "cost": 52.3764,
+   "ts": 1797984078.040225,
+   "end_ts": 1797987600.0,
+   "hours": 0.98,
+   "liq": 2858,
+   "fill_ts": 1797987687.905992,
+   "mark": 0.978,
+   "payout": 53.5546,
+   "pnl": 1.1782,
+   "result": 1.0,
+   "closed_ts": "2026-12-23T02:01:08Z",
+   "days": 0.04
   }
  ],
  "runs": [
@@ -6098,11 +6128,24 @@
    "placed": 0,
    "shadow_open": 313,
    "shadow_closed": 3
+  },
+  {
+   "ts": "2026-12-23T02:01:38Z",
+   "equity": 1050.27,
+   "cash": 372.09,
+   "orders": 7,
+   "positions": 6,
+   "closed": 66,
+   "scanned": 9478,
+   "candidates": 108,
+   "placed": 1,
+   "shadow_open": 307,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 450,
+  "placed": 451,
   "filled": 72,
   "expired": 183,
   "touched_not_filled": 189
@@ -6132,45 +6175,6 @@
    "ts": 1797138514,
    "end_ts": 1797224340,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 7 and December 13, 20",
-   "touched": 0
-  },
-  {
-   "id": "7491738",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1336790321650000617095067980169748016963345837300421385207005774020662526465",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
-   "touched": 0
-  },
-  {
-   "id": "7491743",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1336790321650000617095067980169748016963345837300421385207005774020662527745",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 490m and 505m?",
-   "touched": 0
-  },
-  {
-   "id": "7491744",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1336790321650000617095067980169748016963345837300421385207005774020662528001",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797681676,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
    "touched": 0
   },
   {
@@ -6239,45 +6243,6 @@
    "touched": 1
   },
   {
-   "id": "7491737",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1336790321650000617095067980169748016963345837300421385207005774020662526209",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797702040,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-   "touched": 1
-  },
-  {
-   "id": "7491736",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1336790321650000617095067980169748016963345837300421385207005774020662525952",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797710467,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "touched": 1
-  },
-  {
-   "id": "7491739",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1336790321650000617095067980169748016963345837300421385207005774020662526721",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797732070,
-   "end_ts": 1797768000,
-   "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 430m and 445m?",
-   "touched": 0
-  },
-  {
    "id": "7519054",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -6341,45 +6306,6 @@
    "end_ts": 1797768000,
    "q": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be betw",
    "touched": 0
-  },
-  {
-   "id": "7673593",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "551814945421434752195801113316843529951758602540202748930791892268179521537",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797973200,
-   "q": "Binghamton Bearcats vs. Syracuse Orange",
-   "touched": 1
-  },
-  {
-   "id": "7673714",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "887779382428130492438689249018374194074246049167040438253994888672248332289",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797865280,
-   "end_ts": 1797973200,
-   "q": "Southern Miss Golden Eagles vs. Ole Miss Rebels",
-   "touched": 1
-  },
-  {
-   "id": "7673685",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "558617912051126584033695144045317628794071376494605803957232074111513001985",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797868877,
-   "end_ts": 1797973200,
-   "q": "UC Riverside Highlanders vs. UCLA Bruins",
-   "touched": 1
   },
   {
    "id": "7673993",
@@ -6626,19 +6552,6 @@
    "ts": 1797903034,
    "end_ts": 1797984000,
    "q": "Bryant Bulldogs vs. George Mason Patriots",
-   "touched": 1
-  },
-  {
-   "id": "7969941",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "625264423396300697522187324905316324740031513858952662492185919015603929089",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797908469,
-   "end_ts": 1797973200,
-   "q": "Spread: Brown Bears (-16.5)",
    "touched": 1
   },
   {
@@ -10175,6 +10088,58 @@
    "ts": 1797987687,
    "end_ts": 1798048800,
    "q": "Connecticut Huskies vs. Villanova Wildcats (W)",
+   "touched": null
+  },
+  {
+   "id": "7993808",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "685442446542938852277206782145941823571674886086005283910356544469357035521",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797991267,
+   "end_ts": 1798072200,
+   "q": "Spread: 76ers (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "7994308",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "903596434221628714956711904102074144851444469551820769588234497292222070785",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1797991267,
+   "end_ts": 1798070400,
+   "q": "Spread: Hornets (-25.5)",
+   "touched": null
+  },
+  {
+   "id": "7994733",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "853050959317509879050950095389029218333411255741870305832048384358421102593",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797991267,
+   "end_ts": 1798072200,
+   "q": "Spread: Trail Blazers (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "7994909",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "610238924459660451110770910043103630028141652677452567001223910653046030337",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1797991267,
+   "end_ts": 1798081200,
+   "q": "Spread: Nuggets (-21.5)",
    "touched": null
   }
  ]
