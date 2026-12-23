@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 370.9266,
+ "cash": 372.0066,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7866364-1798016476",
-   "id": "7866364",
-   "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 23?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1572327",
-   "side": 1,
-   "token": "926554494173687294185288049103036396722017640747635733533133659746143831041",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.997,
-   "ask": 0.998,
-   "shares": 52.8251,
-   "cost": 52.6667,
-   "ts": 1798016476.378685,
-   "end_ts": 1798045200.0,
-   "hours": 7.98,
-   "liq": 21521
-  },
   {
    "oid": "7359573-1798020085",
    "id": "7359573",
@@ -170,6 +149,48 @@
    "end_ts": 1798088340.0,
    "hours": 7.96,
    "liq": 2070
+  },
+  {
+   "oid": "7994041-1798063267",
+   "id": "7994041",
+   "q": "XRP Up or Down - December 23, 5:00PM-5:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1604329",
+   "side": 0,
+   "token": "601431901353061171275616840849754565858987112205186981958606451988076953600",
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.985,
+   "bid": 0.98,
+   "ask": 0.99,
+   "shares": 53.5781,
+   "cost": 52.7744,
+   "ts": 1798063267.980304,
+   "end_ts": 1798063500.0,
+   "hours": 0.06,
+   "liq": 1122
+  },
+  {
+   "oid": "7994058-1798063267",
+   "id": "7994058",
+   "q": "Ethereum Up or Down - December 23, 5:00PM-5:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1604346",
+   "side": 0,
+   "token": "710100390510135552612662916524045123576240303378689656189983741524391755776",
+   "px": 0.975,
+   "tick": 0.001,
+   "mid": 0.975,
+   "bid": 0.97,
+   "ask": 0.98,
+   "shares": 54.1276,
+   "cost": 52.7744,
+   "ts": 1798063267.980304,
+   "end_ts": 1798063500.0,
+   "hours": 0.06,
+   "liq": 5878
   }
  ],
  "positions": [
@@ -269,32 +290,9 @@
    "hours": -5.02,
    "liq": 2586,
    "fill_ts": 1798048872.929115,
-   "mark": 0.981,
+   "mark": 0.989,
    "stuck": false,
    "disputed": false
-  },
-  {
-   "oid": "7982531-1798048872",
-   "id": "7982531",
-   "q": "NVIDIA (NVDA) Up or Down on December 23?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1601847",
-   "side": 0,
-   "token": "631715967602390035147739726755943639679922235527307749249746559596660523008",
-   "px": 0.979,
-   "tick": 0.001,
-   "mid": 0.979,
-   "bid": 0.968,
-   "ask": 0.99,
-   "shares": 53.9621,
-   "cost": 52.8289,
-   "ts": 1798048872.929115,
-   "end_ts": 1798059600.0,
-   "hours": 2.98,
-   "liq": 2605,
-   "fill_ts": 1798059671.209333,
-   "mark": 0.979
   }
  ],
  "closed": [
@@ -2499,6 +2497,34 @@
    "result": 1.0,
    "closed_ts": "2026-12-23T16:01:16Z",
    "days": 0.17
+  },
+  {
+   "oid": "7982531-1798048872",
+   "id": "7982531",
+   "q": "NVIDIA (NVDA) Up or Down on December 23?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1601847",
+   "side": 0,
+   "token": "631715967602390035147739726755943639679922235527307749249746559596660523008",
+   "px": 0.979,
+   "tick": 0.001,
+   "mid": 0.979,
+   "bid": 0.968,
+   "ask": 0.99,
+   "shares": 53.9621,
+   "cost": 52.8289,
+   "ts": 1798048872.929115,
+   "end_ts": 1798059600.0,
+   "hours": 2.98,
+   "liq": 2605,
+   "fill_ts": 1798059671.209333,
+   "mark": 0.979,
+   "payout": 53.9621,
+   "pnl": 1.1332,
+   "result": 1.0,
+   "closed_ts": "2026-12-23T22:01:08Z",
+   "days": 0.04
   }
  ],
  "runs": [
@@ -6661,13 +6687,26 @@
    "placed": 1,
    "shadow_open": 238,
    "shadow_closed": 17
+  },
+  {
+   "ts": "2026-12-23T22:01:36Z",
+   "equity": 1055.49,
+   "cash": 372.01,
+   "orders": 9,
+   "positions": 4,
+   "closed": 75,
+   "scanned": 8316,
+   "candidates": 98,
+   "placed": 2,
+   "shadow_open": 241,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 479,
+  "placed": 481,
   "filled": 79,
-  "expired": 189,
+  "expired": 190,
   "touched_not_filled": 203
  },
  "shadow": [
@@ -6787,19 +6826,6 @@
    "end_ts": 1798056900,
    "q": "Spread: SL Benfica B (-2.5)",
    "touched": 1
-  },
-  {
-   "id": "7697518",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "569328337234536593842284469560330175210640220984832496487899382400629604352",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797987687,
-   "end_ts": 1798048800,
-   "q": "Connecticut Huskies vs. Villanova Wildcats (W)",
-   "touched": 0
   },
   {
    "id": "7993808",
@@ -7634,19 +7660,6 @@
    "touched": 1
   },
   {
-   "id": "7966466",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "838744587782980510468350653940322461204715291422935470155127781052540518400",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798016476,
-   "end_ts": 1798045200,
-   "q": "XRP Up or Down on December 23?",
-   "touched": null
-  },
-  {
    "id": "7992820",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7657,7 +7670,7 @@
    "ts": 1798016476,
    "end_ts": 1798052400,
    "q": "Spread: Robert Morris Colonials (-12.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7994311",
@@ -7670,7 +7683,7 @@
    "ts": 1798016476,
    "end_ts": 1798070400,
    "q": "Spread: Magic (-30.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7999527",
@@ -7683,7 +7696,7 @@
    "ts": 1798016476,
    "end_ts": 1798070400,
    "q": "Spread: Wizards (-16.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7996427",
@@ -7696,7 +7709,7 @@
    "ts": 1798016476,
    "end_ts": 1798074000,
    "q": "Spread: Timberwolves (-37.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7999344",
@@ -7709,7 +7722,7 @@
    "ts": 1798016476,
    "end_ts": 1798074000,
    "q": "Spread: Pelicans (-27.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000720",
@@ -7722,7 +7735,7 @@
    "ts": 1798016476,
    "end_ts": 1798088400,
    "q": "Will XRP reach $0.95 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000721",
@@ -7735,7 +7748,7 @@
    "ts": 1798016476,
    "end_ts": 1798088400,
    "q": "Will XRP reach $0.90 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000726",
@@ -7748,7 +7761,7 @@
    "ts": 1798016476,
    "end_ts": 1798088400,
    "q": "Will XRP dip to $0.65 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000727",
@@ -7761,7 +7774,7 @@
    "ts": 1798016476,
    "end_ts": 1798088400,
    "q": "Will XRP dip to $0.60 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000728",
@@ -7774,7 +7787,7 @@
    "ts": 1798016476,
    "end_ts": 1798088400,
    "q": "Will XRP dip to $0.55 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7964176",
@@ -7787,7 +7800,7 @@
    "ts": 1798016476,
    "end_ts": 1798124400,
    "q": "El Ittihad SC El Iskandary vs. ZED FC: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7964177",
@@ -7800,7 +7813,7 @@
    "ts": 1798016476,
    "end_ts": 1798124400,
    "q": "El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7964184",
@@ -7813,7 +7826,7 @@
    "ts": 1798016476,
    "end_ts": 1798124400,
    "q": "El Ittihad SC El Iskandary vs. ZED FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7990733",
@@ -9763,6 +9776,71 @@
    "ts": 1798059671,
    "end_ts": 1798146000,
    "q": "Will NVIDIA (NVDA) close above $130 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7712780",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 0,
+   "token": "481855057210758586953187093284657056011579000498588965059987805786691600384",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1798063267,
+   "end_ts": 1798052400,
+   "q": "Spread: Louisiana (-5.5)",
+   "touched": null
+  },
+  {
+   "id": "7994041",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "601431901353061171275616840849754565858987112205186981958606451988076953600",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798063267,
+   "end_ts": 1798063500,
+   "q": "XRP Up or Down - December 23, 5:00PM-5:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7994058",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "710100390510135552612662916524045123576240303378689656189983741524391755776",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798063267,
+   "end_ts": 1798063500,
+   "q": "Ethereum Up or Down - December 23, 5:00PM-5:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8000642",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "780777014861350160316579976015350070748601990169729549217016593136085893121",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798063267,
+   "end_ts": 1798088400,
+   "q": "Will Bitcoin reach $49,000 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "8012244",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401574145",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798063267,
+   "end_ts": 1798124400,
+   "q": "Will the US national average gas price be $3.3800+ on December 24?",
    "touched": null
   }
  ]
