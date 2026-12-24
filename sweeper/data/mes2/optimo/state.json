@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 205.1391,
+ "cash": 207.8786,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7882135-1798102896",
-   "id": "7882135",
-   "q": "Will the price of Ethereum be above $1,200 on December 24?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1577841",
-   "side": 0,
-   "token": "882380205633666481943006374477709611312973989591415435490995780511693012992",
-   "px": 0.999,
-   "tick": 0.001,
-   "mid": 0.999,
-   "bid": 0.998,
-   "ask": 1,
-   "shares": 49.1233,
-   "cost": 49.0742,
-   "ts": 1798102896.83583,
-   "end_ts": 1798131600.0,
-   "hours": 7.97,
-   "liq": 21053
-  },
   {
    "oid": "7973558-1798108951",
    "id": "7973558",
@@ -233,6 +212,27 @@
    "end_ts": 1798200000.0,
    "hours": 14.97,
    "liq": 1952
+  },
+  {
+   "oid": "7687812-1798149689",
+   "id": "7687812",
+   "q": "Will the next GPT Sol model (6.3+) be released on December 24, 2026?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1529882",
+   "side": 1,
+   "token": "965315004198592078205055392026943842061526797159398540270804522803646172929",
+   "px": 0.989,
+   "tick": 0.001,
+   "mid": 0.989,
+   "bid": 0.981,
+   "ask": 0.997,
+   "shares": 46.85,
+   "cost": 46.3347,
+   "ts": 1798149689.268237,
+   "end_ts": 1798174740.0,
+   "hours": 6.96,
+   "liq": 3988
   }
  ],
  "positions": [
@@ -357,7 +357,9 @@
    "hours": 1.98,
    "liq": 1084,
    "fill_ts": 1798146093.545319,
-   "mark": 0.984
+   "mark": 0.5105,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7356,13 +7358,26 @@
    "placed": 1,
    "shadow_open": 650,
    "shadow_closed": 8
+  },
+  {
+   "ts": "2026-12-24T22:01:51Z",
+   "equity": 977.58,
+   "cash": 207.88,
+   "orders": 11,
+   "positions": 5,
+   "closed": 83,
+   "scanned": 5978,
+   "candidates": 240,
+   "placed": 1,
+   "shadow_open": 640,
+   "shadow_closed": 17
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 564,
+  "placed": 565,
   "filled": 88,
-  "expired": 266,
+  "expired": 267,
   "touched_not_filled": 199
  },
  "shadow": [
@@ -7757,19 +7772,6 @@
    "touched": 0
   },
   {
-   "id": "7978902",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1024746344884298116434535692292452217392852514525378004364011343740942680577",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798027301,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Jeddah be 29°C on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7978903",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7781,19 +7783,6 @@
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in London be 14°C or higher on December 24?",
    "touched": 0
-  },
-  {
-   "id": "7978911",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1024746344884298116434535692292452217392852514525378004364011343740942682625",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798027301,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Jeddah be 37°C or higher on December 24?",
-   "touched": 1
   },
   {
    "id": "7978986",
@@ -8277,19 +8266,6 @@
    "touched": 0
   },
   {
-   "id": "7978634",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1056815542913320984224293627750138324598365445909365602107875784882682595841",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798030910,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Ankara be 14°C or higher on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7978671",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8342,19 +8318,6 @@
    "touched": 0
   },
   {
-   "id": "7978839",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1210969763236748257641468746485084088749576014483622112894415508354593981441",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798030910,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Istanbul be 8°C on December 24?",
-   "touched": 0
-  },
-  {
    "id": "7978861",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8404,45 +8367,6 @@
    "ts": 1798030910,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in London be 6°C on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7978905",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1024746344884298116434535692292452217392852514525378004364011343740942681089",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798030910,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Jeddah be 31°C on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7978909",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1024746344884298116434535692292452217392852514525378004364011343740942682113",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798030910,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Jeddah be 35°C on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7978910",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1024746344884298116434535692292452217392852514525378004364011343740942682369",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798030910,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Jeddah be 36°C on December 24?",
    "touched": 1
   },
   {
@@ -8823,19 +8747,6 @@
    "touched": 0
   },
   {
-   "id": "7979154",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1188742537784794378617643626363109396027151766398493255747256044220082817537",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798034507,
-   "end_ts": 1798113600,
-   "q": "Will the lowest temperature in Jeddah be 29°C or higher on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7980177",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8953,32 +8864,6 @@
    "touched": 1
   },
   {
-   "id": "7979144",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1188742537784794378617643626363109396027151766398493255747256044220082814977",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798045320,
-   "end_ts": 1798113600,
-   "q": "Will the lowest temperature in Jeddah be 19°C or below on December 24?",
-   "touched": 0
-  },
-  {
-   "id": "7979145",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1188742537784794378617643626363109396027151766398493255747256044220082815233",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798045320,
-   "end_ts": 1798113600,
-   "q": "Will the lowest temperature in Jeddah be 20°C on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7981059",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9067,19 +8952,6 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tel Aviv be 31°C or higher on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7978830",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1016008408384608079313234919763734198548399161922038061325453699165523543553",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798052529,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Moscow be 2°C on December 24?",
    "touched": 1
   },
   {
@@ -9198,32 +9070,6 @@
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in Munich be -1°C on December 24?",
    "touched": 1
-  },
-  {
-   "id": "7978626",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1056815542913320984224293627750138324598365445909365602107875784882682593793",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Ankara be 6°C on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7978831",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1016008408384608079313234919763734198548399161922038061325453699165523543809",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Moscow be 3°C on December 24?",
-   "touched": 0
   },
   {
    "id": "7978864",
@@ -9837,58 +9683,6 @@
    "touched": 1
   },
   {
-   "id": "8012241",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573376",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798102896,
-   "end_ts": 1798124400,
-   "q": "Will the US national average gas price be between $3.3500 and $3.3599 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7882170",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "697412465306093537243322007567599412814117670796050382156261345064046821376",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798102896,
-   "end_ts": 1798131600,
-   "q": "Will the price of Bitcoin be above $46,000 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7913080",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "667736716439645529120251581022552841590546342433376658645321724896206651393",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798102896,
-   "end_ts": 1798135200,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7985583",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "784724365301273667388923359859626105230003910768577598192051193325985726464",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798102896,
-   "end_ts": 1798131600,
-   "q": "Ethereum Up or Down on December 24?",
-   "touched": null
-  },
-  {
    "id": "8019736",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -9899,7 +9693,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will Bitcoin dip to $45,000 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019807",
@@ -9912,7 +9706,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will Ethereum dip to $1,450 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019833",
@@ -9925,7 +9719,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will Solana reach $75 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019834",
@@ -9938,7 +9732,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will Solana reach $70 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019838",
@@ -9951,7 +9745,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $50 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019842",
@@ -9964,7 +9758,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP reach $1.00 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019843",
@@ -9977,7 +9771,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP reach $0.95 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019844",
@@ -9990,7 +9784,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP reach $0.90 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019848",
@@ -10003,7 +9797,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.70 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019849",
@@ -10016,7 +9810,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.65 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019850",
@@ -10029,7 +9823,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.60 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019851",
@@ -10042,7 +9836,7 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.55 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882143",
@@ -15814,6 +15608,97 @@
    "ts": 1798146093,
    "end_ts": 1798210800,
    "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7687812",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "965315004198592078205055392026943842061526797159398540270804522803646172929",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798174740,
+   "q": "Will the next GPT Sol model (6.3+) be released on December 24, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8019845",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "638661040640269184076888619309506620918845489796044701511128322365548658689",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798174800,
+   "q": "Will XRP reach $0.85 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8001266",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1106161071664518892016575240546295594459445940366433739546037438840483872769",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Tel Aviv be 21°C or below on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8001418",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "1293334475992200569300118427338788714836201939569847463113601544922037487616",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Beijing be -1°C on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8001431",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1251263305598492482581067089535967051541759730121517581350086138689803519745",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Wuhan be 11°C on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8001546",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1163994034344846690085204408629781723896685322651371253411586954338594982401",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798200000,
+   "q": "Will the lowest temperature in Paris be 13°C or higher on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8005951",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1223718308535488663495686011139652580620858658394229828969427647715107406849",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798149689,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Denver be between 48°F and 49°F on December 25?",
    "touched": null
   }
  ]

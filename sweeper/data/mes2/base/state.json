@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 269.2554,
+ "cash": 215.8068,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -44,27 +44,6 @@
    "end_ts": 1798113600.0,
    "hours": -3.02,
    "liq": 1112
-  },
-  {
-   "oid": "7980162-1798128071",
-   "id": "7980162",
-   "q": "Will the highest temperature in Dallas be between 48°F and 49°F on December 24?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1600782",
-   "side": 1,
-   "token": "1320007212383875915156474200469286385519151728830538776965469059522968421377",
-   "px": 0.969,
-   "tick": 0.001,
-   "mid": 0.969,
-   "bid": 0.961,
-   "ask": 0.977,
-   "shares": 54.9189,
-   "cost": 53.2164,
-   "ts": 1798128071.96388,
-   "end_ts": 1798113600.0,
-   "hours": -4.02,
-   "liq": 1043
   },
   {
    "oid": "7971016-1798128071",
@@ -254,6 +233,27 @@
    "end_ts": 1798174740.0,
    "hours": 7.96,
    "liq": 1208
+  },
+  {
+   "oid": "7980160-1798149668",
+   "id": "7980160",
+   "q": "Will the highest temperature in Dallas be between 44°F and 45°F on December 24?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1600782",
+   "side": 0,
+   "token": "1320007212383875915156474200469286385519151728830538776965469059522968420864",
+   "px": 0.967,
+   "tick": 0.001,
+   "mid": 0.9675,
+   "bid": 0.961,
+   "ask": 0.974,
+   "shares": 55.2726,
+   "cost": 53.4486,
+   "ts": 1798149668.761702,
+   "end_ts": 1798113600.0,
+   "hours": -10.02,
+   "liq": 1894
   }
  ],
  "positions": [
@@ -331,6 +331,29 @@
    "mark": 0.996,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7980162-1798128071",
+   "id": "7980162",
+   "q": "Will the highest temperature in Dallas be between 48°F and 49°F on December 24?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1600782",
+   "side": 1,
+   "token": "1320007212383875915156474200469286385519151728830538776965469059522968421377",
+   "px": 0.969,
+   "tick": 0.001,
+   "mid": 0.969,
+   "bid": 0.961,
+   "ask": 0.977,
+   "shares": 54.9189,
+   "cost": 53.2164,
+   "ts": 1798128071.96388,
+   "end_ts": 1798113600.0,
+   "hours": -4.02,
+   "liq": 1043,
+   "fill_ts": 1798149668.761702,
+   "mark": 0.969
   }
  ],
  "closed": [
@@ -7537,12 +7560,25 @@
    "placed": 1,
    "shadow_open": 254,
    "shadow_closed": 18
+  },
+  {
+   "ts": "2026-12-24T22:01:28Z",
+   "equity": 1068.97,
+   "cash": 215.81,
+   "orders": 12,
+   "positions": 4,
+   "closed": 90,
+   "scanned": 5977,
+   "candidates": 104,
+   "placed": 1,
+   "shadow_open": 253,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 521,
-  "filled": 93,
+  "placed": 522,
+  "filled": 94,
   "expired": 201,
   "touched_not_filled": 215
  },
@@ -7990,71 +8026,6 @@
    "touched": 1
   },
   {
-   "id": "8012241",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573376",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798102874,
-   "end_ts": 1798124400,
-   "q": "Will the US national average gas price be between $3.3500 and $3.3599 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7882170",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "697412465306093537243322007567599412814117670796050382156261345064046821376",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798102874,
-   "end_ts": 1798131600,
-   "q": "Will the price of Bitcoin be above $46,000 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7901139",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "530644962661554892067638904508271936455088860026086686477373144782520451073",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798102874,
-   "end_ts": 1798135200,
-   "q": "Raja Club Athletic vs. Wydad Athletic Club: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "7913080",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "667736716439645529120251581022552841590546342433376658645321724896206651393",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798102874,
-   "end_ts": 1798135200,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7985583",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "784724365301273667388923359859626105230003910768577598192051193325985726464",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798102874,
-   "end_ts": 1798131600,
-   "q": "Ethereum Up or Down on December 24?",
-   "touched": null
-  },
-  {
    "id": "8019736",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -8065,7 +8036,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will Bitcoin dip to $45,000 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019807",
@@ -8078,7 +8049,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will Ethereum dip to $1,450 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019833",
@@ -8091,7 +8062,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will Solana reach $75 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019834",
@@ -8104,7 +8075,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will Solana reach $70 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019838",
@@ -8117,7 +8088,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $50 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019842",
@@ -8130,7 +8101,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP reach $1.00 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019843",
@@ -8143,7 +8114,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP reach $0.95 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019844",
@@ -8156,7 +8127,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP reach $0.90 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019848",
@@ -8169,7 +8140,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.70 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019849",
@@ -8182,7 +8153,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.65 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019850",
@@ -8195,7 +8166,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.60 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8019851",
@@ -8208,7 +8179,7 @@
    "ts": 1798102874,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.55 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7907191",
@@ -8221,7 +8192,7 @@
    "ts": 1798102874,
    "end_ts": 1798203000,
    "q": "Al Jazira (UAE) vs. Al Dhafra SSC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882143",
@@ -10847,6 +10818,58 @@
    "ts": 1798146067,
    "end_ts": 1798210800,
    "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7980160",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 0,
+   "token": "1320007212383875915156474200469286385519151728830538776965469059522968420864",
+   "px": 0.967,
+   "tick": 0.001,
+   "ts": 1798149668,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Dallas be between 44°F and 45°F on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7981118",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "token": "1084830525857432188582608348612856489322948453777107126376475115900280768001",
+   "px": 0.961,
+   "tick": 0.001,
+   "ts": 1798149668,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019845",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "638661040640269184076888619309506620918845489796044701511128322365548658689",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798149668,
+   "end_ts": 1798174800,
+   "q": "Will XRP reach $0.85 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7921948",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "758606096239908924915079427547544968707350370849379148615272714948113858561",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798149668,
+   "end_ts": 1798228800,
+   "q": "Spread: Fath Union Sport (-2.5)",
    "touched": null
   }
  ]
