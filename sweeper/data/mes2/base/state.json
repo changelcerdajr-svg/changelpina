@@ -212,48 +212,6 @@
    "end_ts": 1798124400.0,
    "hours": 11.98,
    "liq": 7559
-  },
-  {
-   "oid": "8012242-1798081270",
-   "id": "8012242",
-   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 24?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1607615",
-   "side": 1,
-   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573633",
-   "px": 0.978,
-   "tick": 0.001,
-   "mid": 0.978,
-   "bid": 0.966,
-   "ask": 0.99,
-   "shares": 54.2569,
-   "cost": 53.0632,
-   "ts": 1798081270.9864,
-   "end_ts": 1798124400.0,
-   "hours": 11.98,
-   "liq": 1046
-  },
-  {
-   "oid": "8000642-1798082548",
-   "id": "8000642",
-   "q": "Will Bitcoin reach $49,000 on December 23?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1605538",
-   "side": 1,
-   "token": "780777014861350160316579976015350070748601990169729549217016593136085893121",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.997,
-   "bid": 0.995,
-   "ask": 0.999,
-   "shares": 53.2229,
-   "cost": 53.0632,
-   "ts": 1798082548.28471,
-   "end_ts": 1798088400.0,
-   "hours": 1.63,
-   "liq": 44151
   }
  ],
  "positions": [
@@ -281,6 +239,52 @@
    "mark": 0.989,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "8012242-1798081270",
+   "id": "8012242",
+   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 24?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1607615",
+   "side": 1,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573633",
+   "px": 0.978,
+   "tick": 0.001,
+   "mid": 0.978,
+   "bid": 0.966,
+   "ask": 0.99,
+   "shares": 54.2569,
+   "cost": 53.0632,
+   "ts": 1798081270.9864,
+   "end_ts": 1798124400.0,
+   "hours": 11.98,
+   "liq": 1046,
+   "fill_ts": 1798084872.704179,
+   "mark": 0.978
+  },
+  {
+   "oid": "8000642-1798082548",
+   "id": "8000642",
+   "q": "Will Bitcoin reach $49,000 on December 23?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1605538",
+   "side": 1,
+   "token": "780777014861350160316579976015350070748601990169729549217016593136085893121",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 53.2229,
+   "cost": 53.0632,
+   "ts": 1798082548.28471,
+   "end_ts": 1798088400.0,
+   "hours": 1.63,
+   "liq": 44151,
+   "fill_ts": 1798084872.704179,
+   "mark": 0.997
   }
  ],
  "closed": [
@@ -6869,12 +6873,25 @@
    "placed": 1,
    "shadow_open": 209,
    "shadow_closed": 22
+  },
+  {
+   "ts": "2026-12-24T04:01:39Z",
+   "equity": 1061.26,
+   "cash": 371.77,
+   "orders": 10,
+   "positions": 3,
+   "closed": 78,
+   "scanned": 6088,
+   "candidates": 79,
+   "placed": 0,
+   "shadow_open": 189,
+   "shadow_closed": 23
   }
  ],
  "halted": false,
  "stats": {
   "placed": 492,
-  "filled": 79,
+  "filled": 81,
   "expired": 194,
   "touched_not_filled": 207
  },
@@ -6932,32 +6949,6 @@
    "touched": 1
   },
   {
-   "id": "7993808",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "685442446542938852277206782145941823571674886086005283910356544469357035521",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797991267,
-   "end_ts": 1798072200,
-   "q": "Spread: 76ers (-20.5)",
-   "touched": 1
-  },
-  {
-   "id": "7994733",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "853050959317509879050950095389029218333411255741870305832048384358421102593",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797991267,
-   "end_ts": 1798072200,
-   "q": "Spread: Trail Blazers (-16.5)",
-   "touched": 1
-  },
-  {
    "id": "7994909",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6968,71 +6959,6 @@
    "ts": 1797991267,
    "end_ts": 1798081200,
    "q": "Spread: Nuggets (-21.5)",
-   "touched": 1
-  },
-  {
-   "id": "7994310",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "622389800047717520332020732586954225438482277474410011010724187794120376321",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797992958,
-   "end_ts": 1798072200,
-   "q": "Spread: Rockets (-31.5)",
-   "touched": 1
-  },
-  {
-   "id": "7996414",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "576257769456437210462934861050065284757815750569462370333991925161410953217",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1797992958,
-   "end_ts": 1798074000,
-   "q": "Spread: Bucks (-14.5)",
-   "touched": 1
-  },
-  {
-   "id": "7996418",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "492970281621357604913842426395279013480188619611229417377353357676964216833",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797992958,
-   "end_ts": 1798074000,
-   "q": "Spread: Timberwolves (-35.5)",
-   "touched": 1
-  },
-  {
-   "id": "7994788",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "482494474667006364196381547440828222157935847391461818926154054318528921601",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797994871,
-   "end_ts": 1798072200,
-   "q": "Spread: Celtics (-35.5)",
-   "touched": 1
-  },
-  {
-   "id": "7994669",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "621005476929439462742296701117403092357384804144507268199261873237590540289",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797998480,
-   "end_ts": 1798072200,
-   "q": "Spread: Nets (-14.5)",
    "touched": 1
   },
   {
@@ -7075,19 +7001,6 @@
    "touched": 1
   },
   {
-   "id": "7993804",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "897274727322042097333355006693019735008032294547449552806090259486545543169",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798002074,
-   "end_ts": 1798072200,
-   "q": "Spread: 76ers (-18.5)",
-   "touched": 1
-  },
-  {
    "id": "7029471",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -7111,19 +7024,6 @@
    "ts": 1798002074,
    "end_ts": 1798088400,
    "q": "Will Bitcoin reach $51,000 on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7994422",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "545761244812043891938965147899071942745147321193535865546210071253377613825",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798005672,
-   "end_ts": 1798072200,
-   "q": "Spread: Nets (-12.5)",
    "touched": 1
   },
   {
@@ -7348,32 +7248,6 @@
    "touched": 1
   },
   {
-   "id": "7994315",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "698860479247539105033228875591827044906079043653841704773318445311729860609",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798009291,
-   "end_ts": 1798072200,
-   "q": "Spread: 76ers (-24.5)",
-   "touched": 1
-  },
-  {
-   "id": "7998819",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "656694717717740490394573585869185305340527354364723571547813270060716261377",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798009291,
-   "end_ts": 1798074000,
-   "q": "Spread: Raptors (-19.5)",
-   "touched": 1
-  },
-  {
    "id": "8000677",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -7491,45 +7365,6 @@
    "touched": 1
   },
   {
-   "id": "7993811",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "756261957532064347762091523975575494314920823202471260937256434235873427457",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798012870,
-   "end_ts": 1798072200,
-   "q": "Spread: 76ers (-22.5)",
-   "touched": 1
-  },
-  {
-   "id": "7994424",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "714788793893501500155440908371919218387229727725016361229513405476221485057",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798012870,
-   "end_ts": 1798072200,
-   "q": "Spread: Spurs (-37.5)",
-   "touched": 1
-  },
-  {
-   "id": "7996423",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "855321953304557721932067384091624955857433434142495970324994403285910683649",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798012870,
-   "end_ts": 1798074000,
-   "q": "Spread: Bucks (-16.5)",
-   "touched": 1
-  },
-  {
    "id": "7995049",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7605,32 +7440,6 @@
    "ts": 1798012870,
    "end_ts": 1798116600,
    "q": "Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "7996427",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "744436256380498812445226262010718628482159467618515383235735359224570445825",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798016476,
-   "end_ts": 1798074000,
-   "q": "Spread: Timberwolves (-37.5)",
-   "touched": 1
-  },
-  {
-   "id": "7999344",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "657752273054027683111390560487193412477933880122971329398616640826002898945",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798016476,
-   "end_ts": 1798074000,
-   "q": "Spread: Pelicans (-27.5)",
    "touched": 1
   },
   {
@@ -7764,32 +7573,6 @@
    "touched": 1
   },
   {
-   "id": "7994730",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "772656435709159795474171644314431317554392610333686815316004095345456840705",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798023680,
-   "end_ts": 1798072200,
-   "q": "Spread: Trail Blazers (-14.5)",
-   "touched": 1
-  },
-  {
-   "id": "8004237",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "485153368583509803596759903446878224704678031367525950291253497916471377921",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798023680,
-   "end_ts": 1798072200,
-   "q": "Devin Vassell: Assists O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "8000211",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7814,32 +7597,6 @@
    "end_ts": 1798126500,
    "q": "Sharjah FC vs. Al Ain FC: O/U 8.5",
    "touched": 0
-  },
-  {
-   "id": "7994676",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "632868896849155415241912795677215149349159423231006920223356170626683371521",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798027275,
-   "end_ts": 1798072200,
-   "q": "Spread: Nets (-16.5)",
-   "touched": 1
-  },
-  {
-   "id": "7998675",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "752379773203496144629465728438121882734857985487310970037533470958817378305",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798027275,
-   "end_ts": 1798074000,
-   "q": "Spread: Grizzlies (-32.5)",
-   "touched": 1
   },
   {
    "id": "8000203",
@@ -7933,32 +7690,6 @@
    "touched": 1
   },
   {
-   "id": "7998674",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "842557940429529310314403749845416009777654640637218241645102647039563399169",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798030875,
-   "end_ts": 1798074000,
-   "q": "Raptors vs. Grizzlies: O/U 251.5",
-   "touched": 1
-  },
-  {
-   "id": "7999471",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "518208319767443734967346277959101140896535585592414120801941434616757878785",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798030875,
-   "end_ts": 1798074000,
-   "q": "Spread: Thunder (-26.5)",
-   "touched": 1
-  },
-  {
    "id": "8000725",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -7996,19 +7727,6 @@
    "end_ts": 1798088400,
    "q": "Will Ethereum reach $1,650 on December 23?",
    "touched": 0
-  },
-  {
-   "id": "7999328",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "token": "511856820641505063939002125803860429326006391876386579148326991469570162688",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798038080,
-   "end_ts": 1798074000,
-   "q": "Thunder vs. Pelicans: O/U 197.5",
-   "touched": 1
   },
   {
    "id": "7866407",
@@ -9594,6 +9312,45 @@
    "ts": 1798081270,
    "end_ts": 1798161300,
    "q": "2Q Spread: Eagles (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "8009985",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "714818836452644711031496463253893672642942281398197897328327468538698661889",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798084872,
+   "end_ts": 1798113600,
+   "q": "Lamphun Warriors FC vs. Ratchaburi FC: Ratchaburi FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7894742",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "709713515182649378285913490300225804413850744148604586892912005764486266881",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798084872,
+   "end_ts": 1798126500,
+   "q": "Sharjah FC vs. Al Ain FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7894743",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "595897236191546063818531005934701940559027284237998109063238090346343694337",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798084872,
+   "end_ts": 1798126500,
+   "q": "Sharjah FC vs. Al Ain FC: O/U 7.5",
    "touched": null
   }
  ]
