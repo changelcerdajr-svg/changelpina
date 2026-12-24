@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 305.5455,
+ "cash": 308.8108,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7029471-1798063297",
-   "id": "7029471",
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 23, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1383747",
-   "side": 1,
-   "token": "830906787596583604053096373238421709899239059607444392231750311054671309444",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 50.0001,
-   "cost": 49.9001,
-   "ts": 1798063297.061578,
-   "end_ts": 1798088340.0,
-   "hours": 6.96,
-   "liq": 1950
-  },
   {
    "oid": "7718521-1798077701",
    "id": "7718521",
@@ -212,6 +191,27 @@
    "end_ts": 1798131600.0,
    "hours": 7.97,
    "liq": 21068
+  },
+  {
+   "oid": "7913080-1798106504",
+   "id": "7913080",
+   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 21 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1584205",
+   "side": 1,
+   "token": "667736716439645529120251581022552841590546342433376658645321724896206651393",
+   "px": 0.987,
+   "tick": 0.001,
+   "mid": 0.987,
+   "bid": 0.975,
+   "ask": 0.999,
+   "shares": 47.2491,
+   "cost": 46.6348,
+   "ts": 1798106504.348566,
+   "end_ts": 1798135200.0,
+   "hours": 7.97,
+   "liq": 1591
   }
  ],
  "positions": [
@@ -236,7 +236,7 @@
    "hours": 10.97,
    "liq": 1022,
    "fill_ts": 1798077701.039914,
-   "mark": 0.995,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -261,7 +261,7 @@
    "hours": 12.98,
    "liq": 1280,
    "fill_ts": 1798092093.95982,
-   "mark": 0.9945,
+   "mark": 0.9955,
    "stuck": false,
    "disputed": false
   },
@@ -311,7 +311,9 @@
    "hours": 10.97,
    "liq": 1090,
    "fill_ts": 1798102896.83583,
-   "mark": 0.984
+   "mark": 0.93,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7038,13 +7040,26 @@
    "placed": 2,
    "shadow_open": 402,
    "shadow_closed": 9
+  },
+  {
+   "ts": "2026-12-24T10:02:15Z",
+   "equity": 978.87,
+   "cash": 308.81,
+   "orders": 10,
+   "positions": 4,
+   "closed": 80,
+   "scanned": 5549,
+   "candidates": 74,
+   "placed": 1,
+   "shadow_open": 383,
+   "shadow_closed": 24
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 541,
+  "placed": 542,
   "filled": 84,
-  "expired": 258,
+  "expired": 259,
   "touched_not_filled": 189
  },
  "shadow": [
@@ -7073,253 +7088,6 @@
    "end_ts": 1797829140,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 14 and December 20, 2",
    "touched": 0
-  },
-  {
-   "id": "7961122",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010948097",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be 31°F or below on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961123",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010948353",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be between 32°F and 33°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961124",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010948609",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be between 34°F and 35°F on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7961146",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1006888959239863519583429596672725327167622714905246313840558746907824882177",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Los Angeles be between 56°F and 57°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961147",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1006888959239863519583429596672725327167622714905246313840558746907824882433",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Los Angeles be between 58°F and 59°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961150",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1006888959239863519583429596672725327167622714905246313840558746907824883201",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961151",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1006888959239863519583429596672725327167622714905246313840558746907824883457",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961157",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293945857",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be between 46°F and 47°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961165",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293947905",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be 62°F or higher on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7961163",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293947393",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7961164",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293947649",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be between 60°F and 61°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961126",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010949121",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961158",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293946113",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be between 48°F and 49°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961159",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293946369",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961162",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1227455869040868709862104196960203470826304231230550266433535451616293947137",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961125",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010948865",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797955307,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be between 36°F and 37°F on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7961132",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010950657",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797958444,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be 50°F or higher on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961152",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1006888959239863519583429596672725327167622714905246313840558746907824883713",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797969707,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7961131",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1105469637473083955858962552472070055295323466730032451168303852421010950401",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797984110,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Seattle be between 48°F and 49°F on December 23?",
-   "touched": 1
   },
   {
    "id": "7978266",
@@ -10741,71 +10509,6 @@
    "touched": 1
   },
   {
-   "id": "7994040",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "509467707823771697616084489546062976187639666179872676555197511806807441408",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798063500,
-   "q": "Bitcoin Up or Down - December 23, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7994041",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "601431901353061171275616840849754565858987112205186981958606451988076953600",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798063500,
-   "q": "XRP Up or Down - December 23, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7994047",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "540816594229403182540027204416826082671639767472172720089150105709680001024",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798063500,
-   "q": "Solana Up or Down - December 23, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "7994058",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "710100390510135552612662916524045123576240303378689656189983741524391755776",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798063500,
-   "q": "Ethereum Up or Down - December 23, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8000642",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "780777014861350160316579976015350070748601990169729549217016593136085893121",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798063297,
-   "end_ts": 1798088400,
-   "q": "Will Bitcoin reach $49,000 on December 23?",
-   "touched": null
-  },
-  {
    "id": "7978246",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10816,7 +10519,7 @@
    "ts": 1798063297,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in Munich be -1°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978626",
@@ -10829,7 +10532,7 @@
    "ts": 1798063297,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Ankara be 6°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978816",
@@ -10842,7 +10545,7 @@
    "ts": 1798063297,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Shenzhen be 20°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978831",
@@ -10855,7 +10558,7 @@
    "ts": 1798063297,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Moscow be 3°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978847",
@@ -10868,7 +10571,7 @@
    "ts": 1798063297,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Busan be 8°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978864",
@@ -10881,7 +10584,7 @@
    "ts": 1798063297,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Amsterdam be 13°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8012244",
@@ -10894,7 +10597,7 @@
    "ts": 1798063297,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be $3.3800+ on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978640",
@@ -12272,6 +11975,71 @@
    "ts": 1798102896,
    "end_ts": 1798174800,
    "q": "Will XRP dip to $0.55 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7882143",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "461097922539947252276625156860674162497790782207468963235259872439970037760",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798106504,
+   "end_ts": 1798131600,
+   "q": "Will the price of Ethereum be above $1,500 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7882167",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1128626348231332610480129482638300592490222480977143434517584084805403804929",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798106504,
+   "end_ts": 1798131600,
+   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7882179",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "801013438810476185631503850505508386545890801929384880493446144004424990721",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798106504,
+   "end_ts": 1798131600,
+   "q": "Will the price of Bitcoin be above $56,000 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7913123",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "731352209060943409937293129516629554131249180076012900101990847601719640065",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798106504,
+   "end_ts": 1798135200,
+   "q": "Will SpaceX (SPCX) hit (LOW) $145 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "8019837",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "515138819261197845804904092140337851040773665254578417908433482273303560193",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798106504,
+   "end_ts": 1798174800,
+   "q": "Will Solana dip to $55 on December 24?",
    "touched": null
   }
  ]
