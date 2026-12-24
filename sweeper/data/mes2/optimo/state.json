@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 349.8306,
+ "cash": 349.5556,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7359610-1798027301",
-   "id": "7359610",
-   "q": "Will Core PCE MoM be 0.4% in November?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1460857",
-   "side": 1,
-   "token": "64896815059271193954642189703037211202275675667639874755889444654472403875981",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.9955,
-   "bid": 0.992,
-   "ask": 0.999,
-   "shares": 50.0229,
-   "cost": 49.7728,
-   "ts": 1798027301.506525,
-   "end_ts": 1798032600.0,
-   "hours": 1.47,
-   "liq": 1967
-  },
   {
    "oid": "7359666-1798030910",
    "id": "7359666",
@@ -193,7 +172,28 @@
    "liq": 1950
   },
   {
-   "oid": "8012239-1798066921",
+   "oid": "7978246-1798070514",
+   "id": "7978246",
+   "q": "Will the lowest temperature in Munich be -1°C on December 24?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1600309",
+   "side": 1,
+   "token": "1319239794654298629020430523065323816591245474749515288368843172220262940929",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 50.0539,
+   "cost": 49.9037,
+   "ts": 1798070514.493676,
+   "end_ts": 1798113600.0,
+   "hours": 11.97,
+   "liq": 1025
+  },
+  {
+   "oid": "8012239-1798070514",
    "id": "8012239",
    "q": "Will the US national average gas price be less than $3.3400 on December 24?",
    "cat": "otros",
@@ -203,43 +203,39 @@
    "token": "1198255519579591936509141045293254310470333710842996995011971730022401572865",
    "px": 0.985,
    "tick": 0.001,
-   "mid": 0.9855,
-   "bid": 0.981,
+   "mid": 0.985,
+   "bid": 0.98,
    "ask": 0.99,
-   "shares": 50.6574,
-   "cost": 49.8975,
-   "ts": 1798066921.292459,
+   "shares": 50.6637,
+   "cost": 49.9037,
+   "ts": 1798070514.493676,
    "end_ts": 1798124400.0,
-   "hours": 15.97,
-   "liq": 3219
+   "hours": 14.97,
+   "liq": 3578
+  },
+  {
+   "oid": "8012240-1798070514",
+   "id": "8012240",
+   "q": "Will the US national average gas price be between $3.3400 and $3.3499 on December 24?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1607615",
+   "side": 1,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573121",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.982,
+   "bid": 0.974,
+   "ask": 0.99,
+   "shares": 50.8184,
+   "cost": 49.9037,
+   "ts": 1798070514.493676,
+   "end_ts": 1798124400.0,
+   "hours": 14.97,
+   "liq": 1482
   }
  ],
  "positions": [
-  {
-   "oid": "7957541-1797962528",
-   "id": "7957541",
-   "q": "Will the highest temperature in Warsaw be 8°C on December 23?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1595229",
-   "side": 1,
-   "token": "944815947418698007753652100192147583724804551538625587994921993539311109889",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.995,
-   "ask": 0.997,
-   "shares": 49.7658,
-   "cost": 49.5667,
-   "ts": 1797962528.947846,
-   "end_ts": 1798027200.0,
-   "hours": 17.96,
-   "liq": 1438,
-   "fill_ts": 1797966131.495788,
-   "mark": 0.9975,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7957793-1797998508",
    "id": "7957793",
@@ -286,7 +282,7 @@
    "hours": 11.97,
    "liq": 19773,
    "fill_ts": 1798041714.113775,
-   "mark": 0.975,
+   "mark": 0.9745,
    "stuck": false,
    "disputed": false
   }
@@ -2581,6 +2577,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-23T22:01:37Z",
    "days": 0.21
+  },
+  {
+   "oid": "7957541-1797962528",
+   "id": "7957541",
+   "q": "Will the highest temperature in Warsaw be 8°C on December 23?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1595229",
+   "side": 1,
+   "token": "944815947418698007753652100192147583724804551538625587994921993539311109889",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.995,
+   "ask": 0.997,
+   "shares": 49.7658,
+   "cost": 49.5667,
+   "ts": 1797962528.947846,
+   "end_ts": 1798027200.0,
+   "hours": 17.96,
+   "liq": 1438,
+   "fill_ts": 1797966131.495788,
+   "mark": 0.9975,
+   "stuck": false,
+   "disputed": false,
+   "payout": 49.7658,
+   "pnl": 0.1991,
+   "result": 1.0,
+   "closed_ts": "2026-12-24T00:01:57Z",
+   "days": 1.21
   }
  ],
  "runs": [
@@ -6782,14 +6808,27 @@
    "placed": 0,
    "shadow_open": 493,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-24T00:02:22Z",
+   "equity": 998.07,
+   "cash": 349.56,
+   "orders": 11,
+   "positions": 2,
+   "closed": 78,
+   "scanned": 7734,
+   "candidates": 197,
+   "placed": 3,
+   "shadow_open": 469,
+   "shadow_closed": 30
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 516,
+  "placed": 519,
   "filled": 80,
-  "expired": 250,
-  "touched_not_filled": 176
+  "expired": 251,
+  "touched_not_filled": 177
  },
  "shadow": [
   {
@@ -6819,45 +6858,6 @@
    "touched": 0
   },
   {
-   "id": "7957537",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "944815947418698007753652100192147583724804551538625587994921993539311108865",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Warsaw be 4°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957541",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "944815947418698007753652100192147583724804551538625587994921993539311109889",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Warsaw be 8°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957542",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "944815947418698007753652100192147583724804551538625587994921993539311110145",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Warsaw be 9°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7957790",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6884,45 +6884,6 @@
    "touched": 1
   },
   {
-   "id": "7957800",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "958809504007966370837694798322742794239093148066738452370256647171149399297",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Paris be 8°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957804",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "958809504007966370837694798322742794239093148066738452370256647171149400321",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Paris be 12°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7957858",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1334819870886322941264849018937937803817110115836107599186826728487212025857",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Munich be 7°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7957887",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -6934,71 +6895,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Hong Kong be 20°C on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7957917",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1327716207763328065943794478652179332189311985153872770329453821074803261697",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Milan be 4°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957919",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1327716207763328065943794478652179332189311985153872770329453821074803261953",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Milan be 5°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957927",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1327716207763328065943794478652179332189311985153872770329453821074803263745",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Milan be 12°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957933",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1248286725119754159821115777340135512585250951485746018163344071618165998081",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Madrid be 8°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7958056",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1270398087761201187274129051839174912804887901728516095203740859280492857601",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Amsterdam be 13°C on December 23?",
-   "touched": 0
   },
   {
    "id": "7958089",
@@ -7417,58 +7313,6 @@
    "touched": 0
   },
   {
-   "id": "7957935",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1248286725119754159821115777340135512585250951485746018163344071618165998337",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Madrid be 9°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957942",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1248286725119754159821115777340135512585250951485746018163344071618165999873",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Madrid be 15°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957943",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1248286725119754159821115777340135512585250951485746018163344071618166000129",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Madrid be 16°C or higher on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7958053",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1270398087761201187274129051839174912804887901728516095203740859280492856833",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Amsterdam be 10°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7958102",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7690,19 +7534,6 @@
    "touched": 1
   },
   {
-   "id": "7957854",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1334819870886322941264849018937937803817110115836107599186826728487212024833",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Munich be 3°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7957892",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7713,19 +7544,6 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Hong Kong be 25°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957936",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1248286725119754159821115777340135512585250951485746018163344071618165998593",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Madrid be 10°C on December 23?",
    "touched": 1
   },
   {
@@ -7820,19 +7638,6 @@
    "touched": 1
   },
   {
-   "id": "7957851",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1334819870886322941264849018937937803817110115836107599186826728487212024065",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Munich be 0°C on December 23?",
-   "touched": 0
-  },
-  {
    "id": "7957885",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7856,19 +7661,6 @@
    "ts": 1797951735,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Hong Kong be 19°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7958309",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1344153466446347682047629113394103132540582285030532453953896927537662001409",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Amsterdam be 0°C on December 23?",
    "touched": 1
   },
   {
@@ -7989,32 +7781,6 @@
    "touched": 0
   },
   {
-   "id": "7957926",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1327716207763328065943794478652179332189311985153872770329453821074803263489",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797958444,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Milan be 11°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7958110",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1202990781614679902794351592333287811236000942047249050222942632242147491841",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797958444,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Paris be -3°C or below on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7961093",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8132,19 +7898,6 @@
    "touched": 1
   },
   {
-   "id": "7957805",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "958809504007966370837694798322742794239093148066738452370256647171149400577",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797969707,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Paris be 13°C or higher on December 23?",
-   "touched": 0
-  },
-  {
    "id": "7961152",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8168,19 +7921,6 @@
    "ts": 1797973306,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Denver be between 16°F and 17°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7957916",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1327716207763328065943794478652179332189311985153872770329453821074803261441",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797976912,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Milan be 3°C or below on December 23?",
    "touched": 1
   },
   {
@@ -8208,45 +7948,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Panama City be 37°C on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7957538",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "944815947418698007753652100192147583724804551538625587994921993539311109121",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797980503,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Warsaw be 5°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958125",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1202990781614679902794351592333287811236000942047249050222942632242147494401",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1797980503,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Paris be 7°C or higher on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7958259",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1276575278530768694731630858391664413428823213816248613119669579536188574209",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797980503,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Warsaw be 8°C or higher on December 23?",
-   "touched": 0
   },
   {
    "id": "7960117",
@@ -8327,19 +8028,6 @@
    "touched": 1
   },
   {
-   "id": "7958310",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1344153466446347682047629113394103132540582285030532453953896927537662001665",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797991299,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Amsterdam be 1°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7960971",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8379,19 +8067,6 @@
    "touched": 0
   },
   {
-   "id": "7958052",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1270398087761201187274129051839174912804887901728516095203740859280492856577",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797998508,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Amsterdam be 9°C on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7960081",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8428,19 +8103,6 @@
    "ts": 1798002102,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Hong Kong be 24°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7958308",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1344153466446347682047629113394103132540582285030532453953896927537662001153",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798002102,
-   "end_ts": 1798027200,
-   "q": "Will the lowest temperature in Amsterdam be -1°C or below on December 23?",
    "touched": 1
   },
   {
@@ -8899,19 +8561,6 @@
    "touched": 1
   },
   {
-   "id": "7866427",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1336607644349866962363040256353272670426340001391965915700082242297628984576",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798027301,
-   "end_ts": 1798045200,
-   "q": "Will the price of XRP be between $0.70 and $0.80 on December 23?",
-   "touched": null
-  },
-  {
    "id": "8000722",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -8922,7 +8571,7 @@
    "ts": 1798027301,
    "end_ts": 1798088400,
    "q": "Will XRP reach $0.85 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978266",
@@ -8935,7 +8584,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Warsaw be 2°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978267",
@@ -8948,7 +8597,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Warsaw be 3°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978271",
@@ -8961,7 +8610,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Warsaw be 7°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978272",
@@ -8974,7 +8623,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Warsaw be 8°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978596",
@@ -8987,7 +8636,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in London be 12°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978600",
@@ -9000,7 +8649,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in London be 16°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978606",
@@ -9013,7 +8662,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Paris be 8°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978607",
@@ -9026,7 +8675,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Paris be 9°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978617",
@@ -9039,7 +8688,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Seoul (Incheon) be 4°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978622",
@@ -9052,7 +8701,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Seoul (Incheon) be 9°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978645",
@@ -9065,7 +8714,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Wellington be 24°C or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978646",
@@ -9078,7 +8727,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Lucknow be 18°C or below on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978656",
@@ -9091,7 +8740,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Lucknow be 28°C or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978660",
@@ -9104,7 +8753,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Munich be 4°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978661",
@@ -9117,7 +8766,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Munich be 5°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978665",
@@ -9130,7 +8779,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Munich be 9°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978666",
@@ -9143,7 +8792,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Munich be 10°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978679",
@@ -9156,7 +8805,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tokyo be 10°C or below on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978680",
@@ -9169,7 +8818,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tokyo be 11°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978681",
@@ -9182,7 +8831,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tokyo be 12°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978682",
@@ -9195,7 +8844,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tokyo be 13°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978688",
@@ -9208,7 +8857,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tokyo be 19°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978693",
@@ -9221,7 +8870,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Hong Kong be 21°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978697",
@@ -9234,7 +8883,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Hong Kong be 25°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978698",
@@ -9247,7 +8896,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Hong Kong be 26°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978710",
@@ -9260,7 +8909,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Shanghai be 14°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978726",
@@ -9273,7 +8922,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Singapore be 35°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978741",
@@ -9286,7 +8935,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Milan be 12°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978742",
@@ -9299,7 +8948,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Milan be 13°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978743",
@@ -9312,7 +8961,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Milan be 14°C or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978749",
@@ -9325,7 +8974,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Madrid be 9°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978751",
@@ -9338,7 +8987,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Madrid be 10°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978753",
@@ -9351,7 +9000,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Madrid be 12°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978759",
@@ -9364,7 +9013,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Taipei be 22°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978768",
@@ -9377,7 +9026,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Taipei be 31°C or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978777",
@@ -9390,7 +9039,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Chongqing be 12°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978789",
@@ -9403,7 +9052,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Beijing be 4°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978793",
@@ -9416,7 +9065,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Wuhan be 4°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978811",
@@ -9429,7 +9078,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Chengdu be 15°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978815",
@@ -9442,7 +9091,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Shenzhen be 19°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978848",
@@ -9455,7 +9104,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Busan be 9°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978854",
@@ -9468,7 +9117,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Busan be 15°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978855",
@@ -9481,7 +9130,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Busan be 16°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978860",
@@ -9494,7 +9143,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Amsterdam be 9°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978866",
@@ -9507,7 +9156,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Amsterdam be 15°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978871",
@@ -9520,7 +9169,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Helsinki be 0°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978872",
@@ -9533,7 +9182,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Helsinki be 1°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978876",
@@ -9546,7 +9195,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Helsinki be 5°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978877",
@@ -9559,7 +9208,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Helsinki be 6°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978890",
@@ -9572,7 +9221,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in London be 4°C or below on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978902",
@@ -9585,7 +9234,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Jeddah be 29°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978903",
@@ -9598,7 +9247,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in London be 14°C or higher on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7978911",
@@ -9611,7 +9260,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Jeddah be 37°C or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978957",
@@ -9624,7 +9273,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Guangzhou be 24°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978986",
@@ -9637,7 +9286,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Karachi be 23°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978992",
@@ -9650,7 +9299,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Karachi be 26°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7979025",
@@ -9663,7 +9312,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in Hong Kong be 15°C or below on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7979027",
@@ -9676,7 +9325,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in Hong Kong be 17°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7979032",
@@ -9689,7 +9338,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in Hong Kong be 22°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7979035",
@@ -9702,7 +9351,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the lowest temperature in Hong Kong be 25°C or higher on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980103",
@@ -9715,7 +9364,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in New York City be between 56°F and 57°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980104",
@@ -9728,7 +9377,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in New York City be between 58°F and 59°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980108",
@@ -9741,7 +9390,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in New York City be between 66°F and 67°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980109",
@@ -9754,7 +9403,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in New York City be between 68°F and 69°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980110",
@@ -9767,7 +9416,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in New York City be between 70°F and 71°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980163",
@@ -9780,7 +9429,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Dallas be between 50°F and 51°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980164",
@@ -9793,7 +9442,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Dallas be between 52°F and 53°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980166",
@@ -9806,7 +9455,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Dallas be between 56°F and 57°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980178",
@@ -9819,7 +9468,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Atlanta be between 72°F and 73°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980183",
@@ -9832,7 +9481,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Miami be between 80°F and 81°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980187",
@@ -9845,7 +9494,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Miami be between 88°F and 89°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980196",
@@ -9858,7 +9507,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Chicago be between 32°F and 33°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980197",
@@ -9871,7 +9520,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Chicago be between 34°F and 35°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980198",
@@ -9884,7 +9533,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Chicago be between 36°F and 37°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980215",
@@ -9897,7 +9546,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Houston be between 46°F and 47°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980216",
@@ -9910,7 +9559,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Houston be between 48°F and 49°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980220",
@@ -9923,7 +9572,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Houston be between 56°F and 57°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981083",
@@ -9936,7 +9585,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Toronto be 10°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7981090",
@@ -9949,7 +9598,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Seattle be 37°F or below on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7981091",
@@ -9962,7 +9611,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7981113",
@@ -9975,7 +9624,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Los Angeles be between 58°F and 59°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981114",
@@ -9988,7 +9637,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Los Angeles be between 60°F and 61°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981118",
@@ -10001,7 +9650,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7981119",
@@ -10014,7 +9663,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981124",
@@ -10027,7 +9676,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in San Francisco be between 48°F and 49°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7981125",
@@ -10040,7 +9689,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981132",
@@ -10053,7 +9702,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in San Francisco be between 64°F and 65°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981133",
@@ -10066,7 +9715,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in San Francisco be 66°F or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981145",
@@ -10079,7 +9728,7 @@
    "ts": 1798027301,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Panama City be 29°C or below on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8000725",
@@ -13199,6 +12848,84 @@
    "ts": 1798067188,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be between $3.3400 and $3.3499 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8000724",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "506358528630752635711760824427795615115071154193096805522530284630536355841",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798070514,
+   "end_ts": 1798088400,
+   "q": "Will XRP dip to $0.75 on December 23?",
+   "touched": null
+  },
+  {
+   "id": "7978740",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1221564841095502160807345379271868021167548516818070684632958178975461410561",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798070514,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Milan be 11°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7979008",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1062068463834724181486377920277203574452676752407712708714796297325408944385",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798070514,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Tokyo be 3°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7979029",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "1332336563567149547396567092668525116367452344772214952242627211639216145408",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798070514,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Hong Kong be 19°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7979158",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "998189316182615785810113064388007846471296460651276729759215446989362692865",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798070514,
+   "end_ts": 1798113600,
+   "q": "Will the lowest temperature in Karachi be 12°C on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7980195",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1059598090286025346513984388587025660031355857850407062731450221499764442113",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798070514,
+   "end_ts": 1798113600,
+   "q": "Will the highest temperature in Chicago be between 30°F and 31°F on December 24?",
    "touched": null
   }
  ]
