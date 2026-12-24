@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 303.045,
+ "cash": 302.8828,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7978245-1798052529",
-   "id": "7978245",
-   "q": "Will the lowest temperature in Munich be -2°C or below on December 24?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1600309",
-   "side": 1,
-   "token": "1319239794654298629020430523065323816591245474749515288368843172220262940673",
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.993,
-   "bid": 0.988,
-   "ask": 0.998,
-   "shares": 50.173,
-   "cost": 49.8218,
-   "ts": 1798052529.938924,
-   "end_ts": 1798113600.0,
-   "hours": 16.96,
-   "liq": 1285
-  },
   {
    "oid": "7687810-1798059695",
    "id": "7687810",
@@ -107,27 +86,6 @@
    "end_ts": 1798161300.0,
    "hours": 23.22,
    "liq": 4669
-  },
-  {
-   "oid": "7971016-1798077701",
-   "id": "7971016",
-   "q": "C.J. Stroud: 2+ Touchdowns",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1598959",
-   "side": 1,
-   "token": "897065296395701097880665147811037888383169891381413230334018589429447262209",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 50.5448,
-   "cost": 49.7361,
-   "ts": 1798077701.039914,
-   "end_ts": 1798161300.0,
-   "hours": 23.22,
-   "liq": 1895
   },
   {
    "oid": "8000641-1798081299",
@@ -254,6 +212,27 @@
    "end_ts": 1798124400.0,
    "hours": 7.97,
    "liq": 1557
+  },
+  {
+   "oid": "7981926-1798099291",
+   "id": "7981926",
+   "q": "Will it rain in San Francisco, CA on December 23?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1601655",
+   "side": 1,
+   "token": "875093912704231666515377818762240575747121449863953436820491429857263091713",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.979,
+   "ask": 0.99,
+   "shares": 50.7967,
+   "cost": 49.984,
+   "ts": 1798099291.704861,
+   "end_ts": 1798138800.0,
+   "hours": 10.97,
+   "liq": 1090
   }
  ],
  "positions": [
@@ -278,7 +257,7 @@
    "hours": 10.97,
    "liq": 1022,
    "fill_ts": 1798077701.039914,
-   "mark": 0.994,
+   "mark": 0.9945,
    "stuck": false,
    "disputed": false
   },
@@ -306,6 +285,29 @@
    "mark": 0.995,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7971016-1798077701",
+   "id": "7971016",
+   "q": "C.J. Stroud: 2+ Touchdowns",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1598959",
+   "side": 1,
+   "token": "897065296395701097880665147811037888383169891381413230334018589429447262209",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.97,
+   "ask": 0.999,
+   "shares": 50.5448,
+   "cost": 49.7361,
+   "ts": 1798077701.039914,
+   "end_ts": 1798161300.0,
+   "hours": 23.22,
+   "liq": 1895,
+   "fill_ts": 1798099291.704861,
+   "mark": 0.984
   }
  ],
  "closed": [
@@ -7006,13 +7008,26 @@
    "placed": 1,
    "shadow_open": 418,
    "shadow_closed": 17
+  },
+  {
+   "ts": "2026-12-24T08:01:50Z",
+   "equity": 999.68,
+   "cash": 302.88,
+   "orders": 11,
+   "positions": 3,
+   "closed": 80,
+   "scanned": 5403,
+   "candidates": 72,
+   "placed": 1,
+   "shadow_open": 395,
+   "shadow_closed": 31
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 538,
-  "filled": 82,
-  "expired": 255,
+  "placed": 539,
+  "filled": 83,
+  "expired": 256,
   "touched_not_filled": 189
  },
  "shadow": [
@@ -7040,84 +7055,6 @@
    "ts": 1797742953,
    "end_ts": 1797829140,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 14 and December 20, 2",
-   "touched": 0
-  },
-  {
-   "id": "7960078",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1285229953698584174971746172847533805067840307980006410146720867857876385793",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Dallas be 51°F or below on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7960080",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1285229953698584174971746172847533805067840307980006410146720867857876386305",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Dallas be between 54°F and 55°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960087",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1285229953698584174971746172847533805067840307980006410146720867857876388097",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Dallas be between 68°F and 69°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960111",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847166977",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be 49°F or below on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960112",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847167233",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be between 50°F and 51°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960118",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847168769",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be between 62°F and 63°F on December 23?",
    "touched": 0
   },
   {
@@ -7238,97 +7175,6 @@
    "touched": 0
   },
   {
-   "id": "7961168",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1137027712482093684099097642600183624698023236048251471343581384763825455617",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Mexico City be 20°C on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7961169",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1137027712482093684099097642600183624698023236048251471343581384763825455873",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Mexico City be 21°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961176",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1137027712482093684099097642600183624698023236048251471343581384763825457665",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Mexico City be 28°C or higher on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7960079",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1285229953698584174971746172847533805067840307980006410146720867857876386049",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Dallas be between 52°F and 53°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960086",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1285229953698584174971746172847533805067840307980006410146720867857876387841",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960136",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1123919228901960059130311236625805674401194222690479352405369058933421900545",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Houston be between 66°F and 67°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960142",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1123919228901960059130311236625805674401194222690479352405369058933421902081",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Houston be between 78°F and 79°F on December 23?",
-   "touched": 0
-  },
-  {
    "id": "7961163",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7355,84 +7201,6 @@
    "touched": 1
   },
   {
-   "id": "7961170",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1137027712482093684099097642600183624698023236048251471343581384763825456129",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Mexico City be 22°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7961175",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1137027712482093684099097642600183624698023236048251471343581384763825457409",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Mexico City be 27°C on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960119",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847169025",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be between 64°F and 65°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960125",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141685894293730138627753440329824168507363884215840502636839723450452935425",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Austin be between 56°F and 57°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960135",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1123919228901960059130311236625805674401194222690479352405369058933421900289",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Houston be between 64°F and 65°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960141",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1123919228901960059130311236625805674401194222690479352405369058933421901825",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797948133,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Houston be between 76°F and 77°F on December 23?",
-   "touched": 0
-  },
-  {
    "id": "7961126",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7443,19 +7211,6 @@
    "ts": 1797948133,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960113",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847167489",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797951735,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be between 52°F and 53°F on December 23?",
    "touched": 1
   },
   {
@@ -7498,19 +7253,6 @@
    "touched": 1
   },
   {
-   "id": "7960131",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141685894293730138627753440329824168507363884215840502636839723450452936961",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797955307,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Austin be between 68°F and 69°F on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7961125",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7550,19 +7292,6 @@
    "touched": 1
   },
   {
-   "id": "7960130",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141685894293730138627753440329824168507363884215840502636839723450452936705",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797958924,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Austin be between 66°F and 67°F on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7961141",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7573,32 +7302,6 @@
    "ts": 1797958924,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Denver be between 30°F and 31°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960124",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141685894293730138627753440329824168507363884215840502636839723450452935169",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797962528,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Austin be between 54°F and 55°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960137",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1123919228901960059130311236625805674401194222690479352405369058933421900801",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1797962528,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Houston be between 68°F and 69°F on December 23?",
    "touched": 1
   },
   {
@@ -7641,19 +7344,6 @@
    "touched": 1
   },
   {
-   "id": "7960117",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847168513",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1797984110,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be between 60°F and 61°F on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7961131",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7665,71 +7355,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Seattle be between 48°F and 49°F on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7960081",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1285229953698584174971746172847533805067840307980006410146720867857876386561",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797998508,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Dallas be between 56°F and 57°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960122",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141685894293730138627753440329824168507363884215840502636839723450452934657",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1797998508,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Austin be 51°F or below on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960123",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1141685894293730138627753440329824168507363884215840502636839723450452934913",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798002102,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Austin be between 52°F and 53°F on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7960140",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1123919228901960059130311236625805674401194222690479352405369058933421901569",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798002102,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Houston be between 74°F and 75°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7029471",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "830906787596583604053096373238421709899239059607444392231750311054671309444",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798002102,
-   "end_ts": 1798088340,
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 23, 2026?",
-   "touched": 0
   },
   {
    "id": "7978266",
@@ -9721,19 +9346,6 @@
    "touched": 1
   },
   {
-   "id": "7687810",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "965315004198592078205055392026943842061526797159398540270804522803646172673",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798034507,
-   "end_ts": 1798088340,
-   "q": "Will the next GPT Sol model (6.3+) be released on December 23, 2026?",
-   "touched": 1
-  },
-  {
    "id": "7978616",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10810,7 +10422,7 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Tel Aviv be 31°C or higher on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978830",
@@ -10823,7 +10435,7 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Moscow be 2°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978956",
@@ -10836,7 +10448,7 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Guangzhou be 23°C on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978960",
@@ -10849,7 +10461,7 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Qingdao be 1°C on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7980171",
@@ -10862,7 +10474,7 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Atlanta be between 58°F and 59°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7980219",
@@ -10875,7 +10487,7 @@
    "ts": 1798052529,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Houston be between 54°F and 55°F on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8012239",
@@ -10888,7 +10500,7 @@
    "ts": 1798052529,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be less than $3.3400 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882192",
@@ -10901,7 +10513,7 @@
    "ts": 1798052529,
    "end_ts": 1798131600,
    "q": "Will the price of Solana be above $55 on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7882196",
@@ -10914,7 +10526,7 @@
    "ts": 1798052529,
    "end_ts": 1798131600,
    "q": "Will the price of Solana be above $65 on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7913201",
@@ -10927,7 +10539,7 @@
    "ts": 1798052529,
    "end_ts": 1798137900,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $95 Week of December 21 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981925",
@@ -10940,7 +10552,7 @@
    "ts": 1798052529,
    "end_ts": 1798138800,
    "q": "Will it rain in New Orleans, LA on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981926",
@@ -10953,7 +10565,7 @@
    "ts": 1798052529,
    "end_ts": 1798138800,
    "q": "Will it rain in San Francisco, CA on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7981929",
@@ -10966,7 +10578,7 @@
    "ts": 1798052529,
    "end_ts": 1798138800,
    "q": "Will it rain in San Antonio, TX on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7982525",
@@ -12448,6 +12060,110 @@
    "ts": 1798095715,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $45 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8000655",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "510672407396862663964317227243702582996490368609922102088182107223233658880",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798102800,
+   "q": "Solana Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8000660",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "608950765903911964429319274900005703730979439127700249871331912044098093056",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798102800,
+   "q": "BNB Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8000684",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "466137753589537013635521982219714729007366855232946404363126945314869608448",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798102800,
+   "q": "Bitcoin Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8000685",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "667457059373515912390817838192212519994598078670692303731683453905104011264",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798102800,
+   "q": "Ethereum Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7882144",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "960662494522708026561804739290274211473844734996738035577047285983707399425",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798131600,
+   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7913169",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "476498779989371487992720434799394245010292842129765123448189190490097188865",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798137900,
+   "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913178",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "515367580629964719290071985028525044273331982698783058287086540719420080129",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798137900,
+   "q": "Will Gold (XAUUSD) hit (LOW) $3,550 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913192",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "739996751919318774768040336103376771316897817128868911251130644716815646721",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798099291,
+   "end_ts": 1798137900,
+   "q": "Will Silver (XAGUSD) hit (LOW) $40 Week of December 21 2026?",
    "touched": null
   }
  ]

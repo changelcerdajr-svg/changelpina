@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.3 de 28 | corridas: 332
-- Capital inicial: $1,000.00 | valor actual: $999.65 | P&L: $-0.35 (-0.03%)
-- Efectivo libre: $303.05 | en ordenes abiertas: $596.92 (12) | en posiciones: $99.48 (2)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.3 de 28 | corridas: 333
+- Capital inicial: $1,000.00 | valor actual: $999.68 | P&L: $-0.32 (-0.03%)
+- Efectivo libre: $302.88 | en ordenes abiertas: $547.35 (11) | en posiciones: $149.22 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 538 colocadas, 82 llenadas, 189 tocadas sin llenarse (sorteo 30%), 255 expiradas
+- Ordenes virtuales: 539 colocadas, 83 llenadas, 189 tocadas sin llenarse (sorteo 30%), 256 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,27 +28,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.90 | 99.3c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
+| $49.90 | 99.3c | 99.5c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
 | $49.58 | 99.2c | 99.5c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
+| $49.74 | 98.4c | 98.4c | deportes_ganador |  | C.J. Stroud: 2+ Touchdowns |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5649 | abiertas: 418 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5680 | abiertas: 395 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2680 | 99.01c | 99.07% | +0.06 pts | -0.30 a +0.42 | 25 |
-| clima_cierre | tocadas | 1429 | 98.75c | 98.32% | -0.43 pts | -1.09 a +0.24 | 24 |
-| cripto_cierre | todas | 2038 | 98.78c | 99.61% | +0.83 pts | +0.56 a +1.10 | 8 |
-| cripto_cierre | tocadas | 1466 | 98.66c | 99.45% | +0.79 pts | +0.41 a +1.17 | 8 |
+| clima_cierre | todas | 2709 | 99.00c | 99.08% | +0.07 pts | -0.28 a +0.43 | 25 |
+| clima_cierre | tocadas | 1451 | 98.74c | 98.35% | -0.40 pts | -1.05 a +0.26 | 24 |
+| cripto_cierre | todas | 2039 | 98.78c | 99.61% | +0.83 pts | +0.56 a +1.10 | 8 |
+| cripto_cierre | tocadas | 1467 | 98.66c | 99.45% | +0.79 pts | +0.42 a +1.17 | 8 |
 | deportes_ganador | todas | 341 | 98.39c | 99.41% | +1.02 pts | +0.21 a +1.84 | 2 |
 | deportes_ganador | tocadas | 248 | 98.24c | 99.60% | +1.35 pts | +0.55 a +2.15 | 1 |
-| otros_cierre | todas | 590 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
+| otros_cierre | todas | 591 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
 | otros_cierre | tocadas | 393 | 98.68c | 100.00% | +1.32 pts | +1.27 a +1.38 | 0 |
-| TOTAL | todas | 5649 | 98.87c | 99.38% | +0.51 pts | +0.30 a +0.71 | 35 |
-| TOTAL | tocadas | 3536 | 98.67c | 99.07% | +0.40 pts | +0.08 a +0.71 | 33 |
+| TOTAL | todas | 5680 | 98.87c | 99.38% | +0.51 pts | +0.31 a +0.72 | 35 |
+| TOTAL | tocadas | 3559 | 98.67c | 99.07% | +0.41 pts | +0.09 a +0.72 | 33 |
 
 Peores casos del registro sombra:
 

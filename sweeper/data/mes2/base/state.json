@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 371.6711,
+ "cash": 426.6131,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -195,31 +195,6 @@
  ],
  "positions": [
   {
-   "oid": "7960117-1798045279",
-   "id": "7960117",
-   "q": "Will the highest temperature in Chicago be between 60°F and 61°F on December 23?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1595663",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847168513",
-   "px": 0.961,
-   "tick": 0.001,
-   "mid": 0.961,
-   "bid": 0.953,
-   "ask": 0.969,
-   "shares": 54.942,
-   "cost": 52.7993,
-   "ts": 1798045279.027609,
-   "end_ts": 1798027200.0,
-   "hours": -5.02,
-   "liq": 2586,
-   "fill_ts": 1798048872.929115,
-   "mark": 0.989,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "8012242-1798081270",
    "id": "8012242",
    "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 24?",
@@ -240,7 +215,7 @@
    "hours": 11.98,
    "liq": 1046,
    "fill_ts": 1798084872.704179,
-   "mark": 0.9745,
+   "mark": 0.974,
    "stuck": false,
    "disputed": false
   },
@@ -290,7 +265,9 @@
    "hours": 11.98,
    "liq": 1420,
    "fill_ts": 1798095688.808949,
-   "mark": 0.992
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2643,6 +2620,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-24T06:01:13Z",
    "days": 0.08
+  },
+  {
+   "oid": "7960117-1798045279",
+   "id": "7960117",
+   "q": "Will the highest temperature in Chicago be between 60°F and 61°F on December 23?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1595663",
+   "side": 1,
+   "token": "1216921049840220426440150870077235069548748038230494595454113685645847168513",
+   "px": 0.961,
+   "tick": 0.001,
+   "mid": 0.961,
+   "bid": 0.953,
+   "ask": 0.969,
+   "shares": 54.942,
+   "cost": 52.7993,
+   "ts": 1798045279.027609,
+   "end_ts": 1798027200.0,
+   "hours": -5.02,
+   "liq": 2586,
+   "fill_ts": 1798048872.929115,
+   "mark": 0.989,
+   "stuck": false,
+   "disputed": false,
+   "payout": 54.942,
+   "pnl": 2.1427,
+   "result": 1.0,
+   "closed_ts": "2026-12-24T08:01:12Z",
+   "days": 0.58
   }
  ],
  "runs": [
@@ -6961,6 +6968,19 @@
    "placed": 0,
    "shadow_open": 148,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-24T08:01:31Z",
+   "equity": 1061.81,
+   "cash": 426.61,
+   "orders": 9,
+   "positions": 3,
+   "closed": 80,
+   "scanned": 5403,
+   "candidates": 89,
+   "placed": 0,
+   "shadow_open": 151,
+   "shadow_closed": 7
   }
  ],
  "halted": false,
@@ -7008,19 +7028,6 @@
    "ts": 1797742870,
    "end_ts": 1797829140,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 14 and December 20, 2",
-   "touched": 0
-  },
-  {
-   "id": "7029471",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "830906787596583604053096373238421709899239059607444392231750311054671309444",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798002074,
-   "end_ts": 1798088340,
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 23, 2026?",
    "touched": 0
   },
   {
@@ -7164,32 +7171,6 @@
    "ts": 1798027275,
    "end_ts": 1798135200,
    "q": "Montakhab Suez Petrojet vs. Modern SC: 1st Half O/U 3.5",
-   "touched": 1
-  },
-  {
-   "id": "7687810",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "965315004198592078205055392026943842061526797159398540270804522803646172673",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798034474,
-   "end_ts": 1798088340,
-   "q": "Will the next GPT Sol model (6.3+) be released on December 23, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7960117",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "1216921049840220426440150870077235069548748038230494595454113685645847168513",
-   "px": 0.961,
-   "tick": 0.001,
-   "ts": 1798045279,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Chicago be between 60°F and 61°F on December 23?",
    "touched": 1
   },
   {
@@ -7892,7 +7873,7 @@
    "ts": 1798052490,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be less than $3.3400 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882192",
@@ -7905,7 +7886,7 @@
    "ts": 1798052490,
    "end_ts": 1798131600,
    "q": "Will the price of Solana be above $55 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882196",
@@ -7918,7 +7899,7 @@
    "ts": 1798052490,
    "end_ts": 1798131600,
    "q": "Will the price of Solana be above $65 on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7901137",
@@ -7931,7 +7912,7 @@
    "ts": 1798052490,
    "end_ts": 1798135200,
    "q": "Raja Club Athletic vs. Wydad Athletic Club: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7901152",
@@ -7944,7 +7925,7 @@
    "ts": 1798052490,
    "end_ts": 1798135200,
    "q": "Raja Club Athletic vs. Wydad Athletic Club: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7913201",
@@ -7957,59 +7938,7 @@
    "ts": 1798052490,
    "end_ts": 1798137900,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $95 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7982525",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "765977510532666735946472425489403804392070639433193247182791372672302317569",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798056069,
-   "end_ts": 1798059600,
-   "q": "Will Apple (AAPL) close above $345 on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7982551",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "579453061270242427898075034949643876419959225348142873493647193570235383808",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798056069,
-   "end_ts": 1798059600,
-   "q": "Will Meta (META) close above $700 on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7982586",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "601338483100427131537799960269867837633049380074850692587818767709313695744",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798056069,
-   "end_ts": 1798059600,
-   "q": "USA500 ETF closes above $730 on December 23?",
-   "touched": null
-  },
-  {
-   "id": "8000646",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "633744258346315121010545062559743712052228187601707908032864108612392321025",
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798056069,
-   "end_ts": 1798088400,
-   "q": "Will Bitcoin dip to $45,000 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882168",
@@ -8022,7 +7951,7 @@
    "ts": 1798056069,
    "end_ts": 1798131600,
    "q": "Will the price of Bitcoin be above $44,000 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7882174",
@@ -8035,7 +7964,7 @@
    "ts": 1798056069,
    "end_ts": 1798131600,
    "q": "Will the price of Bitcoin be above $50,000 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7718521",
@@ -8048,7 +7977,7 @@
    "ts": 1798056069,
    "end_ts": 1798161300,
    "q": "Exact Margin: Tie",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7838064",
@@ -8061,7 +7990,7 @@
    "ts": 1798056069,
    "end_ts": 1798161300,
    "q": "Texans vs. Eagles: O/U 62.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000703",
@@ -8893,6 +8822,136 @@
    "ts": 1798095688,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $45 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8000655",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "510672407396862663964317227243702582996490368609922102088182107223233658880",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798102800,
+   "q": "Solana Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8000660",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "608950765903911964429319274900005703730979439127700249871331912044098093056",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798102800,
+   "q": "BNB Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8000684",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "466137753589537013635521982219714729007366855232946404363126945314869608448",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798102800,
+   "q": "Bitcoin Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8000685",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "667457059373515912390817838192212519994598078670692303731683453905104011264",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798102800,
+   "q": "Ethereum Up or Down - December 24, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "7882144",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "960662494522708026561804739290274211473844734996738035577047285983707399425",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798131600,
+   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7913169",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "476498779989371487992720434799394245010292842129765123448189190490097188865",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798137900,
+   "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913178",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "515367580629964719290071985028525044273331982698783058287086540719420080129",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798137900,
+   "q": "Will Gold (XAUUSD) hit (LOW) $3,550 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913192",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "739996751919318774768040336103376771316897817128868911251130644716815646721",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798137900,
+   "q": "Will Silver (XAGUSD) hit (LOW) $40 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7907174",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "747833532248109807221243515829557551989750096353874266524211158959616163841",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798203000,
+   "q": "Spread: Al Dhafra SSC (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7907190",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "690263190837349953970399935398847328797490101550885640588580881852878815233",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798099272,
+   "end_ts": 1798203000,
+   "q": "Al Jazira (UAE) vs. Al Dhafra SSC: O/U 7.5",
    "touched": null
   }
  ]
