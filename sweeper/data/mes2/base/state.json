@@ -4,27 +4,6 @@
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
-   "oid": "7894780-1798066877",
-   "id": "7894780",
-   "q": "Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 7.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1580490",
-   "side": 1,
-   "token": "599645277957659742667656858993166722571694330973214225629446688453676761089",
-   "px": 0.981,
-   "tick": 0.001,
-   "mid": 0.9815,
-   "bid": 0.974,
-   "ask": 0.989,
-   "shares": 53.9973,
-   "cost": 52.9714,
-   "ts": 1798066877.507685,
-   "end_ts": 1798116600.0,
-   "hours": 13.81,
-   "liq": 3004
-  },
-  {
    "oid": "7894766-1798070488",
    "id": "7894766",
    "q": "Spread: Khor Fakkan Club (-2.5)",
@@ -107,48 +86,6 @@
    "end_ts": 1798131600.0,
    "hours": 10.98,
    "liq": 20607
-  },
-  {
-   "oid": "7882137-1798106472",
-   "id": "7882137",
-   "q": "Will the price of Ethereum be above $1,300 on December 24?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1577841",
-   "side": 0,
-   "token": "512347749651072265717974807590394715017287742543945294864404727285879406592",
-   "px": 0.999,
-   "tick": 0.001,
-   "mid": 0.999,
-   "bid": 0.998,
-   "ask": 1,
-   "shares": 53.145,
-   "cost": 53.0919,
-   "ts": 1798106472.207829,
-   "end_ts": 1798131600.0,
-   "hours": 6.98,
-   "liq": 21953
-  },
-  {
-   "oid": "7882142-1798106472",
-   "id": "7882142",
-   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 24?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1577840",
-   "side": 1,
-   "token": "960662494522708026561804739290274211473844734996738035577047285983707399169",
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.997,
-   "ask": 0.998,
-   "shares": 53.2516,
-   "cost": 53.0919,
-   "ts": 1798106472.207829,
-   "end_ts": 1798131600.0,
-   "hours": 6.98,
-   "liq": 21322
   }
  ],
  "positions": [
@@ -276,6 +213,75 @@
    "mark": 0.983,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7894780-1798066877",
+   "id": "7894780",
+   "q": "Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 7.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1580490",
+   "side": 1,
+   "token": "599645277957659742667656858993166722571694330973214225629446688453676761089",
+   "px": 0.981,
+   "tick": 0.001,
+   "mid": 0.9815,
+   "bid": 0.974,
+   "ask": 0.989,
+   "shares": 53.9973,
+   "cost": 52.9714,
+   "ts": 1798066877.507685,
+   "end_ts": 1798116600.0,
+   "hours": 13.81,
+   "liq": 3004,
+   "fill_ts": 1798113679.602777,
+   "mark": 0.981
+  },
+  {
+   "oid": "7882137-1798106472",
+   "id": "7882137",
+   "q": "Will the price of Ethereum be above $1,300 on December 24?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1577841",
+   "side": 0,
+   "token": "512347749651072265717974807590394715017287742543945294864404727285879406592",
+   "px": 0.999,
+   "tick": 0.001,
+   "mid": 0.999,
+   "bid": 0.998,
+   "ask": 1,
+   "shares": 53.145,
+   "cost": 53.0919,
+   "ts": 1798106472.207829,
+   "end_ts": 1798131600.0,
+   "hours": 6.98,
+   "liq": 21953,
+   "fill_ts": 1798113679.602777,
+   "mark": 0.999
+  },
+  {
+   "oid": "7882142-1798106472",
+   "id": "7882142",
+   "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 24?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1577840",
+   "side": 1,
+   "token": "960662494522708026561804739290274211473844734996738035577047285983707399169",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 53.2516,
+   "cost": 53.0919,
+   "ts": 1798106472.207829,
+   "end_ts": 1798131600.0,
+   "hours": 6.98,
+   "liq": 21322,
+   "fill_ts": 1798113679.602777,
+   "mark": 0.997
   }
  ],
  "closed": [
@@ -7041,12 +7047,25 @@
    "placed": 0,
    "shadow_open": 180,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-24T12:01:49Z",
+   "equity": 1061.84,
+   "cash": 425.46,
+   "orders": 4,
+   "positions": 8,
+   "closed": 80,
+   "scanned": 5953,
+   "candidates": 81,
+   "placed": 0,
+   "shadow_open": 180,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
   "placed": 497,
-  "filled": 85,
+  "filled": 88,
   "expired": 198,
   "touched_not_filled": 207
  },
@@ -8128,7 +8147,7 @@
    "ts": 1798066877,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be between $3.3700 and $3.3799 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8009952",
@@ -8141,7 +8160,7 @@
    "ts": 1798067156,
    "end_ts": 1798113600,
    "q": "Spread: Lamphun Warriors FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8012240",
@@ -8154,7 +8173,7 @@
    "ts": 1798067156,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be between $3.3400 and $3.3499 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7913199",
@@ -8167,7 +8186,7 @@
    "ts": 1798067156,
    "end_ts": 1798137900,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $105 Week of December 21 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000724",

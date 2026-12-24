@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.4 de 28 | corridas: 337
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.5 de 28 | corridas: 338
 - Capital inicial: $1,000.00 | valor actual: $1,061.84 | P&L: $+61.84 (+6.18%)
-- Efectivo libre: $425.46 | en ordenes abiertas: $371.32 (7) | en posiciones: $265.25 (5)
+- Efectivo libre: $425.46 | en ordenes abiertas: $212.16 (4) | en posiciones: $424.41 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 497 colocadas, 85 llenadas, 207 tocadas sin llenarse (sorteo 30%), 198 expiradas
+- Ordenes virtuales: 497 colocadas, 88 llenadas, 207 tocadas sin llenarse (sorteo 30%), 198 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,9 +27,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
+| $52.97 | 98.1c | 98.1c | deportes_previo |  | Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 7.5 |
 | $53.06 | 97.8c | 97.4c | otros_cierre |  | Will the US national average gas price be between $3.3600 and $3.3699 on Decembe |
 | $52.97 | 98.5c | 98.2c | otros_cierre |  | Will the US national average gas price be less than $3.3400 on December 24? |
 | $53.06 | 99.6c | 99.6c | deportes_previo |  | El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5 |
+| $53.09 | 99.9c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 24? |
+| $53.09 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 24? |
 | $53.06 | 99.2c | 99.6c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
 | $53.09 | 98.3c | 98.3c | otros_cierre |  | Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of |
 
@@ -67,4 +70,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 80 operaciones cerradas en 13.4 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 80 operaciones cerradas en 13.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
