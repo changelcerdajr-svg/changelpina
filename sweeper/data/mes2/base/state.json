@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 269.2474,
+ "cash": 269.2554,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -193,27 +193,6 @@
    "liq": 1396
   },
   {
-   "oid": "7913159-1798142467",
-   "id": "7913159",
-   "q": "Will US Dollar Index (DXY) hit (HIGH) 107.00 Week of December 21 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1584211",
-   "side": 1,
-   "token": "817157442601174290617159650750727675339276921776970111810063144442960805889",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 54.3217,
-   "cost": 53.4526,
-   "ts": 1798142467.875504,
-   "end_ts": 1798149600.0,
-   "hours": 1.98,
-   "liq": 1084
-  },
-  {
    "oid": "7907695-1798142467",
    "id": "7907695",
    "q": "Tammara Thibeault vs. Melinda Watpool",
@@ -254,6 +233,27 @@
    "end_ts": 1798174799.999,
    "hours": 8.98,
    "liq": 13165
+  },
+  {
+   "oid": "7330444-1798146067",
+   "id": "7330444",
+   "q": "Will the Fear & Greed Index be between 66 and 75 on December 24?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1455776",
+   "side": 1,
+   "token": "19592457657975082676878122416205104342280852577041885141858285908400920936709",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.994,
+   "bid": 0.99,
+   "ask": 0.998,
+   "shares": 53.7672,
+   "cost": 53.4446,
+   "ts": 1798146067.174898,
+   "end_ts": 1798174740.0,
+   "hours": 7.96,
+   "liq": 1208
   }
  ],
  "positions": [
@@ -278,7 +278,9 @@
    "hours": 12.23,
    "liq": 5852,
    "fill_ts": 1798142467.875504,
-   "mark": 0.992
+   "mark": 0.9905,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7981115-1798128071",
@@ -301,7 +303,9 @@
    "hours": -4.02,
    "liq": 1403,
    "fill_ts": 1798142467.875504,
-   "mark": 0.958
+   "mark": 0.958,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7029474-1798138868",
@@ -324,7 +328,9 @@
    "hours": 9.96,
    "liq": 2621,
    "fill_ts": 1798142467.875504,
-   "mark": 0.996
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7518,14 +7524,27 @@
    "placed": 4,
    "shadow_open": 270,
    "shadow_closed": 10
+  },
+  {
+   "ts": "2026-12-24T21:01:32Z",
+   "equity": 1068.97,
+   "cash": 269.26,
+   "orders": 12,
+   "positions": 3,
+   "closed": 90,
+   "scanned": 5907,
+   "candidates": 99,
+   "placed": 1,
+   "shadow_open": 254,
+   "shadow_closed": 18
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 520,
+  "placed": 521,
   "filled": 93,
   "expired": 201,
-  "touched_not_filled": 214
+  "touched_not_filled": 215
  },
  "shadow": [
   {
@@ -7568,84 +7587,6 @@
    "touched": 0
   },
   {
-   "id": "7964103",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "629162362217862394165657798551741930079765991952209070302299227514139049985",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798027275,
-   "end_ts": 1798135200,
-   "q": "Ceramica Cleopatra Club vs. El Ahly SC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7964140",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "901656581989943489193725277223454083167743024180929423526897505876173651969",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798027275,
-   "end_ts": 1798135200,
-   "q": "Montakhab Suez Petrojet vs. Modern SC: O/U 6.5",
-   "touched": 1
-  },
-  {
-   "id": "7964147",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "666238460227593563763850888285913385209306704290920697793897032257722384385",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798027275,
-   "end_ts": 1798135200,
-   "q": "Montakhab Suez Petrojet vs. Modern SC: 1st Half O/U 3.5",
-   "touched": 1
-  },
-  {
-   "id": "7964139",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "797544175231440397384831304113905371735617040521708426258400169882948730881",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798048872,
-   "end_ts": 1798135200,
-   "q": "Montakhab Suez Petrojet vs. Modern SC: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7901137",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "737473996863259426707320390083290709469869391505613206124101177128066744321",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798052490,
-   "end_ts": 1798135200,
-   "q": "Raja Club Athletic vs. Wydad Athletic Club: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7901152",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "503054473909385195359540356299192844423260609298340955318661192788102610945",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798052490,
-   "end_ts": 1798135200,
-   "q": "Raja Club Athletic vs. Wydad Athletic Club: 1st Half O/U 3.5",
-   "touched": 0
-  },
-  {
    "id": "7718521",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7672,19 +7613,6 @@
    "touched": 1
   },
   {
-   "id": "7964126",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "651314324549336037578943020495953937725769584049489737825748306270881841153",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798070488,
-   "end_ts": 1798135200,
-   "q": "Spread: Montakhab Suez Petrojet (-2.5)",
-   "touched": 1
-  },
-  {
    "id": "7971016",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7708,45 +7636,6 @@
    "ts": 1798081270,
    "end_ts": 1798161300,
    "q": "2Q Spread: Eagles (-10.5)",
-   "touched": 1
-  },
-  {
-   "id": "7901115",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "568070968589379622017272236696993267883885775971930906422488567869746446337",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798088471,
-   "end_ts": 1798135200,
-   "q": "Spread: Wydad Athletic Club (-3.5)",
-   "touched": 0
-  },
-  {
-   "id": "7901135",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "643207620150994826730174440195646775196161673094562680422829984347437662209",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798088471,
-   "end_ts": 1798135200,
-   "q": "Raja Club Athletic vs. Wydad Athletic Club: O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "7964129",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "684040328648920310757382415929508527666613038136916264882399889651188891649",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798088471,
-   "end_ts": 1798135200,
-   "q": "Spread: Modern SC (-3.5)",
    "touched": 1
   },
   {
@@ -8075,110 +7964,6 @@
    "touched": 1
   },
   {
-   "id": "8000655",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "510672407396862663964317227243702582996490368609922102088182107223233658880",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798102800,
-   "q": "Solana Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8000660",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "608950765903911964429319274900005703730979439127700249871331912044098093056",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798102800,
-   "q": "BNB Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8000684",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "466137753589537013635521982219714729007366855232946404363126945314869608448",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798102800,
-   "q": "Bitcoin Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8000685",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "667457059373515912390817838192212519994598078670692303731683453905104011264",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798102800,
-   "q": "Ethereum Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7882144",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "960662494522708026561804739290274211473844734996738035577047285983707399425",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798131600,
-   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7913169",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "476498779989371487992720434799394245010292842129765123448189190490097188865",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798137900,
-   "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7913178",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "515367580629964719290071985028525044273331982698783058287086540719420080129",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798137900,
-   "q": "Will Gold (XAUUSD) hit (LOW) $3,550 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7913192",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "739996751919318774768040336103376771316897817128868911251130644716815646721",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798099272,
-   "end_ts": 1798137900,
-   "q": "Will Silver (XAGUSD) hit (LOW) $40 Week of December 21 2026?",
-   "touched": null
-  },
-  {
    "id": "7907174",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -8189,7 +7974,7 @@
    "ts": 1798099272,
    "end_ts": 1798203000,
    "q": "Spread: Al Dhafra SSC (-1.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7907190",
@@ -8202,7 +7987,7 @@
    "ts": 1798099272,
    "end_ts": 1798203000,
    "q": "Al Jazira (UAE) vs. Al Dhafra SSC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8012241",
@@ -11036,6 +10821,32 @@
    "ts": 1798142467,
    "end_ts": 1798174800,
    "q": "Will Bitcoin reach $51,000 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7885832",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "589360713043413695672722805432375216685867292019032162404724036295083425792",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798146067,
+   "end_ts": 1798174799,
+   "q": "Yokasta Valle vs. Brook Sibrian",
+   "touched": null
+  },
+  {
+   "id": "8023532",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1070231753863563888134876639291757461083013605004295632067596650990620640257",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798146067,
+   "end_ts": 1798210800,
+   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 25?",
    "touched": null
   }
  ]

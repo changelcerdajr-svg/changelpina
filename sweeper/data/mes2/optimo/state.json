@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 205.1353,
+ "cash": 205.1391,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -193,27 +193,6 @@
    "liq": 6388
   },
   {
-   "oid": "7913159-1798142487",
-   "id": "7913159",
-   "q": "Will US Dollar Index (DXY) hit (HIGH) 107.00 Week of December 21 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1584211",
-   "side": 1,
-   "token": "817157442601174290617159650750727675339276921776970111810063144442960805889",
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.97,
-   "ask": 0.999,
-   "shares": 50.9025,
-   "cost": 50.088,
-   "ts": 1798142487.597708,
-   "end_ts": 1798149600.0,
-   "hours": 1.98,
-   "liq": 1084
-  },
-  {
    "oid": "7907695-1798142487",
    "id": "7907695",
    "q": "Tammara Thibeault vs. Melinda Watpool",
@@ -235,7 +214,7 @@
    "liq": 49959
   },
   {
-   "oid": "8001205-1798142487",
+   "oid": "8001205-1798146093",
    "id": "8001205",
    "q": "Will the highest temperature in Paris be 11°C on December 25?",
    "cat": "clima",
@@ -243,17 +222,17 @@
    "event": "1605667",
    "side": 1,
    "token": "1338474599614079262742072420969081666294058049460778649406442154705712841985",
-   "px": 0.997,
+   "px": 0.996,
    "tick": 0.001,
-   "mid": 0.997,
-   "bid": 0.995,
-   "ask": 0.999,
-   "shares": 50.2387,
-   "cost": 50.088,
-   "ts": 1798142487.597708,
+   "mid": 0.996,
+   "bid": 0.994,
+   "ask": 0.998,
+   "shares": 50.2854,
+   "cost": 50.0842,
+   "ts": 1798146093.545319,
    "end_ts": 1798200000.0,
-   "hours": 15.98,
-   "liq": 1900
+   "hours": 14.97,
+   "liq": 1952
   }
  ],
  "positions": [
@@ -328,7 +307,9 @@
    "hours": 10.22,
    "liq": 5210,
    "fill_ts": 1798142487.597708,
-   "mark": 0.992
+   "mark": 0.9905,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "7029474-1798138888",
@@ -351,7 +332,32 @@
    "hours": 9.96,
    "liq": 2621,
    "fill_ts": 1798142487.597708,
-   "mark": 0.996
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7913159-1798142487",
+   "id": "7913159",
+   "q": "Will US Dollar Index (DXY) hit (HIGH) 107.00 Week of December 21 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1584211",
+   "side": 1,
+   "token": "817157442601174290617159650750727675339276921776970111810063144442960805889",
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.97,
+   "ask": 0.999,
+   "shares": 50.9025,
+   "cost": 50.088,
+   "ts": 1798142487.597708,
+   "end_ts": 1798149600.0,
+   "hours": 1.98,
+   "liq": 1084,
+   "fill_ts": 1798146093.545319,
+   "mark": 0.984
   }
  ],
  "closed": [
@@ -7337,14 +7343,27 @@
    "placed": 3,
    "shadow_open": 652,
    "shadow_closed": 16
+  },
+  {
+   "ts": "2026-12-24T21:01:56Z",
+   "equity": 1001.68,
+   "cash": 205.14,
+   "orders": 11,
+   "positions": 5,
+   "closed": 83,
+   "scanned": 5907,
+   "candidates": 232,
+   "placed": 1,
+   "shadow_open": 650,
+   "shadow_closed": 8
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 563,
-  "filled": 87,
+  "placed": 564,
+  "filled": 88,
   "expired": 266,
-  "touched_not_filled": 198
+  "touched_not_filled": 199
  },
  "shadow": [
   {
@@ -9816,110 +9835,6 @@
    "end_ts": 1798174800,
    "q": "Will Solana dip to $45 on December 24?",
    "touched": 1
-  },
-  {
-   "id": "8000655",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "510672407396862663964317227243702582996490368609922102088182107223233658880",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798102800,
-   "q": "Solana Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8000660",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "608950765903911964429319274900005703730979439127700249871331912044098093056",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798102800,
-   "q": "BNB Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8000684",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "466137753589537013635521982219714729007366855232946404363126945314869608448",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798102800,
-   "q": "Bitcoin Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8000685",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "667457059373515912390817838192212519994598078670692303731683453905104011264",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798102800,
-   "q": "Ethereum Up or Down - December 24, 12:00AM-4:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "7882144",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "960662494522708026561804739290274211473844734996738035577047285983707399425",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798131600,
-   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7913169",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "476498779989371487992720434799394245010292842129765123448189190490097188865",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798137900,
-   "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7913178",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "515367580629964719290071985028525044273331982698783058287086540719420080129",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798137900,
-   "q": "Will Gold (XAUUSD) hit (LOW) $3,550 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7913192",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "739996751919318774768040336103376771316897817128868911251130644716815646721",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798099291,
-   "end_ts": 1798137900,
-   "q": "Will Silver (XAGUSD) hit (LOW) $40 Week of December 21 2026?",
-   "touched": null
   },
   {
    "id": "8012241",
@@ -15821,6 +15736,84 @@
    "ts": 1798142487,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7885832",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 0,
+   "token": "589360713043413695672722805432375216685867292019032162404724036295083425792",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798146093,
+   "end_ts": 1798174799,
+   "q": "Yokasta Valle vs. Brook Sibrian",
+   "touched": null
+  },
+  {
+   "id": "8001419",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1293334475992200569300118427338788714836201939569847463113601544922037487873",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798146093,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Beijing be 0°C on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8001510",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1002296086062212079892732187910313421322232231152896974766276621384997143297",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798146093,
+   "end_ts": 1798200000,
+   "q": "Will the lowest temperature in London be 10°C on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8005939",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1285233966187001950475086853039921778880450876558588013643181445805884048129",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798146093,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8005984",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1161386617150787460141863861061792831708725987933509099100385990858913088513",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798146093,
+   "end_ts": 1798200000,
+   "q": "Will the highest temperature in Mexico City be 17°C on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8023532",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1070231753863563888134876639291757461083013605004295632067596650990620640257",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798146093,
+   "end_ts": 1798210800,
+   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 25?",
    "touched": null
   }
  ]
