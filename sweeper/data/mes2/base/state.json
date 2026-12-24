@@ -109,27 +109,6 @@
    "liq": 20607
   },
   {
-   "oid": "7912974-1798102874",
-   "id": "7912974",
-   "q": "Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of Dec 21 – Dec 25?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1584197",
-   "side": 1,
-   "token": "1312562571905165897602125161695061424017205980850164989491878757990026707713",
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.9835,
-   "bid": 0.969,
-   "ask": 0.998,
-   "shares": 54.0073,
-   "cost": 53.0892,
-   "ts": 1798102874.443218,
-   "end_ts": 1798135200.0,
-   "hours": 8.98,
-   "liq": 1251
-  },
-  {
    "oid": "7882137-1798106472",
    "id": "7882137",
    "q": "Will the price of Ethereum be above $1,300 on December 24?",
@@ -269,7 +248,32 @@
    "hours": 11.98,
    "liq": 7559,
    "fill_ts": 1798106472.207829,
-   "mark": 0.996
+   "mark": 0.996,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7912974-1798102874",
+   "id": "7912974",
+   "q": "Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of Dec 21 – Dec 25?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1584197",
+   "side": 1,
+   "token": "1312562571905165897602125161695061424017205980850164989491878757990026707713",
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.969,
+   "ask": 0.998,
+   "shares": 54.0073,
+   "cost": 53.0892,
+   "ts": 1798102874.443218,
+   "end_ts": 1798135200.0,
+   "hours": 8.98,
+   "liq": 1251,
+   "fill_ts": 1798108924.634287,
+   "mark": 0.983
   }
  ],
  "closed": [
@@ -7009,12 +7013,25 @@
    "placed": 2,
    "shadow_open": 170,
    "shadow_closed": 4
+  },
+  {
+   "ts": "2026-12-24T10:42:31Z",
+   "equity": 1061.84,
+   "cash": 425.46,
+   "orders": 7,
+   "positions": 5,
+   "closed": 80,
+   "scanned": 5731,
+   "candidates": 97,
+   "placed": 0,
+   "shadow_open": 176,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
   "placed": 497,
-  "filled": 84,
+  "filled": 85,
   "expired": 198,
   "touched_not_filled": 207
  },
@@ -9227,6 +9244,84 @@
    "ts": 1798106472,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $55 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7985586",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "764146619123388518692400292970778435862162334361087293140664553968746102784",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798108924,
+   "end_ts": 1798131600,
+   "q": "XRP Up or Down on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7973558",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "826414590046571453086773520058953314723033293079293397022665496297339879425",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798108924,
+   "end_ts": 1798161300,
+   "q": "Makai Lemon: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "7907176",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "868529362813636069437098398042103037389374881670856130424167577030729138177",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798108924,
+   "end_ts": 1798203000,
+   "q": "Spread: Al Dhafra SSC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7907152",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "761516197207552025512911130263430664735018230676154026227613306181453348865",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798108924,
+   "end_ts": 1798212900,
+   "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7907153",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "821224002433920397498270184812633281384152295522624823398240459661695254529",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798108924,
+   "end_ts": 1798212900,
+   "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7907154",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "630462964783098661886798712423128299870658158511953495940270069076681818113",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798108924,
+   "end_ts": 1798212900,
+   "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 8.5",
    "touched": null
   }
  ]

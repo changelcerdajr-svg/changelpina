@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.4 de 28 | corridas: 335
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.4 de 28 | corridas: 336
 - Capital inicial: $1,000.00 | valor actual: $1,061.84 | P&L: $+61.84 (+6.18%)
-- Efectivo libre: $425.46 | en ordenes abiertas: $424.41 (8) | en posiciones: $212.16 (4)
+- Efectivo libre: $425.46 | en ordenes abiertas: $371.32 (7) | en posiciones: $265.25 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 497 colocadas, 84 llenadas, 207 tocadas sin llenarse (sorteo 30%), 198 expiradas
+- Ordenes virtuales: 497 colocadas, 85 llenadas, 207 tocadas sin llenarse (sorteo 30%), 198 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,12 +31,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $52.97 | 98.5c | 98.2c | otros_cierre |  | Will the US national average gas price be less than $3.3400 on December 24? |
 | $53.06 | 99.6c | 99.6c | deportes_previo |  | El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5 |
 | $53.06 | 99.2c | 99.6c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
+| $53.09 | 98.3c | 98.3c | otros_cierre |  | Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5207 | abiertas: 170 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5207 | abiertas: 176 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
