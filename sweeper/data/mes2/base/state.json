@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 215.8068,
+ "cash": 269.2554,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -233,27 +233,6 @@
    "end_ts": 1798174740.0,
    "hours": 7.96,
    "liq": 1208
-  },
-  {
-   "oid": "7980160-1798149668",
-   "id": "7980160",
-   "q": "Will the highest temperature in Dallas be between 44°F and 45°F on December 24?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1600782",
-   "side": 0,
-   "token": "1320007212383875915156474200469286385519151728830538776965469059522968420864",
-   "px": 0.967,
-   "tick": 0.001,
-   "mid": 0.9675,
-   "bid": 0.961,
-   "ask": 0.974,
-   "shares": 55.2726,
-   "cost": 53.4486,
-   "ts": 1798149668.761702,
-   "end_ts": 1798113600.0,
-   "hours": -10.02,
-   "liq": 1894
   }
  ],
  "positions": [
@@ -353,7 +332,9 @@
    "hours": -4.02,
    "liq": 1043,
    "fill_ts": 1798149668.761702,
-   "mark": 0.969
+   "mark": 0.969,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7573,6 +7554,19 @@
    "placed": 1,
    "shadow_open": 253,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-24T23:01:01Z",
+   "equity": 1068.97,
+   "cash": 269.26,
+   "orders": 11,
+   "positions": 4,
+   "closed": 90,
+   "scanned": 6035,
+   "candidates": 102,
+   "placed": 0,
+   "shadow_open": 261,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
@@ -7580,7 +7574,7 @@
   "placed": 522,
   "filled": 94,
   "expired": 201,
-  "touched_not_filled": 215
+  "touched_not_filled": 216
  },
  "shadow": [
   {
@@ -8195,71 +8189,6 @@
    "touched": 1
   },
   {
-   "id": "7882143",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "461097922539947252276625156860674162497790782207468963235259872439970037760",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798106472,
-   "end_ts": 1798131600,
-   "q": "Will the price of Ethereum be above $1,500 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7882167",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1128626348231332610480129482638300592490222480977143434517584084805403804929",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798106472,
-   "end_ts": 1798131600,
-   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7882179",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "801013438810476185631503850505508386545890801929384880493446144004424990721",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798106472,
-   "end_ts": 1798131600,
-   "q": "Will the price of Bitcoin be above $56,000 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7913123",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "731352209060943409937293129516629554131249180076012900101990847601719640065",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798106472,
-   "end_ts": 1798135200,
-   "q": "Will SpaceX (SPCX) hit (LOW) $145 Week of December 21 2026?",
-   "touched": null
-  },
-  {
-   "id": "7964089",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "726722967442783152543392085785109305131871180054695693080315227595725602817",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798106472,
-   "end_ts": 1798135200,
-   "q": "Spread: Ceramica Cleopatra Club (-2.5)",
-   "touched": null
-  },
-  {
    "id": "8019837",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -8270,20 +8199,7 @@
    "ts": 1798106472,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $55 on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7985586",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "764146619123388518692400292970778435862162334361087293140664553968746102784",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798108924,
-   "end_ts": 1798131600,
-   "q": "XRP Up or Down on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7973558",
@@ -8296,7 +8212,7 @@
    "ts": 1798108924,
    "end_ts": 1798161300,
    "q": "Makai Lemon: 2+ Touchdowns",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7907176",
@@ -8309,7 +8225,7 @@
    "ts": 1798108924,
    "end_ts": 1798203000,
    "q": "Spread: Al Dhafra SSC (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7907152",
@@ -8322,7 +8238,7 @@
    "ts": 1798108924,
    "end_ts": 1798212900,
    "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7907153",
@@ -8335,7 +8251,7 @@
    "ts": 1798108924,
    "end_ts": 1798212900,
    "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7907154",
@@ -8348,7 +8264,7 @@
    "ts": 1798108924,
    "end_ts": 1798212900,
    "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8007148",
@@ -10870,6 +10786,188 @@
    "ts": 1798149668,
    "end_ts": 1798228800,
    "q": "Spread: Fath Union Sport (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7988637",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "507736284445244190811171321982445041000593128741300135346194025633607057408",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Space Force\" during his Christmas Eve calls to service members?",
+   "touched": null
+  },
+  {
+   "id": "7988646",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "832048501410142470053189455886185070404789632399671006434670208018859163648",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Blockade\" during his Christmas Eve calls to service members?",
+   "touched": null
+  },
+  {
+   "id": "7988648",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "754150806944320040372635370067454641818962655027455684993498314206796054529",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Santa Claus\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988650",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "481469701706280117487729614202556096703690312488510598563581683217104633856",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Love\" 4+ times during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988651",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "776261793925868140233924967156947017803574700323752686219670471816471642112",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Epic Fury\" or \"Midnight Hammer\" during his Christmas Eve calls to service ",
+   "touched": null
+  },
+  {
+   "id": "7988652",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "898898368551415610942007841050801134956705649400560280457565300424731262976",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Country\" 3+ times during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988655",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "653279200181559515725448298236175964207976111786322867697610689879488856064",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Chimney\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988657",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "652067443709030555940315914493502708673904326735995618720467224175136735233",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Tariff\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988659",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "638166423569977947761844298840459824621948184562087677478454567358588518400",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Cuba\" or \"Cuban\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988661",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "845089099039725621881303101946649287142061729287628566495080046765044400129",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Landslide\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988662",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "817084938904023924013108741542716055269044759392492537886964266931257868289",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"IQ\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "7988663",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "732843679745908050461470154913555796813226411315880099681502203099773665281",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174740,
+   "q": "Will Trump say \"Norway\" or \"Slovakia\" during his NORAD Santa calls?",
+   "touched": null
+  },
+  {
+   "id": "8019847",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "556206460582584816652408488758122411386921524132347895489803600587741200385",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798174800,
+   "q": "Will XRP dip to $0.75 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7979787",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "637992780395874113060377153425167087955610355439206384072200173955214999553",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798153234,
+   "end_ts": 1798255800,
+   "q": "Spread: Warriors (-23.5)",
    "touched": null
   }
  ]
