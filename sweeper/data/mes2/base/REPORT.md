@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.8 de 28 | corridas: 346
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.8 de 28 | corridas: 347
 - Capital inicial: $1,000.00 | valor actual: $1,069.05 | P&L: $+69.05 (+6.91%)
-- Efectivo libre: $269.25 | en ordenes abiertas: $799.80 (15) | en posiciones: $0.00 (0)
+- Efectivo libre: $269.25 | en ordenes abiertas: $640.04 (12) | en posiciones: $159.76 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 516 colocadas, 90 llenadas, 210 tocadas sin llenarse (sorteo 30%), 201 expiradas
+- Ordenes virtuales: 520 colocadas, 93 llenadas, 214 tocadas sin llenarse (sorteo 30%), 201 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -23,24 +23,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | P&L | Precio | Pago | Regla | Mercado |
 |---|---|---|---|---|
 
+## Posiciones abiertas
+
+| Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
+|---|---|---|---|---|---|
+| $53.22 | 95.8c | 95.8c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
+| $53.09 | 99.2c | 99.2c | deportes_previo |  | Exact Margin: Tie |
+| $53.45 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
+
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5291 | abiertas: 274 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5301 | abiertas: 270 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1945 | 98.76c | 99.59% | +0.83 pts | +0.54 a +1.11 | 8 |
+| cripto_cierre | todas | 1946 | 98.76c | 99.59% | +0.83 pts | +0.55 a +1.11 | 8 |
 | cripto_cierre | tocadas | 1414 | 98.64c | 99.43% | +0.79 pts | +0.40 a +1.19 | 8 |
 | deportes_previo | todas | 2690 | 98.09c | 98.53% | +0.44 pts | -0.01 a +0.89 | 41 |
 | deportes_previo | tocadas | 2268 | 98.00c | 98.30% | +0.30 pts | -0.22 a +0.83 | 40 |
-| otros_cierre | todas | 614 | 98.86c | 99.84% | +0.98 pts | +0.65 a +1.30 | 1 |
-| otros_cierre | tocadas | 409 | 98.68c | 99.76% | +1.08 pts | +0.60 a +1.56 | 1 |
+| otros_cierre | todas | 623 | 98.86c | 99.84% | +0.98 pts | +0.66 a +1.30 | 1 |
+| otros_cierre | tocadas | 418 | 98.68c | 99.76% | +1.08 pts | +0.61 a +1.56 | 1 |
 | post_fin_95_97 | todas | 42 | 96.18c | 100.00% | +3.82 pts | +3.64 a +4.00 | 0 |
 | post_fin_95_97 | tocadas | 33 | 96.21c | 100.00% | +3.79 pts | +3.59 a +3.99 | 0 |
-| TOTAL | todas | 5291 | 98.41c | 99.08% | +0.67 pts | +0.42 a +0.92 | 50 |
-| TOTAL | tocadas | 4124 | 98.27c | 98.85% | +0.58 pts | +0.25 a +0.90 | 49 |
+| TOTAL | todas | 5301 | 98.41c | 99.09% | +0.67 pts | +0.42 a +0.93 | 50 |
+| TOTAL | tocadas | 4133 | 98.27c | 98.85% | +0.58 pts | +0.26 a +0.90 | 49 |
 
 Peores casos del registro sombra:
 
