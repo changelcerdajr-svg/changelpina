@@ -273,7 +273,9 @@
    "hours": 8.98,
    "liq": 1251,
    "fill_ts": 1798108924.634287,
-   "mark": 0.983
+   "mark": 0.983,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7026,6 +7028,19 @@
    "placed": 0,
    "shadow_open": 176,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-24T11:01:49Z",
+   "equity": 1061.84,
+   "cash": 425.46,
+   "orders": 7,
+   "positions": 5,
+   "closed": 80,
+   "scanned": 5751,
+   "candidates": 98,
+   "placed": 0,
+   "shadow_open": 180,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -7165,19 +7180,6 @@
    "end_ts": 1798126500,
    "q": "Sharjah FC vs. Al Ain FC: O/U 8.5",
    "touched": 0
-  },
-  {
-   "id": "7944142",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "467936248912675436310222564126123060530443820964717526728084737041901813761",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798027275,
-   "end_ts": 1798101000,
-   "q": "Spread: Arema FC (-2.5)",
-   "touched": 1
   },
   {
    "id": "7964103",
@@ -9322,6 +9324,71 @@
    "ts": 1798108924,
    "end_ts": 1798212900,
    "q": "Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8007148",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "657887188229397752569177387130057410435475454383935190227062774029619298305",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798110076,
+   "end_ts": 1798110300,
+   "q": "Ethereum Up or Down - December 24, 6:00AM-6:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7978480",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "579198830356651267680046691647460317650934631100853320890060537469301948417",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798110076,
+   "end_ts": 1798218000,
+   "q": "Spread: Knicks (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "7978493",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "820229172289277028600342033097741145921695210662084449875702490142913593345",
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798110076,
+   "end_ts": 1798218000,
+   "q": "Spread: Knicks (-22.5)",
+   "touched": null
+  },
+  {
+   "id": "7978502",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "859965536560909720067250301130143756536290920319153437726732603678233985025",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798110076,
+   "end_ts": 1798218000,
+   "q": "Spread: Knicks (-24.5)",
+   "touched": null
+  },
+  {
+   "id": "7979204",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "731515356508063955929396884527542732397655082610248353343597081746976276481",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798110076,
+   "end_ts": 1798218000,
+   "q": "Spread: Knicks (-26.5)",
    "touched": null
   }
  ]
