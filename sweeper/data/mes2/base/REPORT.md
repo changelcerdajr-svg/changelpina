@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.5 de 28 | corridas: 338
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.5 de 28 | corridas: 339
 - Capital inicial: $1,000.00 | valor actual: $1,061.84 | P&L: $+61.84 (+6.18%)
-- Efectivo libre: $425.46 | en ordenes abiertas: $212.16 (4) | en posiciones: $424.41 (8)
+- Efectivo libre: $425.43 | en ordenes abiertas: $159.22 (3) | en posiciones: $477.38 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 497 colocadas, 88 llenadas, 207 tocadas sin llenarse (sorteo 30%), 198 expiradas
+- Ordenes virtuales: 498 colocadas, 89 llenadas, 207 tocadas sin llenarse (sorteo 30%), 199 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,6 +28,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $52.97 | 98.1c | 98.1c | deportes_previo |  | Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 7.5 |
+| $52.97 | 97.5c | 97.5c | deportes_previo |  | Spread: Khor Fakkan Club (-2.5) |
 | $53.06 | 97.8c | 97.4c | otros_cierre |  | Will the US national average gas price be between $3.3600 and $3.3699 on Decembe |
 | $52.97 | 98.5c | 98.2c | otros_cierre |  | Will the US national average gas price be less than $3.3400 on December 24? |
 | $53.06 | 99.6c | 99.6c | deportes_previo |  | El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5 |
@@ -40,20 +41,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5208 | abiertas: 180 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5209 | abiertas: 184 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1888 | 98.75c | 99.58% | +0.83 pts | +0.53 a +1.12 | 8 |
-| cripto_cierre | tocadas | 1387 | 98.63c | 99.42% | +0.79 pts | +0.39 a +1.19 | 8 |
+| cripto_cierre | todas | 1889 | 98.75c | 99.58% | +0.83 pts | +0.53 a +1.12 | 8 |
+| cripto_cierre | tocadas | 1388 | 98.63c | 99.42% | +0.79 pts | +0.39 a +1.19 | 8 |
 | deportes_previo | todas | 2675 | 98.09c | 98.52% | +0.43 pts | -0.02 a +0.88 | 41 |
 | deportes_previo | tocadas | 2255 | 98.00c | 98.29% | +0.29 pts | -0.23 a +0.82 | 40 |
 | otros_cierre | todas | 604 | 98.86c | 99.83% | +0.97 pts | +0.64 a +1.30 | 1 |
 | otros_cierre | tocadas | 400 | 98.68c | 99.75% | +1.07 pts | +0.58 a +1.56 | 1 |
 | post_fin_95_97 | todas | 41 | 96.21c | 100.00% | +3.79 pts | +3.61 a +3.96 | 0 |
 | post_fin_95_97 | tocadas | 32 | 96.25c | 100.00% | +3.75 pts | +3.56 a +3.94 | 0 |
-| TOTAL | todas | 5208 | 98.41c | 99.07% | +0.66 pts | +0.40 a +0.92 | 50 |
-| TOTAL | tocadas | 4074 | 98.27c | 98.83% | +0.57 pts | +0.24 a +0.89 | 49 |
+| TOTAL | todas | 5209 | 98.41c | 99.07% | +0.66 pts | +0.40 a +0.92 | 50 |
+| TOTAL | tocadas | 4075 | 98.27c | 98.83% | +0.57 pts | +0.24 a +0.89 | 49 |
 
 Peores casos del registro sombra:
 
