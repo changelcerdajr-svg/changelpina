@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.7 de 28 | corridas: 344
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.7 de 28 | corridas: 345
 - Capital inicial: $1,000.00 | valor actual: $1,066.84 | P&L: $+66.84 (+6.68%)
-- Efectivo libre: $268.70 | en ordenes abiertas: $638.71 (12) | en posiciones: $159.22 (3)
+- Efectivo libre: $268.42 | en ordenes abiertas: $585.65 (11) | en posiciones: $212.56 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 509 colocadas, 89 llenadas, 208 tocadas sin llenarse (sorteo 30%), 200 expiradas
+- Ordenes virtuales: 510 colocadas, 90 llenadas, 208 tocadas sin llenarse (sorteo 30%), 201 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,12 +30,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $53.06 | 99.6c | 99.6c | deportes_previo |  | El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5 |
 | $53.06 | 99.2c | 99.6c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
 | $53.09 | 98.3c | 98.3c | otros_cierre |  | Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of |
+| $53.34 | 98.4c | 98.4c | otros_cierre |  | Will Apple (AAPL) close at $335-$340 on the final day of trading of the week of  |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5276 | abiertas: 271 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5277 | abiertas: 274 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -43,11 +44,11 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 1414 | 98.64c | 99.43% | +0.79 pts | +0.40 a +1.19 | 8 |
 | deportes_previo | todas | 2680 | 98.09c | 98.53% | +0.43 pts | -0.02 a +0.88 | 41 |
 | deportes_previo | tocadas | 2259 | 98.00c | 98.30% | +0.30 pts | -0.23 a +0.83 | 40 |
-| otros_cierre | todas | 609 | 98.86c | 99.84% | +0.98 pts | +0.65 a +1.30 | 1 |
+| otros_cierre | todas | 610 | 98.86c | 99.84% | +0.97 pts | +0.65 a +1.30 | 1 |
 | otros_cierre | tocadas | 405 | 98.67c | 99.75% | +1.08 pts | +0.59 a +1.57 | 1 |
 | post_fin_95_97 | todas | 42 | 96.18c | 100.00% | +3.82 pts | +3.64 a +4.00 | 0 |
 | post_fin_95_97 | tocadas | 33 | 96.21c | 100.00% | +3.79 pts | +3.59 a +3.99 | 0 |
-| TOTAL | todas | 5276 | 98.41c | 99.08% | +0.67 pts | +0.41 a +0.92 | 50 |
+| TOTAL | todas | 5277 | 98.41c | 99.08% | +0.67 pts | +0.41 a +0.92 | 50 |
 | TOTAL | tocadas | 4111 | 98.27c | 98.84% | +0.57 pts | +0.25 a +0.90 | 49 |
 
 Peores casos del registro sombra:
