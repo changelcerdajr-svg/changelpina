@@ -261,7 +261,9 @@
    "hours": 11.98,
    "liq": 1046,
    "fill_ts": 1798084872.704179,
-   "mark": 0.978
+   "mark": 0.973,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "8000642-1798082548",
@@ -284,7 +286,9 @@
    "hours": 1.63,
    "liq": 44151,
    "fill_ts": 1798084872.704179,
-   "mark": 0.997
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -6886,6 +6890,19 @@
    "placed": 0,
    "shadow_open": 189,
    "shadow_closed": 23
+  },
+  {
+   "ts": "2026-12-24T05:01:29Z",
+   "equity": 1060.99,
+   "cash": 371.77,
+   "orders": 10,
+   "positions": 3,
+   "closed": 78,
+   "scanned": 5749,
+   "candidates": 77,
+   "placed": 0,
+   "shadow_open": 190,
+   "shadow_closed": 12
   }
  ],
  "halted": false,
@@ -6962,32 +6979,6 @@
    "touched": 1
   },
   {
-   "id": "7994908",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "785185708156181192529774889499960672135177051818716330510566873866421927937",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797998480,
-   "end_ts": 1798077600,
-   "q": "Spread: Pacers (-23.5)",
-   "touched": 1
-  },
-  {
-   "id": "7994910",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "517780426234158992653091446587193840546356298219282494539944112524011503617",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1797998480,
-   "end_ts": 1798077600,
-   "q": "Spread: Suns (-28.5)",
-   "touched": 1
-  },
-  {
    "id": "7994911",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7024,19 +7015,6 @@
    "ts": 1798002074,
    "end_ts": 1798088400,
    "q": "Will Bitcoin reach $51,000 on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7995048",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "575725546936843090582164566123771306530123584876602242927348662704625680385",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798005672,
-   "end_ts": 1798077600,
-   "q": "Spread: Pacers (-25.5)",
    "touched": 1
   },
   {
@@ -7729,123 +7707,6 @@
    "touched": 0
   },
   {
-   "id": "7866407",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1126105072594496097966027258578782443143950905304863352082593423282300519937",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798045200,
-   "q": "Will the price of Solana be between $60 and $70 on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7966458",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "721496986149553478399412551142017989791145690039040869106125130526313414656",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798045200,
-   "q": "Bitcoin Up or Down on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7966460",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "572246248711083475553553742798504972198221041217508181623419787160796004352",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798045200,
-   "q": "Ethereum Up or Down on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7982508",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "558139603817472837142223784910337277172383679526925509306095577853283270657",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798045200,
-   "q": "Ethereum Up or Down - December 23, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "7982547",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "567538926303123013110764825694329471546323985126897214558975562408406286337",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798059600,
-   "q": "Will Google (GOOGL) close above $295 on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7992965",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "566822065433978487568069804542369626084485272520118902984114885705362046977",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798070400,
-   "q": "Spread: Dayton Flyers (-36.5)",
-   "touched": null
-  },
-  {
-   "id": "7992967",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "456005541707977117392211410403906122705821748409738411045156803351983161345",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798070400,
-   "q": "Spread: Dayton Flyers (-39.5)",
-   "touched": null
-  },
-  {
-   "id": "7993810",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "620968089844745834608153137545752892791490391256089167398434380471668310017",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798072200,
-   "q": "Spread: Rockets (-29.5)",
-   "touched": null
-  },
-  {
-   "id": "7997602",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "781750432856844911636670565591442240150547332744695562767628163840959578113",
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798041675,
-   "end_ts": 1798072200,
-   "q": "Spread: Knicks (-32.5)",
-   "touched": null
-  },
-  {
    "id": "8000184",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7856,7 +7717,7 @@
    "ts": 1798041675,
    "end_ts": 1798081200,
    "q": "Spread: Kings (-18.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000219",
@@ -7869,7 +7730,7 @@
    "ts": 1798041675,
    "end_ts": 1798081200,
    "q": "Spread: Mavericks (-33.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000641",
@@ -7882,7 +7743,7 @@
    "ts": 1798041675,
    "end_ts": 1798088400,
    "q": "Will Bitcoin reach $50,000 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000690",
@@ -7895,7 +7756,7 @@
    "ts": 1798041675,
    "end_ts": 1798088400,
    "q": "Will Ethereum reach $1,600 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7958053",
@@ -9351,6 +9212,175 @@
    "ts": 1798084872,
    "end_ts": 1798126500,
    "q": "Sharjah FC vs. Al Ain FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7736269",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "token": "534788201574368609964325854839625513293930363286680822623840008085453144065",
+   "px": 0.95,
+   "tick": 0.01,
+   "ts": 1798088471,
+   "end_ts": 1798077600,
+   "q": "Liberty vs. New Mexico: O/U 54.5",
+   "touched": null
+  },
+  {
+   "id": "7964163",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "528795191454134091368887192057722544026105021927297926436151905358987657217",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798124400,
+   "q": "Spread: El Ittihad SC El Iskandary (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7964166",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "479114031093550987270625909352730056810833627715617526966452657723782725633",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798124400,
+   "q": "Spread: ZED FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7901115",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "568070968589379622017272236696993267883885775971930906422488567869746446337",
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798135200,
+   "q": "Spread: Wydad Athletic Club (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7901135",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "643207620150994826730174440195646775196161673094562680422829984347437662209",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798135200,
+   "q": "Raja Club Athletic vs. Wydad Athletic Club: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7912623",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "662240892697487021306202911633867499265448110098391844396069744521731112961",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798135200,
+   "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7912974",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1312562571905165897602125161695061424017205980850164989491878757990026707713",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798135200,
+   "q": "Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of Dec 21 – ",
+   "touched": null
+  },
+  {
+   "id": "7913193",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "811366336198401627488328866920782430245108183716354988012439176828692725761",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798137900,
+   "q": "Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913194",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "748594027073676553793787657057981572746618978249527978259967680426532667393",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798137900,
+   "q": "Will Silver (XAGUSD) hit (LOW) $38 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7964129",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "684040328648920310757382415929508527666613038136916264882399889651188891649",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798135200,
+   "q": "Spread: Modern SC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7029474",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "81188524867918031239105542475964997734933237270479885702004734155611450255160",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798174740,
+   "q": "Will the next Gemini Carbon model (4.1+) be released on December 24, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7330445",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "55614832731388493356882728084144535865957916521126438500098248225410274244409",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798174740,
+   "q": "Will the Fear & Greed Index be 76 or above on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7586433",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "645182764203549828134954840045158057121834476837806603283446133251658219521",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798088471,
+   "end_ts": 1798174740,
+   "q": "UN Security Council formally recommends a Secretary-General by December 24?",
    "touched": null
   }
  ]
