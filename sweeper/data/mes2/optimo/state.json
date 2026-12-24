@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 303.0512,
+ "cash": 303.045,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -235,25 +235,25 @@
    "liq": 3175
   },
   {
-   "oid": "7912868-1798092093",
-   "id": "7912868",
-   "q": "Will NVIDIA (NVDA) hit (LOW) $128 Week of December 21 2026?",
+   "oid": "8012239-1798095715",
+   "id": "8012239",
+   "q": "Will the US national average gas price be less than $3.3400 on December 24?",
    "cat": "otros",
    "rule": "otros_cierre",
-   "event": "1584188",
+   "event": "1607615",
    "side": 1,
-   "token": "610565964327048997067572995798526880583738543065210460899613502235675197441",
-   "px": 0.985,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401572865",
+   "px": 0.982,
    "tick": 0.001,
-   "mid": 0.9855,
-   "bid": 0.973,
-   "ask": 0.998,
-   "shares": 50.7376,
-   "cost": 49.9765,
-   "ts": 1798092093.95982,
-   "end_ts": 1798135200.0,
-   "hours": 11.97,
-   "liq": 1192
+   "mid": 0.982,
+   "bid": 0.974,
+   "ask": 0.99,
+   "shares": 50.8989,
+   "cost": 49.9827,
+   "ts": 1798095715.630065,
+   "end_ts": 1798124400.0,
+   "hours": 7.97,
+   "liq": 1557
   }
  ],
  "positions": [
@@ -278,7 +278,7 @@
    "hours": 10.97,
    "liq": 1022,
    "fill_ts": 1798077701.039914,
-   "mark": 0.9945,
+   "mark": 0.994,
    "stuck": false,
    "disputed": false
   },
@@ -303,7 +303,9 @@
    "hours": 12.98,
    "liq": 1280,
    "fill_ts": 1798092093.95982,
-   "mark": 0.992
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -6991,14 +6993,27 @@
    "placed": 1,
    "shadow_open": 430,
    "shadow_closed": 50
+  },
+  {
+   "ts": "2026-12-24T07:02:21Z",
+   "equity": 999.65,
+   "cash": 303.05,
+   "orders": 12,
+   "positions": 2,
+   "closed": 80,
+   "scanned": 5465,
+   "candidates": 69,
+   "placed": 1,
+   "shadow_open": 418,
+   "shadow_closed": 17
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 537,
+  "placed": 538,
   "filled": 82,
   "expired": 255,
-  "touched_not_filled": 188
+  "touched_not_filled": 189
  },
  "shadow": [
   {
@@ -7026,19 +7041,6 @@
    "end_ts": 1797829140,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 14 and December 20, 2",
    "touched": 0
-  },
-  {
-   "id": "7960023",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1267015454783125770354525319865961139296440084536572814869283711900582937601",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in New York City be between 58°F and 59°F on December 23?",
-   "touched": 1
   },
   {
    "id": "7960078",
@@ -7078,84 +7080,6 @@
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Dallas be between 68°F and 69°F on December 23?",
    "touched": 1
-  },
-  {
-   "id": "7960089",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1354285675180996290091642638766201921938823926430971077928481804914643697665",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Atlanta be 57°F or below on December 23?",
-   "touched": 0
-  },
-  {
-   "id": "7960090",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1354285675180996290091642638766201921938823926430971077928481804914643697921",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Atlanta be between 58°F and 59°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960098",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1354285675180996290091642638766201921938823926430971077928481804914643699969",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Atlanta be between 74°F and 75°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960103",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1039879157193858315706505533440901736863847071293661401065296944198169133825",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Miami be between 78°F and 79°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960106",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1039879157193858315706505533440901736863847071293661401065296944198169134593",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Miami be between 84°F and 85°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960107",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1039879157193858315706505533440901736863847071293661401065296944198169134849",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797940930,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Miami be between 86°F and 87°F on December 23?",
-   "touched": 0
   },
   {
    "id": "7960111",
@@ -7353,45 +7277,6 @@
    "touched": 0
   },
   {
-   "id": "7960021",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1267015454783125770354525319865961139296440084536572814869283711900582937089",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in New York City be between 54°F and 55°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960022",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1267015454783125770354525319865961139296440084536572814869283711900582937345",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in New York City be between 56°F and 57°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960027",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1267015454783125770354525319865961139296440084536572814869283711900582938625",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in New York City be between 66°F and 67°F on December 23?",
-   "touched": 0
-  },
-  {
    "id": "7960079",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7415,32 +7300,6 @@
    "ts": 1797944525,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960091",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1354285675180996290091642638766201921938823926430971077928481804914643698177",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Atlanta be between 60°F and 61°F on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960097",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1354285675180996290091642638766201921938823926430971077928481804914643699713",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1797944525,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Atlanta be between 72°F and 73°F on December 23?",
    "touched": 1
   },
   {
@@ -7639,19 +7498,6 @@
    "touched": 1
   },
   {
-   "id": "7960096",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1354285675180996290091642638766201921938823926430971077928481804914643699457",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1797955307,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in Atlanta be between 70°F and 71°F on December 23?",
-   "touched": 1
-  },
-  {
    "id": "7960131",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -7844,19 +7690,6 @@
    "ts": 1797998508,
    "end_ts": 1798027200,
    "q": "Will the highest temperature in Austin be 51°F or below on December 23?",
-   "touched": 1
-  },
-  {
-   "id": "7960026",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1267015454783125770354525319865961139296440084536572814869283711900582938369",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798002102,
-   "end_ts": 1798027200,
-   "q": "Will the highest temperature in New York City be between 64°F and 65°F on December 23?",
    "touched": 1
   },
   {
@@ -10941,45 +10774,6 @@
    "touched": 0
   },
   {
-   "id": "7982531",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "631715967602390035147739726755943639679922235527307749249746559596660523008",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798048898,
-   "end_ts": 1798059600,
-   "q": "NVIDIA (NVDA) Up or Down on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7982560",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "850172074349975401384421794586936995956871672908720881875331283360398966784",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798048898,
-   "end_ts": 1798059600,
-   "q": "Will Tesla (TSLA) close above $370 on December 23?",
-   "touched": null
-  },
-  {
-   "id": "7982594",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "687184216091215987385500593080087977400524585617769942130313556302665613313",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798048898,
-   "end_ts": 1798063200,
-   "q": "WTI Crude Oil (WTI) closes above $89 on December 23?",
-   "touched": null
-  },
-  {
    "id": "7980105",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10990,7 +10784,7 @@
    "ts": 1798048898,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in New York City be between 60°F and 61°F on December 24?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7882142",
@@ -11003,7 +10797,7 @@
    "ts": 1798048898,
    "end_ts": 1798131600,
    "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7978678",
@@ -12589,6 +12383,71 @@
    "ts": 1798092093,
    "end_ts": 1798174800,
    "q": "Will Solana dip to $35 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8003748",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "630169285135793073503668057493890046823675398883884777602320701522897272832",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798095715,
+   "end_ts": 1798095900,
+   "q": "XRP Up or Down - December 24, 2:00AM-2:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "8019797",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "717087830931016851213777962507636553911112861389552748666788692743451312129",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798095715,
+   "end_ts": 1798174800,
+   "q": "Will Ethereum reach $1,700 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019809",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "756420158446276593618232605092768312079550996708288230385353721100466388993",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798095715,
+   "end_ts": 1798174800,
+   "q": "Will Ethereum dip to $1,400 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019831",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "471091654693698091425069704181912227693207396395961582225788104634888355841",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798095715,
+   "end_ts": 1798174800,
+   "q": "Will Solana reach $80 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019839",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "894409153070964900220289336991369491753144181494208240744859606948291543041",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798095715,
+   "end_ts": 1798174800,
+   "q": "Will Solana dip to $45 on December 24?",
    "touched": null
   }
  ]

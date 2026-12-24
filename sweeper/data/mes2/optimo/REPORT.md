@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.2 de 28 | corridas: 331
-- Capital inicial: $1,000.00 | valor actual: $999.53 | P&L: $-0.47 (-0.05%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.3 de 28 | corridas: 332
+- Capital inicial: $1,000.00 | valor actual: $999.65 | P&L: $-0.35 (-0.03%)
 - Efectivo libre: $303.05 | en ordenes abiertas: $596.92 (12) | en posiciones: $99.48 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 537 colocadas, 82 llenadas, 188 tocadas sin llenarse (sorteo 30%), 255 expiradas
+- Ordenes virtuales: 538 colocadas, 82 llenadas, 189 tocadas sin llenarse (sorteo 30%), 255 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,27 +28,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.90 | 99.3c | 99.5c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
-| $49.58 | 99.2c | 99.2c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
+| $49.90 | 99.3c | 99.4c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
+| $49.58 | 99.2c | 99.5c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5632 | abiertas: 430 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5649 | abiertas: 418 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2666 | 99.01c | 99.06% | +0.05 pts | -0.31 a +0.42 | 25 |
-| clima_cierre | tocadas | 1418 | 98.75c | 98.31% | -0.44 pts | -1.11 a +0.23 | 24 |
-| cripto_cierre | todas | 2037 | 98.78c | 99.61% | +0.83 pts | +0.56 a +1.10 | 8 |
-| cripto_cierre | tocadas | 1465 | 98.66c | 99.45% | +0.79 pts | +0.41 a +1.17 | 8 |
+| clima_cierre | todas | 2680 | 99.01c | 99.07% | +0.06 pts | -0.30 a +0.42 | 25 |
+| clima_cierre | tocadas | 1429 | 98.75c | 98.32% | -0.43 pts | -1.09 a +0.24 | 24 |
+| cripto_cierre | todas | 2038 | 98.78c | 99.61% | +0.83 pts | +0.56 a +1.10 | 8 |
+| cripto_cierre | tocadas | 1466 | 98.66c | 99.45% | +0.79 pts | +0.41 a +1.17 | 8 |
 | deportes_ganador | todas | 341 | 98.39c | 99.41% | +1.02 pts | +0.21 a +1.84 | 2 |
 | deportes_ganador | tocadas | 248 | 98.24c | 99.60% | +1.35 pts | +0.55 a +2.15 | 1 |
-| otros_cierre | todas | 588 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
-| otros_cierre | tocadas | 391 | 98.68c | 100.00% | +1.32 pts | +1.27 a +1.38 | 0 |
-| TOTAL | todas | 5632 | 98.87c | 99.38% | +0.51 pts | +0.30 a +0.71 | 35 |
-| TOTAL | tocadas | 3522 | 98.67c | 99.06% | +0.39 pts | +0.08 a +0.71 | 33 |
+| otros_cierre | todas | 590 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
+| otros_cierre | tocadas | 393 | 98.68c | 100.00% | +1.32 pts | +1.27 a +1.38 | 0 |
+| TOTAL | todas | 5649 | 98.87c | 99.38% | +0.51 pts | +0.30 a +0.71 | 35 |
+| TOTAL | tocadas | 3536 | 98.67c | 99.07% | +0.40 pts | +0.08 a +0.71 | 33 |
 
 Peores casos del registro sombra:
 
@@ -65,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 80 operaciones cerradas en 13.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 80 operaciones cerradas en 13.3 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
