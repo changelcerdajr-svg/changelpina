@@ -214,7 +214,7 @@
    "hours": 13.81,
    "liq": 3004,
    "fill_ts": 1798113679.602777,
-   "mark": 0.981,
+   "mark": 0.9865,
    "stuck": false,
    "disputed": false
   },
@@ -239,7 +239,7 @@
    "hours": 6.98,
    "liq": 21953,
    "fill_ts": 1798113679.602777,
-   "mark": 0.9985,
+   "mark": 0.9995,
    "stuck": false,
    "disputed": false
   },
@@ -264,7 +264,7 @@
    "hours": 6.98,
    "liq": 21322,
    "fill_ts": 1798113679.602777,
-   "mark": 0.997,
+   "mark": 0.998,
    "stuck": false,
    "disputed": false
   },
@@ -289,7 +289,9 @@
    "hours": 12.81,
    "liq": 3038,
    "fill_ts": 1798117277.168228,
-   "mark": 0.975
+   "mark": 0.993,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7081,6 +7083,19 @@
    "placed": 1,
    "shadow_open": 184,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-24T14:01:30Z",
+   "equity": 1063.22,
+   "cash": 425.43,
+   "orders": 3,
+   "positions": 9,
+   "closed": 80,
+   "scanned": 5987,
+   "candidates": 86,
+   "placed": 0,
+   "shadow_open": 188,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
@@ -8233,7 +8248,7 @@
    "ts": 1798077666,
    "end_ts": 1798124400,
    "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7971016",
@@ -8246,7 +8261,7 @@
    "ts": 1798077666,
    "end_ts": 1798161300,
    "q": "C.J. Stroud: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000645",
@@ -9481,6 +9496,58 @@
    "ts": 1798117277,
    "end_ts": 1798131600,
    "q": "Bitcoin Up or Down on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7985587",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "883633558847050990230706803454646742570192920478031380570444939169200340992",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798120872,
+   "end_ts": 1798131600,
+   "q": "Solana Up or Down on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7913159",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "817157442601174290617159650750727675339276921776970111810063144442960805889",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798120872,
+   "end_ts": 1798136100,
+   "q": "Will US Dollar Index (DXY) hit (HIGH) 107.00 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913173",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "823346380675648713748153571403488672353653710584594258177908193093752979457",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798120872,
+   "end_ts": 1798137900,
+   "q": "Will Gold (XAUUSD) hit (HIGH) $3,800 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7913174",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "667258772992486768378085186582364607043982299118057462930071799353105711105",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798120872,
+   "end_ts": 1798137900,
+   "q": "Will Gold (XAUUSD) hit (HIGH) $3,750 Week of December 21 2026?",
    "touched": null
   }
  ]

@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.5 de 28 | corridas: 339
-- Capital inicial: $1,000.00 | valor actual: $994.43 | P&L: $-5.57 (-0.56%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.6 de 28 | corridas: 340
+- Capital inicial: $1,000.00 | valor actual: $1,000.19 | P&L: $+0.19 (+0.02%)
 - Efectivo libre: $257.28 | en ordenes abiertas: $496.33 (10) | en posiciones: $245.84 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 544 colocadas, 85 llenadas, 190 tocadas sin llenarse (sorteo 30%), 259 expiradas
@@ -28,17 +28,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
+| $49.90 | 99.3c | 99.7c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
 | $49.58 | 99.2c | 99.6c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
-| $46.63 | 98.7c | 99.1c | otros_cierre |  | Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 21 2026? |
-| $49.98 | 98.4c | 87.5c | clima_cierre |  | Will it rain in San Francisco, CA on December 23? |
+| $46.63 | 98.7c | 99.2c | otros_cierre |  | Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 21 2026? |
+| $49.98 | 98.4c | 98.5c | clima_cierre |  | Will it rain in San Francisco, CA on December 23? |
 | $49.74 | 98.4c | 98.5c | deportes_ganador |  | C.J. Stroud: 2+ Touchdowns |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5718 | abiertas: 565 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5718 | abiertas: 584 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -68,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 80 operaciones cerradas en 13.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 80 operaciones cerradas en 13.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

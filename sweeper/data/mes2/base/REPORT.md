@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.5 de 28 | corridas: 339
-- Capital inicial: $1,000.00 | valor actual: $1,061.84 | P&L: $+61.84 (+6.18%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 13.6 de 28 | corridas: 340
+- Capital inicial: $1,000.00 | valor actual: $1,063.22 | P&L: $+63.22 (+6.32%)
 - Efectivo libre: $425.43 | en ordenes abiertas: $159.22 (3) | en posiciones: $477.38 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 498 colocadas, 89 llenadas, 207 tocadas sin llenarse (sorteo 30%), 199 expiradas
@@ -27,13 +27,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $52.97 | 98.1c | 98.1c | deportes_previo |  | Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 7.5 |
-| $52.97 | 97.5c | 97.5c | deportes_previo |  | Spread: Khor Fakkan Club (-2.5) |
+| $52.97 | 98.1c | 98.7c | deportes_previo |  | Al-Nasr Dubai CSC vs. Khor Fakkan Club: O/U 7.5 |
+| $52.97 | 97.5c | 99.3c | deportes_previo |  | Spread: Khor Fakkan Club (-2.5) |
 | $53.06 | 97.8c | 97.4c | otros_cierre |  | Will the US national average gas price be between $3.3600 and $3.3699 on Decembe |
 | $52.97 | 98.5c | 98.2c | otros_cierre |  | Will the US national average gas price be less than $3.3400 on December 24? |
 | $53.06 | 99.6c | 99.6c | deportes_previo |  | El Ittihad SC El Iskandary vs. ZED FC: O/U 6.5 |
-| $53.09 | 99.9c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 24? |
-| $53.09 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 24? |
+| $53.09 | 99.9c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 24? |
+| $53.09 | 99.7c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 24? |
 | $53.06 | 99.2c | 99.6c | otros_cierre |  | Will Microsoft Corporation (MSFT) hit (HIGH) $480 Week of December 21 2026? |
 | $53.09 | 98.3c | 98.3c | otros_cierre |  | Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of |
 
@@ -41,7 +41,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5209 | abiertas: 184 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5209 | abiertas: 188 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -71,4 +71,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 80 operaciones cerradas en 13.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 80 operaciones cerradas en 13.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
