@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 426.6131,
+ "cash": 426.0971,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7029471-1798059671",
-   "id": "7029471",
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 23, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1383747",
-   "side": 1,
-   "token": "830906787596583604053096373238421709899239059607444392231750311054671309444",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 52.6786,
-   "cost": 52.5732,
-   "ts": 1798059671.209333,
-   "end_ts": 1798088340.0,
-   "hours": 7.96,
-   "liq": 2070
-  },
   {
    "oid": "7994041-1798063267",
    "id": "7994041",
@@ -191,6 +170,27 @@
    "end_ts": 1798131600.0,
    "hours": 10.98,
    "liq": 20607
+  },
+  {
+   "oid": "7912974-1798102874",
+   "id": "7912974",
+   "q": "Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of Dec 21 – Dec 25?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1584197",
+   "side": 1,
+   "token": "1312562571905165897602125161695061424017205980850164989491878757990026707713",
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.969,
+   "ask": 0.998,
+   "shares": 54.0073,
+   "cost": 53.0892,
+   "ts": 1798102874.443218,
+   "end_ts": 1798135200.0,
+   "hours": 8.98,
+   "liq": 1251
   }
  ],
  "positions": [
@@ -265,7 +265,7 @@
    "hours": 11.98,
    "liq": 1420,
    "fill_ts": 1798095688.808949,
-   "mark": 0.995,
+   "mark": 0.9945,
    "stuck": false,
    "disputed": false
   }
@@ -6981,13 +6981,26 @@
    "placed": 0,
    "shadow_open": 151,
    "shadow_closed": 7
+  },
+  {
+   "ts": "2026-12-24T09:01:36Z",
+   "equity": 1061.78,
+   "cash": 426.1,
+   "orders": 9,
+   "positions": 3,
+   "closed": 80,
+   "scanned": 5427,
+   "candidates": 95,
+   "placed": 1,
+   "shadow_open": 168,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 494,
+  "placed": 495,
   "filled": 83,
-  "expired": 195,
+  "expired": 196,
   "touched_not_filled": 207
  },
  "shadow": [
@@ -7993,19 +8006,6 @@
    "touched": 1
   },
   {
-   "id": "8000703",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "465759210036434196697460402917136779855869921093669071037250961775806906369",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798059671,
-   "end_ts": 1798088400,
-   "q": "Will Ethereum dip to $1,450 on December 23?",
-   "touched": null
-  },
-  {
    "id": "8008600",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -8016,7 +8016,7 @@
    "ts": 1798059671,
    "end_ts": 1798146000,
    "q": "Will Apple (AAPL) close above $330 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8008611",
@@ -8029,7 +8029,7 @@
    "ts": 1798059671,
    "end_ts": 1798146000,
    "q": "Will Microsoft (MSFT) close above $480 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8008618",
@@ -8042,7 +8042,7 @@
    "ts": 1798059671,
    "end_ts": 1798146000,
    "q": "Will Amazon (AMZN) close above $285 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8008644",
@@ -8055,7 +8055,7 @@
    "ts": 1798059671,
    "end_ts": 1798146000,
    "q": "Will NVIDIA (NVDA) close above $125 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8008646",
@@ -8068,7 +8068,7 @@
    "ts": 1798059671,
    "end_ts": 1798146000,
    "q": "Will NVIDIA (NVDA) close above $130 on December 24?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7712780",
@@ -8952,6 +8952,240 @@
    "ts": 1798099272,
    "end_ts": 1798203000,
    "q": "Al Jazira (UAE) vs. Al Dhafra SSC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8012241",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573376",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798124400,
+   "q": "Will the US national average gas price be between $3.3500 and $3.3599 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7882170",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "697412465306093537243322007567599412814117670796050382156261345064046821376",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798131600,
+   "q": "Will the price of Bitcoin be above $46,000 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7901139",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "530644962661554892067638904508271936455088860026086686477373144782520451073",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798135200,
+   "q": "Raja Club Athletic vs. Wydad Athletic Club: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7913080",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "667736716439645529120251581022552841590546342433376658645321724896206651393",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798135200,
+   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $720 Week of December 21 2026?",
+   "touched": null
+  },
+  {
+   "id": "7985583",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "784724365301273667388923359859626105230003910768577598192051193325985726464",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798131600,
+   "q": "Ethereum Up or Down on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019736",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "806458571637492130762025270088473023752236685666260932627170099182736244737",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will Bitcoin dip to $45,000 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019807",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "551613492943686757356463630645007619505877826511589878858327183652592549889",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will Ethereum dip to $1,450 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019833",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "780024162323333500895358956663080196152061257944747261736318033438699421697",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will Solana reach $75 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019834",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "519381492246590749129460479640433720475694450897774718846363063035545780225",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will Solana reach $70 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019838",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "605047891911278162633192895803513246040731319076895387914228365980896067585",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will Solana dip to $50 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019842",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "869914255625574915490777636530849318003977567925159646191972341903756623873",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP reach $1.00 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019843",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "717681916561312296063742321197429794534206738546866383335486611298935898113",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP reach $0.95 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019844",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "671211098291650564119140265754113181150176579111293816084569160436808679425",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP reach $0.90 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019848",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "814797447608742833485611614229848738535503580307763328594877864962624061441",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP dip to $0.70 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019849",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "492486095369919599911336941012295517022277612221326289730821993183733350401",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP dip to $0.65 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019850",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "472006482061345864361397211257577541507160337288588475244208022649317621761",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP dip to $0.60 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "8019851",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "521379386913536483898790169483175432760446909227292607137547307141130354689",
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798174800,
+   "q": "Will XRP dip to $0.55 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7907191",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "493877529379327171127431236808382805832688744374256602636250485897258074113",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798102874,
+   "end_ts": 1798203000,
+   "q": "Al Jazira (UAE) vs. Al Dhafra SSC: O/U 8.5",
    "touched": null
   }
  ]
