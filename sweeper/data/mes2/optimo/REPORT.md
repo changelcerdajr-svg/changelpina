@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.0 de 28 | corridas: 325
-- Capital inicial: $1,000.00 | valor actual: $998.10 | P&L: $-1.90 (-0.19%)
-- Efectivo libre: $350.06 | en ordenes abiertas: $598.23 (12) | en posiciones: $49.78 (1)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 13.1 de 28 | corridas: 326
+- Capital inicial: $1,000.00 | valor actual: $994.72 | P&L: $-5.28 (-0.53%)
+- Efectivo libre: $301.17 | en ordenes abiertas: $597.22 (12) | en posiciones: $99.69 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 522 colocadas, 80 llenadas, 179 tocadas sin llenarse (sorteo 30%), 251 expiradas
+- Ordenes virtuales: 526 colocadas, 81 llenadas, 181 tocadas sin llenarse (sorteo 30%), 252 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,13 +28,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.78 | 97.3c | 97.4c | deportes_ganador |  | Idaho Vandals vs. Arizona State Sun Devils |
+| $49.78 | 97.3c | 90.8c | deportes_ganador |  | Idaho Vandals vs. Arizona State Sun Devils |
+| $49.90 | 99.3c | 99.3c | clima_cierre |  | Will the highest temperature in Warsaw be 7°C on December 24? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5542 | abiertas: 466 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 5542 | abiertas: 476 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -64,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 79 operaciones cerradas en 13.0 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 79 operaciones cerradas en 13.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

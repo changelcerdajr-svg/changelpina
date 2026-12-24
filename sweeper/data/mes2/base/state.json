@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 373.0383,
+ "cash": 372.6933,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7359666-1798030875",
-   "id": "7359666",
-   "q": "Will Core PCE YoY be 3.0% or less in November?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1460858",
-   "side": 1,
-   "token": "41703841570847668792695183182503635678678139227583088274147788758175738332333",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.994,
-   "ask": 0.995,
-   "shares": 53.0365,
-   "cost": 52.7182,
-   "ts": 1798030875.649626,
-   "end_ts": 1798032600.0,
-   "hours": 0.48,
-   "liq": 1294
-  },
   {
    "oid": "7866368-1798034474",
    "id": "7866368",
@@ -254,6 +233,27 @@
    "end_ts": 1798124400.0,
    "hours": 13.98,
    "liq": 5737
+  },
+  {
+   "oid": "8012242-1798077666",
+   "id": "8012242",
+   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 24?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1607615",
+   "side": 1,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573633",
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.982,
+   "bid": 0.974,
+   "ask": 0.99,
+   "shares": 54.0358,
+   "cost": 53.0632,
+   "ts": 1798077666.507822,
+   "end_ts": 1798124400.0,
+   "hours": 12.98,
+   "liq": 1170
   }
  ],
  "positions": [
@@ -6830,13 +6830,26 @@
    "placed": 1,
    "shadow_open": 236,
    "shadow_closed": 2
+  },
+  {
+   "ts": "2026-12-24T02:01:40Z",
+   "equity": 1061.26,
+   "cash": 372.69,
+   "orders": 12,
+   "positions": 1,
+   "closed": 78,
+   "scanned": 8273,
+   "candidates": 82,
+   "placed": 1,
+   "shadow_open": 237,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 487,
+  "placed": 488,
   "filled": 79,
-  "expired": 191,
+  "expired": 192,
   "touched_not_filled": 205
  },
  "shadow": [
@@ -8102,19 +8115,6 @@
    "touched": 1
   },
   {
-   "id": "7990630",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "672823259327180248442541624081576807239168065021073824608289592884439547905",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798030875,
-   "end_ts": 1798057800,
-   "q": "Spread: New Mexico Lobos (-24.5)",
-   "touched": null
-  },
-  {
    "id": "7998674",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -8125,7 +8125,7 @@
    "ts": 1798030875,
    "end_ts": 1798074000,
    "q": "Raptors vs. Grizzlies: O/U 251.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7999471",
@@ -8138,7 +8138,7 @@
    "ts": 1798030875,
    "end_ts": 1798074000,
    "q": "Spread: Thunder (-26.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8000725",
@@ -8151,7 +8151,7 @@
    "ts": 1798030875,
    "end_ts": 1798088400,
    "q": "Will XRP dip to $0.70 on December 23?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7990737",
@@ -9906,6 +9906,32 @@
    "ts": 1798070488,
    "end_ts": 1798135200,
    "q": "Spread: Montakhab Suez Petrojet (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8012242",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1198255519579591936509141045293254310470333710842996995011971730022401573633",
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798077666,
+   "end_ts": 1798124400,
+   "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 24?",
+   "touched": null
+  },
+  {
+   "id": "7971016",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "897065296395701097880665147811037888383169891381413230334018589429447262209",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798077666,
+   "end_ts": 1798161300,
+   "q": "C.J. Stroud: 2+ Touchdowns",
    "touched": null
   }
  ]
