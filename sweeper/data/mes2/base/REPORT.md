@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.2 de 28 | corridas: 356
-- Capital inicial: $1,000.00 | valor actual: $1,065.89 | P&L: $+65.89 (+6.59%)
-- Efectivo libre: $321.87 | en ordenes abiertas: $534.20 (10) | en posiciones: $212.98 (4)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.2 de 28 | corridas: 357
+- Capital inicial: $1,000.00 | valor actual: $1,069.59 | P&L: $+69.59 (+6.96%)
+- Efectivo libre: $321.89 | en ordenes abiertas: $587.71 (11) | en posiciones: $159.89 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 525 colocadas, 94 llenadas, 218 tocadas sin llenarse (sorteo 30%), 203 expiradas
+- Ordenes virtuales: 527 colocadas, 94 llenadas, 219 tocadas sin llenarse (sorteo 30%), 203 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 30 | 99.00c | 100.00% | 88.6-100.0% | +1.00 pts | $+15.61 | 0.20 |
-| deportes_previo | 32 | 98.07c | 100.00% | 89.3-100.0% | +1.93 pts | $+32.57 | 0.27 |
+| deportes_previo | 33 | 98.10c | 100.00% | 89.6-100.0% | +1.90 pts | $+33.00 | 0.28 |
 | otros_cierre | 24 | 98.98c | 100.00% | 86.2-100.0% | +1.02 pts | $+12.81 | 0.29 |
 | post_fin_95_97 | 4 | 96.25c | 100.00% | 51.0-100.0% | +3.75 pts | $+8.06 | 0.71 |
-| TOTAL | 90 | 98.54c | 100.00% | 95.9-100.0% | +1.46 pts | $+69.05 | 0.27 |
+| TOTAL | 91 | 98.55c | 100.00% | 95.9-100.0% | +1.45 pts | $+69.48 | 0.28 |
 
 ## Peores casos
 
@@ -29,27 +29,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $53.22 | 95.8c | 95.8c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
 | $53.22 | 96.9c | 96.9c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 48°F and 49°F on December 24? |
-| $53.09 | 99.2c | 93.2c | deportes_previo |  | Exact Margin: Tie |
-| $53.45 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
+| $53.45 | 99.6c | 99.8c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5373 | abiertas: 273 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5418 | abiertas: 244 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1961 | 98.75c | 99.59% | +0.84 pts | +0.56 a +1.12 | 8 |
-| cripto_cierre | tocadas | 1421 | 98.63c | 99.44% | +0.80 pts | +0.41 a +1.19 | 8 |
-| deportes_previo | todas | 2703 | 98.09c | 98.50% | +0.41 pts | -0.05 a +0.86 | 42 |
-| deportes_previo | tocadas | 2278 | 98.00c | 98.31% | +0.31 pts | -0.21 a +0.83 | 40 |
-| otros_cierre | todas | 667 | 98.87c | 99.85% | +0.98 pts | +0.68 a +1.28 | 1 |
-| otros_cierre | tocadas | 462 | 98.71c | 99.78% | +1.08 pts | +0.65 a +1.50 | 1 |
+| cripto_cierre | todas | 1970 | 98.75c | 99.59% | +0.84 pts | +0.56 a +1.12 | 8 |
+| cripto_cierre | tocadas | 1427 | 98.63c | 99.44% | +0.81 pts | +0.42 a +1.20 | 8 |
+| deportes_previo | todas | 2709 | 98.10c | 98.50% | +0.41 pts | -0.04 a +0.86 | 42 |
+| deportes_previo | tocadas | 2282 | 98.00c | 98.31% | +0.31 pts | -0.21 a +0.84 | 40 |
+| otros_cierre | todas | 697 | 98.86c | 99.86% | +1.00 pts | +0.72 a +1.28 | 1 |
+| otros_cierre | tocadas | 491 | 98.70c | 99.80% | +1.10 pts | +0.70 a +1.50 | 1 |
 | post_fin_95_97 | todas | 42 | 96.18c | 100.00% | +3.82 pts | +3.64 a +4.00 | 0 |
 | post_fin_95_97 | tocadas | 33 | 96.21c | 100.00% | +3.79 pts | +3.59 a +3.99 | 0 |
-| TOTAL | todas | 5373 | 98.42c | 99.08% | +0.66 pts | +0.41 a +0.92 | 51 |
-| TOTAL | tocadas | 4194 | 98.28c | 98.87% | +0.59 pts | +0.27 a +0.91 | 49 |
+| TOTAL | todas | 5418 | 98.42c | 99.09% | +0.67 pts | +0.42 a +0.92 | 51 |
+| TOTAL | tocadas | 4233 | 98.28c | 98.88% | +0.60 pts | +0.28 a +0.91 | 49 |
 
 Peores casos del registro sombra:
 
@@ -66,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 90 operaciones cerradas en 14.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 91 operaciones cerradas en 14.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
