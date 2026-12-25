@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.5 de 28 | corridas: 364
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.5 de 28 | corridas: 365
 - Capital inicial: $1,000.00 | valor actual: $1,073.73 | P&L: $+73.73 (+7.37%)
-- Efectivo libre: $431.66 | en ordenes abiertas: $642.07 (12) | en posiciones: $0.00 (0)
+- Efectivo libre: $431.46 | en ordenes abiertas: $588.70 (11) | en posiciones: $53.57 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 536 colocadas, 94 llenadas, 220 tocadas sin llenarse (sorteo 30%), 210 expiradas
+- Ordenes virtuales: 537 colocadas, 95 llenadas, 221 tocadas sin llenarse (sorteo 30%), 210 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -23,11 +23,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | P&L | Precio | Pago | Regla | Mercado |
 |---|---|---|---|---|
 
+## Posiciones abiertas
+
+| Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
+|---|---|---|---|---|---|
+| $53.57 | 98.9c | 98.9c | deportes_previo |  | Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5 |
+
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5506 | abiertas: 262 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5506 | abiertas: 276 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
