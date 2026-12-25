@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.7 de 28 | corridas: 369
-- Capital inicial: $1,000.00 | valor actual: $1,074.58 | P&L: $+74.58 (+7.46%)
-- Efectivo libre: $323.37 | en ordenes abiertas: $483.27 (9) | en posiciones: $268.24 (5)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.7 de 28 | corridas: 370
+- Capital inicial: $1,000.00 | valor actual: $1,074.85 | P&L: $+74.85 (+7.49%)
+- Efectivo libre: $323.36 | en ordenes abiertas: $429.55 (8) | en posiciones: $321.97 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 556 colocadas, 100 llenadas, 236 tocadas sin llenarse (sorteo 30%), 211 expiradas
+- Ordenes virtuales: 557 colocadas, 101 llenadas, 237 tocadas sin llenarse (sorteo 30%), 211 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -28,16 +28,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $53.57 | 98.9c | 98.5c | deportes_previo |  | Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5 |
-| $53.74 | 99.1c | 99.1c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 25? |
-| $53.73 | 97.7c | 97.7c | deportes_previo |  | Bills vs. Broncos: O/U 24.5 |
-| $53.73 | 98.6c | 98.6c | deportes_previo |  | Bills vs. Broncos: O/U 26.5 |
+| $53.74 | 99.1c | 100.0c | cripto_cierre |  | Will the price of Ethereum be above $1,500 on December 25? |
+| $53.73 | 99.7c | 99.7c | cripto_cierre |  | Will the price of Bitcoin be between $46,000 and $48,000 on December 25? |
+| $53.73 | 97.7c | 97.5c | deportes_previo |  | Bills vs. Broncos: O/U 24.5 |
+| $53.73 | 98.6c | 98.4c | deportes_previo |  | Bills vs. Broncos: O/U 26.5 |
 | $53.48 | 99.8c | 99.7c | otros_cierre |  | Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5524 | abiertas: 316 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5524 | abiertas: 384 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
