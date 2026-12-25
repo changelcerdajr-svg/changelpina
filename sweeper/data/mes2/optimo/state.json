@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 352.0286,
+ "cash": 402.1128,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8001205-1798146093",
-   "id": "8001205",
-   "q": "Will the highest temperature in Paris be 11°C on December 25?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1605667",
-   "side": 1,
-   "token": "1338474599614079262742072420969081666294058049460778649406442154705712841985",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.994,
-   "ask": 0.998,
-   "shares": 50.2854,
-   "cost": 50.0842,
-   "ts": 1798146093.545319,
-   "end_ts": 1798200000.0,
-   "hours": 14.97,
-   "liq": 1952
-  },
   {
    "oid": "8019721-1798160497",
    "id": "8019721",
@@ -278,7 +257,7 @@
    "hours": 11.97,
    "liq": 1091,
    "fill_ts": 1798167702.581368,
-   "mark": 0.993,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
   }
@@ -7615,13 +7594,26 @@
    "placed": 2,
    "shadow_open": 477,
    "shadow_closed": 34
+  },
+  {
+   "ts": "2026-12-25T09:02:14Z",
+   "equity": 1004.15,
+   "cash": 402.11,
+   "orders": 11,
+   "positions": 1,
+   "closed": 89,
+   "scanned": 8174,
+   "candidates": 93,
+   "placed": 0,
+   "shadow_open": 486,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
   "placed": 583,
   "filled": 90,
-  "expired": 275,
+  "expired": 276,
   "touched_not_filled": 206
  },
  "shadow": [
@@ -7951,19 +7943,6 @@
    "touched": 0
   },
   {
-   "id": "7981110",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126832417576764316393683643595034111132025135107839472130271503991781198081",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798030910,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Denver be between 50°F and 51°F on December 24?",
-   "touched": 0
-  },
-  {
    "id": "7981126",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8016,45 +7995,6 @@
    "touched": 0
   },
   {
-   "id": "7981109",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126832417576764316393683643595034111132025135107839472130271503991781197825",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798041714,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Denver be between 48°F and 49°F on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7981102",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126832417576764316393683643595034111132025135107839472130271503991781196033",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798056094,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Denver be between 34°F and 35°F on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7981103",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126832417576764316393683643595034111132025135107839472130271503991781196289",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798056094,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Denver be between 36°F and 37°F on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7981093",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8065,19 +8005,6 @@
    "ts": 1798059695,
    "end_ts": 1798113600,
    "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "7981104",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1126832417576764316393683643595034111132025135107839472130271503991781196545",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798066921,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Denver be between 38°F and 39°F on December 24?",
    "touched": 1
   },
   {
@@ -12215,19 +12142,6 @@
    "touched": 1
   },
   {
-   "id": "7885832",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "token": "589360713043413695672722805432375216685867292019032162404724036295083425792",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798146093,
-   "end_ts": 1798174799,
-   "q": "Yokasta Valle vs. Brook Sibrian",
-   "touched": null
-  },
-  {
    "id": "8001419",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12238,7 +12152,7 @@
    "ts": 1798146093,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Beijing be 0°C on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8001510",
@@ -12251,7 +12165,7 @@
    "ts": 1798146093,
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in London be 10°C on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8005939",
@@ -12264,7 +12178,7 @@
    "ts": 1798146093,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8005984",
@@ -12277,7 +12191,7 @@
    "ts": 1798146093,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Mexico City be 17°C on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8023532",
@@ -12290,7 +12204,7 @@
    "ts": 1798146093,
    "end_ts": 1798210800,
    "q": "Will the US national average gas price be between $3.3600 and $3.3699 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7687812",
@@ -13824,6 +13738,201 @@
    "ts": 1798182109,
    "end_ts": 1798261140,
    "q": "Will Trump's approval rating be between 36.5 and 36.9 on December 25, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8023530",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "token": "1070231753863563888134876639291757461083013605004295632067596650990620639744",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798210800,
+   "q": "Will the US national average gas price be between $3.3400 and $3.3499 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7905886",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1054830838548182096569989009245706480838181396466624310506505624062020027905",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798218000,
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7657977",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1140136831765844043821280005907154732537014834888347637395286264257322156033",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261140,
+   "q": "Will Santa deliver fewer than 8,000,000,000 gifts for Christmas 2026?",
+   "touched": null
+  },
+  {
+   "id": "7928755",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "831076506945348939515555074271521373425071400916583080389676679292830875649",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261140,
+   "q": "Will Trump's approval rating be at least 39.0 on December 25, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8031031",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "784690488975328092262208402349796277248636209392254635964474601510690357249",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will Ethereum dip to $1,450 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031046",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "458934158669581600767812501363988170070710823680315195846899586565824053249",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will Solana reach $70 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031052",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "762634616564551850220598453026595531688544050390867862756593894745490587649",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will Solana dip to $55 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031054",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "580574544270205509133159539810922436328308015395552721600304735182995324929",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will Solana dip to $50 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031066",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "662477917546911711936306735777875923509965763270716700583981792171906826241",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP reach $1.05 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031067",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "604435543071581619386988385235518334127660803424654320578331405558420078593",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP reach $1.00 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031068",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "690505608606597259501236965640165134898646610863646799636543945562537328641",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP reach $0.95 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031069",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "724125606814353937965505503976343200455356453230355944742861285433922289665",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP reach $0.90 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031073",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "594890434027098003733614736327743072381911289778588022022533740118669262849",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP dip to $0.70 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031074",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "507610056600887405612314317120597254937942508096061776681371965485987397633",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP dip to $0.65 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031075",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "779173401990757897044733001642897436664853996884325877273372633687507599361",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798189301,
+   "end_ts": 1798261200,
+   "q": "Will XRP dip to $0.60 on December 25?",
    "touched": null
   }
  ]
