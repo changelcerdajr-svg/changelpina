@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 301.532,
+ "cash": 301.537,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -235,7 +235,7 @@
    "liq": 1145
   },
   {
-   "oid": "8020027-1798207303",
+   "oid": "8020027-1798210924",
    "id": "8020027",
    "q": "Will the highest temperature in London be 10°C on December 26?",
    "cat": "clima",
@@ -243,17 +243,17 @@
    "event": "1610454",
    "side": 1,
    "token": "1122842785003606752224693061957216136881996513069384034722041905463578067713",
-   "px": 0.994,
+   "px": 0.996,
    "tick": 0.001,
-   "mid": 0.994,
-   "bid": 0.989,
+   "mid": 0.9965,
+   "bid": 0.994,
    "ask": 0.999,
-   "shares": 50.5181,
-   "cost": 50.215,
-   "ts": 1798207303.349287,
+   "shares": 50.4116,
+   "cost": 50.21,
+   "ts": 1798210924.126698,
    "end_ts": 1798286400.0,
-   "hours": 21.97,
-   "liq": 1701
+   "hours": 20.97,
+   "liq": 1587
   }
  ],
  "positions": [
@@ -303,7 +303,9 @@
    "hours": 18.95,
    "liq": 1311,
    "fill_ts": 1798207303.349287,
-   "mark": 0.998
+   "mark": 0.997,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7729,14 +7731,27 @@
    "placed": 3,
    "shadow_open": 672,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-25T15:02:52Z",
+   "equity": 1004.25,
+   "cash": 301.54,
+   "orders": 12,
+   "positions": 2,
+   "closed": 89,
+   "scanned": 10132,
+   "candidates": 228,
+   "placed": 1,
+   "shadow_open": 680,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 594,
+  "placed": 595,
   "filled": 91,
   "expired": 277,
-  "touched_not_filled": 214
+  "touched_not_filled": 215
  },
  "shadow": [
   {
@@ -11367,19 +11382,6 @@
    "touched": 0
   },
   {
-   "id": "7976328",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "609248533987746199562361131031234629785418062968578945896614503137689993217",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798134479,
-   "end_ts": 1798174740,
-   "q": "Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'?",
-   "touched": 1
-  },
-  {
    "id": "8001222",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12355,32 +12357,6 @@
    "touched": 1
   },
   {
-   "id": "8001239",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "1338460649768767418074622741753819698239657273634196335713752244651470882304",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798167702,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Wellington be 22°C on December 25?",
-   "touched": null
-  },
-  {
-   "id": "8001240",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1338460649768767418074622741753819698239657273634196335713752244651470882561",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798167702,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Wellington be 23°C on December 25?",
-   "touched": null
-  },
-  {
    "id": "8001261",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12391,7 +12367,7 @@
    "ts": 1798167702,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Munich be 7°C on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8006009",
@@ -12404,7 +12380,7 @@
    "ts": 1798167702,
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in Sao Paulo be 24°C on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8006010",
@@ -12417,7 +12393,7 @@
    "ts": 1798167702,
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in Sao Paulo be 25°C on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8006011",
@@ -12430,7 +12406,7 @@
    "ts": 1798167702,
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in Sao Paulo be 26°C on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8019112",
@@ -16473,6 +16449,149 @@
    "ts": 1798207303,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Panama City be 30°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8022915",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "666016237935452396508425188740667987376114728301004087816412310463009783809",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798218000,
+   "q": "XRP Up or Down - December 25, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8022917",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "723951260838235815788121138077581141264679294567438701713267601121564688385",
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798218000,
+   "q": "Solana Up or Down - December 25, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8022932",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "837383912067438447866261766675952398697141137371650328052223295347583090689",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798218000,
+   "q": "Ethereum Up or Down - December 25, 8:00AM-12:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7214175",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "51908158588872267183387674808485164772134060242063448667314640875521829539515",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798261140,
+   "q": "Will US crude oil reserves fall to 255M by December 25, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8030960",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "482503985395070359436680909804659043560260076455331018846649961664351305729",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798261200,
+   "q": "Will Bitcoin reach $53,000 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8031022",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "760937398424650171930889520938718777620089172554473866640359799275451842561",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798261200,
+   "q": "Will Ethereum reach $1,700 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8020104",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1018165662647528816703760386817230137124312867019068965252062388335446852353",
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Tel Aviv be 18°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020130",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1076768445864594157116342370061232182629859923827920579870764486860545722113",
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Hong Kong be 16°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020346",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1157137338894698418498390377172507530467571142727575421097378362178249165313",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Busan be 4°C or higher on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020374",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1336200915745656362987167487123999987116448565849076867066078718183893630977",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Paris be 4°C or below on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020414",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "992235014531253543821601147174929867519883898517191993026031913111560128769",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798210924,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Seoul (Incheon) be -7°C on December 26?",
    "touched": null
   }
  ]

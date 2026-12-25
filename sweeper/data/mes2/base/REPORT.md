@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.6 de 28 | corridas: 367
-- Capital inicial: $1,000.00 | valor actual: $1,074.72 | P&L: $+74.72 (+7.47%)
-- Efectivo libre: $431.17 | en ordenes abiertas: $536.66 (10) | en posiciones: $107.05 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.6 de 28 | corridas: 368
+- Capital inicial: $1,000.00 | valor actual: $1,074.58 | P&L: $+74.58 (+7.46%)
+- Efectivo libre: $269.90 | en ordenes abiertas: $697.93 (13) | en posiciones: $107.05 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 545 colocadas, 97 llenadas, 228 tocadas sin llenarse (sorteo 30%), 210 expiradas
+- Ordenes virtuales: 552 colocadas, 97 llenadas, 232 tocadas sin llenarse (sorteo 30%), 210 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,14 +27,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $53.57 | 98.9c | 98.6c | deportes_previo |  | Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5 |
-| $53.48 | 99.8c | 99.8c | otros_cierre |  | Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? |
+| $53.57 | 98.9c | 98.5c | deportes_previo |  | Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5 |
+| $53.48 | 99.8c | 99.7c | otros_cierre |  | Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5515 | abiertas: 300 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5516 | abiertas: 311 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -42,12 +42,12 @@ Cada mercado que cumple una regla se anota una vez al precio limite que se habri
 | cripto_cierre | tocadas | 1469 | 98.63c | 99.46% | +0.83 pts | +0.45 a +1.20 | 8 |
 | deportes_previo | todas | 2716 | 98.10c | 98.51% | +0.41 pts | -0.04 a +0.86 | 42 |
 | deportes_previo | tocadas | 2285 | 98.00c | 98.32% | +0.31 pts | -0.21 a +0.84 | 40 |
-| otros_cierre | todas | 729 | 98.87c | 99.86% | +0.99 pts | +0.72 a +1.27 | 1 |
-| otros_cierre | tocadas | 506 | 98.70c | 99.80% | +1.10 pts | +0.71 a +1.49 | 1 |
+| otros_cierre | todas | 730 | 98.87c | 99.86% | +1.00 pts | +0.73 a +1.27 | 1 |
+| otros_cierre | tocadas | 507 | 98.70c | 99.80% | +1.10 pts | +0.71 a +1.49 | 1 |
 | post_fin_95_97 | todas | 47 | 96.23c | 100.00% | +3.77 pts | +3.60 a +3.94 | 0 |
 | post_fin_95_97 | tocadas | 37 | 96.25c | 100.00% | +3.75 pts | +3.56 a +3.93 | 0 |
-| TOTAL | todas | 5515 | 98.42c | 99.10% | +0.68 pts | +0.43 a +0.93 | 51 |
-| TOTAL | tocadas | 4297 | 98.28c | 98.89% | +0.61 pts | +0.30 a +0.92 | 49 |
+| TOTAL | todas | 5516 | 98.42c | 99.10% | +0.68 pts | +0.44 a +0.93 | 51 |
+| TOTAL | tocadas | 4298 | 98.28c | 98.89% | +0.61 pts | +0.30 a +0.92 | 49 |
 
 Peores casos del registro sombra:
 
