@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 14.5 de 28 | corridas: 366
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 14.6 de 28 | corridas: 367
 - Capital inicial: $1,000.00 | valor actual: $1,004.30 | P&L: $+4.30 (+0.43%)
-- Efectivo libre: $301.57 | en ordenes abiertas: $652.68 (13) | en posiciones: $50.13 (1)
+- Efectivo libre: $301.53 | en ordenes abiertas: $602.51 (12) | en posiciones: $100.33 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 591 colocadas, 90 llenadas, 211 tocadas sin llenarse (sorteo 30%), 277 expiradas
+- Ordenes virtuales: 594 colocadas, 91 llenadas, 214 tocadas sin llenarse (sorteo 30%), 277 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,12 +29,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.13 | 99.7c | 99.6c | clima_cierre |  | Will the highest temperature in Paris be 15°C on December 25? |
+| $50.20 | 99.8c | 99.8c | otros_cierre |  | Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6227 | abiertas: 656 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6227 | abiertas: 672 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -64,4 +65,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 89 operaciones cerradas en 14.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 89 operaciones cerradas en 14.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

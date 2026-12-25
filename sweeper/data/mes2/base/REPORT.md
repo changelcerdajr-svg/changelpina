@@ -2,21 +2,21 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.5 de 28 | corridas: 366
-- Capital inicial: $1,000.00 | valor actual: $1,073.65 | P&L: $+73.65 (+7.36%)
-- Efectivo libre: $430.91 | en ordenes abiertas: $535.56 (10) | en posiciones: $107.26 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.6 de 28 | corridas: 367
+- Capital inicial: $1,000.00 | valor actual: $1,074.72 | P&L: $+74.72 (+7.47%)
+- Efectivo libre: $431.17 | en ordenes abiertas: $536.66 (10) | en posiciones: $107.05 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 540 colocadas, 96 llenadas, 224 tocadas sin llenarse (sorteo 30%), 210 expiradas
+- Ordenes virtuales: 545 colocadas, 97 llenadas, 228 tocadas sin llenarse (sorteo 30%), 210 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | 30 | 99.00c | 100.00% | 88.6-100.0% | +1.00 pts | $+15.61 | 0.20 |
+| cripto_cierre | 31 | 98.97c | 100.00% | 89.0-100.0% | +1.03 pts | $+16.76 | 0.20 |
 | deportes_previo | 33 | 98.10c | 100.00% | 89.6-100.0% | +1.90 pts | $+33.00 | 0.28 |
 | otros_cierre | 25 | 99.00c | 100.00% | 86.7-100.0% | +1.00 pts | $+13.02 | 0.30 |
 | post_fin_95_97 | 6 | 96.29c | 100.00% | 61.0-100.0% | +3.71 pts | $+12.10 | 0.64 |
-| TOTAL | 94 | 98.51c | 100.00% | 96.1-100.0% | +1.49 pts | $+73.73 | 0.28 |
+| TOTAL | 95 | 98.50c | 100.00% | 96.1-100.0% | +1.50 pts | $+74.88 | 0.28 |
 
 ## Peores casos
 
@@ -27,14 +27,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $53.69 | 97.9c | 97.9c | cripto_cierre |  | Ethereum Up or Down - December 25, 4:00AM-8:00AM ET |
-| $53.57 | 98.9c | 98.8c | deportes_previo |  | Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5 |
+| $53.57 | 98.9c | 98.6c | deportes_previo |  | Shabab Al Ahli Dubai vs. Al Wahda FC (UAE): O/U 7.5 |
+| $53.48 | 99.8c | 99.8c | otros_cierre |  | Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5515 | abiertas: 287 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5515 | abiertas: 300 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -64,4 +64,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 94 operaciones cerradas en 14.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 95 operaciones cerradas en 14.6 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
