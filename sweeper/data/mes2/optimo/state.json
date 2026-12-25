@@ -240,7 +240,7 @@
    "hours": 19.96,
    "liq": 1765,
    "fill_ts": 1798218105.101025,
-   "mark": 0.9975,
+   "mark": 0.997,
    "stuck": false,
    "disputed": false
   },
@@ -265,7 +265,9 @@
    "hours": 10.97,
    "liq": 4703,
    "fill_ts": 1798225310.406444,
-   "mark": 0.985
+   "mark": 0.985,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "8020028-1798200102",
@@ -288,7 +290,9 @@
    "hours": 23.97,
    "liq": 1191,
    "fill_ts": 1798225310.406444,
-   "mark": 0.997
+   "mark": 0.9875,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7822,6 +7826,19 @@
    "placed": 1,
    "shadow_open": 650,
    "shadow_closed": 5
+  },
+  {
+   "ts": "2026-12-25T20:03:00Z",
+   "equity": 1003.97,
+   "cash": 351.78,
+   "orders": 9,
+   "positions": 4,
+   "closed": 90,
+   "scanned": 11069,
+   "candidates": 259,
+   "placed": 0,
+   "shadow_open": 649,
+   "shadow_closed": 11
   }
  ],
  "halted": false,
@@ -9432,32 +9449,6 @@
    "touched": 0
   },
   {
-   "id": "8001662",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1234598419627426818112492723679196699662321132555169478886941149688443699969",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798117294,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Karachi be 21°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001663",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1234598419627426818112492723679196699662321132555169478886941149688443700225",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798117294,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Karachi be 22°C on December 25?",
-   "touched": 1
-  },
-  {
    "id": "8001667",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9469,32 +9460,6 @@
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in Hong Kong be 11°C on December 25?",
    "touched": 0
-  },
-  {
-   "id": "8001670",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1234598419627426818112492723679196699662321132555169478886941149688443701249",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798117294,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Karachi be 26°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001672",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1234598419627426818112492723679196699662321132555169478886941149688443701505",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798117294,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Karachi be 27°C on December 25?",
-   "touched": 1
   },
   {
    "id": "8003936",
@@ -9833,19 +9798,6 @@
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Hong Kong be 22°C on December 25?",
    "touched": 1
-  },
-  {
-   "id": "8001664",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1234598419627426818112492723679196699662321132555169478886941149688443700481",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798124519,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Karachi be 23°C on December 25?",
-   "touched": 0
   },
   {
    "id": "8003907",
@@ -10251,45 +10203,6 @@
    "touched": 1
   },
   {
-   "id": "8007916",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "853464809570014365591381968149372541343880605978426761857539397711566995457",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798138888,
-   "end_ts": 1798225200,
-   "q": "Will it rain in Los Angeles, CA on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "8007923",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "777259288103192812011675137381550074937036460200777520481812364066014887937",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798138888,
-   "end_ts": 1798225200,
-   "q": "Will it rain in New Orleans, LA on December 24?",
-   "touched": 1
-  },
-  {
-   "id": "8007927",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "555214031392049655835854210140951393923748573863707869955204071363291643905",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798138888,
-   "end_ts": 1798225200,
-   "q": "Will it rain in San Antonio, TX on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7330444",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -10472,19 +10385,6 @@
    "touched": 1
   },
   {
-   "id": "8007919",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "634747417228896563152293698852636024991203856336762381185748031063461986304",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798156904,
-   "end_ts": 1798225200,
-   "q": "Will it rain in Philadelphia, PA on December 24?",
-   "touched": 1
-  },
-  {
    "id": "7908113",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -10521,32 +10421,6 @@
    "ts": 1798156904,
    "end_ts": 1798243140,
    "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 US song this week?",
-   "touched": 1
-  },
-  {
-   "id": "8001832",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1244197973252661525320784149057550612849603351438607757333523758696900854529",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798200000,
-   "q": "Will the lowest temperature in Karachi be 10°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8007922",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "788117824040241882817710448933961271627397193393119493830559899595986436096",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798225200,
-   "q": "Will it rain in Seattle, WA on December 24?",
    "touched": 1
   },
   {
@@ -16280,6 +16154,136 @@
    "ts": 1798225310,
    "end_ts": 1798311600,
    "q": "Will it rain in Tampa, FL on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8020258",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1224673506811371353274756303873107160281727125043911991736940114687492621057",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Wuhan be 3°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020348",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1127195317662017845637137573997922705492685243396073944594082150192244588545",
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in London be 3°C or below on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020551",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1138595142996797787111833091977997540271805036804468893836794226803359090689",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Hong Kong be 15°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020552",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1138595142996797787111833091977997540271805036804468893836794226803359090945",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Hong Kong be 16°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020554",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1138595142996797787111833091977997540271805036804468893836794226803359091201",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Hong Kong be 17°C or higher on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020631",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1260744680576651544010315759769558914972390099126447497070285042075748534273",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Chengdu be 6°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8021381",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1089870021344259360096056957831053323372873441488631984434998559599017067009",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Austin be between 66°F and 67°F on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8021932",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1246613590629400573519904829681346858960977012020230394804508864804143761409",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Seattle be between 52°F and 53°F on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8021986",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1078093081715669919272480979623045176023489866547777588316483971389625206529",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Panama City be 35°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8022489",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "831732732489683659558923659381391078426095398696489748190949835653188157441",
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798228922,
+   "end_ts": 1798311600,
+   "q": "Will it rain in Dallas, TX on December 25?",
    "touched": null
   }
  ]
