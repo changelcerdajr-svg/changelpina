@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 376.1145,
+ "cash": 431.664,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -256,33 +256,7 @@
    "liq": 19842
   }
  ],
- "positions": [
-  {
-   "oid": "7981115-1798128071",
-   "id": "7981115",
-   "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 24?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1601255",
-   "side": 1,
-   "token": "1084830525857432188582608348612856489322948453777107126376475115900280767233",
-   "px": 0.958,
-   "tick": 0.001,
-   "mid": 0.9585,
-   "bid": 0.952,
-   "ask": 0.965,
-   "shares": 55.5495,
-   "cost": 53.2164,
-   "ts": 1798128071.96388,
-   "end_ts": 1798113600.0,
-   "hours": -4.02,
-   "liq": 1403,
-   "fill_ts": 1798142467.875504,
-   "mark": 0.958,
-   "stuck": false,
-   "disputed": false
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "oid": "7399053-1797307718",
@@ -3051,6 +3025,36 @@
    "result": 1.0,
    "closed_ts": "2026-12-25T08:01:15Z",
    "days": 0.42
+  },
+  {
+   "oid": "7981115-1798128071",
+   "id": "7981115",
+   "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 24?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1601255",
+   "side": 1,
+   "token": "1084830525857432188582608348612856489322948453777107126376475115900280767233",
+   "px": 0.958,
+   "tick": 0.001,
+   "mid": 0.9585,
+   "bid": 0.952,
+   "ask": 0.965,
+   "shares": 55.5495,
+   "cost": 53.2164,
+   "ts": 1798128071.96388,
+   "end_ts": 1798113600.0,
+   "hours": -4.02,
+   "liq": 1403,
+   "fill_ts": 1798142467.875504,
+   "mark": 0.958,
+   "stuck": false,
+   "disputed": false,
+   "payout": 55.5495,
+   "pnl": 2.3331,
+   "result": 1.0,
+   "closed_ts": "2026-12-25T10:01:12Z",
+   "days": 0.58
   }
  ],
  "runs": [
@@ -7746,6 +7750,19 @@
    "placed": 1,
    "shadow_open": 257,
    "shadow_closed": 1
+  },
+  {
+   "ts": "2026-12-25T10:01:38Z",
+   "equity": 1073.73,
+   "cash": 431.66,
+   "orders": 12,
+   "positions": 0,
+   "closed": 94,
+   "scanned": 8694,
+   "candidates": 165,
+   "placed": 0,
+   "shadow_open": 261,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
@@ -7949,19 +7966,6 @@
    "ts": 1798110076,
    "end_ts": 1798218000,
    "q": "Spread: Knicks (-26.5)",
-   "touched": 1
-  },
-  {
-   "id": "7981115",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "1084830525857432188582608348612856489322948453777107126376475115900280767233",
-   "px": 0.967,
-   "tick": 0.001,
-   "ts": 1798124489,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 24?",
    "touched": 1
   },
   {
@@ -8849,45 +8853,6 @@
    "touched": 1
   },
   {
-   "id": "7980160",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 0,
-   "token": "1320007212383875915156474200469286385519151728830538776965469059522968420864",
-   "px": 0.967,
-   "tick": 0.001,
-   "ts": 1798149668,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Dallas be between 44°F and 45°F on December 24?",
-   "touched": null
-  },
-  {
-   "id": "7981118",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "token": "1084830525857432188582608348612856489322948453777107126376475115900280768001",
-   "px": 0.961,
-   "tick": 0.001,
-   "ts": 1798149668,
-   "end_ts": 1798113600,
-   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 24?",
-   "touched": null
-  },
-  {
-   "id": "8019845",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "638661040640269184076888619309506620918845489796044701511128322365548658689",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798149668,
-   "end_ts": 1798174800,
-   "q": "Will XRP reach $0.85 on December 24?",
-   "touched": null
-  },
-  {
    "id": "7921948",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -8898,7 +8863,7 @@
    "ts": 1798149668,
    "end_ts": 1798228800,
    "q": "Spread: Fath Union Sport (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7988637",
@@ -11095,6 +11060,110 @@
    "ts": 1798189268,
    "end_ts": 1798297200,
    "q": "1st Half Spread: Sunderland AFC (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "7905910",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "token": "828605909623708163358206644528411448535845799343613132747235555602967035904",
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798218000,
+   "q": "Will the price of Bitcoin be above $48,000 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7921992",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "691040395251479546982017177041067103774874839810791929640106435072170655745",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798228800,
+   "q": "Kawkab AC vs. Fath Union Sport: Kawkab AC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7979791",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "696115265121910930421000804992966837932143358269916014939775332751090122753",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798255800,
+   "q": "Spread: Warriors (-25.5)",
+   "touched": null
+  },
+  {
+   "id": "7657983",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "token": "1140136831765844043821280005907154732537014834888347637395286264257322157569",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798261140,
+   "q": "Will Santa deliver 8,500,000,000 or more gifts for Christmas 2026?",
+   "touched": null
+  },
+  {
+   "id": "8031072",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "584940824296579844654790601566737686261199234226927558656140580140080955393",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798261200,
+   "q": "Will XRP dip to $0.75 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7934032",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "897257170478639725782379086125149897656230698350534665493216444249024757761",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798297200,
+   "q": "Glentoran FC vs. Linfield FC: Linfield FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7934099",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "489436327858964378429277608256934311160887602330238562448392294517849456641",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798297200,
+   "q": "Crusaders FC vs. Cliftonville FC: Crusaders FC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7934160",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "796176571836423361211195244251046816481648631442622662414457553518040449025",
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798192871,
+   "end_ts": 1798297200,
+   "q": "Coleraine FC vs. Ballymena United: Coleraine FC O/U 5.5",
    "touched": null
   }
  ]
