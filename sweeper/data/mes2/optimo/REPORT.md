@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 14.1 de 28 | corridas: 355
-- Capital inicial: $1,000.00 | valor actual: $1,002.70 | P&L: $+2.70 (+0.27%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 14.2 de 28 | corridas: 356
+- Capital inicial: $1,000.00 | valor actual: $999.68 | P&L: $-0.32 (-0.03%)
 - Efectivo libre: $257.37 | en ordenes abiertas: $499.10 (10) | en posiciones: $245.98 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 573 colocadas, 90 llenadas, 204 tocadas sin llenarse (sorteo 30%), 269 expiradas
@@ -29,7 +29,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $49.74 | 98.4c | 99.0c | deportes_ganador |  | C.J. Stroud: 2+ Touchdowns |
-| $50.01 | 99.2c | 99.2c | deportes_ganador |  | Exact Margin: Tie |
+| $50.01 | 99.2c | 93.2c | deportes_ganador |  | Exact Margin: Tie |
 | $49.77 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
 | $46.33 | 98.9c | 98.9c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 24, 2026? |
 | $50.13 | 99.7c | 99.6c | clima_cierre |  | Will the highest temperature in Paris be 15°C on December 25? |
@@ -38,20 +38,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6005 | abiertas: 590 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6014 | abiertas: 586 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 2881 | 99.01c | 99.13% | +0.12 pts | -0.21 a +0.46 | 25 |
-| clima_cierre | tocadas | 1568 | 98.76c | 98.47% | -0.29 pts | -0.89 a +0.32 | 24 |
+| clima_cierre | todas | 2890 | 99.01c | 99.13% | +0.13 pts | -0.21 a +0.46 | 25 |
+| clima_cierre | tocadas | 1573 | 98.75c | 98.47% | -0.28 pts | -0.88 a +0.32 | 24 |
 | cripto_cierre | todas | 2125 | 98.78c | 99.62% | +0.85 pts | +0.59 a +1.11 | 8 |
 | cripto_cierre | tocadas | 1507 | 98.66c | 99.47% | +0.81 pts | +0.44 a +1.18 | 8 |
 | deportes_ganador | todas | 341 | 98.39c | 99.41% | +1.02 pts | +0.21 a +1.84 | 2 |
 | deportes_ganador | tocadas | 248 | 98.24c | 99.60% | +1.35 pts | +0.55 a +2.15 | 1 |
 | otros_cierre | todas | 658 | 98.87c | 100.00% | +1.13 pts | +1.08 a +1.18 | 0 |
 | otros_cierre | tocadas | 458 | 98.71c | 100.00% | +1.29 pts | +1.24 a +1.35 | 0 |
-| TOTAL | todas | 6005 | 98.88c | 99.42% | +0.54 pts | +0.35 a +0.73 | 35 |
-| TOTAL | tocadas | 3781 | 98.68c | 99.13% | +0.45 pts | +0.15 a +0.75 | 33 |
+| TOTAL | todas | 6014 | 98.88c | 99.42% | +0.54 pts | +0.35 a +0.73 | 35 |
+| TOTAL | tocadas | 3786 | 98.68c | 99.13% | +0.45 pts | +0.15 a +0.75 | 33 |
 
 Peores casos del registro sombra:
 
@@ -68,4 +68,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 85 operaciones cerradas en 14.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 85 operaciones cerradas en 14.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.

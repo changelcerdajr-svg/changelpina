@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.1 de 28 | corridas: 355
-- Capital inicial: $1,000.00 | valor actual: $1,069.11 | P&L: $+69.11 (+6.91%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.2 de 28 | corridas: 356
+- Capital inicial: $1,000.00 | valor actual: $1,065.89 | P&L: $+65.89 (+6.59%)
 - Efectivo libre: $321.87 | en ordenes abiertas: $534.20 (10) | en posiciones: $212.98 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 525 colocadas, 94 llenadas, 218 tocadas sin llenarse (sorteo 30%), 203 expiradas
@@ -29,14 +29,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $53.22 | 95.8c | 95.8c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
 | $53.22 | 96.9c | 96.9c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 48°F and 49°F on December 24? |
-| $53.09 | 99.2c | 99.2c | deportes_previo |  | Exact Margin: Tie |
+| $53.09 | 99.2c | 93.2c | deportes_previo |  | Exact Margin: Tie |
 | $53.45 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5373 | abiertas: 271 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5373 | abiertas: 273 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
@@ -66,4 +66,4 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-Aun no hay veredicto: van 90 operaciones cerradas en 14.1 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+Aun no hay veredicto: van 90 operaciones cerradas en 14.2 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
