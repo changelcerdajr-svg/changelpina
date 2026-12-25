@@ -290,7 +290,9 @@
    "hours": 10.97,
    "liq": 36025,
    "fill_ts": 1798236099.28434,
-   "mark": 0.997
+   "mark": 0.9965,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -7893,6 +7895,19 @@
    "placed": 1,
    "shadow_open": 631,
    "shadow_closed": 23
+  },
+  {
+   "ts": "2026-12-25T23:01:20Z",
+   "equity": 1004.91,
+   "cash": 352.49,
+   "orders": 9,
+   "positions": 4,
+   "closed": 91,
+   "scanned": 10027,
+   "candidates": 222,
+   "placed": 0,
+   "shadow_open": 597,
+   "shadow_closed": 36
   }
  ],
  "halted": false,
@@ -8255,45 +8270,6 @@
    "touched": 1
   },
   {
-   "id": "8001267",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1106161071664518892016575240546295594459445940366433739546037438840483873025",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Tel Aviv be 22°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001268",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1106161071664518892016575240546295594459445940366433739546037438840483873281",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Tel Aviv be 23°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001275",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1106161071664518892016575240546295594459445940366433739546037438840483875073",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Tel Aviv be 30°C on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8001295",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8473,110 +8449,6 @@
    "ts": 1798113709,
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in London be 17°C or higher on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001536",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1022808830849103595658868087969660051354905132190513359283936008493219185409",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Helsinki be 1°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001538",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1022808830849103595658868087969660051354905132190513359283936008493219185665",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Helsinki be 2°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8001545",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1022808830849103595658868087969660051354905132190513359283936008493219186689",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Helsinki be 6°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8001547",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1022808830849103595658868087969660051354905132190513359283936008493219186945",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Helsinki be 7°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8001595",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1162178098671537550686746100502971973051378987443951826517185055500647006721",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Cape Town be 28°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001596",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1162178098671537550686746100502971973051378987443951826517185055500647006977",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Cape Town be 29°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001597",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1162178098671537550686746100502971973051378987443951826517185055500647007233",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Cape Town be 30°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001598",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1162178098671537550686746100502971973051378987443951826517185055500647007489",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Cape Town be 31°C on December 25?",
    "touched": 1
   },
   {
@@ -9334,19 +9206,6 @@
    "touched": 1
   },
   {
-   "id": "8001593",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1162178098671537550686746100502971973051378987443951826517185055500647006209",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798117294,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Cape Town be 26°C or below on December 25?",
-   "touched": 1
-  },
-  {
    "id": "8001621",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9568,19 +9427,6 @@
    "touched": 1
   },
   {
-   "id": "8001269",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1106161071664518892016575240546295594459445940366433739546037438840483873537",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798120891,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Tel Aviv be 24°C on December 25?",
-   "touched": 1
-  },
-  {
    "id": "8001335",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9724,19 +9570,6 @@
    "touched": 0
   },
   {
-   "id": "8001274",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1106161071664518892016575240546295594459445940366433739546037438840483874817",
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798128097,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Tel Aviv be 29°C on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8001300",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9825,19 +9658,6 @@
    "ts": 1798134479,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Hong Kong be 21°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8001594",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1162178098671537550686746100502971973051378987443951826517185055500647006465",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798134479,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Cape Town be 27°C on December 25?",
    "touched": 1
   },
   {
@@ -10036,19 +9856,6 @@
    "touched": 1
   },
   {
-   "id": "8001786",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1136681955236963985688861649417359412263698904820393592416664719323264188673",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798142487,
-   "end_ts": 1798200000,
-   "q": "Will the lowest temperature in Helsinki be -4°C on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8003961",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10166,19 +9973,6 @@
    "touched": 1
   },
   {
-   "id": "8001266",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1106161071664518892016575240546295594459445940366433739546037438840483872769",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798149689,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Tel Aviv be 21°C or below on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8001546",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10203,149 +9997,6 @@
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Denver be between 48°F and 49°F on December 25?",
    "touched": 1
-  },
-  {
-   "id": "7908113",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "957514682370487858671991046424762599917099044895869569963014244043822466816",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798156904,
-   "end_ts": 1798243140,
-   "q": "Will \"Last Christmas - Wham!\" be the #1 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7908127",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "994159246262191459556917854853696492972512426298061309327485995802647594752",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798156904,
-   "end_ts": 1798243140,
-   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #2 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7908148",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1180929958331755288031080974057020285164692886880673890078872153272386325249",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798156904,
-   "end_ts": 1798243140,
-   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 US song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7908112",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "957514682370487858671991046424762599917099044895869569963014244043822466561",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7908115",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957514682370487858671991046424762599917099044895869569963014244043822467073",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard\"",
-   "touched": 1
-  },
-  {
-   "id": "7908120",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "994159246262191459556917854853696492972512426298061309327485995802647593217",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Stop The Wedding! - Ashe\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7908124",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "994159246262191459556917854853696492972512426298061309327485995802647593985",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Nicole Kidman - ADÉLA\" be the #2 song this week?",
-   "touched": 1
-  },
-  {
-   "id": "7908125",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "994159246262191459556917854853696492972512426298061309327485995802647594241",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #2 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7908126",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "994159246262191459556917854853696492972512426298061309327485995802647594497",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #2 song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7908146",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1180929958331755288031080974057020285164692886880673890078872153272386324992",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
-   "touched": 0
-  },
-  {
-   "id": "7908151",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1148652594708203945824273484835218871110865054191227077761673781503269537537",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798160497,
-   "end_ts": 1798243140,
-   "q": "Will \"Last Christmas - Wham!\" be the #2 US song this week?",
-   "touched": 0
   },
   {
    "id": "8001261",
@@ -10410,19 +10061,6 @@
    "ts": 1798168293,
    "end_ts": 1798200000,
    "q": "Will the lowest temperature in Amsterdam be 14°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8001795",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1136681955236963985688861649417359412263698904820393592416664719323264190977",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798168293,
-   "end_ts": 1798200000,
-   "q": "Will the lowest temperature in Helsinki be 5°C or higher on December 25?",
    "touched": 0
   },
   {
@@ -10998,19 +10636,6 @@
    "touched": 0
   },
   {
-   "id": "7908141",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1180929958331755288031080974057020285164692886880673890078872153272386324225",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798182109,
-   "end_ts": 1798243140,
-   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 US song this week?",
-   "touched": 1
-  },
-  {
    "id": "7687814",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -11230,84 +10855,6 @@
    "end_ts": 1798261200,
    "q": "Will XRP dip to $0.75 on December 25?",
    "touched": 1
-  },
-  {
-   "id": "8022040",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "642728126461185959780791297426345839579858257512438855175136208146107727872",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798195360,
-   "end_ts": 1798196400,
-   "q": "Ethereum Up or Down - December 25, 5:00AM-6:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8022042",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "577684010817055602520465806591308547604086622395069348283708545777616814080",
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798195360,
-   "end_ts": 1798196400,
-   "q": "BNB Up or Down - December 25, 5:00AM-6:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8022044",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "619659380448057374016202578049486508133586165786281821662468961315290349568",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798195360,
-   "end_ts": 1798196400,
-   "q": "XRP Up or Down - December 25, 5:00AM-6:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8022140",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "612687973812344954067719632623514243811432105989902961169061983765330395136",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798195360,
-   "end_ts": 1798195500,
-   "q": "Solana Up or Down - December 25, 5:30AM-5:45AM ET",
-   "touched": null
-  },
-  {
-   "id": "8022155",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "552207844714170171507832712502791956237966926487866855370558094398657134592",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798195360,
-   "end_ts": 1798195500,
-   "q": "Ethereum Up or Down - December 25, 5:30AM-5:45AM ET",
-   "touched": null
-  },
-  {
-   "id": "8022174",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "453935987154271596028888313901341070309915516144968306037945037401289129985",
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798195360,
-   "end_ts": 1798195500,
-   "q": "Ethereum Up or Down - December 25, 5:40AM-5:45AM ET",
-   "touched": null
   },
   {
    "id": "8030972",
@@ -16104,6 +15651,32 @@
    "ts": 1798236099,
    "end_ts": 1798320600,
    "q": "Anthony Gould: 2+ Touchdowns",
+   "touched": null
+  },
+  {
+   "id": "8020124",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1076768445864594157116342370061232182629859923827920579870764486860545720577",
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798239645,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Hong Kong be 10°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8021949",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1078049109073816490025613126686929212784011854960669323565225632518172050177",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798239645,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on December 26?",
    "touched": null
   }
  ]

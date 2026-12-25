@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.9 de 28 | corridas: 376
-- Capital inicial: $1,000.00 | valor actual: $1,077.39 | P&L: $+77.39 (+7.74%)
-- Efectivo libre: $324.89 | en ordenes abiertas: $591.45 (11) | en posiciones: $161.33 (3)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.9 de 28 | corridas: 377
+- Capital inicial: $1,000.00 | valor actual: $1,076.90 | P&L: $+76.90 (+7.69%)
+- Efectivo libre: $324.89 | en ordenes abiertas: $537.58 (10) | en posiciones: $215.20 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 570 colocadas, 103 llenadas, 244 tocadas sin llenarse (sorteo 30%), 212 expiradas
+- Ordenes virtuales: 570 colocadas, 104 llenadas, 244 tocadas sin llenarse (sorteo 30%), 212 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,28 +27,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $53.73 | 97.7c | 97.6c | deportes_previo |  | Bills vs. Broncos: O/U 24.5 |
-| $53.73 | 98.6c | 98.7c | deportes_previo |  | Bills vs. Broncos: O/U 26.5 |
-| $53.87 | 97.2c | 96.8c | deportes_previo |  | Spread: Warriors (-23.5) |
+| $53.73 | 97.7c | 97.5c | deportes_previo |  | Bills vs. Broncos: O/U 24.5 |
+| $53.73 | 98.6c | 98.0c | deportes_previo |  | Bills vs. Broncos: O/U 26.5 |
+| $53.87 | 97.2c | 96.7c | deportes_previo |  | Spread: Warriors (-23.5) |
+| $53.87 | 98.7c | 98.7c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 25, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5606 | abiertas: 346 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5626 | abiertas: 327 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2085 | 98.75c | 99.62% | +0.86 pts | +0.60 a +1.13 | 8 |
-| cripto_cierre | tocadas | 1503 | 98.63c | 99.47% | +0.84 pts | +0.47 a +1.21 | 8 |
-| deportes_previo | todas | 2738 | 98.10c | 98.52% | +0.42 pts | -0.02 a +0.87 | 42 |
-| deportes_previo | tocadas | 2303 | 98.00c | 98.33% | +0.33 pts | -0.19 a +0.84 | 40 |
-| otros_cierre | todas | 735 | 98.87c | 99.86% | +0.99 pts | +0.72 a +1.26 | 1 |
-| otros_cierre | tocadas | 508 | 98.70c | 99.80% | +1.10 pts | +0.71 a +1.49 | 1 |
+| cripto_cierre | todas | 2091 | 98.75c | 99.62% | +0.86 pts | +0.60 a +1.13 | 8 |
+| cripto_cierre | tocadas | 1505 | 98.63c | 99.47% | +0.84 pts | +0.47 a +1.21 | 8 |
+| deportes_previo | todas | 2741 | 98.10c | 98.49% | +0.39 pts | -0.06 a +0.84 | 43 |
+| deportes_previo | tocadas | 2305 | 98.00c | 98.33% | +0.33 pts | -0.19 a +0.85 | 40 |
+| otros_cierre | todas | 746 | 98.88c | 99.87% | +0.98 pts | +0.72 a +1.25 | 1 |
+| otros_cierre | tocadas | 512 | 98.71c | 99.80% | +1.09 pts | +0.71 a +1.48 | 1 |
 | post_fin_95_97 | todas | 48 | 96.24c | 100.00% | +3.76 pts | +3.59 a +3.93 | 0 |
 | post_fin_95_97 | tocadas | 38 | 96.26c | 100.00% | +3.74 pts | +3.56 a +3.92 | 0 |
-| TOTAL | todas | 5606 | 98.43c | 99.12% | +0.69 pts | +0.45 a +0.93 | 51 |
-| TOTAL | tocadas | 4352 | 98.29c | 98.91% | +0.62 pts | +0.32 a +0.93 | 49 |
+| TOTAL | todas | 5626 | 98.43c | 99.10% | +0.67 pts | +0.43 a +0.92 | 52 |
+| TOTAL | tocadas | 4360 | 98.29c | 98.91% | +0.62 pts | +0.32 a +0.93 | 49 |
 
 Peores casos del registro sombra:
 
