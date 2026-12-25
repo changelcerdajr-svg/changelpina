@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.0 de 28 | corridas: 351
-- Capital inicial: $1,000.00 | valor actual: $1,068.97 | P&L: $+68.97 (+6.90%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 14.0 de 28 | corridas: 352
+- Capital inicial: $1,000.00 | valor actual: $1,069.11 | P&L: $+69.11 (+6.91%)
 - Efectivo libre: $322.42 | en ordenes abiertas: $533.66 (10) | en posiciones: $212.98 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 522 colocadas, 94 llenadas, 216 tocadas sin llenarse (sorteo 30%), 202 expiradas
@@ -29,14 +29,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $53.22 | 95.8c | 95.8c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 62°F and 63°F on December |
 | $53.22 | 96.9c | 96.9c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 48°F and 49°F on December 24? |
-| $53.09 | 99.2c | 99.1c | deportes_previo |  | Exact Margin: Tie |
-| $53.45 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
+| $53.09 | 99.2c | 99.2c | deportes_previo |  | Exact Margin: Tie |
+| $53.45 | 99.6c | 99.7c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 24, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5331 | abiertas: 270 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5331 | abiertas: 281 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
