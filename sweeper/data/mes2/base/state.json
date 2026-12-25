@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 269.9347,
+ "cash": 323.6868,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -130,27 +130,6 @@
    "liq": 1041
   },
   {
-   "oid": "8024406-1798220968",
-   "id": "8024406",
-   "q": "Bitcoin Up or Down - December 25, 12:00PM-1:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1612472",
-   "side": 1,
-   "token": "842096913601044500527323657595967004898916445488355522226172265110330933249",
-   "px": 0.974,
-   "tick": 0.001,
-   "mid": 0.9745,
-   "bid": 0.971,
-   "ask": 0.978,
-   "shares": 55.187,
-   "cost": 53.7521,
-   "ts": 1798220968.769235,
-   "end_ts": 1798221600.0,
-   "hours": 0.18,
-   "liq": 9379
-  },
-  {
    "oid": "8024407-1798220968",
    "id": "8024407",
    "q": "Ethereum Up or Down - December 25, 12:00PM-1:00PM ET",
@@ -170,27 +149,6 @@
    "end_ts": 1798221600.0,
    "hours": 0.18,
    "liq": 3925
-  },
-  {
-   "oid": "8001372-1798220968",
-   "id": "8001372",
-   "q": "Will the highest temperature in Warsaw be 6°C on December 25?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1605702",
-   "side": 1,
-   "token": "1228513172487691969845089455927948990802906906900001607521723898242388723201",
-   "px": 0.95,
-   "tick": 0.01,
-   "mid": 0.955,
-   "bid": 0.95,
-   "ask": 0.96,
-   "shares": 56.5812,
-   "cost": 53.7521,
-   "ts": 1798220968.769235,
-   "end_ts": 1798200000.0,
-   "hours": -5.82,
-   "liq": 1024
   },
   {
    "oid": "7908146-1798220968",
@@ -335,6 +293,29 @@
    "mark": 0.984,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "8024406-1798220968",
+   "id": "8024406",
+   "q": "Bitcoin Up or Down - December 25, 12:00PM-1:00PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1612472",
+   "side": 1,
+   "token": "842096913601044500527323657595967004898916445488355522226172265110330933249",
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.9745,
+   "bid": 0.971,
+   "ask": 0.978,
+   "shares": 55.187,
+   "cost": 53.7521,
+   "ts": 1798220968.769235,
+   "end_ts": 1798221600.0,
+   "hours": 0.18,
+   "liq": 9379,
+   "fill_ts": 1798221669.845694,
+   "mark": 0.974
   }
  ],
  "closed": [
@@ -8046,14 +8027,27 @@
    "placed": 5,
    "shadow_open": 332,
    "shadow_closed": 61
+  },
+  {
+   "ts": "2026-12-25T18:01:42Z",
+   "equity": 1075.04,
+   "cash": 323.69,
+   "orders": 9,
+   "positions": 5,
+   "closed": 97,
+   "scanned": 10239,
+   "candidates": 189,
+   "placed": 0,
+   "shadow_open": 345,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
   "placed": 562,
-  "filled": 101,
+  "filled": 102,
   "expired": 212,
-  "touched_not_filled": 238
+  "touched_not_filled": 239
  },
  "shadow": [
   {
@@ -12370,6 +12364,175 @@
    "ts": 1798220968,
    "end_ts": 1798304400,
    "q": "Will the price of Bitcoin be above $52,000 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8031024",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "696106485780315932486040129959863467906868247500201822257978773945985269761",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798261200,
+   "q": "Will Ethereum reach $1,650 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7926592",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1043827378428272008020340365942303734024766122449334751861940446811595473665",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798304400,
+   "q": "Will the price of Solana be between $40 and $50 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "7926603",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "578659942829221004874347583482516988628197700218373511446328928218585759745",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798304400,
+   "q": "Will the price of Solana be above $65 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "7926657",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1081423807629483255717227815622130891033194398248349012041374648326563038977",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798304400,
+   "q": "Will the price of XRP be between $0.90 and $1.00 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "7942498",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "573223177087313165714438394037711351223834563072590720132586133029398773761",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798300800,
+   "q": "Spread: RCA Zemamra (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "7942522",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "835457272242591392596996989834676334629515002681099076975709654330179059713",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798300800,
+   "q": "Union Touarga Sports vs. RCA Zemamra: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7942541",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "675321682558549359161878782195564829428347605718112913281785173270354460673",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798300800,
+   "q": "Union Touarga Sports vs. RCA Zemamra: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "7950515",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "513256069981586650148515443141242363066372469946068273825988852962855747585",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798305300,
+   "q": "Spread: KVC Westerlo (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7996145",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "526767546852324128660140570679113701799801784477976057859139395597392412672",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798329600,
+   "q": "New York Islanders vs. Boston Bruins: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7996173",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "659537501566362753500944965376619817194057492437008823960998532185753387008",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798329600,
+   "q": "New Jersey Devils vs. Buffalo Sabres: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7996235",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "577127147907268313651393445816539383087958646445710288254230639881918349312",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798329600,
+   "q": "Toronto Maple Leafs vs. Montreal Canadiens: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7996296",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "785394882196659623284728332721153273590725004193481778256076900120821497856",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798329600,
+   "q": "Detroit Red Wings vs. Nashville Predators: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7996346",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "token": "581362784396265660461284774105489328498058204074769385997257510324468187136",
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798221669,
+   "end_ts": 1798329600,
+   "q": "Winnipeg Jets vs. Minnesota Wild: O/U 2.5",
    "touched": null
   }
  ]

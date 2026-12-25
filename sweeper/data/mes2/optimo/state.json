@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 301.5239,
+ "cash": 301.5083,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8020858-1798178491",
-   "id": "8020858",
-   "q": "Solana Up or Down - December 25, 1:00AM-1:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1610718",
-   "side": 0,
-   "token": "541774346477931058946217210282853415632879494243910445106375359837992124416",
-   "px": 0.97,
-   "tick": 0.001,
-   "mid": 0.97,
-   "bid": 0.96,
-   "ask": 0.98,
-   "shares": 51.7532,
-   "cost": 50.2006,
-   "ts": 1798178491.832394,
-   "end_ts": 1798178700.0,
-   "hours": 0.06,
-   "liq": 1392
-  },
   {
    "oid": "7970371-1798182109",
    "id": "7970371",
@@ -233,6 +212,27 @@
    "end_ts": 1798243140.0,
    "hours": 6.14,
    "liq": 2408
+  },
+  {
+   "oid": "8030956-1798221702",
+   "id": "8030956",
+   "q": "Will Bitcoin reach $55,000 on December 25?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1614632",
+   "side": 1,
+   "token": "682428627469708615014324503183796013557570811127590238173063012006410321921",
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.9975,
+   "bid": 0.997,
+   "ask": 0.998,
+   "shares": 50.3673,
+   "cost": 50.2162,
+   "ts": 1798221702.766713,
+   "end_ts": 1798261200.0,
+   "hours": 10.97,
+   "liq": 36025
   }
  ],
  "positions": [
@@ -307,7 +307,7 @@
    "hours": 19.96,
    "liq": 1765,
    "fill_ts": 1798218105.101025,
-   "mark": 0.9965,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   }
@@ -7787,13 +7787,26 @@
    "placed": 1,
    "shadow_open": 644,
    "shadow_closed": 62
+  },
+  {
+   "ts": "2026-12-25T18:02:16Z",
+   "equity": 1004.32,
+   "cash": 301.51,
+   "orders": 11,
+   "positions": 3,
+   "closed": 89,
+   "scanned": 10237,
+   "candidates": 251,
+   "placed": 1,
+   "shadow_open": 645,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 597,
+  "placed": 598,
   "filled": 92,
-  "expired": 278,
+  "expired": 279,
   "touched_not_filled": 216
  },
  "shadow": [
@@ -11022,58 +11035,6 @@
    "touched": 0
   },
   {
-   "id": "8020858",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "541774346477931058946217210282853415632879494243910445106375359837992124416",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798178700,
-   "q": "Solana Up or Down - December 25, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8020861",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "712851165783516639444680428742429092399706921065859740977573758497424670720",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798178700,
-   "q": "Bitcoin Up or Down - December 25, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7905885",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "882069387679038550623449404617694510904762253896158535743111583346154536960",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798218000,
-   "q": "Will the price of Ethereum be above $1,500 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905903",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1285952660969759392113829513004542693306185312815335159445585694023516947457",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798218000,
-   "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 25?",
-   "touched": null
-  },
-  {
    "id": "7928707",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -11084,7 +11045,7 @@
    "ts": 1798178491,
    "end_ts": 1798261140,
    "q": "Will ChatGPT be #1 Free App in the US Apple App Store on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7928718",
@@ -11097,7 +11058,7 @@
    "ts": 1798178491,
    "end_ts": 1798261140,
    "q": "Will Trump's approval rating be less than 36.5 on December 25, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7928760",
@@ -11110,7 +11071,7 @@
    "ts": 1798178491,
    "end_ts": 1798261140,
    "q": "Will Trump's approval rating be at least 40.0 on December 25, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8030953",
@@ -11123,7 +11084,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin reach $57,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030954",
@@ -11136,7 +11097,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin reach $56,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030956",
@@ -11149,7 +11110,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin reach $55,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030958",
@@ -11162,7 +11123,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin reach $54,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030974",
@@ -11175,7 +11136,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin dip to $46,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030976",
@@ -11188,7 +11149,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin dip to $45,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030978",
@@ -11201,7 +11162,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin dip to $44,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030980",
@@ -11214,7 +11175,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin dip to $43,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030984",
@@ -11227,7 +11188,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Bitcoin dip to $42,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031014",
@@ -11240,7 +11201,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum reach $1,900 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031016",
@@ -11253,7 +11214,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum reach $1,850 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031018",
@@ -11266,7 +11227,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum reach $1,800 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031020",
@@ -11279,7 +11240,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum reach $1,750 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031033",
@@ -11292,7 +11253,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum dip to $1,400 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031035",
@@ -11305,7 +11266,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum dip to $1,350 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031037",
@@ -11318,7 +11279,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum dip to $1,300 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031040",
@@ -11331,7 +11292,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Ethereum dip to $1,250 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031042",
@@ -11344,7 +11305,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Solana reach $85 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031043",
@@ -11357,7 +11318,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Solana reach $80 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031044",
@@ -11370,7 +11331,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Solana reach $75 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031056",
@@ -11383,7 +11344,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Solana dip to $45 on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8031058",
@@ -11396,7 +11357,7 @@
    "ts": 1798178491,
    "end_ts": 1798261200,
    "q": "Will Solana dip to $40 on December 25?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7970371",
@@ -16167,6 +16128,71 @@
    "ts": 1798221022,
    "end_ts": 1798304400,
    "q": "Will the price of Bitcoin be above $52,000 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8031024",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "696106485780315932486040129959863467906868247500201822257978773945985269761",
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798221702,
+   "end_ts": 1798261200,
+   "q": "Will Ethereum reach $1,650 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8020400",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "992235014531253543821601147174929867519883898517191993026031913111560126465",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798221702,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Seoul (Incheon) be -16°C or below on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8021935",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "979520076385978090528996416077356954934739110997088664060252957918403493889",
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798221702,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Denver be 37°F or below on December 26?",
+   "touched": null
+  },
+  {
+   "id": "7926592",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "1043827378428272008020340365942303734024766122449334751861940446811595473665",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798221702,
+   "end_ts": 1798304400,
+   "q": "Will the price of Solana be between $40 and $50 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "7926603",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "578659942829221004874347583482516988628197700218373511446328928218585759745",
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798221702,
+   "end_ts": 1798304400,
+   "q": "Will the price of Solana be above $65 on December 26?",
    "touched": null
   }
  ]
