@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 14.4 de 28 | corridas: 362
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 14.4 de 28 | corridas: 363
 - Capital inicial: $1,000.00 | valor actual: $1,004.30 | P&L: $+4.30 (+0.43%)
-- Efectivo libre: $402.11 | en ordenes abiertas: $552.13 (11) | en posiciones: $50.13 (1)
+- Efectivo libre: $452.31 | en ordenes abiertas: $501.94 (10) | en posiciones: $50.13 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 583 colocadas, 90 llenadas, 206 tocadas sin llenarse (sorteo 30%), 276 expiradas
+- Ordenes virtuales: 583 colocadas, 90 llenadas, 207 tocadas sin llenarse (sorteo 30%), 276 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,7 +34,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6201 | abiertas: 470 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6201 | abiertas: 476 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
