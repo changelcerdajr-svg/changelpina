@@ -187,3 +187,30 @@ El mes 2 corre tres perfiles desde cero, cada uno con $1,000 virtuales, en `data
 Los tres comparten el mismo simulador (incluido el sorteo del 30%), así que la comparación es justa.
 Ojo: como una orden que pierde el sorteo puede volver a ponerse en la siguiente corrida, el llenado
 efectivo por mercado sale más alto que 30% (36% en el base del mes 1, 57% en el agresivo).
+
+## Revisión del simulador (26 de diciembre de 2026)
+
+**Los llenados de los meses 1 y 2 no eran reales.** El simulador usaba el historial de precios, que es el
+punto medio y no ventas. Esas carteras no sirven como prueba de ventaja; sus datos no se tocan.
+
+- **Dos modelos de llenado.** Cada carpeta usa siempre el suyo (guardado en su `state.json`): `historial`
+  (meses 1 y 2) y `ventas` (`MODELO=ventas`, mes 3 en `data/mes3/`). El nuevo exige ventas reales
+  (`/v2/trades`) que cubran todas las acciones de la orden mientras estaba viva, sin sorteo.
+  - *Optimista*: vendidas al límite o mejor. *Conservadora*: al menos 1 tick por debajo. La cartera compra
+    con la conservadora.
+  - En deportes la orden muere al empezar el partido, porque Polymarket cancela ahí las órdenes en espera.
+  - Si la API falla la fila queda `sin_dato`, nunca "no tocada".
+- **Mes 3:** arranca solo el 8 de enero de 2027, al terminar el mes 2 (`INICIO` en el workflow).
+- **Veredicto:** sale del registro sombra con ventas reales. "Positivo" exige que el límite inferior del IC95
+  (agrupado por evento) pase de 0 en las dos lecturas, con al menos 100 casos.
+- **Categorías:** `src/categorias.py` usa primero los campos de Gamma y luego el texto. Corregidas el 26 de
+  diciembre de 2026; entran en vigor en la primera corrida tras fusionar, y cada `REPORT.md` anota esa hora.
+  `fetch_backtest.category()` no cambia.
+- **Escáner:** ya no se corta en 2,100 mercados por ventana. Entra en vigor a la vez que las categorías, así
+  que desde esa hora el mes 2 ve más mercados que antes.
+- **Días sin datos:** del 10 de diciembre a las 19:02 al 15 a las 15:58 UTC Polymarket había retirado la API de
+  historial (HTTP 410). El reporte muestra los días efectivos.
+
+Recalcular los meses viejos (solo lee sus carpetas; escribe en `data/recalculo/`): `python3 src/recalculo.py`
+
+Pruebas con casos fijos, sin red: `python3 -m unittest discover -s tests`
