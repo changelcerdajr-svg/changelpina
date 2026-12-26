@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.1 de 28 | corridas: 380
-- Capital inicial: $1,000.00 | valor actual: $1,079.42 | P&L: $+79.42 (+7.94%)
-- Efectivo libre: $433.57 | en ordenes abiertas: $538.38 (10) | en posiciones: $107.74 (2)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.1 de 28 | corridas: 381
+- Capital inicial: $1,000.00 | valor actual: $1,079.72 | P&L: $+79.72 (+7.97%)
+- Efectivo libre: $433.07 | en ordenes abiertas: $538.88 (10) | en posiciones: $107.74 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 573 colocadas, 104 llenadas, 244 tocadas sin llenarse (sorteo 30%), 215 expiradas
+- Ordenes virtuales: 575 colocadas, 104 llenadas, 244 tocadas sin llenarse (sorteo 30%), 217 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,14 +27,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $53.87 | 97.2c | 96.7c | deportes_previo |  | Spread: Warriors (-23.5) |
+| $53.87 | 97.2c | 97.2c | deportes_previo |  | Spread: Warriors (-23.5) |
 | $53.87 | 98.7c | 98.7c | cripto_cierre |  | Will the next GPT Sol model (6.3+) be released on December 25, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5662 | abiertas: 302 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5662 | abiertas: 309 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

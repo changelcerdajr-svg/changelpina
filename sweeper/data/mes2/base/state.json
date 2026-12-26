@@ -1,50 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 433.5748,
+ "cash": 433.0744,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7905879-1798207271",
-   "id": "7905879",
-   "q": "Will the price of Ethereum be above $1,300 on December 25?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1582800",
-   "side": 0,
-   "token": "548430500867498889045180204963834061661769975109420395019017996314125271040",
-   "px": 0.999,
-   "tick": 0.001,
-   "mid": 0.999,
-   "bid": 0.998,
-   "ask": 1,
-   "shares": 53.7898,
-   "cost": 53.736,
-   "ts": 1798207271.040237,
-   "end_ts": 1798218000.0,
-   "hours": 2.98,
-   "liq": 26966
-  },
-  {
-   "oid": "7908113-1798207271",
-   "id": "7908113",
-   "q": "Will \"Last Christmas - Wham!\" be the #1 song this week?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1583314",
-   "side": 0,
-   "token": "957514682370487858671991046424762599917099044895869569963014244043822466816",
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.994,
-   "bid": 0.99,
-   "ask": 0.998,
-   "shares": 54.0603,
-   "cost": 53.736,
-   "ts": 1798207271.040237,
-   "end_ts": 1798243140.0,
-   "hours": 9.96,
-   "liq": 1145
-  },
   {
    "oid": "7905905-1798214469",
    "id": "7905905",
@@ -212,6 +170,48 @@
    "end_ts": 1798261140.0,
    "hours": 2.96,
    "liq": 4430
+  },
+  {
+   "oid": "7029478-1798254069",
+   "id": "7029478",
+   "q": "Will the next Gemini Carbon model (4.1+) be released on December 25, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1383747",
+   "side": 1,
+   "token": "15869892386174677451634521447878181328520067867333957477309173864776314754766",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.994,
+   "ask": 0.998,
+   "shares": 54.2031,
+   "cost": 53.9862,
+   "ts": 1798254069.659413,
+   "end_ts": 1798261140.0,
+   "hours": 1.96,
+   "liq": 3998
+  },
+  {
+   "oid": "7685007-1798254069",
+   "id": "7685007",
+   "q": "Next GPT Sol (6.3+) released by December 25, 2026?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1427706",
+   "side": 1,
+   "token": "9267665372187290282101079316144333967176706521362764551794519467314157447693",
+   "px": 0.992,
+   "tick": 0.001,
+   "mid": 0.992,
+   "bid": 0.985,
+   "ask": 0.999,
+   "shares": 54.4216,
+   "cost": 53.9862,
+   "ts": 1798254069.659413,
+   "end_ts": 1798261140.0,
+   "hours": 1.96,
+   "liq": 5681
   }
  ],
  "positions": [
@@ -236,7 +236,7 @@
    "hours": 8.48,
    "liq": 17920,
    "fill_ts": 1798228870.729637,
-   "mark": 0.967,
+   "mark": 0.9725,
    "stuck": false,
    "disputed": false
   },
@@ -8240,13 +8240,26 @@
    "placed": 1,
    "shadow_open": 302,
    "shadow_closed": 33
+  },
+  {
+   "ts": "2026-12-26T03:01:38Z",
+   "equity": 1079.72,
+   "cash": 433.07,
+   "orders": 10,
+   "positions": 2,
+   "closed": 102,
+   "scanned": 9290,
+   "candidates": 166,
+   "placed": 2,
+   "shadow_open": 309,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 573,
+  "placed": 575,
   "filled": 104,
-  "expired": 215,
+  "expired": 217,
   "touched_not_filled": 244
  },
  "shadow": [
@@ -10081,7 +10094,7 @@
    "ts": 1798207271,
    "end_ts": 1798290000,
    "q": "Spread: Dagenham and Redbridge FC (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8034447",
@@ -10094,7 +10107,7 @@
    "ts": 1798207271,
    "end_ts": 1798288200,
    "q": "Spread: Burnley FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8034460",
@@ -10107,7 +10120,7 @@
    "ts": 1798207271,
    "end_ts": 1798288200,
    "q": "Bolton Wanderers FC vs. Burnley FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8035534",
@@ -10120,7 +10133,7 @@
    "ts": 1798207271,
    "end_ts": 1798284600,
    "q": "Spread: Ayutthaya United FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7909265",
@@ -10133,7 +10146,7 @@
    "ts": 1798207271,
    "end_ts": 1798315200,
    "q": "Spread: Newcastle United FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7909278",
@@ -10146,7 +10159,7 @@
    "ts": 1798207271,
    "end_ts": 1798315200,
    "q": "Newcastle United FC vs. Manchester City FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7909291",
@@ -10159,7 +10172,7 @@
    "ts": 1798207271,
    "end_ts": 1798315200,
    "q": "Newcastle United FC vs. Manchester City FC: Newcastle United FC O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7909298",
@@ -10172,7 +10185,7 @@
    "ts": 1798207271,
    "end_ts": 1798315200,
    "q": "Newcastle United FC vs. Manchester City FC: Manchester City FC O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7930950",
@@ -10185,7 +10198,7 @@
    "ts": 1798207271,
    "end_ts": 1798314300,
    "q": "Spread: RAAL La Louviere (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7930951",
@@ -10198,7 +10211,7 @@
    "ts": 1798207271,
    "end_ts": 1798314300,
    "q": "Spread: SK Beveren (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7930962",
@@ -10211,7 +10224,7 @@
    "ts": 1798207271,
    "end_ts": 1798314300,
    "q": "RAAL La Louviere vs. SK Beveren: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7942303",
@@ -10224,7 +10237,7 @@
    "ts": 1798207271,
    "end_ts": 1798315200,
    "q": "COD Meknès vs. Maghreb AS de Fès: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7942319",
@@ -10237,7 +10250,7 @@
    "ts": 1798207271,
    "end_ts": 1798315200,
    "q": "COD Meknès vs. Maghreb AS de Fès: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8003933",
@@ -12174,6 +12187,97 @@
    "ts": 1798250468,
    "end_ts": 1798317000,
    "q": "Spread: Hawks (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8030964",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "730084072472329191993192618888943044782109603438171961977460588441205997569",
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798261200,
+   "q": "Will Bitcoin reach $51,000 on December 25?",
+   "touched": null
+  },
+  {
+   "id": "7899884",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "693596868656223147779719189131212258699627785875301980462532014369811726337",
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798288200,
+   "q": "Aston Villa FC vs. Leeds United FC: Aston Villa FC 1st Half O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "8041455",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "646268974001524693675310931823385980488987088120465292931543139168194396161",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798333200,
+   "q": "Spread: Mavericks (-29.5)",
+   "touched": null
+  },
+  {
+   "id": "8041472",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "494992943751428658635875243626186170827099211789487217631073126386514264065",
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798342200,
+   "q": "Spread: Clippers (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "7820067",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "828492992339886381060119408017889984646018017251996700483969298794993942529",
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798354800,
+   "q": "Melbourne City FC vs. Auckland FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7820068",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "804453699911327983332143112137982627621039881751251138480911719261276209153",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798354800,
+   "q": "Melbourne City FC vs. Auckland FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7820069",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "token": "620429584752175316244103674871800412121928056931988453635131935441532485633",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798254069,
+   "end_ts": 1798354800,
+   "q": "Melbourne City FC vs. Auckland FC: O/U 8.5",
    "touched": null
   }
  ]
