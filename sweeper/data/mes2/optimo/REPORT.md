@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 15.7 de 28 | corridas: 398
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 15.7 de 28 | corridas: 399
 - Dias efectivos (con datos para ver llenados): 11.0 de 15.7
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 12 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 6 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,005.47 | P&L: $+5.47 (+0.55%)
+- Escaner: 15 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 7 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,004.11 | P&L: $+4.11 (+0.41%)
 - Efectivo libre: $352.31 | en ordenes abiertas: $452.45 (9) | en posiciones: $200.98 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 633 colocadas, 98 llenadas, 232 tocadas sin llenarse (sorteo 30%), 294 expiradas, 0 sin dato
@@ -34,27 +34,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.21 | 99.6c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 26? |
 | $50.21 | 99.7c | 99.2c | clima_cierre |  | Will the highest temperature in London be 11°C on December 26? |
-| $50.28 | 99.8c | 99.8c | clima_cierre |  | Will it rain in Houston, TX on December 25? |
-| $50.28 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $50.28 | 99.8c | 97.0c | clima_cierre |  | Will it rain in Houston, TX on December 25? |
+| $50.28 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6724 | sin dato: 0 | abiertas: 708 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6772 | sin dato: 0 | abiertas: 668 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3275 | 40 | 99.01c | 99.15% | +0.14 pts | -0.14 a +0.42 | 28 |
-| clima_cierre | tocadas | 1800 | 38 | 98.76c | 98.56% | -0.21 pts | -0.68 a +0.27 | 26 |
+| clima_cierre | todas | 3323 | 40 | 99.01c | 99.13% | +0.12 pts | -0.16 a +0.40 | 29 |
+| clima_cierre | tocadas | 1821 | 38 | 98.76c | 98.52% | -0.25 pts | -0.72 a +0.23 | 27 |
 | cripto_cierre | todas | 2335 | 165 | 98.77c | 99.61% | +0.85 pts | +0.48 a +1.22 | 9 |
 | cripto_cierre | tocadas | 1655 | 117 | 98.65c | 99.46% | +0.81 pts | +0.28 a +1.34 | 9 |
 | deportes_ganador | todas | 355 | 132 | 98.41c | 99.44% | +1.03 pts | +0.25 a +1.80 | 2 |
 | deportes_ganador | tocadas | 256 | 115 | 98.26c | 99.61% | +1.35 pts | +0.57 a +2.13 | 1 |
 | otros_cierre | todas | 759 | 57 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
 | otros_cierre | tocadas | 518 | 52 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 6724 | 394 | 98.88c | 99.42% | +0.54 pts | +0.32 a +0.76 | 39 |
-| TOTAL | tocadas | 4229 | 322 | 98.68c | 99.15% | +0.47 pts | +0.14 a +0.80 | 36 |
+| TOTAL | todas | 6772 | 394 | 98.88c | 99.41% | +0.53 pts | +0.31 a +0.75 | 40 |
+| TOTAL | tocadas | 4250 | 322 | 98.68c | 99.13% | +0.45 pts | +0.12 a +0.77 | 37 |
 
 Peores casos del registro sombra:
 

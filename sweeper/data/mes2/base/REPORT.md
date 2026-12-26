@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.7 de 28 | corridas: 398
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.7 de 28 | corridas: 399
 - Dias efectivos (con datos para ver llenados): 11.0 de 15.7
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 12 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 6 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,081.96 | P&L: $+81.96 (+8.20%)
-- Efectivo libre: $324.87 | en ordenes abiertas: $648.98 (12) | en posiciones: $108.11 (2)
+- Escaner: 15 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 7 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,082.04 | P&L: $+82.04 (+8.20%)
+- Efectivo libre: $324.74 | en ordenes abiertas: $649.12 (12) | en posiciones: $108.11 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 599 colocadas, 106 llenadas, 257 tocadas sin llenarse (sorteo 30%), 224 expiradas, 0 sin dato
+- Ordenes virtuales: 604 colocadas, 106 llenadas, 261 tocadas sin llenarse (sorteo 30%), 225 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -31,18 +31,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $54.10 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
-| $54.01 | 99.5c | 99.6c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
+| $54.10 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $54.01 | 99.5c | 99.7c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 5804 | sin dato: 0 | abiertas: 397 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5808 | sin dato: 0 | abiertas: 396 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2159 | 132 | 98.74c | 99.58% | +0.84 pts | +0.44 a +1.24 | 9 |
+| cripto_cierre | todas | 2163 | 132 | 98.74c | 99.58% | +0.84 pts | +0.44 a +1.24 | 9 |
 | cripto_cierre | tocadas | 1558 | 109 | 98.62c | 99.42% | +0.80 pts | +0.25 a +1.35 | 9 |
 | deportes_previo | todas | 2821 | 242 | 98.11c | 98.53% | +0.42 pts | -0.11 a +0.96 | 43 |
 | deportes_previo | tocadas | 2340 | 231 | 98.00c | 98.35% | +0.36 pts | -0.27 a +0.99 | 40 |
@@ -50,7 +50,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | otros_cierre | tocadas | 523 | 50 | 98.72c | 99.81% | +1.09 pts | +0.69 a +1.49 | 1 |
 | post_fin_95_97 | todas | 55 | 27 | 96.20c | 100.00% | +3.80 pts | +3.62 a +3.99 | 0 |
 | post_fin_95_97 | tocadas | 44 | 25 | 96.20c | 100.00% | +3.80 pts | +3.61 a +3.99 | 0 |
-| TOTAL | todas | 5804 | 442 | 98.43c | 99.11% | +0.68 pts | +0.38 a +0.99 | 53 |
+| TOTAL | todas | 5808 | 442 | 98.43c | 99.11% | +0.68 pts | +0.38 a +0.99 | 53 |
 | TOTAL | tocadas | 4465 | 401 | 98.28c | 98.91% | +0.63 pts | +0.25 a +1.02 | 50 |
 
 Peores casos del registro sombra:
