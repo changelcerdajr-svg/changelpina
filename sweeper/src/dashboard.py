@@ -3,7 +3,8 @@ import json, os, csv, sys, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from medicion import ventaja
 
-PROFILES = [("optimo_m3", "data/mes3/optimo"), ("base_m3", "data/mes3/base"), ("agresivo_m3", "data/mes3/agresivo"),
+# El primero es el perfil vigente; los demas salen solo en la pestana Archivo.
+PROFILES = [("base_m3", "data/mes3/base"),
             ("optimo", "data/mes2/optimo"), ("base", "data/mes2/base"), ("agresivo", "data/mes2/agresivo"),
             ("base_m1", "data/paper"), ("agresivo_m1", "data/paper_agresivo")]
 TEMPLATE = "src/dashboard_template.html"
