@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 432.8511,
+ "cash": 378.7464,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -223,6 +223,31 @@
    "end_ts": 1798347600.0,
    "hours": 8.98,
    "liq": 30625
+  },
+  {
+   "oid": "8021953-1798318886",
+   "id": "8021953",
+   "q": "Will the highest temperature in Los Angeles be between 74°F and 75°F on December 26?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1611323",
+   "side": 1,
+   "condition_id": "0x02622777dc77673d23f13ff282e839b6a4000b00000000000000000000000700",
+   "token": "1078049109073816490025613126686929212784011854960669323565225632518172051201",
+   "event_id": "1611323",
+   "game_ts": null,
+   "placed_ts": 1798318939.9272068,
+   "px": 0.966,
+   "tick": 0.001,
+   "mid": 0.9665,
+   "bid": 0.953,
+   "ask": 0.98,
+   "shares": 56.009,
+   "cost": 54.1047,
+   "ts": 1798318886.873707,
+   "end_ts": 1798286400.0,
+   "hours": -9.02,
+   "liq": 2256
   }
  ],
  "positions": [
@@ -247,7 +272,7 @@
    "hours": 20.96,
    "liq": 2450,
    "fill_ts": 1798275669.853263,
-   "mark": 0.996,
+   "mark": 0.995,
    "stuck": false,
    "disputed": false
   },
@@ -8736,11 +8761,31 @@
    "placed": 0,
    "shadow_open": 358,
    "shadow_closed": 8
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-26T21:02:20Z",
+   "equity": 1082.09,
+   "cash": 378.75,
+   "orders": 10,
+   "positions": 3,
+   "closed": 104,
+   "scanned": 12743,
+   "candidates": 195,
+   "placed": 1,
+   "shadow_open": 358,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 611,
+  "placed": 612,
   "filled": 107,
   "expired": 227,
   "touched_not_filled": 268
@@ -10255,19 +10300,6 @@
    "touched": 0
   },
   {
-   "id": "8041458",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "491647012301484067809172358569574660913443291951348900380557829267540410369",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798275669,
-   "end_ts": 1798308000,
-   "q": "Spread: Trail Blazers (-31.5)",
-   "touched": null
-  },
-  {
    "id": "7839032",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10278,7 +10310,7 @@
    "ts": 1798275669,
    "end_ts": 1798320600,
    "q": "Spread: Colts (-13.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8046158",
@@ -10291,7 +10323,7 @@
    "ts": 1798275669,
    "end_ts": 1798333200,
    "q": "Spread: Pistons (-29.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7953028",
@@ -10304,7 +10336,7 @@
    "ts": 1798275669,
    "end_ts": 1798383600,
    "q": "KRC Genk vs. Lommel SK: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8023254",
@@ -10317,7 +10349,7 @@
    "ts": 1798275669,
    "end_ts": 1798383600,
    "q": "Sharkia ENPPI vs. National Bank of Egypt Club: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7906489",
@@ -14278,6 +14310,24 @@
    "ts": 1798318632,
    "end_ts": 1798403400,
    "q": "Spread: SC Farense (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8021953",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02622777dc77673d23f13ff282e839b6a4000b00000000000000000000000700",
+   "token": "1078049109073816490025613126686929212784011854960669323565225632518172051201",
+   "event_id": "1611323",
+   "game_ts": null,
+   "placed_ts": 1798318939.9490237,
+   "shares": 51.7598,
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1798318886,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Los Angeles be between 74°F and 75°F on December 26?",
    "touched": null
   }
  ],
