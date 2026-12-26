@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.1 de 28 | corridas: 381
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.1 de 28 | corridas: 382
 - Capital inicial: $1,000.00 | valor actual: $1,079.72 | P&L: $+79.72 (+7.97%)
 - Efectivo libre: $433.07 | en ordenes abiertas: $538.88 (10) | en posiciones: $107.74 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 575 colocadas, 104 llenadas, 244 tocadas sin llenarse (sorteo 30%), 217 expiradas
+- Ordenes virtuales: 576 colocadas, 104 llenadas, 245 tocadas sin llenarse (sorteo 30%), 217 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,20 +34,20 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5662 | abiertas: 309 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5663 | abiertas: 309 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2096 | 98.75c | 99.62% | +0.87 pts | +0.60 a +1.13 | 8 |
-| cripto_cierre | tocadas | 1509 | 98.63c | 99.47% | +0.84 pts | +0.48 a +1.21 | 8 |
+| cripto_cierre | todas | 2097 | 98.75c | 99.62% | +0.87 pts | +0.60 a +1.13 | 8 |
+| cripto_cierre | tocadas | 1510 | 98.63c | 99.47% | +0.84 pts | +0.48 a +1.21 | 8 |
 | deportes_previo | todas | 2772 | 98.11c | 98.50% | +0.39 pts | -0.05 a +0.84 | 43 |
 | deportes_previo | tocadas | 2309 | 98.00c | 98.33% | +0.33 pts | -0.18 a +0.85 | 40 |
 | otros_cierre | todas | 746 | 98.88c | 99.87% | +0.98 pts | +0.72 a +1.25 | 1 |
 | otros_cierre | tocadas | 512 | 98.71c | 99.80% | +1.09 pts | +0.71 a +1.48 | 1 |
 | post_fin_95_97 | todas | 48 | 96.24c | 100.00% | +3.76 pts | +3.59 a +3.93 | 0 |
 | post_fin_95_97 | tocadas | 38 | 96.26c | 100.00% | +3.74 pts | +3.56 a +3.92 | 0 |
-| TOTAL | todas | 5662 | 98.43c | 99.11% | +0.68 pts | +0.43 a +0.92 | 52 |
-| TOTAL | tocadas | 4368 | 98.29c | 98.91% | +0.63 pts | +0.32 a +0.93 | 49 |
+| TOTAL | todas | 5663 | 98.43c | 99.11% | +0.68 pts | +0.43 a +0.92 | 52 |
+| TOTAL | tocadas | 4369 | 98.29c | 98.91% | +0.63 pts | +0.32 a +0.93 | 49 |
 
 Peores casos del registro sombra:
 

@@ -172,27 +172,6 @@
    "liq": 21599
   },
   {
-   "oid": "7029478-1798254099",
-   "id": "7029478",
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 25, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1383747",
-   "side": 1,
-   "token": "15869892386174677451634521447878181328520067867333957477309173864776314754766",
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.994,
-   "ask": 0.998,
-   "shares": 50.46,
-   "cost": 50.2582,
-   "ts": 1798254099.265849,
-   "end_ts": 1798261140.0,
-   "hours": 1.96,
-   "liq": 3998
-  },
-  {
    "oid": "7685007-1798254099",
    "id": "7685007",
    "q": "Next GPT Sol (6.3+) released by December 25, 2026?",
@@ -289,6 +268,29 @@
    "mark": 0.997,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "7029478-1798254099",
+   "id": "7029478",
+   "q": "Will the next Gemini Carbon model (4.1+) be released on December 25, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1383747",
+   "side": 1,
+   "token": "15869892386174677451634521447878181328520067867333957477309173864776314754766",
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.994,
+   "ask": 0.998,
+   "shares": 50.46,
+   "cost": 50.2582,
+   "ts": 1798254099.265849,
+   "end_ts": 1798261140.0,
+   "hours": 1.96,
+   "liq": 3998,
+   "fill_ts": 1798254406.31548,
+   "mark": 0.996
   }
  ],
  "closed": [
@@ -7986,12 +7988,25 @@
    "placed": 2,
    "shadow_open": 578,
    "shadow_closed": 0
+  },
+  {
+   "ts": "2026-12-26T03:07:24Z",
+   "equity": 1005.16,
+   "cash": 352.26,
+   "orders": 9,
+   "positions": 4,
+   "closed": 92,
+   "scanned": 9398,
+   "candidates": 205,
+   "placed": 0,
+   "shadow_open": 579,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
   "placed": 611,
-  "filled": 95,
+  "filled": 96,
   "expired": 285,
   "touched_not_filled": 221
  },
@@ -13171,45 +13186,6 @@
    "touched": 0
   },
   {
-   "id": "8022915",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "666016237935452396508425188740667987376114728301004087816412310463009783809",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798210924,
-   "end_ts": 1798218000,
-   "q": "XRP Up or Down - December 25, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8022917",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "723951260838235815788121138077581141264679294567438701713267601121564688385",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798210924,
-   "end_ts": 1798218000,
-   "q": "Solana Up or Down - December 25, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8022932",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "837383912067438447866261766675952398697141137371650328052223295347583090689",
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798210924,
-   "end_ts": 1798218000,
-   "q": "Ethereum Up or Down - December 25, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
    "id": "7214175",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -13220,7 +13196,7 @@
    "ts": 1798210924,
    "end_ts": 1798261140,
    "q": "Will US crude oil reserves fall to 255M by December 25, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8030960",
@@ -13233,7 +13209,7 @@
    "ts": 1798210924,
    "end_ts": 1798261200,
    "q": "Will Bitcoin reach $53,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031022",
@@ -13246,7 +13222,7 @@
    "ts": 1798210924,
    "end_ts": 1798261200,
    "q": "Will Ethereum reach $1,700 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8020104",
@@ -13259,7 +13235,7 @@
    "ts": 1798210924,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Tel Aviv be 18°C on December 26?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8020130",
@@ -13272,7 +13248,7 @@
    "ts": 1798210924,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Hong Kong be 16°C on December 26?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8020346",
@@ -13285,7 +13261,7 @@
    "ts": 1798210924,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Busan be 4°C or higher on December 26?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8020374",
@@ -13298,7 +13274,7 @@
    "ts": 1798210924,
    "end_ts": 1798286400,
    "q": "Will the lowest temperature in Paris be 4°C or below on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8020414",
@@ -13311,7 +13287,7 @@
    "ts": 1798210924,
    "end_ts": 1798286400,
    "q": "Will the lowest temperature in Seoul (Incheon) be -7°C on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7905887",
@@ -15508,6 +15484,58 @@
    "ts": 1798254099,
    "end_ts": 1798311600,
    "q": "Will it rain in Seattle, WA on December 25?",
+   "touched": null
+  },
+  {
+   "id": "8020074",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "992692458072161248948702652814587651248054178427573184399840350489058215424",
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798254406,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Wellington be 19°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020129",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1076768445864594157116342370061232182629859923827920579870764486860545721857",
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798254406,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Hong Kong be 15°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8020259",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1224673506811371353274756303873107160281727125043911991736940114687492621313",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798254406,
+   "end_ts": 1798286400,
+   "q": "Will the highest temperature in Wuhan be 4°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8021998",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1085094085696965159084642485474883184735547230373866098396868906646071412737",
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798254406,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Sao Paulo be 24°C on December 26?",
    "touched": null
   }
  ]
