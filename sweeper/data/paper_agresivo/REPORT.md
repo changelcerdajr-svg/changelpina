@@ -2,11 +2,13 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-11-13T13:15:42Z | dias corridos: 42.9 de 28 | corridas: 1068
+- Inicio: 2026-11-13T13:15:42Z | dias corridos: 43.0 de 28 | corridas: 1069
+- Dias efectivos (con datos para ver llenados): 25.5 de 28.0
+  - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Capital inicial: $1,000.00 | valor actual: $1,097.54 | P&L: $+97.54 (+9.75%)
 - Efectivo libre: $881.01 | en ordenes abiertas: $0.00 (0) | en posiciones: $221.83 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $221.83 en 3 posiciones
-- Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 30%), 170 expiradas
+- Ordenes virtuales: 1359 colocadas, 581 llenadas, 608 tocadas sin llenarse (sorteo 50%), 170 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,38 +42,38 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
+- Resueltas: 40241 | sin dato: 0 | abiertas: 17 | abiertas mas de 7 dias despues de su fecha de fin: 17
+- "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
+- El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
-- Resueltas: 40241 | abiertas: 17 | abiertas mas de 7 dias despues de su fecha de fin: 17
-
-| Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
-|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 10847 | 98.83c | 98.88% | +0.04 pts | -0.15 a +0.24 | 122 |
-| clima_cierre | tocadas | 10179 | 98.86c | 98.82% | -0.04 pts | -0.25 a +0.17 | 120 |
-| cripto_cierre | todas | 4878 | 98.49c | 98.09% | -0.40 pts | -0.78 a -0.02 | 93 |
-| cripto_cierre | tocadas | 4450 | 98.56c | 97.91% | -0.65 pts | -1.06 a -0.23 | 93 |
-| deportes_previo | todas | 18752 | 98.07c | 97.16% | -0.90 pts | -1.14 a -0.67 | 565 |
-| deportes_previo | tocadas | 18254 | 98.11c | 97.16% | -0.95 pts | -1.19 a -0.72 | 552 |
-| otros_cierre | todas | 5133 | 98.96c | 98.75% | -0.20 pts | -0.50 a +0.10 | 64 |
-| otros_cierre | tocadas | 4562 | 98.89c | 98.60% | -0.29 pts | -0.63 a +0.05 | 64 |
-| post_fin_90_97 | todas | 631 | 93.94c | 94.14% | +0.20 pts | -1.62 a +2.02 | 37 |
-| post_fin_90_97 | tocadas | 542 | 94.01c | 93.17% | -0.83 pts | -2.94 a +1.27 | 37 |
-| TOTAL | todas | 40241 | 98.37c | 97.89% | -0.48 pts | -0.62 a -0.34 | 881 |
-| TOTAL | tocadas | 37987 | 98.40c | 97.81% | -0.59 pts | -0.74 a -0.45 | 866 |
+| Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
+|---|---|---|---|---|---|---|---|---|
+| clima_cierre | todas | 10847 | 76 | 98.83c | 98.88% | +0.04 pts | -0.13 a +0.22 | 122 |
+| clima_cierre | tocadas | 10179 | 73 | 98.86c | 98.82% | -0.04 pts | -0.22 a +0.14 | 120 |
+| cripto_cierre | todas | 4878 | 227 | 98.49c | 98.09% | -0.40 pts | -1.13 a +0.33 | 93 |
+| cripto_cierre | tocadas | 4450 | 194 | 98.56c | 97.91% | -0.65 pts | -1.44 a +0.15 | 93 |
+| deportes_previo | todas | 18752 | 610 | 98.07c | 97.16% | -0.90 pts | -1.22 a -0.59 | 565 |
+| deportes_previo | tocadas | 18254 | 605 | 98.11c | 97.16% | -0.95 pts | -1.28 a -0.63 | 552 |
+| otros_cierre | todas | 5133 | 137 | 98.96c | 98.75% | -0.20 pts | -0.85 a +0.45 | 64 |
+| otros_cierre | tocadas | 4562 | 136 | 98.89c | 98.60% | -0.29 pts | -0.99 a +0.41 | 64 |
+| post_fin_90_97 | todas | 631 | 97 | 93.94c | 94.14% | +0.20 pts | -2.31 a +2.70 | 37 |
+| post_fin_90_97 | tocadas | 542 | 90 | 94.01c | 93.17% | -0.83 pts | -3.79 a +2.12 | 37 |
+| TOTAL | todas | 40241 | 1052 | 98.37c | 97.89% | -0.48 pts | -0.69 a -0.27 | 881 |
+| TOTAL | tocadas | 37987 | 1010 | 98.40c | 97.81% | -0.59 pts | -0.81 a -0.37 | 866 |
 
 Peores casos del registro sombra:
 
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Spread: Latina Calcio (-3.5)
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Spread: Denmark (-2.5)
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Spread: Grizzlies (-30.5)
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Union San Felipe vs. Union Espanola: O/U 6.5
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Will Drew Sample score the first touchdown?
-- 99.8c -> pago 0.0 | otros_cierre | tocada | Will "Heartland" be the top global Netflix movie this week?
-- 99.8c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Kuala Lumpur be 27°C on November 19?
-- 99.8c -> pago 0.0 | otros_cierre | tocada | Will Google (GOOGL) close above $280 on November 19?
-- 99.8c -> pago 0.0 | otros_cierre | tocada | Will Google (GOOGL) finish week of November 16 above $270?
-- 99.8c -> pago 0.0 | otros_cierre | tocada | Will Amazon (AMZN) close at $245-$250 on the final day of trading of the week of Nov 16 – 
+- 99.8c -> pago 0.0 | deportes_previo | Spread: Latina Calcio (-3.5)
+- 99.8c -> pago 0.0 | deportes_previo | Spread: Denmark (-2.5)
+- 99.8c -> pago 0.0 | deportes_previo | Spread: Grizzlies (-30.5)
+- 99.8c -> pago 0.0 | deportes_previo | Union San Felipe vs. Union Espanola: O/U 6.5
+- 99.8c -> pago 0.0 | deportes_previo | Will Drew Sample score the first touchdown?
+- 99.8c -> pago 0.0 | otros_cierre | Will "Heartland" be the top global Netflix movie this week?
+- 99.8c -> pago 0.0 | clima_cierre | Will the highest temperature in Kuala Lumpur be 27°C on November 19?
+- 99.8c -> pago 0.0 | otros_cierre | Will Google (GOOGL) close above $280 on November 19?
+- 99.8c -> pago 0.0 | otros_cierre | Will Google (GOOGL) finish week of November 16 above $270?
+- 99.8c -> pago 0.0 | otros_cierre | Will Amazon (AMZN) close at $245-$250 on the final day of trading of the week of Nov 16 – 
 
 ## Veredicto
 
-Positivo en papel: edge +0.25 pts por dolar invertido y +9.75% sobre el capital, ya con el supuesto de 30% de llenado. Ojo: es simulacion; el llenado real, la profundidad del libro y los mercados que se quedan sin resolver pueden cambiar el resultado.
+No concluyente: este mes se simulo con el punto medio, no con ventas reales, y no hay recalculo.

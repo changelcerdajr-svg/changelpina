@@ -2,11 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.5 de 28 | corridas: 392
-- Capital inicial: $1,000.00 | valor actual: $1,081.99 | P&L: $+81.99 (+8.20%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.5 de 28 | corridas: 393
+- Dias efectivos (con datos para ver llenados): 10.9 de 15.5
+  - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
+- Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
+- Escaner: 2 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 1 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,081.88 | P&L: $+81.88 (+8.19%)
 - Efectivo libre: $433.32 | en ordenes abiertas: $540.54 (10) | en posiciones: $108.11 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 590 colocadas, 106 llenadas, 252 tocadas sin llenarse (sorteo 30%), 222 expiradas
+- Ordenes virtuales: 590 colocadas, 106 llenadas, 252 tocadas sin llenarse (sorteo 30%), 222 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,41 +31,44 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $54.10 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
-| $54.01 | 99.5c | 99.7c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
+| $54.10 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $54.01 | 99.5c | 99.4c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
+- Resueltas: 5763 | sin dato: 0 | abiertas: 374 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
+- El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
-- Resueltas: 5761 | abiertas: 364 | abiertas mas de 7 dias despues de su fecha de fin: 2
-
-| Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
-|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2155 | 98.75c | 99.63% | +0.88 pts | +0.63 a +1.14 | 8 |
-| cripto_cierre | tocadas | 1555 | 98.62c | 99.49% | +0.86 pts | +0.51 a +1.22 | 8 |
-| deportes_previo | todas | 2782 | 98.11c | 98.51% | +0.40 pts | -0.05 a +0.85 | 43 |
-| deportes_previo | tocadas | 2317 | 98.00c | 98.34% | +0.34 pts | -0.18 a +0.85 | 40 |
-| otros_cierre | todas | 769 | 98.89c | 99.87% | +0.98 pts | +0.72 a +1.24 | 1 |
-| otros_cierre | tocadas | 523 | 98.72c | 99.81% | +1.09 pts | +0.72 a +1.47 | 1 |
-| post_fin_95_97 | todas | 55 | 96.20c | 100.00% | +3.80 pts | +3.64 a +3.97 | 0 |
-| post_fin_95_97 | tocadas | 44 | 96.20c | 100.00% | +3.80 pts | +3.62 a +3.98 | 0 |
-| TOTAL | todas | 5761 | 98.43c | 99.12% | +0.69 pts | +0.45 a +0.93 | 52 |
-| TOTAL | tocadas | 4439 | 98.28c | 98.93% | +0.65 pts | +0.35 a +0.95 | 49 |
+| Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
+|---|---|---|---|---|---|---|---|---|
+| cripto_cierre | todas | 2157 | 132 | 98.74c | 99.63% | +0.88 pts | +0.49 a +1.28 | 8 |
+| cripto_cierre | tocadas | 1557 | 109 | 98.62c | 99.49% | +0.86 pts | +0.32 a +1.41 | 8 |
+| deportes_previo | todas | 2782 | 239 | 98.11c | 98.51% | +0.40 pts | -0.14 a +0.94 | 43 |
+| deportes_previo | tocadas | 2317 | 228 | 98.00c | 98.34% | +0.34 pts | -0.29 a +0.97 | 40 |
+| otros_cierre | todas | 769 | 57 | 98.89c | 99.87% | +0.98 pts | +0.69 a +1.27 | 1 |
+| otros_cierre | tocadas | 523 | 50 | 98.72c | 99.81% | +1.09 pts | +0.69 a +1.49 | 1 |
+| post_fin_95_97 | todas | 55 | 27 | 96.20c | 100.00% | +3.80 pts | +3.62 a +3.99 | 0 |
+| post_fin_95_97 | tocadas | 44 | 25 | 96.20c | 100.00% | +3.80 pts | +3.61 a +3.99 | 0 |
+| TOTAL | todas | 5763 | 439 | 98.43c | 99.12% | +0.69 pts | +0.39 a +0.99 | 52 |
+| TOTAL | tocadas | 4441 | 398 | 98.28c | 98.93% | +0.65 pts | +0.26 a +1.03 | 49 |
 
 Peores casos del registro sombra:
 
-- 99.2c -> pago 0.0 | deportes_previo | tocada | ZED FC vs. Montakhab Suez Petrojet: O/U 6.5
-- 99.0c -> pago 0.0 | deportes_previo | tocada | GKS Katowice vs. Wisla Krakow: O/U 7.5
-- 98.9c -> pago 0.0 | deportes_previo | tocada | Khor Fakkan Club vs. Ajman Club: O/U 7.5
-- 98.9c -> pago 0.0 | deportes_previo | tocada | Spread: Rīga FC (-3.5)
-- 98.9c -> pago 0.0 | deportes_previo | tocada | Spread: TOP Oss (-3.5)
-- 98.8c -> pago 0.0 | cripto_cierre | tocada | Will XRP reach $0.80 on December 22?
-- 98.7c -> pago 0.0 | deportes_previo | tocada | Esperance Sportive de Tunis vs. Atletico Petroleos de Luanda: O/U 6.5
-- 98.6c -> pago 0.0 | cripto_cierre | tocada | Will Bitcoin reach $49,000 on December 22?
-- 98.5c -> pago 0.0 | cripto_cierre | tocada | Bitcoin Up or Down - December 10, 7:10PM-7:15PM ET
-- 98.4c -> pago 0.0 | cripto_cierre | tocada | SpaceX (SPCX) Up or Down - December 21, 12:15PM-12:30PM ET
+- 99.2c -> pago 0.0 | deportes_previo | ZED FC vs. Montakhab Suez Petrojet: O/U 6.5
+- 99.0c -> pago 0.0 | deportes_previo | GKS Katowice vs. Wisla Krakow: O/U 7.5
+- 98.9c -> pago 0.0 | deportes_previo | Khor Fakkan Club vs. Ajman Club: O/U 7.5
+- 98.9c -> pago 0.0 | deportes_previo | Spread: Rīga FC (-3.5)
+- 98.9c -> pago 0.0 | deportes_previo | Spread: TOP Oss (-3.5)
+- 98.8c -> pago 0.0 | cripto_cierre | Will XRP reach $0.80 on December 22?
+- 98.7c -> pago 0.0 | deportes_previo | Esperance Sportive de Tunis vs. Atletico Petroleos de Luanda: O/U 6.5
+- 98.6c -> pago 0.0 | cripto_cierre | Will Bitcoin reach $49,000 on December 22?
+- 98.5c -> pago 0.0 | cripto_cierre | Bitcoin Up or Down - December 10, 7:10PM-7:15PM ET
+- 98.4c -> pago 0.0 | cripto_cierre | SpaceX (SPCX) Up or Down - December 21, 12:15PM-12:30PM ET
 
 ## Veredicto
 
-Aun no hay veredicto: van 104 operaciones cerradas en 15.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+**No concluyente**, segun el recalculo con ventas reales del 2026-12-26 (data/recalculo/). La cartera de arriba uso el modelo viejo de llenado y no cuenta.
+
+- Optimista: +0.59 pts (IC95 -0.13 a +1.31; n=931, 451 eventos, 10 perdidas)
+- Conservadora: +0.55 pts (IC95 -0.22 a +1.32; n=869, 428 eventos, 10 perdidas)

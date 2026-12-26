@@ -2,11 +2,13 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 15.5 de 28 | corridas: 392
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 15.5 de 28 | corridas: 393
+- Dias efectivos (con datos para ver llenados): 10.9 de 15.5
+  - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Capital inicial: $1,000.00 | valor actual: $653.95 | P&L: $-346.05 (-34.60%)
 - Efectivo libre: $618.31 | en ordenes abiertas: $0.00 (0) | en posiciones: $35.82 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $35.82 en 1 posiciones
-- Ordenes virtuales: 365 colocadas, 118 llenadas, 129 tocadas sin llenarse (sorteo 30%), 113 expiradas
+- Ordenes virtuales: 365 colocadas, 118 llenadas, 129 tocadas sin llenarse (sorteo 50%), 113 expiradas, 0 sin dato
 
 **SIMULACION DETENIDA: la perdida acumulada llego al 30%.**
 
@@ -40,38 +42,38 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
+- Resueltas: 14438 | sin dato: 0 | abiertas: 12 | abiertas mas de 7 dias despues de su fecha de fin: 7
+- "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
+- El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
-- Resueltas: 14438 | abiertas: 12 | abiertas mas de 7 dias despues de su fecha de fin: 7
-
-| Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
-|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3973 | 98.93c | 98.79% | -0.13 pts | -0.47 a +0.20 | 48 |
-| clima_cierre | tocadas | 3773 | 98.96c | 98.73% | -0.23 pts | -0.58 a +0.12 | 48 |
-| cripto_cierre | todas | 2135 | 98.67c | 99.06% | +0.39 pts | -0.02 a +0.80 | 20 |
-| cripto_cierre | tocadas | 1931 | 98.77c | 98.96% | +0.19 pts | -0.25 a +0.64 | 20 |
-| deportes_previo | todas | 6810 | 97.90c | 97.28% | -0.61 pts | -0.99 a -0.23 | 189 |
-| deportes_previo | tocadas | 6634 | 97.93c | 97.27% | -0.65 pts | -1.04 a -0.27 | 185 |
-| otros_cierre | todas | 1463 | 99.14c | 98.70% | -0.44 pts | -1.02 a +0.14 | 19 |
-| otros_cierre | tocadas | 1386 | 99.13c | 98.63% | -0.50 pts | -1.11 a +0.11 | 19 |
-| post_fin_90_97 | todas | 57 | 94.01c | 96.49% | +2.48 pts | -2.34 a +7.30 | 2 |
-| post_fin_90_97 | tocadas | 53 | 94.05c | 96.23% | +2.18 pts | -3.00 a +7.35 | 2 |
-| TOTAL | todas | 14438 | 98.40c | 98.10% | -0.30 pts | -0.52 a -0.08 | 278 |
-| TOTAL | tocadas | 13777 | 98.43c | 98.04% | -0.39 pts | -0.62 a -0.16 | 274 |
+| Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
+|---|---|---|---|---|---|---|---|---|
+| clima_cierre | todas | 3973 | 33 | 98.93c | 98.79% | -0.13 pts | -0.33 a +0.07 | 48 |
+| clima_cierre | tocadas | 3773 | 31 | 98.96c | 98.73% | -0.23 pts | -0.45 a -0.01 | 48 |
+| cripto_cierre | todas | 2135 | 134 | 98.67c | 99.06% | +0.39 pts | -0.25 a +1.03 | 20 |
+| cripto_cierre | tocadas | 1931 | 116 | 98.77c | 98.96% | +0.19 pts | -0.52 a +0.90 | 20 |
+| deportes_previo | todas | 6810 | 244 | 97.90c | 97.28% | -0.61 pts | -1.13 a -0.10 | 189 |
+| deportes_previo | tocadas | 6634 | 241 | 97.93c | 97.27% | -0.65 pts | -1.17 a -0.14 | 185 |
+| otros_cierre | todas | 1463 | 50 | 99.14c | 98.70% | -0.44 pts | -1.46 a +0.57 | 19 |
+| otros_cierre | tocadas | 1386 | 49 | 99.13c | 98.63% | -0.50 pts | -1.54 a +0.55 | 19 |
+| post_fin_90_97 | todas | 57 | 18 | 94.01c | 96.49% | +2.48 pts | -2.09 a +7.06 | 2 |
+| post_fin_90_97 | tocadas | 53 | 15 | 94.05c | 96.23% | +2.18 pts | -2.74 a +7.09 | 2 |
+| TOTAL | todas | 14438 | 461 | 98.40c | 98.10% | -0.30 pts | -0.59 a -0.01 | 278 |
+| TOTAL | tocadas | 13777 | 437 | 98.43c | 98.04% | -0.39 pts | -0.69 a -0.09 | 274 |
 
 Peores casos del registro sombra:
 
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Spread: Grizzlies (-32.5)
-- 99.8c -> pago 0.0 | deportes_previo | tocada | Khor Fakkan Club vs. Ajman Club: O/U 7.5
-- 99.8c -> pago 0.0 | deportes_previo | tocada | ZED FC vs. Montakhab Suez Petrojet: O/U 6.5
-- 99.8c -> pago 0.0 | otros_cierre | tocada | Will Google (GOOGL) close above $275 on December 17?
-- 99.8c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Miami be between 70°F and 71°F on December 20?
-- 99.7c -> pago 0.0 | deportes_previo | tocada | Games Total: O/U 4.5
-- 99.5c -> pago 0.0 | clima_cierre | tocada | Will the highest temperature in Tel Aviv be 14°C on December 16?
-- 99.5c -> pago 0.0 | deportes_previo | tocada | Games Total: O/U 2.5
-- 99.4c -> pago 0.0 | deportes_previo | tocada | GKS Katowice vs. Wisla Krakow: O/U 7.5
-- 99.4c -> pago 0.0 | otros_cierre | tocada | Will NVIDIA (NVDA) close at $140-$145 on the final day of trading of the week of Dec 14 – 
+- 99.8c -> pago 0.0 | deportes_previo | Spread: Grizzlies (-32.5)
+- 99.8c -> pago 0.0 | deportes_previo | Khor Fakkan Club vs. Ajman Club: O/U 7.5
+- 99.8c -> pago 0.0 | deportes_previo | ZED FC vs. Montakhab Suez Petrojet: O/U 6.5
+- 99.8c -> pago 0.0 | otros_cierre | Will Google (GOOGL) close above $275 on December 17?
+- 99.8c -> pago 0.0 | clima_cierre | Will the highest temperature in Miami be between 70°F and 71°F on December 20?
+- 99.7c -> pago 0.0 | deportes_previo | Games Total: O/U 4.5
+- 99.5c -> pago 0.0 | clima_cierre | Will the highest temperature in Tel Aviv be 14°C on December 16?
+- 99.5c -> pago 0.0 | deportes_previo | Games Total: O/U 2.5
+- 99.4c -> pago 0.0 | deportes_previo | GKS Katowice vs. Wisla Krakow: O/U 7.5
+- 99.4c -> pago 0.0 | otros_cierre | Will NVIDIA (NVDA) close at $140-$145 on the final day of trading of the week of Dec 14 – 
 
 ## Veredicto
 
-Aun no hay veredicto: van 117 operaciones cerradas en 15.5 dias. El plan pide 4 semanas de papel y aqui se exigen al menos 100 operaciones cerradas antes de concluir.
+No concluyente: este mes se simulo con el punto medio, no con ventas reales, y no hay recalculo.
