@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.7 de 28 | corridas: 401
-- Dias efectivos (con datos para ver llenados): 11.1 de 15.7
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.8 de 28 | corridas: 402
+- Dias efectivos (con datos para ver llenados): 11.1 de 15.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 18 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 9 corridas
+- Escaner: 20 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 10 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,081.99 | P&L: $+81.99 (+8.20%)
-- Efectivo libre: $432.94 | en ordenes abiertas: $540.91 (10) | en posiciones: $108.11 (2)
+- Efectivo libre: $432.86 | en ordenes abiertas: $486.89 (9) | en posiciones: $162.21 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 605 colocadas, 106 llenadas, 264 tocadas sin llenarse (sorteo 30%), 225 expiradas, 0 sin dato
+- Ordenes virtuales: 607 colocadas, 107 llenadas, 265 tocadas sin llenarse (sorteo 30%), 226 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,10 +33,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.10 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
 | $54.01 | 99.5c | 99.7c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
+| $54.10 | 99.5c | 99.5c | otros_cierre |  | Will the next GPT Sol model (6.3+) be released on December 26, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 5909 | sin dato: 0 | abiertas: 368 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5920 | sin dato: 0 | abiertas: 364 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -44,14 +45,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2225 | 133 | 98.75c | 99.60% | +0.84 pts | +0.46 a +1.23 | 9 |
 | cripto_cierre | tocadas | 1587 | 110 | 98.62c | 99.43% | +0.81 pts | +0.27 a +1.35 | 9 |
-| deportes_previo | todas | 2860 | 244 | 98.11c | 98.55% | +0.44 pts | -0.09 a +0.97 | 43 |
-| deportes_previo | tocadas | 2367 | 233 | 97.99c | 98.37% | +0.38 pts | -0.24 a +1.00 | 40 |
+| deportes_previo | todas | 2871 | 246 | 98.11c | 98.55% | +0.45 pts | -0.08 a +0.97 | 43 |
+| deportes_previo | tocadas | 2373 | 235 | 97.99c | 98.38% | +0.38 pts | -0.24 a +1.00 | 40 |
 | otros_cierre | todas | 769 | 57 | 98.89c | 99.87% | +0.98 pts | +0.69 a +1.27 | 1 |
 | otros_cierre | tocadas | 523 | 50 | 98.72c | 99.81% | +1.09 pts | +0.69 a +1.49 | 1 |
 | post_fin_95_97 | todas | 55 | 27 | 96.20c | 100.00% | +3.80 pts | +3.62 a +3.99 | 0 |
 | post_fin_95_97 | tocadas | 44 | 25 | 96.20c | 100.00% | +3.80 pts | +3.61 a +3.99 | 0 |
-| TOTAL | todas | 5909 | 445 | 98.43c | 99.13% | +0.69 pts | +0.40 a +0.99 | 53 |
-| TOTAL | tocadas | 4521 | 404 | 98.28c | 98.93% | +0.65 pts | +0.26 a +1.03 | 50 |
+| TOTAL | todas | 5920 | 447 | 98.43c | 99.13% | +0.70 pts | +0.40 a +0.99 | 53 |
+| TOTAL | tocadas | 4527 | 406 | 98.28c | 98.93% | +0.65 pts | +0.27 a +1.03 | 50 |
 
 Peores casos del registro sombra:
 
