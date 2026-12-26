@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.4 de 28 | corridas: 389
-- Capital inicial: $1,000.00 | valor actual: $1,081.96 | P&L: $+81.96 (+8.20%)
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.4 de 28 | corridas: 390
+- Capital inicial: $1,000.00 | valor actual: $1,081.93 | P&L: $+81.93 (+8.19%)
 - Efectivo libre: $487.41 | en ordenes abiertas: $486.44 (9) | en posiciones: $108.11 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 588 colocadas, 106 llenadas, 251 tocadas sin llenarse (sorteo 30%), 222 expiradas
+- Ordenes virtuales: 589 colocadas, 106 llenadas, 252 tocadas sin llenarse (sorteo 30%), 222 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,14 +27,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $54.10 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
-| $54.01 | 99.5c | 99.5c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
+| $54.10 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $54.01 | 99.5c | 99.6c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 5758 | abiertas: 327 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5758 | abiertas: 330 | abiertas mas de 7 dias despues de su fecha de fin: 2
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 15.4 de 28 | corridas: 389
-- Capital inicial: $1,000.00 | valor actual: $1,005.52 | P&L: $+5.52 (+0.55%)
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 15.4 de 28 | corridas: 390
+- Capital inicial: $1,000.00 | valor actual: $1,005.47 | P&L: $+5.47 (+0.55%)
 - Efectivo libre: $402.68 | en ordenes abiertas: $452.36 (9) | en posiciones: $150.70 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 619 colocadas, 97 llenadas, 225 tocadas sin llenarse (sorteo 30%), 288 expiradas
+- Ordenes virtuales: 620 colocadas, 97 llenadas, 226 tocadas sin llenarse (sorteo 30%), 288 expiradas
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,13 +30,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.21 | 99.6c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 26? |
 | $50.21 | 99.7c | 99.2c | clima_cierre |  | Will the highest temperature in London be 11°C on December 26? |
-| $50.28 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $50.28 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
 Cada mercado que cumple una regla se anota una vez al precio limite que se habria puesto. "Tocadas" son las que el precio alcanzo en las 12h siguientes (las unicas que un maker podria llenar).
 
-- Resueltas: 6685 | abiertas: 441 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6685 | abiertas: 442 | abiertas mas de 7 dias despues de su fecha de fin: 1
 
 | Regla | Grupo | n | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|

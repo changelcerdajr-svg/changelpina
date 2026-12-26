@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 402.6788,
+ "cash": 402.6813,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -172,7 +172,7 @@
    "liq": 4109
   },
   {
-   "oid": "7518598-1798279319",
+   "oid": "7518598-1798279892",
    "id": "7518598",
    "q": "Will the next Meta Muse Spark model be released on December 26, 2026?",
    "cat": "otros",
@@ -180,17 +180,17 @@
    "event": "1492178",
    "side": 1,
    "token": "1161297403051423488981722242737552176255246701156341893708792157761131517697",
-   "px": 0.996,
+   "px": 0.995,
    "tick": 0.001,
-   "mid": 0.9965,
-   "bid": 0.996,
+   "mid": 0.9955,
+   "bid": 0.994,
    "ask": 0.997,
-   "shares": 50.4778,
-   "cost": 50.2758,
-   "ts": 1798279319.956824,
+   "shares": 50.526,
+   "cost": 50.2733,
+   "ts": 1798279892.613964,
    "end_ts": 1798347540.0,
-   "hours": 18.95,
-   "liq": 4405
+   "hours": 18.79,
+   "liq": 4459
   }
  ],
  "positions": [
@@ -265,7 +265,9 @@
    "hours": 19.96,
    "liq": 2401,
    "fill_ts": 1798279319.956824,
-   "mark": 0.996
+   "mark": 0.995,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -8127,14 +8129,27 @@
    "placed": 2,
    "shadow_open": 441,
    "shadow_closed": 22
+  },
+  {
+   "ts": "2026-12-26T10:12:24Z",
+   "equity": 1005.47,
+   "cash": 402.68,
+   "orders": 9,
+   "positions": 3,
+   "closed": 94,
+   "scanned": 11272,
+   "candidates": 64,
+   "placed": 1,
+   "shadow_open": 442,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 619,
+  "placed": 620,
   "filled": 97,
   "expired": 288,
-  "touched_not_filled": 225
+  "touched_not_filled": 226
  },
  "shadow": [
   {
@@ -13868,6 +13883,19 @@
    "ts": 1798279319,
    "end_ts": 1798347600,
    "q": "Will XRP dip to $0.80 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8022495",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "token": "605041756567857293093274164627311174600091689797003861261489062141411459072",
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798279892,
+   "end_ts": 1798311600,
+   "q": "Will it rain in San Francisco, CA on December 25?",
    "touched": null
   }
  ]
