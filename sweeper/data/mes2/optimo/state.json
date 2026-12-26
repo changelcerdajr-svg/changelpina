@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 352.2577,
+ "cash": 352.259,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -130,27 +130,6 @@
    "liq": 4475
   },
   {
-   "oid": "8030958-1798246914",
-   "id": "8030958",
-   "q": "Will Bitcoin reach $54,000 on December 25?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1614632",
-   "side": 1,
-   "token": "798992172814272876149277660057996257284068786966467283306298121669402689537",
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 50.3589,
-   "cost": 50.2582,
-   "ts": 1798246914.514396,
-   "end_ts": 1798261200.0,
-   "hours": 3.97,
-   "liq": 39365
-  },
-  {
    "oid": "8031022-1798250507",
    "id": "8031022",
    "q": "Will Ethereum reach $1,700 on December 25?",
@@ -191,6 +170,27 @@
    "end_ts": 1798261140.0,
    "hours": 1.96,
    "liq": 5681
+  },
+  {
+   "oid": "8030113-1798257734",
+   "id": "8030113",
+   "q": "BNB Up or Down - December 25, 8:00PM-12:00AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1614050",
+   "side": 1,
+   "token": "864694746964809357363972418989671054843921863649645160356864569123599810561",
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.9945,
+   "bid": 0.992,
+   "ask": 0.997,
+   "shares": 50.5603,
+   "cost": 50.2569,
+   "ts": 1798257734.091086,
+   "end_ts": 1798261200.0,
+   "hours": 0.96,
+   "liq": 1297
   }
  ],
  "positions": [
@@ -290,7 +290,9 @@
    "hours": 1.96,
    "liq": 3998,
    "fill_ts": 1798254406.31548,
-   "mark": 0.996
+   "mark": 0.9955,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -8001,14 +8003,27 @@
    "placed": 0,
    "shadow_open": 579,
    "shadow_closed": 3
+  },
+  {
+   "ts": "2026-12-26T04:03:01Z",
+   "equity": 1005.14,
+   "cash": 352.26,
+   "orders": 9,
+   "positions": 4,
+   "closed": 92,
+   "scanned": 9563,
+   "candidates": 182,
+   "placed": 1,
+   "shadow_open": 544,
+   "shadow_closed": 40
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 611,
+  "placed": 612,
   "filled": 96,
   "expired": 285,
-  "touched_not_filled": 221
+  "touched_not_filled": 222
  },
  "shadow": [
   {
@@ -8597,97 +8612,6 @@
    "touched": 0
   },
   {
-   "id": "8005905",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1135765283004539910045631515889396448488696264735197541771817650492312388097",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Sao Paulo be 30°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8005906",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1135765283004539910045631515889396448488696264735197541771817650492312388353",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Sao Paulo be 31°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8005907",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1135765283004539910045631515889396448488696264735197541771817650492312388609",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Sao Paulo be 32°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8005913",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1135765283004539910045631515889396448488696264735197541771817650492312390145",
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Sao Paulo be 38°C or higher on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8005917",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "995715594988887952669859301511002075577163646905468596138786900369330930433",
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Buenos Aires be 24°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8005918",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "995715594988887952669859301511002075577163646905468596138786900369330930689",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Buenos Aires be 25°C on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "8005919",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "995715594988887952669859301511002075577163646905468596138786900369330930945",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798113709,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Buenos Aires be 26°C on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8005927",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -8974,19 +8898,6 @@
    "touched": 1
   },
   {
-   "id": "8005920",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "995715594988887952669859301511002075577163646905468596138786900369330931201",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798117294,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Buenos Aires be 27°C on December 25?",
-   "touched": 1
-  },
-  {
    "id": "8005929",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9221,19 +9132,6 @@
    "touched": 1
   },
   {
-   "id": "8005921",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "995715594988887952669859301511002075577163646905468596138786900369330931457",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798128097,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Buenos Aires be 28°C on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8005956",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9335,19 +9233,6 @@
    "ts": 1798135296,
    "end_ts": 1798200000,
    "q": "Will the highest temperature in Houston be 53°F or below on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8005904",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1135765283004539910045631515889396448488696264735197541771817650492312387841",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798135296,
-   "end_ts": 1798200000,
-   "q": "Will the highest temperature in Sao Paulo be 29°C on December 25?",
    "touched": 0
   },
   {
@@ -9559,45 +9444,6 @@
    "touched": 1
   },
   {
-   "id": "8006009",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1113445810965916280050816729739771086248791354763457527547963169701980276481",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798167702,
-   "end_ts": 1798200000,
-   "q": "Will the lowest temperature in Sao Paulo be 24°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8006010",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1113445810965916280050816729739771086248791354763457527547963169701980276737",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798167702,
-   "end_ts": 1798200000,
-   "q": "Will the lowest temperature in Sao Paulo be 25°C on December 25?",
-   "touched": 0
-  },
-  {
-   "id": "8006011",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1113445810965916280050816729739771086248791354763457527547963169701980276993",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798167702,
-   "end_ts": 1798200000,
-   "q": "Will the lowest temperature in Sao Paulo be 26°C on December 25?",
-   "touched": 0
-  },
-  {
    "id": "8003910",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9715,45 +9561,6 @@
    "touched": 0
   },
   {
-   "id": "7657980",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "1140136831765844043821280005907154732537014834888347637395286264257322156800",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7657981",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1140136831765844043821280005907154732537014834888347637395286264257322157057",
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7657982",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1140136831765844043821280005907154732537014834888347637395286264257322157313",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Santa deliver between 8,400,000,000 and 8,500,000,000 gifts for Christmas 2026?",
-   "touched": 0
-  },
-  {
    "id": "7685007",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -9765,110 +9572,6 @@
    "end_ts": 1798261140,
    "q": "Next GPT Sol (6.3+) released by December 25, 2026?",
    "touched": 1
-  },
-  {
-   "id": "7928708",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1089285678445700780367684372949168713571798522291333857743011064206231340033",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Claude by Anthropic be #1 Free App in the US Apple App Store on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "7928720",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1020327638066862699460771438302361250801077989288497977699301991217297883649",
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be between 37.0 and 37.4 on December 25, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7928727",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1020327638066862699460771438302361250801077989288497977699301991217297884161",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be between 38.0 and 38.4 on December 25, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7928729",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1020327638066862699460771438302361250801077989288497977699301991217297884417",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be 38.5 or higher on December 25, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7928752",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "728695872206100717632451545151299503967441863880134504040491997128174862337",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798174910,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be at least 38.0 on December 25, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7928707",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1089285678445700780367684372949168713571798522291333857743011064206231339777",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798261140,
-   "q": "Will ChatGPT be #1 Free App in the US Apple App Store on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "7928718",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1020327638066862699460771438302361250801077989288497977699301991217297883137",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be less than 36.5 on December 25, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7928760",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "776210470466653109478283492473025976831063776993651444370633716899602497537",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798178491,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be at least 40.0 on December 25, 2026?",
-   "touched": 0
   },
   {
    "id": "8030953",
@@ -10170,45 +9873,6 @@
    "touched": 1
   },
   {
-   "id": "7928719",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1020327638066862699460771438302361250801077989288497977699301991217297883393",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798182109,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be between 36.5 and 36.9 on December 25, 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7657977",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1140136831765844043821280005907154732537014834888347637395286264257322156033",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798189301,
-   "end_ts": 1798261140,
-   "q": "Will Santa deliver fewer than 8,000,000,000 gifts for Christmas 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7928755",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "831076506945348939515555074271521373425071400916583080389676679292830875649",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798189301,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be at least 39.0 on December 25, 2026?",
-   "touched": 0
-  },
-  {
    "id": "8031031",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -10352,19 +10016,6 @@
    "touched": 1
   },
   {
-   "id": "7657983",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1140136831765844043821280005907154732537014834888347637395286264257322157569",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798192898,
-   "end_ts": 1798261140,
-   "q": "Will Santa deliver 8,500,000,000 or more gifts for Christmas 2026?",
-   "touched": 0
-  },
-  {
    "id": "8031072",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -10388,19 +10039,6 @@
    "ts": 1798196516,
    "end_ts": 1798261200,
    "q": "Will Bitcoin dip to $47,000 on December 25?",
-   "touched": 1
-  },
-  {
-   "id": "7928749",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "token": "723150553283579769441378796491965681082534990982544952587541029280993509376",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798261140,
-   "q": "Will Trump's approval rating be at least 37.0 on December 25, 2026?",
    "touched": 1
   },
   {
@@ -13290,149 +12928,6 @@
    "touched": 1
   },
   {
-   "id": "7905887",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "859150461750030532674752658601942633466082773702838302588423989166059028481",
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Ethereum be above $1,600 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905888",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1054830838548182096569989009245706480838181396466624310506505624062020028160",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905890",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1054830838548182096569989009245706480838181396466624310506505624062020028417",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905905",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "1285952660969759392113829513004542693306185312815335159445585694023516947712",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Ethereum be between $1,500 and $1,600 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905907",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "1285952660969759392113829513004542693306185312815335159445585694023516947969",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905912",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "496357562296140567337055694141062412194899416450884434995973852580815044609",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Bitcoin be above $50,000 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905925",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "927443894586294412544790652402709164472308284925556810767366616862754342145",
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of Solana be between $50 and $60 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905966",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "938706898300256877474124652718423137134793765808447688078259447880761738497",
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of XRP be between $0.70 and $0.80 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "7905972",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "token": "938706898300256877474124652718423137134793765808447688078259447880761738752",
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Will the price of XRP be between $0.80 and $0.90 on December 25?",
-   "touched": null
-  },
-  {
-   "id": "8022914",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "513844972858133428156117884630208262336051914376383955296612402489639043073",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "BNB Up or Down - December 25, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8022931",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "token": "818759837769678215340067682419440372031754487500079292508187207799024910337",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798214526,
-   "end_ts": 1798218000,
-   "q": "Bitcoin Up or Down - December 25, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
    "id": "8030962",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -13443,7 +12938,7 @@
    "ts": 1798214526,
    "end_ts": 1798261200,
    "q": "Will Bitcoin reach $52,000 on December 25?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8020042",
@@ -13456,7 +12951,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Paris be 13°C on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8020119",
@@ -13469,7 +12964,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Tokyo be 10°C on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8020120",
@@ -13482,7 +12977,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Tokyo be 11°C on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8020213",
@@ -13495,7 +12990,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Taipei be 11°C on December 26?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8020242",
@@ -13508,7 +13003,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Beijing be -5°C on December 26?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8020357",
@@ -13521,7 +13016,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the lowest temperature in London be 10°C on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8021894",
@@ -13534,7 +13029,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Sao Paulo be 32°C on December 26?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8021906",
@@ -13547,7 +13042,7 @@
    "ts": 1798214526,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Buenos Aires be 26°C on December 26?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7657955",
@@ -15536,6 +15031,71 @@
    "ts": 1798254406,
    "end_ts": 1798286400,
    "q": "Will the lowest temperature in Sao Paulo be 24°C on December 26?",
+   "touched": null
+  },
+  {
+   "id": "8030113",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "864694746964809357363972418989671054843921863649645160356864569123599810561",
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798257734,
+   "end_ts": 1798261200,
+   "q": "BNB Up or Down - December 25, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8030114",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "635207507318439561838589812849781858156774126094099788416189006550352789505",
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798257734,
+   "end_ts": 1798261200,
+   "q": "Solana Up or Down - December 25, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8030132",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "769867074634714441098813521675795407980660944880373721731180454923275862017",
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798257734,
+   "end_ts": 1798261200,
+   "q": "Ethereum Up or Down - December 25, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8030133",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "token": "540373289967655996731022681606071334746084145489282131810682383986029756417",
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798257734,
+   "end_ts": 1798261200,
+   "q": "Bitcoin Up or Down - December 25, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8020579",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "token": "1228527418430157060659944615461579470794944805444990919504677452312733548545",
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798257734,
+   "end_ts": 1798286400,
+   "q": "Will the lowest temperature in Milan be -6°C or below on December 26?",
    "touched": null
   }
  ]
