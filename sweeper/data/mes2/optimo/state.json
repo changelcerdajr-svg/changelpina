@@ -1,29 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 403.2466,
+ "cash": 403.2415,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7518568-1798282904",
-   "id": "7518568",
-   "q": "Will the next Grok model (4.8+) be released on December 26, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1492177",
-   "side": 1,
-   "token": "1059479438603677077894230125683543887045583014377858360844577619011824523009",
-   "px": 0.991,
-   "tick": 0.001,
-   "mid": 0.991,
-   "bid": 0.985,
-   "ask": 0.997,
-   "shares": 50.7324,
-   "cost": 50.2758,
-   "ts": 1798282904.010455,
-   "end_ts": 1798347540.0,
-   "hours": 17.95,
-   "liq": 2511
-  },
   {
    "oid": "8035970-1798293789",
    "id": "8035970",
@@ -223,6 +202,31 @@
    "end_ts": 1798372800.0,
    "hours": 15.96,
    "liq": 2263
+  },
+  {
+   "oid": "7518568-1798326145",
+   "id": "7518568",
+   "q": "Will the next Grok model (4.8+) be released on December 26, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1492177",
+   "side": 1,
+   "condition_id": "0x0257a4e4808032cb2cff9a3c6d080c5a03001e00000000000000000000001700",
+   "token": "1059479438603677077894230125683543887045583014377858360844577619011824523009",
+   "event_id": "1492177",
+   "game_ts": null,
+   "placed_ts": 1798326208.5676773,
+   "px": 0.991,
+   "tick": 0.001,
+   "mid": 0.991,
+   "bid": 0.985,
+   "ask": 0.997,
+   "shares": 50.7375,
+   "cost": 50.2809,
+   "ts": 1798326145.486435,
+   "end_ts": 1798347540.0,
+   "hours": 5.94,
+   "liq": 2785
   }
  ],
  "positions": [
@@ -8514,13 +8518,33 @@
    "placed": 0,
    "shadow_open": 681,
    "shadow_closed": 17
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-26T23:03:28Z",
+   "equity": 1005.62,
+   "cash": 403.24,
+   "orders": 9,
+   "positions": 3,
+   "closed": 95,
+   "scanned": 12231,
+   "candidates": 275,
+   "placed": 1,
+   "shadow_open": 670,
+   "shadow_closed": 15
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 636,
+  "placed": 637,
   "filled": 98,
-  "expired": 295,
+  "expired": 296,
   "touched_not_filled": 234
  },
  "shadow": [
@@ -9071,19 +9095,6 @@
    "touched": 1
   },
   {
-   "id": "8020103",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018165662647528816703760386817230137124312867019068965252062388335446852097",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Tel Aviv be 17°C on December 26?",
-   "touched": 1
-  },
-  {
    "id": "8020165",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -9289,97 +9300,6 @@
    "ts": 1798200102,
    "end_ts": 1798286400,
    "q": "Will the lowest temperature in Paris be 14°C or higher on December 26?",
-   "touched": 1
-  },
-  {
-   "id": "8020391",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1206136977631436922623159784373250697311835456872457696790503517130225353729",
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Helsinki be 4°C on December 26?",
-   "touched": 0
-  },
-  {
-   "id": "8020395",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1206136977631436922623159784373250697311835456872457696790503517130225354753",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Helsinki be 8°C on December 26?",
-   "touched": 0
-  },
-  {
-   "id": "8020398",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1206136977631436922623159784373250697311835456872457696790503517130225355265",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Helsinki be 10°C or higher on December 26?",
-   "touched": 0
-  },
-  {
-   "id": "8020453",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1083657215553313687139002608286385948019788548473648582971057704890431176705",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Cape Town be 19°C or below on December 26?",
-   "touched": 1
-  },
-  {
-   "id": "8020454",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1083657215553313687139002608286385948019788548473648582971057704890431176961",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Cape Town be 20°C on December 26?",
-   "touched": 0
-  },
-  {
-   "id": "8020455",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1083657215553313687139002608286385948019788548473648582971057704890431177217",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Cape Town be 21°C on December 26?",
-   "touched": 1
-  },
-  {
-   "id": "8020472",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1083657215553313687139002608286385948019788548473648582971057704890431179265",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798200102,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Cape Town be 29°C or higher on December 26?",
    "touched": 1
   },
   {
@@ -9981,32 +9901,6 @@
    "touched": 1
   },
   {
-   "id": "8020105",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018165662647528816703760386817230137124312867019068965252062388335446852609",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798203707,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Tel Aviv be 19°C on December 26?",
-   "touched": 1
-  },
-  {
-   "id": "8020109",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018165662647528816703760386817230137124312867019068965252062388335446853633",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798203707,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Tel Aviv be 23°C on December 26?",
-   "touched": 1
-  },
-  {
    "id": "8020126",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10083,19 +9977,6 @@
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Amsterdam be 10°C on December 26?",
    "touched": 0
-  },
-  {
-   "id": "8020470",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1083657215553313687139002608286385948019788548473648582971057704890431179009",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798203707,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Cape Town be 28°C on December 26?",
-   "touched": 1
   },
   {
    "id": "8020548",
@@ -10514,19 +10395,6 @@
    "touched": 1
   },
   {
-   "id": "8020456",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1083657215553313687139002608286385948019788548473648582971057704890431177473",
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798207303,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Cape Town be 22°C on December 26?",
-   "touched": 1
-  },
-  {
    "id": "8021211",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10629,19 +10497,6 @@
    "end_ts": 1798261140,
    "q": "Will US crude oil reserves fall to 255M by December 25, 2026?",
    "touched": 1
-  },
-  {
-   "id": "8020104",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018165662647528816703760386817230137124312867019068965252062388335446852353",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798210924,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Tel Aviv be 18°C on December 26?",
-   "touched": 0
   },
   {
    "id": "8020130",
@@ -10784,19 +10639,6 @@
    "ts": 1798221022,
    "end_ts": 1798261140,
    "q": "Will the next Meta Muse Spark model be released on December 25, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "8020110",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1018165662647528816703760386817230137124312867019068965252062388335446853889",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798221022,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Tel Aviv be 24°C on December 26?",
    "touched": 0
   },
   {
@@ -11682,19 +11524,6 @@
    "end_ts": 1798347600,
    "q": "Will XRP dip to $0.80 on December 26?",
    "touched": 0
-  },
-  {
-   "id": "8022495",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "token": "605041756567857293093274164627311174600091689797003861261489062141411459072",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798279892,
-   "end_ts": 1798311600,
-   "q": "Will it rain in San Francisco, CA on December 25?",
-   "touched": null
   },
   {
    "id": "7575412",
@@ -18580,6 +18409,78 @@
    "ts": 1798322519,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Munich be 1°C or below on December 27?",
+   "touched": null
+  },
+  {
+   "id": "8031773",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0220584a16a952cc5617bbed59599c1aee000b00000000000000000000000400",
+   "token": "961774154340538049868402361463685491048810484233653549014930235484421489665",
+   "event_id": "1614759",
+   "game_ts": null,
+   "placed_ts": 1798326208.6364715,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798326145,
+   "end_ts": 1798372800,
+   "q": "Will the highest temperature in Beijing be 2°C on December 27?",
+   "touched": null
+  },
+  {
+   "id": "8032000",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02144a932b0c4a13c3b521b98fa8c32761000b00000000000000000000000000",
+   "token": "940477335337407129101500103415926547399725684447905453545171655039981191169",
+   "event_id": "1614780",
+   "game_ts": null,
+   "placed_ts": 1798326208.6366603,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798326145,
+   "end_ts": 1798372800,
+   "q": "Will the lowest temperature in Hong Kong be 4°C or below on December 27?",
+   "touched": null
+  },
+  {
+   "id": "8032005",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02144a932b0c4a13c3b521b98fa8c32761000b00000000000000000000000500",
+   "token": "940477335337407129101500103415926547399725684447905453545171655039981192449",
+   "event_id": "1614780",
+   "game_ts": null,
+   "placed_ts": 1798326208.6366904,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798326145,
+   "end_ts": 1798372800,
+   "q": "Will the lowest temperature in Hong Kong be 9°C on December 27?",
+   "touched": null
+  },
+  {
+   "id": "8054803",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x024ebb753f8b7e14ac21d06e47e0df1db6000600000000000000000000000300",
+   "token": "1043733555791914908949544296998067280592420416510335312016274245972698071809",
+   "event_id": "1621082",
+   "game_ts": null,
+   "placed_ts": 1798326208.6472504,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798326145,
+   "end_ts": 1798383600,
+   "q": "Will the US national average gas price be between $3.3500 and $3.3599 on December 27?",
    "touched": null
   }
  ],
