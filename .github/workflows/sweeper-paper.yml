@@ -3,7 +3,7 @@
 #
 # Mes 1 (data/paper, data/paper_agresivo): ya no abre ordenes, solo liquida lo que le quedo abierto.
 # Mes 2 (data/mes2/...): base y agresivo con las mismas reglas del mes 1, y el perfil optimo nuevo.
-# Mes 3 (data/mes3/...): las mismas reglas, con llenados medidos en ventas reales.
+# Mes 3 (data/mes3/base): el perfil vigente. Mismas reglas del base, con llenados medidos en ventas reales.
 name: Sweeper papel
 
 on:
@@ -38,11 +38,8 @@ jobs:
           PAPER_DIR=data/mes2/base python src/paper.py
           PROFILE=agresivo PAPER_DIR=data/mes2/agresivo python src/paper.py
           PROFILE=optimo PAPER_DIR=data/mes2/optimo python src/paper.py
-          # Mes 3: llenados con ventas reales. No hace nada hasta INICIO, cuando termina el mes 2.
-          export MODELO=ventas INICIO=2027-01-08T00:30:00Z
-          PAPER_DIR=data/mes3/base python src/paper.py
-          PROFILE=agresivo PAPER_DIR=data/mes3/agresivo python src/paper.py
-          PROFILE=optimo PAPER_DIR=data/mes3/optimo python src/paper.py
+          # Perfil vigente: llenados con ventas reales.
+          MODELO=ventas PAPER_DIR=data/mes3/base python src/paper.py
           python src/dashboard.py
 
       - name: Guardar el estado en el repo

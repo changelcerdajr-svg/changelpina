@@ -200,7 +200,8 @@ punto medio y no ventas. Esas carteras no sirven como prueba de ventaja; sus dat
     con la conservadora.
   - En deportes la orden muere al empezar el partido, porque Polymarket cancela ahí las órdenes en espera.
   - Si la API falla la fila queda `sin_dato`, nunca "no tocada".
-- **Mes 3:** arranca solo el 8 de enero de 2027, al terminar el mes 2 (`INICIO` en el workflow).
+- **Mes 3:** solo el perfil base, desde cero, a partir del 26 de diciembre de 2026. Es el único que muestra el
+  panel de entrada; los de los meses 1 y 2 siguen guardados y se ven en la pestaña Archivo.
 - **Veredicto:** sale del registro sombra con ventas reales. "Positivo" exige que el límite inferior del IC95
   (agrupado por evento) pase de 0 en las dos lecturas, con al menos 100 casos.
 - **Categorías:** `src/categorias.py` usa primero los campos de Gamma y luego el texto. Corregidas el 26 de
