@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.5 de 28 | corridas: 394
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 15.5 de 28 | corridas: 395
 - Dias efectivos (con datos para ver llenados): 10.9 de 15.5
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 4 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 2 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,081.88 | P&L: $+81.88 (+8.19%)
+- Escaner: 6 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 3 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,081.90 | P&L: $+81.90 (+8.19%)
 - Efectivo libre: $433.32 | en ordenes abiertas: $540.54 (10) | en posiciones: $108.11 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 590 colocadas, 106 llenadas, 252 tocadas sin llenarse (sorteo 30%), 222 expiradas, 0 sin dato
@@ -36,7 +36,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 5763 | sin dato: 0 | abiertas: 380 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 5763 | sin dato: 0 | abiertas: 385 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
