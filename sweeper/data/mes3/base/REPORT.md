@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 0.2 de 28 | corridas: 8
-- Dias efectivos (con datos para ver llenados): 0.2 de 0.2
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 0.3 de 28 | corridas: 9
+- Dias efectivos (con datos para ver llenados): 0.3 de 0.3
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 15 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 8 corridas
-- Capital inicial: $1,000.00 | valor actual: $994.98 | P&L: $-5.02 (-0.50%)
-- Efectivo libre: $250.00 | en ordenes abiertas: $650.00 (13) | en posiciones: $100.00 (2)
+- Escaner: 16 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 9 corridas
+- Capital inicial: $1,000.00 | valor actual: $991.72 | P&L: $-8.28 (-0.83%)
+- Efectivo libre: $203.31 | en ordenes abiertas: $646.69 (13) | en posiciones: $150.00 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 15 colocadas, 2 llenadas, 0 que solo se habrian llenado en la lectura optimista, 0 expiradas, 0 sin dato
+- Ordenes virtuales: 19 colocadas, 3 llenadas, 0 que solo se habrian llenado en la lectura optimista, 3 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -19,18 +19,19 @@ Todavia no hay operaciones cerradas.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.00 | 96.2c | 86.6c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 72°F and 73°F on December 26? |
-| $50.00 | 96.7c | 96.7c | post_fin_95_97 |  | Will the highest temperature in Austin be between 72°F and 73°F on December 26? |
+| $50.00 | 96.2c | 83.9c | post_fin_95_97 |  | Will the highest temperature in Dallas be between 72°F and 73°F on December 26? |
+| $50.00 | 96.7c | 93.1c | post_fin_95_97 |  | Will the highest temperature in Austin be between 72°F and 73°F on December 26? |
+| $50.00 | 99.0c | 99.0c | deportes_previo |  | Standard Liege vs. Union Saint-Gilloise: O/U 7.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 0 | sin dato: 0 | abiertas: 338 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 0 | sin dato: 0 | abiertas: 347 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 ## Veredicto
 
-El periodo sigue abierto (0.2 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (0.3 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: sin filas
 - Conservadora: sin filas
