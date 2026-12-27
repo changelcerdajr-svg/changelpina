@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.3 de 28 | corridas: 418
-- Dias efectivos (con datos para ver llenados): 11.7 de 16.3
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.4 de 28 | corridas: 419
+- Dias efectivos (con datos para ver llenados): 11.7 de 16.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 37 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 26 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,006.80 | P&L: $+6.80 (+0.68%)
-- Efectivo libre: $403.04 | en ordenes abiertas: $503.21 (10) | en posiciones: $100.60 (2)
+- Escaner: 38 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 27 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,001.45 | P&L: $+1.45 (+0.15%)
+- Efectivo libre: $404.06 | en ordenes abiertas: $502.19 (10) | en posiciones: $100.60 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 654 colocadas, 102 llenadas, 240 tocadas sin llenarse (sorteo 30%), 302 expiradas, 0 sin dato
+- Ordenes virtuales: 655 colocadas, 102 llenadas, 241 tocadas sin llenarse (sorteo 30%), 302 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,26 +33,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.27 | 99.5c | 99.4c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
-| $50.33 | 97.8c | 97.8c | clima_cierre |  | Will it rain in Los Angeles, CA on December 26? |
+| $50.33 | 97.8c | 87.5c | clima_cierre |  | Will it rain in Los Angeles, CA on December 26? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7093 | sin dato: 0 | abiertas: 612 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7108 | sin dato: 0 | abiertas: 617 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3512 | 42 | 99.01c | 99.17% | +0.16 pts | -0.10 a +0.43 | 29 |
-| clima_cierre | tocadas | 1922 | 40 | 98.76c | 98.60% | -0.17 pts | -0.62 a +0.28 | 27 |
-| cripto_cierre | todas | 2462 | 174 | 98.78c | 99.63% | +0.85 pts | +0.50 a +1.21 | 9 |
-| cripto_cierre | tocadas | 1739 | 122 | 98.66c | 99.48% | +0.82 pts | +0.32 a +1.33 | 9 |
+| clima_cierre | todas | 3520 | 42 | 99.01c | 99.18% | +0.17 pts | -0.10 a +0.43 | 29 |
+| clima_cierre | tocadas | 1930 | 40 | 98.76c | 98.60% | -0.16 pts | -0.61 a +0.29 | 27 |
+| cripto_cierre | todas | 2469 | 175 | 98.78c | 99.64% | +0.85 pts | +0.50 a +1.21 | 9 |
+| cripto_cierre | tocadas | 1740 | 123 | 98.66c | 99.48% | +0.82 pts | +0.32 a +1.33 | 9 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 762 | 59 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
 | otros_cierre | tocadas | 521 | 54 | 98.72c | 100.00% | +1.28 pts | +1.17 a +1.39 | 0 |
-| TOTAL | todas | 7093 | 409 | 98.89c | 99.44% | +0.55 pts | +0.34 a +0.76 | 40 |
-| TOTAL | tocadas | 4439 | 332 | 98.69c | 99.17% | +0.48 pts | +0.17 a +0.79 | 37 |
+| TOTAL | todas | 7108 | 410 | 98.89c | 99.44% | +0.55 pts | +0.34 a +0.76 | 40 |
+| TOTAL | tocadas | 4448 | 333 | 98.69c | 99.17% | +0.48 pts | +0.17 a +0.79 | 37 |
 
 Peores casos del registro sombra:
 
