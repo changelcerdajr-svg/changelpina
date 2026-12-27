@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.8 de 28 | corridas: 432
-- Dias efectivos (con datos para ver llenados): 12.2 de 16.8
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.9 de 28 | corridas: 433
+- Dias efectivos (con datos para ver llenados): 12.2 de 16.9
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 58 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 40 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,007.25 | P&L: $+7.25 (+0.73%)
-- Efectivo libre: $203.71 | en ordenes abiertas: $552.67 (11) | en posiciones: $251.61 (5)
+- Escaner: 59 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 41 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,007.05 | P&L: $+7.05 (+0.71%)
+- Efectivo libre: $202.69 | en ordenes abiertas: $452.97 (9) | en posiciones: $352.33 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 677 colocadas, 106 llenadas, 253 tocadas sin llenarse (sorteo 30%), 307 expiradas, 0 sin dato
+- Ordenes virtuales: 678 colocadas, 108 llenadas, 253 tocadas sin llenarse (sorteo 30%), 308 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,13 +34,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.27 | 99.5c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
 | $50.33 | 99.6c | 97.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
-| $50.32 | 98.7c | 98.7c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
+| $50.36 | 97.4c | 97.4c | cripto_cierre |  | Solana Up or Down - December 27, 12:00PM-4:00PM ET |
+| $50.32 | 98.7c | 98.8c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
-| $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
+| $50.36 | 99.4c | 99.4c | clima_cierre |  | Will the highest temperature in London be 10°C on December 28? |
+| $50.32 | 99.0c | 98.7c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7336 | sin dato: 0 | abiertas: 774 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7336 | sin dato: 0 | abiertas: 779 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
