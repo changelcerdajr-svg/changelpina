@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.2 de 28 | corridas: 413
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.2 de 28 | corridas: 414
 - Dias efectivos (con datos para ver llenados): 11.5 de 16.2
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 32 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 21 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,006.12 | P&L: $+6.12 (+0.61%)
-- Efectivo libre: $403.34 | en ordenes abiertas: $502.31 (10) | en posiciones: $100.55 (2)
+- Escaner: 33 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 22 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,006.10 | P&L: $+6.10 (+0.61%)
+- Efectivo libre: $403.27 | en ordenes abiertas: $401.77 (8) | en posiciones: $201.16 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 643 colocadas, 99 llenadas, 236 tocadas sin llenarse (sorteo 30%), 298 expiradas, 0 sin dato
+- Ordenes virtuales: 645 colocadas, 101 llenadas, 236 tocadas sin llenarse (sorteo 30%), 300 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,11 +33,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.28 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
-| $50.27 | 99.5c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
+| $50.31 | 99.5c | 99.5c | cripto_cierre |  | Will Bitcoin reach $50,000 on December 26? |
+| $50.31 | 99.6c | 99.6c | cripto_cierre |  | Will Bitcoin dip to $48,000 on December 26? |
+| $50.27 | 99.5c | 99.4c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6979 | sin dato: 0 | abiertas: 637 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6983 | sin dato: 0 | abiertas: 691 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -45,14 +47,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 3448 | 42 | 99.01c | 99.16% | +0.15 pts | -0.12 a +0.42 | 29 |
 | clima_cierre | tocadas | 1894 | 40 | 98.76c | 98.57% | -0.19 pts | -0.64 a +0.27 | 27 |
-| cripto_cierre | todas | 2413 | 170 | 98.78c | 99.63% | +0.85 pts | +0.49 a +1.21 | 9 |
-| cripto_cierre | tocadas | 1698 | 119 | 98.65c | 99.47% | +0.82 pts | +0.30 a +1.33 | 9 |
+| cripto_cierre | todas | 2417 | 171 | 98.78c | 99.63% | +0.85 pts | +0.49 a +1.21 | 9 |
+| cripto_cierre | tocadas | 1701 | 119 | 98.65c | 99.47% | +0.82 pts | +0.30 a +1.33 | 9 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 761 | 58 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
 | otros_cierre | tocadas | 520 | 53 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 6979 | 404 | 98.88c | 99.43% | +0.54 pts | +0.33 a +0.76 | 40 |
-| TOTAL | tocadas | 4369 | 328 | 98.68c | 99.15% | +0.47 pts | +0.15 a +0.79 | 37 |
+| TOTAL | todas | 6983 | 405 | 98.88c | 99.43% | +0.54 pts | +0.33 a +0.76 | 40 |
+| TOTAL | tocadas | 4372 | 328 | 98.68c | 99.15% | +0.47 pts | +0.15 a +0.79 | 37 |
 
 Peores casos del registro sombra:
 
