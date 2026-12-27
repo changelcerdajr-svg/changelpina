@@ -276,7 +276,7 @@
    "hours": 19.96,
    "liq": 2401,
    "fill_ts": 1798279319.956824,
-   "mark": 0.996,
+   "mark": 0.995,
    "stuck": false,
    "disputed": false
   },
@@ -305,7 +305,9 @@
    "hours": 19.95,
    "liq": 1972,
    "fill_ts": 1798332870.872263,
-   "mark": 0.995
+   "mark": 0.9935,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -8640,6 +8642,26 @@
    "placed": 2,
    "shadow_open": 641,
    "shadow_closed": 15
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T01:03:34Z",
+   "equity": 1006.07,
+   "cash": 403.4,
+   "orders": 10,
+   "positions": 2,
+   "closed": 97,
+   "scanned": 11403,
+   "candidates": 265,
+   "placed": 0,
+   "shadow_open": 641,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -13704,24 +13726,6 @@
    "touched": 1
   },
   {
-   "id": "8034564",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01aa0fc7106b3147bff336819edbf115f7000000000000000000000000000000",
-   "token": "752785742549273449786866089314917539878155800593303080414199119171064692736",
-   "event_id": "1616131",
-   "game_ts": null,
-   "placed_ts": 1798290196.9228907,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798290130,
-   "end_ts": 1798290300,
-   "q": "Ethereum Up or Down - December 26, 8:00AM-8:05AM ET",
-   "touched": null
-  },
-  {
    "id": "8031614",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13737,7 +13741,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Wellington be 20°C on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031637",
@@ -13755,7 +13759,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Munich be 4°C on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031659",
@@ -13773,7 +13777,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Tokyo be 4°C on December 27?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8031718",
@@ -13791,7 +13795,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Madrid be 9°C on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031720",
@@ -13809,7 +13813,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Madrid be 11°C on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031772",
@@ -13827,7 +13831,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Beijing be 1°C on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8031843",
@@ -13845,7 +13849,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the lowest temperature in London be 2°C on December 27?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8032591",
@@ -13863,7 +13867,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Dallas be between 54°F and 55°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033349",
@@ -13881,7 +13885,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Buenos Aires be 25°C on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033370",
@@ -13899,7 +13903,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033371",
@@ -13917,7 +13921,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033376",
@@ -13935,7 +13939,7 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Seattle be between 54°F and 55°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8034556",
@@ -18291,6 +18295,24 @@
    "ts": 1798332870,
    "end_ts": 1798415940,
    "q": "Will there be 3 earthquakes of 6.5 or above magnitude worldwide?",
+   "touched": null
+  },
+  {
+   "id": "7908760",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x020b051474d85a883bba2c8f21f4e903cc008000000000000000000000000200",
+   "token": "924096075114990859426103487739402164315734955279922039946337759574274081281",
+   "event_id": "1583713",
+   "game_ts": null,
+   "placed_ts": 1798333414.3471482,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798333336,
+   "end_ts": 1798415940,
+   "q": "Will there be 8 earthquakes of 5.5 or above magnitude worldwide?",
    "touched": null
   }
  ],

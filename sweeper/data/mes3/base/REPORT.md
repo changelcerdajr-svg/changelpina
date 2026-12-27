@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 0.5 de 28 | corridas: 15
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 0.5 de 28 | corridas: 16
 - Dias efectivos (con datos para ver llenados): 0.5 de 0.5
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 23 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 15 corridas
+- Escaner: 24 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 16 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,000.15 | P&L: $+0.15 (+0.02%)
 - Efectivo libre: $302.16 | en ordenes abiertas: $598.35 (12) | en posiciones: $100.00 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -32,22 +32,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 22 | sin dato: 0 | abiertas: 361 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 25 | sin dato: 0 | abiertas: 360 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| deportes_previo | todas | 22 | 5 | 98.50c | 100.00% | +1.50 pts | +1.16 a +1.83 | 0 |
-| deportes_previo | optimista | 4 | 3 | 98.42c | 100.00% | +1.58 pts | +0.89 a +2.26 | 0 |
-| deportes_previo | conservadora | 3 | 3 | 98.27c | 100.00% | +1.73 pts | +0.88 a +2.58 | 0 |
-| TOTAL | todas | 22 | 5 | 98.50c | 100.00% | +1.50 pts | +1.16 a +1.83 | 0 |
-| TOTAL | optimista | 4 | 3 | 98.42c | 100.00% | +1.58 pts | +0.89 a +2.26 | 0 |
-| TOTAL | conservadora | 3 | 3 | 98.27c | 100.00% | +1.73 pts | +0.88 a +2.58 | 0 |
+| deportes_previo | todas | 25 | 7 | 98.35c | 100.00% | +1.65 pts | +1.26 a +2.04 | 0 |
+| deportes_previo | optimista | 5 | 4 | 98.16c | 100.00% | +1.84 pts | +1.05 a +2.63 | 0 |
+| deportes_previo | conservadora | 4 | 4 | 97.97c | 100.00% | +2.03 pts | +1.20 a +2.85 | 0 |
+| TOTAL | todas | 25 | 7 | 98.35c | 100.00% | +1.65 pts | +1.26 a +2.04 | 0 |
+| TOTAL | optimista | 5 | 4 | 98.16c | 100.00% | +1.84 pts | +1.05 a +2.63 | 0 |
+| TOTAL | conservadora | 4 | 4 | 97.97c | 100.00% | +2.03 pts | +1.20 a +2.85 | 0 |
 
 ## Veredicto
 
 El periodo sigue abierto (0.5 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: +1.58 pts (IC95 +0.89 a +2.26; n=4, 3 eventos, 0 perdidas)
-- Conservadora: +1.73 pts (IC95 +0.88 a +2.58; n=3, 3 eventos, 0 perdidas)
+- Optimista: +1.84 pts (IC95 +1.05 a +2.63; n=5, 4 eventos, 0 perdidas)
+- Conservadora: +2.03 pts (IC95 +1.20 a +2.85; n=4, 4 eventos, 0 perdidas)
