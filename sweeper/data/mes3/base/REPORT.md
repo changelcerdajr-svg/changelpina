@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.2 de 28 | corridas: 36
-- Dias efectivos (con datos para ver llenados): 1.2 de 1.2
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.3 de 28 | corridas: 37
+- Dias efectivos (con datos para ver llenados): 1.3 de 1.3
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 50 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 36 corridas
+- Escaner: 51 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 37 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,005.41 | P&L: $+5.41 (+0.54%)
 - Efectivo libre: $201.10 | en ordenes abiertas: $754.00 (15) | en posiciones: $50.27 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -32,25 +32,25 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 354 | sin dato: 0 | abiertas: 395 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 358 | sin dato: 0 | abiertas: 396 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 180 | 54 | 99.26c | 100.00% | +0.74 pts | +0.61 a +0.87 | 0 |
-| cripto_cierre | optimista | 29 | 13 | 98.84c | 100.00% | +1.16 pts | +0.90 a +1.41 | 0 |
-| cripto_cierre | conservadora | 20 | 12 | 98.49c | 100.00% | +1.51 pts | +1.15 a +1.86 | 0 |
-| deportes_previo | todas | 154 | 47 | 98.14c | 99.35% | +1.21 pts | -0.05 a +2.48 | 1 |
+| cripto_cierre | todas | 183 | 55 | 99.24c | 100.00% | +0.76 pts | +0.63 a +0.89 | 0 |
+| cripto_cierre | optimista | 30 | 13 | 98.81c | 100.00% | +1.19 pts | +0.95 a +1.42 | 0 |
+| cripto_cierre | conservadora | 21 | 12 | 98.47c | 100.00% | +1.53 pts | +1.18 a +1.88 | 0 |
+| deportes_previo | todas | 155 | 48 | 98.13c | 99.35% | +1.23 pts | -0.03 a +2.48 | 1 |
 | deportes_previo | optimista | 14 | 12 | 97.81c | 100.00% | +2.19 pts | +1.72 a +2.67 | 0 |
 | deportes_previo | conservadora | 12 | 12 | 97.59c | 100.00% | +2.41 pts | +1.94 a +2.88 | 0 |
 | otros_cierre | todas | 9 | 5 | 98.83c | 100.00% | +1.17 pts | +0.51 a +1.83 | 0 |
 | post_fin_95_97 | todas | 11 | 6 | 96.05c | 100.00% | +3.95 pts | +3.30 a +4.59 | 0 |
 | post_fin_95_97 | optimista | 4 | 3 | 96.55c | 100.00% | +3.45 pts | +3.15 a +3.75 | 0 |
 | post_fin_95_97 | conservadora | 4 | 3 | 96.55c | 100.00% | +3.45 pts | +3.15 a +3.75 | 0 |
-| TOTAL | todas | 354 | 111 | 98.66c | 99.72% | +1.06 pts | +0.50 a +1.62 | 1 |
-| TOTAL | optimista | 47 | 28 | 98.34c | 100.00% | +1.66 pts | +1.32 a +2.00 | 0 |
-| TOTAL | conservadora | 36 | 27 | 97.98c | 100.00% | +2.02 pts | +1.67 a +2.37 | 0 |
+| TOTAL | todas | 358 | 113 | 98.65c | 99.72% | +1.07 pts | +0.52 a +1.62 | 1 |
+| TOTAL | optimista | 48 | 28 | 98.33c | 100.00% | +1.67 pts | +1.34 a +2.00 | 0 |
+| TOTAL | conservadora | 37 | 27 | 97.98c | 100.00% | +2.02 pts | +1.68 a +2.36 | 0 |
 
 Peores casos del registro sombra:
 
@@ -58,7 +58,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (1.2 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (1.3 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: +1.66 pts (IC95 +1.32 a +2.00; n=47, 28 eventos, 0 perdidas)
-- Conservadora: +2.02 pts (IC95 +1.67 a +2.37; n=36, 27 eventos, 0 perdidas)
+- Optimista: +1.67 pts (IC95 +1.34 a +2.00; n=48, 28 eventos, 0 perdidas)
+- Conservadora: +2.02 pts (IC95 +1.68 a +2.36; n=37, 27 eventos, 0 perdidas)

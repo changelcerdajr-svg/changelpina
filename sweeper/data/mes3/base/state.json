@@ -419,7 +419,10 @@
    "ts": 1798398180.741217,
    "end_ts": 1798420800.0,
    "hours": 6.28,
-   "liq": 4708
+   "liq": 4708,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [
@@ -1326,6 +1329,26 @@
    "placed": 1,
    "shadow_open": 395,
    "shadow_closed": 15
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T19:54:37Z",
+   "equity": 1005.41,
+   "cash": 201.1,
+   "orders": 15,
+   "positions": 1,
+   "closed": 4,
+   "scanned": 13352,
+   "candidates": 178,
+   "placed": 0,
+   "shadow_open": 396,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
@@ -2057,28 +2080,6 @@
    "ts": 1798290695,
    "end_ts": 1798394400,
    "q": "FC Felgueiras 1932 vs. Academica de Coimbra: O/U 8.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8023224",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0101ae024c3c0c2f5c8ac5d7610d1f671b000000000000000000000000000000",
-   "token": "455280661460715980822802876698440819730431294616905223954276074782778720257",
-   "event_id": "1611953",
-   "game_ts": 1798394400.0,
-   "placed_ts": 1798290769.2402368,
-   "shares": 51.4403,
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798290695,
-   "end_ts": 1798394400,
-   "q": "Pyramids FC vs. Zamalek SC: 1st Half O/U 3.5",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -4836,24 +4837,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8048544",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01a51f8c60ceb637e664bd9e59e4df8702000000000000000000000000000000",
-   "token": "744060352996000009818965227537880025606020080487105488385885565290146693120",
-   "event_id": "1619783",
-   "game_ts": null,
-   "placed_ts": 1798354988.6845028,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798354951,
-   "end_ts": 1798355100,
-   "q": "Bitcoin Up or Down - December 27, 2:00AM-2:05AM ET",
-   "touched": null
-  },
-  {
    "id": "7967462",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -4869,25 +4852,11 @@
    "ts": 1798354951,
    "end_ts": 1798372800,
    "q": "Will \"Avengers: Doomsday\" gross at least $125M on its 2nd weekend?",
-   "touched": null
-  },
-  {
-   "id": "7947576",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x02b00f7419f12006e18192b82a990f19cf000b00000000000000000000000500",
-   "token": "1215697436848544073186290001379621909271432676010048613696641028415469651201",
-   "event_id": "1592493",
-   "game_ts": null,
-   "placed_ts": 1798354988.7211738,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798354951,
-   "end_ts": 1798390800,
-   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 689.18,
+   "vol_cons": 689.18,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8060885",
@@ -4905,7 +4874,11 @@
    "ts": 1798354951,
    "end_ts": 1798403400,
    "q": "Spread: Thunder (-14.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8061660",
@@ -4923,7 +4896,11 @@
    "ts": 1798354951,
    "end_ts": 1798412400,
    "q": "Spread: Jazz (-28.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8061692",
@@ -4941,7 +4918,11 @@
    "ts": 1798354951,
    "end_ts": 1798412400,
    "q": "Spread: Cavaliers (-38.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7957429",
@@ -4959,7 +4940,11 @@
    "ts": 1798354951,
    "end_ts": 1798434000,
    "q": "Will Solana reach $110 December 21-27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8065872",
@@ -4977,7 +4962,11 @@
    "ts": 1798354951,
    "end_ts": 1798434000,
    "q": "Will Ethereum reach $1,800 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8065875",
@@ -4995,7 +4984,11 @@
    "ts": 1798354951,
    "end_ts": 1798434000,
    "q": "Will Ethereum reach $1,750 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 5.3,
+   "vol_cons": 5.3,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8065877",
@@ -5013,7 +5006,11 @@
    "ts": 1798354951,
    "end_ts": 1798434000,
    "q": "Will Ethereum reach $1,700 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 2305.64,
+   "vol_cons": 2305.64,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8065904",
@@ -5031,7 +5028,11 @@
    "ts": 1798354951,
    "end_ts": 1798434000,
    "q": "Will Ethereum dip to $1,450 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 5.35,
+   "vol_cons": 5.35,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8065908",
@@ -5049,25 +5050,11 @@
    "ts": 1798354951,
    "end_ts": 1798434000,
    "q": "Will Ethereum dip to $1,250 on December 27?",
-   "touched": null
-  },
-  {
-   "id": "7947601",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01e6122701b1b2a15b29e28c692dca509f000000000000000000000000000000",
-   "token": "858812956532869949351211743741719489343337146587637047316720926982756368384",
-   "event_id": "1592496",
-   "game_ts": null,
-   "placed_ts": 1798356174.7306085,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798356112,
-   "end_ts": 1798390800,
-   "q": "Will the price of Bitcoin be above $48,000 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8046504",
@@ -9085,6 +9072,96 @@
    "ts": 1798398180,
    "end_ts": 1798504200,
    "q": "Louisiana-Monroe Warhawks vs. Arkansas Razorbacks (W)",
+   "touched": null
+  },
+  {
+   "id": "8057188",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x0136f233dd39cb89ad57da03ad6edcb34f000000000000000000000000000000",
+   "token": "549394210952294454619260903986784727486497787501046488914904489129817407488",
+   "event_id": "1621474",
+   "game_ts": null,
+   "placed_ts": 1798401277.3960533,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798401205,
+   "end_ts": 1798405200,
+   "q": "Solana Up or Down - December 27, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8057216",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x011637314a87a6dd6d123f633212707561000000000000000000000000000000",
+   "token": "491564408943764518925888584700062890658568052438899310298942163461798363136",
+   "event_id": "1621495",
+   "game_ts": null,
+   "placed_ts": 1798401277.3961103,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798401205,
+   "end_ts": 1798405200,
+   "q": "Ethereum Up or Down - December 27, 12:00PM-4:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8035815",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01eff00ffcbee3c56beb101e5cfcf41356000000000000000000000000000000",
+   "token": "876246147204954966832717446031773266344891531576069982692469497050244841473",
+   "event_id": "1616247",
+   "game_ts": 1798470000.0,
+   "placed_ts": 1798401277.4511764,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798401205,
+   "end_ts": 1798470000,
+   "q": "El Gouna SC vs. Ghazl El Mahalla SC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8071283",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a4ede24b292bf170cc44478632bd0acc000000000000000000000000000000",
+   "token": "743717581954416468824750184975616089728705711038677068462861667066980597761",
+   "event_id": "1625363",
+   "game_ts": 1798470000.0,
+   "placed_ts": 1798401277.4519644,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798401205,
+   "end_ts": 1798470000,
+   "q": "Horsham FC vs. Tonbridge Angels: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8035740",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e2fe53e27cdcba7fbde30ee39f03882a000000000000000000000000000000",
+   "token": "853375590322782678978020616688499917530266928223224370952298866805900836865",
+   "event_id": "1616245",
+   "game_ts": 1798480800.0,
+   "placed_ts": 1798401277.4594822,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798401205,
+   "end_ts": 1798480800,
+   "q": "El Qanah SC vs. Montakhab Suez Petrojet: O/U 5.5",
    "touched": null
   }
  ],
