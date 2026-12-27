@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 203.8149,
+ "cash": 302.1588,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -229,34 +229,6 @@
    "t_opt": null
   },
   {
-   "oid": "8021340-1798297372",
-   "id": "8021340",
-   "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 26?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1610911",
-   "side": 1,
-   "condition_id": "0x022da4a658d9210dc0b23db6f4ddcf2777000b00000000000000000000000500",
-   "token": "985270186190383875395631291142310218152497515636275611559538818654196991233",
-   "event_id": "1610911",
-   "game_ts": null,
-   "placed_ts": 1798297427.1683376,
-   "px": 0.956,
-   "tick": 0.001,
-   "mid": 0.956,
-   "bid": 0.949,
-   "ask": 0.963,
-   "shares": 52.3013,
-   "cost": 50.0,
-   "ts": 1798297372.411505,
-   "end_ts": 1798286400.0,
-   "hours": -3.05,
-   "liq": 1500,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
-  {
    "oid": "7782505-1798315386",
    "id": "7782505",
    "q": "Spread: Virginia (-2.5)",
@@ -341,34 +313,6 @@
    "t_opt": null
   },
   {
-   "oid": "8021363-1798315386",
-   "id": "8021363",
-   "q": "Will the highest temperature in Miami be between 76°F and 77°F on December 26?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1610913",
-   "side": 1,
-   "condition_id": "0x02269d258c661697699ffe04ed57abd95a000b00000000000000000000000600",
-   "token": "972850472108301687238062640692380102873038119863489672169851898120512734721",
-   "event_id": "1610913",
-   "game_ts": null,
-   "placed_ts": 1798315442.473209,
-   "px": 0.965,
-   "tick": 0.001,
-   "mid": 0.965,
-   "bid": 0.96,
-   "ask": 0.97,
-   "shares": 50.0974,
-   "cost": 48.3439,
-   "ts": 1798315386.562881,
-   "end_ts": 1798286400.0,
-   "hours": -8.05,
-   "liq": 1668,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
-  {
    "oid": "7820067-1798326208",
    "id": "7820067",
    "q": "Melbourne City FC vs. Auckland FC: O/U 6.5",
@@ -391,7 +335,10 @@
    "ts": 1798326208.875139,
    "end_ts": 1798354800.0,
    "hours": 7.94,
-   "liq": 6299
+   "liq": 6299,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [
@@ -423,7 +370,7 @@
    "vol_cons": 231.4,
    "t_opt": 1798302632,
    "fill_ts": 1798302632,
-   "mark": 0.989,
+   "mark": 0.991,
    "stuck": false,
    "disputed": false
   },
@@ -759,13 +706,33 @@
    "placed": 1,
    "shadow_open": 354,
    "shadow_closed": 17
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T00:03:31Z",
+   "equity": 1000.15,
+   "cash": 302.16,
+   "orders": 12,
+   "positions": 2,
+   "closed": 1,
+   "scanned": 11820,
+   "candidates": 198,
+   "placed": 0,
+   "shadow_open": 355,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
   "placed": 20,
   "filled": 3,
-  "expired": 3,
+  "expired": 5,
   "touched_not_filled": 0,
   "solo_optimista": 0
  },
@@ -1413,72 +1380,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8041459",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01bd27a99f9b4d711e1083ea14e0375d33000000000000000000000000000000",
-   "token": "786520684973434728286275812269356962599108241606412704047437246179905110017",
-   "event_id": "1547941",
-   "game_ts": 1798317000.0,
-   "placed_ts": 1798290769.1870468,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798290695,
-   "end_ts": 1798317000,
-   "q": "Spread: Hornets (-21.5)",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8041467",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x011ccf4656984485e510c913abaf0e2e07000000000000000000000000000000",
-   "token": "503215124206609865782776803806059509018891271014352016314114862461996761089",
-   "event_id": "1547941",
-   "game_ts": 1798317000.0,
-   "placed_ts": 1798290769.1870732,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798290695,
-   "end_ts": 1798317000,
-   "q": "Spread: Hawks (-30.5)",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8041475",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0162a05b6445fb451685c2c6816f88b0f0000000000000000000000000000000",
-   "token": "626570604262199149177586586860268393773977738767440363858959336127267340289",
-   "event_id": "1547941",
-   "game_ts": 1798317000.0,
-   "placed_ts": 1798290769.187093,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798290695,
-   "end_ts": 1798317000,
-   "q": "Spread: Hornets (-23.5)",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "7839295",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -1512,7 +1413,11 @@
    "ts": 1798290695,
    "end_ts": 1798329600,
    "q": "New York Islanders vs. Boston Bruins: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7996173",
@@ -1530,7 +1435,11 @@
    "ts": 1798290695,
    "end_ts": 1798329600,
    "q": "New Jersey Devils vs. Buffalo Sabres: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7996201",
@@ -1548,7 +1457,11 @@
    "ts": 1798290695,
    "end_ts": 1798329600,
    "q": "Pittsburgh Penguins vs. Carolina Hurricanes: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7996235",
@@ -1566,7 +1479,11 @@
    "ts": 1798290695,
    "end_ts": 1798329600,
    "q": "Toronto Maple Leafs vs. Montreal Canadiens: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7996262",
@@ -1602,7 +1519,11 @@
    "ts": 1798290695,
    "end_ts": 1798329600,
    "q": "Winnipeg Jets vs. Minnesota Wild: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041455",
@@ -4274,7 +4195,11 @@
    "ts": 1798297372,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8021343",
@@ -4292,7 +4217,11 @@
    "ts": 1798297372,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Dallas be between 72°F and 73°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 2875.87,
+   "vol_cons": 2875.87,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8021384",
@@ -4310,7 +4239,11 @@
    "ts": 1798297372,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Austin be between 72°F and 73°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 250.34,
+   "vol_cons": 250.34,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "7926555",
@@ -6560,7 +6493,11 @@
    "ts": 1798315386,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Miami be between 76°F and 77°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8021386",
@@ -6578,7 +6515,11 @@
    "ts": 1798315386,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Austin be between 76°F and 77°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 1035.29,
+   "vol_cons": 1035.29,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "7782505",
@@ -6722,7 +6663,11 @@
    "ts": 1798318771,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Los Angeles be between 74°F and 75°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 134.21,
+   "vol_cons": 134.21,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8039268",
@@ -6974,7 +6919,11 @@
    "ts": 1798322573,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8021952",
@@ -6992,7 +6941,11 @@
    "ts": 1798322573,
    "end_ts": 1798286400,
    "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 26?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8043392",
@@ -7172,6 +7125,78 @@
    "ts": 1798326208,
    "end_ts": 1798398000,
    "q": "Crystal Palace FC vs. Arsenal FC: Arsenal FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8042272",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01d35ab7c2d2f38814360ca236b35044ac000000000000000000000000000000",
+   "token": "825743690610321634308975441109168900024089048569084014302417616505912950785",
+   "event_id": "1617826",
+   "game_ts": null,
+   "placed_ts": 1798329811.2953439,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798329767,
+   "end_ts": 1798333200,
+   "q": "Solana Up or Down - December 26, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "7967464",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803400",
+   "token": "2218200058451425797420751740423937753586062660731875865052433825867698811905",
+   "event_id": "1597945",
+   "game_ts": null,
+   "placed_ts": 1798329811.315056,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798329767,
+   "end_ts": 1798372800,
+   "q": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+   "touched": null
+  },
+  {
+   "id": "8056333",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x01148e76d5acb2ecc9e481a3565059c949000000000000000000000000000000",
+   "token": "488633041636347401484074118469820095050728742325281392956705323447442472960",
+   "event_id": "1621396",
+   "game_ts": 1798369200.0,
+   "placed_ts": 1798329811.3252788,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798329767,
+   "end_ts": 1798369200,
+   "q": "Ratchaburi FC vs. Rasisalai United: Ratchaburi FC O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "7926698",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a96ea72f2f3dc6c28b75ee35c0ec002b000000000000000000000000000000",
+   "token": "751673701909165374074144158019479120755086524003035427670761603713594294273",
+   "event_id": "1587534",
+   "game_ts": 1798389000.0,
+   "placed_ts": 1798329811.3457692,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798329767,
+   "end_ts": 1798389000,
+   "q": "Manchester United FC vs. Nottingham Forest FC: 1st Half O/U 4.5",
    "touched": null
   }
  ],
