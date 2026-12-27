@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.4 de 28 | corridas: 421
-- Dias efectivos (con datos para ver llenados): 11.8 de 16.4
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.5 de 28 | corridas: 422
+- Dias efectivos (con datos para ver llenados): 11.8 de 16.5
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 40 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 29 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,007.19 | P&L: $+7.19 (+0.72%)
-- Efectivo libre: $403.96 | en ordenes abiertas: $502.30 (10) | en posiciones: $100.60 (2)
+- Escaner: 41 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 30 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,007.32 | P&L: $+7.32 (+0.73%)
+- Efectivo libre: $403.95 | en ordenes abiertas: $502.30 (10) | en posiciones: $100.60 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 657 colocadas, 102 llenadas, 242 tocadas sin llenarse (sorteo 30%), 303 expiradas, 0 sin dato
+- Ordenes virtuales: 658 colocadas, 102 llenadas, 243 tocadas sin llenarse (sorteo 30%), 303 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,27 +32,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.27 | 99.5c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
+| $50.27 | 99.5c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
 | $50.33 | 97.8c | 98.5c | clima_cierre |  | Will it rain in Los Angeles, CA on December 26? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7131 | sin dato: 0 | abiertas: 595 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7137 | sin dato: 0 | abiertas: 751 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3537 | 42 | 99.01c | 99.18% | +0.17 pts | -0.10 a +0.44 | 29 |
-| clima_cierre | tocadas | 1937 | 40 | 98.76c | 98.61% | -0.16 pts | -0.61 a +0.30 | 27 |
+| clima_cierre | todas | 3543 | 43 | 99.01c | 99.18% | +0.17 pts | -0.10 a +0.44 | 29 |
+| clima_cierre | tocadas | 1941 | 41 | 98.76c | 98.61% | -0.15 pts | -0.60 a +0.30 | 27 |
 | cripto_cierre | todas | 2475 | 176 | 98.78c | 99.64% | +0.86 pts | +0.51 a +1.21 | 9 |
 | cripto_cierre | tocadas | 1741 | 124 | 98.66c | 99.48% | +0.83 pts | +0.32 a +1.33 | 9 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 762 | 59 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
 | otros_cierre | tocadas | 521 | 54 | 98.72c | 100.00% | +1.28 pts | +1.17 a +1.39 | 0 |
-| TOTAL | todas | 7131 | 411 | 98.89c | 99.44% | +0.55 pts | +0.34 a +0.76 | 40 |
-| TOTAL | tocadas | 4456 | 334 | 98.69c | 99.17% | +0.48 pts | +0.17 a +0.80 | 37 |
+| TOTAL | todas | 7137 | 412 | 98.89c | 99.44% | +0.55 pts | +0.34 a +0.76 | 40 |
+| TOTAL | tocadas | 4460 | 335 | 98.69c | 99.17% | +0.48 pts | +0.17 a +0.80 | 37 |
 
 Peores casos del registro sombra:
 
