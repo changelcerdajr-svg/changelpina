@@ -305,7 +305,7 @@
    "hours": 6.48,
    "liq": 2830,
    "fill_ts": 1798351277.801208,
-   "mark": 0.961,
+   "mark": 0.9575,
    "stuck": false,
    "disputed": false
   }
@@ -9132,6 +9132,26 @@
    "placed": 3,
    "shadow_open": 368,
    "shadow_closed": 8
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T08:02:26Z",
+   "equity": 1083.44,
+   "cash": 434.26,
+   "orders": 10,
+   "positions": 2,
+   "closed": 108,
+   "scanned": 11136,
+   "candidates": 195,
+   "placed": 0,
+   "shadow_open": 369,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
@@ -12489,78 +12509,6 @@
    "touched": 0
   },
   {
-   "id": "8021363",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02269d258c661697699ffe04ed57abd95a000b00000000000000000000000600",
-   "token": "972850472108301687238062640692380102873038119863489672169851898120512734721",
-   "event_id": "1610913",
-   "game_ts": null,
-   "placed_ts": 1798315326.9243348,
-   "shares": 51.8135,
-   "px": 0.965,
-   "tick": 0.001,
-   "ts": 1798315273,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Miami be between 76°F and 77°F on December 26?",
-   "touched": null
-  },
-  {
-   "id": "8021386",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0268d835ddbf4175e27fcd827484c196ca000b00000000000000000000000700",
-   "token": "1089870021344259360096056957831053323372873441488631984434998559599017068289",
-   "event_id": "1610915",
-   "game_ts": null,
-   "placed_ts": 1798315326.924446,
-   "shares": 51.8672,
-   "px": 0.964,
-   "tick": 0.001,
-   "ts": 1798315273,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Austin be between 76°F and 77°F on December 26?",
-   "touched": null
-  },
-  {
-   "id": "7782505",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x012c4113efb67935c92602f2ffb6faca91000000000000000000000000000000",
-   "token": "530503270429746304648504856831453820896558981779983767056158055479153524737",
-   "event_id": "1551876",
-   "game_ts": 1798304400.0,
-   "placed_ts": 1798315326.924836,
-   "shares": 52.6316,
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1798315273,
-   "end_ts": 1798304400,
-   "q": "Spread: Virginia (-2.5)",
-   "touched": null
-  },
-  {
-   "id": "7782514",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01ba7cedf6528b00444a2a42c8e59ed37b000000000000000000000000000000",
-   "token": "781808634627187978239854144348403290051550076804088950795469571317338996737",
-   "event_id": "1551876",
-   "game_ts": 1798304400.0,
-   "placed_ts": 1798315326.9249282,
-   "shares": 52.6316,
-   "px": 0.95,
-   "tick": 0.01,
-   "ts": 1798315273,
-   "end_ts": 1798304400,
-   "q": "Spread: Northwestern (-6.5)",
-   "touched": null
-  },
-  {
    "id": "7575414",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -12576,7 +12524,7 @@
    "ts": 1798315273,
    "end_ts": 1798372800,
    "q": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 6m and 8m?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7660108",
@@ -12594,7 +12542,7 @@
    "ts": 1798315273,
    "end_ts": 1798372800,
    "q": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7938378",
@@ -12612,7 +12560,7 @@
    "ts": 1798315273,
    "end_ts": 1798385400,
    "q": "Spread: CD Santa Clara (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7938398",
@@ -12630,7 +12578,7 @@
    "ts": 1798315273,
    "end_ts": 1798385400,
    "q": "CD Santa Clara vs. CF Estrela da Amadora: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8039268",
@@ -15294,6 +15242,96 @@
    "ts": 1798355983,
    "end_ts": 1798434000,
    "q": "Will Ethereum dip to $1,450 on December 27?",
+   "touched": null
+  },
+  {
+   "id": "8046504",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01d6879c1e6535ffb62e555030849a6b9f000000000000000000000000000000",
+   "token": "831354065155341949488690648189290780630631189635428974935864805128581152768",
+   "event_id": "1619179",
+   "game_ts": null,
+   "placed_ts": 1798358546.826862,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798358481,
+   "end_ts": 1798362000,
+   "q": "Bitcoin Up or Down - December 27, 12:00AM-4:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8061717",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0150425283721eb5dc2fd1ffc9c335f499000000000000000000000000000000",
+   "token": "594118353582908456462774100675534894397496462516051537435699680410706378753",
+   "event_id": "1553169",
+   "game_ts": 1798412400.0,
+   "placed_ts": 1798358546.8682787,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798358481,
+   "end_ts": 1798412400,
+   "q": "Spread: Nets (-15.5)",
+   "touched": null
+  },
+  {
+   "id": "8061724",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018fe1cb62f70c25805e2522a93cb7e667000000000000000000000000000000",
+   "token": "706530355066010664525839099955695760474141385388802825775810482213973131265",
+   "event_id": "1553167",
+   "game_ts": 1798412400.0,
+   "placed_ts": 1798358546.8683121,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798358481,
+   "end_ts": 1798412400,
+   "q": "Spread: Cavaliers (-42.5)",
+   "touched": null
+  },
+  {
+   "id": "7853104",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0292029f160cc2fecfa3611c65f8b997d0008000000000000000000000000300",
+   "token": "1162603461070510822781034598050248453079893401822400987863450821073160897281",
+   "event_id": "1569224",
+   "game_ts": null,
+   "placed_ts": 1798358546.8781931,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798358481,
+   "end_ts": 1798433940,
+   "q": "Will OpenRouter process between 260T and 270T tokens the week of December 21?",
+   "touched": null
+  },
+  {
+   "id": "7853105",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x0292029f160cc2fecfa3611c65f8b997d0008000000000000000000000000400",
+   "token": "1162603461070510822781034598050248453079893401822400987863450821073160897536",
+   "event_id": "1569224",
+   "game_ts": null,
+   "placed_ts": 1798358546.8782296,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798358481,
+   "end_ts": 1798433940,
+   "q": "Will OpenRouter process 270T or more tokens the week of December 21?",
    "touched": null
   }
  ],
