@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.2 de 28 | corridas: 415
-- Dias efectivos (con datos para ver llenados): 11.6 de 16.2
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.3 de 28 | corridas: 416
+- Dias efectivos (con datos para ver llenados): 11.6 de 16.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 34 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 23 corridas
+- Escaner: 35 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 24 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,006.58 | P&L: $+6.58 (+0.66%)
 - Efectivo libre: $403.66 | en ordenes abiertas: $502.45 (10) | en posiciones: $100.55 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 648 colocadas, 101 llenadas, 237 tocadas sin llenarse (sorteo 30%), 300 expiradas, 0 sin dato
+- Ordenes virtuales: 649 colocadas, 101 llenadas, 238 tocadas sin llenarse (sorteo 30%), 300 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,22 +37,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7038 | sin dato: 0 | abiertas: 655 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7055 | sin dato: 0 | abiertas: 645 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3460 | 42 | 99.01c | 99.16% | +0.15 pts | -0.11 a +0.42 | 29 |
-| clima_cierre | tocadas | 1901 | 40 | 98.76c | 98.58% | -0.18 pts | -0.63 a +0.27 | 27 |
+| clima_cierre | todas | 3477 | 42 | 99.01c | 99.17% | +0.16 pts | -0.11 a +0.43 | 29 |
+| clima_cierre | tocadas | 1908 | 40 | 98.76c | 98.58% | -0.18 pts | -0.63 a +0.27 | 27 |
 | cripto_cierre | todas | 2460 | 172 | 98.78c | 99.63% | +0.85 pts | +0.50 a +1.21 | 9 |
 | cripto_cierre | tocadas | 1738 | 121 | 98.66c | 99.48% | +0.82 pts | +0.32 a +1.33 | 9 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 761 | 58 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
 | otros_cierre | tocadas | 520 | 53 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 7038 | 406 | 98.89c | 99.43% | +0.55 pts | +0.33 a +0.76 | 40 |
-| TOTAL | tocadas | 4416 | 330 | 98.69c | 99.16% | +0.48 pts | +0.16 a +0.79 | 37 |
+| TOTAL | todas | 7055 | 406 | 98.89c | 99.43% | +0.55 pts | +0.33 a +0.76 | 40 |
+| TOTAL | tocadas | 4423 | 330 | 98.69c | 99.16% | +0.48 pts | +0.16 a +0.79 | 37 |
 
 Peores casos del registro sombra:
 

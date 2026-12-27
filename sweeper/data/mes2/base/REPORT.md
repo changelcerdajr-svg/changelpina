@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 16.2 de 28 | corridas: 415
-- Dias efectivos (con datos para ver llenados): 11.6 de 16.2
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 16.3 de 28 | corridas: 416
+- Dias efectivos (con datos para ver llenados): 11.6 de 16.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 34 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 23 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,083.87 | P&L: $+83.87 (+8.39%)
+- Escaner: 35 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 24 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,083.81 | P&L: $+83.81 (+8.38%)
 - Efectivo libre: $434.00 | en ordenes abiertas: $433.34 (8) | en posiciones: $216.40 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 623 colocadas, 110 llenadas, 274 tocadas sin llenarse (sorteo 30%), 231 expiradas, 0 sin dato
@@ -34,11 +34,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $54.10 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
 | $54.01 | 99.5c | 99.7c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.10 | 99.5c | 99.7c | otros_cierre |  | Will the next GPT Sol model (6.3+) be released on December 26, 2026? |
-| $54.19 | 97.3c | 97.3c | deportes_previo |  | Spread: Bhayangkara Presisi Lampung FC (-3.5) |
+| $54.19 | 97.3c | 97.2c | deportes_previo |  | Spread: Bhayangkara Presisi Lampung FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6061 | sin dato: 0 | abiertas: 368 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 6064 | sin dato: 0 | abiertas: 374 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -46,14 +46,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2286 | 137 | 98.75c | 99.61% | +0.85 pts | +0.48 a +1.23 | 9 |
 | cripto_cierre | tocadas | 1631 | 112 | 98.63c | 99.45% | +0.82 pts | +0.29 a +1.35 | 9 |
-| deportes_previo | todas | 2950 | 255 | 98.10c | 98.59% | +0.49 pts | -0.02 a +1.00 | 43 |
-| deportes_previo | tocadas | 2437 | 244 | 97.99c | 98.42% | +0.43 pts | -0.17 a +1.04 | 40 |
+| deportes_previo | todas | 2953 | 255 | 98.10c | 98.59% | +0.49 pts | -0.02 a +1.00 | 43 |
+| deportes_previo | tocadas | 2440 | 244 | 97.99c | 98.42% | +0.43 pts | -0.17 a +1.04 | 40 |
 | otros_cierre | todas | 770 | 58 | 98.89c | 99.87% | +0.98 pts | +0.69 a +1.27 | 1 |
 | otros_cierre | tocadas | 524 | 51 | 98.72c | 99.81% | +1.09 pts | +0.69 a +1.49 | 1 |
 | post_fin_95_97 | todas | 55 | 27 | 96.20c | 100.00% | +3.80 pts | +3.62 a +3.99 | 0 |
 | post_fin_95_97 | tocadas | 44 | 25 | 96.20c | 100.00% | +3.80 pts | +3.61 a +3.99 | 0 |
-| TOTAL | todas | 6061 | 461 | 98.43c | 99.15% | +0.72 pts | +0.43 a +1.01 | 53 |
-| TOTAL | tocadas | 4636 | 418 | 98.28c | 98.95% | +0.68 pts | +0.30 a +1.05 | 50 |
+| TOTAL | todas | 6064 | 461 | 98.43c | 99.15% | +0.72 pts | +0.43 a +1.01 | 53 |
+| TOTAL | tocadas | 4639 | 418 | 98.28c | 98.95% | +0.68 pts | +0.30 a +1.05 | 50 |
 
 Peores casos del registro sombra:
 
