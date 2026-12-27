@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 405.0129,
+ "cash": 404.7522,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -229,34 +229,6 @@
    "t_opt": null
   },
   {
-   "oid": "7954491-1798340594",
-   "id": "7954491",
-   "q": "Spread: GD Chaves (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1594359",
-   "side": 1,
-   "condition_id": "0x0102b20a675c26ade186da281507060340000000000000000000000000000000",
-   "token": "457075334047093350687012340122111839306586569637834922870684718604023234561",
-   "event_id": "1594359",
-   "game_ts": 1798369200.0,
-   "placed_ts": 1798340657.769377,
-   "px": 0.982,
-   "tick": 0.001,
-   "mid": 0.9825,
-   "bid": 0.978,
-   "ask": 0.987,
-   "shares": 50.9242,
-   "cost": 50.0075,
-   "ts": 1798340594.960644,
-   "end_ts": 1798369200.0,
-   "hours": 7.95,
-   "liq": 2757,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
-  {
    "oid": "8017022-1798347801",
    "id": "8017022",
    "q": "Spread: Modena FC 2018 (-3.5)",
@@ -335,7 +307,35 @@
    "ts": 1798365783.163868,
    "end_ts": 1798388100.0,
    "hours": 6.2,
-   "liq": 4328
+   "liq": 4328,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
+  },
+  {
+   "oid": "7950476-1798369428",
+   "id": "7950476",
+   "q": "Spread: Royal Antwerp FC (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1593395",
+   "side": 1,
+   "condition_id": "0x011819b7334c4463376f9ece3ed7bc1097000000000000000000000000000000",
+   "token": "494894660869158821209979624206303154762825521420284420357897539815036944385",
+   "event_id": "1593395",
+   "game_ts": 1798392600.0,
+   "placed_ts": 1798369493.1749191,
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.981,
+   "ask": 0.986,
+   "shares": 51.1375,
+   "cost": 50.2682,
+   "ts": 1798369428.013428,
+   "end_ts": 1798392600.0,
+   "hours": 6.44,
+   "liq": 7205
   }
  ],
  "positions": [],
@@ -1009,13 +1009,33 @@
    "placed": 1,
    "shadow_open": 398,
    "shadow_closed": 9
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T11:04:53Z",
+   "equity": 1005.36,
+   "cash": 404.75,
+   "orders": 12,
+   "positions": 0,
+   "closed": 4,
+   "scanned": 12616,
+   "candidates": 198,
+   "placed": 1,
+   "shadow_open": 399,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 32,
+  "placed": 33,
   "filled": 4,
-  "expired": 16,
+  "expired": 17,
   "touched_not_filled": 0,
   "solo_optimista": 0
  },
@@ -5443,60 +5463,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8043392",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0172a124dfad99a837c73e6521cddb77fa000000000000000000000000000000",
-   "token": "654845589243971531772567478424840661040484027121868391425021192450040922112",
-   "event_id": "1618041",
-   "game_ts": null,
-   "placed_ts": 1798322625.7556267,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798322573,
-   "end_ts": 1798322700,
-   "q": "Solana Up or Down - December 26, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8043406",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0177699e3e89b733605790b280abb961dd000000000000000000000000000000",
-   "token": "663296598915895549287889784640079789367862533614407366137506241835840831488",
-   "event_id": "1618056",
-   "game_ts": null,
-   "placed_ts": 1798322625.75569,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798322573,
-   "end_ts": 1798322700,
-   "q": "Ethereum Up or Down - December 26, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8046443",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a063f5367fb37754500150d69255b004000000000000000000000000000000",
-   "token": "735698262762470509577759715276064133354806130478279965333862348803260022785",
-   "event_id": "1619156",
-   "game_ts": null,
-   "placed_ts": 1798322625.7720337,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798322573,
-   "end_ts": 1798347600,
-   "q": "Will Bitcoin reach $51,000 on December 26?",
-   "touched": null
-  },
-  {
    "id": "7954504",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -5512,7 +5478,11 @@
    "ts": 1798322573,
    "end_ts": 1798369200,
    "q": "GD Chaves vs. SCU Torreense: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8016641",
@@ -5530,7 +5500,11 @@
    "ts": 1798322573,
    "end_ts": 1798372800,
    "q": "Persib Bandung vs. Psim Yogyakarta: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8043787",
@@ -5674,7 +5648,11 @@
    "ts": 1798329767,
    "end_ts": 1798369200,
    "q": "Ratchaburi FC vs. Rasisalai United: Ratchaburi FC O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7926698",
@@ -6232,7 +6210,11 @@
    "ts": 1798344202,
    "end_ts": 1798369200,
    "q": "Spread: SCU Torreense (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8017023",
@@ -6286,7 +6268,11 @@
    "ts": 1798344202,
    "end_ts": 1798369200,
    "q": "Chonburi FC vs. Sukhothai FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 2834.27,
+   "vol_cons": 2522.65,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "7923786",
@@ -8986,6 +8972,78 @@
    "ts": 1798365783,
    "end_ts": 1798470000,
    "q": "Carlisle United FC vs. Hartlepool United FC: Carlisle United FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8050984",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x010a2e91a519f0bac942b5449a6647df35000000000000000000000000000000",
+   "token": "470302726142468700847782667127378534665998530901064643667867735278508572672",
+   "event_id": "1620415",
+   "game_ts": null,
+   "placed_ts": 1798369493.1836052,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798369428,
+   "end_ts": 1798369500,
+   "q": "Solana Up or Down - December 27, 6:00AM-6:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "8023217",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0169afdc2f915bb5f1954a006492a482b4000000000000000000000000000000",
+   "token": "639045532193426486849251331286336656035513417225259914309133597208607719425",
+   "event_id": "1611953",
+   "game_ts": 1798394400.0,
+   "placed_ts": 1798369493.2017686,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798369428,
+   "end_ts": 1798394400,
+   "q": "Pyramids FC vs. Zamalek SC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8029022",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018ebed094165e6580a272126b3ca1ca66000000000000000000000000000000",
+   "token": "704522086852015068956118247740665818533693055159067639717004043121160355841",
+   "event_id": "1613568",
+   "game_ts": 1798446600.0,
+   "placed_ts": 1798369493.230538,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798369428,
+   "end_ts": 1798446600,
+   "q": "Spread: Arema FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7808460",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d4d6ce2749d85d253b1d2767e05c3981000000000000000000000000000000",
+   "token": "828366957921067996473054939135578462742200104205212560175615729193638166529",
+   "event_id": "1558556",
+   "game_ts": 1798477200.0,
+   "placed_ts": 1798369493.2372606,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798369428,
+   "end_ts": 1798477200,
+   "q": "Manhattanville Valiants vs. Fairleigh Dickinson Knights",
    "touched": null
   }
  ],

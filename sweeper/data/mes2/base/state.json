@@ -1,58 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 434.2376,
+ "cash": 434.1139,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7518568-1798326075",
-   "id": "7518568",
-   "q": "Will the next Grok model (4.8+) be released on December 26, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1492177",
-   "side": 1,
-   "condition_id": "0x0257a4e4808032cb2cff9a3c6d080c5a03001e00000000000000000000001700",
-   "token": "1059479438603677077894230125683543887045583014377858360844577619011824523009",
-   "event_id": "1492177",
-   "game_ts": null,
-   "placed_ts": 1798326144.7769663,
-   "px": 0.991,
-   "tick": 0.001,
-   "mid": 0.991,
-   "bid": 0.985,
-   "ask": 0.997,
-   "shares": 54.5988,
-   "cost": 54.1074,
-   "ts": 1798326075.762503,
-   "end_ts": 1798347540.0,
-   "hours": 5.96,
-   "liq": 2630
-  },
-  {
-   "oid": "8017022-1798347674",
-   "id": "8017022",
-   "q": "Spread: Modena FC 2018 (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1609294",
-   "side": 1,
-   "condition_id": "0x011c50f8d4550f341c6f8c32ea0b3a15d7000000000000000000000000000000",
-   "token": "502343414532775084817715826168253741478913934482323719038648070202755907585",
-   "event_id": "1609294",
-   "game_ts": 1798371000.0,
-   "placed_ts": 1798347736.9263237,
-   "px": 0.975,
-   "tick": 0.001,
-   "mid": 0.975,
-   "bid": 0.971,
-   "ask": 0.979,
-   "shares": 55.5775,
-   "cost": 54.1881,
-   "ts": 1798347674.434761,
-   "end_ts": 1798371000.0,
-   "hours": 6.48,
-   "liq": 4747
-  },
   {
    "oid": "7947569-1798347674",
    "id": "7947569",
@@ -227,6 +177,56 @@
    "end_ts": 1798388100.0,
    "hours": 6.23,
    "liq": 4328
+  },
+  {
+   "oid": "7660104-1798369289",
+   "id": "7660104",
+   "q": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 45m and 50m?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1523636",
+   "side": 1,
+   "condition_id": "0x0249ca1069045e1e5652b1196c14145160008000000000000000000000000300",
+   "token": "1035000128076140573463199953896051627427798250339495139050052406269249061633",
+   "event_id": "1523636",
+   "game_ts": null,
+   "placed_ts": 1798369355.3016183,
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.9965,
+   "bid": 0.994,
+   "ask": 0.999,
+   "shares": 54.4274,
+   "cost": 54.2096,
+   "ts": 1798369289.640637,
+   "end_ts": 1798372800.0,
+   "hours": 0.98,
+   "liq": 4937
+  },
+  {
+   "oid": "7950476-1798369289",
+   "id": "7950476",
+   "q": "Spread: Royal Antwerp FC (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1593395",
+   "side": 1,
+   "condition_id": "0x011819b7334c4463376f9ece3ed7bc1097000000000000000000000000000000",
+   "token": "494894660869158821209979624206303154762825521420284420357897539815036944385",
+   "event_id": "1593395",
+   "game_ts": 1798392600.0,
+   "placed_ts": 1798369355.3019445,
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.981,
+   "ask": 0.986,
+   "shares": 55.1471,
+   "cost": 54.2096,
+   "ts": 1798369289.640637,
+   "end_ts": 1798392600.0,
+   "hours": 6.48,
+   "liq": 7205
   }
  ],
  "positions": [
@@ -9196,14 +9196,34 @@
    "placed": 1,
    "shadow_open": 391,
    "shadow_closed": 5
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T11:02:35Z",
+   "equity": 1084.19,
+   "cash": 434.11,
+   "orders": 9,
+   "positions": 3,
+   "closed": 108,
+   "scanned": 12482,
+   "candidates": 193,
+   "placed": 2,
+   "shadow_open": 392,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 627,
+  "placed": 629,
   "filled": 111,
-  "expired": 232,
-  "touched_not_filled": 275
+  "expired": 233,
+  "touched_not_filled": 276
  },
  "shadow": [
   {
@@ -12622,42 +12642,6 @@
    "touched": 1
   },
   {
-   "id": "8043406",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0177699e3e89b733605790b280abb961dd000000000000000000000000000000",
-   "token": "663296598915895549287889784640079789367862533614407366137506241835840831488",
-   "event_id": "1618056",
-   "game_ts": null,
-   "placed_ts": 1798322519.2314985,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798322469,
-   "end_ts": 1798322700,
-   "q": "Ethereum Up or Down - December 26, 5:00PM-5:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8046443",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a063f5367fb37754500150d69255b004000000000000000000000000000000",
-   "token": "735698262762470509577759715276064133354806130478279965333862348803260022785",
-   "event_id": "1619156",
-   "game_ts": null,
-   "placed_ts": 1798322519.24664,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798322469,
-   "end_ts": 1798347600,
-   "q": "Will Bitcoin reach $51,000 on December 26?",
-   "touched": null
-  },
-  {
    "id": "7954504",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -12673,7 +12657,7 @@
    "ts": 1798322469,
    "end_ts": 1798369200,
    "q": "GD Chaves vs. SCU Torreense: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8016641",
@@ -12691,7 +12675,7 @@
    "ts": 1798322469,
    "end_ts": 1798372800,
    "q": "Persib Bandung vs. Psim Yogyakarta: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8054803",
@@ -12709,7 +12693,7 @@
    "ts": 1798326075,
    "end_ts": 1798383600,
    "q": "Will the US national average gas price be between $3.3500 and $3.3599 on December 27?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7929755",
@@ -12727,7 +12711,7 @@
    "ts": 1798326075,
    "end_ts": 1798398000,
    "q": "Crystal Palace FC vs. Arsenal FC: Arsenal FC O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8056333",
@@ -15787,6 +15771,60 @@
    "ts": 1798365667,
    "end_ts": 1798470000,
    "q": "Carlisle United FC vs. Hartlepool United FC: Carlisle United FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8023217",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0169afdc2f915bb5f1954a006492a482b4000000000000000000000000000000",
+   "token": "639045532193426486849251331286336656035513417225259914309133597208607719425",
+   "event_id": "1611953",
+   "game_ts": 1798394400.0,
+   "placed_ts": 1798369355.3440595,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798369289,
+   "end_ts": 1798394400,
+   "q": "Pyramids FC vs. Zamalek SC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8029022",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018ebed094165e6580a272126b3ca1ca66000000000000000000000000000000",
+   "token": "704522086852015068956118247740665818533693055159067639717004043121160355841",
+   "event_id": "1613568",
+   "game_ts": 1798446600.0,
+   "placed_ts": 1798369355.373504,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798369289,
+   "end_ts": 1798446600,
+   "q": "Spread: Arema FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "7808460",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d4d6ce2749d85d253b1d2767e05c3981000000000000000000000000000000",
+   "token": "828366957921067996473054939135578462742200104205212560175615729193638166529",
+   "event_id": "1558556",
+   "game_ts": 1798477200.0,
+   "placed_ts": 1798369355.380296,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798369289,
+   "end_ts": 1798477200,
+   "q": "Manhattanville Valiants vs. Fairleigh Dickinson Knights",
    "touched": null
   }
  ],
