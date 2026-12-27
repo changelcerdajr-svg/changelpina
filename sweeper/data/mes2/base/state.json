@@ -54,31 +54,6 @@
    "liq": 2406
   },
   {
-   "oid": "7996173-1798302487",
-   "id": "7996173",
-   "q": "New Jersey Devils vs. Buffalo Sabres: O/U 2.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1599400",
-   "side": 0,
-   "condition_id": "0x017548f592fe18359dc2348d2cc23042d2000000000000000000000000000000",
-   "token": "659537501566362753500944965376619817194057492437008823960998532185753387008",
-   "event_id": "1599400",
-   "game_ts": 1798329600.0,
-   "placed_ts": 1798302552.291748,
-   "px": 0.972,
-   "tick": 0.001,
-   "mid": 0.972,
-   "bid": 0.964,
-   "ask": 0.98,
-   "shares": 55.6605,
-   "cost": 54.102,
-   "ts": 1798302487.613516,
-   "end_ts": 1798329600.0,
-   "hours": 7.53,
-   "liq": 9356
-  },
-  {
    "oid": "7996061-1798311672",
    "id": "7996061",
    "q": "Vancouver Canucks vs. Calgary Flames: O/U 2.5",
@@ -226,7 +201,7 @@
    "hours": 20.96,
    "liq": 2450,
    "fill_ts": 1798275669.853263,
-   "mark": 0.995,
+   "mark": 0.996,
    "stuck": false,
    "disputed": false
   },
@@ -309,7 +284,36 @@
    "hours": 8.98,
    "liq": 30625,
    "fill_ts": 1798329674.885131,
-   "mark": 0.996
+   "mark": 0.9975,
+   "stuck": false,
+   "disputed": false
+  },
+  {
+   "oid": "7996173-1798302487",
+   "id": "7996173",
+   "q": "New Jersey Devils vs. Buffalo Sabres: O/U 2.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1599400",
+   "side": 0,
+   "condition_id": "0x017548f592fe18359dc2348d2cc23042d2000000000000000000000000000000",
+   "token": "659537501566362753500944965376619817194057492437008823960998532185753387008",
+   "event_id": "1599400",
+   "game_ts": 1798329600.0,
+   "placed_ts": 1798302552.291748,
+   "px": 0.972,
+   "tick": 0.001,
+   "mid": 0.972,
+   "bid": 0.964,
+   "ask": 0.98,
+   "shares": 55.6605,
+   "cost": 54.102,
+   "ts": 1798302487.613516,
+   "end_ts": 1798329600.0,
+   "hours": 7.53,
+   "liq": 9356,
+   "fill_ts": 1798332811.364653,
+   "mark": 0.972
   }
  ],
  "closed": [
@@ -8822,12 +8826,32 @@
    "placed": 1,
    "shadow_open": 338,
    "shadow_closed": 5
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T00:54:30Z",
+   "equity": 1082.23,
+   "cash": 432.84,
+   "orders": 7,
+   "positions": 5,
+   "closed": 104,
+   "scanned": 12400,
+   "candidates": 202,
+   "placed": 0,
+   "shadow_open": 340,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
   "placed": 614,
-  "filled": 108,
+  "filled": 109,
   "expired": 228,
   "touched_not_filled": 270
  },
@@ -10822,60 +10846,6 @@
    "touched": 0
   },
   {
-   "id": "8033100",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x010a1d751a6bf7ea64fe99ea574572bf5b000000000000000000000000000000",
-   "token": "470184626971402429949794704695672503497832044206455640284088117434100219905",
-   "event_id": "1615370",
-   "game_ts": null,
-   "placed_ts": 1798289434.5065722,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798289374,
-   "end_ts": 1798290000,
-   "q": "XRP Up or Down - December 26, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8033119",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01188d75044763c98b202c9b45ac7343c3000000000000000000000000000000",
-   "token": "495693479137222362944069946877829837901266293589194158005184041587558055936",
-   "event_id": "1615388",
-   "game_ts": null,
-   "placed_ts": 1798289434.506632,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798289374,
-   "end_ts": 1798290000,
-   "q": "Bitcoin Up or Down - December 26, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8033120",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01be34d838b532e9f87af28436da1267bf000000000000000000000000000000",
-   "token": "788378511021701855066915584648505948952185046294336556042111247623454195712",
-   "event_id": "1615389",
-   "game_ts": null,
-   "placed_ts": 1798289434.5066614,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798289374,
-   "end_ts": 1798290000,
-   "q": "Ethereum Up or Down - December 26, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
    "id": "7996201",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -10891,7 +10861,7 @@
    "ts": 1798289374,
    "end_ts": 1798329600,
    "q": "Pittsburgh Penguins vs. Carolina Hurricanes: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7950476",
@@ -10909,7 +10879,7 @@
    "ts": 1798289374,
    "end_ts": 1798392600,
    "q": "Spread: Royal Antwerp FC (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7950489",
@@ -10927,7 +10897,7 @@
    "ts": 1798289374,
    "end_ts": 1798392600,
    "q": "KAA Gent vs. Royal Antwerp FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7950490",
@@ -10945,7 +10915,7 @@
    "ts": 1798289374,
    "end_ts": 1798392600,
    "q": "KAA Gent vs. Royal Antwerp FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7950491",
@@ -10963,7 +10933,7 @@
    "ts": 1798289374,
    "end_ts": 1798392600,
    "q": "KAA Gent vs. Royal Antwerp FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8016775",
@@ -10981,7 +10951,7 @@
    "ts": 1798289374,
    "end_ts": 1798388100,
    "q": "Cesena FC vs. Pisa SC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8016776",
@@ -10999,7 +10969,7 @@
    "ts": 1798289374,
    "end_ts": 1798388100,
    "q": "Cesena FC vs. Pisa SC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8016777",
@@ -11017,7 +10987,7 @@
    "ts": 1798289374,
    "end_ts": 1798388100,
    "q": "Cesena FC vs. Pisa SC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8023224",
@@ -11035,7 +11005,7 @@
    "ts": 1798289374,
    "end_ts": 1798394400,
    "q": "Pyramids FC vs. Zamalek SC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8034550",
@@ -14149,6 +14119,96 @@
    "ts": 1798329674,
    "end_ts": 1798389000,
    "q": "Manchester United FC vs. Nottingham Forest FC: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8042286",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x019759cf240dde3cd6076b454cd90f170c000000000000000000000000000000",
+   "token": "719726595295574394499178865409421192594891510569321429341594498429211377665",
+   "event_id": "1617840",
+   "game_ts": null,
+   "placed_ts": 1798332870.1224535,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798332811,
+   "end_ts": 1798333200,
+   "q": "Bitcoin Up or Down - December 26, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8046452",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01840ef11bc85cf00b33b7f87fe6d2c2bd000000000000000000000000000000",
+   "token": "685639785855871419071799570821436177064577203809579573258381205452892405761",
+   "event_id": "1619156",
+   "game_ts": null,
+   "placed_ts": 1798332870.130508,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798332811,
+   "end_ts": 1798347600,
+   "q": "Will Bitcoin dip to $48,000 on December 26?",
+   "touched": null
+  },
+  {
+   "id": "7967464",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803400",
+   "token": "2218200058451425797420751740423937753586062660731875865052433825867698811905",
+   "event_id": "1597945",
+   "game_ts": null,
+   "placed_ts": 1798332870.1363645,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798332811,
+   "end_ts": 1798372800,
+   "q": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+   "touched": null
+  },
+  {
+   "id": "8052759",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01f11e4521642b3c93ee389afd03852bd2000000000000000000000000000000",
+   "token": "878331907338093479695338866327131879636276566187327234181420286281907175425",
+   "event_id": "1620811",
+   "game_ts": 1798372800.0,
+   "placed_ts": 1798332870.1428301,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798332811,
+   "end_ts": 1798372800,
+   "q": "BG Pathum United vs. Lamphun Warriors FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "7929739",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018b065e955e3d273ca92dfa24e6258017000000000000000000000000000000",
+   "token": "697948551030828350955404363962407151394652031227787555443427606283740512257",
+   "event_id": "1588304",
+   "game_ts": 1798398000.0,
+   "placed_ts": 1798332870.1666555,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798332811,
+   "end_ts": 1798398000,
+   "q": "Crystal Palace FC vs. Arsenal FC: Crystal Palace FC O/U 3.5",
    "touched": null
   }
  ],

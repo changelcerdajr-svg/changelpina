@@ -2,25 +2,25 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.0 de 28 | corridas: 408
-- Dias efectivos (con datos para ver llenados): 11.3 de 16.0
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.0 de 28 | corridas: 409
+- Dias efectivos (con datos para ver llenados): 11.4 de 16.0
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 27 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 16 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,005.57 | P&L: $+5.57 (+0.56%)
-- Efectivo libre: $403.24 | en ordenes abiertas: $451.90 (9) | en posiciones: $150.70 (3)
+- Escaner: 28 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 17 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,006.20 | P&L: $+6.20 (+0.62%)
+- Efectivo libre: $403.40 | en ordenes abiertas: $502.25 (10) | en posiciones: $100.55 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 637 colocadas, 98 llenadas, 234 tocadas sin llenarse (sorteo 30%), 296 expiradas, 0 sin dato
+- Ordenes virtuales: 639 colocadas, 99 llenadas, 234 tocadas sin llenarse (sorteo 30%), 296 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
-| clima_cierre | 17 | 98.76c | 93.93% | 73.0-99.0% | -4.83 pts | $-41.28 | 0.81 |
+| clima_cierre | 19 | 98.85c | 94.58% | 75.4-99.1% | -4.27 pts | $-40.92 | 0.86 |
 | cripto_cierre | 27 | 99.06c | 100.00% | 87.5-100.0% | +0.94 pts | $+12.72 | 0.21 |
 | deportes_ganador | 27 | 98.16c | 100.00% | 87.5-100.0% | +1.84 pts | $+25.30 | 0.48 |
 | otros_cierre | 24 | 99.21c | 100.00% | 86.2-100.0% | +0.79 pts | $+9.11 | 0.67 |
-| TOTAL | 95 | 98.78c | 98.91% | 94.3-99.8% | +0.13 pts | $+5.84 | 0.51 |
+| TOTAL | 97 | 98.80c | 98.93% | 94.4-99.8% | +0.13 pts | $+6.20 | 0.53 |
 
 ## Peores casos
 
@@ -32,28 +32,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.21 | 99.6c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 26? |
-| $50.21 | 99.7c | 99.2c | clima_cierre |  | Will the highest temperature in London be 11°C on December 26? |
-| $50.28 | 99.6c | 99.5c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $50.28 | 99.6c | 99.6c | otros_cierre |  | Will the next Gemini Carbon model (4.1+) be released on December 26, 2026? |
+| $50.27 | 99.5c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6934 | sin dato: 0 | abiertas: 647 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 6949 | sin dato: 0 | abiertas: 641 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3422 | 41 | 99.01c | 99.15% | +0.15 pts | -0.12 a +0.42 | 29 |
-| clima_cierre | tocadas | 1881 | 39 | 98.76c | 98.56% | -0.20 pts | -0.65 a +0.26 | 27 |
-| cripto_cierre | todas | 2398 | 167 | 98.78c | 99.62% | +0.85 pts | +0.48 a +1.21 | 9 |
-| cripto_cierre | tocadas | 1691 | 118 | 98.65c | 99.47% | +0.81 pts | +0.30 a +1.33 | 9 |
+| clima_cierre | todas | 3432 | 41 | 99.01c | 99.16% | +0.15 pts | -0.12 a +0.42 | 29 |
+| clima_cierre | tocadas | 1886 | 39 | 98.76c | 98.57% | -0.19 pts | -0.65 a +0.26 | 27 |
+| cripto_cierre | todas | 2402 | 168 | 98.78c | 99.63% | +0.85 pts | +0.49 a +1.21 | 9 |
+| cripto_cierre | tocadas | 1692 | 119 | 98.65c | 99.47% | +0.81 pts | +0.30 a +1.33 | 9 |
 | deportes_ganador | todas | 355 | 132 | 98.41c | 99.44% | +1.03 pts | +0.25 a +1.80 | 2 |
 | deportes_ganador | tocadas | 256 | 115 | 98.26c | 99.61% | +1.35 pts | +0.57 a +2.13 | 1 |
-| otros_cierre | todas | 759 | 57 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
-| otros_cierre | tocadas | 518 | 52 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 6934 | 397 | 98.88c | 99.42% | +0.54 pts | +0.32 a +0.75 | 40 |
-| TOTAL | tocadas | 4346 | 324 | 98.69c | 99.15% | +0.46 pts | +0.14 a +0.78 | 37 |
+| otros_cierre | todas | 760 | 58 | 98.89c | 100.00% | +1.11 pts | +0.97 a +1.25 | 0 |
+| otros_cierre | tocadas | 519 | 53 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
+| TOTAL | todas | 6949 | 399 | 98.88c | 99.42% | +0.54 pts | +0.32 a +0.76 | 40 |
+| TOTAL | tocadas | 4353 | 326 | 98.68c | 99.15% | +0.47 pts | +0.15 a +0.78 | 37 |
 
 Peores casos del registro sombra:
 
