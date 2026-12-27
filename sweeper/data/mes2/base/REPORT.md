@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 16.8 de 28 | corridas: 431
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 16.8 de 28 | corridas: 432
 - Dias efectivos (con datos para ver llenados): 12.2 de 16.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 55 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 39 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,088.21 | P&L: $+88.21 (+8.82%)
+- Escaner: 57 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 40 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,088.40 | P&L: $+88.40 (+8.84%)
 - Efectivo libre: $272.91 | en ordenes abiertas: $543.33 (10) | en posiciones: $271.04 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 650 colocadas, 116 llenadas, 289 tocadas sin llenarse (sorteo 30%), 235 expiradas, 0 sin dato
@@ -33,13 +33,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $54.29 | 96.5c | 97.9c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 68°F and 69°F on December |
+| $54.29 | 96.5c | 98.1c | post_fin_95_97 |  | Will the highest temperature in Los Angeles be between 68°F and 69°F on December |
 | $54.21 | 98.3c | 98.3c | deportes_previo |  | Spread: Royal Antwerp FC (-2.5) |
-| $54.34 | 99.0c | 99.1c | cripto_cierre |  | Will Bitcoin reach $54,000 December 21-27? |
+| $54.34 | 99.0c | 99.2c | cripto_cierre |  | Will Bitcoin reach $54,000 December 21-27? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6263 | sin dato: 0 | abiertas: 400 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 6263 | sin dato: 0 | abiertas: 404 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 

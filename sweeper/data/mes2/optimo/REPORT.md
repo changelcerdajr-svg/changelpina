@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.8 de 28 | corridas: 431
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.8 de 28 | corridas: 432
 - Dias efectivos (con datos para ver llenados): 12.2 de 16.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 39 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,007.18 | P&L: $+7.18 (+0.72%)
-- Efectivo libre: $203.74 | en ordenes abiertas: $603.00 (12) | en posiciones: $201.25 (4)
+- Escaner: 58 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 40 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,007.25 | P&L: $+7.25 (+0.73%)
+- Efectivo libre: $203.71 | en ordenes abiertas: $552.67 (11) | en posiciones: $251.61 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 676 colocadas, 105 llenadas, 253 tocadas sin llenarse (sorteo 30%), 306 expiradas, 0 sin dato
+- Ordenes virtuales: 677 colocadas, 106 llenadas, 253 tocadas sin llenarse (sorteo 30%), 307 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,11 +35,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.27 | 99.5c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
 | $50.33 | 99.6c | 97.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 98.7c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
-| $50.32 | 99.0c | 99.0c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
+| $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
+| $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7334 | sin dato: 0 | abiertas: 768 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7336 | sin dato: 0 | abiertas: 774 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -47,14 +48,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 3660 | 44 | 99.01c | 99.21% | +0.20 pts | -0.07 a +0.46 | 29 |
 | clima_cierre | tocadas | 2007 | 42 | 98.76c | 98.65% | -0.11 pts | -0.55 a +0.33 | 27 |
-| cripto_cierre | todas | 2549 | 179 | 98.79c | 99.65% | +0.85 pts | +0.51 a +1.19 | 9 |
-| cripto_cierre | tocadas | 1786 | 126 | 98.67c | 99.50% | +0.83 pts | +0.34 a +1.32 | 9 |
+| cripto_cierre | todas | 2551 | 180 | 98.79c | 99.65% | +0.85 pts | +0.51 a +1.20 | 9 |
+| cripto_cierre | tocadas | 1787 | 127 | 98.67c | 99.50% | +0.83 pts | +0.34 a +1.32 | 9 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 768 | 60 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.25 | 0 |
 | otros_cierre | tocadas | 522 | 55 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 7334 | 417 | 98.89c | 99.45% | +0.56 pts | +0.35 a +0.77 | 40 |
-| TOTAL | tocadas | 4572 | 339 | 98.69c | 99.19% | +0.50 pts | +0.19 a +0.80 | 37 |
+| TOTAL | todas | 7336 | 418 | 98.89c | 99.45% | +0.56 pts | +0.36 a +0.77 | 40 |
+| TOTAL | tocadas | 4573 | 340 | 98.69c | 99.19% | +0.50 pts | +0.19 a +0.81 | 37 |
 
 Peores casos del registro sombra:
 
