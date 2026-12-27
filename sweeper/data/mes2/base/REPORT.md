@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 16.4 de 28 | corridas: 419
-- Dias efectivos (con datos para ver llenados): 11.7 de 16.4
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 16.4 de 28 | corridas: 420
+- Dias efectivos (con datos para ver llenados): 11.8 de 16.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 38 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 27 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,082.75 | P&L: $+82.75 (+8.27%)
-- Efectivo libre: $434.26 | en ordenes abiertas: $487.57 (9) | en posiciones: $162.39 (3)
+- Escaner: 39 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 28 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,084.19 | P&L: $+84.19 (+8.42%)
+- Efectivo libre: $434.24 | en ordenes abiertas: $487.60 (9) | en posiciones: $162.39 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 626 colocadas, 111 llenadas, 274 tocadas sin llenarse (sorteo 30%), 232 expiradas, 0 sin dato
+- Ordenes virtuales: 627 colocadas, 111 llenadas, 275 tocadas sin llenarse (sorteo 30%), 232 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,12 +32,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.7c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
-| $54.19 | 97.3c | 94.5c | deportes_previo |  | Spread: Bhayangkara Presisi Lampung FC (-3.5) |
-| $54.19 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Ethereum be above $1,400 on December 27? |
+| $54.19 | 97.3c | 97.0c | deportes_previo |  | Spread: Bhayangkara Presisi Lampung FC (-3.5) |
+| $54.19 | 99.8c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,400 on December 27? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6082 | sin dato: 0 | abiertas: 393 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 6087 | sin dato: 0 | abiertas: 391 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -45,14 +45,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2291 | 139 | 98.76c | 99.61% | +0.85 pts | +0.48 a +1.23 | 9 |
 | cripto_cierre | tocadas | 1632 | 113 | 98.63c | 99.45% | +0.82 pts | +0.29 a +1.35 | 9 |
-| deportes_previo | todas | 2958 | 256 | 98.10c | 98.60% | +0.50 pts | -0.01 a +1.01 | 43 |
-| deportes_previo | tocadas | 2443 | 245 | 97.99c | 98.42% | +0.44 pts | -0.17 a +1.04 | 40 |
+| deportes_previo | todas | 2961 | 257 | 98.10c | 98.60% | +0.50 pts | -0.01 a +1.01 | 43 |
+| deportes_previo | tocadas | 2444 | 246 | 97.99c | 98.42% | +0.44 pts | -0.17 a +1.04 | 40 |
 | otros_cierre | todas | 771 | 59 | 98.89c | 99.87% | +0.98 pts | +0.69 a +1.27 | 1 |
 | otros_cierre | tocadas | 525 | 52 | 98.72c | 99.81% | +1.09 pts | +0.69 a +1.49 | 1 |
-| post_fin_95_97 | todas | 62 | 29 | 96.17c | 100.00% | +3.83 pts | +3.65 a +4.02 | 0 |
-| post_fin_95_97 | tocadas | 49 | 26 | 96.21c | 100.00% | +3.79 pts | +3.62 a +3.96 | 0 |
-| TOTAL | todas | 6082 | 466 | 98.43c | 99.15% | +0.73 pts | +0.44 a +1.01 | 53 |
-| TOTAL | tocadas | 4649 | 422 | 98.28c | 98.96% | +0.68 pts | +0.31 a +1.05 | 50 |
+| post_fin_95_97 | todas | 64 | 29 | 96.16c | 100.00% | +3.84 pts | +3.66 a +4.02 | 0 |
+| post_fin_95_97 | tocadas | 51 | 26 | 96.20c | 100.00% | +3.80 pts | +3.64 a +3.97 | 0 |
+| TOTAL | todas | 6087 | 467 | 98.43c | 99.15% | +0.73 pts | +0.44 a +1.02 | 53 |
+| TOTAL | tocadas | 4652 | 423 | 98.28c | 98.96% | +0.68 pts | +0.31 a +1.05 | 50 |
 
 Peores casos del registro sombra:
 

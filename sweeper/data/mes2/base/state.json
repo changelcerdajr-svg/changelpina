@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 434.2591,
+ "cash": 434.2376,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -27,31 +27,6 @@
    "end_ts": 1798347540.0,
    "hours": 5.96,
    "liq": 2630
-  },
-  {
-   "oid": "7954491-1798344078",
-   "id": "7954491",
-   "q": "Spread: GD Chaves (-3.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1594359",
-   "side": 1,
-   "condition_id": "0x0102b20a675c26ade186da281507060340000000000000000000000000000000",
-   "token": "457075334047093350687012340122111839306586569637834922870684718604023234561",
-   "event_id": "1594359",
-   "game_ts": 1798369200.0,
-   "placed_ts": 1798344140.6818361,
-   "px": 0.982,
-   "tick": 0.001,
-   "mid": 0.9825,
-   "bid": 0.978,
-   "ask": 0.987,
-   "shares": 55.1813,
-   "cost": 54.1881,
-   "ts": 1798344078.35753,
-   "end_ts": 1798369200.0,
-   "hours": 6.98,
-   "liq": 2764
   },
   {
    "oid": "8017022-1798347674",
@@ -227,6 +202,31 @@
    "end_ts": 1798390800.0,
    "hours": 9.67,
    "liq": 23732
+  },
+  {
+   "oid": "8016764-1798365667",
+   "id": "8016764",
+   "q": "Spread: Pisa SC (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1609287",
+   "side": 1,
+   "condition_id": "0x018621602b02bb6fe5cad9fdaa11652ad4000000000000000000000000000000",
+   "token": "689300705577446517437573328407121756092265902578426630160065963397459476481",
+   "event_id": "1609287",
+   "game_ts": 1798388100.0,
+   "placed_ts": 1798365724.2378979,
+   "px": 0.974,
+   "tick": 0.001,
+   "mid": 0.974,
+   "bid": 0.971,
+   "ask": 0.977,
+   "shares": 55.6567,
+   "cost": 54.2096,
+   "ts": 1798365667.698477,
+   "end_ts": 1798388100.0,
+   "hours": 6.23,
+   "liq": 4328
   }
  ],
  "positions": [
@@ -280,7 +280,7 @@
    "hours": 6.48,
    "liq": 2830,
    "fill_ts": 1798351277.801208,
-   "mark": 0.945,
+   "mark": 0.9705,
    "stuck": false,
    "disputed": false
   },
@@ -309,7 +309,9 @@
    "hours": 10.98,
    "liq": 24810,
    "fill_ts": 1798362083.144369,
-   "mark": 0.998
+   "mark": 0.9985,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -9174,14 +9176,34 @@
    "placed": 0,
    "shadow_open": 393,
    "shadow_closed": 6
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-27T10:02:04Z",
+   "equity": 1084.19,
+   "cash": 434.24,
+   "orders": 9,
+   "positions": 3,
+   "closed": 108,
+   "scanned": 12078,
+   "candidates": 202,
+   "placed": 1,
+   "shadow_open": 391,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 626,
+  "placed": 627,
   "filled": 111,
   "expired": 232,
-  "touched_not_filled": 274
+  "touched_not_filled": 275
  },
  "shadow": [
   {
@@ -9300,45 +9322,6 @@
    "end_ts": 1798261140,
    "q": "Will US crude oil reserves fall to 250M by December 25, 2026?",
    "touched": 1
-  },
-  {
-   "id": "7820067",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "828492992339886381060119408017889984646018017251996700483969298794993942529",
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798254069,
-   "end_ts": 1798354800,
-   "q": "Melbourne City FC vs. Auckland FC: O/U 6.5",
-   "touched": 0
-  },
-  {
-   "id": "7820068",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "804453699911327983332143112137982627621039881751251138480911719261276209153",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798254069,
-   "end_ts": 1798354800,
-   "q": "Melbourne City FC vs. Auckland FC: O/U 7.5",
-   "touched": 1
-  },
-  {
-   "id": "7820069",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "token": "620429584752175316244103674871800412121928056931988453635131935441532485633",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798254069,
-   "end_ts": 1798354800,
-   "q": "Melbourne City FC vs. Auckland FC: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7820023",
@@ -10782,24 +10765,6 @@
    "ts": 1798293671,
    "end_ts": 1798396200,
    "q": "UC Sampdoria vs. Hellas Verona FC: O/U 8.5",
-   "touched": 1
-  },
-  {
-   "id": "8021965",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02a926ac926465abfc99a22f33b5f6d9c4000b00000000000000000000000800",
-   "token": "1203489770002980097643176309307926377877579657996063985612477626342503876609",
-   "event_id": "1611324",
-   "game_ts": null,
-   "placed_ts": 1798297321.4701233,
-   "shares": 52.4659,
-   "px": 0.953,
-   "tick": 0.001,
-   "ts": 1798297272,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in San Francisco be between 62°F and 63°F on December 26?",
    "touched": 1
   },
   {
@@ -12655,24 +12620,6 @@
    "end_ts": 1798403400,
    "q": "Spread: SC Farense (-3.5)",
    "touched": 1
-  },
-  {
-   "id": "8021953",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02622777dc77673d23f13ff282e839b6a4000b00000000000000000000000700",
-   "token": "1078049109073816490025613126686929212784011854960669323565225632518172051201",
-   "event_id": "1611323",
-   "game_ts": null,
-   "placed_ts": 1798318939.9490237,
-   "shares": 51.7598,
-   "px": 0.966,
-   "tick": 0.001,
-   "ts": 1798318886,
-   "end_ts": 1798286400,
-   "q": "Will the highest temperature in Los Angeles be between 74°F and 75°F on December 26?",
-   "touched": null
   },
   {
    "id": "8043406",
@@ -15786,6 +15733,60 @@
    "ts": 1798362083,
    "end_ts": 1798470000,
    "q": "El Gouna SC vs. Ghazl El Mahalla SC: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8060895",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0165ff2cb75445a3c3d36173ce53cc477e000000000000000000000000000000",
+   "token": "632525552988785031799163600527006197375771117152146225541388703343981887489",
+   "event_id": "1553168",
+   "game_ts": 1798412400.0,
+   "placed_ts": 1798365724.2989466,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798365667,
+   "end_ts": 1798412400,
+   "q": "Spread: Hornets (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "7957351",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x018622622180b44a3c84fc6ed3c535c5b0000000000000000000000000000000",
+   "token": "689307660242385634203052729411961640772421417153170400195751436499413893121",
+   "event_id": "1595169",
+   "game_ts": null,
+   "placed_ts": 1798365724.310931,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798365667,
+   "end_ts": 1798434000,
+   "q": "Will Bitcoin reach $58,000 December 21-27?",
+   "touched": null
+  },
+  {
+   "id": "7982152",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011f69897da4dcfa93d800131282dce1a2000000000000000000000000000000",
+   "token": "507813497702359956115845740751212386921959712210741761997638644529941708801",
+   "event_id": "1601769",
+   "game_ts": 1798470000.0,
+   "placed_ts": 1798365724.3239663,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798365667,
+   "end_ts": 1798470000,
+   "q": "Carlisle United FC vs. Hartlepool United FC: Carlisle United FC O/U 5.5",
    "touched": null
   }
  ],
