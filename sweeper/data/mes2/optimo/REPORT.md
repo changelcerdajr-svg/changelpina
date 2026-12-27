@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.6 de 28 | corridas: 424
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 16.6 de 28 | corridas: 425
 - Dias efectivos (con datos para ver llenados): 11.9 de 16.6
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 43 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 32 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,007.14 | P&L: $+7.14 (+0.71%)
-- Efectivo libre: $403.89 | en ordenes abiertas: $452.03 (9) | en posiciones: $150.93 (3)
+- Escaner: 46 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 33 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,006.61 | P&L: $+6.61 (+0.66%)
+- Efectivo libre: $403.93 | en ordenes abiertas: $451.99 (9) | en posiciones: $150.93 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 659 colocadas, 103 llenadas, 243 tocadas sin llenarse (sorteo 30%), 304 expiradas, 0 sin dato
+- Ordenes virtuales: 661 colocadas, 103 llenadas, 245 tocadas sin llenarse (sorteo 30%), 304 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -33,12 +33,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.27 | 99.5c | 99.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 27? |
-| $50.33 | 99.6c | 99.2c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
+| $50.33 | 99.6c | 98.2c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.33 | 97.8c | 98.5c | clima_cierre |  | Will it rain in Los Angeles, CA on December 26? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7145 | sin dato: 0 | abiertas: 808 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7145 | sin dato: 0 | abiertas: 825 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
