@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.0 de 28 | corridas: 55
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.0 de 28 | corridas: 56
 - Dias efectivos (con datos para ver llenados): 2.0 de 2.0
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 55 corridas
+- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 56 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,010.66 | P&L: $+10.66 (+1.07%)
 - Efectivo libre: $406.23 | en ordenes abiertas: $604.44 (12) | en posiciones: $0.00 (0)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -27,7 +27,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 581 | sin dato: 0 | abiertas: 338 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 581 | sin dato: 0 | abiertas: 345 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
