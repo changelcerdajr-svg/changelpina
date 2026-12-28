@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 362.3026,
+ "cash": 364.7428,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7947576-1798383669",
-   "id": "7947576",
-   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 27?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1592493",
-   "side": 1,
-   "condition_id": "0x02b00f7419f12006e18192b82a990f19cf000b00000000000000000000000500",
-   "token": "1215697436848544073186290001379621909271432676010048613696641028415469651201",
-   "event_id": "1592493",
-   "game_ts": null,
-   "placed_ts": 1798383755.3543487,
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.991,
-   "ask": 0.999,
-   "shares": 54.5673,
-   "cost": 54.2945,
-   "ts": 1798383669.992661,
-   "end_ts": 1798390800.0,
-   "hours": 1.98,
-   "liq": 22995
-  },
   {
    "oid": "7957404-1798408870",
    "id": "7957404",
@@ -227,6 +202,31 @@
    "end_ts": 1798433940.0,
    "hours": 2.96,
    "liq": 2284
+  },
+  {
+   "oid": "7957406-1798426873",
+   "id": "7957406",
+   "q": "Will Ethereum reach $1,700 December 21-27?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1595171",
+   "side": 1,
+   "condition_id": "0x0130f4446a99dcf85c225cfbc548ac59fd000000000000000000000000000000",
+   "token": "538807378304017651535652611291149559245671982965187077733070531828876574721",
+   "event_id": "1595171",
+   "game_ts": null,
+   "placed_ts": 1798426916.4847045,
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.995,
+   "ask": 0.999,
+   "shares": 52.0104,
+   "cost": 51.8543,
+   "ts": 1798426873.48609,
+   "end_ts": 1798434000.0,
+   "hours": 1.98,
+   "liq": 25179
   }
  ],
  "positions": [
@@ -9850,13 +9850,33 @@
    "placed": 1,
    "shadow_open": 382,
    "shadow_closed": 8
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T03:01:56Z",
+   "equity": 1037.09,
+   "cash": 364.74,
+   "orders": 9,
+   "positions": 5,
+   "closed": 115,
+   "scanned": 8270,
+   "candidates": 162,
+   "placed": 1,
+   "shadow_open": 369,
+   "shadow_closed": 18
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 659,
+  "placed": 660,
   "filled": 120,
-  "expired": 238,
+  "expired": 239,
   "touched_not_filled": 292
  },
  "shadow": [
@@ -10413,42 +10433,6 @@
    "ts": 1798332811,
    "end_ts": 1798372800,
    "q": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
-   "touched": 1
-  },
-  {
-   "id": "8061082",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x010599631011fc477c44b6d3a91722b07d000000000000000000000000000000",
-   "token": "462205721825332772368017090978012501384180689430380271260499546668674318337",
-   "event_id": "1553168",
-   "game_ts": 1798412400.0,
-   "placed_ts": 1798340530.278734,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798340472,
-   "end_ts": 1798412400,
-   "q": "Spread: Heat (-34.5)",
-   "touched": 1
-  },
-  {
-   "id": "8061629",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x011e8196e65be779a4604f1861ca8bb62e000000000000000000000000000000",
-   "token": "506212654056988252280608420813895417780893678590750067983429136412397535233",
-   "event_id": "1553174",
-   "game_ts": 1798416000.0,
-   "placed_ts": 1798340530.280322,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798340472,
-   "end_ts": 1798416000,
-   "q": "Spread: Spurs (-31.5)",
    "touched": 1
   },
   {
@@ -12468,24 +12452,6 @@
    "touched": 0
   },
   {
-   "id": "8060895",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0165ff2cb75445a3c3d36173ce53cc477e000000000000000000000000000000",
-   "token": "632525552988785031799163600527006197375771117152146225541388703343981887489",
-   "event_id": "1553168",
-   "game_ts": 1798412400.0,
-   "placed_ts": 1798365724.2989466,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798365667,
-   "end_ts": 1798412400,
-   "q": "Spread: Hornets (-17.5)",
-   "touched": 1
-  },
-  {
    "id": "7957351",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -12646,24 +12612,6 @@
    "end_ts": 1798480800,
    "q": "El Qanah SC vs. Montakhab Suez Petrojet: 1st Half O/U 3.5",
    "touched": 0
-  },
-  {
-   "id": "8061711",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01bc93f1ec5201c1d29df1f9ee62ffd71a000000000000000000000000000000",
-   "token": "785501175709164139303500651268746003959670883913444091937169749377388904449",
-   "event_id": "1553173",
-   "game_ts": 1798416000.0,
-   "placed_ts": 1798376513.8200002,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798376470,
-   "end_ts": 1798416000,
-   "q": "Spread: Trail Blazers (-23.5)",
-   "touched": 1
   },
   {
    "id": "8061655",
@@ -12954,240 +12902,6 @@
    "touched": 0
   },
   {
-   "id": "8053381",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01ec52fb65d46ca9e0a97da40c92a99d4f000000000000000000000000000000",
-   "token": "869861476741943186906111520213934554820882279856393992250675599713731870720",
-   "event_id": "1620885",
-   "game_ts": null,
-   "placed_ts": 1798382468.8098145,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798383600,
-   "q": "Bitcoin Up or Down - December 27, 9:00AM-10:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8053382",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x017e7c696c21d38561efffce86f9252ae8000000000000000000000000000000",
-   "token": "675794237474387708613006001879234652119437905655161738742077970728680947712",
-   "event_id": "1620886",
-   "game_ts": null,
-   "placed_ts": 1798382468.8098416,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798383600,
-   "q": "Ethereum Up or Down - December 27, 9:00AM-10:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8053386",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x012aa52ff299c71ac4d3a78df8dc6fa632000000000000000000000000000000",
-   "token": "527660506117507411130826201126569502382159630311371938806122655399448412160",
-   "event_id": "1620890",
-   "game_ts": null,
-   "placed_ts": 1798382468.8098636,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798383600,
-   "q": "XRP Up or Down - December 27, 9:00AM-10:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8053387",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01ae3ab5d8421191beeb9051098c9b5e46000000000000000000000000000000",
-   "token": "760149441667799927098297203959721338539200933093129461084888457765994889216",
-   "event_id": "1620891",
-   "game_ts": null,
-   "placed_ts": 1798382468.8098826,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798383600,
-   "q": "Solana Up or Down - December 27, 9:00AM-10:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8054186",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01b85e290c5e564193ddfd6cb1c84a8c46000000000000000000000000000000",
-   "token": "778062579319456236617746928559123295111767968906949679048949802005317025792",
-   "event_id": "1620989",
-   "game_ts": null,
-   "placed_ts": 1798382468.809917,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798382700,
-   "q": "Bitcoin Up or Down - December 27, 9:30AM-9:45AM ET",
-   "touched": null
-  },
-  {
-   "id": "8027072",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x015dc8b196e4c92192723b2d81a5d8da32000000000000000000000000000000",
-   "token": "618014762678535044778292264109638986491877947557601309991959637070488535041",
-   "event_id": "1613064",
-   "game_ts": 1798406700.0,
-   "placed_ts": 1798382468.8378143,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798406700,
-   "q": "Demarcus Robinson: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8027189",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0154243ed60b80ccc4e53ed41abe14734c000000000000000000000000000000",
-   "token": "600978158951391023724489875956176954169021075528758616520849970558985568257",
-   "event_id": "1613082",
-   "game_ts": 1798405500.0,
-   "placed_ts": 1798382468.8380978,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798405500,
-   "q": "Calvin Ridley: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8027195",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x010be4134cd2c671d7113f108ba71f5f05000000000000000000000000000000",
-   "token": "473322284792325584792837073103172091052216170196532721890922375843575496705",
-   "event_id": "1613082",
-   "game_ts": 1798405500.0,
-   "placed_ts": 1798382468.838141,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798405500,
-   "q": "Daniel Bellinger: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8027206",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0199dc0d0897d3818f1af504aad5afec2e000000000000000000000000000000",
-   "token": "724159185074915795360848963228457482415934535297244230698222657999013412865",
-   "event_id": "1613082",
-   "game_ts": 1798405500.0,
-   "placed_ts": 1798382468.8382223,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798405500,
-   "q": "Ian Thomas: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8027210",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01a31714acc816f4c21bde8bb82f2258ab000000000000000000000000000000",
-   "token": "740468217703078843942537601156450501436295486315309501361467274488704925697",
-   "event_id": "1613082",
-   "game_ts": 1798405500.0,
-   "placed_ts": 1798382468.8382592,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798405500,
-   "q": "Jalen Nailor: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8070456",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x014b6211b387076d2e7ae8b8257da3fa88000000000000000000000000000000",
-   "token": "585503226809171951295531748301831638084223028438932863413972677710416183297",
-   "event_id": "1553168",
-   "game_ts": 1798412400.0,
-   "placed_ts": 1798382468.8453908,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798412400,
-   "q": "Klay Thompson: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "8071558",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0109401db6d8b829cf6557afd737a78f02000000000000000000000000000000",
-   "token": "468656985026910059609923534783024214677871923138629244212893171798746595329",
-   "event_id": "1553167",
-   "game_ts": 1798412400.0,
-   "placed_ts": 1798382468.845718,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798412400,
-   "q": "Jarrett Allen: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "8071758",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0120085218707f855591c01fd0cc5d687a000000000000000000000000000000",
-   "token": "508909381916349763517424327723765485527499999297713764066074127554091941889",
-   "event_id": "1553167",
-   "game_ts": 1798412400.0,
-   "placed_ts": 1798382468.8457732,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798412400,
-   "q": "Peyton Watson: Assists O/U 5.5",
-   "touched": null
-  },
-  {
    "id": "8028035",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -13203,7 +12917,7 @@
    "ts": 1798382389,
    "end_ts": 1798420800,
    "q": "Brevyn Spann-Ford: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8028039",
@@ -13221,7 +12935,7 @@
    "ts": 1798382389,
    "end_ts": 1798420800,
    "q": "CJ Williams: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8028049",
@@ -13239,7 +12953,7 @@
    "ts": 1798382389,
    "end_ts": 1798420800,
    "q": "Nate Boerkircher: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8028823",
@@ -13257,25 +12971,7 @@
    "ts": 1798382389,
    "end_ts": 1798420800,
    "q": "Chris Rodriguez Jr.: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8061703",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01feb5f9d2df5b2029c3890e2077ce81bc000000000000000000000000000000",
-   "token": "902347954359929783363311474822634345587292086081178546687037307615468060673",
-   "event_id": "1553173",
-   "game_ts": 1798416000.0,
-   "placed_ts": 1798382468.8538203,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798382389,
-   "end_ts": 1798416000,
-   "q": "Spread: Pistons (-30.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7808637",
@@ -13293,7 +12989,7 @@
    "ts": 1798382389,
    "end_ts": 1798488000,
    "q": "Georgia Southern Eagles vs. Georgia Bulldogs (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8032618",
@@ -13311,7 +13007,7 @@
    "ts": 1798383669,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Miami be between 82°F and 83°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8032627",
@@ -13329,7 +13025,7 @@
    "ts": 1798383669,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Chicago be between 42°F and 43°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8032630",
@@ -13347,7 +13043,7 @@
    "ts": 1798383669,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Chicago be between 48°F and 49°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033393",
@@ -13365,7 +13061,7 @@
    "ts": 1798383669,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8028037",
@@ -13383,7 +13079,7 @@
    "ts": 1798383669,
    "end_ts": 1798420800,
    "q": "Brian Thomas Jr.: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8061348",
@@ -13401,7 +13097,7 @@
    "ts": 1798383669,
    "end_ts": 1798421400,
    "q": "Timberwolves vs. Warriors: O/U 195.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7179132",
@@ -13419,7 +13115,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Jumanji: Open World\" score at least 50 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7179133",
@@ -13437,7 +13133,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Jumanji: Open World\" score at least 55 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7179134",
@@ -13455,7 +13151,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Jumanji: Open World\" score at least 60 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7179135",
@@ -13473,7 +13169,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Jumanji: Open World\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7179136",
@@ -13491,7 +13187,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Jumanji: Open World\" score at least 70 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7298986",
@@ -13509,7 +13205,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7298987",
@@ -13527,7 +13223,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Werwulf\" score at least 75 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7298989",
@@ -13545,7 +13241,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Werwulf\" score at least 85 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7298990",
@@ -13563,7 +13259,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Werwulf\" score at least 90 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7298997",
@@ -13581,7 +13277,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"Mr. Irrelevant\" score at least 75 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8062324",
@@ -13599,7 +13295,7 @@
    "ts": 1798383669,
    "end_ts": 1798470000,
    "q": "Will \"The Angry Birds Movie 3\" score at least 15 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7961191",
@@ -13617,7 +13313,7 @@
    "ts": 1798383669,
    "end_ts": 1798490700,
    "q": "Spread: CD Nacional (-1.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7961200",
@@ -13635,7 +13331,7 @@
    "ts": 1798383669,
    "end_ts": 1798490700,
    "q": "FC Porto vs. CD Nacional: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7961216",
@@ -13653,7 +13349,7 @@
    "ts": 1798383669,
    "end_ts": 1798490700,
    "q": "FC Porto vs. CD Nacional: FC Porto O/U 0.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7947615",
@@ -16569,6 +16265,96 @@
    "ts": 1798423268,
    "end_ts": 1798502400,
    "q": "Edmonton Oilers vs. Washington Capitals: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "8064592",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x014c7bdd770f2abcf72a2fb4b39505a2d4000000000000000000000000000000",
+   "token": "587448110993694305260611763805919506504249404616950246945955549711851061249",
+   "event_id": "1623281",
+   "game_ts": null,
+   "placed_ts": 1798426916.5197513,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798426873,
+   "end_ts": 1798434000,
+   "q": "XRP Up or Down - December 27, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8064611",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x017fb2d106e173b7ff653e3864c2a44f3d000000000000000000000000000000",
+   "token": "677936572013322687275930698645030186577536341748890511807480006735116107777",
+   "event_id": "1623301",
+   "game_ts": null,
+   "placed_ts": 1798426916.5197875,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798426873,
+   "end_ts": 1798434000,
+   "q": "Ethereum Up or Down - December 27, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8064612",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01548b60488984d5ba591999fbbc833cdc000000000000000000000000000000",
+   "token": "601689940560791595524316257344518914198795216242272177242421514526284316673",
+   "event_id": "1623300",
+   "game_ts": null,
+   "placed_ts": 1798426916.519816,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798426873,
+   "end_ts": 1798434000,
+   "q": "Bitcoin Up or Down - December 27, 8:00PM-12:00AM ET",
+   "touched": null
+  },
+  {
+   "id": "8083619",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x01a8a559ede191975a49dbe94efe943644000000000000000000000000000000",
+   "token": "750284368100315488045205153013890378196478626761471451670624143527901134848",
+   "event_id": "1628469",
+   "game_ts": 1798502400.0,
+   "placed_ts": 1798426916.5754473,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798426873,
+   "end_ts": 1798502400,
+   "q": "San Jose Sharks vs. Winnipeg Jets: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "8081197",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ca2d859d67c702fa2b461e155de94802000000000000000000000000000000",
+   "token": "809530136503733663028314866369886597524274780533176680534178756181377417217",
+   "event_id": "1558644",
+   "game_ts": 1798504200.0,
+   "placed_ts": 1798426916.5808573,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798426873,
+   "end_ts": 1798504200,
+   "q": "Spread: Pelicans (-21.5)",
    "touched": null
   }
  ],

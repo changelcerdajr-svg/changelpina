@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 17.1 de 28 | corridas: 438
-- Dias efectivos (con datos para ver llenados): 12.4 de 17.1
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 17.1 de 28 | corridas: 439
+- Dias efectivos (con datos para ver llenados): 12.5 de 17.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 61 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 46 corridas
+- Escaner: 61 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 47 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,037.09 | P&L: $+37.09 (+3.71%)
-- Efectivo libre: $362.30 | en ordenes abiertas: $402.38 (9) | en posiciones: $271.17 (5)
+- Efectivo libre: $364.74 | en ordenes abiertas: $399.94 (9) | en posiciones: $271.17 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 659 colocadas, 120 llenadas, 292 tocadas sin llenarse (sorteo 30%), 238 expiradas, 0 sin dato
+- Ordenes virtuales: 660 colocadas, 120 llenadas, 292 tocadas sin llenarse (sorteo 30%), 239 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,22 +40,22 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6325 | sin dato: 0 | abiertas: 382 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 6343 | sin dato: 0 | abiertas: 369 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2367 | 143 | 98.76c | 99.62% | +0.86 pts | +0.49 a +1.22 | 9 |
-| cripto_cierre | tocadas | 1671 | 115 | 98.63c | 99.46% | +0.83 pts | +0.31 a +1.35 | 9 |
-| deportes_previo | todas | 3118 | 269 | 98.11c | 98.51% | +0.40 pts | -0.14 a +0.94 | 48 |
-| deportes_previo | tocadas | 2550 | 257 | 97.99c | 98.29% | +0.30 pts | -0.35 a +0.95 | 45 |
+| cripto_cierre | todas | 2372 | 145 | 98.76c | 99.62% | +0.86 pts | +0.50 a +1.22 | 9 |
+| cripto_cierre | tocadas | 1673 | 117 | 98.63c | 99.46% | +0.83 pts | +0.32 a +1.35 | 9 |
+| deportes_previo | todas | 3131 | 271 | 98.11c | 98.48% | +0.38 pts | -0.17 a +0.92 | 49 |
+| deportes_previo | tocadas | 2563 | 259 | 97.99c | 98.26% | +0.27 pts | -0.38 a +0.92 | 46 |
 | otros_cierre | todas | 776 | 60 | 98.89c | 99.87% | +0.98 pts | +0.70 a +1.27 | 1 |
 | otros_cierre | tocadas | 525 | 52 | 98.72c | 99.81% | +1.09 pts | +0.69 a +1.49 | 1 |
 | post_fin_95_97 | todas | 64 | 29 | 96.16c | 100.00% | +3.84 pts | +3.66 a +4.02 | 0 |
 | post_fin_95_97 | tocadas | 51 | 26 | 96.20c | 100.00% | +3.80 pts | +3.64 a +3.97 | 0 |
-| TOTAL | todas | 6325 | 484 | 98.43c | 99.11% | +0.68 pts | +0.37 a +0.98 | 58 |
-| TOTAL | tocadas | 4797 | 436 | 98.28c | 98.88% | +0.61 pts | +0.21 a +1.00 | 55 |
+| TOTAL | todas | 6343 | 488 | 98.43c | 99.09% | +0.66 pts | +0.36 a +0.97 | 59 |
+| TOTAL | tocadas | 4812 | 440 | 98.28c | 98.87% | +0.59 pts | +0.20 a +0.99 | 56 |
 
 Peores casos del registro sombra:
 
