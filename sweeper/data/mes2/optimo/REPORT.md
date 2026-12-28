@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.8 de 28 | corridas: 458
-- Dias efectivos (con datos para ver llenados): 13.2 de 17.8
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.9 de 28 | corridas: 459
+- Dias efectivos (con datos para ver llenados): 13.2 de 17.9
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 73 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 66 corridas
-- Capital inicial: $1,000.00 | valor actual: $946.55 | P&L: $-53.45 (-5.35%)
-- Efectivo libre: $204.46 | en ordenes abiertas: $317.07 (8) | en posiciones: $436.66 (9)
+- Escaner: 75 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 67 corridas
+- Capital inicial: $1,000.00 | valor actual: $932.51 | P&L: $-67.49 (-6.75%)
+- Efectivo libre: $208.39 | en ordenes abiertas: $313.13 (8) | en posiciones: $436.66 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 708 colocadas, 113 llenadas, 267 tocadas sin llenarse (sorteo 30%), 320 expiradas, 0 sin dato
+- Ordenes virtuales: 710 colocadas, 113 llenadas, 268 tocadas sin llenarse (sorteo 30%), 321 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,27 +40,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $40.42 | 98.2c | 70.0c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
 | $50.32 | 98.7c | 99.1c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
 | $50.32 | 99.0c | 99.3c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
-| $47.33 | 98.4c | 98.4c | otros_cierre |  | Will Apple (AAPL) close above $340 on December 28? |
+| $47.33 | 98.4c | 69.2c | otros_cierre |  | Will Apple (AAPL) close above $340 on December 28? |
 | $46.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7903 | sin dato: 0 | abiertas: 645 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 7910 | sin dato: 0 | abiertas: 643 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4011 | 47 | 99.02c | 99.28% | +0.26 pts | -0.01 a +0.52 | 29 |
-| clima_cierre | tocadas | 2207 | 44 | 98.78c | 98.78% | -0.00 pts | -0.45 a +0.44 | 27 |
-| cripto_cierre | todas | 2733 | 189 | 98.80c | 99.60% | +0.79 pts | +0.44 a +1.14 | 11 |
-| cripto_cierre | tocadas | 1912 | 133 | 98.68c | 99.42% | +0.75 pts | +0.24 a +1.25 | 11 |
-| deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
-| deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
+| clima_cierre | todas | 4013 | 47 | 99.02c | 99.28% | +0.26 pts | -0.01 a +0.52 | 29 |
+| clima_cierre | tocadas | 2209 | 44 | 98.78c | 98.78% | -0.00 pts | -0.45 a +0.44 | 27 |
+| cripto_cierre | todas | 2736 | 189 | 98.80c | 99.60% | +0.80 pts | +0.45 a +1.15 | 11 |
+| cripto_cierre | tocadas | 1915 | 133 | 98.68c | 99.43% | +0.75 pts | +0.25 a +1.25 | 11 |
+| deportes_ganador | todas | 359 | 135 | 98.41c | 99.44% | +1.04 pts | +0.27 a +1.80 | 2 |
+| deportes_ganador | tocadas | 258 | 117 | 98.26c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 802 | 62 | 98.91c | 100.00% | +1.09 pts | +0.96 a +1.23 | 0 |
 | otros_cierre | tocadas | 537 | 57 | 98.72c | 100.00% | +1.28 pts | +1.17 a +1.39 | 0 |
-| TOTAL | todas | 7903 | 432 | 98.91c | 99.47% | +0.56 pts | +0.36 a +0.76 | 42 |
-| TOTAL | tocadas | 4913 | 350 | 98.71c | 99.21% | +0.50 pts | +0.20 a +0.80 | 39 |
+| TOTAL | todas | 7910 | 433 | 98.91c | 99.47% | +0.56 pts | +0.36 a +0.76 | 42 |
+| TOTAL | tocadas | 4919 | 351 | 98.71c | 99.21% | +0.50 pts | +0.20 a +0.80 | 39 |
 
 Peores casos del registro sombra:
 

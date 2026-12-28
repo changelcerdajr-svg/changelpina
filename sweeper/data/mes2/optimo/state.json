@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 204.4565,
+ "cash": 208.3896,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7966338-1798448494",
-   "id": "7966338",
-   "q": "Will the price of Ethereum be above $1,300 on December 28?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1597566",
-   "side": 0,
-   "condition_id": "0x011c3274ab09cc86d7872fe78013dccd7b000000000000000000000000000000",
-   "token": "502132799080646989619890438978603099181911444930995514244727832660825604096",
-   "event_id": "1597566",
-   "game_ts": null,
-   "placed_ts": 1798448519.5228128,
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.993,
-   "ask": 0.999,
-   "shares": 7.0088,
-   "cost": 6.9807,
-   "ts": 1798448494.885795,
-   "end_ts": 1798477200.0,
-   "hours": 7.97,
-   "liq": 21368
-  },
   {
    "oid": "7966341-1798473756",
    "id": "7966341",
@@ -77,31 +52,6 @@
    "end_ts": 1798491600.0,
    "hours": 4.96,
    "liq": 1034
-  },
-  {
-   "oid": "7808440-1798477376",
-   "id": "7808440",
-   "q": "Jackson State Tigers vs. Ole Miss Rebels",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1558536",
-   "side": 1,
-   "condition_id": "0x01e5f6c0f806d604865d9ea9d32a954bde000000000000000000000000000000",
-   "token": "858623858448847475245128722447223540844114933163570204513548309409413726209",
-   "event_id": "1558536",
-   "game_ts": 1798502400.0,
-   "placed_ts": 1798477473.0649712,
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.993,
-   "bid": 0.988,
-   "ask": 0.998,
-   "shares": 47.645,
-   "cost": 47.3115,
-   "ts": 1798477376.970814,
-   "end_ts": 1798502400.0,
-   "hours": 6.95,
-   "liq": 22475
   },
   {
    "oid": "7958636-1798480479",
@@ -202,6 +152,56 @@
    "end_ts": 1798570800.0,
    "hours": 23.94,
    "liq": 23125
+  },
+  {
+   "oid": "8085116-1798491750",
+   "id": "8085116",
+   "q": "Will Bitcoin reach $52,000 on December 28?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1629304",
+   "side": 1,
+   "condition_id": "0x018d0654c8261a31ee8887e9e6ba384b5c000000000000000000000000000000",
+   "token": "701481980908752083702981116096332087379419249873157942635180258821601755137",
+   "event_id": "1629304",
+   "game_ts": null,
+   "placed_ts": 1798491823.5585704,
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.994,
+   "ask": 0.996,
+   "shares": 5.8812,
+   "cost": 5.8517,
+   "ts": 1798491750.061037,
+   "end_ts": 1798520400.0,
+   "hours": 7.96,
+   "liq": 34123
+  },
+  {
+   "oid": "7830283-1798491750",
+   "id": "7830283",
+   "q": "Emerson Lions vs. Massachusetts-Lowell River Hawks",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1564124",
+   "side": 1,
+   "condition_id": "0x019dd502d7bfd7df62ed93f7e42cfd766b000000000000000000000000000000",
+   "token": "731177986366294897756698922643811489316953421134153853741066044441305808897",
+   "event_id": "1564124",
+   "game_ts": 1798570800.0,
+   "placed_ts": 1798491823.5599144,
+   "px": 0.986,
+   "tick": 0.001,
+   "mid": 0.986,
+   "bid": 0.973,
+   "ask": 0.999,
+   "shares": 45.1394,
+   "cost": 44.5074,
+   "ts": 1798491750.061037,
+   "end_ts": 1798570800.0,
+   "hours": 21.96,
+   "liq": 5876
   }
  ],
  "positions": [
@@ -462,7 +462,9 @@
    "hours": 1.94,
    "liq": 1381,
    "fill_ts": 1798488134.376322,
-   "mark": 0.984
+   "mark": 0.692,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -10005,14 +10007,34 @@
    "placed": 0,
    "shadow_open": 645,
    "shadow_closed": 16
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T21:03:43Z",
+   "equity": 932.51,
+   "cash": 208.39,
+   "orders": 8,
+   "positions": 9,
+   "closed": 104,
+   "scanned": 12636,
+   "candidates": 219,
+   "placed": 2,
+   "shadow_open": 643,
+   "shadow_closed": 7
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 708,
+  "placed": 710,
   "filled": 113,
-  "expired": 320,
-  "touched_not_filled": 267
+  "expired": 321,
+  "touched_not_filled": 268
  },
  "shadow": [
   {
@@ -14140,24 +14162,6 @@
    "touched": 1
   },
   {
-   "id": "7808460",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d4d6ce2749d85d253b1d2767e05c3981000000000000000000000000000000",
-   "token": "828366957921067996473054939135578462742200104205212560175615729193638166529",
-   "event_id": "1558556",
-   "game_ts": 1798477200.0,
-   "placed_ts": 1798390987.3114078,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798390924,
-   "end_ts": 1798477200,
-   "q": "Manhattanville Valiants vs. Fairleigh Dickinson Knights",
-   "touched": 0
-  },
-  {
    "id": "8046928",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -14839,24 +14843,6 @@
    "ts": 1798430513,
    "end_ts": 1798498800,
    "q": "Syracuse Orange vs. Duke Blue Devils (W)",
-   "touched": 1
-  },
-  {
-   "id": "7808451",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x010ef46c9b02f747b99cfd95c259bde251000000000000000000000000000000",
-   "token": "478735661597646043648125463817187428572444175271623882379238302996322320385",
-   "event_id": "1558547",
-   "game_ts": 1798477200.0,
-   "placed_ts": 1798434165.444332,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798434124,
-   "end_ts": 1798477200,
-   "q": "Cairn Highlanders vs. Drexel Dragons",
    "touched": 1
   },
   {
@@ -15688,96 +15674,6 @@
    "touched": 1
   },
   {
-   "id": "7966345",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x014049cfc76ccac29daa26ac8c4bbd96f4000000000000000000000000000000",
-   "token": "565900489923259285004731164007372735100709220843767154361032874687671042049",
-   "event_id": "1597566",
-   "game_ts": null,
-   "placed_ts": 1798448519.5577133,
-   "shares": 51.4403,
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798448494,
-   "end_ts": 1798477200,
-   "q": "Will the price of Ethereum be above $1,600 on December 28?",
-   "touched": null
-  },
-  {
-   "id": "7966404",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x023720a850dd06fe26af2208ec56bc630b000b00000000000000000000000500",
-   "token": "1002027679399389991459622703764635419589834510778355304740293429455302427904",
-   "event_id": "1597572",
-   "game_ts": null,
-   "placed_ts": 1798448519.5578458,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798448494,
-   "end_ts": 1798477200,
-   "q": "Will the price of XRP be between $0.70 and $0.80 on December 28?",
-   "touched": null
-  },
-  {
-   "id": "7966406",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x023720a850dd06fe26af2208ec56bc630b000b00000000000000000000000600",
-   "token": "1002027679399389991459622703764635419589834510778355304740293429455302428161",
-   "event_id": "1597572",
-   "game_ts": null,
-   "placed_ts": 1798448519.557864,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798448494,
-   "end_ts": 1798477200,
-   "q": "Will the price of XRP be between $0.80 and $0.90 on December 28?",
-   "touched": null
-  },
-  {
-   "id": "8051390",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x019e1d7a5e01c9a265e0c1c111aa209c65000000000000000000000000000000",
-   "token": "731678134475892238094498987060874835863706744766755305919670539871364055041",
-   "event_id": "1620586",
-   "game_ts": null,
-   "placed_ts": 1798448519.56438,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798448494,
-   "end_ts": 1798484400,
-   "q": "Will it rain in Philadelphia, PA on December 27?",
-   "touched": null
-  },
-  {
-   "id": "8051395",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "condition_id": "0x01ef3c75d89611be15f3e5d41507d543cf000000000000000000000000000000",
-   "token": "875006578969057666038093270683617968176294661808658224828078492436356136960",
-   "event_id": "1620586",
-   "game_ts": null,
-   "placed_ts": 1798448519.5644035,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798448494,
-   "end_ts": 1798484400,
-   "q": "Will it rain in San Francisco, CA on December 27?",
-   "touched": null
-  },
-  {
    "id": "8085229",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -15793,7 +15689,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will Solana reach $70 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085231",
@@ -15811,7 +15707,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will Solana reach $65 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085237",
@@ -15829,7 +15725,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will Solana dip to $50 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085246",
@@ -15847,7 +15743,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP reach $0.95 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085249",
@@ -15865,7 +15761,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP reach $0.90 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085250",
@@ -15883,7 +15779,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP reach $0.85 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085256",
@@ -15901,7 +15797,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP dip to $0.70 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085259",
@@ -15919,7 +15815,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP dip to $0.65 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085260",
@@ -15937,7 +15833,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP dip to $0.60 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085263",
@@ -15955,7 +15851,7 @@
    "ts": 1798448494,
    "end_ts": 1798520400,
    "q": "Will XRP dip to $0.55 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8075610",
@@ -21463,6 +21359,96 @@
    "ts": 1798488134,
    "end_ts": 1798570800,
    "q": "Will it rain in Orlando, FL on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8066332",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02ebc623e7f62dd4396c390a6611b5e8e8000b00000000000000000000000600",
+   "token": "1321202271192662526178553603011691061517642847762664246743358570392753014273",
+   "event_id": "1624091",
+   "game_ts": null,
+   "placed_ts": 1798491823.6349428,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798491750,
+   "end_ts": 1798545600,
+   "q": "Will the highest temperature in Madrid be 14°C on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8066408",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02f42d427147697d13c81b2d2206502f5b000b00000000000000000000000300",
+   "token": "1336048750844210338534456550570651034683414394041406340642777485191420052225",
+   "event_id": "1624109",
+   "game_ts": null,
+   "placed_ts": 1798491823.6351047,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798491750,
+   "end_ts": 1798545600,
+   "q": "Will the highest temperature in Chengdu be 9°C on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8066610",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0286abc02860f5c9b0d4dd3d24ea485c9a000b00000000000000000000000400",
+   "token": "1142568583034276298213486567341851028360816625073452391639516205477055693825",
+   "event_id": "1624160",
+   "game_ts": null,
+   "placed_ts": 1798491823.6352782,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798491750,
+   "end_ts": 1798545600,
+   "q": "Will the highest temperature in Qingdao be 5°C on December 29?",
+   "touched": null
+  },
+  {
+   "id": "7830266",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x010599bee9f3730f8d3446969fac7ecd22000000000000000000000000000000",
+   "token": "462208198125997281027299695378832541916128248757090477685687333609279586305",
+   "event_id": "1564107",
+   "game_ts": 1798585200.0,
+   "placed_ts": 1798491823.6621609,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798491750,
+   "end_ts": 1798578000,
+   "q": "South Carolina State Bulldogs vs. South Carolina Gamecocks",
+   "touched": null
+  },
+  {
+   "id": "8071606",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x01f3381bf402dfddf85a8450688d55978f000000000000000000000000000000",
+   "token": "882043936735775725021015785962946295509724121499730376989349583871327338497",
+   "event_id": "1625435",
+   "game_ts": null,
+   "placed_ts": 1798491823.683936,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798491750,
+   "end_ts": 1798570800,
+   "q": "Will it rain in Atlanta, GA on December 28?",
    "touched": null
   }
  ],
