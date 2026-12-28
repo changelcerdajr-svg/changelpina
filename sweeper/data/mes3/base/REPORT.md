@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.5 de 28 | corridas: 43
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.5 de 28 | corridas: 44
 - Dias efectivos (con datos para ver llenados): 1.5 de 1.5
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 43 corridas
+- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 44 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,006.39 | P&L: $+6.39 (+0.64%)
-- Efectivo libre: $403.01 | en ordenes abiertas: $603.37 (12) | en posiciones: $0.00 (0)
+- Efectivo libre: $402.97 | en ordenes abiertas: $603.42 (12) | en posiciones: $0.00 (0)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 53 colocadas, 5 llenadas, 1 que solo se habrian llenado en la lectura optimista, 36 expiradas, 0 sin dato
+- Ordenes virtuales: 54 colocadas, 5 llenadas, 1 que solo se habrian llenado en la lectura optimista, 37 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -26,7 +26,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 417 | sin dato: 0 | abiertas: 367 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 430 | sin dato: 0 | abiertas: 362 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -35,14 +35,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | todas | 189 | 61 | 99.22c | 100.00% | +0.78 pts | +0.65 a +0.91 | 0 |
 | cripto_cierre | optimista | 31 | 14 | 98.76c | 100.00% | +1.24 pts | +1.00 a +1.48 | 0 |
 | cripto_cierre | conservadora | 22 | 13 | 98.41c | 100.00% | +1.59 pts | +1.25 a +1.92 | 0 |
-| deportes_previo | todas | 208 | 62 | 98.18c | 97.60% | -0.58 pts | -4.42 a +3.26 | 5 |
+| deportes_previo | todas | 221 | 67 | 98.14c | 97.74% | -0.40 pts | -4.01 a +3.21 | 5 |
 | deportes_previo | optimista | 18 | 16 | 97.93c | 100.00% | +2.07 pts | +1.66 a +2.49 | 0 |
 | deportes_previo | conservadora | 16 | 16 | 97.78c | 100.00% | +2.22 pts | +1.78 a +2.66 | 0 |
 | otros_cierre | todas | 9 | 5 | 98.83c | 100.00% | +1.17 pts | +0.51 a +1.83 | 0 |
 | post_fin_95_97 | todas | 11 | 6 | 96.05c | 100.00% | +3.95 pts | +3.30 a +4.59 | 0 |
 | post_fin_95_97 | optimista | 4 | 3 | 96.55c | 100.00% | +3.45 pts | +3.15 a +3.75 | 0 |
 | post_fin_95_97 | conservadora | 4 | 3 | 96.55c | 100.00% | +3.45 pts | +3.15 a +3.75 | 0 |
-| TOTAL | todas | 417 | 133 | 98.61c | 98.80% | +0.19 pts | -1.72 a +2.11 | 5 |
+| TOTAL | todas | 430 | 138 | 98.57c | 98.84% | +0.26 pts | -1.59 a +2.12 | 5 |
 | TOTAL | optimista | 53 | 33 | 98.31c | 100.00% | +1.69 pts | +1.38 a +2.00 | 0 |
 | TOTAL | conservadora | 42 | 32 | 98.00c | 100.00% | +2.00 pts | +1.69 a +2.31 | 0 |
 

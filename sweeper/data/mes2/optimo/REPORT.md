@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.0 de 28 | corridas: 437
-- Dias efectivos (con datos para ver llenados): 12.4 de 17.0
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.1 de 28 | corridas: 438
+- Dias efectivos (con datos para ver llenados): 12.4 de 17.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 45 corridas
-- Capital inicial: $1,000.00 | valor actual: $957.43 | P&L: $-42.57 (-4.26%)
+- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 46 corridas
+- Capital inicial: $1,000.00 | valor actual: $957.49 | P&L: $-42.51 (-4.25%)
 - Efectivo libre: $184.79 | en ordenes abiertas: $430.63 (9) | en posiciones: $342.47 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 682 colocadas, 110 llenadas, 254 tocadas sin llenarse (sorteo 30%), 309 expiradas, 0 sin dato
@@ -38,12 +38,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.35 | 99.4c | 99.4c | cripto_cierre |  | Will Bitcoin reach $54,000 December 21-27? |
 | $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
 | $50.36 | 99.4c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 28? |
-| $40.42 | 98.2c | 98.2c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
+| $40.42 | 98.2c | 98.4c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
 | $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7416 | sin dato: 0 | abiertas: 732 | abiertas mas de 7 dias despues de su fecha de fin: 1
+- Resueltas: 7416 | sin dato: 0 | abiertas: 737 | abiertas mas de 7 dias despues de su fecha de fin: 1
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
