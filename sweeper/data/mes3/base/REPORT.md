@@ -2,23 +2,23 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.9 de 28 | corridas: 53
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.9 de 28 | corridas: 54
 - Dias efectivos (con datos para ver llenados): 1.9 de 1.9
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 53 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,006.61 | P&L: $+6.61 (+0.66%)
-- Efectivo libre: $403.17 | en ordenes abiertas: $452.92 (9) | en posiciones: $150.96 (3)
+- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 54 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,009.79 | P&L: $+9.79 (+0.98%)
+- Efectivo libre: $405.52 | en ordenes abiertas: $553.90 (11) | en posiciones: $50.32 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 64 colocadas, 9 llenadas, 2 que solo se habrian llenado en la lectura optimista, 46 expiradas, 0 sin dato
+- Ordenes virtuales: 66 colocadas, 9 llenadas, 2 que solo se habrian llenado en la lectura optimista, 46 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 1 | 98.70c | 100.00% | 20.7-100.0% | +1.30 pts | $+0.66 | 0.08 |
-| deportes_previo | 3 | 98.23c | 100.00% | 43.8-100.0% | +1.77 pts | $+2.71 | 0.21 |
+| deportes_previo | 5 | 97.90c | 100.00% | 56.6-100.0% | +2.10 pts | $+5.39 | 0.22 |
 | post_fin_95_97 | 2 | 96.45c | 100.00% | 34.2-100.0% | +3.55 pts | $+3.68 | 0.58 |
-| TOTAL | 6 | 97.72c | 100.00% | 61.0-100.0% | +2.28 pts | $+7.05 | 0.31 |
+| TOTAL | 8 | 97.64c | 100.00% | 67.6-100.0% | +2.36 pts | $+9.74 | 0.29 |
 
 ## Peores casos
 
@@ -29,31 +29,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.32 | 97.5c | 96.7c | deportes_previo |  | Sydney FC vs. Macarthur FC: O/U 6.5 |
-| $50.32 | 97.3c | 97.2c | deportes_previo |  | Spread: Macarthur FC (-2.5) |
 | $50.32 | 98.2c | 98.3c | deportes_previo |  | Spread: Arema FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 571 | sin dato: 0 | abiertas: 336 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 577 | sin dato: 0 | abiertas: 335 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 294 | 86 | 99.15c | 99.32% | +0.17 pts | -0.79 a +1.13 | 2 |
-| cripto_cierre | optimista | 53 | 23 | 98.72c | 96.23% | -2.49 pts | -7.95 a +2.98 | 2 |
-| cripto_cierre | conservadora | 44 | 22 | 98.53c | 95.45% | -3.08 pts | -9.63 a +3.48 | 2 |
-| deportes_previo | todas | 238 | 74 | 98.10c | 97.48% | -0.62 pts | -4.08 a +2.83 | 6 |
+| cripto_cierre | todas | 296 | 86 | 99.14c | 99.32% | +0.19 pts | -0.76 a +1.14 | 2 |
+| cripto_cierre | optimista | 55 | 23 | 98.66c | 96.36% | -2.30 pts | -7.59 a +3.00 | 2 |
+| cripto_cierre | conservadora | 46 | 22 | 98.47c | 95.65% | -2.82 pts | -9.14 a +3.50 | 2 |
+| deportes_previo | todas | 242 | 75 | 98.10c | 97.52% | -0.58 pts | -3.98 a +2.81 | 6 |
 | deportes_previo | optimista | 19 | 17 | 97.91c | 100.00% | +2.09 pts | +1.69 a +2.48 | 0 |
 | deportes_previo | conservadora | 17 | 17 | 97.77c | 100.00% | +2.23 pts | +1.82 a +2.64 | 0 |
 | otros_cierre | todas | 20 | 8 | 98.90c | 100.00% | +1.10 pts | +0.76 a +1.44 | 0 |
 | post_fin_95_97 | todas | 19 | 13 | 96.11c | 100.00% | +3.89 pts | +3.52 a +4.26 | 0 |
 | post_fin_95_97 | optimista | 6 | 5 | 96.32c | 100.00% | +3.68 pts | +3.27 a +4.09 | 0 |
 | post_fin_95_97 | conservadora | 5 | 4 | 96.48c | 100.00% | +3.52 pts | +3.25 a +3.79 | 0 |
-| TOTAL | todas | 571 | 180 | 98.60c | 98.60% | -0.00 pts | -1.52 a +1.52 | 8 |
-| TOTAL | optimista | 78 | 45 | 98.33c | 97.44% | -0.90 pts | -4.49 a +2.69 | 2 |
-| TOTAL | conservadora | 66 | 43 | 98.18c | 96.97% | -1.21 pts | -5.45 a +3.03 | 2 |
+| TOTAL | todas | 577 | 181 | 98.60c | 98.61% | +0.02 pts | -1.49 a +1.52 | 8 |
+| TOTAL | optimista | 80 | 45 | 98.31c | 97.50% | -0.81 pts | -4.32 a +2.71 | 2 |
+| TOTAL | conservadora | 68 | 43 | 98.15c | 97.06% | -1.09 pts | -5.22 a +3.04 | 2 |
 
 Peores casos del registro sombra:
 
@@ -70,5 +68,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (1.9 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: -0.90 pts (IC95 -4.49 a +2.69; n=78, 45 eventos, 2 perdidas)
-- Conservadora: -1.21 pts (IC95 -5.45 a +3.03; n=66, 43 eventos, 2 perdidas)
+- Optimista: -0.81 pts (IC95 -4.32 a +2.71; n=80, 45 eventos, 2 perdidas)
+- Conservadora: -1.09 pts (IC95 -5.22 a +3.04; n=68, 43 eventos, 2 perdidas)

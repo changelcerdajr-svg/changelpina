@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 200.1225,
+ "cash": 199.6583,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "7957404-1798408938",
-   "id": "7957404",
-   "q": "Will Ethereum reach $1,800 December 21-27?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1595171",
-   "side": 1,
-   "condition_id": "0x0177398e9d9abe04a0a3e390a94d520e6a000000000000000000000000000000",
-   "token": "662964893743774985816518105619234093663180583319153178267223735985688805377",
-   "event_id": "1595171",
-   "game_ts": null,
-   "placed_ts": 1798409002.0272496,
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.9965,
-   "bid": 0.995,
-   "ask": 0.998,
-   "shares": 40.4564,
-   "cost": 40.2946,
-   "ts": 1798408938.245681,
-   "end_ts": 1798434000.0,
-   "hours": 6.96,
-   "liq": 31447
-  },
   {
    "oid": "7029486-1798419724",
    "id": "7029486",
@@ -252,6 +227,31 @@
    "end_ts": 1798477200.0,
    "hours": 7.97,
    "liq": 21368
+  },
+  {
+   "oid": "7966339-1798455705",
+   "id": "7966339",
+   "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 28?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1597567",
+   "side": 1,
+   "condition_id": "0x0245ef7236db6458faad9d12bbb77a7a14000b00000000000000000000000300",
+   "token": "1028190741224160672357443111725137170514757420859293588389411492418098823937",
+   "event_id": "1597567",
+   "game_ts": null,
+   "placed_ts": 1798455731.5879693,
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.998,
+   "ask": 0.999,
+   "shares": 40.8405,
+   "cost": 40.7588,
+   "ts": 1798455705.328126,
+   "end_ts": 1798477200.0,
+   "hours": 5.97,
+   "liq": 20157
   }
  ],
  "positions": [
@@ -425,7 +425,7 @@
    "hours": 12.0,
    "liq": 1747,
    "fill_ts": 1798419724.444445,
-   "mark": 0.8495,
+   "mark": 0.9555,
    "stuck": false,
    "disputed": false
   },
@@ -454,7 +454,7 @@
    "hours": 23.97,
    "liq": 7133,
    "fill_ts": 1798430513.79673,
-   "mark": 0.988,
+   "mark": 0.9875,
    "stuck": false,
    "disputed": false
   }
@@ -9779,13 +9779,33 @@
    "placed": 0,
    "shadow_open": 552,
    "shadow_closed": 21
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T11:02:11Z",
+   "equity": 956.72,
+   "cash": 199.66,
+   "orders": 10,
+   "positions": 7,
+   "closed": 104,
+   "scanned": 8172,
+   "candidates": 112,
+   "placed": 1,
+   "shadow_open": 554,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 692,
+  "placed": 693,
   "filled": 111,
-  "expired": 313,
+  "expired": 314,
   "touched_not_filled": 258
  },
  "shadow": [
@@ -17267,43 +17287,7 @@
    "ts": 1798408938,
    "end_ts": 1798433940,
    "q": "Will 175+ ships transit the Bab el-Mandeb Strait week of December 21?",
-   "touched": null
-  },
-  {
-   "id": "7957363",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x019297ce0410afe9b4ed50b39bf50fdf04000000000000000000000000000000",
-   "token": "711320237916403174718466626139614949353662319527219011843463028446152622081",
-   "event_id": "1595169",
-   "game_ts": null,
-   "placed_ts": 1798409002.1020877,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798408938,
-   "end_ts": 1798434000,
-   "q": "Will Bitcoin reach $52,000 December 21-27?",
-   "touched": null
-  },
-  {
-   "id": "8065841",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x014b7a4322b567e5e1dff77a67a487adaa000000000000000000000000000000",
-   "token": "585670201467624316530025452620560562343887355456907340065051149570433613825",
-   "event_id": "1623987",
-   "game_ts": null,
-   "placed_ts": 1798409002.1042576,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798408938,
-   "end_ts": 1798434000,
-   "q": "Will Bitcoin reach $52,000 on December 27?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047001",
@@ -17321,7 +17305,7 @@
    "ts": 1798408938,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Singapore be 30°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047213",
@@ -17339,7 +17323,7 @@
    "ts": 1798408938,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Amsterdam be 10°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7808436",
@@ -17357,7 +17341,7 @@
    "ts": 1798408938,
    "end_ts": 1798495200,
    "q": "Evergreen State Geoducks vs. Portland Pilots",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047068",
@@ -19553,6 +19537,78 @@
    "ts": 1798452102,
    "end_ts": 1798470000,
    "q": "Will the US national average gas price be between $3.3200 and $3.3299 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "7966349",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0245ef7236db6458faad9d12bbb77a7a14000b00000000000000000000000800",
+   "token": "1028190741224160672357443111725137170514757420859293588389411492418098825217",
+   "event_id": "1597567",
+   "game_ts": null,
+   "placed_ts": 1798455731.6332595,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798455705,
+   "end_ts": 1798477200,
+   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8057225",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01c961e794a9de7873088e6b3131127520000000000000000000000000000000",
+   "token": "808124821403139665916670354187116039122083699808721097179534011834570899457",
+   "event_id": "1621504",
+   "game_ts": null,
+   "placed_ts": 1798455731.6367908,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798455705,
+   "end_ts": 1798477200,
+   "q": "Bitcoin Up or Down on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8057228",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01a2492914e359bef0e81eb1e974e4c99b000000000000000000000000000000",
+   "token": "739047008118266147139939170909362928183961515160680804404643806454753525761",
+   "event_id": "1621507",
+   "game_ts": null,
+   "placed_ts": 1798455731.6368358,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798455705,
+   "end_ts": 1798477200,
+   "q": "Solana Up or Down on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8075611",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x02b587b99ded8251b43fe1f6c85c6440e0000600000000000000000000000200",
+   "token": "1225361755870105841176350780135306573599406799419613039241214567626192192000",
+   "event_id": "1626030",
+   "game_ts": null,
+   "placed_ts": 1798455731.6415365,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798455705,
+   "end_ts": 1798470000,
+   "q": "Will the US national average gas price be between $3.3300 and $3.3399 on December 28?",
    "touched": null
   }
  ],
