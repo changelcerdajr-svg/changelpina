@@ -1,37 +1,9 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 203.9214,
+ "cash": 204.2336,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
-  {
-   "oid": "7961315-1798455731",
-   "id": "7961315",
-   "q": "Spread: CS Marítimo (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1596158",
-   "side": 1,
-   "condition_id": "0x01c7b1f79930e350e85cb7341b4a314df3000000000000000000000000000000",
-   "token": "805143698817265548737599098029450873598043717529548224118094852543475613697",
-   "event_id": "1596158",
-   "game_ts": 1798480800.0,
-   "placed_ts": 1798455759.6489954,
-   "px": 0.986,
-   "tick": 0.001,
-   "mid": 0.986,
-   "bid": 0.982,
-   "ask": 0.99,
-   "shares": 51.2064,
-   "cost": 50.4895,
-   "ts": 1798455731.976769,
-   "end_ts": 1798480800.0,
-   "hours": 6.96,
-   "liq": 7385,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
   {
    "oid": "7961270-1798459330",
    "id": "7961270",
@@ -363,7 +335,35 @@
    "ts": 1798480529.492179,
    "end_ts": 1798502400.0,
    "hours": 6.08,
-   "liq": 22490
+   "liq": 22490,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
+  },
+  {
+   "oid": "7808439-1798480989",
+   "id": "7808439",
+   "q": "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1558535",
+   "side": 1,
+   "condition_id": "0x011892f9136d3d44629f98b9cd7c60053d000000000000000000000000000000",
+   "token": "495731548177171148477044187278631726504197005732418803021755969960339832833",
+   "event_id": "1558535",
+   "game_ts": 1798504200.0,
+   "placed_ts": 1798481053.0138237,
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.991,
+   "ask": 0.999,
+   "shares": 50.4294,
+   "cost": 50.1773,
+   "ts": 1798480989.976316,
+   "end_ts": 1798504200.0,
+   "hours": 6.45,
+   "liq": 6055
   }
  ],
  "positions": [
@@ -395,7 +395,7 @@
    "vol_cons": 67.63,
    "t_opt": 1798472320,
    "fill_ts": 1798473412,
-   "mark": 0.932,
+   "mark": 0.9015,
    "stuck": false,
    "disputed": false
   },
@@ -427,7 +427,9 @@
    "vol_cons": 242.34,
    "t_opt": 1798477782,
    "fill_ts": 1798477782,
-   "mark": 0.987
+   "mark": 0.987,
+   "stuck": false,
+   "disputed": false
   },
   {
    "oid": "8048440-1798470171",
@@ -457,7 +459,9 @@
    "vol_cons": 190.67,
    "t_opt": 1798478488,
    "fill_ts": 1798478488,
-   "mark": 0.969
+   "mark": 0.969,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -2050,13 +2054,33 @@
    "placed": 1,
    "shadow_open": 392,
    "shadow_closed": 116
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T18:04:13Z",
+   "equity": 1008.54,
+   "cash": 204.23,
+   "orders": 13,
+   "positions": 3,
+   "closed": 10,
+   "scanned": 11583,
+   "candidates": 226,
+   "placed": 1,
+   "shadow_open": 397,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 80,
+  "placed": 81,
   "filled": 13,
-  "expired": 54,
+  "expired": 55,
   "touched_not_filled": 0,
   "solo_optimista": 2
  },
@@ -4394,114 +4418,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8067290",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x013704d71d8fd20b6d66889383f7a66797000000000000000000000000000000",
-   "token": "549522843633218901175409104199032422819638012674865077500175768179158548480",
-   "event_id": "1624328",
-   "game_ts": null,
-   "placed_ts": 1798437752.6278574,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798437726,
-   "end_ts": 1798437900,
-   "q": "Solana Up or Down - December 28, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8067293",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x019a00373fc35d9fd17ae844597858be1e000000000000000000000000000000",
-   "token": "724408786071247439136581519644958160639614727271343977581202670892779307008",
-   "event_id": "1624331",
-   "game_ts": null,
-   "placed_ts": 1798437752.6278796,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798437726,
-   "end_ts": 1798437900,
-   "q": "Bitcoin Up or Down - December 28, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8067308",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x018b8659a6fc0b923e13c7b66ab3905c40000000000000000000000000000000",
-   "token": "698831841618710920529059819637526416419754292094160285516496833995436195840",
-   "event_id": "1624345",
-   "game_ts": null,
-   "placed_ts": 1798437752.6279416,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798437726,
-   "end_ts": 1798437900,
-   "q": "Ethereum Up or Down - December 28, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7298992",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0xd223f7da23db37f5bde242b464cec1993adb02a31267c8ef2f5ca493eed78c28",
-   "token": "80233384583035551039323557907871280127621998773442793686209975284059836794503",
-   "event_id": "1450556",
-   "game_ts": null,
-   "placed_ts": 1798437752.637488,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798437726,
-   "end_ts": 1798470000,
-   "q": "Will \"Mr. Irrelevant\" score at least 50 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
-  },
-  {
-   "id": "7298994",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x98dc8dbe80b2135e25d7386b787142be45c81575d87f47d6701c2046bf4121ad",
-   "token": "63896656721456336026597524282990554196787000781558992945766183147768552231735",
-   "event_id": "1450556",
-   "game_ts": null,
-   "placed_ts": 1798437752.6375349,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798437726,
-   "end_ts": 1798470000,
-   "q": "Will \"Mr. Irrelevant\" score at least 60 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
-  },
-  {
-   "id": "7298995",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x33e4092ac740dc9cfdceac3206aa9f12ebdaf470f9b2df67337146c86c3ea352",
-   "token": "43345098087608231317599291574904831055660186578150083592882563530220579991915",
-   "event_id": "1450556",
-   "game_ts": null,
-   "placed_ts": 1798437752.6375594,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798437726,
-   "end_ts": 1798470000,
-   "q": "Will \"Mr. Irrelevant\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
-  },
-  {
    "id": "7984925",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -4517,7 +4433,11 @@
    "ts": 1798437726,
    "end_ts": 1798498800,
    "q": "World Juniors: Canada U20 vs. Latvia U20",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 6.5,
+   "vol_cons": 6.5,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7687819",
@@ -4535,7 +4455,11 @@
    "ts": 1798437726,
    "end_ts": 1798520340,
    "q": "Will the next GPT Sol model (6.3+) be released on December 28, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7853089",
@@ -4553,7 +4477,11 @@
    "ts": 1798437726,
    "end_ts": 1798520340,
    "q": "Will Gemini 4 Carbon (High) be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7853090",
@@ -4571,7 +4499,11 @@
    "ts": 1798437726,
    "end_ts": 1798520340,
    "q": "Will Gemini 4 Argon (High) be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7853091",
@@ -4589,7 +4521,11 @@
    "ts": 1798437726,
    "end_ts": 1798520340,
    "q": "Will Gemini 4 Neon (xHigh) be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7853092",
@@ -4607,7 +4543,11 @@
    "ts": 1798437726,
    "end_ts": 1798520340,
    "q": "Will any other model be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085100",
@@ -4625,7 +4565,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $56,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 313.91,
+   "vol_cons": 202.0,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085104",
@@ -4643,7 +4587,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $55,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 19.96,
+   "vol_cons": 19.96,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085108",
@@ -4661,7 +4609,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $54,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 2196.61,
+   "vol_cons": 2196.61,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085112",
@@ -4679,7 +4631,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $53,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 2701.47,
+   "vol_cons": 2002.5,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085116",
@@ -4697,7 +4653,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $52,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 1198.55,
+   "vol_cons": 460.56,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085138",
@@ -4715,7 +4675,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $44,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 8800.03,
+   "vol_cons": 8800.03,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085143",
@@ -4733,7 +4697,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $43,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 5517.26,
+   "vol_cons": 5159.15,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085152",
@@ -4751,7 +4719,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $42,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 4586.76,
+   "vol_cons": 4586.76,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085154",
@@ -4769,7 +4741,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $41,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 3983.73,
+   "vol_cons": 3983.73,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085196",
@@ -4787,7 +4763,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,900 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085198",
@@ -4805,7 +4785,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,850 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085200",
@@ -4823,7 +4807,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,800 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085202",
@@ -4841,7 +4829,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,750 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085204",
@@ -4859,7 +4851,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,700 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085216",
@@ -4877,7 +4873,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,400 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 54.09,
+   "vol_cons": 54.09,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8085218",
@@ -4895,7 +4895,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,350 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085220",
@@ -4913,7 +4917,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,300 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8085221",
@@ -4931,7 +4939,11 @@
    "ts": 1798437726,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,250 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8067305",
@@ -5727,7 +5739,11 @@
    "ts": 1798452136,
    "end_ts": 1798480800,
    "q": "Spread: Montakhab Suez Petrojet (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 32.22,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8086743",
@@ -9543,6 +9559,204 @@
    "ts": 1798480529,
    "end_ts": 1798573500,
    "q": "Linfield FC vs. Coleraine FC: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8023010",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x0180a0cdf3c9387988a1983f35c43ceae6000000000000000000000000000000",
+   "token": "679579104753117069521897160054913473685306006771815225700530395775699517440",
+   "event_id": "1611850",
+   "game_ts": null,
+   "placed_ts": 1798481053.0215173,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798491600,
+   "q": "USA500 ETF closes above $730 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "7842358",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e8013e35cb0f83f047f808e1a163ca85000000000000000000000000000000",
+   "token": "862229946539977453720353333295366850494656386333811648144122115450753515521",
+   "event_id": "1558656",
+   "game_ts": 1798506900.0,
+   "placed_ts": 1798481053.0306268,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798506900,
+   "q": "Spread: Giants (-14.5)",
+   "touched": null
+  },
+  {
+   "id": "8080533",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0170d49949f477166a9deb4955a77fe302000000000000000000000000000000",
+   "token": "651667022724169542996489509359155467093342679656819333586052880014969405441",
+   "event_id": "1558644",
+   "game_ts": 1798504200.0,
+   "placed_ts": 1798481053.0354166,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798504200,
+   "q": "Spread: Raptors (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8018641",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0100a9f208626b3f647801b5f293f12e5f000000000000000000000000000000",
+   "token": "453485768905952979402690248288081933483902207412896027803504490624577437697",
+   "event_id": "1609799",
+   "game_ts": 1798567200.0,
+   "placed_ts": 1798481053.0662386,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798567200,
+   "q": "Spread: FC Penafiel (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8053140",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01efece57a5fc10344f9193540bfbb902a000000000000000000000000000000",
+   "token": "876224295918420070059496497684628116809744424683735257496804669806478360577",
+   "event_id": "1620831",
+   "game_ts": 1798567200.0,
+   "placed_ts": 1798481053.066938,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798567200,
+   "q": "ZED FC vs. Smouha SC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8053164",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0192505282f609fb69a11339fa95bc75ff000000000000000000000000000000",
+   "token": "710826884256092939720586332268898860109769943022088240781163478423579918337",
+   "event_id": "1620832",
+   "game_ts": 1798567200.0,
+   "placed_ts": 1798481053.0670376,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798567200,
+   "q": "Spread: Modern SC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8053177",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ee035982040c15d7f89219cd6bb4c4d3000000000000000000000000000000",
+   "token": "872845568367078448753469027031594232898384393300109127910664916393437167617",
+   "event_id": "1620832",
+   "game_ts": 1798567200.0,
+   "placed_ts": 1798481053.0671,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798567200,
+   "q": "Modern SC vs. El Masry SC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8094559",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b381d1dfeff704d57347949d5d49e173000000000000000000000000000000",
+   "token": "769474456669543484008350584960135193023249938729264385472609751457758969857",
+   "event_id": "1631914",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798481053.0872881,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798573500,
+   "q": "Cliftonville FC vs. Dungannon Swifts: Cliftonville FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7830205",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0128fc4f24a72407ba9cd49da1fd2d49c6000000000000000000000000000000",
+   "token": "524728104949579902152886052270832873472434134978348432898716499640491966465",
+   "event_id": "1564080",
+   "game_ts": 1798588800.0,
+   "placed_ts": 1798481053.0876198,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798588800,
+   "q": "North Florida Ospreys vs. Georgia Bulldogs",
+   "touched": null
+  },
+  {
+   "id": "7830298",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0168d0c684bfa9ab79f1e359ee6f70e86b000000000000000000000000000000",
+   "token": "637505858609858883510045270091520755532481395004823248002526810148932943873",
+   "event_id": "1564139",
+   "game_ts": 1798588800.0,
+   "placed_ts": 1798481053.087681,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798588800,
+   "q": "Fairleigh Dickinson Knights vs. Villanova Wildcats",
+   "touched": null
+  },
+  {
+   "id": "7830313",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x019edf51ad388e0967b81cfd3916d7496c000000000000000000000000000000",
+   "token": "733015976251557214076184258518835319321768592330956610637119846010287292417",
+   "event_id": "1564144",
+   "game_ts": 1798588800.0,
+   "placed_ts": 1798481053.0876968,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798480989,
+   "end_ts": 1798588800,
+   "q": "Seattle Redhawks vs. Illinois Fighting Illini",
    "touched": null
   }
  ],

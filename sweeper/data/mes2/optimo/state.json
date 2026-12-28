@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 203.4605,
+ "cash": 204.0255,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8067290-1798437699",
-   "id": "8067290",
-   "q": "Solana Up or Down - December 28, 1:00AM-1:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1624328",
-   "side": 0,
-   "condition_id": "0x013704d71d8fd20b6d66889383f7a66797000000000000000000000000000000",
-   "token": "549522843633218901175409104199032422819638012674865077500175768179158548480",
-   "event_id": "1624328",
-   "game_ts": null,
-   "placed_ts": 1798437726.6099722,
-   "px": 0.971,
-   "tick": 0.001,
-   "mid": 0.9715,
-   "bid": 0.964,
-   "ask": 0.979,
-   "shares": 49.3247,
-   "cost": 47.8943,
-   "ts": 1798437699.420344,
-   "end_ts": 1798437900.0,
-   "hours": 0.06,
-   "liq": 1770
-  },
   {
    "oid": "8068134-1798440563",
    "id": "8068134",
@@ -227,6 +202,31 @@
    "end_ts": 1798520400.0,
    "hours": 11.09,
    "liq": 1634
+  },
+  {
+   "oid": "8085112-1798480930",
+   "id": "8085112",
+   "q": "Will Bitcoin reach $53,000 on December 28?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1629304",
+   "side": 1,
+   "condition_id": "0x013ccf8e4203dc652cdefaf1923a6876f7000000000000000000000000000000",
+   "token": "559756169228381370243183451484577319791448849525498088793716264758411264001",
+   "event_id": "1629304",
+   "game_ts": null,
+   "placed_ts": 1798480989.6857033,
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.994,
+   "ask": 0.997,
+   "shares": 47.5671,
+   "cost": 47.3293,
+   "ts": 1798480930.977673,
+   "end_ts": 1798520400.0,
+   "hours": 10.96,
+   "liq": 33836
   }
  ],
  "positions": [
@@ -458,7 +458,7 @@
    "hours": 21.97,
    "liq": 1759,
    "fill_ts": 1798473756.341038,
-   "mark": 0.992,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
   }
@@ -9943,13 +9943,33 @@
    "placed": 1,
    "shadow_open": 639,
    "shadow_closed": 66
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T18:03:09Z",
+   "equity": 946.59,
+   "cash": 204.03,
+   "orders": 9,
+   "positions": 8,
+   "closed": 104,
+   "scanned": 11387,
+   "candidates": 241,
+   "placed": 1,
+   "shadow_open": 642,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 704,
+  "placed": 705,
   "filled": 112,
-  "expired": 317,
+  "expired": 318,
   "touched_not_filled": 266
  },
  "shadow": [
@@ -15302,78 +15322,6 @@
    "touched": 0
   },
   {
-   "id": "8067290",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x013704d71d8fd20b6d66889383f7a66797000000000000000000000000000000",
-   "token": "549522843633218901175409104199032422819638012674865077500175768179158548480",
-   "event_id": "1624328",
-   "game_ts": null,
-   "placed_ts": 1798437726.6324174,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798437699,
-   "end_ts": 1798437900,
-   "q": "Solana Up or Down - December 28, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "7298992",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0xd223f7da23db37f5bde242b464cec1993adb02a31267c8ef2f5ca493eed78c28",
-   "token": "80233384583035551039323557907871280127621998773442793686209975284059836794503",
-   "event_id": "1450556",
-   "game_ts": null,
-   "placed_ts": 1798437726.642155,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798437699,
-   "end_ts": 1798470000,
-   "q": "Will \"Mr. Irrelevant\" score at least 50 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
-  },
-  {
-   "id": "7298994",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x98dc8dbe80b2135e25d7386b787142be45c81575d87f47d6701c2046bf4121ad",
-   "token": "63896656721456336026597524282990554196787000781558992945766183147768552231735",
-   "event_id": "1450556",
-   "game_ts": null,
-   "placed_ts": 1798437726.6422067,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798437699,
-   "end_ts": 1798470000,
-   "q": "Will \"Mr. Irrelevant\" score at least 60 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
-  },
-  {
-   "id": "7298995",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x33e4092ac740dc9cfdceac3206aa9f12ebdaf470f9b2df67337146c86c3ea352",
-   "token": "43345098087608231317599291574904831055660186578150083592882563530220579991915",
-   "event_id": "1450556",
-   "game_ts": null,
-   "placed_ts": 1798437726.6422305,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798437699,
-   "end_ts": 1798470000,
-   "q": "Will \"Mr. Irrelevant\" score at least 65 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
-  },
-  {
    "id": "7984925",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -15389,7 +15337,7 @@
    "ts": 1798437699,
    "end_ts": 1798498800,
    "q": "World Juniors: Canada U20 vs. Latvia U20",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7853089",
@@ -15407,7 +15355,7 @@
    "ts": 1798437699,
    "end_ts": 1798520340,
    "q": "Will Gemini 4 Carbon (High) be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7853090",
@@ -15425,7 +15373,7 @@
    "ts": 1798437699,
    "end_ts": 1798520340,
    "q": "Will Gemini 4 Argon (High) be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7853091",
@@ -15443,7 +15391,7 @@
    "ts": 1798437699,
    "end_ts": 1798520340,
    "q": "Will Gemini 4 Neon (xHigh) be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7853092",
@@ -15461,7 +15409,7 @@
    "ts": 1798437699,
    "end_ts": 1798520340,
    "q": "Will any other model be the best AI model on December 28, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085100",
@@ -15479,7 +15427,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $56,000 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085104",
@@ -15497,7 +15445,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $55,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085108",
@@ -15515,7 +15463,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $54,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085112",
@@ -15533,7 +15481,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $53,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085116",
@@ -15551,7 +15499,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin reach $52,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085138",
@@ -15569,7 +15517,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $44,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085143",
@@ -15587,7 +15535,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $43,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085152",
@@ -15605,7 +15553,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $42,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085154",
@@ -15623,7 +15571,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Bitcoin dip to $41,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085196",
@@ -15641,7 +15589,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,900 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085198",
@@ -15659,7 +15607,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,850 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085200",
@@ -15677,7 +15625,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,800 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085202",
@@ -15695,7 +15643,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,750 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085204",
@@ -15713,7 +15661,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum reach $1,700 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085216",
@@ -15731,7 +15679,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,400 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085218",
@@ -15749,7 +15697,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,350 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085220",
@@ -15767,7 +15715,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,300 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085221",
@@ -15785,7 +15733,7 @@
    "ts": 1798437699,
    "end_ts": 1798520400,
    "q": "Will Ethereum dip to $1,250 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8067305",
@@ -21293,6 +21241,132 @@
    "ts": 1798480479,
    "end_ts": 1798556400,
    "q": "Will the US national average gas price be between $3.3400 and $3.3499 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8066705",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000700",
+   "token": "1353010660079954285027736046259581644993757469420432891136607684871078283009",
+   "event_id": "1624171",
+   "game_ts": null,
+   "placed_ts": 1798480989.744783,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the lowest temperature in Milan be 2°C on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8066706",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000800",
+   "token": "1353010660079954285027736046259581644993757469420432891136607684871078283265",
+   "event_id": "1624171",
+   "game_ts": null,
+   "placed_ts": 1798480989.7448146,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the lowest temperature in Milan be 3°C on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8068340",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0230b919c638bf65a0680dfb42ee6e00ca000b00000000000000000000000700",
+   "token": "990711874223896534897020525630031819289601055539733243454290417934491715329",
+   "event_id": "1624489",
+   "game_ts": null,
+   "placed_ts": 1798480989.745036,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the highest temperature in Austin be between 64°F and 65°F on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8068363",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02a96c9e554c953f8c5cae3d7cc77bdd5c000b00000000000000000000000800",
+   "token": "1203972508374155730220490863955824361311546491572926255147436216457764014081",
+   "event_id": "1624491",
+   "game_ts": null,
+   "placed_ts": 1798480989.7450936,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the lowest temperature in New York City be between 48°F and 49°F on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8068366",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0208fe4ff24275c7e7e7785d9508658791000b00000000000000000000000000",
+   "token": "920515672605546035053203588985312414376072580639171508117286273744052944897",
+   "event_id": "1624492",
+   "game_ts": null,
+   "placed_ts": 1798480989.7451143,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the lowest temperature in Miami be 49°F or below on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8068372",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0208fe4ff24275c7e7e7785d9508658791000b00000000000000000000000600",
+   "token": "920515672605546035053203588985312414376072580639171508117286273744052946433",
+   "event_id": "1624492",
+   "game_ts": null,
+   "placed_ts": 1798480989.7451336,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the lowest temperature in Miami be between 60°F and 61°F on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8069881",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02151386217a68b775cf7f23ae7d2f80c8000b00000000000000000000000900",
+   "token": "941864234865983053781201651756480826908054651125506672988501187375927396609",
+   "event_id": "1625022",
+   "game_ts": null,
+   "placed_ts": 1798480989.745214,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798480930,
+   "end_ts": 1798545600,
+   "q": "Will the highest temperature in Seattle be between 56°F and 57°F on December 29?",
    "touched": null
   }
  ],
