@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 187.2585,
+ "cash": 187.2498,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -179,29 +179,29 @@
    "liq": 1495
   },
   {
-   "oid": "7957406-1798430513",
-   "id": "7957406",
-   "q": "Will Ethereum reach $1,700 December 21-27?",
+   "oid": "7966335-1798434124",
+   "id": "7966335",
+   "q": "Will the price of Ethereum be above $1,100 on December 28?",
    "cat": "cripto",
    "rule": "cripto_cierre",
-   "event": "1595171",
-   "side": 1,
-   "condition_id": "0x0130f4446a99dcf85c225cfbc548ac59fd000000000000000000000000000000",
-   "token": "538807378304017651535652611291149559245671982965187077733070531828876574721",
-   "event_id": "1595171",
+   "event": "1597566",
+   "side": 0,
+   "condition_id": "0x01689ae0baf2b1876552c8afeacac4bf49000000000000000000000000000000",
+   "token": "637133870973602101213145787598681330489667227901203357003055991348162199552",
+   "event_id": "1597566",
    "game_ts": null,
-   "placed_ts": 1798430564.9635024,
-   "px": 0.997,
+   "placed_ts": 1798434165.4065726,
+   "px": 0.998,
    "tick": 0.001,
-   "mid": 0.997,
-   "bid": 0.995,
-   "ask": 0.999,
-   "shares": 48.0186,
-   "cost": 47.8745,
-   "ts": 1798430513.79673,
-   "end_ts": 1798434000.0,
-   "hours": 0.97,
-   "liq": 22524
+   "mid": 0.9985,
+   "bid": 0.997,
+   "ask": 1,
+   "shares": 47.9792,
+   "cost": 47.8832,
+   "ts": 1798434124.199986,
+   "end_ts": 1798477200.0,
+   "hours": 11.97,
+   "liq": 21100
   }
  ],
  "positions": [
@@ -259,7 +259,7 @@
    "hours": 9.95,
    "liq": 2866,
    "fill_ts": 1798401134.263253,
-   "mark": 0.993,
+   "mark": 0.9935,
    "stuck": false,
    "disputed": false
   },
@@ -404,7 +404,7 @@
    "hours": 12.0,
    "liq": 1747,
    "fill_ts": 1798419724.444445,
-   "mark": 0.9835,
+   "mark": 0.9865,
    "stuck": false,
    "disputed": false
   },
@@ -433,7 +433,9 @@
    "hours": 23.97,
    "liq": 7133,
    "fill_ts": 1798430513.79673,
-   "mark": 0.987
+   "mark": 0.9875,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -9582,14 +9584,34 @@
    "placed": 1,
    "shadow_open": 674,
    "shadow_closed": 16
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T05:02:45Z",
+   "equity": 957.66,
+   "cash": 187.25,
+   "orders": 8,
+   "positions": 8,
+   "closed": 103,
+   "scanned": 7449,
+   "candidates": 190,
+   "placed": 1,
+   "shadow_open": 684,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 683,
+  "placed": 684,
   "filled": 111,
   "expired": 310,
-  "touched_not_filled": 254
+  "touched_not_filled": 255
  },
  "shadow": [
   {
@@ -18056,114 +18078,6 @@
    "touched": 0
   },
   {
-   "id": "7947615",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0242c8b2e13f0b33555cad93abaa13e314000b00000000000000000000000400",
-   "token": "1022622775302971328817438440882667495265262075348665208227214221073130193921",
-   "event_id": "1592497",
-   "game_ts": null,
-   "placed_ts": 1798387395.7804694,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798387327,
-   "end_ts": 1798390800,
-   "q": "Will the price of Solana be between $50 and $60 on December 27?",
-   "touched": null
-  },
-  {
-   "id": "7947617",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0242c8b2e13f0b33555cad93abaa13e314000b00000000000000000000000500",
-   "token": "1022622775302971328817438440882667495265262075348665208227214221073130194176",
-   "event_id": "1592497",
-   "game_ts": null,
-   "placed_ts": 1798387395.780498,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798387327,
-   "end_ts": 1798390800,
-   "q": "Will the price of Solana be between $60 and $70 on December 27?",
-   "touched": null
-  },
-  {
-   "id": "7947623",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01983fdcb59cac6043490a42901d489a4e000000000000000000000000000000",
-   "token": "721314362763671852468936637521187528188231107367279025241213603854233370624",
-   "event_id": "1592498",
-   "game_ts": null,
-   "placed_ts": 1798387395.780521,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798387327,
-   "end_ts": 1798390800,
-   "q": "Will the price of Solana be above $60 on December 27?",
-   "touched": null
-  },
-  {
-   "id": "8039314",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01e3d7d8653cb6cf30335c8ebb9280cb6e000000000000000000000000000000",
-   "token": "854876841762517497091311156651746069663617791524475866329634600008418328576",
-   "event_id": "1616907",
-   "game_ts": null,
-   "placed_ts": 1798387395.7856026,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798387327,
-   "end_ts": 1798390800,
-   "q": "Ethereum Up or Down on December 27?",
-   "touched": null
-  },
-  {
-   "id": "8039315",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01f18028fd06abb42bc938ca73dd577552000000000000000000000000000000",
-   "token": "879007519771866856331743149196486868136562938729115798090354411186656641024",
-   "event_id": "1616906",
-   "game_ts": null,
-   "placed_ts": 1798387395.7856224,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798387327,
-   "end_ts": 1798390800,
-   "q": "Bitcoin Up or Down on December 27?",
-   "touched": null
-  },
-  {
-   "id": "8039318",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01889b82c65f97d571fe994526ad0ebf7c000000000000000000000000000000",
-   "token": "693677345761104395240070318502715799570607354585126060511611402264592252928",
-   "event_id": "1616909",
-   "game_ts": null,
-   "placed_ts": 1798387395.7856374,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798387327,
-   "end_ts": 1798390800,
-   "q": "Solana Up or Down on December 27?",
-   "touched": null
-  },
-  {
    "id": "7908759",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -18179,7 +18093,7 @@
    "ts": 1798387327,
    "end_ts": 1798415940,
    "q": "Will there be 7 earthquakes of 5.5 or above magnitude worldwide?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8014229",
@@ -18197,7 +18111,7 @@
    "ts": 1798387327,
    "end_ts": 1798434000,
    "q": "Will Ethereum dip to $1,500 December 21-27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8065900",
@@ -18215,7 +18129,7 @@
    "ts": 1798387327,
    "end_ts": 1798434000,
    "q": "Will Ethereum dip to $1,500 on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8046860",
@@ -18233,7 +18147,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Seoul (Incheon) be 2°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8046933",
@@ -18251,7 +18165,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Munich be 11°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047151",
@@ -18269,7 +18183,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Shenzhen be 20°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047195",
@@ -18287,7 +18201,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Busan be 5°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047421",
@@ -18305,7 +18219,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in Hong Kong be 13°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047422",
@@ -18323,7 +18237,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in Hong Kong be 14°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047437",
@@ -18341,7 +18255,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in Shanghai be 0°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8050146",
@@ -18359,7 +18273,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050156",
@@ -18377,7 +18291,7 @@
    "ts": 1798387327,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Denver be between 42°F and 43°F on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7298991",
@@ -18395,7 +18309,7 @@
    "ts": 1798387327,
    "end_ts": 1798470000,
    "q": "Will \"Mr. Irrelevant\" score at least 45 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7351304",
@@ -18413,7 +18327,7 @@
    "ts": 1798387327,
    "end_ts": 1798470000,
    "q": "Will \"The Angry Birds Movie 3\" score at least 35 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8062324",
@@ -18431,7 +18345,7 @@
    "ts": 1798387327,
    "end_ts": 1798470000,
    "q": "Will \"The Angry Birds Movie 3\" score at least 15 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8062327",
@@ -18449,7 +18363,7 @@
    "ts": 1798387327,
    "end_ts": 1798470000,
    "q": "Will \"The Angry Birds Movie 3\" score at least 20 on the Rotten Tomatoes Tomatometer?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8065923",
@@ -18467,7 +18381,7 @@
    "ts": 1798390924,
    "end_ts": 1798434000,
    "q": "Will XRP reach $0.85 on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047023",
@@ -18485,7 +18399,7 @@
    "ts": 1798390924,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Milan be 13°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047024",
@@ -18503,7 +18417,7 @@
    "ts": 1798390924,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Milan be 14°C or higher on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047124",
@@ -18521,7 +18435,7 @@
    "ts": 1798390924,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Wuhan be 15°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047464",
@@ -18539,7 +18453,7 @@
    "ts": 1798390924,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in Warsaw be -4°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8048492",
@@ -18557,7 +18471,7 @@
    "ts": 1798390924,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Austin be between 60°F and 61°F on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8048530",
@@ -18575,7 +18489,7 @@
    "ts": 1798390924,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in Miami be between 68°F and 69°F on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7808460",
@@ -18593,7 +18507,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Manhattanville Valiants vs. Fairleigh Dickinson Knights",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966335",
@@ -18611,7 +18525,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,100 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966336",
@@ -18629,7 +18543,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,200 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966337",
@@ -18647,7 +18561,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be between $38,000 and $40,000 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966338",
@@ -18665,7 +18579,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,300 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966339",
@@ -18683,7 +18597,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966340",
@@ -18701,7 +18615,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be between $42,000 and $44,000 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966341",
@@ -18719,7 +18633,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,400 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966342",
@@ -18737,7 +18651,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966348",
@@ -18755,7 +18669,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,800 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966350",
@@ -18773,7 +18687,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,900 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966353",
@@ -18791,7 +18705,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be greater than $54,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966355",
@@ -18809,7 +18723,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be between $1,000 and $1,100 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966356",
@@ -18827,7 +18741,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $36,000 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966358",
@@ -18845,7 +18759,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $38,000 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966359",
@@ -18863,7 +18777,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be between $1,200 and $1,300 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966360",
@@ -18881,7 +18795,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $40,000 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966361",
@@ -18899,7 +18813,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be between $1,300 and $1,400 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966362",
@@ -18917,7 +18831,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $42,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966364",
@@ -18935,7 +18849,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $44,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966366",
@@ -18953,7 +18867,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $46,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966371",
@@ -18971,7 +18885,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be between $1,800 and $1,900 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966373",
@@ -18989,7 +18903,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be greater than $1,900 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966374",
@@ -19007,7 +18921,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $54,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966375",
@@ -19025,7 +18939,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be above $56,000 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966379",
@@ -19043,7 +18957,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $35 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966380",
@@ -19061,7 +18975,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be between $30 and $40 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966381",
@@ -19079,7 +18993,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $40 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966382",
@@ -19097,7 +19011,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be between $40 and $50 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966383",
@@ -19115,7 +19029,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $45 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966385",
@@ -19133,7 +19047,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $50 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966387",
@@ -19151,7 +19065,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $55 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966388",
@@ -19169,7 +19083,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be between $70 and $80 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966390",
@@ -19187,7 +19101,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be between $80 and $90 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966392",
@@ -19205,7 +19119,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be between $90 and $100 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966393",
@@ -19223,7 +19137,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $70 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966395",
@@ -19241,7 +19155,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $75 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966396",
@@ -19259,7 +19173,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $80 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966397",
@@ -19277,7 +19191,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $85 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966399",
@@ -19295,7 +19209,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $0.30 and $0.40 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966401",
@@ -19313,7 +19227,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $0.50 and $0.60 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966402",
@@ -19331,7 +19245,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $0.60 and $0.70 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966403",
@@ -19349,7 +19263,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $0.30 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966405",
@@ -19367,7 +19281,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $0.40 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966407",
@@ -19385,7 +19299,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $0.50 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966414",
@@ -19403,7 +19317,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $0.60 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966415",
@@ -19421,7 +19335,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $0.90 and $1.00 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966420",
@@ -19439,7 +19353,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $0.70 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966431",
@@ -19457,7 +19371,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $0.90 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966433",
@@ -19475,7 +19389,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be greater than $1.20 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966436",
@@ -19493,7 +19407,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $1.00 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966438",
@@ -19511,7 +19425,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $1.10 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966448",
@@ -19529,7 +19443,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $1.20 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7966450",
@@ -19547,7 +19461,7 @@
    "ts": 1798390924,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be above $1.30 on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8075609",
@@ -19565,7 +19479,7 @@
    "ts": 1798390924,
    "end_ts": 1798470000,
    "q": "Will the US national average gas price be less than $3.3200 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8046928",
@@ -21257,6 +21171,294 @@
    "ts": 1798430513,
    "end_ts": 1798498800,
    "q": "Syracuse Orange vs. Duke Blue Devils (W)",
+   "touched": null
+  },
+  {
+   "id": "8046960",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02464b34fe48758592e481e01a0d135962000b00000000000000000000000700",
+   "token": "1028824051373385679987618550202800977299201999525075846158055842586178881281",
+   "event_id": "1619336",
+   "game_ts": null,
+   "placed_ts": 1798434165.4383261,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798459200,
+   "q": "Will the highest temperature in Tokyo be 12°C on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8047000",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x025371853ea2933f82465dd9ef4aeabfdc000b00000000000000000000000400",
+   "token": "1052057493149474377411435158912360615783955636528784134294908745306670629889",
+   "event_id": "1619350",
+   "game_ts": null,
+   "placed_ts": 1798434165.4383798,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798459200,
+   "q": "Will the highest temperature in Singapore be 29°C on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8047132",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x020fe5ed7e7f2eb5af01767d7ba5e509f5000b00000000000000000000000300",
+   "token": "932715305880652275029083140215403584150976131232489330660584806363099562753",
+   "event_id": "1619402",
+   "game_ts": null,
+   "placed_ts": 1798434165.4384997,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798459200,
+   "q": "Will the highest temperature in Chengdu be 9°C on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8047340",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0290ea02537fae4fa45a30db6a99f19e92000b00000000000000000000000800",
+   "token": "1160666745853107531760022296573525928605897387708688476102020791173461837825",
+   "event_id": "1619460",
+   "game_ts": null,
+   "placed_ts": 1798434165.438612,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798459200,
+   "q": "Will the highest temperature in Guangzhou be 20°C on December 28?",
+   "touched": null
+  },
+  {
+   "id": "7808451",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x010ef46c9b02f747b99cfd95c259bde251000000000000000000000000000000",
+   "token": "478735661597646043648125463817187428572444175271623882379238302996322320385",
+   "event_id": "1558547",
+   "game_ts": 1798477200.0,
+   "placed_ts": 1798434165.444332,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798477200,
+   "q": "Cairn Highlanders vs. Drexel Dragons",
+   "touched": null
+  },
+  {
+   "id": "7808432",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01af96b7ed99e41a28f8d693e1b8d316c4000000000000000000000000000000",
+   "token": "762551305564062540034555518691498937555278617728681489190430240816496640001",
+   "event_id": "1558528",
+   "game_ts": 1798484400.0,
+   "placed_ts": 1798434165.4543052,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798484400,
+   "q": "Roberts Wesleyan Redhawks vs. St. Bonaventure Bonnies",
+   "touched": null
+  },
+  {
+   "id": "8022946",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x01a933b4ce49335af980ee34eb49c1dd45000000000000000000000000000000",
+   "token": "751266866109344812732340836622925871298688177540162105554374069523541131264",
+   "event_id": "1611820",
+   "game_ts": null,
+   "placed_ts": 1798434165.4617581,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798491600,
+   "q": "Will Apple (AAPL) close above $335 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "7029488",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x7e390782b077fe1cd1a5623bc2ef3536d6086a2749f6a204748e86f5f42a2d7e",
+   "token": "111057874063262824676866522619944032776502264161470469823837494195359928665921",
+   "event_id": "1383747",
+   "game_ts": null,
+   "placed_ts": 1798434165.4753764,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will the next Gemini Carbon model (4.1+) be released on December 28, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7518600",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001900",
+   "token": "1161297403051423488981722242737552176255246701156341893708792157761131518209",
+   "event_id": "1492178",
+   "game_ts": null,
+   "placed_ts": 1798434165.475419,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will the next Meta Muse Spark model be released on December 28, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8070101",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000100",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932689665",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.4757357,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Alexey Sarana win the 2026 FIDE World Rapid Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8070105",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000500",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932690689",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.4757931,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Maxime Vachier-Lagrave win the 2026 FIDE World Rapid Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8070106",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000600",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932690945",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.4758108,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Hans Niemann win the 2026 FIDE World Rapid Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8070108",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000800",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932691457",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.475839,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Nihal Sarin win the 2026 FIDE World Rapid Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8070109",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000900",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932691713",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.4758563,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Raunak Sadhwani win the 2026 FIDE World Rapid Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8070110",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000a00",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932691969",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.4758725,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Aldiyar Ansat win the 2026 FIDE World Rapid Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8070111",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x02b81b69ce9b83a6be50f16b6385934d78008000000000000000000000000b00",
+   "token": "1229914756789825830297616682472150908984182341696321146485474770881932692225",
+   "event_id": "1625078",
+   "game_ts": null,
+   "placed_ts": 1798434165.4758885,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798434124,
+   "end_ts": 1798520340,
+   "q": "Will Leon Livaic win the 2026 FIDE World Rapid Open Championship?",
    "touched": null
   }
  ],

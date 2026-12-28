@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 17.2 de 28 | corridas: 440
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 17.2 de 28 | corridas: 441
 - Dias efectivos (con datos para ver llenados): 12.5 de 17.2
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Capital inicial: $1,000.00 | valor actual: $653.95 | P&L: $-346.05 (-34.60%)
@@ -42,7 +42,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 14438 | sin dato: 0 | abiertas: 12 | abiertas mas de 7 dias despues de su fecha de fin: 7
+- Resueltas: 14438 | sin dato: 0 | abiertas: 12 | abiertas mas de 7 dias despues de su fecha de fin: 10
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
