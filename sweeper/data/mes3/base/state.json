@@ -318,7 +318,7 @@
    "vol_cons": 310.0,
    "t_opt": 1798432919,
    "fill_ts": 1798432919,
-   "mark": 0.981,
+   "mark": 0.983,
    "stuck": false,
    "disputed": false
   },
@@ -350,7 +350,9 @@
    "vol_cons": 117.0,
    "t_opt": 1798439455,
    "fill_ts": 1798439455,
-   "mark": 0.973
+   "mark": 0.971,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -1555,6 +1557,26 @@
    "placed": 0,
    "shadow_open": 306,
    "shadow_closed": 1
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T07:02:28Z",
+   "equity": 1006.59,
+   "cash": 403.17,
+   "orders": 9,
+   "positions": 3,
+   "closed": 6,
+   "scanned": 7673,
+   "candidates": 186,
+   "placed": 0,
+   "shadow_open": 308,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
@@ -7796,6 +7818,42 @@
    "ts": 1798440590,
    "end_ts": 1798520400,
    "q": "Will Solana dip to $35 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8068394",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01f301a579fa1effa024261de36d78a659000000000000000000000000000000",
+   "token": "881668048307641790338335229832177296517042941081858671471650384356080353280",
+   "event_id": "1624499",
+   "game_ts": null,
+   "placed_ts": 1798441348.7649436,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798441321,
+   "end_ts": 1798441500,
+   "q": "Bitcoin Up or Down - December 28, 2:00AM-2:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "8085136",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0103f17c9fc12c8c707dcd7ded7df22a76000000000000000000000000000000",
+   "token": "459280070504686350931993108069628781761200397297795146690211116319166693377",
+   "event_id": "1629304",
+   "game_ts": null,
+   "placed_ts": 1798441348.8142438,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798441321,
+   "end_ts": 1798520400,
+   "q": "Will Bitcoin dip to $45,000 on December 28?",
    "touched": null
   }
  ],

@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.7 de 28 | corridas: 49
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.7 de 28 | corridas: 50
 - Dias efectivos (con datos para ver llenados): 1.7 de 1.7
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 49 corridas
+- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 50 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,006.59 | P&L: $+6.59 (+0.66%)
 - Efectivo libre: $403.17 | en ordenes abiertas: $452.92 (9) | en posiciones: $150.96 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -30,12 +30,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.32 | 97.5c | 96.7c | deportes_previo |  | Sydney FC vs. Macarthur FC: O/U 6.5 |
-| $50.32 | 97.3c | 97.3c | deportes_previo |  | Spread: Macarthur FC (-2.5) |
-| $50.32 | 98.2c | 98.1c | deportes_previo |  | Spread: Arema FC (-3.5) |
+| $50.32 | 97.3c | 97.1c | deportes_previo |  | Spread: Macarthur FC (-2.5) |
+| $50.32 | 98.2c | 98.3c | deportes_previo |  | Spread: Arema FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 563 | sin dato: 0 | abiertas: 306 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 563 | sin dato: 0 | abiertas: 308 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 

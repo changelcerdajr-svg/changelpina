@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.3 de 28 | corridas: 443
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.3 de 28 | corridas: 444
 - Dias efectivos (con datos para ver llenados): 12.6 de 17.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 51 corridas
-- Capital inicial: $1,000.00 | valor actual: $956.53 | P&L: $-43.47 (-4.35%)
+- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 52 corridas
+- Capital inicial: $1,000.00 | valor actual: $956.66 | P&L: $-43.34 (-4.33%)
 - Efectivo libre: $201.92 | en ordenes abiertas: $413.83 (10) | en posiciones: $342.43 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 690 colocadas, 111 llenadas, 256 tocadas sin llenarse (sorteo 30%), 313 expiradas, 0 sin dato
@@ -37,13 +37,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.32 | 98.7c | 99.4c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
 | $50.36 | 99.4c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 28? |
-| $40.42 | 98.2c | 95.1c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
+| $40.42 | 98.2c | 95.4c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
 | $50.32 | 98.7c | 98.9c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
 | $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7630 | sin dato: 0 | abiertas: 590 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 7630 | sin dato: 0 | abiertas: 591 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
