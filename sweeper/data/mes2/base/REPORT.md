@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 17.3 de 28 | corridas: 445
-- Dias efectivos (con datos para ver llenados): 12.7 de 17.3
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 17.4 de 28 | corridas: 446
+- Dias efectivos (con datos para ver llenados): 12.7 de 17.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 61 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 53 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,037.91 | P&L: $+37.91 (+3.79%)
+- Escaner: 61 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 54 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,037.92 | P&L: $+37.92 (+3.79%)
 - Efectivo libre: $362.37 | en ordenes abiertas: $392.29 (8) | en posiciones: $281.96 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 669 colocadas, 124 llenadas, 298 tocadas sin llenarse (sorteo 30%), 239 expiradas, 0 sin dato
+- Ordenes virtuales: 670 colocadas, 124 llenadas, 299 tocadas sin llenarse (sorteo 30%), 239 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,11 +38,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $7.84 | 99.0c | 98.9c | deportes_previo |  | Sydney FC vs. Macarthur FC: O/U 7.5 |
 | $51.85 | 97.8c | 98.3c | deportes_previo |  | Spread: Arema FC (-3.5) |
 | $51.90 | 99.8c | 99.8c | cripto_cierre |  | Will the price of Bitcoin be between $40,000 and $42,000 on December 28? |
-| $7.88 | 99.4c | 99.4c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 28? |
+| $7.88 | 99.4c | 99.5c | cripto_cierre |  | Will the price of Bitcoin be between $42,000 and $44,000 on December 28? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6468 | sin dato: 0 | abiertas: 326 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 6472 | sin dato: 0 | abiertas: 338 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -54,10 +54,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | deportes_previo | tocadas | 2578 | 261 | 97.99c | 98.27% | +0.28 pts | -0.37 a +0.93 | 46 |
 | otros_cierre | todas | 787 | 61 | 98.89c | 99.87% | +0.98 pts | +0.70 a +1.27 | 1 |
 | otros_cierre | tocadas | 534 | 53 | 98.72c | 99.81% | +1.09 pts | +0.70 a +1.49 | 1 |
-| post_fin_95_97 | todas | 68 | 30 | 96.15c | 100.00% | +3.85 pts | +3.68 a +4.03 | 0 |
-| post_fin_95_97 | tocadas | 54 | 27 | 96.18c | 100.00% | +3.82 pts | +3.66 a +3.98 | 0 |
-| TOTAL | todas | 6468 | 495 | 98.43c | 99.08% | +0.65 pts | +0.34 a +0.95 | 61 |
-| TOTAL | tocadas | 4915 | 446 | 98.28c | 98.85% | +0.57 pts | +0.17 a +0.96 | 58 |
+| post_fin_95_97 | todas | 72 | 31 | 96.14c | 100.00% | +3.86 pts | +3.69 a +4.02 | 0 |
+| post_fin_95_97 | tocadas | 57 | 28 | 96.18c | 100.00% | +3.82 pts | +3.67 a +3.97 | 0 |
+| TOTAL | todas | 6472 | 495 | 98.43c | 99.08% | +0.65 pts | +0.34 a +0.95 | 61 |
+| TOTAL | tocadas | 4918 | 446 | 98.28c | 98.85% | +0.57 pts | +0.17 a +0.96 | 58 |
 
 Peores casos del registro sombra:
 
