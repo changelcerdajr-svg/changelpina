@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.2 de 28 | corridas: 442
-- Dias efectivos (con datos para ver llenados): 12.6 de 17.2
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.3 de 28 | corridas: 443
+- Dias efectivos (con datos para ver llenados): 12.6 de 17.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 50 corridas
-- Capital inicial: $1,000.00 | valor actual: $957.89 | P&L: $-42.11 (-4.21%)
-- Efectivo libre: $194.53 | en ordenes abiertas: $421.22 (10) | en posiciones: $342.43 (7)
+- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 51 corridas
+- Capital inicial: $1,000.00 | valor actual: $956.53 | P&L: $-43.47 (-4.35%)
+- Efectivo libre: $201.92 | en ordenes abiertas: $413.83 (10) | en posiciones: $342.43 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 687 colocadas, 111 llenadas, 255 tocadas sin llenarse (sorteo 30%), 311 expiradas, 0 sin dato
+- Ordenes virtuales: 690 colocadas, 111 llenadas, 256 tocadas sin llenarse (sorteo 30%), 313 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,28 +37,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.32 | 98.7c | 99.4c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
 | $50.36 | 99.4c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 28? |
-| $40.42 | 98.2c | 98.5c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
-| $50.32 | 98.7c | 98.8c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
+| $40.42 | 98.2c | 95.1c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
+| $50.32 | 98.7c | 98.9c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
 | $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7605 | sin dato: 0 | abiertas: 604 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 7630 | sin dato: 0 | abiertas: 590 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3821 | 45 | 99.02c | 99.24% | +0.22 pts | -0.04 a +0.49 | 29 |
-| clima_cierre | tocadas | 2096 | 42 | 98.77c | 98.71% | -0.06 pts | -0.50 a +0.38 | 27 |
+| clima_cierre | todas | 3846 | 45 | 99.02c | 99.25% | +0.23 pts | -0.04 a +0.49 | 29 |
+| clima_cierre | tocadas | 2108 | 42 | 98.77c | 98.72% | -0.05 pts | -0.50 a +0.39 | 27 |
 | cripto_cierre | todas | 2649 | 183 | 98.80c | 99.66% | +0.86 pts | +0.53 a +1.19 | 9 |
 | cripto_cierre | tocadas | 1867 | 130 | 98.68c | 99.52% | +0.84 pts | +0.37 a +1.30 | 9 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 778 | 61 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.25 | 0 |
 | otros_cierre | tocadas | 531 | 56 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 7605 | 423 | 98.90c | 99.47% | +0.57 pts | +0.37 a +0.77 | 40 |
-| TOTAL | tocadas | 4751 | 344 | 98.70c | 99.22% | +0.52 pts | +0.22 a +0.82 | 37 |
+| TOTAL | todas | 7630 | 423 | 98.90c | 99.48% | +0.57 pts | +0.37 a +0.78 | 40 |
+| TOTAL | tocadas | 4763 | 344 | 98.70c | 99.22% | +0.52 pts | +0.22 a +0.82 | 37 |
 
 Peores casos del registro sombra:
 

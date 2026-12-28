@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.7 de 28 | corridas: 48
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 1.7 de 28 | corridas: 49
 - Dias efectivos (con datos para ver llenados): 1.7 de 1.7
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 48 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,006.69 | P&L: $+6.69 (+0.67%)
-- Efectivo libre: $403.17 | en ordenes abiertas: $503.24 (10) | en posiciones: $100.64 (2)
+- Escaner: 56 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 49 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,006.59 | P&L: $+6.59 (+0.66%)
+- Efectivo libre: $403.17 | en ordenes abiertas: $452.92 (9) | en posiciones: $150.96 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 64 colocadas, 8 llenadas, 2 que solo se habrian llenado en la lectura optimista, 46 expiradas, 0 sin dato
+- Ordenes virtuales: 64 colocadas, 9 llenadas, 2 que solo se habrian llenado en la lectura optimista, 46 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,11 +30,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.32 | 97.5c | 96.7c | deportes_previo |  | Sydney FC vs. Macarthur FC: O/U 6.5 |
-| $50.32 | 98.2c | 98.3c | deportes_previo |  | Spread: Arema FC (-3.5) |
+| $50.32 | 97.3c | 97.3c | deportes_previo |  | Spread: Macarthur FC (-2.5) |
+| $50.32 | 98.2c | 98.1c | deportes_previo |  | Spread: Arema FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 562 | sin dato: 0 | abiertas: 297 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 563 | sin dato: 0 | abiertas: 306 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -47,10 +48,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | deportes_previo | optimista | 19 | 17 | 97.91c | 100.00% | +2.09 pts | +1.69 a +2.48 | 0 |
 | deportes_previo | conservadora | 17 | 17 | 97.77c | 100.00% | +2.23 pts | +1.82 a +2.64 | 0 |
 | otros_cierre | todas | 19 | 8 | 98.86c | 100.00% | +1.14 pts | +0.81 a +1.46 | 0 |
-| post_fin_95_97 | todas | 14 | 9 | 96.10c | 100.00% | +3.90 pts | +3.41 a +4.39 | 0 |
+| post_fin_95_97 | todas | 15 | 10 | 96.10c | 100.00% | +3.90 pts | +3.44 a +4.36 | 0 |
 | post_fin_95_97 | optimista | 5 | 4 | 96.48c | 100.00% | +3.52 pts | +3.25 a +3.79 | 0 |
 | post_fin_95_97 | conservadora | 5 | 4 | 96.48c | 100.00% | +3.52 pts | +3.25 a +3.79 | 0 |
-| TOTAL | todas | 562 | 173 | 98.63c | 98.93% | +0.30 pts | -1.16 a +1.77 | 6 |
+| TOTAL | todas | 563 | 174 | 98.62c | 98.93% | +0.31 pts | -1.15 a +1.77 | 6 |
 | TOTAL | optimista | 75 | 42 | 98.39c | 100.00% | +1.61 pts | +1.33 a +1.88 | 0 |
 | TOTAL | conservadora | 64 | 41 | 98.20c | 100.00% | +1.80 pts | +1.47 a +2.13 | 0 |
 
