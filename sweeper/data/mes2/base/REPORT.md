@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 17.7 de 28 | corridas: 456
-- Dias efectivos (con datos para ver llenados): 13.1 de 17.7
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 17.8 de 28 | corridas: 457
+- Dias efectivos (con datos para ver llenados): 13.1 de 17.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 69 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 64 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,041.55 | P&L: $+41.55 (+4.15%)
-- Efectivo libre: $365.03 | en ordenes abiertas: $508.12 (10) | en posiciones: $168.29 (4)
+- Escaner: 70 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 65 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,042.30 | P&L: $+42.30 (+4.23%)
+- Efectivo libre: $364.88 | en ordenes abiertas: $456.39 (9) | en posiciones: $220.16 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 693 colocadas, 128 llenadas, 312 tocadas sin llenarse (sorteo 30%), 243 expiradas, 0 sin dato
+- Ordenes virtuales: 695 colocadas, 129 llenadas, 314 tocadas sin llenarse (sorteo 30%), 243 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,18 +34,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $51.99 | 96.9c | 96.9c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
+| $51.99 | 96.9c | 98.3c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
+| $51.87 | 97.5c | 97.5c | deportes_previo |  | Spread: Gil Vicente FC (-3.5) |
 | $8.10 | 97.9c | 97.6c | deportes_previo |  | FC Porto vs. CD Nacional: Neither team to score first? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6632 | sin dato: 0 | abiertas: 394 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 6636 | sin dato: 0 | abiertas: 409 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2542 | 152 | 98.77c | 99.57% | +0.79 pts | +0.42 a +1.17 | 11 |
+| cripto_cierre | todas | 2546 | 154 | 98.78c | 99.57% | +0.79 pts | +0.42 a +1.16 | 11 |
 | cripto_cierre | tocadas | 1789 | 122 | 98.64c | 99.39% | +0.74 pts | +0.21 a +1.27 | 11 |
 | deportes_previo | todas | 3204 | 276 | 98.10c | 98.42% | +0.32 pts | -0.23 a +0.87 | 52 |
 | deportes_previo | tocadas | 2619 | 263 | 97.99c | 98.19% | +0.19 pts | -0.47 a +0.86 | 49 |
@@ -53,7 +54,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | otros_cierre | tocadas | 542 | 54 | 98.72c | 99.82% | +1.09 pts | +0.71 a +1.48 | 1 |
 | post_fin_95_97 | todas | 73 | 31 | 96.15c | 100.00% | +3.85 pts | +3.69 a +4.01 | 0 |
 | post_fin_95_97 | tocadas | 58 | 28 | 96.18c | 100.00% | +3.82 pts | +3.67 a +3.96 | 0 |
-| TOTAL | todas | 6632 | 503 | 98.44c | 99.06% | +0.62 pts | +0.32 a +0.93 | 64 |
+| TOTAL | todas | 6636 | 505 | 98.44c | 99.06% | +0.62 pts | +0.32 a +0.93 | 64 |
 | TOTAL | tocadas | 5008 | 452 | 98.28c | 98.81% | +0.53 pts | +0.13 a +0.93 | 61 |
 
 Peores casos del registro sombra:
