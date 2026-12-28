@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.4 de 28 | corridas: 66
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.4 de 28 | corridas: 67
 - Dias efectivos (con datos para ver llenados): 2.4 de 2.4
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 71 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 66 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,016.45 | P&L: $+16.45 (+1.65%)
+- Escaner: 73 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 67 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,016.56 | P&L: $+16.56 (+1.66%)
 - Efectivo libre: $205.57 | en ordenes abiertas: $706.49 (14) | en posiciones: $101.07 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 83 colocadas, 14 llenadas, 2 que solo se habrian llenado en la lectura optimista, 55 expiradas, 0 sin dato
@@ -30,31 +30,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.53 | 95.1c | 99.0c | post_fin_95_97 |  | Will the highest temperature in Seattle be 58°F or higher on December 28? |
-| $50.53 | 96.9c | 99.4c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
+| $50.53 | 96.9c | 99.6c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 763 | sin dato: 0 | abiertas: 479 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 780 | sin dato: 0 | abiertas: 471 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 382 | 110 | 99.04c | 99.48% | +0.44 pts | -0.30 a +1.17 | 2 |
-| cripto_cierre | optimista | 80 | 36 | 98.61c | 97.50% | -1.11 pts | -4.66 a +2.44 | 2 |
-| cripto_cierre | conservadora | 67 | 35 | 98.43c | 97.01% | -1.41 pts | -5.64 a +2.81 | 2 |
-| deportes_previo | todas | 319 | 108 | 98.08c | 97.18% | -0.90 pts | -3.80 a +1.99 | 9 |
-| deportes_previo | optimista | 26 | 23 | 98.13c | 100.00% | +1.87 pts | +1.55 a +2.19 | 0 |
-| deportes_previo | conservadora | 24 | 23 | 98.05c | 100.00% | +1.95 pts | +1.61 a +2.30 | 0 |
-| otros_cierre | todas | 43 | 14 | 99.16c | 100.00% | +0.84 pts | +0.54 a +1.14 | 0 |
-| otros_cierre | optimista | 1 | 1 | 98.30c | 100.00% | +1.70 pts | - | 0 |
-| otros_cierre | conservadora | 1 | 1 | 98.30c | 100.00% | +1.70 pts | - | 0 |
+| cripto_cierre | todas | 384 | 111 | 99.03c | 99.48% | +0.45 pts | -0.28 a +1.18 | 2 |
+| cripto_cierre | optimista | 82 | 37 | 98.57c | 97.56% | -1.01 pts | -4.48 a +2.45 | 2 |
+| cripto_cierre | conservadora | 69 | 36 | 98.39c | 97.10% | -1.29 pts | -5.39 a +2.81 | 2 |
+| deportes_previo | todas | 324 | 113 | 98.09c | 97.22% | -0.87 pts | -3.72 a +1.98 | 9 |
+| deportes_previo | optimista | 27 | 24 | 98.16c | 100.00% | +1.84 pts | +1.53 a +2.15 | 0 |
+| deportes_previo | conservadora | 25 | 24 | 98.08c | 100.00% | +1.92 pts | +1.58 a +2.26 | 0 |
+| otros_cierre | todas | 53 | 16 | 99.12c | 100.00% | +0.88 pts | +0.62 a +1.13 | 0 |
+| otros_cierre | optimista | 5 | 3 | 98.28c | 100.00% | +1.72 pts | +1.22 a +2.22 | 0 |
+| otros_cierre | conservadora | 5 | 3 | 98.28c | 100.00% | +1.72 pts | +1.22 a +2.22 | 0 |
 | post_fin_95_97 | todas | 19 | 13 | 96.11c | 100.00% | +3.89 pts | +3.52 a +4.26 | 0 |
 | post_fin_95_97 | optimista | 6 | 5 | 96.32c | 100.00% | +3.68 pts | +3.27 a +4.09 | 0 |
 | post_fin_95_97 | conservadora | 5 | 4 | 96.48c | 100.00% | +3.52 pts | +3.25 a +3.79 | 0 |
-| TOTAL | todas | 763 | 244 | 98.57c | 98.56% | -0.02 pts | -1.28 a +1.25 | 11 |
-| TOTAL | optimista | 113 | 65 | 98.38c | 98.23% | -0.15 pts | -2.61 a +2.32 | 2 |
-| TOTAL | conservadora | 97 | 63 | 98.23c | 97.94% | -0.29 pts | -3.16 a +2.57 | 2 |
+| TOTAL | todas | 780 | 252 | 98.58c | 98.59% | +0.01 pts | -1.23 a +1.25 | 11 |
+| TOTAL | optimista | 120 | 69 | 98.36c | 98.33% | -0.02 pts | -2.34 a +2.30 | 2 |
+| TOTAL | conservadora | 104 | 67 | 98.22c | 98.08% | -0.14 pts | -2.82 a +2.53 | 2 |
 
 Peores casos del registro sombra:
 
@@ -73,5 +73,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (2.4 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: -0.15 pts (IC95 -2.61 a +2.32; n=113, 65 eventos, 2 perdidas)
-- Conservadora: -0.29 pts (IC95 -3.16 a +2.57; n=97, 63 eventos, 2 perdidas)
+- Optimista: -0.02 pts (IC95 -2.34 a +2.30; n=120, 69 eventos, 2 perdidas)
+- Conservadora: -0.14 pts (IC95 -2.82 a +2.53; n=104, 67 eventos, 2 perdidas)
