@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.4 de 28 | corridas: 446
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.4 de 28 | corridas: 447
 - Dias efectivos (con datos para ver llenados): 12.7 de 17.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 54 corridas
-- Capital inicial: $1,000.00 | valor actual: $954.40 | P&L: $-45.60 (-4.56%)
+- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 55 corridas
+- Capital inicial: $1,000.00 | valor actual: $952.38 | P&L: $-47.62 (-4.76%)
 - Efectivo libre: $200.12 | en ordenes abiertas: $415.63 (10) | en posiciones: $342.43 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 692 colocadas, 111 llenadas, 258 tocadas sin llenarse (sorteo 30%), 313 expiradas, 0 sin dato
@@ -37,28 +37,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
 | $50.36 | 99.4c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 28? |
-| $40.42 | 98.2c | 89.8c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
+| $40.42 | 98.2c | 85.0c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
 | $50.32 | 98.7c | 98.8c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
 | $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7670 | sin dato: 0 | abiertas: 572 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 7691 | sin dato: 0 | abiertas: 552 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3880 | 45 | 99.02c | 99.25% | +0.24 pts | -0.03 a +0.50 | 29 |
-| clima_cierre | tocadas | 2135 | 42 | 98.77c | 98.74% | -0.04 pts | -0.49 a +0.41 | 27 |
+| clima_cierre | todas | 3901 | 45 | 99.02c | 99.26% | +0.24 pts | -0.03 a +0.51 | 29 |
+| clima_cierre | tocadas | 2150 | 42 | 98.77c | 98.74% | -0.03 pts | -0.48 a +0.42 | 27 |
 | cripto_cierre | todas | 2654 | 185 | 98.80c | 99.59% | +0.78 pts | +0.42 a +1.14 | 11 |
 | cripto_cierre | tocadas | 1869 | 131 | 98.68c | 99.41% | +0.73 pts | +0.22 a +1.25 | 11 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
 | otros_cierre | todas | 779 | 61 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.24 | 0 |
 | otros_cierre | tocadas | 531 | 56 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 7670 | 425 | 98.90c | 99.45% | +0.55 pts | +0.35 a +0.76 | 42 |
-| TOTAL | tocadas | 4792 | 345 | 98.70c | 99.19% | +0.48 pts | +0.18 a +0.79 | 39 |
+| TOTAL | todas | 7691 | 425 | 98.90c | 99.45% | +0.55 pts | +0.35 a +0.76 | 42 |
+| TOTAL | tocadas | 4807 | 345 | 98.70c | 99.19% | +0.49 pts | +0.18 a +0.79 | 39 |
 
 Peores casos del registro sombra:
 

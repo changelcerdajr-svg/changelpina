@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 362.3722,
+ "cash": 418.6359,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -260,35 +260,6 @@
    "disputed": false
   },
   {
-   "oid": "8033393-1798383669",
-   "id": "8033393",
-   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 27?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1615554",
-   "side": 1,
-   "condition_id": "0x025ba9244217b967ec3a69e091ba1e6719000b00000000000000000000000300",
-   "token": "1066576152712424210643173461552890294940126752841343200880756213971815498497",
-   "event_id": "1615554",
-   "game_ts": null,
-   "placed_ts": 1798383755.3548107,
-   "px": 0.965,
-   "tick": 0.001,
-   "mid": 0.965,
-   "bid": 0.958,
-   "ask": 0.972,
-   "shares": 56.2637,
-   "cost": 54.2945,
-   "ts": 1798383669.992661,
-   "end_ts": 1798372800.0,
-   "hours": -3.02,
-   "liq": 1009,
-   "fill_ts": 1798387267.17818,
-   "mark": 0.981,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "8029022-1798419669",
    "id": "8029022",
    "q": "Spread: Arema FC (-3.5)",
@@ -371,7 +342,7 @@
    "hours": 10.98,
    "liq": 20613,
    "fill_ts": 1798444878.584332,
-   "mark": 0.998,
+   "mark": 0.9985,
    "stuck": false,
    "disputed": false
   },
@@ -400,7 +371,7 @@
    "hours": 9.98,
    "liq": 23298,
    "fill_ts": 1798444878.584332,
-   "mark": 0.995,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   }
@@ -3933,6 +3904,40 @@
    "result": 1.0,
    "closed_ts": "2026-12-28T06:01:14Z",
    "days": 0.29
+  },
+  {
+   "oid": "8033393-1798383669",
+   "id": "8033393",
+   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 27?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1615554",
+   "side": 1,
+   "condition_id": "0x025ba9244217b967ec3a69e091ba1e6719000b00000000000000000000000300",
+   "token": "1066576152712424210643173461552890294940126752841343200880756213971815498497",
+   "event_id": "1615554",
+   "game_ts": null,
+   "placed_ts": 1798383755.3548107,
+   "px": 0.965,
+   "tick": 0.001,
+   "mid": 0.965,
+   "bid": 0.958,
+   "ask": 0.972,
+   "shares": 56.2637,
+   "cost": 54.2945,
+   "ts": 1798383669.992661,
+   "end_ts": 1798372800.0,
+   "hours": -3.02,
+   "liq": 1009,
+   "fill_ts": 1798387267.17818,
+   "mark": 0.981,
+   "stuck": false,
+   "disputed": false,
+   "payout": 56.2637,
+   "pnl": 1.9692,
+   "result": 1.0,
+   "closed_ts": "2026-12-28T10:01:10Z",
+   "days": 0.75
   }
  ],
  "runs": [
@@ -10111,6 +10116,26 @@
    "placed": 1,
    "shadow_open": 338,
    "shadow_closed": 4
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T10:01:42Z",
+   "equity": 1039.03,
+   "cash": 418.64,
+   "orders": 8,
+   "positions": 6,
+   "closed": 118,
+   "scanned": 7947,
+   "candidates": 159,
+   "placed": 0,
+   "shadow_open": 339,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -11376,24 +11401,6 @@
    "ts": 1798382389,
    "end_ts": 1798488000,
    "q": "Georgia Southern Eagles vs. Georgia Bulldogs (W)",
-   "touched": 1
-  },
-  {
-   "id": "8033393",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x025ba9244217b967ec3a69e091ba1e6719000b00000000000000000000000300",
-   "token": "1066576152712424210643173461552890294940126752841343200880756213971815498497",
-   "event_id": "1615554",
-   "game_ts": null,
-   "placed_ts": 1798383755.3786576,
-   "shares": 51.8135,
-   "px": 0.965,
-   "tick": 0.001,
-   "ts": 1798383669,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 27?",
    "touched": 1
   },
   {
@@ -16038,6 +16045,42 @@
    "ts": 1798448472,
    "end_ts": 1798556400,
    "q": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8035728",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018c392838946b26f81e402f8f6cfc269d000000000000000000000000000000",
+   "token": "700065921550418131720989863402634071033660857026709794681836506850927837185",
+   "event_id": "1616245",
+   "game_ts": 1798480800.0,
+   "placed_ts": 1798452102.146792,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798452069,
+   "end_ts": 1798480800,
+   "q": "Spread: Montakhab Suez Petrojet (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8083610",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x0141538436b69b40867ce297cd1ea982d5000000000000000000000000000000",
+   "token": "567734317215588738364254701921619707152971660020599144911180604410993573888",
+   "event_id": "1628470",
+   "game_ts": 1798511400.0,
+   "placed_ts": 1798452102.163335,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798452069,
+   "end_ts": 1798511400,
+   "q": "Los Angeles Kings vs. Vancouver Canucks: O/U 2.5",
    "touched": null
   }
  ],
