@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 405.5169,
+ "cash": 406.2256,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -279,7 +279,10 @@
    "ts": 1798455731.976769,
    "end_ts": 1798480800.0,
    "hours": 6.96,
-   "liq": 4488
+   "liq": 4488,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   },
   {
    "oid": "7961315-1798455731",
@@ -304,43 +307,38 @@
    "ts": 1798455731.976769,
    "end_ts": 1798480800.0,
    "hours": 6.96,
-   "liq": 7385
-  }
- ],
- "positions": [
+   "liq": 7385,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
+  },
   {
-   "oid": "8029022-1798423327",
-   "id": "8029022",
-   "q": "Spread: Arema FC (-3.5)",
+   "oid": "7961270-1798459330",
+   "id": "7961270",
+   "q": "Spread: FC Arouca (-2.5)",
    "cat": "deportes",
    "rule": "deportes_previo",
-   "event": "1613568",
+   "event": "1596157",
    "side": 1,
-   "condition_id": "0x018ebed094165e6580a272126b3ca1ca66000000000000000000000000000000",
-   "token": "704522086852015068956118247740665818533693055159067639717004043121160355841",
-   "event_id": "1613568",
-   "game_ts": 1798446600.0,
-   "placed_ts": 1798423355.444841,
-   "px": 0.982,
+   "condition_id": "0x011ee43ad0c54d940f5d6749aa4d593ac4000000000000000000000000000000",
+   "token": "506893444356715291666640515135143006500707531855867633448540127818925735937",
+   "event_id": "1596157",
+   "game_ts": 1798483500.0,
+   "placed_ts": 1798459358.0811162,
+   "px": 0.975,
    "tick": 0.001,
-   "mid": 0.982,
-   "bid": 0.98,
-   "ask": 0.984,
-   "shares": 51.2418,
-   "cost": 50.3194,
-   "ts": 1798423327.265022,
-   "end_ts": 1798446600.0,
-   "hours": 6.46,
-   "liq": 6697,
-   "vol_opt": 310.0,
-   "vol_cons": 310.0,
-   "t_opt": 1798432919,
-   "fill_ts": 1798432919,
-   "mark": 0.983,
-   "stuck": false,
-   "disputed": false
+   "mid": 0.975,
+   "bid": 0.971,
+   "ask": 0.979,
+   "shares": 51.8288,
+   "cost": 50.5331,
+   "ts": 1798459330.931184,
+   "end_ts": 1798483500.0,
+   "hours": 6.71,
+   "liq": 6668
   }
  ],
+ "positions": [],
  "closed": [
   {
    "oid": "7949334-1798290695",
@@ -635,6 +633,43 @@
    "result": 1.0,
    "closed_ts": "2026-12-28T11:02:13Z",
    "days": 0.19
+  },
+  {
+   "oid": "8029022-1798423327",
+   "id": "8029022",
+   "q": "Spread: Arema FC (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1613568",
+   "side": 1,
+   "condition_id": "0x018ebed094165e6580a272126b3ca1ca66000000000000000000000000000000",
+   "token": "704522086852015068956118247740665818533693055159067639717004043121160355841",
+   "event_id": "1613568",
+   "game_ts": 1798446600.0,
+   "placed_ts": 1798423355.444841,
+   "px": 0.982,
+   "tick": 0.001,
+   "mid": 0.982,
+   "bid": 0.98,
+   "ask": 0.984,
+   "shares": 51.2418,
+   "cost": 50.3194,
+   "ts": 1798423327.265022,
+   "end_ts": 1798446600.0,
+   "hours": 6.46,
+   "liq": 6697,
+   "vol_opt": 310.0,
+   "vol_cons": 310.0,
+   "t_opt": 1798432919,
+   "fill_ts": 1798432919,
+   "mark": 0.983,
+   "stuck": false,
+   "disputed": false,
+   "payout": 51.2418,
+   "pnl": 0.9224,
+   "result": 1.0,
+   "closed_ts": "2026-12-28T12:02:11Z",
+   "days": 0.31
   }
  ],
  "runs": [
@@ -1717,11 +1752,31 @@
    "placed": 2,
    "shadow_open": 335,
    "shadow_closed": 6
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T12:02:38Z",
+   "equity": 1010.66,
+   "cash": 406.23,
+   "orders": 12,
+   "positions": 0,
+   "closed": 9,
+   "scanned": 8578,
+   "candidates": 140,
+   "placed": 1,
+   "shadow_open": 338,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 66,
+  "placed": 67,
   "filled": 9,
   "expired": 46,
   "touched_not_filled": 0,
@@ -2712,28 +2767,6 @@
    "ts": 1798365783,
    "end_ts": 1798470000,
    "q": "Carlisle United FC vs. Hartlepool United FC: Carlisle United FC O/U 5.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8029022",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x018ebed094165e6580a272126b3ca1ca66000000000000000000000000000000",
-   "token": "704522086852015068956118247740665818533693055159067639717004043121160355841",
-   "event_id": "1613568",
-   "game_ts": 1798446600.0,
-   "placed_ts": 1798369493.230538,
-   "shares": 50.8647,
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798369428,
-   "end_ts": 1798446600,
-   "q": "Spread: Arema FC (-3.5)",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -5865,24 +5898,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8063350",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0192ca574bd53afabf53842f7cd61c3acf000000000000000000000000000000",
-   "token": "711669026304462005675659294178915815436951939494709590450795172750631632896",
-   "event_id": "1622930",
-   "game_ts": null,
-   "placed_ts": 1798412666.7181473,
-   "shares": 51.1771,
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798412604,
-   "end_ts": 1798412700,
-   "q": "Solana Up or Down - December 27, 6:00PM-6:05PM ET",
-   "touched": null
-  },
-  {
    "id": "7966391",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -5898,7 +5913,11 @@
    "ts": 1798412604,
    "end_ts": 1798477200,
    "q": "Will the price of Solana be above $65 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7952832",
@@ -5916,7 +5935,11 @@
    "ts": 1798412604,
    "end_ts": 1798490700,
    "q": "FC Porto vs. CD Nacional: Neither team to score first?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7961224",
@@ -5934,7 +5957,11 @@
    "ts": 1798412604,
    "end_ts": 1798490700,
    "q": "FC Porto vs. CD Nacional: CD Nacional O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7808439",
@@ -5952,7 +5979,11 @@
    "ts": 1798412604,
    "end_ts": 1798504200,
    "q": "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070101",
@@ -5970,7 +6001,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Alexey Sarana win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070105",
@@ -5988,7 +6023,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Maxime Vachier-Lagrave win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070106",
@@ -6006,7 +6045,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Hans Niemann win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070108",
@@ -6024,7 +6067,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Nihal Sarin win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070109",
@@ -6042,7 +6089,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Raunak Sadhwani win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070110",
@@ -6060,7 +6111,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Aldiyar Ansat win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070111",
@@ -6078,25 +6133,11 @@
    "ts": 1798412604,
    "end_ts": 1798520340,
    "q": "Will Leon Livaic win the 2026 FIDE World Rapid Open Championship?",
-   "touched": null
-  },
-  {
-   "id": "8065886",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x014cc46d4d89d14e6056bfe9e5e6574966000000000000000000000000000000",
-   "token": "587948914590322598938291890641078935438192330220406599962287244517341921281",
-   "event_id": "1623998",
-   "game_ts": null,
-   "placed_ts": 1798416116.7857065,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798416064,
-   "end_ts": 1798434000,
-   "q": "Will Ethereum reach $1,650 on December 27?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7966346",
@@ -6114,7 +6155,11 @@
    "ts": 1798416064,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be above $1,700 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7966351",
@@ -6132,7 +6177,11 @@
    "ts": 1798416064,
    "end_ts": 1798477200,
    "q": "Will the price of Bitcoin be between $52,000 and $54,000 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7966369",
@@ -6150,7 +6199,11 @@
    "ts": 1798416064,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be between $1,700 and $1,800 on December 28?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8064599",
@@ -6223,28 +6276,6 @@
    "end_ts": 1798433940,
    "q": "Will there be exactly 3 Codex weekly usage limit resets in the week of December 21?",
    "touched": null
-  },
-  {
-   "id": "8029035",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x015bc263aed39e0b3428513276a4684e46000000000000000000000000000000",
-   "token": "614437557715489861919160269610948688346856083643237866680813315849575202817",
-   "event_id": "1613568",
-   "game_ts": 1798446600.0,
-   "placed_ts": 1798423355.4706662,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798423327,
-   "end_ts": 1798446600,
-   "q": "Arema FC vs. Persita Tangerang: O/U 7.5",
-   "touched": "ok",
-   "vol_opt": 288.24,
-   "vol_cons": 288.24,
-   "llena_opt": 1,
-   "llena_cons": 1
   },
   {
    "id": "7966372",
@@ -8512,6 +8543,132 @@
    "ts": 1798455731,
    "end_ts": 1798556400,
    "q": "Tala'ea El Gaish SC vs. Ceramica Cleopatra Club: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "7966370",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01ae7166809159c7313569de0f6b7002a7000000000000000000000000000000",
+   "token": "760526898646219786408047622436432418714422422285378027076900352535337893889",
+   "event_id": "1597569",
+   "game_ts": null,
+   "placed_ts": 1798459358.0954819,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798477200,
+   "q": "Will the price of Bitcoin be above $50,000 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8057225",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01c961e794a9de7873088e6b3131127520000000000000000000000000000000",
+   "token": "808124821403139665916670354187116039122083699808721097179534011834570899457",
+   "event_id": "1621504",
+   "game_ts": null,
+   "placed_ts": 1798459358.0963233,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798477200,
+   "q": "Bitcoin Up or Down on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8057226",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01306a70ec664f2aa426d0ce2e391d1303000000000000000000000000000000",
+   "token": "537856137215203772586389787822962470433386434632376316381978694796261195777",
+   "event_id": "1621505",
+   "game_ts": null,
+   "placed_ts": 1798459358.0963416,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798477200,
+   "q": "Ethereum Up or Down on December 28?",
+   "touched": null
+  },
+  {
+   "id": "7808458",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0195cc1992d5b634d75b5a8747f5c302e8000000000000000000000000000000",
+   "token": "716981706952168102960450500329092769438707150247168434393891244659009650689",
+   "event_id": "1558554",
+   "game_ts": 1798488000.0,
+   "placed_ts": 1798459358.1001558,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798488000,
+   "q": "College of Biblical Studies Ambassadors vs. Grambling State Tigers",
+   "touched": null
+  },
+  {
+   "id": "8080561",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01156ae74f1a68e27176af1cac2ede01bc000000000000000000000000000000",
+   "token": "490154458134587735256154390373518215096246881416873915104305243342914977793",
+   "event_id": "1558647",
+   "game_ts": 1798515000.0,
+   "placed_ts": 1798459358.1184626,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798515000,
+   "q": "Spread: Nuggets (-30.5)",
+   "touched": null
+  },
+  {
+   "id": "8018653",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b2087ef21db55a8d1ded8a92f3efa972000000000000000000000000000000",
+   "token": "766870262535669100546826171270937274265534316981711515383636254632125136897",
+   "event_id": "1609799",
+   "game_ts": 1798567200.0,
+   "placed_ts": 1798459358.1347964,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798567200,
+   "q": "FC Penafiel vs. Amarante FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8053185",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018038708e97aa6558df353931ce96a2db000000000000000000000000000000",
+   "token": "678858805201083604611667722300713364020079820810686755694213981739562303489",
+   "event_id": "1620832",
+   "game_ts": 1798567200.0,
+   "placed_ts": 1798459358.135338,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798459330,
+   "end_ts": 1798567200,
+   "q": "Modern SC vs. El Masry SC: 1st Half O/U 3.5",
    "touched": null
   }
  ],
