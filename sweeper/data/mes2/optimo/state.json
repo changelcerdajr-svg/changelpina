@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 201.9183,
+ "cash": 199.8878,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -154,31 +154,6 @@
    "liq": 26530
   },
   {
-   "oid": "7966338-1798437699",
-   "id": "7966338",
-   "q": "Will the price of Ethereum be above $1,300 on December 28?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1597566",
-   "side": 0,
-   "condition_id": "0x011c3274ab09cc86d7872fe78013dccd7b000000000000000000000000000000",
-   "token": "502132799080646989619890438978603099181911444930995514244727832660825604096",
-   "event_id": "1597566",
-   "game_ts": null,
-   "placed_ts": 1798437726.6102562,
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 5.1953,
-   "cost": 5.1849,
-   "ts": 1798437699.420344,
-   "end_ts": 1798477200.0,
-   "hours": 10.97,
-   "liq": 22256
-  },
-  {
    "oid": "8068134-1798440563",
    "id": "8068134",
    "q": "Ethereum Up or Down - December 28, 1:45AM-1:50AM ET",
@@ -252,6 +227,31 @@
    "end_ts": 1798477200.0,
    "hours": 10.18,
    "liq": 21731
+  },
+  {
+   "oid": "7966338-1798444903",
+   "id": "7966338",
+   "q": "Will the price of Ethereum be above $1,300 on December 28?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1597566",
+   "side": 0,
+   "condition_id": "0x011c3274ab09cc86d7872fe78013dccd7b000000000000000000000000000000",
+   "token": "502132799080646989619890438978603099181911444930995514244727832660825604096",
+   "event_id": "1597566",
+   "game_ts": null,
+   "placed_ts": 1798444928.4649706,
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 7.2298,
+   "cost": 7.2154,
+   "ts": 1798444903.538699,
+   "end_ts": 1798477200.0,
+   "hours": 8.97,
+   "liq": 19254
   }
  ],
  "positions": [
@@ -309,7 +309,7 @@
    "hours": 9.95,
    "liq": 2866,
    "fill_ts": 1798401134.263253,
-   "mark": 0.9935,
+   "mark": 0.9945,
    "stuck": false,
    "disputed": false
   },
@@ -425,7 +425,7 @@
    "hours": 12.0,
    "liq": 1747,
    "fill_ts": 1798419724.444445,
-   "mark": 0.954,
+   "mark": 0.927,
    "stuck": false,
    "disputed": false
   },
@@ -454,7 +454,7 @@
    "hours": 23.97,
    "liq": 7133,
    "fill_ts": 1798430513.79673,
-   "mark": 0.9885,
+   "mark": 0.988,
    "stuck": false,
    "disputed": false
   }
@@ -9719,14 +9719,34 @@
    "placed": 0,
    "shadow_open": 591,
    "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 0,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-28T08:02:08Z",
+   "equity": 955.57,
+   "cash": 199.89,
+   "orders": 10,
+   "positions": 7,
+   "closed": 104,
+   "scanned": 7614,
+   "candidates": 107,
+   "placed": 1,
+   "shadow_open": 567,
+   "shadow_closed": 30
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 690,
+  "placed": 691,
   "filled": 111,
   "expired": 313,
-  "touched_not_filled": 256
+  "touched_not_filled": 257
  },
  "shadow": [
   {
@@ -10172,162 +10192,6 @@
    "touched": 0
   },
   {
-   "id": "8032590",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1226886012990088962149298205507542336246955970229686788400514173090985410817",
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Dallas be between 52°F and 53°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032595",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1226886012990088962149298205507542336246955970229686788400514173090985412097",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Dallas be between 62°F and 63°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032622",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005606913",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be 33°F or below on December 27?",
-   "touched": 0
-  },
-  {
-   "id": "8032623",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005607169",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be between 34°F and 35°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032624",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005607425",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be between 36°F and 37°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032625",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005607681",
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be between 38°F and 39°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032632",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005609473",
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be 52°F or higher on December 27?",
-   "touched": 0
-  },
-  {
-   "id": "8032636",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1000311080724596586369970890909078654880298372412903420786988447233256456961",
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Austin be between 60°F and 61°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032639",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1000311080724596586369970890909078654880298372412903420786988447233256457729",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Austin be between 66°F and 67°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032647",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957838076296967235878512911445946471058850469472926552528737124120180818689",
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Houston be between 58°F and 59°F on December 27?",
-   "touched": 0
-  },
-  {
-   "id": "8032648",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957838076296967235878512911445946471058850469472926552528737124120180818945",
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Houston be between 60°F and 61°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032651",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "957838076296967235878512911445946471058850469472926552528737124120180819713",
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Houston be between 66°F and 67°F on December 27?",
-   "touched": 1
-  },
-  {
    "id": "8033368",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10497,76 +10361,6 @@
    "touched": 1
   },
   {
-   "id": "8033412",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960497665",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 12°C or below on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8033413",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960497921",
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 13°C on December 27?",
-   "touched": 0
-  },
-  {
-   "id": "8033414",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960498177",
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 14°C on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8033415",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960498433",
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798286506,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 15°C on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032591",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02b6649374ac2aad7c0dc9dd40fd3637d2000b00000000000000000000000200",
-   "token": "1226886012990088962149298205507542336246955970229686788400514173090985411073",
-   "event_id": "1615041",
-   "game_ts": null,
-   "placed_ts": 1798290196.976651,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798290130,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Dallas be between 54°F and 55°F on December 27?",
-   "touched": 1
-  },
-  {
    "id": "8033370",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10618,42 +10412,6 @@
    "ts": 1798290130,
    "end_ts": 1798372800,
    "q": "Will the highest temperature in Seattle be between 54°F and 55°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032626",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02e92f18e064aefc15caf1ef7404a549f4000b00000000000000000000000400",
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005607937",
-   "event_id": "1615044",
-   "game_ts": null,
-   "placed_ts": 1798290695.1439707,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798290616,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be between 40°F and 41°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032631",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02e92f18e064aefc15caf1ef7404a549f4000b00000000000000000000000900",
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005609217",
-   "event_id": "1615044",
-   "game_ts": null,
-   "placed_ts": 1798290695.1440246,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798290616,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be between 50°F and 51°F on December 27?",
    "touched": 1
   },
   {
@@ -10837,42 +10595,6 @@
    "touched": 0
   },
   {
-   "id": "8032596",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02b6649374ac2aad7c0dc9dd40fd3637d2000b00000000000000000000000700",
-   "token": "1226886012990088962149298205507542336246955970229686788400514173090985412353",
-   "event_id": "1615041",
-   "game_ts": null,
-   "placed_ts": 1798293915.6151206,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798293789,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Dallas be between 64°F and 65°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032640",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x023627f021dac770161a6bb776ca21ca15000b00000000000000000000000700",
-   "token": "1000311080724596586369970890909078654880298372412903420786988447233256457985",
-   "event_id": "1615045",
-   "game_ts": null,
-   "placed_ts": 1798293915.6153445,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798293789,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Austin be between 68°F and 69°F on December 27?",
-   "touched": 0
-  },
-  {
    "id": "8033391",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -10963,42 +10685,6 @@
    "touched": 0
   },
   {
-   "id": "8032592",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02b6649374ac2aad7c0dc9dd40fd3637d2000b00000000000000000000000300",
-   "token": "1226886012990088962149298205507542336246955970229686788400514173090985411329",
-   "event_id": "1615041",
-   "game_ts": null,
-   "placed_ts": 1798308158.7988617,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798308113,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Dallas be between 56°F and 57°F on December 27?",
-   "touched": 1
-  },
-  {
-   "id": "8032630",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02e92f18e064aefc15caf1ef7404a549f4000b00000000000000000000000800",
-   "token": "1316626116008287630926456273426997745493890049878571054172988933445005608961",
-   "event_id": "1615044",
-   "game_ts": null,
-   "placed_ts": 1798308158.798959,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798308113,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Chicago be between 48°F and 49°F on December 27?",
-   "touched": 1
-  },
-  {
    "id": "7575414",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -11032,42 +10718,6 @@
    "ts": 1798315327,
    "end_ts": 1798372800,
    "q": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
-   "touched": 1
-  },
-  {
-   "id": "8033416",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x025a0a5bbb30ffcb50f14f4d5af467d2a3000b00000000000000000000000400",
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960498689",
-   "event_id": "1615556",
-   "game_ts": null,
-   "placed_ts": 1798315386.2849061,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798315327,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 16°C on December 27?",
-   "touched": 0
-  },
-  {
-   "id": "8033417",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x025a0a5bbb30ffcb50f14f4d5af467d2a3000b00000000000000000000000500",
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960498945",
-   "event_id": "1615556",
-   "game_ts": null,
-   "placed_ts": 1798318771.283099,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798318698,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 17°C on December 27?",
    "touched": 1
   },
   {
@@ -11179,24 +10829,6 @@
    "touched": 1
   },
   {
-   "id": "8033421",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x025a0a5bbb30ffcb50f14f4d5af467d2a3000b00000000000000000000000900",
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960499969",
-   "event_id": "1615556",
-   "game_ts": null,
-   "placed_ts": 1798332928.2390535,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798332870,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 21°C on December 27?",
-   "touched": 1
-  },
-  {
    "id": "7908760",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -11233,24 +10865,6 @@
    "touched": 1
   },
   {
-   "id": "8033422",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x025a0a5bbb30ffcb50f14f4d5af467d2a3000b00000000000000000000000a00",
-   "token": "1063713423528757624900934645593850941336768765506170850332892294732960500225",
-   "event_id": "1615556",
-   "game_ts": null,
-   "placed_ts": 1798336955.108153,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798336912,
-   "end_ts": 1798372800,
-   "q": "Will the highest temperature in Mexico City be 22°C or higher on December 27?",
-   "touched": 1
-  },
-  {
    "id": "7660107",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -11267,24 +10881,6 @@
    "end_ts": 1798372800,
    "q": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 60m and 65m?",
    "touched": 1
-  },
-  {
-   "id": "7029486",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xd650ea8fe177f18f05330c709d8ab5283a6101975b144b72a975f350106d90ef",
-   "token": "9958932244755280383165135579603641043400621142376728347387548760240969637920",
-   "event_id": "1383747",
-   "game_ts": null,
-   "placed_ts": 1798347801.0374975,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798347737,
-   "end_ts": 1798433940,
-   "q": "Will the next Gemini Carbon model (4.1+) be released on December 27, 2026?",
-   "touched": 0
   },
   {
    "id": "7518569",
@@ -17548,7 +17144,7 @@
    "ts": 1798398125,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Lucknow be 29°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047223",
@@ -17566,7 +17162,7 @@
    "ts": 1798398125,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in London be 3°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047434",
@@ -17584,7 +17180,7 @@
    "ts": 1798398125,
    "end_ts": 1798459200,
    "q": "Will the lowest temperature in Shanghai be -2°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7808441",
@@ -17602,7 +17198,7 @@
    "ts": 1798398125,
    "end_ts": 1798484400,
    "q": "Fort Lauderdale Eagles vs. Jacksonville Dolphins",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7808443",
@@ -17620,7 +17216,7 @@
    "ts": 1798398125,
    "end_ts": 1798484400,
    "q": "Florida Tech Panthers vs. Florida Gulf Coast Eagles",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7808453",
@@ -17638,7 +17234,7 @@
    "ts": 1798398125,
    "end_ts": 1798484400,
    "q": "Truett-McConnell Bears vs. North Carolina Central Eagles",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966363",
@@ -17656,7 +17252,7 @@
    "ts": 1798398125,
    "end_ts": 1798477200,
    "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966400",
@@ -17674,7 +17270,7 @@
    "ts": 1798398125,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $0.40 and $0.50 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966421",
@@ -17692,7 +17288,7 @@
    "ts": 1798398125,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $1.00 and $1.10 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7966423",
@@ -17710,7 +17306,7 @@
    "ts": 1798398125,
    "end_ts": 1798477200,
    "q": "Will the price of XRP be between $1.10 and $1.20 on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8051387",
@@ -17728,7 +17324,7 @@
    "ts": 1798398125,
    "end_ts": 1798484400,
    "q": "Will it rain in Los Angeles, CA on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8051393",
@@ -17746,43 +17342,7 @@
    "ts": 1798398125,
    "end_ts": 1798484400,
    "q": "Will it rain in Seattle, WA on December 27?",
-   "touched": null
-  },
-  {
-   "id": "8057188",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0136f233dd39cb89ad57da03ad6edcb34f000000000000000000000000000000",
-   "token": "549394210952294454619260903986784727486497787501046488914904489129817407488",
-   "event_id": "1621474",
-   "game_ts": null,
-   "placed_ts": 1798401205.1120238,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798401134,
-   "end_ts": 1798405200,
-   "q": "Solana Up or Down - December 27, 12:00PM-4:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8057216",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x011637314a87a6dd6d123f633212707561000000000000000000000000000000",
-   "token": "491564408943764518925888584700062890658568052438899310298942163461798363136",
-   "event_id": "1621495",
-   "game_ts": null,
-   "placed_ts": 1798401205.1120865,
-   "shares": 51.1771,
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798401134,
-   "end_ts": 1798405200,
-   "q": "Ethereum Up or Down - December 27, 12:00PM-4:00PM ET",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8046955",
@@ -17800,7 +17360,7 @@
    "ts": 1798401134,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Tokyo be 8°C on December 28?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8047084",
@@ -17818,7 +17378,7 @@
    "ts": 1798401134,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Chongqing be 7°C or below on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047143",
@@ -17836,7 +17396,7 @@
    "ts": 1798401134,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Shenzhen be 13°C or below on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047354",
@@ -17854,7 +17414,7 @@
    "ts": 1798401134,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Qingdao be 3°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8047362",
@@ -17872,7 +17432,7 @@
    "ts": 1798401134,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Qingdao be 8°C on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8048462",
@@ -17890,7 +17450,7 @@
    "ts": 1798401134,
    "end_ts": 1798459200,
    "q": "Will the highest temperature in Atlanta be between 54°F and 55°F on December 28?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8051391",
@@ -17908,7 +17468,7 @@
    "ts": 1798401134,
    "end_ts": 1798484400,
    "q": "Will it rain in Atlanta, GA on December 27?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8059858",
@@ -20050,6 +19610,114 @@
    "ts": 1798441294,
    "end_ts": 1798441500,
    "q": "Bitcoin Up or Down - December 28, 2:00AM-2:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7966367",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x02e9f260853d695eb2467b25b454f6e3b2000b00000000000000000000000700",
+   "token": "1317973888062497747768298723544448054403975507785404654397407447048005879553",
+   "event_id": "1597568",
+   "game_ts": null,
+   "placed_ts": 1798444928.54266,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798444903,
+   "end_ts": 1798477200,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "7966422",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0155aadd019f172501241107cd6c04c098000000000000000000000000000000",
+   "token": "603674104287355182200994686096551918861714715579484753961514042142662590465",
+   "event_id": "1597573",
+   "game_ts": null,
+   "placed_ts": 1798444928.5427516,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798444903,
+   "end_ts": 1798477200,
+   "q": "Will the price of XRP be above $0.80 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8057227",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x015651af05c3d65d862484f73e9a256059000000000000000000000000000000",
+   "token": "604825456206088505059529873126526769941891084760480995194420392160187645953",
+   "event_id": "1621506",
+   "game_ts": null,
+   "placed_ts": 1798444928.5449774,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798444903,
+   "end_ts": 1798477200,
+   "q": "XRP Up or Down on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8085120",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01fa08dbe7915af62dbd3b468491d6b660000000000000000000000000000000",
+   "token": "894085757363891986621698676577169993668495100389345263374122958798666596353",
+   "event_id": "1629304",
+   "game_ts": null,
+   "placed_ts": 1798444928.5805042,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798444903,
+   "end_ts": 1798520400,
+   "q": "Will Bitcoin reach $51,000 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8085206",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01c319d6882f71c6969a1205c6f6e39c71000000000000000000000000000000",
+   "token": "797026353644297043003861845550848363994449584611692290399485176646935248897",
+   "event_id": "1629351",
+   "game_ts": null,
+   "placed_ts": 1798444928.5805852,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798444903,
+   "end_ts": 1798520400,
+   "q": "Will Ethereum reach $1,650 on December 28?",
+   "touched": null
+  },
+  {
+   "id": "8085244",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x011266b92c9c9559218b82d11041708859000000000000000000000000000000",
+   "token": "484825066164938871085716307926981283524644980413734366601481249216526286849",
+   "event_id": "1629355",
+   "game_ts": null,
+   "placed_ts": 1798444928.5806203,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798444903,
+   "end_ts": 1798520400,
+   "q": "Will XRP reach $1.00 on December 28?",
    "touched": null
   }
  ],

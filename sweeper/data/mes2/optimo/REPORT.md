@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.3 de 28 | corridas: 444
-- Dias efectivos (con datos para ver llenados): 12.6 de 17.3
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 17.3 de 28 | corridas: 445
+- Dias efectivos (con datos para ver llenados): 12.7 de 17.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 52 corridas
-- Capital inicial: $1,000.00 | valor actual: $956.66 | P&L: $-43.34 (-4.33%)
-- Efectivo libre: $201.92 | en ordenes abiertas: $413.83 (10) | en posiciones: $342.43 (7)
+- Escaner: 62 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 53 corridas
+- Capital inicial: $1,000.00 | valor actual: $955.57 | P&L: $-44.43 (-4.44%)
+- Efectivo libre: $199.89 | en ordenes abiertas: $415.86 (10) | en posiciones: $342.43 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 690 colocadas, 111 llenadas, 256 tocadas sin llenarse (sorteo 30%), 313 expiradas, 0 sin dato
+- Ordenes virtuales: 691 colocadas, 111 llenadas, 257 tocadas sin llenarse (sorteo 30%), 313 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,31 +34,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 97.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
-| $50.32 | 98.7c | 99.4c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
+| $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $50.36 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in London be 9°C on December 28? |
 | $50.36 | 99.4c | 99.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 28? |
-| $40.42 | 98.2c | 95.4c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
-| $50.32 | 98.7c | 98.9c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
+| $40.42 | 98.2c | 92.7c | clima_cierre |  | Will the highest temperature in Paris be 11°C on December 28? |
+| $50.32 | 98.7c | 98.8c | deportes_ganador |  | St. Thomas (FL) Bobcats vs. Florida Atlantic Owls |
 | $50.32 | 99.0c | 99.2c | deportes_ganador |  | Fort Lauderdale Eagles vs. Jacksonville Dolphins |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7630 | sin dato: 0 | abiertas: 591 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 7660 | sin dato: 0 | abiertas: 567 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 3846 | 45 | 99.02c | 99.25% | +0.23 pts | -0.04 a +0.49 | 29 |
-| clima_cierre | tocadas | 2108 | 42 | 98.77c | 98.72% | -0.05 pts | -0.50 a +0.39 | 27 |
-| cripto_cierre | todas | 2649 | 183 | 98.80c | 99.66% | +0.86 pts | +0.53 a +1.19 | 9 |
-| cripto_cierre | tocadas | 1867 | 130 | 98.68c | 99.52% | +0.84 pts | +0.37 a +1.30 | 9 |
+| clima_cierre | todas | 3873 | 45 | 99.02c | 99.25% | +0.23 pts | -0.03 a +0.50 | 29 |
+| clima_cierre | tocadas | 2129 | 42 | 98.77c | 98.73% | -0.04 pts | -0.49 a +0.41 | 27 |
+| cripto_cierre | todas | 2651 | 184 | 98.80c | 99.59% | +0.78 pts | +0.42 a +1.15 | 11 |
+| cripto_cierre | tocadas | 1869 | 131 | 98.68c | 99.41% | +0.73 pts | +0.22 a +1.25 | 11 |
 | deportes_ganador | todas | 357 | 134 | 98.41c | 99.44% | +1.03 pts | +0.26 a +1.81 | 2 |
 | deportes_ganador | tocadas | 257 | 116 | 98.25c | 99.61% | +1.36 pts | +0.58 a +2.13 | 1 |
-| otros_cierre | todas | 778 | 61 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.25 | 0 |
+| otros_cierre | todas | 779 | 61 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.24 | 0 |
 | otros_cierre | tocadas | 531 | 56 | 98.72c | 100.00% | +1.28 pts | +1.18 a +1.39 | 0 |
-| TOTAL | todas | 7630 | 423 | 98.90c | 99.48% | +0.57 pts | +0.37 a +0.78 | 40 |
-| TOTAL | tocadas | 4763 | 344 | 98.70c | 99.22% | +0.52 pts | +0.22 a +0.82 | 37 |
+| TOTAL | todas | 7660 | 424 | 98.90c | 99.45% | +0.55 pts | +0.35 a +0.76 | 42 |
+| TOTAL | tocadas | 4786 | 345 | 98.70c | 99.19% | +0.48 pts | +0.18 a +0.79 | 39 |
 
 Peores casos del registro sombra:
 
