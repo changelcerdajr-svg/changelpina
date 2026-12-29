@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 3.2 de 28 | corridas: 88
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 3.2 de 28 | corridas: 89
 - Dias efectivos (con datos para ver llenados): 3.2 de 3.2
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 109 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 88 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,020.16 | P&L: $+20.16 (+2.02%)
-- Efectivo libre: $357.35 | en ordenes abiertas: $611.89 (12) | en posiciones: $50.97 (1)
+- Escaner: 111 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 89 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,020.34 | P&L: $+20.34 (+2.03%)
+- Efectivo libre: $306.28 | en ordenes abiertas: $662.96 (13) | en posiciones: $50.97 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 107 colocadas, 18 llenadas, 2 que solo se habrian llenado en la lectura optimista, 77 expiradas, 0 sin dato
+- Ordenes virtuales: 109 colocadas, 18 llenadas, 2 que solo se habrian llenado en la lectura optimista, 78 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,17 +29,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.97 | 98.5c | 98.4c | deportes_previo |  | Spread: Hull City AFC (-2.5) |
+| $50.97 | 98.5c | 98.8c | deportes_previo |  | Spread: Hull City AFC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1054 | sin dato: 0 | abiertas: 670 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1055 | sin dato: 0 | abiertas: 678 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 526 | 154 | 99.02c | 99.62% | +0.60 pts | +0.07 a +1.13 | 2 |
+| cripto_cierre | todas | 527 | 155 | 99.02c | 99.62% | +0.60 pts | +0.07 a +1.13 | 2 |
 | cripto_cierre | optimista | 115 | 50 | 98.56c | 98.26% | -0.29 pts | -2.76 a +2.17 | 2 |
 | cripto_cierre | conservadora | 101 | 49 | 98.42c | 98.02% | -0.40 pts | -3.20 a +2.40 | 2 |
 | deportes_previo | todas | 393 | 149 | 98.09c | 97.71% | -0.38 pts | -2.73 a +1.97 | 9 |
@@ -51,7 +51,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | post_fin_95_97 | todas | 30 | 21 | 96.02c | 100.00% | +3.98 pts | +3.71 a +4.25 | 0 |
 | post_fin_95_97 | optimista | 10 | 9 | 96.01c | 100.00% | +3.99 pts | +3.50 a +4.48 | 0 |
 | post_fin_95_97 | conservadora | 9 | 8 | 96.07c | 100.00% | +3.93 pts | +3.40 a +4.46 | 0 |
-| TOTAL | todas | 1054 | 354 | 98.57c | 98.96% | +0.39 pts | -0.53 a +1.30 | 11 |
+| TOTAL | todas | 1055 | 355 | 98.57c | 98.96% | +0.39 pts | -0.53 a +1.30 | 11 |
 | TOTAL | optimista | 165 | 89 | 98.32c | 98.79% | +0.47 pts | -1.22 a +2.16 | 2 |
 | TOTAL | conservadora | 148 | 87 | 98.21c | 98.65% | +0.44 pts | -1.45 a +2.32 | 2 |
 
