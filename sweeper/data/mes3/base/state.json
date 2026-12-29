@@ -1,37 +1,9 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 354.4268,
+ "cash": 354.8847,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
-  {
-   "oid": "7867457-1798495387",
-   "id": "7867457",
-   "q": "Melbourne Victory FC vs. Wellington Phoenix FC: O/U 7.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1572607",
-   "side": 1,
-   "condition_id": "0x01b3287910219892cc8c28d26781ad8225000000000000000000000000000000",
-   "token": "768857806884832786497532682410092831101078466480225609140489369225898491905",
-   "event_id": "1572607",
-   "game_ts": 1798533900.0,
-   "placed_ts": 1798495444.7243218,
-   "px": 0.992,
-   "tick": 0.001,
-   "mid": 0.992,
-   "bid": 0.988,
-   "ask": 0.996,
-   "shares": 51.2325,
-   "cost": 50.8227,
-   "ts": 1798495387.650139,
-   "end_ts": 1798533900.0,
-   "hours": 10.7,
-   "liq": 5428,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
   {
    "oid": "8085161-1798520562",
    "id": "8085161",
@@ -283,6 +255,31 @@
    "vol_opt": 0.0,
    "vol_cons": 0.0,
    "t_opt": null
+  },
+  {
+   "oid": "7989064-1798534986",
+   "id": "7989064",
+   "q": "Spread: Hapoel Ironi Kiryat Shmona FC (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1603235",
+   "side": 1,
+   "condition_id": "0x01e171b9afb50326dbfb396eaf662e769c000000000000000000000000000000",
+   "token": "850638341589838807060126092865267398938243972102270594997704407386916126721",
+   "event_id": "1603235",
+   "game_ts": 1798565400.0,
+   "placed_ts": 1798535034.5681212,
+   "px": 0.978,
+   "tick": 0.001,
+   "mid": 0.9785,
+   "bid": 0.974,
+   "ask": 0.983,
+   "shares": 51.4977,
+   "cost": 50.3648,
+   "ts": 1798534986.106525,
+   "end_ts": 1798565400.0,
+   "hours": 8.45,
+   "liq": 2699
   }
  ],
  "positions": [
@@ -346,7 +343,7 @@
    "vol_cons": 142.99,
    "t_opt": 1798520791,
    "fill_ts": 1798520791,
-   "mark": 0.9785,
+   "mark": 0.9135,
    "stuck": false,
    "disputed": false
   },
@@ -378,7 +375,7 @@
    "vol_cons": 60.61,
    "t_opt": 1798521495,
    "fill_ts": 1798521495,
-   "mark": 0.983,
+   "mark": 0.9835,
    "stuck": false,
    "disputed": false
   }
@@ -2421,13 +2418,33 @@
    "placed": 0,
    "shadow_open": 495,
    "shadow_closed": 6
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-29T09:03:54Z",
+   "equity": 1014.29,
+   "cash": 354.88,
+   "orders": 10,
+   "positions": 3,
+   "closed": 14,
+   "scanned": 12936,
+   "candidates": 340,
+   "placed": 1,
+   "shadow_open": 507,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 93,
+  "placed": 94,
   "filled": 17,
-  "expired": 66,
+  "expired": 67,
   "touched_not_filled": 0,
   "solo_optimista": 2
  },
@@ -7075,114 +7092,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8022955",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x01fb9b4af3b87a0fefcc2aea218296c59f000000000000000000000000000000",
-   "token": "896863253229222993207044821206961673372700579628820764477877291828618723328",
-   "event_id": "1611823",
-   "game_ts": null,
-   "placed_ts": 1798488263.3597693,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798488195,
-   "end_ts": 1798491600,
-   "q": "Will Microsoft (MSFT) close above $460 on December 28?",
-   "touched": null
-  },
-  {
-   "id": "8022968",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x010d82e7bde9118a2e774ed241d4161ff7000000000000000000000000000000",
-   "token": "476185335198050220895470682319426401921153381579076222195649430497202798592",
-   "event_id": "1611829",
-   "game_ts": null,
-   "placed_ts": 1798488263.3598404,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798488195,
-   "end_ts": 1798491600,
-   "q": "Will Google (GOOGL) close above $285 on December 28?",
-   "touched": null
-  },
-  {
-   "id": "8022970",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01cd1b028c1806d75ef7baa551dce12af2000000000000000000000000000000",
-   "token": "814702912687696709937113537475769598151902839574875187814377179831318085633",
-   "event_id": "1611829",
-   "game_ts": null,
-   "placed_ts": 1798488263.359883,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798488195,
-   "end_ts": 1798491600,
-   "q": "Will Google (GOOGL) close above $295 on December 28?",
-   "touched": null
-  },
-  {
-   "id": "8080772",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01797f94b48b6cc1201d121f3966796063000000000000000000000000000000",
-   "token": "666981874293168577432639543987046276399032934554882929353220252936796372992",
-   "event_id": "1627601",
-   "game_ts": null,
-   "placed_ts": 1798488263.360312,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798488195,
-   "end_ts": 1798488300,
-   "q": "Solana Up or Down - December 28, 3:00PM-3:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8080774",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x015a9cd084b404b3649d36ee7e06b9f77f000000000000000000000000000000",
-   "token": "612411378487604832469179664345490980983607103720601424883315453234742558720",
-   "event_id": "1627606",
-   "game_ts": null,
-   "placed_ts": 1798488263.3603318,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798488195,
-   "end_ts": 1798488300,
-   "q": "Bitcoin Up or Down - December 28, 3:00PM-3:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8080790",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01a55decbe060ab34d7c54669e34315c97000000000000000000000000000000",
-   "token": "744490859241185641481234652205837219249139497529221769602803288776967716864",
-   "event_id": "1627620",
-   "game_ts": null,
-   "placed_ts": 1798488263.360391,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798488195,
-   "end_ts": 1798488300,
-   "q": "Ethereum Up or Down - December 28, 3:00PM-3:05PM ET",
-   "touched": null
-  },
-  {
    "id": "8053200",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7198,7 +7107,11 @@
    "ts": 1798488195,
    "end_ts": 1798556400,
    "q": "Spread: Asyut Petroleum SC (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7988989",
@@ -7216,7 +7129,11 @@
    "ts": 1798488195,
    "end_ts": 1798567200,
    "q": "Spread: Bnei Sakhnin FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8005442",
@@ -7234,7 +7151,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Cambridge United FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8005628",
@@ -7252,7 +7173,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Notts County FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8005739",
@@ -7270,7 +7195,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Mansfield Town FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006567",
@@ -7288,7 +7217,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Swindon Town FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006616",
@@ -7306,7 +7239,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Colchester United FC vs. Crawley Town FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006653",
@@ -7324,7 +7261,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "York City FC vs. Fleetwood Town FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006751",
@@ -7342,7 +7283,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Cheltenham Town FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006764",
@@ -7360,7 +7305,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Northampton Town FC vs. Cheltenham Town FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006790",
@@ -7378,7 +7327,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Chesterfield FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006900",
@@ -7396,7 +7349,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Crewe Alexandra FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006901",
@@ -7414,7 +7371,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Tranmere Rovers FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006912",
@@ -7432,7 +7393,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Crewe Alexandra FC vs. Tranmere Rovers FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006936",
@@ -7450,7 +7415,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Oldham Athletic AFC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006973",
@@ -7468,7 +7437,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Spread: Rotherham United FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8008414",
@@ -7486,7 +7459,11 @@
    "ts": 1798488195,
    "end_ts": 1798570800,
    "q": "Forest Green Rovers FC vs. Solihull Moors FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8053128",
@@ -7504,7 +7481,11 @@
    "ts": 1798488195,
    "end_ts": 1798567200,
    "q": "Spread: Smouha SC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094583",
@@ -7522,7 +7503,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Ballymena United vs. Bangor FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094596",
@@ -7540,7 +7525,11 @@
    "ts": 1798488195,
    "end_ts": 1798573500,
    "q": "Ballymena United vs. Bangor FC: Ballymena United O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7981232",
@@ -7558,7 +7547,11 @@
    "ts": 1798488195,
    "end_ts": 1798577100,
    "q": "Sport Lisboa e Benfica vs. Sporting CP: Sport Lisboa e Benfica 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7830190",
@@ -7576,7 +7569,11 @@
    "ts": 1798488195,
    "end_ts": 1798596000,
    "q": "Pacific Tigers vs. Utah State Aggies",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7830248",
@@ -7594,7 +7591,11 @@
    "ts": 1798488195,
    "end_ts": 1798594200,
    "q": "South Dakota Coyotes vs. Iowa Hawkeyes",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094149",
@@ -7612,7 +7613,11 @@
    "ts": 1798488195,
    "end_ts": 1798588800,
    "q": "Carolina Hurricanes vs. Pittsburgh Penguins: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8081684",
@@ -12184,6 +12189,330 @@
    "ts": 1798531393,
    "end_ts": 1798635300,
    "q": "Al Wahda FC (UAE) vs. Hatta SC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7969032",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01911ab18adafef4a5f11364a2f12bf77a000000000000000000000000000000",
+   "token": "708689904914894703064460666796829167186841296371513673969574523985301864449",
+   "event_id": "1598589",
+   "game_ts": 1798572600.0,
+   "placed_ts": 1798535034.6020918,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798572600,
+   "q": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC: Brighton & Hove Albion FC 1st Half O/U",
+   "touched": null
+  },
+  {
+   "id": "8005738",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01da02cc6628fab895537817f57ef45004000000000000000000000000000000",
+   "token": "837504822785479541005869281651171450526063184676671914975621362535209369601",
+   "event_id": "1606559",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798535034.6121914,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798573500,
+   "q": "Spread: Sheffield Wednesday FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8006642",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01cd1ad3bc5e8ab0d0dde64d04052b1f0a000000000000000000000000000000",
+   "token": "814701650654201557508581656583029757503757361263832099582382652416849870849",
+   "event_id": "1606738",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798535034.612993,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798573500,
+   "q": "Spread: Fleetwood Town FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8098433",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x010429feded00e7f3704f9a39b197a45ed000000000000000000000000000000",
+   "token": "459670079733970078143460802625316726211036169860296521403317686170822901761",
+   "event_id": "1632824",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798535034.6256323,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798573500,
+   "q": "Watford FC vs. Wolverhampton Wanderers FC: Wolverhampton Wanderers FC 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8098602",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0137b7a3790d1ef1b759e012b9b9d43bfe000000000000000000000000000000",
+   "token": "550756863947031852353107407579335959119492745683293874108506492603325218817",
+   "event_id": "1632828",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798535034.6265442,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798573500,
+   "q": "Millwall FC vs. Portsmouth FC: Millwall FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8098758",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011488a28c38154cb1ffe643065b8353d6000000000000000000000000000000",
+   "token": "488592809660149794567429994129035007964288714711826277802729615967739969537",
+   "event_id": "1632832",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798535034.6271,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798573500,
+   "q": "Norwich City FC vs. Charlton Athletic FC: Norwich City FC 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8097202",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0134395bc9380ca4ca3581d554bc265ab8000000000000000000000000000000",
+   "token": "544584770039484153197618404153328637961343967939913063700365262575663841281",
+   "event_id": "1564131",
+   "game_ts": 1798588800.0,
+   "placed_ts": 1798535034.6305792,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798588800,
+   "q": "Spread: Siena Saints (-25.5)",
+   "touched": null
+  },
+  {
+   "id": "7830265",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018e2f5a131ceb281231a60885986a3ab6000000000000000000000000000000",
+   "token": "703531942268126118804162730381642274257195755217340024072278173318595477505",
+   "event_id": "1564106",
+   "game_ts": 1798592400.0,
+   "placed_ts": 1798535034.639232,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798592400,
+   "q": "Alcorn State Braves vs. Vanderbilt Commodores",
+   "touched": null
+  },
+  {
+   "id": "8099010",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0168bec4c289ebf9ae64b8d23d0f2638b3000000000000000000000000000000",
+   "token": "637381579762977639798192791692509316853283240725176171649673681267859652609",
+   "event_id": "1564121",
+   "game_ts": 1798592400.0,
+   "placed_ts": 1798535034.6429813,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798592400,
+   "q": "Illinois State Redbirds vs. Evansville Purple Aces: O/U 178.5",
+   "touched": null
+  },
+  {
+   "id": "8107064",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0115e1bcd5d23f88109d47c7b4a56191d9000000000000000000000000000000",
+   "token": "490974620859622966319079365099562422017493056068117350191357040113917886465",
+   "event_id": "1634658",
+   "game_ts": null,
+   "placed_ts": 1798535034.6579359,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will Solana reach $70 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107065",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x016ee3aafdce01604dcd7045cfe922e903000000000000000000000000000000",
+   "token": "648237332049299026510532481770718648251245147056322223948979216668470280193",
+   "event_id": "1634658",
+   "game_ts": null,
+   "placed_ts": 1798535034.657963,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will Solana reach $65 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107067",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01ea13667a1b80f0e7bc92f47fbd405cdb000000000000000000000000000000",
+   "token": "865888957695971331155177977316508402035200729345499222560476603196656058369",
+   "event_id": "1634658",
+   "game_ts": null,
+   "placed_ts": 1798535034.6579823,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will Solana dip to $55 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107072",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01e822f48662cadb23fb20b41f1bfa8650000000000000000000000000000000",
+   "token": "862462619367117139055035554637643882601069266920540441778524752227654959105",
+   "event_id": "1634659",
+   "game_ts": null,
+   "placed_ts": 1798535034.6580017,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will XRP reach $0.95 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107073",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01e579a6fe771d32303f44afd6f862c4dc000000000000000000000000000000",
+   "token": "857760439874947565707602864509188202660628063024707319760672249859616538625",
+   "event_id": "1634659",
+   "game_ts": null,
+   "placed_ts": 1798535034.6580184,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will XRP reach $0.90 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107078",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01ff295a658b8ac0f1e75ea127cbece931000000000000000000000000000000",
+   "token": "903144258791118559566223684311161352316412598576256147402866531229063184385",
+   "event_id": "1634659",
+   "game_ts": null,
+   "placed_ts": 1798535034.658048,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will XRP dip to $0.65 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107079",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x015724fe64c62efc6529d5db5ef70bab79000000000000000000000000000000",
+   "token": "606283864526680887509237966497434909964560260876375665397216233652089782273",
+   "event_id": "1634659",
+   "game_ts": null,
+   "placed_ts": 1798535034.6580653,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will XRP dip to $0.60 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8107080",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0114c5a5a60a53f3606acd3cc20f71bdd3000000000000000000000000000000",
+   "token": "489013899786440977818014801415634850782073946775076727881239098188307103745",
+   "event_id": "1634659",
+   "game_ts": null,
+   "placed_ts": 1798535034.6580822,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798606800,
+   "q": "Will XRP dip to $0.55 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "8043696",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e1ccaf58376f8bb088001c67362e355d000000000000000000000000000000",
+   "token": "851266121694101490368953530633500381788574499472524076299683690578079383553",
+   "event_id": "1618199",
+   "game_ts": 1798635300.0,
+   "placed_ts": 1798535034.6671724,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798534986,
+   "end_ts": 1798635300,
+   "q": "Spread: Hatta SC (-2.5)",
    "touched": null
   }
  ],
