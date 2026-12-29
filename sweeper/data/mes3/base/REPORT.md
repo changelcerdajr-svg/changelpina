@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.6 de 28 | corridas: 71
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.6 de 28 | corridas: 72
 - Dias efectivos (con datos para ver llenados): 2.6 de 2.6
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 78 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 71 corridas
+- Escaner: 79 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 72 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,016.56 | P&L: $+16.56 (+1.66%)
 - Efectivo libre: $306.08 | en ordenes abiertas: $555.81 (11) | en posiciones: $151.24 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -35,7 +35,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 827 | sin dato: 0 | abiertas: 470 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 847 | sin dato: 0 | abiertas: 482 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -44,18 +44,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | todas | 387 | 113 | 99.02c | 99.48% | +0.47 pts | -0.26 a +1.19 | 2 |
 | cripto_cierre | optimista | 85 | 39 | 98.53c | 97.65% | -0.88 pts | -4.22 a +2.45 | 2 |
 | cripto_cierre | conservadora | 72 | 38 | 98.34c | 97.22% | -1.12 pts | -5.05 a +2.80 | 2 |
-| deportes_previo | todas | 343 | 128 | 98.09c | 97.38% | -0.71 pts | -3.40 a +1.98 | 9 |
-| deportes_previo | optimista | 28 | 25 | 98.12c | 100.00% | +1.88 pts | +1.57 a +2.19 | 0 |
-| deportes_previo | conservadora | 26 | 25 | 98.04c | 100.00% | +1.96 pts | +1.62 a +2.29 | 0 |
-| otros_cierre | todas | 77 | 22 | 98.97c | 100.00% | +1.03 pts | +0.83 a +1.22 | 0 |
+| deportes_previo | todas | 359 | 134 | 98.10c | 97.49% | -0.60 pts | -3.18 a +1.97 | 9 |
+| deportes_previo | optimista | 29 | 26 | 98.18c | 100.00% | +1.82 pts | +1.50 a +2.15 | 0 |
+| deportes_previo | conservadora | 27 | 26 | 98.11c | 100.00% | +1.89 pts | +1.54 a +2.24 | 0 |
+| otros_cierre | todas | 81 | 23 | 99.01c | 100.00% | +0.99 pts | +0.80 a +1.19 | 0 |
 | otros_cierre | optimista | 10 | 4 | 98.43c | 100.00% | +1.57 pts | +1.23 a +1.91 | 0 |
 | otros_cierre | conservadora | 10 | 4 | 98.43c | 100.00% | +1.57 pts | +1.23 a +1.91 | 0 |
 | post_fin_95_97 | todas | 20 | 14 | 96.06c | 100.00% | +3.94 pts | +3.57 a +4.31 | 0 |
 | post_fin_95_97 | optimista | 7 | 6 | 96.14c | 100.00% | +3.86 pts | +3.35 a +4.37 | 0 |
 | post_fin_95_97 | conservadora | 6 | 5 | 96.25c | 100.00% | +3.75 pts | +3.22 a +4.28 | 0 |
-| TOTAL | todas | 827 | 275 | 98.56c | 98.67% | +0.11 pts | -1.06 a +1.28 | 11 |
-| TOTAL | optimista | 130 | 73 | 98.30c | 98.46% | +0.16 pts | -1.99 a +2.30 | 2 |
-| TOTAL | conservadora | 114 | 71 | 98.17c | 98.25% | +0.07 pts | -2.37 a +2.52 | 2 |
+| TOTAL | todas | 847 | 282 | 98.56c | 98.70% | +0.14 pts | -1.00 a +1.29 | 11 |
+| TOTAL | optimista | 131 | 74 | 98.32c | 98.47% | +0.16 pts | -1.97 a +2.29 | 2 |
+| TOTAL | conservadora | 115 | 72 | 98.19c | 98.26% | +0.07 pts | -2.35 a +2.50 | 2 |
 
 Peores casos del registro sombra:
 
@@ -74,5 +74,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (2.6 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: +0.16 pts (IC95 -1.99 a +2.30; n=130, 73 eventos, 2 perdidas)
-- Conservadora: +0.07 pts (IC95 -2.37 a +2.52; n=114, 71 eventos, 2 perdidas)
+- Optimista: +0.16 pts (IC95 -1.97 a +2.29; n=131, 74 eventos, 2 perdidas)
+- Conservadora: +0.07 pts (IC95 -2.35 a +2.50; n=115, 72 eventos, 2 perdidas)
