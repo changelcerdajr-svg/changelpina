@@ -391,7 +391,10 @@
    "ts": 1798585389.082401,
    "end_ts": 1798620000.0,
    "hours": 9.61,
-   "liq": 6885
+   "liq": 6885,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [],
@@ -2921,6 +2924,26 @@
    "placed": 1,
    "shadow_open": 469,
    "shadow_closed": 108
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-29T23:46:32Z",
+   "equity": 1020.99,
+   "cash": 306.94,
+   "orders": 14,
+   "positions": 0,
+   "closed": 18,
+   "scanned": 13333,
+   "candidates": 199,
+   "placed": 0,
+   "shadow_open": 461,
+   "shadow_closed": 9
   }
  ],
  "halted": false,
@@ -3329,28 +3352,6 @@
    "llena_cons": 0
   },
   {
-   "id": "7830185",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d55106088f568ea5301d563e49ce0f6f000000000000000000000000000000",
-   "token": "829210477496296502488527509479557128565630146241178912119590620809522053121",
-   "event_id": "1564060",
-   "game_ts": 1798570800.0,
-   "placed_ts": 1798462981.6589572,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798462944,
-   "end_ts": 1798570800,
-   "q": "Houston Christian Huskies vs. Oklahoma State Cowboys",
-   "touched": "ok",
-   "vol_opt": 178.75,
-   "vol_cons": 178.75,
-   "llena_opt": 1,
-   "llena_cons": 1
-  },
-  {
    "id": "7830297",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3395,28 +3396,6 @@
    "llena_cons": 0
   },
   {
-   "id": "7981208",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01c39750bd25e28c5d3930a839c255e3b7000000000000000000000000000000",
-   "token": "797892366628758171415759407032405405206719938636529551446609576950073655297",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798470213.7864864,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798470171,
-   "end_ts": 1798577100,
-   "q": "Sport Lisboa e Benfica vs. Sporting CP: O/U 7.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "7830267",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -3454,50 +3433,6 @@
    "ts": 1798473834,
    "end_ts": 1798581600,
    "q": "Texas A&M-San Antonio Jaguars vs. Texas Southern Tigers",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "7981194",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x012d88cd56a39a861e405c13a5e5efdb2f000000000000000000000000000000",
-   "token": "532765139914683670299789501596697155307938297345681075049056626320057827329",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798473917.5128136,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798473834,
-   "end_ts": 1798577100,
-   "q": "Spread: Sporting CP (-2.5)",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "7981209",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01911ec85e0bca7c766ae6c91e01ad0197000000000000000000000000000000",
-   "token": "708718127260075200330639355343667919212993381181882120886256601319319011329",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798473917.5128877,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798473834,
-   "end_ts": 1798577100,
-   "q": "Sport Lisboa e Benfica vs. Sporting CP: O/U 8.5",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -4158,28 +4093,6 @@
    "ts": 1798509590,
    "end_ts": 1798592400,
    "q": "Spread: Illinois State Redbirds (-28.5)",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "7830276",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0188de145acab27da53ced89a0ecba274f000000000000000000000000000000",
-   "token": "694136785842538559346345720514517521843336224441503320084128655624223326209",
-   "event_id": "1564117",
-   "game_ts": 1798570800.0,
-   "placed_ts": 1798513505.3717005,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798513424,
-   "end_ts": 1798570800,
-   "q": "Spartanburg Methodist Pioneers vs. UNC Asheville Bulldogs",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -5815,28 +5728,6 @@
    "llena_cons": 1
   },
   {
-   "id": "7981226",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x019a3f3b05f9a12f79aacafcc03c78133d000000000000000000000000000000",
-   "token": "724843697845091874603716599306523199134407145161431773253173675721968582657",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798527835.976304,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798527788,
-   "end_ts": 1798577100,
-   "q": "Sport Lisboa e Benfica vs. Sporting CP: Sporting CP O/U 3.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "8074945",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6453,60 +6344,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8087930",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01207fe994c7ab96406b7a2729763ad65d000000000000000000000000000000",
-   "token": "509734773778149282843657979481912087624586351150435434498336657295028518913",
-   "event_id": "1630080",
-   "game_ts": null,
-   "placed_ts": 1798542322.7005382,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798542244,
-   "end_ts": 1798549200,
-   "q": "XRP Up or Down - December 29, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8088567",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0119df3f31fa9da27bda815b006f732124000000000000000000000000000000",
-   "token": "498024818378099958619998806033783755417806834357045532063935667566832254977",
-   "event_id": "1630434",
-   "game_ts": null,
-   "placed_ts": 1798542322.7005866,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798542244,
-   "end_ts": 1798542300,
-   "q": "Bitcoin Up or Down - December 29, 6:00AM-6:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8088581",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01e570aa805e126c487bbf0a8ab1663bc0000000000000000000000000000000",
-   "token": "857698418717962653862296796358869523871481128714854781461408404124754509825",
-   "event_id": "1630448",
-   "game_ts": null,
-   "placed_ts": 1798542322.7006545,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798542244,
-   "end_ts": 1798542300,
-   "q": "Ethereum Up or Down - December 29, 6:00AM-6:05AM ET",
-   "touched": null
-  },
-  {
    "id": "8099038",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -6522,7 +6359,11 @@
    "ts": 1798542244,
    "end_ts": 1798596000,
    "q": "Spread: Valparaiso Beacons (-25.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8109671",
@@ -6540,7 +6381,11 @@
    "ts": 1798542244,
    "end_ts": 1798592400,
    "q": "AJ Green: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8013199",
@@ -6558,7 +6403,11 @@
    "ts": 1798542244,
    "end_ts": 1798606740,
    "q": "Will \"Give Me Some Sugah\" be the #2 US Netflix movie this week?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8099297",
@@ -6576,7 +6425,11 @@
    "ts": 1798542244,
    "end_ts": 1798599600,
    "q": "Samford Bulldogs vs. Alabama Crimson Tide: O/U 202.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8106001",
@@ -6594,7 +6447,11 @@
    "ts": 1798542244,
    "end_ts": 1798601400,
    "q": "Spread: Lakers (-26.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8043659",
@@ -6612,7 +6469,11 @@
    "ts": 1798542244,
    "end_ts": 1798645500,
    "q": "Spread: Baniyas Club (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8043674",
@@ -6630,7 +6491,11 @@
    "ts": 1798542244,
    "end_ts": 1798645500,
    "q": "Al Jazira (UAE) vs. Baniyas Club: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8087925",
@@ -9210,7 +9075,11 @@
    "ts": 1798560204,
    "end_ts": 1798587000,
    "q": "Spread: Radford Highlanders (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8108808",
@@ -12036,6 +11905,24 @@
    "ts": 1798585389,
    "end_ts": 1798693140,
    "q": "Will Nihal Sarin win the 2026 FIDE World Blitz Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "7990383",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011ef7017777ce8eff6e09c44471602cae000000000000000000000000000000",
+   "token": "507023031415670250654255506010370534111208819147595720594165537945073745921",
+   "event_id": "1603722",
+   "game_ts": 1798659000.0,
+   "placed_ts": 1798587992.2173424,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798587941,
+   "end_ts": 1798659000,
+   "q": "Coventry City FC vs. Brentford FC: 1st Half O/U 4.5",
    "touched": null
   }
  ],

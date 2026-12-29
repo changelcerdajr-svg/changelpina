@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 366.1631,
+ "cash": 366.1579,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "7985508-1798542078",
-   "id": "7985508",
-   "q": "Will the price of Bitcoin be between $40,000 and $42,000 on December 29?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1602753",
-   "side": 1,
-   "condition_id": "0x02c4389b1ebdeb18200bbc485ebce31f63000b00000000000000000000000300",
-   "token": "1251318401687746407532986001193523329524815196304517860155649733139722404609",
-   "event_id": "1602753",
-   "game_ts": null,
-   "placed_ts": 1798542160.9590034,
-   "px": 0.996,
-   "tick": 0.001,
-   "mid": 0.996,
-   "bid": 0.993,
-   "ask": 0.999,
-   "shares": 52.5378,
-   "cost": 52.3277,
-   "ts": 1798542078.081282,
-   "end_ts": 1798563600.0,
-   "hours": 5.98,
-   "liq": 18760
-  },
   {
    "oid": "8091056-1798549272",
    "id": "8091056",
@@ -252,6 +227,31 @@
    "end_ts": 1798545600.0,
    "hours": -7.02,
    "liq": 1027
+  },
+  {
+   "oid": "8102927-1798587834",
+   "id": "8102927",
+   "q": "Ethereum Up or Down - December 29, 6:30PM-6:45PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1633622",
+   "side": 0,
+   "condition_id": "0x0192032e22e8a1e4b0eca2e7d5a51ba3f1000000000000000000000000000000",
+   "token": "710294469113814894711346820549305203035607293316062895945979492035838607360",
+   "event_id": "1633622",
+   "game_ts": null,
+   "placed_ts": 1798587887.7612264,
+   "px": 0.99,
+   "tick": 0.001,
+   "mid": 0.9905,
+   "bid": 0.99,
+   "ask": 0.991,
+   "shares": 52.8615,
+   "cost": 52.3329,
+   "ts": 1798587834.47968,
+   "end_ts": 1798587900.0,
+   "hours": 0.02,
+   "liq": 1097
   }
  ],
  "positions": [
@@ -334,7 +334,7 @@
    "hours": 6.98,
    "liq": 7551,
    "fill_ts": 1798567627.448704,
-   "mark": 0.991,
+   "mark": 0.993,
    "stuck": false,
    "disputed": false
   }
@@ -11271,13 +11271,33 @@
    "placed": 0,
    "shadow_open": 467,
    "shadow_closed": 122
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-29T23:44:47Z",
+   "equity": 1046.66,
+   "cash": 366.16,
+   "orders": 10,
+   "positions": 3,
+   "closed": 129,
+   "scanned": 13627,
+   "candidates": 205,
+   "placed": 1,
+   "shadow_open": 464,
+   "shadow_closed": 10
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 733,
+  "placed": 734,
   "filled": 132,
-  "expired": 255,
+  "expired": 256,
   "touched_not_filled": 336
  },
  "shadow": [
@@ -11642,24 +11662,6 @@
    "touched": 0
   },
   {
-   "id": "7830185",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d55106088f568ea5301d563e49ce0f6f000000000000000000000000000000",
-   "token": "829210477496296502488527509479557128565630146241178912119590620809522053121",
-   "event_id": "1564060",
-   "game_ts": 1798570800.0,
-   "placed_ts": 1798462908.3677006,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798462875,
-   "end_ts": 1798570800,
-   "q": "Houston Christian Huskies vs. Oklahoma State Cowboys",
-   "touched": 1
-  },
-  {
    "id": "7830297",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -11696,24 +11698,6 @@
    "touched": 1
   },
   {
-   "id": "7981208",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01c39750bd25e28c5d3930a839c255e3b7000000000000000000000000000000",
-   "token": "797892366628758171415759407032405405206719938636529551446609576950073655297",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798470129.4787366,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798470088,
-   "end_ts": 1798577100,
-   "q": "Sport Lisboa e Benfica vs. Sporting CP: O/U 7.5",
-   "touched": 1
-  },
-  {
    "id": "7830267",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -11747,42 +11731,6 @@
    "ts": 1798473675,
    "end_ts": 1798581600,
    "q": "Texas A&M-San Antonio Jaguars vs. Texas Southern Tigers",
-   "touched": 1
-  },
-  {
-   "id": "7981194",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x012d88cd56a39a861e405c13a5e5efdb2f000000000000000000000000000000",
-   "token": "532765139914683670299789501596697155307938297345681075049056626320057827329",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798473755.5301352,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798473675,
-   "end_ts": 1798577100,
-   "q": "Spread: Sporting CP (-2.5)",
-   "touched": 0
-  },
-  {
-   "id": "7981209",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01911ec85e0bca7c766ae6c91e01ad0197000000000000000000000000000000",
-   "token": "708718127260075200330639355343667919212993381181882120886256601319319011329",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798473755.5302033,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798473675,
-   "end_ts": 1798577100,
-   "q": "Sport Lisboa e Benfica vs. Sporting CP: O/U 8.5",
    "touched": 1
   },
   {
@@ -12342,24 +12290,6 @@
    "end_ts": 1798592400,
    "q": "Spread: Illinois State Redbirds (-28.5)",
    "touched": 1
-  },
-  {
-   "id": "7830276",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0188de145acab27da53ced89a0ecba274f000000000000000000000000000000",
-   "token": "694136785842538559346345720514517521843336224441503320084128655624223326209",
-   "event_id": "1564117",
-   "game_ts": 1798570800.0,
-   "placed_ts": 1798513347.5672238,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798513273,
-   "end_ts": 1798570800,
-   "q": "Spartanburg Methodist Pioneers vs. UNC Asheville Bulldogs",
-   "touched": 0
   },
   {
    "id": "8096511",
@@ -13676,24 +13606,6 @@
    "touched": 1
   },
   {
-   "id": "7981226",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x019a3f3b05f9a12f79aacafcc03c78133d000000000000000000000000000000",
-   "token": "724843697845091874603716599306523199134407145161431773253173675721968582657",
-   "event_id": "1601264",
-   "game_ts": 1798577100.0,
-   "placed_ts": 1798527737.6286716,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798527688,
-   "end_ts": 1798577100,
-   "q": "Sport Lisboa e Benfica vs. Sporting CP: Sporting CP O/U 3.5",
-   "touched": 1
-  },
-  {
    "id": "8074797",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14216,78 +14128,6 @@
    "touched": 1
   },
   {
-   "id": "8005577",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x019d74714c1201f40b1112d7268f92c495000000000000000000000000000000",
-   "token": "730511494814815897680054947178510432452363859158130351144344826568564015105",
-   "event_id": "1606554",
-   "game_ts": 1798573500.0,
-   "placed_ts": 1798542161.0064375,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798542078,
-   "end_ts": 1798573500,
-   "q": "Leyton Orient FC vs. Leicester City FC: Leyton Orient FC O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "8005610",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01185af91cf5df54ed6c7b986548d30cad000000000000000000000000000000",
-   "token": "495345051385769084671055603613037998908048457168403205572767754102115401729",
-   "event_id": "1606555",
-   "game_ts": 1798573500.0,
-   "placed_ts": 1798542161.00663,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798542078,
-   "end_ts": 1798573500,
-   "q": "Stockport County FC vs. Huddersfield Town AFC: 1st Half O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "8006765",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x014aa6c894d8740546475e8f7fc2ea0f9f000000000000000000000000000000",
-   "token": "584210628935030343442843589526832954588179038301717993825719171695706636289",
-   "event_id": "1606741",
-   "game_ts": 1798573500.0,
-   "placed_ts": 1798542161.008666,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798542078,
-   "end_ts": 1798573500,
-   "q": "Northampton Town FC vs. Cheltenham Town FC: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "8006950",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01dfddad612dad06ab31b64dc026873666000000000000000000000000000000",
-   "token": "847849704276342485789954231924948409169577470489900612546047989697262649345",
-   "event_id": "1606746",
-   "game_ts": 1798573500.0,
-   "placed_ts": 1798542161.009671,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798542078,
-   "end_ts": 1798573500,
-   "q": "Grimsby Town FC vs. Oldham Athletic AFC: O/U 7.5",
-   "touched": null
-  },
-  {
    "id": "8103869",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -14303,7 +14143,7 @@
    "ts": 1798542078,
    "end_ts": 1798588800,
    "q": "Spread: Clippers (-21.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8099297",
@@ -14321,7 +14161,7 @@
    "ts": 1798542078,
    "end_ts": 1798599600,
    "q": "Samford Bulldogs vs. Alabama Crimson Tide: O/U 202.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8106001",
@@ -14339,7 +14179,7 @@
    "ts": 1798542078,
    "end_ts": 1798601400,
    "q": "Spread: Lakers (-26.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109719",
@@ -14357,7 +14197,7 @@
    "ts": 1798542078,
    "end_ts": 1798601400,
    "q": "Walker Kessler: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043659",
@@ -14375,7 +14215,7 @@
    "ts": 1798542078,
    "end_ts": 1798645500,
    "q": "Spread: Baniyas Club (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043674",
@@ -14393,7 +14233,7 @@
    "ts": 1798542078,
    "end_ts": 1798645500,
    "q": "Al Jazira (UAE) vs. Baniyas Club: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087930",
@@ -19595,6 +19435,132 @@
    "ts": 1798585276,
    "end_ts": 1798693140,
    "q": "Will Nihal Sarin win the 2026 FIDE World Blitz Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8102927",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x0192032e22e8a1e4b0eca2e7d5a51ba3f1000000000000000000000000000000",
+   "token": "710294469113814894711346820549305203035607293316062895945979492035838607360",
+   "event_id": "1633622",
+   "game_ts": null,
+   "placed_ts": 1798587887.8014565,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798587900,
+   "q": "Ethereum Up or Down - December 29, 6:30PM-6:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "8103029",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x019c243045485d74e597137629408c7a7c000000000000000000000000000000",
+   "token": "728190754930936213489055217235779833644802660269745394878850324655918546945",
+   "event_id": "1633635",
+   "game_ts": null,
+   "placed_ts": 1798587887.8018866,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798587900,
+   "q": "Solana Up or Down - December 29, 6:40PM-6:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "8103034",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x018f02dae8e30152549ae41c9fe9804197000000000000000000000000000000",
+   "token": "704991684133478541938927750491952272550096392388450912260169997460980105217",
+   "event_id": "1633641",
+   "game_ts": null,
+   "placed_ts": 1798587887.8019156,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798587900,
+   "q": "Ethereum Up or Down - December 29, 6:40PM-6:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "8103035",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01b3b9f2a5f6d2629b9acb52dd8e6dc264000000000000000000000000000000",
+   "token": "769861838037911619672109868030250553368356124375355694576887224248068734977",
+   "event_id": "1633640",
+   "game_ts": null,
+   "placed_ts": 1798587887.8019397,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798587900,
+   "q": "BNB Up or Down - December 29, 6:40PM-6:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "8103036",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01cc97e563a38f9b387e831713279ed9d7000000000000000000000000000000",
+   "token": "813797997817410896611064580722978776814850609956881429547770896170514120705",
+   "event_id": "1633638",
+   "game_ts": null,
+   "placed_ts": 1798587887.8019636,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798587900,
+   "q": "Bitcoin Up or Down - December 29, 6:40PM-6:45PM ET",
+   "touched": null
+  },
+  {
+   "id": "7990383",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011ef7017777ce8eff6e09c44471602cae000000000000000000000000000000",
+   "token": "507023031415670250654255506010370534111208819147595720594165537945073745921",
+   "event_id": "1603722",
+   "game_ts": 1798659000.0,
+   "placed_ts": 1798587887.8676834,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798659000,
+   "q": "Coventry City FC vs. Brentford FC: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "7854838",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015b8d07a03b25e6220e9cafe0c08dd010000000000000000000000000000000",
+   "token": "614069283306922262379662609773504555297251968966991518020725071022103986177",
+   "event_id": "1569858",
+   "game_ts": 1798671600.0,
+   "placed_ts": 1798587887.8857293,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798587834,
+   "end_ts": 1798671600,
+   "q": "Fordham Rams vs. Rhode Island Rams (W)",
    "touched": null
   }
  ],
