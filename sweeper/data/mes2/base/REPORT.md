@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 18.0 de 28 | corridas: 463
-- Dias efectivos (con datos para ver llenados): 13.4 de 18.0
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 18.1 de 28 | corridas: 464
+- Dias efectivos (con datos para ver llenados): 13.4 de 18.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 80 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 71 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,044.64 | P&L: $+44.64 (+4.46%)
+- Escaner: 81 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 72 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,044.66 | P&L: $+44.66 (+4.47%)
 - Efectivo libre: $364.66 | en ordenes abiertas: $421.51 (9) | en posiciones: $256.77 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 702 colocadas, 131 llenadas, 317 tocadas sin llenarse (sorteo 30%), 245 expiradas, 0 sin dato
@@ -34,13 +34,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $51.99 | 96.9c | 99.8c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
+| $51.99 | 96.9c | 99.7c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
 | $44.47 | 99.3c | 99.6c | deportes_previo |  | Jackson State Tigers vs. Ole Miss Rebels |
-| $52.11 | 97.2c | 97.0c | deportes_previo |  | Spread: Warriors (-16.5) |
+| $52.11 | 97.2c | 97.2c | deportes_previo |  | Spread: Warriors (-16.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6707 | sin dato: 0 | abiertas: 463 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 6710 | sin dato: 0 | abiertas: 473 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -48,14 +48,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2557 | 154 | 98.77c | 99.57% | +0.80 pts | +0.43 a +1.17 | 11 |
 | cripto_cierre | tocadas | 1800 | 122 | 98.64c | 99.39% | +0.75 pts | +0.22 a +1.28 | 11 |
-| deportes_previo | todas | 3242 | 281 | 98.10c | 98.44% | +0.34 pts | -0.20 a +0.88 | 52 |
-| deportes_previo | tocadas | 2640 | 268 | 97.99c | 98.20% | +0.21 pts | -0.45 a +0.86 | 49 |
+| deportes_previo | todas | 3245 | 282 | 98.10c | 98.44% | +0.34 pts | -0.20 a +0.88 | 52 |
+| deportes_previo | tocadas | 2643 | 269 | 97.99c | 98.20% | +0.21 pts | -0.45 a +0.86 | 49 |
 | otros_cierre | todas | 834 | 63 | 98.90c | 99.88% | +0.98 pts | +0.71 a +1.24 | 1 |
 | otros_cierre | tocadas | 559 | 55 | 98.72c | 99.82% | +1.10 pts | +0.72 a +1.47 | 1 |
 | post_fin_95_97 | todas | 74 | 32 | 96.14c | 100.00% | +3.86 pts | +3.70 a +4.03 | 0 |
 | post_fin_95_97 | tocadas | 59 | 29 | 96.16c | 100.00% | +3.84 pts | +3.69 a +3.98 | 0 |
-| TOTAL | todas | 6707 | 511 | 98.44c | 99.07% | +0.63 pts | +0.33 a +0.93 | 64 |
-| TOTAL | tocadas | 5058 | 458 | 98.28c | 98.82% | +0.54 pts | +0.15 a +0.94 | 61 |
+| TOTAL | todas | 6710 | 512 | 98.44c | 99.07% | +0.63 pts | +0.33 a +0.93 | 64 |
+| TOTAL | tocadas | 5061 | 459 | 98.28c | 98.82% | +0.54 pts | +0.15 a +0.94 | 61 |
 
 Peores casos del registro sombra:
 

@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.0 de 28 | corridas: 463
-- Dias efectivos (con datos para ver llenados): 13.4 de 18.0
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.1 de 28 | corridas: 464
+- Dias efectivos (con datos para ver llenados): 13.4 de 18.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 81 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 71 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.02 | P&L: $-38.98 (-3.90%)
-- Efectivo libre: $202.15 | en ordenes abiertas: $558.48 (13) | en posiciones: $200.74 (6)
+- Escaner: 82 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 72 corridas
+- Capital inicial: $1,000.00 | valor actual: $960.85 | P&L: $-39.15 (-3.92%)
+- Efectivo libre: $202.17 | en ordenes abiertas: $558.46 (13) | en posiciones: $200.74 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 720 colocadas, 116 llenadas, 270 tocadas sin llenarse (sorteo 30%), 321 expiradas, 0 sin dato
+- Ordenes virtuales: 722 colocadas, 116 llenadas, 272 tocadas sin llenarse (sorteo 30%), 321 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,12 +37,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $5.85 | 99.5c | 99.9c | cripto_cierre |  | Will Bitcoin reach $52,000 on December 28? |
 | $46.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
-| $41.35 | 98.0c | 98.0c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
+| $41.35 | 98.0c | 97.6c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
 | $5.99 | 98.4c | 99.0c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8034 | sin dato: 0 | abiertas: 564 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8036 | sin dato: 0 | abiertas: 574 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -52,12 +52,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | clima_cierre | tocadas | 2258 | 44 | 98.78c | 98.80% | +0.03 pts | -0.41 a +0.47 | 27 |
 | cripto_cierre | todas | 2741 | 189 | 98.80c | 99.60% | +0.80 pts | +0.45 a +1.15 | 11 |
 | cripto_cierre | tocadas | 1920 | 133 | 98.67c | 99.43% | +0.76 pts | +0.25 a +1.26 | 11 |
-| deportes_ganador | todas | 368 | 138 | 98.42c | 99.46% | +1.04 pts | +0.29 a +1.79 | 2 |
-| deportes_ganador | tocadas | 266 | 120 | 98.27c | 99.62% | +1.35 pts | +0.61 a +2.10 | 1 |
+| deportes_ganador | todas | 370 | 139 | 98.42c | 99.46% | +1.04 pts | +0.30 a +1.79 | 2 |
+| deportes_ganador | tocadas | 268 | 121 | 98.27c | 99.63% | +1.35 pts | +0.61 a +2.10 | 1 |
 | otros_cierre | todas | 825 | 64 | 98.91c | 100.00% | +1.09 pts | +0.96 a +1.23 | 0 |
 | otros_cierre | tocadas | 555 | 59 | 98.72c | 100.00% | +1.28 pts | +1.17 a +1.38 | 0 |
-| TOTAL | todas | 8034 | 438 | 98.91c | 99.48% | +0.57 pts | +0.37 a +0.77 | 42 |
-| TOTAL | tocadas | 4999 | 356 | 98.70c | 99.22% | +0.52 pts | +0.22 a +0.81 | 39 |
+| TOTAL | todas | 8036 | 439 | 98.91c | 99.48% | +0.57 pts | +0.37 a +0.77 | 42 |
+| TOTAL | tocadas | 5001 | 357 | 98.70c | 99.22% | +0.52 pts | +0.22 a +0.81 | 39 |
 
 Peores casos del registro sombra:
 
