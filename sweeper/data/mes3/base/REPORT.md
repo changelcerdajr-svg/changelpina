@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 3.0 de 28 | corridas: 82
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 3.0 de 28 | corridas: 83
 - Dias efectivos (con datos para ver llenados): 3.0 de 3.0
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 95 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 82 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,019.45 | P&L: $+19.45 (+1.95%)
-- Efectivo libre: $409.00 | en ordenes abiertas: $559.03 (11) | en posiciones: $50.83 (1)
+- Escaner: 97 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 83 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,016.84 | P&L: $+16.84 (+1.68%)
+- Efectivo libre: $409.00 | en ordenes abiertas: $508.05 (10) | en posiciones: $101.80 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 96 colocadas, 17 llenadas, 2 que solo se habrian llenado en la lectura optimista, 68 expiradas, 0 sin dato
+- Ordenes virtuales: 96 colocadas, 18 llenadas, 2 que solo se habrian llenado en la lectura optimista, 68 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,17 +29,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.83 | 97.4c | 98.6c | deportes_previo |  | Sharjah FC vs. Al-Nasr Dubai CSC: O/U 6.5 |
+| $50.83 | 97.4c | 93.5c | deportes_previo |  | Sharjah FC vs. Al-Nasr Dubai CSC: O/U 6.5 |
+| $50.97 | 98.5c | 98.5c | deportes_previo |  | Spread: Hull City AFC (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 955 | sin dato: 0 | abiertas: 549 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 960 | sin dato: 0 | abiertas: 592 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 451 | 133 | 99.00c | 99.56% | +0.56 pts | -0.06 a +1.18 | 2 |
+| cripto_cierre | todas | 456 | 137 | 99.00c | 99.56% | +0.56 pts | -0.05 a +1.18 | 2 |
 | cripto_cierre | optimista | 104 | 44 | 98.56c | 98.08% | -0.48 pts | -3.22 a +2.25 | 2 |
 | cripto_cierre | conservadora | 90 | 43 | 98.41c | 97.78% | -0.63 pts | -3.79 a +2.53 | 2 |
 | deportes_previo | todas | 379 | 145 | 98.08c | 97.63% | -0.46 pts | -2.89 a +1.98 | 9 |
@@ -51,7 +52,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | post_fin_95_97 | todas | 29 | 20 | 96.02c | 100.00% | +3.98 pts | +3.70 a +4.26 | 0 |
 | post_fin_95_97 | optimista | 10 | 9 | 96.01c | 100.00% | +3.99 pts | +3.50 a +4.48 | 0 |
 | post_fin_95_97 | conservadora | 9 | 8 | 96.07c | 100.00% | +3.93 pts | +3.40 a +4.46 | 0 |
-| TOTAL | todas | 955 | 324 | 98.53c | 98.85% | +0.32 pts | -0.70 a +1.33 | 11 |
+| TOTAL | todas | 960 | 328 | 98.53c | 98.85% | +0.32 pts | -0.69 a +1.33 | 11 |
 | TOTAL | optimista | 154 | 83 | 98.30c | 98.70% | +0.40 pts | -1.42 a +2.21 | 2 |
 | TOTAL | conservadora | 137 | 81 | 98.19c | 98.54% | +0.35 pts | -1.68 a +2.39 | 2 |
 
