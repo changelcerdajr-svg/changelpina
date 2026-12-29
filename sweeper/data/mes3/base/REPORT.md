@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 3.0 de 28 | corridas: 83
-- Dias efectivos (con datos para ver llenados): 3.0 de 3.0
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 3.1 de 28 | corridas: 84
+- Dias efectivos (con datos para ver llenados): 3.1 de 3.1
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 97 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 83 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,016.84 | P&L: $+16.84 (+1.68%)
-- Efectivo libre: $409.00 | en ordenes abiertas: $508.05 (10) | en posiciones: $101.80 (2)
+- Escaner: 99 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 84 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,016.82 | P&L: $+16.82 (+1.68%)
+- Efectivo libre: $358.16 | en ordenes abiertas: $558.89 (11) | en posiciones: $101.80 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 96 colocadas, 18 llenadas, 2 que solo se habrian llenado en la lectura optimista, 68 expiradas, 0 sin dato
+- Ordenes virtuales: 97 colocadas, 18 llenadas, 2 que solo se habrian llenado en la lectura optimista, 68 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,7 +34,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 960 | sin dato: 0 | abiertas: 592 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 960 | sin dato: 0 | abiertas: 642 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -71,7 +71,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (3.0 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (3.1 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: +0.40 pts (IC95 -1.42 a +2.21; n=154, 83 eventos, 2 perdidas)
 - Conservadora: +0.35 pts (IC95 -1.68 a +2.39; n=137, 81 eventos, 2 perdidas)
