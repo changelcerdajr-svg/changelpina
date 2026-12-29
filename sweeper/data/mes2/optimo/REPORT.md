@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.8 de 28 | corridas: 484
-- Dias efectivos (con datos para ver llenados): 14.2 de 18.8
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.9 de 28 | corridas: 485
+- Dias efectivos (con datos para ver llenados): 14.2 de 18.9
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 118 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 92 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.29 | P&L: $-38.71 (-3.87%)
-- Efectivo libre: $195.10 | en ordenes abiertas: $476.25 (12) | en posiciones: $291.06 (7)
+- Escaner: 122 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 93 corridas
+- Capital inicial: $1,000.00 | valor actual: $961.54 | P&L: $-38.46 (-3.85%)
+- Efectivo libre: $195.04 | en ordenes abiertas: $476.31 (12) | en posiciones: $291.06 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 752 colocadas, 120 llenadas, 281 tocadas sin llenarse (sorteo 30%), 339 expiradas, 0 sin dato
+- Ordenes virtuales: 754 colocadas, 120 llenadas, 283 tocadas sin llenarse (sorteo 30%), 339 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,27 +38,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $46.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
 | $41.35 | 98.0c | 97.7c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
 | $48.08 | 98.9c | 98.9c | deportes_ganador |  | Spartanburg Methodist Pioneers vs. UNC Asheville Bulldogs |
-| $5.99 | 98.4c | 98.8c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
-| $48.08 | 99.3c | 98.0c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
+| $5.99 | 98.4c | 99.2c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
+| $48.08 | 99.3c | 98.5c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8435 | sin dato: 0 | abiertas: 608 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8443 | sin dato: 0 | abiertas: 604 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4303 | 49 | 99.02c | 99.28% | +0.26 pts | +0.01 a +0.50 | 31 |
-| clima_cierre | tocadas | 2366 | 47 | 98.78c | 98.82% | +0.04 pts | -0.38 a +0.45 | 28 |
-| cripto_cierre | todas | 2875 | 199 | 98.80c | 99.62% | +0.82 pts | +0.48 a +1.15 | 11 |
-| cripto_cierre | tocadas | 1995 | 137 | 98.67c | 99.45% | +0.77 pts | +0.29 a +1.26 | 11 |
+| clima_cierre | todas | 4304 | 49 | 99.02c | 99.28% | +0.26 pts | +0.01 a +0.50 | 31 |
+| clima_cierre | tocadas | 2367 | 47 | 98.78c | 98.82% | +0.04 pts | -0.38 a +0.45 | 28 |
+| cripto_cierre | todas | 2882 | 200 | 98.80c | 99.62% | +0.82 pts | +0.48 a +1.15 | 11 |
+| cripto_cierre | tocadas | 2002 | 138 | 98.68c | 99.45% | +0.77 pts | +0.29 a +1.26 | 11 |
 | deportes_ganador | todas | 390 | 143 | 98.43c | 99.49% | +1.06 pts | +0.35 a +1.77 | 2 |
 | deportes_ganador | tocadas | 282 | 125 | 98.27c | 99.65% | +1.37 pts | +0.67 a +2.08 | 1 |
 | otros_cierre | todas | 867 | 66 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.24 | 0 |
 | otros_cierre | tocadas | 588 | 61 | 98.70c | 100.00% | +1.30 pts | +1.20 a +1.40 | 0 |
-| TOTAL | todas | 8435 | 457 | 98.91c | 99.48% | +0.57 pts | +0.38 a +0.76 | 44 |
-| TOTAL | tocadas | 5231 | 370 | 98.70c | 99.24% | +0.53 pts | +0.25 a +0.81 | 40 |
+| TOTAL | todas | 8443 | 458 | 98.91c | 99.48% | +0.57 pts | +0.38 a +0.76 | 44 |
+| TOTAL | tocadas | 5239 | 371 | 98.70c | 99.24% | +0.53 pts | +0.25 a +0.82 | 40 |
 
 Peores casos del registro sombra:
 
