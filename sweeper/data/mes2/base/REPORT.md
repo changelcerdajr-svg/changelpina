@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 18.9 de 28 | corridas: 486
-- Dias efectivos (con datos para ver llenados): 14.3 de 18.9
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.0 de 28 | corridas: 487
+- Dias efectivos (con datos para ver llenados): 14.3 de 19.0
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 123 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 94 corridas
+- Escaner: 125 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 95 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,046.55 | P&L: $+46.55 (+4.66%)
 - Efectivo libre: $366.16 | en ordenes abiertas: $519.74 (10) | en posiciones: $160.52 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -38,7 +38,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7061 | sin dato: 0 | abiertas: 576 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7183 | sin dato: 0 | abiertas: 467 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -46,18 +46,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2698 | 162 | 98.77c | 99.52% | +0.74 pts | +0.38 a +1.11 | 13 |
 | cripto_cierre | tocadas | 1893 | 129 | 98.64c | 99.31% | +0.67 pts | +0.14 a +1.20 | 13 |
-| deportes_previo | todas | 3407 | 294 | 98.11c | 98.43% | +0.32 pts | -0.20 a +0.84 | 55 |
-| deportes_previo | tocadas | 2747 | 281 | 97.99c | 98.20% | +0.20 pts | -0.43 a +0.84 | 51 |
+| deportes_previo | todas | 3529 | 295 | 98.11c | 98.40% | +0.28 pts | -0.23 a +0.80 | 58 |
+| deportes_previo | tocadas | 2815 | 282 | 98.00c | 98.17% | +0.17 pts | -0.45 a +0.80 | 53 |
 | otros_cierre | todas | 876 | 67 | 98.89c | 99.89% | +1.00 pts | +0.74 a +1.25 | 1 |
 | otros_cierre | tocadas | 592 | 59 | 98.71c | 99.83% | +1.13 pts | +0.77 a +1.48 | 1 |
 | post_fin_95_97 | todas | 80 | 35 | 96.15c | 100.00% | +3.85 pts | +3.70 a +4.00 | 0 |
 | post_fin_95_97 | tocadas | 65 | 32 | 96.18c | 100.00% | +3.82 pts | +3.69 a +3.96 | 0 |
-| TOTAL | todas | 7061 | 537 | 98.44c | 99.04% | +0.61 pts | +0.32 a +0.90 | 69 |
-| TOTAL | tocadas | 5297 | 483 | 98.28c | 98.80% | +0.52 pts | +0.13 a +0.90 | 65 |
+| TOTAL | todas | 7183 | 538 | 98.43c | 99.02% | +0.58 pts | +0.29 a +0.88 | 72 |
+| TOTAL | tocadas | 5365 | 484 | 98.28c | 98.78% | +0.50 pts | +0.11 a +0.88 | 67 |
 
 Peores casos del registro sombra:
 
 - 99.2c -> pago 0.0 | deportes_previo | ZED FC vs. Montakhab Suez Petrojet: O/U 6.5
+- 99.2c -> pago 0.0 | deportes_previo | Spread: Preston North End FC (-2.5)
 - 99.0c -> pago 0.0 | deportes_previo | GKS Katowice vs. Wisla Krakow: O/U 7.5
 - 98.9c -> pago 0.0 | deportes_previo | Khor Fakkan Club vs. Ajman Club: O/U 7.5
 - 98.9c -> pago 0.0 | deportes_previo | Spread: Rīga FC (-3.5)
@@ -66,7 +67,6 @@ Peores casos del registro sombra:
 - 98.7c -> pago 0.0 | deportes_previo | Esperance Sportive de Tunis vs. Atletico Petroleos de Luanda: O/U 6.5
 - 98.6c -> pago 0.0 | cripto_cierre | Will Bitcoin reach $49,000 on December 22?
 - 98.5c -> pago 0.0 | cripto_cierre | Bitcoin Up or Down - December 10, 7:10PM-7:15PM ET
-- 98.4c -> pago 0.0 | cripto_cierre | SpaceX (SPCX) Up or Down - December 21, 12:15PM-12:30PM ET
 
 ## Veredicto
 
