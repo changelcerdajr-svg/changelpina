@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.9 de 28 | corridas: 79
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.9 de 28 | corridas: 80
 - Dias efectivos (con datos para ver llenados): 2.9 de 2.9
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 90 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 79 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,018.65 | P&L: $+18.65 (+1.86%)
+- Escaner: 92 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 80 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,018.57 | P&L: $+18.57 (+1.86%)
 - Efectivo libre: $408.02 | en ordenes abiertas: $507.93 (10) | en posiciones: $101.65 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 94 colocadas, 17 llenadas, 2 que solo se habrian llenado en la lectura optimista, 67 expiradas, 0 sin dato
@@ -30,11 +30,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.82 | 97.6c | 98.7c | deportes_previo |  | Melbourne Victory FC vs. Wellington Phoenix FC: O/U 6.5 |
-| $50.83 | 97.4c | 98.4c | deportes_previo |  | Sharjah FC vs. Al-Nasr Dubai CSC: O/U 6.5 |
+| $50.83 | 97.4c | 98.2c | deportes_previo |  | Sharjah FC vs. Al-Nasr Dubai CSC: O/U 6.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 945 | sin dato: 0 | abiertas: 515 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 945 | sin dato: 0 | abiertas: 529 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
