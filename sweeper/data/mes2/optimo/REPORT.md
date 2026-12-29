@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.2 de 28 | corridas: 468
-- Dias efectivos (con datos para ver llenados): 13.6 de 18.2
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.3 de 28 | corridas: 469
+- Dias efectivos (con datos para ver llenados): 13.6 de 18.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 86 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 76 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.07 | P&L: $-38.93 (-3.89%)
-- Efectivo libre: $198.69 | en ordenes abiertas: $567.82 (14) | en posiciones: $194.89 (5)
+- Escaner: 88 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 77 corridas
+- Capital inicial: $1,000.00 | valor actual: $960.65 | P&L: $-39.35 (-3.93%)
+- Efectivo libre: $198.77 | en ordenes abiertas: $567.73 (14) | en posiciones: $194.89 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 726 colocadas, 116 llenadas, 272 tocadas sin llenarse (sorteo 30%), 324 expiradas, 0 sin dato
+- Ordenes virtuales: 727 colocadas, 116 llenadas, 272 tocadas sin llenarse (sorteo 30%), 325 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,28 +35,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 97.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
-| $46.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
-| $41.35 | 98.0c | 98.1c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
+| $46.90 | 99.3c | 98.8c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
+| $41.35 | 98.0c | 98.0c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
 | $5.99 | 98.4c | 99.0c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8174 | sin dato: 0 | abiertas: 513 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8200 | sin dato: 0 | abiertas: 490 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4146 | 47 | 99.02c | 99.30% | +0.28 pts | +0.02 a +0.54 | 29 |
-| clima_cierre | tocadas | 2281 | 45 | 98.78c | 98.82% | +0.04 pts | -0.40 a +0.48 | 27 |
+| clima_cierre | todas | 4171 | 47 | 99.02c | 99.28% | +0.26 pts | +0.01 a +0.51 | 30 |
+| clima_cierre | tocadas | 2296 | 45 | 98.78c | 98.78% | +0.00 pts | -0.43 a +0.43 | 28 |
 | cripto_cierre | todas | 2788 | 190 | 98.80c | 99.61% | +0.81 pts | +0.46 a +1.15 | 11 |
 | cripto_cierre | tocadas | 1958 | 134 | 98.67c | 99.44% | +0.77 pts | +0.28 a +1.26 | 11 |
 | deportes_ganador | todas | 390 | 143 | 98.43c | 99.49% | +1.06 pts | +0.35 a +1.77 | 2 |
 | deportes_ganador | tocadas | 282 | 125 | 98.27c | 99.65% | +1.37 pts | +0.67 a +2.08 | 1 |
-| otros_cierre | todas | 850 | 65 | 98.90c | 100.00% | +1.10 pts | +0.98 a +1.23 | 0 |
+| otros_cierre | todas | 851 | 65 | 98.90c | 100.00% | +1.10 pts | +0.97 a +1.23 | 0 |
 | otros_cierre | tocadas | 575 | 59 | 98.71c | 100.00% | +1.29 pts | +1.19 a +1.39 | 0 |
-| TOTAL | todas | 8174 | 445 | 98.90c | 99.49% | +0.58 pts | +0.39 a +0.78 | 42 |
-| TOTAL | tocadas | 5096 | 363 | 98.70c | 99.23% | +0.53 pts | +0.24 a +0.83 | 39 |
+| TOTAL | todas | 8200 | 445 | 98.90c | 99.48% | +0.57 pts | +0.38 a +0.76 | 43 |
+| TOTAL | tocadas | 5111 | 363 | 98.70c | 99.22% | +0.52 pts | +0.23 a +0.80 | 40 |
 
 Peores casos del registro sombra:
 

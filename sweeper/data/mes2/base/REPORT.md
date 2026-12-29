@@ -2,13 +2,13 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 18.2 de 28 | corridas: 468
-- Dias efectivos (con datos para ver llenados): 13.6 de 18.2
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 18.3 de 28 | corridas: 469
+- Dias efectivos (con datos para ver llenados): 13.6 de 18.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 85 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 76 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,046.31 | P&L: $+46.31 (+4.63%)
-- Efectivo libre: $366.86 | en ordenes abiertas: $517.71 (11) | en posiciones: $160.18 (3)
+- Escaner: 87 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 77 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,046.55 | P&L: $+46.55 (+4.66%)
+- Efectivo libre: $420.52 | en ordenes abiertas: $517.71 (11) | en posiciones: $108.19 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 709 colocadas, 131 llenadas, 318 tocadas sin llenarse (sorteo 30%), 249 expiradas, 0 sin dato
 
@@ -19,8 +19,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | 43 | 98.98c | 97.51% | 87.9-99.6% | -1.47 pts | $-33.30 | 0.21 |
 | deportes_previo | 50 | 98.03c | 100.00% | 92.9-100.0% | +1.97 pts | $+50.37 | 0.26 |
 | otros_cierre | 28 | 99.07c | 100.00% | 87.9-100.0% | +0.93 pts | $+13.62 | 0.33 |
-| post_fin_95_97 | 7 | 96.32c | 100.00% | 64.6-100.0% | +3.68 pts | $+14.07 | 0.65 |
-| TOTAL | 128 | 98.48c | 99.16% | 95.7-99.9% | +0.68 pts | $+44.75 | 0.28 |
+| post_fin_95_97 | 8 | 96.39c | 100.00% | 67.6-100.0% | +3.61 pts | $+15.73 | 0.65 |
+| TOTAL | 129 | 98.47c | 99.17% | 95.7-99.9% | +0.70 pts | $+46.42 | 0.28 |
 
 ## Peores casos
 
@@ -34,11 +34,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $51.99 | 96.9c | 99.6c | post_fin_95_97 |  | Will the highest temperature in New York City be between 50°F and 51°F on Decemb |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 6818 | sin dato: 0 | abiertas: 473 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 6821 | sin dato: 0 | abiertas: 486 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -50,10 +49,10 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | deportes_previo | tocadas | 2668 | 273 | 97.99c | 98.22% | +0.23 pts | -0.42 a +0.88 | 49 |
 | otros_cierre | todas | 859 | 65 | 98.90c | 99.88% | +0.99 pts | +0.73 a +1.25 | 1 |
 | otros_cierre | tocadas | 579 | 56 | 98.71c | 99.83% | +1.12 pts | +0.75 a +1.48 | 1 |
-| post_fin_95_97 | todas | 74 | 32 | 96.14c | 100.00% | +3.86 pts | +3.70 a +4.03 | 0 |
-| post_fin_95_97 | tocadas | 59 | 29 | 96.16c | 100.00% | +3.84 pts | +3.69 a +3.98 | 0 |
-| TOTAL | todas | 6818 | 519 | 98.44c | 99.08% | +0.65 pts | +0.35 a +0.94 | 64 |
-| TOTAL | tocadas | 5142 | 465 | 98.28c | 98.84% | +0.56 pts | +0.17 a +0.95 | 61 |
+| post_fin_95_97 | todas | 77 | 33 | 96.16c | 100.00% | +3.84 pts | +3.68 a +4.00 | 0 |
+| post_fin_95_97 | tocadas | 62 | 30 | 96.20c | 100.00% | +3.80 pts | +3.65 a +3.96 | 0 |
+| TOTAL | todas | 6821 | 520 | 98.44c | 99.08% | +0.65 pts | +0.35 a +0.94 | 64 |
+| TOTAL | tocadas | 5145 | 466 | 98.28c | 98.84% | +0.56 pts | +0.17 a +0.95 | 61 |
 
 Peores casos del registro sombra:
 
