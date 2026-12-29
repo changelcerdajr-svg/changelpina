@@ -307,7 +307,10 @@
    "ts": 1798567456.333259,
    "end_ts": 1798592400.0,
    "hours": 6.93,
-   "liq": 26300
+   "liq": 26300,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   },
   {
    "oid": "8107045-1798567456",
@@ -332,7 +335,10 @@
    "ts": 1798567456.333259,
    "end_ts": 1798606800.0,
    "hours": 10.93,
-   "liq": 22347
+   "liq": 22347,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [
@@ -2738,6 +2744,26 @@
    "placed": 2,
    "shadow_open": 668,
    "shadow_closed": 68
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 3,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-29T18:10:43Z",
+   "equity": 1020.16,
+   "cash": 357.35,
+   "orders": 12,
+   "positions": 1,
+   "closed": 17,
+   "scanned": 17407,
+   "candidates": 240,
+   "placed": 0,
+   "shadow_open": 670,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
@@ -16159,6 +16185,42 @@
    "ts": 1798567456,
    "end_ts": 1798675200,
    "q": "Gardner-Webb Runnin' Bulldogs vs. Radford Highlanders (W)",
+   "touched": null
+  },
+  {
+   "id": "8089417",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x014ff628202fe142b6f4d956c63d2cf35b000000000000000000000000000000",
+   "token": "593592678089625906904811241192741871490539272183592135761121459179106598913",
+   "event_id": "1630840",
+   "game_ts": null,
+   "placed_ts": 1798567843.0953634,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798567771,
+   "end_ts": 1798581600,
+   "q": "WTI Crude Oil (WTI) closes above $81 on December 29?",
+   "touched": null
+  },
+  {
+   "id": "7990486",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0130693cdc8f2db02f3ce4049c0c3fc756000000000000000000000000000000",
+   "token": "537847831883446247576370858453357109003798927215154020293077762653120626689",
+   "event_id": "1603726",
+   "game_ts": 1798659000.0,
+   "placed_ts": 1798567843.1639764,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798567771,
+   "end_ts": 1798659000,
+   "q": "Crystal Palace FC vs. AFC Bournemouth: AFC Bournemouth O/U 4.5",
    "touched": null
   }
  ],
