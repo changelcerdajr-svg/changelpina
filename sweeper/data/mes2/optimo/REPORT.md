@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.4 de 28 | corridas: 472
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.4 de 28 | corridas: 473
 - Dias efectivos (con datos para ver llenados): 13.7 de 18.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 93 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 80 corridas
+- Escaner: 95 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 81 corridas
 - Capital inicial: $1,000.00 | valor actual: $961.63 | P&L: $-38.37 (-3.84%)
-- Efectivo libre: $195.73 | en ordenes abiertas: $571.50 (14) | en posiciones: $194.89 (5)
+- Efectivo libre: $194.92 | en ordenes abiertas: $572.31 (14) | en posiciones: $194.89 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 730 colocadas, 117 llenadas, 272 tocadas sin llenarse (sorteo 30%), 327 expiradas, 0 sin dato
+- Ordenes virtuales: 732 colocadas, 117 llenadas, 272 tocadas sin llenarse (sorteo 30%), 329 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 

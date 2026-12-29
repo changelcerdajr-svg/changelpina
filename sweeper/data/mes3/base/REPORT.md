@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.9 de 28 | corridas: 78
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.9 de 28 | corridas: 79
 - Dias efectivos (con datos para ver llenados): 2.9 de 2.9
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 88 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 78 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,018.20 | P&L: $+18.20 (+1.82%)
+- Escaner: 90 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 79 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,018.65 | P&L: $+18.65 (+1.86%)
 - Efectivo libre: $408.02 | en ordenes abiertas: $507.93 (10) | en posiciones: $101.65 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 94 colocadas, 17 llenadas, 2 que solo se habrian llenado en la lectura optimista, 67 expiradas, 0 sin dato
@@ -29,12 +29,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.82 | 97.6c | 97.8c | deportes_previo |  | Melbourne Victory FC vs. Wellington Phoenix FC: O/U 6.5 |
+| $50.82 | 97.6c | 98.7c | deportes_previo |  | Melbourne Victory FC vs. Wellington Phoenix FC: O/U 6.5 |
 | $50.83 | 97.4c | 98.4c | deportes_previo |  | Sharjah FC vs. Al-Nasr Dubai CSC: O/U 6.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 941 | sin dato: 0 | abiertas: 514 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 945 | sin dato: 0 | abiertas: 515 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -49,12 +49,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | otros_cierre | todas | 96 | 28 | 98.88c | 100.00% | +1.12 pts | +0.92 a +1.32 | 0 |
 | otros_cierre | optimista | 11 | 5 | 98.31c | 100.00% | +1.69 pts | +1.27 a +2.11 | 0 |
 | otros_cierre | conservadora | 11 | 5 | 98.31c | 100.00% | +1.69 pts | +1.27 a +2.11 | 0 |
-| post_fin_95_97 | todas | 25 | 19 | 96.06c | 100.00% | +3.94 pts | +3.63 a +4.26 | 0 |
-| post_fin_95_97 | optimista | 9 | 8 | 96.11c | 100.00% | +3.89 pts | +3.40 a +4.38 | 0 |
-| post_fin_95_97 | conservadora | 8 | 7 | 96.19c | 100.00% | +3.81 pts | +3.29 a +4.34 | 0 |
-| TOTAL | todas | 941 | 317 | 98.54c | 98.83% | +0.29 pts | -0.73 a +1.32 | 11 |
-| TOTAL | optimista | 150 | 80 | 98.31c | 98.67% | +0.36 pts | -1.50 a +2.22 | 2 |
-| TOTAL | conservadora | 133 | 78 | 98.19c | 98.50% | +0.31 pts | -1.79 a +2.41 | 2 |
+| post_fin_95_97 | todas | 29 | 20 | 96.02c | 100.00% | +3.98 pts | +3.70 a +4.26 | 0 |
+| post_fin_95_97 | optimista | 10 | 9 | 96.01c | 100.00% | +3.99 pts | +3.50 a +4.48 | 0 |
+| post_fin_95_97 | conservadora | 9 | 8 | 96.07c | 100.00% | +3.93 pts | +3.40 a +4.46 | 0 |
+| TOTAL | todas | 945 | 318 | 98.53c | 98.84% | +0.31 pts | -0.71 a +1.34 | 11 |
+| TOTAL | optimista | 151 | 81 | 98.29c | 98.68% | +0.39 pts | -1.46 a +2.24 | 2 |
+| TOTAL | conservadora | 134 | 79 | 98.16c | 98.51% | +0.34 pts | -1.74 a +2.43 | 2 |
 
 Peores casos del registro sombra:
 
@@ -73,5 +73,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (2.9 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: +0.36 pts (IC95 -1.50 a +2.22; n=150, 80 eventos, 2 perdidas)
-- Conservadora: +0.31 pts (IC95 -1.79 a +2.41; n=133, 78 eventos, 2 perdidas)
+- Optimista: +0.39 pts (IC95 -1.46 a +2.24; n=151, 81 eventos, 2 perdidas)
+- Conservadora: +0.34 pts (IC95 -1.74 a +2.43; n=134, 79 eventos, 2 perdidas)
