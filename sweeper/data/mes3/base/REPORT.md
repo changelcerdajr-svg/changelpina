@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.8 de 28 | corridas: 77
-- Dias efectivos (con datos para ver llenados): 2.8 de 2.8
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 2.9 de 28 | corridas: 78
+- Dias efectivos (con datos para ver llenados): 2.9 de 2.9
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 87 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 77 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,014.29 | P&L: $+14.29 (+1.43%)
-- Efectivo libre: $354.88 | en ordenes abiertas: $507.93 (10) | en posiciones: $152.19 (3)
+- Escaner: 88 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 78 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,018.20 | P&L: $+18.20 (+1.82%)
+- Efectivo libre: $408.02 | en ordenes abiertas: $507.93 (10) | en posiciones: $101.65 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 94 colocadas, 17 llenadas, 2 que solo se habrian llenado en la lectura optimista, 67 expiradas, 0 sin dato
 
@@ -17,8 +17,8 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 1 | 98.70c | 100.00% | 20.7-100.0% | +1.30 pts | $+0.66 | 0.08 |
 | deportes_previo | 10 | 98.24c | 100.00% | 72.2-100.0% | +1.76 pts | $+9.04 | 0.21 |
-| post_fin_95_97 | 3 | 96.60c | 100.00% | 43.8-100.0% | +3.40 pts | $+5.30 | 0.58 |
-| TOTAL | 14 | 97.92c | 100.00% | 78.5-100.0% | +2.08 pts | $+15.00 | 0.28 |
+| post_fin_95_97 | 4 | 96.22c | 100.00% | 51.0-100.0% | +3.78 pts | $+7.90 | 0.62 |
+| TOTAL | 15 | 97.73c | 100.00% | 79.6-100.0% | +2.27 pts | $+17.60 | 0.31 |
 
 ## Peores casos
 
@@ -29,19 +29,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $50.53 | 95.1c | 99.0c | post_fin_95_97 |  | Will the highest temperature in Seattle be 58°F or higher on December 28? |
-| $50.82 | 97.6c | 91.3c | deportes_previo |  | Melbourne Victory FC vs. Wellington Phoenix FC: O/U 6.5 |
+| $50.82 | 97.6c | 97.8c | deportes_previo |  | Melbourne Victory FC vs. Wellington Phoenix FC: O/U 6.5 |
 | $50.83 | 97.4c | 98.4c | deportes_previo |  | Sharjah FC vs. Al-Nasr Dubai CSC: O/U 6.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 938 | sin dato: 0 | abiertas: 507 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 941 | sin dato: 0 | abiertas: 514 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 442 | 126 | 99.00c | 99.55% | +0.55 pts | -0.08 a +1.19 | 2 |
+| cripto_cierre | todas | 444 | 128 | 98.99c | 99.55% | +0.56 pts | -0.07 a +1.19 | 2 |
 | cripto_cierre | optimista | 101 | 42 | 98.54c | 98.02% | -0.52 pts | -3.34 a +2.29 | 2 |
 | cripto_cierre | conservadora | 87 | 41 | 98.38c | 97.70% | -0.68 pts | -3.95 a +2.59 | 2 |
 | deportes_previo | todas | 376 | 144 | 98.08c | 97.61% | -0.47 pts | -2.93 a +1.99 | 9 |
@@ -50,12 +49,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | otros_cierre | todas | 96 | 28 | 98.88c | 100.00% | +1.12 pts | +0.92 a +1.32 | 0 |
 | otros_cierre | optimista | 11 | 5 | 98.31c | 100.00% | +1.69 pts | +1.27 a +2.11 | 0 |
 | otros_cierre | conservadora | 11 | 5 | 98.31c | 100.00% | +1.69 pts | +1.27 a +2.11 | 0 |
-| post_fin_95_97 | todas | 24 | 18 | 96.10c | 100.00% | +3.90 pts | +3.59 a +4.22 | 0 |
-| post_fin_95_97 | optimista | 8 | 7 | 96.24c | 100.00% | +3.76 pts | +3.30 a +4.23 | 0 |
-| post_fin_95_97 | conservadora | 7 | 6 | 96.34c | 100.00% | +3.66 pts | +3.18 a +4.13 | 0 |
-| TOTAL | todas | 938 | 314 | 98.54c | 98.83% | +0.29 pts | -0.75 a +1.32 | 11 |
-| TOTAL | optimista | 149 | 79 | 98.33c | 98.66% | +0.33 pts | -1.55 a +2.20 | 2 |
-| TOTAL | conservadora | 132 | 77 | 98.21c | 98.48% | +0.27 pts | -1.84 a +2.39 | 2 |
+| post_fin_95_97 | todas | 25 | 19 | 96.06c | 100.00% | +3.94 pts | +3.63 a +4.26 | 0 |
+| post_fin_95_97 | optimista | 9 | 8 | 96.11c | 100.00% | +3.89 pts | +3.40 a +4.38 | 0 |
+| post_fin_95_97 | conservadora | 8 | 7 | 96.19c | 100.00% | +3.81 pts | +3.29 a +4.34 | 0 |
+| TOTAL | todas | 941 | 317 | 98.54c | 98.83% | +0.29 pts | -0.73 a +1.32 | 11 |
+| TOTAL | optimista | 150 | 80 | 98.31c | 98.67% | +0.36 pts | -1.50 a +2.22 | 2 |
+| TOTAL | conservadora | 133 | 78 | 98.19c | 98.50% | +0.31 pts | -1.79 a +2.41 | 2 |
 
 Peores casos del registro sombra:
 
@@ -72,7 +71,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (2.8 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (2.9 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: +0.33 pts (IC95 -1.55 a +2.20; n=149, 79 eventos, 2 perdidas)
-- Conservadora: +0.27 pts (IC95 -1.84 a +2.39; n=132, 77 eventos, 2 perdidas)
+- Optimista: +0.36 pts (IC95 -1.50 a +2.22; n=150, 80 eventos, 2 perdidas)
+- Conservadora: +0.31 pts (IC95 -1.79 a +2.41; n=133, 78 eventos, 2 perdidas)

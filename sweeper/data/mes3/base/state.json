@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 354.8847,
+ "cash": 408.0215,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -279,42 +279,13 @@
    "ts": 1798534986.106525,
    "end_ts": 1798565400.0,
    "hours": 8.45,
-   "liq": 2699
+   "liq": 2699,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [
-  {
-   "oid": "8050153-1798470171",
-   "id": "8050153",
-   "q": "Will the highest temperature in Seattle be 58°F or higher on December 28?",
-   "cat": "clima",
-   "rule": "post_fin_95_97",
-   "event": "1620229",
-   "side": 1,
-   "condition_id": "0x02fabbd654d5c6b7ea20b77e6d9f21c287000b00000000000000000000000a00",
-   "token": "1347633868290740410826974763147942258514431945626673785365358156888431135233",
-   "event_id": "1620229",
-   "game_ts": null,
-   "placed_ts": 1798470213.7247314,
-   "px": 0.951,
-   "tick": 0.001,
-   "mid": 0.9515,
-   "bid": 0.945,
-   "ask": 0.958,
-   "shares": 53.1368,
-   "cost": 50.5331,
-   "ts": 1798470171.671266,
-   "end_ts": 1798459200.0,
-   "hours": -3.05,
-   "liq": 1090,
-   "vol_opt": 103.74,
-   "vol_cons": 67.63,
-   "t_opt": 1798472320,
-   "fill_ts": 1798473412,
-   "mark": 0.9895,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7867456-1798495387",
    "id": "7867456",
@@ -343,7 +314,7 @@
    "vol_cons": 142.99,
    "t_opt": 1798520791,
    "fill_ts": 1798520791,
-   "mark": 0.9135,
+   "mark": 0.978,
    "stuck": false,
    "disputed": false
   },
@@ -896,6 +867,43 @@
    "result": 1.0,
    "closed_ts": "2026-12-29T07:03:08Z",
    "days": 0.57
+  },
+  {
+   "oid": "8050153-1798470171",
+   "id": "8050153",
+   "q": "Will the highest temperature in Seattle be 58°F or higher on December 28?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1620229",
+   "side": 1,
+   "condition_id": "0x02fabbd654d5c6b7ea20b77e6d9f21c287000b00000000000000000000000a00",
+   "token": "1347633868290740410826974763147942258514431945626673785365358156888431135233",
+   "event_id": "1620229",
+   "game_ts": null,
+   "placed_ts": 1798470213.7247314,
+   "px": 0.951,
+   "tick": 0.001,
+   "mid": 0.9515,
+   "bid": 0.945,
+   "ask": 0.958,
+   "shares": 53.1368,
+   "cost": 50.5331,
+   "ts": 1798470171.671266,
+   "end_ts": 1798459200.0,
+   "hours": -3.05,
+   "liq": 1090,
+   "vol_opt": 103.74,
+   "vol_cons": 67.63,
+   "t_opt": 1798472320,
+   "fill_ts": 1798473412,
+   "mark": 0.9895,
+   "stuck": false,
+   "disputed": false,
+   "payout": 53.1368,
+   "pnl": 2.6037,
+   "result": 1.0,
+   "closed_ts": "2026-12-29T09:43:19Z",
+   "days": 0.74
   }
  ],
  "runs": [
@@ -2438,6 +2446,26 @@
    "placed": 1,
    "shadow_open": 507,
    "shadow_closed": 6
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-29T09:44:04Z",
+   "equity": 1018.2,
+   "cash": 408.02,
+   "orders": 10,
+   "positions": 2,
+   "closed": 15,
+   "scanned": 12431,
+   "candidates": 344,
+   "placed": 0,
+   "shadow_open": 514,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
@@ -4120,28 +4148,6 @@
    "vol_cons": 0.0,
    "llena_opt": 0,
    "llena_cons": 0
-  },
-  {
-   "id": "8050153",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fabbd654d5c6b7ea20b77e6d9f21c287000b00000000000000000000000a00",
-   "token": "1347633868290740410826974763147942258514431945626673785365358156888431135233",
-   "event_id": "1620229",
-   "game_ts": null,
-   "placed_ts": 1798470213.7300572,
-   "shares": 52.5762,
-   "px": 0.951,
-   "tick": 0.001,
-   "ts": 1798470171,
-   "end_ts": 1798459200,
-   "q": "Will the highest temperature in Seattle be 58°F or higher on December 28?",
-   "touched": "ok",
-   "vol_opt": 269.6,
-   "vol_cons": 233.49,
-   "llena_opt": 1,
-   "llena_cons": 1
   },
   {
    "id": "8053238",
@@ -7620,42 +7626,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8081684",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0176ba8a287b29aefc18f21a1d21c6cb5d000000000000000000000000000000",
-   "token": "662088251783416765653750268710408777214722488054025572710048986492867444736",
-   "event_id": "1627865",
-   "game_ts": null,
-   "placed_ts": 1798491896.6407087,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798491823,
-   "end_ts": 1798491900,
-   "q": "Solana Up or Down - December 28, 4:00PM-4:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8081703",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01ba31cee2fe8a547b25e7c5b6449e99de000000000000000000000000000000",
-   "token": "781290165857341788563255626995789219623734101065369409819771061784490803200",
-   "event_id": "1627885",
-   "game_ts": null,
-   "placed_ts": 1798491896.640818,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798491823,
-   "end_ts": 1798491900,
-   "q": "Ethereum Up or Down - December 28, 4:00PM-4:05PM ET",
-   "touched": null
-  },
-  {
    "id": "8053214",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -7671,7 +7641,11 @@
    "ts": 1798491823,
    "end_ts": 1798556400,
    "q": "Wadi Degla SC vs. Asyut Petroleum SC: O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8005640",
@@ -7689,7 +7663,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Wigan Athletic FC vs. Notts County FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8005701",
@@ -7707,7 +7685,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Plymouth Argyle FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006580",
@@ -7725,7 +7707,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Swindon Town FC vs. Exeter City FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8008362",
@@ -7743,7 +7729,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Boston United FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098254",
@@ -7761,7 +7751,11 @@
    "ts": 1798491823,
    "end_ts": 1798575300,
    "q": "Spread: Southampton FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098255",
@@ -7779,7 +7773,11 @@
    "ts": 1798491823,
    "end_ts": 1798575300,
    "q": "Spread: West Ham United FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098267",
@@ -7797,7 +7795,11 @@
    "ts": 1798491823,
    "end_ts": 1798575300,
    "q": "Southampton FC vs. West Ham United FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098268",
@@ -7815,7 +7817,11 @@
    "ts": 1798491823,
    "end_ts": 1798575300,
    "q": "Southampton FC vs. West Ham United FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098306",
@@ -7833,7 +7839,11 @@
    "ts": 1798491823,
    "end_ts": 1798574400,
    "q": "Birmingham City FC vs. Cardiff City FC: O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098313",
@@ -7851,7 +7861,11 @@
    "ts": 1798491823,
    "end_ts": 1798574400,
    "q": "Birmingham City FC vs. Cardiff City FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098314",
@@ -7869,7 +7883,11 @@
    "ts": 1798491823,
    "end_ts": 1798574400,
    "q": "Birmingham City FC vs. Cardiff City FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098347",
@@ -7887,7 +7905,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Sheffield United FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098358",
@@ -7905,7 +7927,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Derby County FC vs. Sheffield United FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098359",
@@ -7923,7 +7949,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Derby County FC vs. Sheffield United FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098360",
@@ -7941,7 +7971,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Derby County FC vs. Sheffield United FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098390",
@@ -7959,7 +7993,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Watford FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098404",
@@ -7977,7 +8015,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Watford FC vs. Wolverhampton Wanderers FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098405",
@@ -7995,7 +8037,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Watford FC vs. Wolverhampton Wanderers FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098406",
@@ -8013,7 +8059,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Watford FC vs. Wolverhampton Wanderers FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098439",
@@ -8031,7 +8081,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Stoke City FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098450",
@@ -8049,7 +8103,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Bristol City FC vs. Stoke City FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098451",
@@ -8067,7 +8125,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Bristol City FC vs. Stoke City FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098452",
@@ -8085,7 +8147,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Bristol City FC vs. Stoke City FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098458",
@@ -8103,7 +8169,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Bristol City FC vs. Stoke City FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098496",
@@ -8121,7 +8191,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Swansea City AFC vs. Queens Park Rangers FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098497",
@@ -8139,7 +8213,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Swansea City AFC vs. Queens Park Rangers FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098498",
@@ -8157,7 +8235,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Swansea City AFC vs. Queens Park Rangers FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098527",
@@ -8175,7 +8257,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Preston North End FC (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098529",
@@ -8193,7 +8279,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Preston North End FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098542",
@@ -8211,7 +8301,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "West Bromwich Albion FC vs. Preston North End FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098543",
@@ -8229,7 +8323,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "West Bromwich Albion FC vs. Preston North End FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098544",
@@ -8247,7 +8345,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "West Bromwich Albion FC vs. Preston North End FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098575",
@@ -8265,7 +8367,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Portsmouth FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098576",
@@ -8283,7 +8389,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Millwall FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098588",
@@ -8301,7 +8411,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Millwall FC vs. Portsmouth FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098589",
@@ -8319,7 +8433,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Millwall FC vs. Portsmouth FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098590",
@@ -8337,7 +8455,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Millwall FC vs. Portsmouth FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098596",
@@ -8355,7 +8477,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Millwall FC vs. Portsmouth FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098634",
@@ -8373,7 +8499,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Burnley FC vs. Lincoln City FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098635",
@@ -8391,7 +8521,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Burnley FC vs. Lincoln City FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098636",
@@ -8409,7 +8543,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Burnley FC vs. Lincoln City FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098689",
@@ -8427,7 +8565,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Spread: Charlton Athletic FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098717",
@@ -8445,7 +8587,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Norwich City FC vs. Charlton Athletic FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098718",
@@ -8463,7 +8609,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Norwich City FC vs. Charlton Athletic FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098827",
@@ -8481,7 +8631,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Middlesbrough FC vs. Bolton Wanderers FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8098831",
@@ -8499,7 +8653,11 @@
    "ts": 1798491823,
    "end_ts": 1798573500,
    "q": "Middlesbrough FC vs. Bolton Wanderers FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094119",
@@ -8517,7 +8675,11 @@
    "ts": 1798491823,
    "end_ts": 1798588800,
    "q": "Columbus Blue Jackets vs. Montreal Canadiens: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094159",
@@ -8535,7 +8697,11 @@
    "ts": 1798491823,
    "end_ts": 1798588800,
    "q": "Nashville Predators vs. Tampa Bay Lightning: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7830207",
@@ -8553,7 +8719,11 @@
    "ts": 1798491823,
    "end_ts": 1798599600,
    "q": "Samford Bulldogs vs. Alabama Crimson Tide",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094079",
@@ -8571,7 +8741,11 @@
    "ts": 1798491823,
    "end_ts": 1798596000,
    "q": "St. Louis Blues vs. Colorado Avalanche: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8094099",
@@ -8589,7 +8763,11 @@
    "ts": 1798491823,
    "end_ts": 1798592400,
    "q": "San Jose Sharks vs. Calgary Flames: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7518570",
@@ -12513,6 +12691,186 @@
    "ts": 1798534986,
    "end_ts": 1798635300,
    "q": "Spread: Hatta SC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8088075",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01aca63d77e671f33a76ebdb5b54aa635c000000000000000000000000000000",
+   "token": "757357890802424754211936764885942754478569314523392951507563742067672743937",
+   "event_id": "1630172",
+   "game_ts": null,
+   "placed_ts": 1798537444.6582665,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798537500,
+   "q": "Gold Up or Down - December 29, 4:30AM-4:45AM ET",
+   "touched": null
+  },
+  {
+   "id": "8088082",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01de168bba4d87e7ef7ca0f57d557e8492000000000000000000000000000000",
+   "token": "844708502436264441481817019437239441554470059477151549361358231005256744961",
+   "event_id": "1630179",
+   "game_ts": null,
+   "placed_ts": 1798537444.6583045,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798537500,
+   "q": "XRP Up or Down - December 29, 4:30AM-4:45AM ET",
+   "touched": null
+  },
+  {
+   "id": "8088083",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01ccb4988fe725cb7c84673d6a5e8de97a000000000000000000000000000000",
+   "token": "813996077207118830788723976580464899700079156890918880993624807393273577473",
+   "event_id": "1630180",
+   "game_ts": null,
+   "placed_ts": 1798537444.6583312,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798537500,
+   "q": "Solana Up or Down - December 29, 4:30AM-4:45AM ET",
+   "touched": null
+  },
+  {
+   "id": "8088091",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x015902fa5a49fa3de5d6a114717ed1e43c000000000000000000000000000000",
+   "token": "609582790336441793884911649981325113285569164142336612926265150361374294017",
+   "event_id": "1630188",
+   "game_ts": null,
+   "placed_ts": 1798537444.6583526,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798537500,
+   "q": "Bitcoin Up or Down - December 29, 4:30AM-4:45AM ET",
+   "touched": null
+  },
+  {
+   "id": "8098516",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01780135129e7d8287781ae02ffb2f657e000000000000000000000000000000",
+   "token": "664342828941013024119685525899590195139049534074442518047185393076202897409",
+   "event_id": "1632826",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798537444.7016737,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798573500,
+   "q": "Swansea City AFC vs. Queens Park Rangers FC: Queens Park Rangers FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8098623",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0186df8aeaba8bd81372d0fe442086c7a7000000000000000000000000000000",
+   "token": "690613189891361184127196120140914759058328542961390391865096626416287481857",
+   "event_id": "1632829",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798537444.7022746,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798573500,
+   "q": "Spread: Lincoln City FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8098737",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0140013e19ef26f79274c07fe84f9bca4d000000000000000000000000000000",
+   "token": "565399636723311946064884313755302245915033676878063398619749199598885797889",
+   "event_id": "1632832",
+   "game_ts": 1798573500.0,
+   "placed_ts": 1798537444.7026505,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798573500,
+   "q": "Norwich City FC vs. Charlton Athletic FC: Norwich City FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8101835",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017c54c8a7d991eb6e89d1c33fdadc0d4e000000000000000000000000000000",
+   "token": "671987040974905697457200105510507243780812726570629169249847804689609916417",
+   "event_id": "1564234",
+   "game_ts": 1798588800.0,
+   "placed_ts": 1798537444.7097178,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798588800,
+   "q": "Spread: Magic (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "8103969",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01fc64a205e8be379ce97f0f0d195eccbe000000000000000000000000000000",
+   "token": "898252851675764764194599255028105956655622603460970653093383043658939367425",
+   "event_id": "1564238",
+   "game_ts": 1798592400.0,
+   "placed_ts": 1798537444.7225292,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798592400,
+   "q": "Spread: Spurs (-29.5)",
+   "touched": null
+  },
+  {
+   "id": "8013231",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020af004b10858961833d6ac13f29b6605008000000000000000000000000600",
+   "token": "923950713421042011109887807851847047406240517724769223249354224718709786113",
+   "event_id": "1607936",
+   "game_ts": null,
+   "placed_ts": 1798537444.7298102,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798537398,
+   "end_ts": 1798606740,
+   "q": "Will \"The Murder of JonBenét Ramsey: Limited Series\" be the #2 global Netflix show this we",
    "touched": null
   }
  ],
