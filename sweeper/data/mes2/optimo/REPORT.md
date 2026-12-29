@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.6 de 28 | corridas: 478
-- Dias efectivos (con datos para ver llenados): 14.0 de 18.6
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.7 de 28 | corridas: 479
+- Dias efectivos (con datos para ver llenados): 14.0 de 18.7
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 104 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 86 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.65 | P&L: $-38.35 (-3.83%)
+- Escaner: 106 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 87 corridas
+- Capital inicial: $1,000.00 | valor actual: $961.80 | P&L: $-38.20 (-3.82%)
 - Efectivo libre: $194.78 | en ordenes abiertas: $572.45 (14) | en posiciones: $194.89 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 740 colocadas, 117 llenadas, 275 tocadas sin llenarse (sorteo 30%), 334 expiradas, 0 sin dato
@@ -36,27 +36,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.33 | 99.6c | 97.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $46.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
-| $41.35 | 98.0c | 97.8c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
+| $41.35 | 98.0c | 98.1c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
 | $5.99 | 98.4c | 98.8c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8284 | sin dato: 0 | abiertas: 637 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8301 | sin dato: 0 | abiertas: 635 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4229 | 48 | 99.02c | 99.29% | +0.27 pts | +0.02 a +0.52 | 30 |
-| clima_cierre | tocadas | 2325 | 46 | 98.78c | 98.80% | +0.02 pts | -0.41 a +0.44 | 28 |
+| clima_cierre | todas | 4244 | 48 | 99.02c | 99.29% | +0.27 pts | +0.02 a +0.52 | 30 |
+| clima_cierre | tocadas | 2334 | 46 | 98.78c | 98.80% | +0.02 pts | -0.40 a +0.44 | 28 |
 | cripto_cierre | todas | 2809 | 196 | 98.80c | 99.61% | +0.81 pts | +0.47 a +1.15 | 11 |
 | cripto_cierre | tocadas | 1965 | 136 | 98.67c | 99.44% | +0.77 pts | +0.28 a +1.26 | 11 |
 | deportes_ganador | todas | 390 | 143 | 98.43c | 99.49% | +1.06 pts | +0.35 a +1.77 | 2 |
 | deportes_ganador | tocadas | 282 | 125 | 98.27c | 99.65% | +1.37 pts | +0.67 a +2.08 | 1 |
-| otros_cierre | todas | 856 | 65 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.24 | 0 |
-| otros_cierre | tocadas | 580 | 60 | 98.71c | 100.00% | +1.29 pts | +1.19 a +1.39 | 0 |
-| TOTAL | todas | 8284 | 452 | 98.90c | 99.48% | +0.58 pts | +0.38 a +0.77 | 43 |
-| TOTAL | tocadas | 5152 | 367 | 98.70c | 99.22% | +0.52 pts | +0.23 a +0.81 | 40 |
+| otros_cierre | todas | 858 | 65 | 98.89c | 100.00% | +1.11 pts | +0.98 a +1.24 | 0 |
+| otros_cierre | tocadas | 582 | 60 | 98.70c | 100.00% | +1.30 pts | +1.19 a +1.40 | 0 |
+| TOTAL | todas | 8301 | 452 | 98.90c | 99.48% | +0.58 pts | +0.39 a +0.77 | 43 |
+| TOTAL | tocadas | 5163 | 367 | 98.70c | 99.23% | +0.52 pts | +0.24 a +0.81 | 40 |
 
 Peores casos del registro sombra:
 
