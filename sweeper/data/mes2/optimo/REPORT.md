@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.5 de 28 | corridas: 475
-- Dias efectivos (con datos para ver llenados): 13.8 de 18.5
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 18.5 de 28 | corridas: 476
+- Dias efectivos (con datos para ver llenados): 13.9 de 18.5
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 98 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 83 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.57 | P&L: $-38.43 (-3.84%)
-- Efectivo libre: $194.88 | en ordenes abiertas: $572.35 (14) | en posiciones: $194.89 (5)
+- Escaner: 100 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 84 corridas
+- Capital inicial: $1,000.00 | valor actual: $961.55 | P&L: $-38.45 (-3.84%)
+- Efectivo libre: $194.89 | en ordenes abiertas: $572.34 (14) | en posiciones: $194.89 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 735 colocadas, 117 llenadas, 273 tocadas sin llenarse (sorteo 30%), 331 expiradas, 0 sin dato
+- Ordenes virtuales: 736 colocadas, 117 llenadas, 274 tocadas sin llenarse (sorteo 30%), 331 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,12 +36,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.33 | 99.6c | 97.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $46.90 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 10°C on December 29? |
-| $41.35 | 98.0c | 97.6c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
+| $41.35 | 98.0c | 97.5c | deportes_ganador |  | Houston Christian Huskies vs. Oklahoma State Cowboys |
 | $5.99 | 98.4c | 98.5c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8272 | sin dato: 0 | abiertas: 551 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8272 | sin dato: 0 | abiertas: 600 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
