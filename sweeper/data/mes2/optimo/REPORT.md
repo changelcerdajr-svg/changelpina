@@ -2,25 +2,25 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.2 de 28 | corridas: 494
-- Dias efectivos (con datos para ver llenados): 14.5 de 19.2
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.2 de 28 | corridas: 495
+- Dias efectivos (con datos para ver llenados): 14.6 de 19.2
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 137 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 102 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.72 | P&L: $-38.28 (-3.83%)
-- Efectivo libre: $195.40 | en ordenes abiertas: $331.82 (10) | en posiciones: $437.00 (9)
+- Escaner: 138 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 103 corridas
+- Capital inicial: $1,000.00 | valor actual: $961.67 | P&L: $-38.33 (-3.83%)
+- Efectivo libre: $195.32 | en ordenes abiertas: $332.13 (10) | en posiciones: $437.01 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 767 colocadas, 126 llenadas, 288 tocadas sin llenarse (sorteo 30%), 343 expiradas, 0 sin dato
+- Ordenes virtuales: 770 colocadas, 127 llenadas, 288 tocadas sin llenarse (sorteo 30%), 345 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | clima_cierre | 25 | 98.88c | 95.86% | 80.5-99.3% | -3.03 pts | $-37.96 | 0.91 |
-| cripto_cierre | 34 | 99.05c | 96.93% | 85.1-99.5% | -2.12 pts | $-35.84 | 0.19 |
+| cripto_cierre | 35 | 99.06c | 97.02% | 85.5-99.5% | -2.04 pts | $-35.60 | 0.20 |
 | deportes_ganador | 32 | 98.22c | 100.00% | 89.3-100.0% | +1.78 pts | $+27.95 | 0.53 |
 | otros_cierre | 26 | 99.20c | 100.00% | 87.1-100.0% | +0.80 pts | $+10.08 | 0.65 |
-| TOTAL | 117 | 98.82c | 98.21% | 94.0-99.5% | -0.61 pts | $-35.78 | 0.54 |
+| TOTAL | 118 | 98.83c | 98.22% | 94.0-99.5% | -0.60 pts | $-35.54 | 0.54 |
 
 ## Peores casos
 
@@ -36,31 +36,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.33 | 99.6c | 94.5c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $48.06 | 98.5c | 99.7c | deportes_ganador |  | Samford Bulldogs vs. Alabama Crimson Tide |
-| $48.07 | 99.5c | 99.8c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 29? |
 | $48.08 | 99.3c | 98.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
 | $48.08 | 99.3c | 99.5c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
 | $47.98 | 99.3c | 97.8c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
-| $47.99 | 99.1c | 98.3c | clima_cierre |  | Will the highest temperature in Seoul (Incheon) be 7°C on December 30? |
+| $47.99 | 99.1c | 98.0c | clima_cierre |  | Will the highest temperature in Seoul (Incheon) be 7°C on December 30? |
 | $48.08 | 97.0c | 97.5c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
+| $48.09 | 98.0c | 98.0c | deportes_ganador |  | Culver-Stockton Wildcats vs. Western Illinois Leathernecks |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8611 | sin dato: 0 | abiertas: 580 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8675 | sin dato: 0 | abiertas: 540 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4386 | 49 | 99.02c | 99.27% | +0.25 pts | +0.00 a +0.49 | 32 |
-| clima_cierre | tocadas | 2413 | 47 | 98.78c | 98.84% | +0.06 pts | -0.35 a +0.47 | 28 |
-| cripto_cierre | todas | 2906 | 204 | 98.80c | 99.62% | +0.83 pts | +0.50 a +1.16 | 11 |
-| cripto_cierre | tocadas | 2011 | 140 | 98.67c | 99.45% | +0.78 pts | +0.30 a +1.26 | 11 |
-| deportes_ganador | todas | 411 | 150 | 98.43c | 99.51% | +1.08 pts | +0.41 a +1.76 | 2 |
-| deportes_ganador | tocadas | 294 | 130 | 98.29c | 99.66% | +1.37 pts | +0.70 a +2.05 | 1 |
-| otros_cierre | todas | 908 | 68 | 98.88c | 100.00% | +1.12 pts | +1.00 a +1.24 | 0 |
-| otros_cierre | tocadas | 623 | 63 | 98.70c | 100.00% | +1.30 pts | +1.20 a +1.40 | 0 |
-| TOTAL | todas | 8611 | 471 | 98.90c | 99.48% | +0.57 pts | +0.39 a +0.76 | 45 |
-| TOTAL | tocadas | 5341 | 380 | 98.70c | 99.25% | +0.55 pts | +0.27 a +0.83 | 40 |
+| clima_cierre | todas | 4394 | 49 | 99.02c | 99.27% | +0.25 pts | +0.00 a +0.49 | 32 |
+| clima_cierre | tocadas | 2418 | 47 | 98.78c | 98.84% | +0.06 pts | -0.35 a +0.47 | 28 |
+| cripto_cierre | todas | 2947 | 205 | 98.80c | 99.63% | +0.83 pts | +0.51 a +1.16 | 11 |
+| cripto_cierre | tocadas | 2043 | 141 | 98.67c | 99.46% | +0.79 pts | +0.32 a +1.26 | 11 |
+| deportes_ganador | todas | 421 | 151 | 98.43c | 99.52% | +1.10 pts | +0.44 a +1.76 | 2 |
+| deportes_ganador | tocadas | 301 | 131 | 98.29c | 99.67% | +1.38 pts | +0.72 a +2.04 | 1 |
+| otros_cierre | todas | 913 | 69 | 98.88c | 100.00% | +1.12 pts | +1.00 a +1.25 | 0 |
+| otros_cierre | tocadas | 627 | 64 | 98.70c | 100.00% | +1.30 pts | +1.21 a +1.40 | 0 |
+| TOTAL | todas | 8675 | 474 | 98.90c | 99.48% | +0.58 pts | +0.39 a +0.77 | 45 |
+| TOTAL | tocadas | 5389 | 383 | 98.70c | 99.26% | +0.55 pts | +0.28 a +0.83 | 40 |
 
 Peores casos del registro sombra:
 
