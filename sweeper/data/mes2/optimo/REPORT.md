@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.9 de 28 | corridas: 512
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.9 de 28 | corridas: 513
 - Dias efectivos (con datos para ver llenados): 15.2 de 19.9
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 164 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 120 corridas
-- Capital inicial: $1,000.00 | valor actual: $965.38 | P&L: $-34.62 (-3.46%)
-- Efectivo libre: $197.38 | en ordenes abiertas: $379.60 (10) | en posiciones: $391.75 (9)
+- Escaner: 165 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 121 corridas
+- Capital inicial: $1,000.00 | valor actual: $965.71 | P&L: $-34.29 (-3.43%)
+- Efectivo libre: $197.36 | en ordenes abiertas: $379.61 (10) | en posiciones: $391.75 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 794 colocadas, 133 llenadas, 298 tocadas sin llenarse (sorteo 30%), 353 expiradas, 0 sin dato
+- Ordenes virtuales: 795 colocadas, 133 llenadas, 299 tocadas sin llenarse (sorteo 30%), 353 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,28 +39,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.08 | 99.3c | 99.7c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
 | $47.98 | 99.3c | 99.9c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
 | $48.09 | 98.0c | 98.8c | deportes_ganador |  | Culver-Stockton Wildcats vs. Western Illinois Leathernecks |
-| $48.07 | 97.5c | 95.7c | deportes_ganador |  | Fordham Rams vs. Rhode Island Rams (W) |
-| $44.42 | 98.8c | 97.0c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $48.07 | 97.5c | 95.0c | deportes_ganador |  | Fordham Rams vs. Rhode Island Rams (W) |
+| $44.42 | 98.8c | 98.5c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $6.37 | 98.2c | 98.0c | deportes_ganador |  | Gardner-Webb Runnin' Bulldogs vs. Radford Highlanders (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8956 | sin dato: 0 | abiertas: 694 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8964 | sin dato: 0 | abiertas: 711 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4548 | 51 | 99.03c | 99.27% | +0.25 pts | +0.01 a +0.49 | 33 |
-| clima_cierre | tocadas | 2504 | 49 | 98.78c | 98.84% | +0.06 pts | -0.34 a +0.45 | 29 |
+| clima_cierre | todas | 4554 | 51 | 99.03c | 99.28% | +0.25 pts | +0.01 a +0.49 | 33 |
+| clima_cierre | tocadas | 2506 | 49 | 98.78c | 98.84% | +0.06 pts | -0.34 a +0.45 | 29 |
 | cripto_cierre | todas | 3054 | 216 | 98.80c | 99.64% | +0.84 pts | +0.52 a +1.15 | 11 |
 | cripto_cierre | tocadas | 2095 | 148 | 98.67c | 99.47% | +0.80 pts | +0.34 a +1.26 | 11 |
 | deportes_ganador | todas | 423 | 153 | 98.42c | 99.53% | +1.10 pts | +0.45 a +1.76 | 2 |
 | deportes_ganador | tocadas | 303 | 133 | 98.29c | 99.67% | +1.38 pts | +0.73 a +2.04 | 1 |
-| otros_cierre | todas | 931 | 70 | 98.88c | 100.00% | +1.12 pts | +1.00 a +1.25 | 0 |
-| otros_cierre | tocadas | 644 | 65 | 98.70c | 100.00% | +1.30 pts | +1.20 a +1.40 | 0 |
-| TOTAL | todas | 8956 | 490 | 98.91c | 99.49% | +0.58 pts | +0.40 a +0.77 | 46 |
-| TOTAL | tocadas | 5546 | 395 | 98.70c | 99.26% | +0.56 pts | +0.29 a +0.83 | 41 |
+| otros_cierre | todas | 933 | 71 | 98.87c | 100.00% | +1.13 pts | +1.01 a +1.25 | 0 |
+| otros_cierre | tocadas | 646 | 66 | 98.70c | 100.00% | +1.30 pts | +1.20 a +1.40 | 0 |
+| TOTAL | todas | 8964 | 491 | 98.91c | 99.49% | +0.58 pts | +0.40 a +0.77 | 46 |
+| TOTAL | tocadas | 5550 | 396 | 98.70c | 99.26% | +0.56 pts | +0.29 a +0.83 | 41 |
 
 Peores casos del registro sombra:
 
