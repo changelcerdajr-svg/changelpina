@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.6 de 28 | corridas: 505
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.6 de 28 | corridas: 506
 - Dias efectivos (con datos para ver llenados): 15.0 de 19.6
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 152 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 113 corridas
-- Capital inicial: $1,000.00 | valor actual: $964.14 | P&L: $-35.86 (-3.59%)
+- Escaner: 154 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 114 corridas
+- Capital inicial: $1,000.00 | valor actual: $964.09 | P&L: $-35.91 (-3.59%)
 - Efectivo libre: $195.49 | en ordenes abiertas: $235.18 (7) | en posiciones: $535.40 (12)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 785 colocadas, 132 llenadas, 296 tocadas sin llenarse (sorteo 30%), 350 expiradas, 0 sin dato
@@ -36,11 +36,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.33 | 99.6c | 94.5c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $48.08 | 99.3c | 98.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
-| $48.08 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
-| $47.98 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
+| $48.08 | 99.3c | 99.7c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
+| $47.98 | 99.3c | 99.8c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
 | $47.99 | 99.1c | 99.6c | clima_cierre |  | Will the highest temperature in Seoul (Incheon) be 7°C on December 30? |
-| $48.08 | 97.0c | 97.5c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
-| $47.59 | 99.9c | 99.9c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 30? |
+| $48.08 | 97.0c | 97.4c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
+| $47.59 | 99.9c | 99.7c | cripto_cierre |  | Will the price of Ethereum be above $1,300 on December 30? |
 | $48.09 | 98.0c | 98.8c | deportes_ganador |  | Culver-Stockton Wildcats vs. Western Illinois Leathernecks |
 | $48.07 | 97.5c | 97.0c | deportes_ganador |  | Fordham Rams vs. Rhode Island Rams (W) |
 | $44.42 | 98.8c | 98.0c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
@@ -48,7 +48,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8785 | sin dato: 0 | abiertas: 686 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8785 | sin dato: 0 | abiertas: 690 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 

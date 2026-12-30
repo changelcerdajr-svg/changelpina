@@ -346,7 +346,9 @@
    "hours": 6.98,
    "liq": 1057,
    "fill_ts": 1798642875.74327,
-   "mark": 0.984
+   "mark": 0.9845,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11777,6 +11779,26 @@
    "placed": 1,
    "shadow_open": 459,
    "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T15:17:05Z",
+   "equity": 1048.89,
+   "cash": 368.37,
+   "orders": 7,
+   "positions": 6,
+   "closed": 133,
+   "scanned": 12291,
+   "candidates": 172,
+   "placed": 0,
+   "shadow_open": 463,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
@@ -19957,6 +19979,78 @@
    "ts": 1798642875,
    "end_ts": 1798750800,
    "q": "Idaho Vandals vs. Utah Tech Trailblazers (W)",
+   "touched": null
+  },
+  {
+   "id": "8111484",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01696bf01de5b39a10147a07bc387ce7fe000000000000000000000000000000",
+   "token": "638576750779853652731043840502181017503699015124882217823869880317973102593",
+   "event_id": "1636176",
+   "game_ts": null,
+   "placed_ts": 1798643825.2796156,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798643753,
+   "end_ts": 1798664400,
+   "q": "Will Microsoft (MSFT) close above $490 on December 30?",
+   "touched": null
+  },
+  {
+   "id": "1345904",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x13f319827bf148c75e2ad9121cdb1f20b9f5d0caa4c3e6972e3b75994a5b97cc",
+   "token": "26193891965484837887705488457450528277584543883004187960897537796107468676258",
+   "event_id": "200525",
+   "game_ts": null,
+   "placed_ts": 1798643825.286953,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798643753,
+   "end_ts": 1798675200,
+   "q": "Will USD/CAD hit 1.20 (Low) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "8127269",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e59893f74e00f1c7b9b9df96a744d2ca000000000000000000000000000000",
+   "token": "857973881018613535367800872501178118008804612695948781046879278163227049985",
+   "event_id": "1569747",
+   "game_ts": 1798675200.0,
+   "placed_ts": 1798643825.2897797,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798643753,
+   "end_ts": 1798675200,
+   "q": "Spread: Colgate Raiders (-25.5)",
+   "touched": null
+  },
+  {
+   "id": "8129724",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01724456beeed9ac279f106500279605d9000000000000000000000000000000",
+   "token": "654205071382590059613480425409266177905116057107296723708990938539372838913",
+   "event_id": "1569779",
+   "game_ts": 1798678800.0,
+   "placed_ts": 1798643825.2997053,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798643753,
+   "end_ts": 1798678800,
+   "q": "Spread: South Florida Bulls (-17.5)",
    "touched": null
   }
  ],

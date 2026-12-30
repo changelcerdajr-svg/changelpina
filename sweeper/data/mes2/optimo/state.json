@@ -292,7 +292,7 @@
    "hours": 19.95,
    "liq": 11401,
    "fill_ts": 1798581736.512333,
-   "mark": 0.9745,
+   "mark": 0.9735,
    "stuck": false,
    "disputed": false
   },
@@ -321,7 +321,7 @@
    "hours": 21.95,
    "liq": 1993,
    "fill_ts": 1798585332.084475,
-   "mark": 0.996,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -350,7 +350,7 @@
    "hours": 10.95,
    "liq": 2156,
    "fill_ts": 1798596137.224619,
-   "mark": 0.996,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   },
@@ -437,7 +437,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.98,
+   "mark": 0.9805,
    "stuck": false,
    "disputed": false
   },
@@ -524,7 +524,9 @@
    "hours": 5.95,
    "liq": 21037,
    "fill_ts": 1798642939.023082,
-   "mark": 0.999
+   "mark": 0.9965,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11546,6 +11548,26 @@
    "candidates": 248,
    "placed": 2,
    "shadow_open": 686,
+   "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T15:18:27Z",
+   "equity": 964.09,
+   "cash": 195.49,
+   "orders": 7,
+   "positions": 12,
+   "closed": 120,
+   "scanned": 12633,
+   "candidates": 263,
+   "placed": 0,
+   "shadow_open": 690,
    "shadow_closed": 0
   }
  ],
@@ -23808,6 +23830,78 @@
    "ts": 1798642939,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Sao Paulo be 32°C on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8134421",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0142b2a4234159ff91abb429aaa1c17b51000000000000000000000000000000",
+   "token": "570157690852436166359599821316463957533119934073128952043704343527411417089",
+   "event_id": "1639841",
+   "game_ts": null,
+   "placed_ts": 1798643907.7323594,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798643826,
+   "end_ts": 1798693200,
+   "q": "Will Solana reach $65 on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8107348",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x027aab8b736bfc2cea1e448901ce897cf0000b00000000000000000000000400",
+   "token": "1121364997282719604415004148087718917766866295924329776629884214528714998785",
+   "event_id": "1634674",
+   "game_ts": null,
+   "placed_ts": 1798643907.7397337,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798643826,
+   "end_ts": 1798718400,
+   "q": "Will the highest temperature in Wellington be 21°C on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8107724",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x021be8bc2a305394815479c4242903725c000b00000000000000000000000300",
+   "token": "953936845980974601571512216971575230699805068766700878342924472672680149761",
+   "event_id": "1634748",
+   "game_ts": null,
+   "placed_ts": 1798643907.7403939,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798643826,
+   "end_ts": 1798718400,
+   "q": "Will the highest temperature in Karachi be 22°C on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8107730",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x021be8bc2a305394815479c4242903725c000b00000000000000000000000900",
+   "token": "953936845980974601571512216971575230699805068766700878342924472672680151297",
+   "event_id": "1634748",
+   "game_ts": null,
+   "placed_ts": 1798643907.7404294,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798643826,
+   "end_ts": 1798718400,
+   "q": "Will the highest temperature in Karachi be 28°C on December 31?",
    "touched": null
   }
  ],

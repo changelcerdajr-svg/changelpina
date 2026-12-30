@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 357.3449,
+ "cash": 306.2956,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -363,7 +363,35 @@
    "ts": 1798642994.301954,
    "end_ts": 1798632000.0,
    "hours": -3.05,
-   "liq": 1001
+   "liq": 1001,
+   "vol_opt": 5.05,
+   "vol_cons": 5.05,
+   "t_opt": null
+  },
+  {
+   "oid": "8087175-1798643907",
+   "id": "8087175",
+   "q": "Will the highest temperature in Chicago be between 36°F and 37°F on December 30?",
+   "cat": "clima",
+   "rule": "post_fin_95_97",
+   "event": "1629742",
+   "side": 1,
+   "condition_id": "0x023c38b4a2ce14193de13c762a864395ab000b00000000000000000000000100",
+   "token": "1011027888784423227422929465315832396032586879175303073713706648548591796481",
+   "event_id": "1629742",
+   "game_ts": null,
+   "placed_ts": 1798643988.256811,
+   "px": 0.966,
+   "tick": 0.001,
+   "mid": 0.9665,
+   "bid": 0.952,
+   "ask": 0.981,
+   "shares": 52.846,
+   "cost": 51.0493,
+   "ts": 1798643907.939905,
+   "end_ts": 1798632000.0,
+   "hours": -3.31,
+   "liq": 1158
   }
  ],
  "positions": [],
@@ -3253,11 +3281,31 @@
    "placed": 1,
    "shadow_open": 460,
    "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T15:19:48Z",
+   "equity": 1020.99,
+   "cash": 306.3,
+   "orders": 14,
+   "positions": 0,
+   "closed": 18,
+   "scanned": 12677,
+   "candidates": 176,
+   "placed": 1,
+   "shadow_open": 465,
+   "shadow_closed": 0
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 126,
+  "placed": 127,
   "filled": 18,
   "expired": 95,
   "touched_not_filled": 0,
@@ -9594,7 +9642,11 @@
    "ts": 1798599779,
    "end_ts": 1798653600,
    "q": "Spread: SL Benfica B (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8043672",
@@ -9612,7 +9664,11 @@
    "ts": 1798599779,
    "end_ts": 1798645500,
    "q": "Al Jazira (UAE) vs. Baniyas Club: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7906426",
@@ -9630,7 +9686,11 @@
    "ts": 1798599779,
    "end_ts": 1798704000,
    "q": "Central Coast Mariners FC vs. Melbourne City FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8113127",
@@ -12690,6 +12750,96 @@
    "ts": 1798642994,
    "end_ts": 1798750800,
    "q": "Idaho Vandals vs. Utah Tech Trailblazers (W)",
+   "touched": null
+  },
+  {
+   "id": "8087175",
+   "rule": "post_fin_95_97",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x023c38b4a2ce14193de13c762a864395ab000b00000000000000000000000100",
+   "token": "1011027888784423227422929465315832396032586879175303073713706648548591796481",
+   "event_id": "1629742",
+   "game_ts": null,
+   "placed_ts": 1798643988.2650063,
+   "shares": 51.7598,
+   "px": 0.966,
+   "tick": 0.001,
+   "ts": 1798643907,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Chicago be between 36°F and 37°F on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8013533",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x02edcdc344e0388aa833b7b2f05ace72a3000b00000000000000000000000500",
+   "token": "1324788573963176970375769707044833874578662695597852009625037885437917529345",
+   "event_id": "1608050",
+   "game_ts": null,
+   "placed_ts": 1798643988.2656162,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798643907,
+   "end_ts": 1798650000,
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8126645",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e534a2febf80f297281b3837b5f7c68b000000000000000000000000000000",
+   "token": "857284111567011724828741404983304649451027689150518708552507243932982181889",
+   "event_id": "1569778",
+   "game_ts": 1798675200.0,
+   "placed_ts": 1798643988.288504,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798643907,
+   "end_ts": 1798675200,
+   "q": "Spread: Duquesne Dukes (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "8129724",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01724456beeed9ac279f106500279605d9000000000000000000000000000000",
+   "token": "654205071382590059613480425409266177905116057107296723708990938539372838913",
+   "event_id": "1569779",
+   "game_ts": 1798678800.0,
+   "placed_ts": 1798643988.2997906,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798643907,
+   "end_ts": 1798678800,
+   "q": "Spread: South Florida Bulls (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "8134421",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0142b2a4234159ff91abb429aaa1c17b51000000000000000000000000000000",
+   "token": "570157690852436166359599821316463957533119934073128952043704343527411417089",
+   "event_id": "1639841",
+   "game_ts": null,
+   "placed_ts": 1798643988.3116972,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798643907,
+   "end_ts": 1798693200,
+   "q": "Will Solana reach $65 on December 30?",
    "touched": null
   }
  ],

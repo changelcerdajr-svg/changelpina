@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.6 de 28 | corridas: 505
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.6 de 28 | corridas: 506
 - Dias efectivos (con datos para ver llenados): 15.0 de 19.6
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 152 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 113 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,048.87 | P&L: $+48.87 (+4.89%)
+- Escaner: 153 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 114 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,048.89 | P&L: $+48.89 (+4.89%)
 - Efectivo libre: $368.37 | en ordenes abiertas: $367.03 (7) | en posiciones: $314.65 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 749 colocadas, 139 llenadas, 339 tocadas sin llenarse (sorteo 30%), 264 expiradas, 0 sin dato
@@ -37,11 +37,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $52.44 | 99.1c | 96.5c | deportes_previo |  | Spread: Hatta SC (-2.5) |
 | $52.44 | 98.9c | 98.9c | deportes_previo |  | Al Wahda FC (UAE) vs. Hatta SC: O/U 7.5 |
 | $50.95 | 98.5c | 98.6c | otros_cierre |  | Will NVIDIA (NVDA) close above $130 on December 30? |
-| $50.64 | 98.4c | 98.4c | otros_cierre |  | Will Microsoft (MSFT) close above $480 on December 30? |
+| $50.64 | 98.4c | 98.5c | otros_cierre |  | Will Microsoft (MSFT) close above $480 on December 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7449 | sin dato: 0 | abiertas: 459 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7449 | sin dato: 0 | abiertas: 463 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
