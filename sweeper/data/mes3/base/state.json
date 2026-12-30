@@ -307,7 +307,10 @@
    "ts": 1798621370.612573,
    "end_ts": 1798645500.0,
    "hours": 6.7,
-   "liq": 6475
+   "liq": 6475,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   },
   {
    "oid": "8113110-1798621370",
@@ -332,7 +335,10 @@
    "ts": 1798621370.612573,
    "end_ts": 1798646400.0,
    "hours": 6.95,
-   "liq": 4541
+   "liq": 4541,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [],
@@ -3102,6 +3108,26 @@
    "placed": 2,
    "shadow_open": 438,
    "shadow_closed": 5
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T10:03:49Z",
+   "equity": 1020.99,
+   "cash": 408.39,
+   "orders": 12,
+   "positions": 0,
+   "closed": 18,
+   "scanned": 9929,
+   "candidates": 290,
+   "placed": 0,
+   "shadow_open": 442,
+   "shadow_closed": 2
   }
  ],
  "halted": false,
@@ -4782,28 +4808,6 @@
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8069880",
-   "rule": "post_fin_95_97",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02151386217a68b775cf7f23ae7d2f80c8000b00000000000000000000000800",
-   "token": "941864234865983053781201651756480826908054651125506672988501187375927396353",
-   "event_id": "1625022",
-   "game_ts": null,
-   "placed_ts": 1798556705.5563378,
-   "shares": 52.6316,
-   "px": 0.95,
-   "tick": 0.001,
-   "ts": 1798556630,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Seattle be between 54°F and 55°F on December 29?",
-   "touched": "ok",
-   "vol_opt": 10.4,
-   "vol_cons": 10.4,
    "llena_opt": 0,
    "llena_cons": 0
   },
@@ -7536,24 +7540,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8106967",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x017cc678503790d2c97a14db4470d4a776000000000000000000000000000000",
-   "token": "672771674033892378306018477972332079803569147608462128482671302302672879617",
-   "event_id": "1634612",
-   "game_ts": null,
-   "placed_ts": 1798578334.4335186,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798578249,
-   "end_ts": 1798606800,
-   "q": "Will Bitcoin reach $50,000 on December 29?",
-   "touched": null
-  },
-  {
    "id": "8013669",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -7569,7 +7555,11 @@
    "ts": 1798578249,
    "end_ts": 1798650000,
    "q": "Will the price of XRP be above $0.70 on December 30?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7993693",
@@ -7587,7 +7577,11 @@
    "ts": 1798578249,
    "end_ts": 1798661700,
    "q": "Aston Villa FC vs. Liverpool FC: Neither team to score first?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8006039",
@@ -7605,7 +7599,11 @@
    "ts": 1798578249,
    "end_ts": 1798661700,
    "q": "Spread: Estoril Praia (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8018584",
@@ -7623,7 +7621,11 @@
    "ts": 1798578249,
    "end_ts": 1798661700,
    "q": "Spread: Lusitania FC Lourosa (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8018585",
@@ -7641,7 +7643,11 @@
    "ts": 1798578249,
    "end_ts": 1798661700,
    "q": "Spread: UD Leiria (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8112869",
@@ -7659,7 +7665,11 @@
    "ts": 1798578249,
    "end_ts": 1798660800,
    "q": "Spread: Difaâ Hassani El Jadida (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8112895",
@@ -7677,7 +7687,11 @@
    "ts": 1798578249,
    "end_ts": 1798660800,
    "q": "Difaâ Hassani El Jadida vs. Maghreb AS de Fès: O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8114963",
@@ -7695,7 +7709,11 @@
    "ts": 1798578249,
    "end_ts": 1798686000,
    "q": "Toronto Maple Leafs vs. Los Angeles Kings: O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 5.08,
+   "vol_cons": 5.08,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8101689",
@@ -11807,6 +11825,114 @@
    "ts": 1798621370,
    "end_ts": 1798704000,
    "q": "Central Coast Mariners FC vs. Melbourne City FC: Central Coast Mariners FC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8126968",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014f8aad3c1f85add81cbd1f716739c7aa000000000000000000000000000000",
+   "token": "592850878099094239703969568433900426300008564653554090372473807740971515905",
+   "event_id": "1569758",
+   "game_ts": 1798650000.0,
+   "placed_ts": 1798625029.228348,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798624976,
+   "end_ts": 1798650000,
+   "q": "Spread: Michigan Wolverines (-45.5)",
+   "touched": null
+  },
+  {
+   "id": "8111483",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x019840cdfa52a9ad1f8e537ddd954ecfdc000000000000000000000000000000",
+   "token": "721320867346920588239750425146588795083641642394351712700722559132108849153",
+   "event_id": "1636176",
+   "game_ts": null,
+   "placed_ts": 1798625029.2384024,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798624976,
+   "end_ts": 1798664400,
+   "q": "Will Microsoft (MSFT) close above $480 on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8126027",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d744824dfa3ab0eae18ffde148a862c8000000000000000000000000000000",
+   "token": "832657799267252313401671093069991693434246752459592637366379051941204328449",
+   "event_id": "1569774",
+   "game_ts": 1798675200.0,
+   "placed_ts": 1798625029.2491012,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798624976,
+   "end_ts": 1798675200,
+   "q": "Spread: George Mason Patriots (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "8124496",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0193328f2da86aa617a260e98ea9baf4e5000000000000000000000000000000",
+   "token": "712388314503737510056585985909198221664954107029040586002640027320131256321",
+   "event_id": "1569893",
+   "game_ts": 1798682400.0,
+   "placed_ts": 1798625029.261379,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798624976,
+   "end_ts": 1798682400,
+   "q": "Spread: Jazz (-23.5)",
+   "touched": null
+  },
+  {
+   "id": "8135523",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c8b07b4adf72ceda1440801bb075552c000000000000000000000000000000",
+   "token": "806900292854449404956443186896526227464843301688684686918083881837690617857",
+   "event_id": "1569894",
+   "game_ts": 1798686000.0,
+   "placed_ts": 1798625029.268066,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798624976,
+   "end_ts": 1798686000,
+   "q": "Spread: Warriors (-19.5)",
+   "touched": null
+  },
+  {
+   "id": "8070090",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x027bdc0ac9f039dc6d1aa7b94b3a271263008000000000000000000000000300",
+   "token": "1123466561196628522750424223707191194449954025515436554089563348963868803841",
+   "event_id": "1625077",
+   "game_ts": null,
+   "placed_ts": 1798625029.2683215,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798624976,
+   "end_ts": 1798693140,
+   "q": "Will Daniil Dubov win the 2026 FIDE World Blitz Open Championship?",
    "touched": null
   }
  ],
