@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 420.8423,
+ "cash": 420.8165,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "8059817-1798596083",
-   "id": "8059817",
-   "q": "Will Trump say \"Cartel\" during the Shield of the Americas dinner?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1622194",
-   "side": 0,
-   "condition_id": "0x010a9d40ac2febbbdd452e5efc9411f68d000000000000000000000000000000",
-   "token": "471066636977510703049047382606406251350353073292975530400780812875991089152",
-   "event_id": "1622194",
-   "game_ts": null,
-   "placed_ts": 1798596136.5416474,
-   "px": 0.989,
-   "tick": 0.001,
-   "mid": 0.9895,
-   "bid": 0.979,
-   "ask": 1,
-   "shares": 51.1738,
-   "cost": 50.6109,
-   "ts": 1798596083.972033,
-   "end_ts": 1798606740.0,
-   "hours": 2.96,
-   "liq": 2772
-  },
   {
    "oid": "8106995-1798606881",
    "id": "8106995",
@@ -177,6 +152,31 @@
    "end_ts": 1798650000.0,
    "hours": 3.98,
    "liq": 20210
+  },
+  {
+   "oid": "8111483-1798639287",
+   "id": "8111483",
+   "q": "Will Microsoft (MSFT) close above $480 on December 30?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1636176",
+   "side": 1,
+   "condition_id": "0x019840cdfa52a9ad1f8e537ddd954ecfdc000000000000000000000000000000",
+   "token": "721320867346920588239750425146588795083641642394351712700722559132108849153",
+   "event_id": "1636176",
+   "game_ts": null,
+   "placed_ts": 1798639356.9751863,
+   "px": 0.984,
+   "tick": 0.001,
+   "mid": 0.9845,
+   "bid": 0.97,
+   "ask": 0.999,
+   "shares": 51.46,
+   "cost": 50.6367,
+   "ts": 1798639287.208796,
+   "end_ts": 1798664400.0,
+   "hours": 6.98,
+   "liq": 1057
   }
  ],
  "positions": [
@@ -317,7 +317,9 @@
    "hours": 6.9,
    "liq": 4089,
    "fill_ts": 1798635670.287284,
-   "mark": 0.989
+   "mark": 0.989,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11708,13 +11710,33 @@
    "placed": 1,
    "shadow_open": 459,
    "shadow_closed": 1
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T14:02:37Z",
+   "equity": 1048.87,
+   "cash": 420.82,
+   "orders": 7,
+   "positions": 5,
+   "closed": 133,
+   "scanned": 10984,
+   "candidates": 200,
+   "placed": 1,
+   "shadow_open": 448,
+   "shadow_closed": 17
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 747,
+  "placed": 748,
   "filled": 138,
-  "expired": 263,
+  "expired": 264,
   "touched_not_filled": 339
  },
  "shadow": [
@@ -12220,24 +12242,6 @@
    "ts": 1798545682,
    "end_ts": 1798645500,
    "q": "Al Jazira (UAE) vs. Baniyas Club: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "8111162",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01ba5f54f4af1712a0191f925366abc406000000000000000000000000000000",
-   "token": "781604358938738085888566982769070691776291006640907105016730705278477008897",
-   "event_id": "1636064",
-   "game_ts": 1798628400.0,
-   "placed_ts": 1798549327.0570323,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798549272,
-   "end_ts": 1798628400,
-   "q": "Spread: BG Pathum United (-1.5)",
    "touched": 0
   },
   {
@@ -13769,24 +13773,6 @@
    "end_ts": 1798661700,
    "q": "Lusitania FC Lourosa vs. UD Leiria: O/U 8.5",
    "touched": 0
-  },
-  {
-   "id": "8112676",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01e035a2d5ce2d48bb348e7d302d70d4f0000000000000000000000000000000",
-   "token": "848456773677698835342663638953504303032806054156705331015322157693307715585",
-   "event_id": "1636316",
-   "game_ts": 1798628400.0,
-   "placed_ts": 1798563794.2293644,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798563688,
-   "end_ts": 1798628400,
-   "q": "Spread: Chiangrai United (-2.5)",
-   "touched": 1
   },
   {
    "id": "8013524",
@@ -15463,24 +15449,6 @@
    "touched": 1
   },
   {
-   "id": "8111177",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0175dcf62a5174816acaaf66bbf3fb057e000000000000000000000000000000",
-   "token": "660558975962136332568135092504018655008156363487912722246319524279331323905",
-   "event_id": "1636064",
-   "game_ts": 1798628400.0,
-   "placed_ts": 1798585331.2594707,
-   "shares": 51.4403,
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798585276,
-   "end_ts": 1798628400,
-   "q": "Buriram United vs. BG Pathum United: O/U 6.5",
-   "touched": 1
-  },
-  {
    "id": "8043723",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16705,186 +16673,6 @@
    "touched": 1
   },
   {
-   "id": "8104436",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01b9e80a9a2aca3ea16e625e0e2421dd22000000000000000000000000000000",
-   "token": "780781046554885281084525556518642078846206931495224915141088374681065488385",
-   "event_id": "1633919",
-   "game_ts": null,
-   "placed_ts": 1798592571.9699075,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798592700,
-   "q": "XRP Up or Down - December 29, 8:00PM-8:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8104437",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0139f8ddcbb73a3e4f9395bb2dc80c6860000000000000000000000000000000",
-   "token": "554740743971622431022889437629665896894043533988980612703111518646154821633",
-   "event_id": "1633918",
-   "game_ts": null,
-   "placed_ts": 1798592571.9699366,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798592700,
-   "q": "Solana Up or Down - December 29, 8:00PM-8:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8104441",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01acc05d970dd2230003bf4345051cee57000000000000000000000000000000",
-   "token": "757538202206613934769982847802861157176470524228458115017056958512868884481",
-   "event_id": "1633921",
-   "game_ts": null,
-   "placed_ts": 1798592571.9699674,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798592700,
-   "q": "Bitcoin Up or Down - December 29, 8:00PM-8:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8104457",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0188623a93449bbd41192a813e3943d757000000000000000000000000000000",
-   "token": "693281999721149543302590185676237810184257590477534755897869086285707083777",
-   "event_id": "1633938",
-   "game_ts": null,
-   "placed_ts": 1798592571.9700274,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798592700,
-   "q": "Ethereum Up or Down - December 29, 8:00PM-8:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8059817",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x010a9d40ac2febbbdd452e5efc9411f68d000000000000000000000000000000",
-   "token": "471066636977510703049047382606406251350353073292975530400780812875991089152",
-   "event_id": "1622194",
-   "game_ts": null,
-   "placed_ts": 1798592571.977504,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798606740,
-   "q": "Will Trump say \"Cartel\" during the Shield of the Americas dinner?",
-   "touched": null
-  },
-  {
-   "id": "8059818",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x018daac8a4b9ca75a58dd82433de1406f6000000000000000000000000000000",
-   "token": "702616990932952164201093916824610923492887983220408035682044151872553484288",
-   "event_id": "1622194",
-   "game_ts": null,
-   "placed_ts": 1798592571.9775412,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798606740,
-   "q": "Will Trump say \"Venezuela\" during the Shield of the Americas dinner?",
-   "touched": null
-  },
-  {
-   "id": "8059819",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x0130cb72e7175541b27748d54a879f4f6d000000000000000000000000000000",
-   "token": "538525659971685404577762650069494916244979806927440324499965160543819399168",
-   "event_id": "1622194",
-   "game_ts": null,
-   "placed_ts": 1798592571.9775712,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798606740,
-   "q": "Will Trump say \"Cuba\" during the Shield of the Americas dinner?",
-   "touched": null
-  },
-  {
-   "id": "8059821",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x0135ebabe20c4ae428020504e67aa83c0b000000000000000000000000000000",
-   "token": "547582287364531399432040214697002888376162969474677674431190919080807759872",
-   "event_id": "1622194",
-   "game_ts": null,
-   "placed_ts": 1798592571.9776018,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798606740,
-   "q": "Will Trump say \"Boat\" or \"Ship\" during the Shield of the Americas dinner?",
-   "touched": null
-  },
-  {
-   "id": "8059822",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x012102e6a927224093fed2ea1fc4cffc9e000000000000000000000000000000",
-   "token": "510638823815256099701199593244583363328252444935134440813350727072985645056",
-   "event_id": "1622194",
-   "game_ts": null,
-   "placed_ts": 1798592571.9776301,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798606740,
-   "q": "Will Trump say \"Marco\" or \"Rubio\" during the Shield of the Americas dinner?",
-   "touched": null
-  },
-  {
-   "id": "7883042",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x013849d03ba42be8e9d5a43a0414abd836000000000000000000000000000000",
-   "token": "551765725644039844971704225057122206942137954585882844487591078567182598145",
-   "event_id": "1578116",
-   "game_ts": 1798620000.0,
-   "placed_ts": 1798592571.9820824,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798592494,
-   "end_ts": 1798620000,
-   "q": "Brisbane Roar FC vs. Perth Glory FC: Brisbane Roar FC O/U 4.5",
-   "touched": null
-  },
-  {
    "id": "8014524",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16900,7 +16688,7 @@
    "ts": 1798592494,
    "end_ts": 1798652700,
    "q": "Spread: Hapoel Haifa FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8018634",
@@ -16918,7 +16706,7 @@
    "ts": 1798592494,
    "end_ts": 1798653600,
    "q": "SL Benfica B vs. Sporting CP B: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8018635",
@@ -16936,7 +16724,7 @@
    "ts": 1798592494,
    "end_ts": 1798653600,
    "q": "SL Benfica B vs. Sporting CP B: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8018636",
@@ -16954,7 +16742,7 @@
    "ts": 1798592494,
    "end_ts": 1798653600,
    "q": "SL Benfica B vs. Sporting CP B: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8064211",
@@ -16972,7 +16760,7 @@
    "ts": 1798592494,
    "end_ts": 1798659900,
    "q": "Rangers FC vs. Dundee FC: Dundee FC O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1130872",
@@ -16990,7 +16778,7 @@
    "ts": 1798592494,
    "end_ts": 1798675200,
    "q": "Will Jack Harlow have a #1 song on the Billboard Hot 100 in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1130888",
@@ -17008,7 +16796,7 @@
    "ts": 1798592494,
    "end_ts": 1798675200,
    "q": "Will Zach Bryan have a #1 song on the Billboard Hot 100 in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1342876",
@@ -17026,7 +16814,7 @@
    "ts": 1798592494,
    "end_ts": 1798675200,
    "q": "Will USD/JPY hit 130 (Low) in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1343078",
@@ -17044,7 +16832,7 @@
    "ts": 1798592494,
    "end_ts": 1798675200,
    "q": "Will USD/KRW hit 1700 (High) in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1345902",
@@ -17062,7 +16850,7 @@
    "ts": 1798592494,
    "end_ts": 1798675200,
    "q": "Will USD/CAD hit 1.30 (Low) in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2495314",
@@ -17080,79 +16868,7 @@
    "ts": 1798592494,
    "end_ts": 1798675200,
    "q": "Will the official close price for the Nikkei 225 on the final trading day of December 2026",
-   "touched": null
-  },
-  {
-   "id": "8106976",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c49f1ed0a343b2a3e3efbd56346ae77c000000000000000000000000000000",
-   "token": "799713081719489195095435015387158861408109399388513980520832897378559197185",
-   "event_id": "1634612",
-   "game_ts": null,
-   "placed_ts": 1798596136.5822456,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798596083,
-   "end_ts": 1798606800,
-   "q": "Will Bitcoin dip to $47,000 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "8107055",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01f049f120a00df9ec98965775d9eea300000000000000000000000000000000",
-   "token": "876866472396377096614892625907887870098651471688118851052136565930431873025",
-   "event_id": "1634655",
-   "game_ts": null,
-   "placed_ts": 1798596136.5822809,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798596083,
-   "end_ts": 1798606800,
-   "q": "Will Ethereum dip to $1,500 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "8111178",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x019dbe739c0f8a1970678eadf5b6e20cf2000000000000000000000000000000",
-   "token": "731022286388339717079768463011812000073482729083062429111605463411844972545",
-   "event_id": "1636064",
-   "game_ts": 1798628400.0,
-   "placed_ts": 1798596136.593078,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798596083,
-   "end_ts": 1798628400,
-   "q": "Buriram United vs. BG Pathum United: O/U 7.5",
-   "touched": null
-  },
-  {
-   "id": "8112690",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d8f92cc87fe288728b3d3c3748c29609000000000000000000000000000000",
-   "token": "835671556768468736473371148087848104276648475370407332710679096975926755329",
-   "event_id": "1636316",
-   "game_ts": 1798628400.0,
-   "placed_ts": 1798596136.5934336,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798596083,
-   "end_ts": 1798628400,
-   "q": "Chiangrai United vs. Port FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8064269",
@@ -17170,7 +16886,7 @@
    "ts": 1798596083,
    "end_ts": 1798659900,
    "q": "Kilmarnock FC vs. Falkirk FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1342870",
@@ -17188,7 +16904,7 @@
    "ts": 1798596083,
    "end_ts": 1798675200,
    "q": "Will USD/JPY hit 175 (High) in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4178735",
@@ -17206,7 +16922,7 @@
    "ts": 1798596083,
    "end_ts": 1798675200,
    "q": "Will the 30-year Treasury yield dip below 4.95% before 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7906412",
@@ -17224,7 +16940,7 @@
    "ts": 1798596083,
    "end_ts": 1798704000,
    "q": "Spread: Central Coast Mariners FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8018622",
@@ -19888,6 +19604,114 @@
    "ts": 1798635670,
    "end_ts": 1798743600,
    "q": "Cleveland State Vikings vs. Green Bay Phoenix (W)",
+   "touched": null
+  },
+  {
+   "id": "8125647",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0197d14fb8a739468943b6d16ec07ff130000000000000000000000000000000",
+   "token": "720551369633321875386562620687836910228077491150205643511822700650919100417",
+   "event_id": "1569720",
+   "game_ts": 1798671600.0,
+   "placed_ts": 1798639357.0185518,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798639287,
+   "end_ts": 1798671600,
+   "q": "Spread: Youngstown State Penguins (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "8126651",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0133a267ee2ba6cc9c9123b28605805aaf000000000000000000000000000000",
+   "token": "543542933751933404222460491014036207417906979595811307128424214397928341505",
+   "event_id": "1569778",
+   "game_ts": 1798675200.0,
+   "placed_ts": 1798639357.0268884,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798639287,
+   "end_ts": 1798675200,
+   "q": "Spread: Davidson Wildcats (-24.5)",
+   "touched": null
+  },
+  {
+   "id": "8126746",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b757fe062ad22baad7824c186b6097ea000000000000000000000000000000",
+   "token": "776253161845824234955996595196891690721806331789783217053504804623549988865",
+   "event_id": "1569776",
+   "game_ts": 1798675200.0,
+   "placed_ts": 1798639357.0272722,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798639287,
+   "end_ts": 1798675200,
+   "q": "Spread: Dayton Flyers (-32.5)",
+   "touched": null
+  },
+  {
+   "id": "8133294",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01bef18ab46b6b587571e3de54e73a5517000000000000000000000000000000",
+   "token": "789680851233778248539278576762046168246600709991335600616253154462344937473",
+   "event_id": "1569891",
+   "game_ts": 1798678800.0,
+   "placed_ts": 1798639357.0359492,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798639287,
+   "end_ts": 1798678800,
+   "q": "Spread: Celtics (-37.5)",
+   "touched": null
+  },
+  {
+   "id": "8135463",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x0116de58c1a8d4eb37be6985c395d931d7000000000000000000000000000000",
+   "token": "492718064567410688831421501152455727667654039866207875546501233177404637184",
+   "event_id": "1569894",
+   "game_ts": 1798686000.0,
+   "placed_ts": 1798639357.0430763,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798639287,
+   "end_ts": 1798686000,
+   "q": "Rockets vs. Warriors: O/U 190.5",
+   "touched": null
+  },
+  {
+   "id": "8083236",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01561a16c2cad0e74576cc140592a24a87000000000000000000000000000000",
+   "token": "604441755192068931361811986859504683894244940691230741303061962632533639169",
+   "event_id": "1628401",
+   "game_ts": 1798722600.0,
+   "placed_ts": 1798639357.051861,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798639287,
+   "end_ts": 1798722600,
+   "q": "Spread: Al Fayha Saudi Club (-2.5)",
    "touched": null
   }
  ],

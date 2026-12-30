@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.5 de 28 | corridas: 503
-- Dias efectivos (con datos para ver llenados): 14.9 de 19.5
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.6 de 28 | corridas: 504
+- Dias efectivos (con datos para ver llenados): 14.9 de 19.6
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 149 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 111 corridas
-- Capital inicial: $1,000.00 | valor actual: $963.99 | P&L: $-36.01 (-3.60%)
-- Efectivo libre: $195.91 | en ordenes abiertas: $330.41 (9) | en posiciones: $439.74 (10)
+- Escaner: 151 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 112 corridas
+- Capital inicial: $1,000.00 | valor actual: $964.32 | P&L: $-35.68 (-3.57%)
+- Efectivo libre: $195.94 | en ordenes abiertas: $282.31 (8) | en posiciones: $487.81 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 782 colocadas, 130 llenadas, 295 tocadas sin llenarse (sorteo 30%), 348 expiradas, 0 sin dato
+- Ordenes virtuales: 783 colocadas, 131 llenadas, 295 tocadas sin llenarse (sorteo 30%), 349 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,16 +37,17 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $48.08 | 99.3c | 98.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
 | $48.08 | 99.3c | 99.7c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
-| $47.98 | 99.3c | 99.6c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
+| $47.98 | 99.3c | 99.8c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
 | $47.99 | 99.1c | 99.6c | clima_cierre |  | Will the highest temperature in Seoul (Incheon) be 7°C on December 30? |
-| $48.08 | 97.0c | 97.6c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
+| $48.08 | 97.0c | 97.4c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
 | $48.09 | 98.0c | 98.8c | deportes_ganador |  | Culver-Stockton Wildcats vs. Western Illinois Leathernecks |
-| $44.42 | 98.8c | 97.0c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $6.37 | 98.2c | 98.5c | deportes_ganador |  | Gardner-Webb Runnin' Bulldogs vs. Radford Highlanders (W) |
+| $48.07 | 97.5c | 97.5c | deportes_ganador |  | Fordham Rams vs. Rhode Island Rams (W) |
+| $44.42 | 98.8c | 97.8c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $6.37 | 98.2c | 98.4c | deportes_ganador |  | Gardner-Webb Runnin' Bulldogs vs. Radford Highlanders (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8776 | sin dato: 0 | abiertas: 647 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8785 | sin dato: 0 | abiertas: 672 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -54,14 +55,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | clima_cierre | todas | 4467 | 50 | 99.02c | 99.26% | +0.24 pts | -0.01 a +0.48 | 33 |
 | clima_cierre | tocadas | 2458 | 48 | 98.78c | 98.82% | +0.04 pts | -0.36 a +0.44 | 29 |
-| cripto_cierre | todas | 2965 | 210 | 98.79c | 99.63% | +0.83 pts | +0.51 a +1.16 | 11 |
-| cripto_cierre | tocadas | 2053 | 145 | 98.67c | 99.46% | +0.79 pts | +0.32 a +1.26 | 11 |
+| cripto_cierre | todas | 2968 | 211 | 98.79c | 99.63% | +0.84 pts | +0.51 a +1.16 | 11 |
+| cripto_cierre | tocadas | 2054 | 145 | 98.67c | 99.46% | +0.79 pts | +0.32 a +1.26 | 11 |
 | deportes_ganador | todas | 422 | 152 | 98.43c | 99.53% | +1.10 pts | +0.44 a +1.75 | 2 |
 | deportes_ganador | tocadas | 302 | 132 | 98.29c | 99.67% | +1.38 pts | +0.72 a +2.04 | 1 |
-| otros_cierre | todas | 922 | 69 | 98.87c | 100.00% | +1.13 pts | +1.01 a +1.25 | 0 |
-| otros_cierre | tocadas | 635 | 64 | 98.69c | 100.00% | +1.31 pts | +1.21 a +1.41 | 0 |
-| TOTAL | todas | 8776 | 481 | 98.90c | 99.48% | +0.57 pts | +0.39 a +0.76 | 46 |
-| TOTAL | tocadas | 5448 | 389 | 98.70c | 99.25% | +0.54 pts | +0.27 a +0.82 | 41 |
+| otros_cierre | todas | 928 | 69 | 98.88c | 100.00% | +1.13 pts | +1.00 a +1.25 | 0 |
+| otros_cierre | tocadas | 641 | 64 | 98.70c | 100.00% | +1.30 pts | +1.20 a +1.40 | 0 |
+| TOTAL | todas | 8785 | 482 | 98.90c | 99.48% | +0.57 pts | +0.39 a +0.76 | 46 |
+| TOTAL | tocadas | 5455 | 389 | 98.70c | 99.25% | +0.54 pts | +0.27 a +0.82 | 41 |
 
 Peores casos del registro sombra:
 
