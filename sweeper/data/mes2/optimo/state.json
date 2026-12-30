@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 195.6247,
+ "cash": 195.5826,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8088792-1798545765",
-   "id": "8088792",
-   "q": "Solana Up or Down - December 29, 7:00AM-7:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1630588",
-   "side": 1,
-   "condition_id": "0x012aba39f2199eddaf7e23e8a3911c703e000000000000000000000000000000",
-   "token": "527805712337535877694396327276908503987658889376082534763562778288497623041",
-   "event_id": "1630588",
-   "game_ts": null,
-   "placed_ts": 1798545840.362915,
-   "px": 0.976,
-   "tick": 0.001,
-   "mid": 0.976,
-   "bid": 0.97,
-   "ask": 0.982,
-   "shares": 5.725,
-   "cost": 5.5876,
-   "ts": 1798545765.170147,
-   "end_ts": 1798545900.0,
-   "hours": 0.04,
-   "liq": 1510
-  },
   {
    "oid": "8091056-1798549327",
    "id": "8091056",
@@ -252,6 +227,31 @@
    "end_ts": 1798671600.0,
    "hours": 23.25,
    "liq": 3018
+  },
+  {
+   "oid": "8103316-1798588970",
+   "id": "8103316",
+   "q": "Solana Up or Down - December 29, 7:00PM-7:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1633707",
+   "side": 0,
+   "condition_id": "0x0145a44ec105d8dbe79cdf5355c38b75fa000000000000000000000000000000",
+   "token": "575359305657366249035772410127016627124755684502908066000207778103693410304",
+   "event_id": "1633707",
+   "game_ts": null,
+   "placed_ts": 1798589057.593943,
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.985,
+   "bid": 0.98,
+   "ask": 0.99,
+   "shares": 5.7154,
+   "cost": 5.6297,
+   "ts": 1798588970.520677,
+   "end_ts": 1798589100.0,
+   "hours": 0.04,
+   "liq": 1959
   }
  ],
  "positions": [
@@ -396,7 +396,7 @@
    "hours": 20.96,
    "liq": 2219,
    "fill_ts": 1798563795.038921,
-   "mark": 0.985,
+   "mark": 0.9865,
    "stuck": false,
    "disputed": false
   },
@@ -454,7 +454,7 @@
    "hours": 21.95,
    "liq": 1993,
    "fill_ts": 1798585332.084475,
-   "mark": 0.9945,
+   "mark": 0.9895,
    "stuck": false,
    "disputed": false
   },
@@ -512,7 +512,7 @@
    "hours": 6.96,
    "liq": 35877,
    "fill_ts": 1798585332.084475,
-   "mark": 0.997,
+   "mark": 0.9975,
    "stuck": false,
    "disputed": false
   }
@@ -11027,13 +11027,33 @@
    "placed": 2,
    "shadow_open": 561,
    "shadow_closed": 26
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T00:04:17Z",
+   "equity": 961.7,
+   "cash": 195.58,
+   "orders": 10,
+   "positions": 9,
+   "closed": 115,
+   "scanned": 11615,
+   "candidates": 241,
+   "placed": 1,
+   "shadow_open": 604,
+   "shadow_closed": 22
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 758,
+  "placed": 759,
   "filled": 124,
-  "expired": 340,
+  "expired": 341,
   "touched_not_filled": 284
  },
  "shadow": [
@@ -11445,78 +11465,6 @@
    "end_ts": 1798545600,
    "q": "Will the highest temperature in London be 14°C on December 29?",
    "touched": 0
-  },
-  {
-   "id": "8066252",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02238b2f7c1eb6dd91753a53fde10906f6000b00000000000000000000000300",
-   "token": "967425967364832777339744217447321241519689315620450173171098737218387182337",
-   "event_id": "1624084",
-   "game_ts": null,
-   "placed_ts": 1798459330.7741141,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798459301,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Munich be 5°C on December 29?",
-   "touched": 0
-  },
-  {
-   "id": "8066254",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02238b2f7c1eb6dd91753a53fde10906f6000b00000000000000000000000500",
-   "token": "967425967364832777339744217447321241519689315620450173171098737218387182849",
-   "event_id": "1624084",
-   "game_ts": null,
-   "placed_ts": 1798459330.7741618,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798459301,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Munich be 7°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066490",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0290eeca5d9b5679864d3e6d42c583743e000b00000000000000000000000500",
-   "token": "1160699745892328425083491438157321796235607268816082404359143618118026265857",
-   "event_id": "1624139",
-   "game_ts": null,
-   "placed_ts": 1798459330.774897,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798459301,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Amsterdam be 9°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066493",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0290eeca5d9b5679864d3e6d42c583743e000b00000000000000000000000800",
-   "token": "1160699745892328425083491438157321796235607268816082404359143618118026266625",
-   "event_id": "1624139",
-   "game_ts": null,
-   "placed_ts": 1798459330.7749214,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798459301,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Amsterdam be 12°C on December 29?",
-   "touched": 1
   },
   {
    "id": "8066677",
@@ -12077,42 +12025,6 @@
    "touched": 0
   },
   {
-   "id": "8066322",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0297407dc562e07af8dc7925b72defc6c6000b00000000000000000000000700",
-   "token": "1171864706494793846816616905702850606337817949724664002901869188359313688321",
-   "event_id": "1624090",
-   "game_ts": null,
-   "placed_ts": 1798462944.6586921,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798462909,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Milan be 12°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066770",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x027eed0d25a1afe3ffd3aeff0c4b6de36b000b00000000000000000000000100",
-   "token": "1128884495655174234351573945939031823676219043208765519543880499409488707841",
-   "event_id": "1624182",
-   "game_ts": null,
-   "placed_ts": 1798462944.659522,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798462909,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Amsterdam be 2°C on December 29?",
-   "touched": 1
-  },
-  {
    "id": "8068280",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12599,24 +12511,6 @@
    "touched": 1
   },
   {
-   "id": "8066323",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0297407dc562e07af8dc7925b72defc6c6000b00000000000000000000000800",
-   "token": "1171864706494793846816616905702850606337817949724664002901869188359313688577",
-   "event_id": "1624090",
-   "game_ts": null,
-   "placed_ts": 1798466571.3754752,
-   "shares": 50.4541,
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798466523,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Milan be 13°C on December 29?",
-   "touched": 1
-  },
-  {
    "id": "8068325",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12887,42 +12781,6 @@
    "touched": 1
   },
   {
-   "id": "8066705",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000700",
-   "token": "1353010660079954285027736046259581644993757469420432891136607684871078283009",
-   "event_id": "1624171",
-   "game_ts": null,
-   "placed_ts": 1798480989.744783,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798480930,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Milan be 2°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066706",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000800",
-   "token": "1353010660079954285027736046259581644993757469420432891136607684871078283265",
-   "event_id": "1624171",
-   "game_ts": null,
-   "placed_ts": 1798480989.7448146,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798480930,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Milan be 3°C on December 29?",
-   "touched": 1
-  },
-  {
    "id": "8068340",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13013,42 +12871,6 @@
    "touched": 0
   },
   {
-   "id": "8066707",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000900",
-   "token": "1353010660079954285027736046259581644993757469420432891136607684871078283521",
-   "event_id": "1624171",
-   "game_ts": null,
-   "placed_ts": 1798484665.436078,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798484604,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Milan be 4°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066708",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000a00",
-   "token": "1353010660079954285027736046259581644993757469420432891136607684871078283777",
-   "event_id": "1624171",
-   "game_ts": null,
-   "placed_ts": 1798484665.436114,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798484604,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Milan be 5°C or higher on December 29?",
-   "touched": 1
-  },
-  {
    "id": "8069874",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13100,24 +12922,6 @@
    "ts": 1798484604,
    "end_ts": 1798545600,
    "q": "Will the highest temperature in San Francisco be between 62°F and 63°F on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066696",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000000",
-   "token": "1353010660079954285027736046259581644993757469420432891136607684871078281217",
-   "event_id": "1624171",
-   "game_ts": null,
-   "placed_ts": 1798488195.4054635,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798488134,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Milan be -5°C or below on December 29?",
    "touched": 1
   },
   {
@@ -13209,24 +13013,6 @@
    "end_ts": 1798545600,
    "q": "Will the highest temperature in Mexico City be 19°C on December 29?",
    "touched": 1
-  },
-  {
-   "id": "7830297",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x015a54347ef60243cf67084cc3a142d3ca000000000000000000000000000000",
-   "token": "611910246394228997268093038591105146439830502809998245548358248373180956673",
-   "event_id": "1564138",
-   "game_ts": 1798574400.0,
-   "placed_ts": 1798488195.4193487,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798488134,
-   "end_ts": 1798574400,
-   "q": "Bryant & Stratton (OH) Bobcats vs. Ohio Bobcats",
-   "touched": 0
   },
   {
    "id": "7830266",
@@ -13337,24 +13123,6 @@
    "touched": 0
   },
   {
-   "id": "8066704",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02fdc6e29f863e58bffc276929037fa212000b00000000000000000000000600",
-   "token": "1353010660079954285027736046259581644993757469420432891136607684871078282753",
-   "event_id": "1624171",
-   "game_ts": null,
-   "placed_ts": 1798499000.6026855,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798498935,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Milan be 1°C on December 29?",
-   "touched": 1
-  },
-  {
    "id": "8069875",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13406,24 +13174,6 @@
    "ts": 1798498935,
    "end_ts": 1798585200,
    "q": "World Juniors: Norway U20 vs. Canada U20",
-   "touched": 1
-  },
-  {
-   "id": "8066769",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x027eed0d25a1afe3ffd3aeff0c4b6de36b000b00000000000000000000000000",
-   "token": "1128884495655174234351573945939031823676219043208765519543880499409488707585",
-   "event_id": "1624182",
-   "game_ts": null,
-   "placed_ts": 1798502639.3332832,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798502556,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Amsterdam be 1°C or below on December 29?",
    "touched": 1
   },
   {
@@ -14885,132 +14635,6 @@
    "touched": 1
   },
   {
-   "id": "8087930",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01207fe994c7ab96406b7a2729763ad65d000000000000000000000000000000",
-   "token": "509734773778149282843657979481912087624586351150435434498336657295028518913",
-   "event_id": "1630080",
-   "game_ts": null,
-   "placed_ts": 1798545840.4016829,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798549200,
-   "q": "XRP Up or Down - December 29, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8087946",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a21292790094b1924b73ac238fe029bb000000000000000000000000000000",
-   "token": "738670253406846517267515721251653470728910360638089441227985451559572996097",
-   "event_id": "1630100",
-   "game_ts": null,
-   "placed_ts": 1798545840.401729,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798549200,
-   "q": "Bitcoin Up or Down - December 29, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8087950",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01cb39ed95bb01c461a513edf120c67e09000000000000000000000000000000",
-   "token": "811382607550867220430264661433449903491159190030045741091496855269130895361",
-   "event_id": "1630104",
-   "game_ts": null,
-   "placed_ts": 1798545840.4017587,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798549200,
-   "q": "Ethereum Up or Down - December 29, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8088792",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x012aba39f2199eddaf7e23e8a3911c703e000000000000000000000000000000",
-   "token": "527805712337535877694396327276908503987658889376082534763562778288497623041",
-   "event_id": "1630588",
-   "game_ts": null,
-   "placed_ts": 1798545840.401786,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798545900,
-   "q": "Solana Up or Down - December 29, 7:00AM-7:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8091056",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x0233a83c105931f7ea9f1b3f5a1bae5c42000600000000000000000000000200",
-   "token": "995896010174980660568585038489907134395272603942372826606367015645835428352",
-   "event_id": "1631251",
-   "game_ts": null,
-   "placed_ts": 1798545840.4084847,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798556400,
-   "q": "Will the US national average gas price be between $3.3200 and $3.3299 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "7985523",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x02c4389b1ebdeb18200bbc485ebce31f63000b00000000000000000000000800",
-   "token": "1251318401687746407532986001193523329524815196304517860155649733139722405889",
-   "event_id": "1602753",
-   "game_ts": null,
-   "placed_ts": 1798545840.4087706,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798563600,
-   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "8089340",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x011d659feba7828a75e2502af45c81122d000000000000000000000000000000",
-   "token": "504252801291683586280898574825025514217962698546327021972504567394429042688",
-   "event_id": "1630807",
-   "game_ts": null,
-   "placed_ts": 1798545840.4470727,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798578000,
-   "q": "Will Apple (AAPL) close above $335 on December 29?",
-   "touched": null
-  },
-  {
    "id": "8085465",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -15026,7 +14650,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in London be 10°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085476",
@@ -15044,7 +14668,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Paris be 9°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085491",
@@ -15062,7 +14686,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Seoul (Incheon) be 7°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085494",
@@ -15080,7 +14704,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Ankara be 1°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085502",
@@ -15098,7 +14722,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Ankara be 9°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085525",
@@ -15116,7 +14740,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Lucknow be 25°C or higher on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085528",
@@ -15134,7 +14758,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Munich be 4°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085529",
@@ -15152,7 +14776,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Munich be 5°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085530",
@@ -15170,7 +14794,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Munich be 6°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085535",
@@ -15188,7 +14812,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Munich be 11°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085536",
@@ -15206,7 +14830,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Munich be 12°C or higher on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085538",
@@ -15224,7 +14848,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tel Aviv be 14°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085539",
@@ -15242,7 +14866,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tel Aviv be 15°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085545",
@@ -15260,7 +14884,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tel Aviv be 21°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085552",
@@ -15278,7 +14902,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tokyo be 8°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085556",
@@ -15296,7 +14920,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tokyo be 12°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085561",
@@ -15314,7 +14938,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Hong Kong be 19°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085565",
@@ -15332,7 +14956,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Hong Kong be 23°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085566",
@@ -15350,7 +14974,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Hong Kong be 24°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085583",
@@ -15368,7 +14992,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Singapore be 25°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085591",
@@ -15386,7 +15010,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Singapore be 33°C or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085600",
@@ -15404,7 +15028,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Milan be 9°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085601",
@@ -15422,7 +15046,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Milan be 10°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085605",
@@ -15440,7 +15064,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Madrid be 8°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085612",
@@ -15458,7 +15082,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Madrid be 15°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085613",
@@ -15476,7 +15100,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Madrid be 16°C or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085622",
@@ -15494,7 +15118,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Warsaw be 9°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085635",
@@ -15512,7 +15136,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Taipei be 29°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085636",
@@ -15530,7 +15154,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Taipei be 30°C or higher on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085654",
@@ -15548,7 +15172,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Beijing be -1°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085655",
@@ -15566,7 +15190,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Beijing be 0°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085672",
@@ -15584,7 +15208,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Wuhan be 17°C or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085681",
@@ -15602,7 +15226,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Chengdu be 15°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085692",
@@ -15620,7 +15244,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Shenzhen be 25°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085698",
@@ -15638,7 +15262,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Moscow be -2°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085704",
@@ -15656,7 +15280,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Moscow be 4°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085708",
@@ -15674,7 +15298,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Istanbul be 7°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085709",
@@ -15692,7 +15316,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Istanbul be 8°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085715",
@@ -15710,7 +15334,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Istanbul be 14°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085716",
@@ -15728,7 +15352,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Istanbul be 15°C or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085726",
@@ -15746,7 +15370,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Busan be 12°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085735",
@@ -15764,7 +15388,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Amsterdam be 12°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085743",
@@ -15782,7 +15406,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Helsinki be 1°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085746",
@@ -15800,7 +15424,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Helsinki be 4°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085760",
@@ -15818,7 +15442,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in London be 10°C or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085762",
@@ -15836,7 +15460,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Kuala Lumpur be 28°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085763",
@@ -15854,7 +15478,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Kuala Lumpur be 29°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085780",
@@ -15872,7 +15496,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Paris be 11°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085781",
@@ -15890,7 +15514,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Paris be 12°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085782",
@@ -15908,7 +15532,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Paris be 13°C or higher on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085791",
@@ -15926,7 +15550,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Jeddah be 30°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085804",
@@ -15944,7 +15568,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Cape Town be 21°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085806",
@@ -15962,7 +15586,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Cape Town be 22°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085814",
@@ -15980,7 +15604,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Cape Town be 29°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085815",
@@ -15998,7 +15622,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Cape Town be 30°C or higher on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085838",
@@ -16016,7 +15640,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Qingdao be 4°C or below on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085839",
@@ -16034,7 +15658,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Qingdao be 5°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085853",
@@ -16052,7 +15676,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Qingdao be 12°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085877",
@@ -16070,7 +15694,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Karachi be 25°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085900",
@@ -16088,7 +15712,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Manila be 36°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085908",
@@ -16106,7 +15730,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Hong Kong be 16°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8085911",
@@ -16124,7 +15748,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Hong Kong be 19°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087143",
@@ -16142,7 +15766,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Dallas be between 54°F and 55°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087145",
@@ -16160,7 +15784,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Dallas be between 58°F and 59°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087149",
@@ -16178,7 +15802,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087152",
@@ -16196,7 +15820,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Atlanta be 41°F or below on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087153",
@@ -16214,7 +15838,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Atlanta be between 42°F and 43°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087154",
@@ -16232,7 +15856,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Atlanta be between 44°F and 45°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087160",
@@ -16250,7 +15874,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Atlanta be between 56°F and 57°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087161",
@@ -16268,7 +15892,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Atlanta be between 58°F and 59°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087171",
@@ -16286,7 +15910,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Miami be between 76°F and 77°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087174",
@@ -16304,7 +15928,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Chicago be 35°F or below on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087192",
@@ -16322,7 +15946,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Austin be between 72°F and 73°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087199",
@@ -16340,7 +15964,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Houston be between 60°F and 61°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087203",
@@ -16358,7 +15982,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Houston be between 68°F and 69°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087422",
@@ -16376,7 +16000,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in New York City be between 40°F and 41°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088205",
@@ -16394,7 +16018,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Sao Paulo be 32°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088216",
@@ -16412,7 +16036,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Buenos Aires be 21°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088227",
@@ -16430,7 +16054,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Toronto be 0°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088228",
@@ -16448,7 +16072,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Toronto be 1°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088235",
@@ -16466,7 +16090,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Seattle be 37°F or below on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088247",
@@ -16484,7 +16108,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Denver be between 44°F and 45°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088248",
@@ -16502,7 +16126,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Denver be between 46°F and 47°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088258",
@@ -16520,7 +16144,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Los Angeles be between 54°F and 55°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088259",
@@ -16538,7 +16162,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Los Angeles be between 56°F and 57°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088260",
@@ -16556,7 +16180,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Los Angeles be between 58°F and 59°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088261",
@@ -16574,7 +16198,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Los Angeles be between 60°F and 61°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088265",
@@ -16592,7 +16216,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088266",
@@ -16610,7 +16234,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088271",
@@ -16628,7 +16252,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088272",
@@ -16646,7 +16270,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in San Francisco be between 52°F and 53°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088274",
@@ -16664,7 +16288,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088279",
@@ -16682,7 +16306,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in San Francisco be 66°F or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088285",
@@ -16700,7 +16324,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Mexico City be 18°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088292",
@@ -16718,7 +16342,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Panama City be 29°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088300",
@@ -16736,7 +16360,7 @@
    "ts": 1798545765,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Panama City be 37°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8089317",
@@ -21038,6 +20662,1176 @@
    "ts": 1798587888,
    "end_ts": 1798671600,
    "q": "Fordham Rams vs. Rhode Island Rams (W)",
+   "touched": null
+  },
+  {
+   "id": "8103316",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x0145a44ec105d8dbe79cdf5355c38b75fa000000000000000000000000000000",
+   "token": "575359305657366249035772410127016627124755684502908066000207778103693410304",
+   "event_id": "1633707",
+   "game_ts": null,
+   "placed_ts": 1798589057.6438282,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798589100,
+   "q": "Solana Up or Down - December 29, 7:00PM-7:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8103328",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01b879b91842a5dcf08ed5139051d0d9ae000000000000000000000000000000",
+   "token": "778252809955496542982612914298761582477919319909626242742985273783347052544",
+   "event_id": "1633715",
+   "game_ts": null,
+   "placed_ts": 1798589057.6438696,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798589100,
+   "q": "Bitcoin Up or Down - December 29, 7:00PM-7:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8103344",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01e1bc8028bb1e78a6c4e8766bfcf4dba2000000000000000000000000000000",
+   "token": "851154421634240854083255617329155499950124180205901620078167928966689587200",
+   "event_id": "1633729",
+   "game_ts": null,
+   "placed_ts": 1798589057.6439624,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798589100,
+   "q": "Ethereum Up or Down - December 29, 7:00PM-7:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8085598",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000600",
+   "token": "1253913391855168931196350367940743664593124754660311650275849792809087272449",
+   "event_id": "1629405",
+   "game_ts": null,
+   "placed_ts": 1798589057.6765418,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Milan be 7°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085799",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x023c3f1be27e3d079612e7b6a56d086c3d000b00000000000000000000000500",
+   "token": "1011072082844153036597283196084754957152513998987468765956907650509491406081",
+   "event_id": "1629427",
+   "game_ts": null,
+   "placed_ts": 1798589057.6767023,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798632000,
+   "q": "Will the lowest temperature in Seoul (Incheon) be -4°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8111477",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01dd0c91facdfbd2fdbee055969b56345a000000000000000000000000000000",
+   "token": "842872806460527240383758540954221149577751270411280390318560800128379125761",
+   "event_id": "1636173",
+   "game_ts": null,
+   "placed_ts": 1798589057.7141323,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798664400,
+   "q": "Will Apple (AAPL) close above $350 on December 30?",
+   "touched": null
+  },
+  {
+   "id": "677140",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x31c7f076e507e5bf5691bca1e66f620b0bfc16e001242fc638014c9656767f02",
+   "token": "38952357974068357896293012176440716894628591320948514343279282400674861252347",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7221797,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 3.0% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "677141",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x24f7bf5b4b6f1ce7059bb7c207fcd27b4910f2f90b812aca65c8ad7ae9ee6526",
+   "token": "22546985065477684818810789793847501035824084989865746198974631283749451856194",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7222245,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 2.0% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "677142",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0828a02d7e64a7f79fde3e895356b6b102629344f801d930cb748a1e3a566c15",
+   "token": "5844398675933130090117388080213768590698276127041585733344000174167054297813",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7222664,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 1.0% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "677143",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x7e0ceecad047ef626172345ebdb96a89f0179fcee05311e8e01d62701e29cb3a",
+   "token": "65352899435250001909112885455763971360013158662453391169470389250673340297697",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7223046,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 3.6% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "677144",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x6a2359661ef25d22d985227b206111346585151faabbd8ad2b1f078aa107a45f",
+   "token": "71464108500672983676536398854219674504864814997435981582754166649109871191554",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.722341,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 3.7% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "677145",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x87de096eafda13dd2b6f759114a65b5397bd75cdf4d91bae9b651cf4e60f1eab",
+   "token": "2310208690734501335165541918291506305479166801226183051157995198065529109620",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.722378,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 3.8% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "677146",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x691fa7304e1077b562f51162e445da67de97f3b818a6a7210f66bca34fd2211e",
+   "token": "106752699603266763784849736065272688687603139761745952185531728847192670959259",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7224152,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 3.9% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "1105755",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xf752269473fe416c87c8da63dd21c74581cbe3f3920cc904b0d59cbdfa173ef7",
+   "token": "13707761272063185033084273997321282553232999497653452620386294915179257041056",
+   "event_id": "143443",
+   "game_ts": null,
+   "placed_ts": 1798589057.723254,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will there be no head of state of Venezuela end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "1130866",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x892d3a913a5ce5fac86c88eb362b7858bfa866f579be5f184bf6cddcb587f6c6",
+   "token": "99314727699181667541517004821030490469543417901741381521394398803032083466917",
+   "event_id": "149775",
+   "game_ts": null,
+   "placed_ts": 1798589057.7232969,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1130878",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x6c5a6d0c88fd31daf9be8c690fabb78965f0a6996a39ae7b57cd853345d8cd51",
+   "token": "55489667571461258687921010651135020652912757964142356575481848003983299970076",
+   "event_id": "149775",
+   "game_ts": null,
+   "placed_ts": 1798589057.7233431,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Peso Pluma have a #1 song on the Billboard Hot 100 in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1130883",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xadbe6199f41cbf1881e3cd21d517067f9d1ed12e6e62b003184b7ef3c5d3e7ff",
+   "token": "3288126030058130533049885051414219597471009328876765061408495249023598557583",
+   "event_id": "149775",
+   "game_ts": null,
+   "placed_ts": 1798589057.7233796,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will SZA have a #1 song on the Billboard Hot 100 in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1335138",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9061e5ce791ef28b2f281096dbd65c45024027053f10ca763caee30892ae63da",
+   "token": "96795283533961816105837438896364850556921967833690286211720171849408816503895",
+   "event_id": "198672",
+   "game_ts": null,
+   "placed_ts": 1798589057.7237713,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will EUR/USD hit 1.26 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1335140",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xbfd47c0b5d9a02c5fec747ac91c9615b0d61716c4adeeeb82820d21fc11e1db7",
+   "token": "104653990335197255289074375620768053382018823220909837407221652962398573040027",
+   "event_id": "198672",
+   "game_ts": null,
+   "placed_ts": 1798589057.723806,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will EUR/USD hit 1.22 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1335141",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x126e7616167c979f0cc0418846e66637690735ebf08b9bb1aed7dcb6381e220e",
+   "token": "44445756309571810833011566196282899043454855203776527263627779389239481389132",
+   "event_id": "198672",
+   "game_ts": null,
+   "placed_ts": 1798589057.7238379,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will EUR/USD hit 1.20 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1335147",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x191b7db868425a5af73c37fe2aa505290f6de53eca4092f7dbf624649e15d81e",
+   "token": "22592429046085153991956897234999221625130114846501461700577540026364678494710",
+   "event_id": "198672",
+   "game_ts": null,
+   "placed_ts": 1798589057.723877,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will EUR/USD hit 1.00 (Low) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1342867",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xaad6d2d4501b25ad1fd3a4b82c3228f422cc89b24df360f4825454215d64e746",
+   "token": "61179087601524476253107168956141898539798887231971068154222753494343566091705",
+   "event_id": "199695",
+   "game_ts": null,
+   "placed_ts": 1798589057.7239091,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will USD/JPY hit 200 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1342870",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x358aa8147391b06bc338c51110ab838105fb2c9eea055acd6524d550086cfb59",
+   "token": "74623148986510857822407338408088975798466157520620803821752489122126942221656",
+   "event_id": "199695",
+   "game_ts": null,
+   "placed_ts": 1798589057.723941,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will USD/JPY hit 175 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1342872",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xdea9c31e8e1e7dc4a8a6f6b00d2140ea19611ee113ec4a6f3272ab0206edc896",
+   "token": "110066341395438668809434078222580307850322833150500087431226394063268389949667",
+   "event_id": "199695",
+   "game_ts": null,
+   "placed_ts": 1798589057.7239819,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will USD/JPY hit 165 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1342875",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x875551b5b91c12c3c67243a8a1e527189636d58670bebe0a5c13a82b03d76fac",
+   "token": "84429970313164212726244160527180814037203280489542949978662242957239881379716",
+   "event_id": "199695",
+   "game_ts": null,
+   "placed_ts": 1798589057.7240136,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will USD/JPY hit 140 (Low) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1343078",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xe2ceaa29595a57764cc98f64ec60594dab2d12ea1c0155fc549e64566bcf2e58",
+   "token": "65400954105171261400511013419590324110071808562240658367745049905710197037176",
+   "event_id": "199727",
+   "game_ts": null,
+   "placed_ts": 1798589057.7240772,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will USD/KRW hit 1700 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1345894",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x05212ec39011e26adf13933e8e43b4f1ebcbe57268c212364432d1c921673b0c",
+   "token": "112678209861141340384793704526309186975360727390712826344469998016020901065599",
+   "event_id": "200525",
+   "game_ts": null,
+   "placed_ts": 1798589057.724111,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will USD/CAD hit 1.70 (High) in 2026?",
+   "touched": null
+  },
+  {
+   "id": "2038087",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x56b837693e8c63c9f71aadd04b974ac7df6365c23b36ddca5e528f0b2d8b06c9",
+   "token": "29413539833719355147302308774347898062726128015524043460243926811529931104300",
+   "event_id": "400888",
+   "game_ts": null,
+   "placed_ts": 1798589057.724202,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Viktor Orbán be the next Secretary-General of the United Nations?",
+   "touched": null
+  },
+  {
+   "id": "2038088",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x6b73dd1970a7b00689a293482c3cf99716d8a94cbcc1bb34b9dd1479c56400b8",
+   "token": "8277951447927708429878597356186038088179285258550946735612177768310045326719",
+   "event_id": "400888",
+   "game_ts": null,
+   "placed_ts": 1798589057.7242434,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations?",
+   "touched": null
+  },
+  {
+   "id": "2155243",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x354c604439d7aa5d000d17a7afe94c3bc0bc1840b2ba92068b6978ee1f782478",
+   "token": "20060759254072664832051559322233470251059433667570300487700203195056688923103",
+   "event_id": "448148",
+   "game_ts": null,
+   "placed_ts": 1798589057.7243237,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Delcy Rodríguez be the de facto leader of Venezuela at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "2155244",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xe4044a81d532d3994fe8fd1d0ea0534843b2d0cc721565d5b35cb87c0c9f5fd1",
+   "token": "27451465821943473118530604729972622801944006419252473990168769260008625377794",
+   "event_id": "448148",
+   "game_ts": null,
+   "placed_ts": 1798589057.7243676,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will María Corina Machado be the de facto leader of Venezuela at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "2155251",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x937dc6ba220f74e165d9b9df3b98699e53e7d50cc0ccba046e0e77c3ba287921",
+   "token": "19648630285906037775791703888739811053591289172225119590296266943951599466745",
+   "event_id": "448148",
+   "game_ts": null,
+   "placed_ts": 1798589057.724419,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Marco Rubio be the de facto leader of Venezuela at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "2155257",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x2122019d3d96845349e08dda193aae2ff0d4ebac8b7a527d6cbc0ed2114f9d60",
+   "token": "92921238984945140841530840430301098090257384186533679370077139472434722395928",
+   "event_id": "448148",
+   "game_ts": null,
+   "placed_ts": 1798589057.7244668,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will there be no de facto leader of Venezuela at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "2495311",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x86688046dc824be3db1e8f40b5df9ee08f6f1142a104348e5920d29b09c49a89",
+   "token": "40593717094337697717790177381336938187216345594678141627350737479925148598621",
+   "event_id": "580965",
+   "game_ts": null,
+   "placed_ts": 1798589057.7245173,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the official close price for the Nikkei 225 on the final trading day of December 2026",
+   "touched": null
+  },
+  {
+   "id": "2495312",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0d4f47c8c46d3e5b43cb25ba54effba0ad45bf96a516726f6edc15296cdfd34d",
+   "token": "25043584549822662729839499530563272052569437313375949486717675964570756629996",
+   "event_id": "580965",
+   "game_ts": null,
+   "placed_ts": 1798589057.724566,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the official close price for the Nikkei 225 on the final trading day of December 2026",
+   "touched": null
+  },
+  {
+   "id": "3222416",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x39605ffa16456a7b84b238d7a2305443fbc971cbbf94bf84c34c76cd5410180a",
+   "token": "45538914115675970353424331187537826230935613658905555474438998079079696654132",
+   "event_id": "192787",
+   "game_ts": null,
+   "placed_ts": 1798589057.7246113,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Gold (GC) dip to (LOW) $3,000 by end of December?",
+   "touched": null
+  },
+  {
+   "id": "3224927",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xcc54954303106a78a8c6abdea3f16bae3a271a4b2f7ac8fae2cc3337b3fbe203",
+   "token": "103012646460358535038712379017608663430848101242750379096038558865579443159696",
+   "event_id": "192787",
+   "game_ts": null,
+   "placed_ts": 1798589057.724652,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will Gold (GC) hit (HIGH) $5,000 by end of December?",
+   "touched": null
+  },
+  {
+   "id": "4178729",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xda546092a75bd4894ddacb2aba229d1bd71f2735107cd0821bbe64225c2d45cb",
+   "token": "6570160011142793537315469886656138697466850450483452364816729048127897781472",
+   "event_id": "956929",
+   "game_ts": null,
+   "placed_ts": 1798589057.7249656,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield hit 5.70% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178730",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xf18975f8753fac053455f9301b89cee143990e1bee12e7e6b7da27242f3de0ef",
+   "token": "100255489024554534868676470243074346661056081814642517416445202120126539290002",
+   "event_id": "956929",
+   "game_ts": null,
+   "placed_ts": 1798589057.7250018,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield hit 5.80% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178731",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x4eaf15e2e7c73107674df87ea7bb34246acbf84ef4f4a49006e79a8801e8eb8b",
+   "token": "57377413010088196367948392294258503121743582306229848466133747307741662482823",
+   "event_id": "956929",
+   "game_ts": null,
+   "placed_ts": 1798589057.7250354,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield hit 6.00% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178732",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x8b6c84cac4896699f05cf8b660ec0e24fc0a38a8fe2fe3c80e185ab98bda5fba",
+   "token": "101352429912531171571718559406526871895627373071754143787253650470469100614930",
+   "event_id": "956930",
+   "game_ts": null,
+   "placed_ts": 1798589057.7250853,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield dip below 4.60% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178733",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0337e7242402ed9a28ba6618db0281633ea252440011ab077f5bd603a53cbc65",
+   "token": "83115484444502188802250764274258756932880889344485878675453855803960224093179",
+   "event_id": "956930",
+   "game_ts": null,
+   "placed_ts": 1798589057.7251217,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield dip below 4.80% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178737",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x4461c900715c311e70ebcfe25267ad1d63f5df1fefe391ef15240cda44fe575f",
+   "token": "68253624302354878110290925233441976398205730033930811272988214414789428774936",
+   "event_id": "956930",
+   "game_ts": null,
+   "placed_ts": 1798589057.7251756,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield dip below 5.05% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178738",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x59be54505cd36e662b07939039e13c12ad757ae8a79183ef3fa3ebdd1c67608f",
+   "token": "36366806903790213481468490407821152636819285932297027414595162760549372556710",
+   "event_id": "956930",
+   "game_ts": null,
+   "placed_ts": 1798589057.7252097,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield dip below 5.10% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178740",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xb30a9b4cd13eb8f6ea55ba8f836cd89d9d112cd422a1cd7b762329ef1cba70df",
+   "token": "7089918148835535177786277654467316864461482714587495612529942006449294994593",
+   "event_id": "956930",
+   "game_ts": null,
+   "placed_ts": 1798589057.7252445,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178748",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x8934fde98c0de180274d65947e23dd30d5d2fd12b7b89f008d635cf5b87917aa",
+   "token": "9431243950215227645237088284913289531670372792569113953295691041441962712639",
+   "event_id": "956931",
+   "game_ts": null,
+   "placed_ts": 1798589057.7252774,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield hit 5.10% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178749",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xb98d7dbef5b95c543f2afd6902ef77e919a3fcd1db11f742c714910e5e69d2f1",
+   "token": "75791444257630097320812386975918374941526645582648956071740566597191881570643",
+   "event_id": "956931",
+   "game_ts": null,
+   "placed_ts": 1798589057.7253113,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield hit 5.25% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178750",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9cf09a6d4606806d381b7937efdab6a65981924769b8004e10cd2e80b122f324",
+   "token": "28325325091095935262834765686015319723291979534576986675223970218577351720763",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7253454,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.00% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178751",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xa8473ac77babf04cf807a98ff676e75d6762b47ac35816f5c601f99ab70477f3",
+   "token": "113891194428340509753727981396113748651186120252977357646310761519337425359999",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7253788,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.10% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178752",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xd822b224fd41a050c8ee13cb0659502ab5788f42d4665debcc8c0fe065fdc96c",
+   "token": "53551157983855300542761206908847946472697586610291383888009501644964753181512",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7254133,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.20% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178753",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x494a92d0b000363126f7794a65596b3e1257dd6e45bafe9509a37b56254836c3",
+   "token": "4658002417065496126941111859423020909619888538069610747878004462180815135172",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7254474,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.25% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178754",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x4194baa5078a0060fab1a168b13041b204d9f786c1b72b2c2de7ffa93d23726c",
+   "token": "30678756654744331759009605102122628275942653570624185725184346588129297215737",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7254822,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.30% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178755",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x36e9b793d1bd2ab2eaf577609374eb46037a8e2d38c259f8c25507ae780b0d07",
+   "token": "73797146799209695228166040351154234975731233867926528069095933610378910112457",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.725516,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.35% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178756",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x8d531109232b328d5b6b93448630fe9da77f1bd9fda341c4be446457bbf9986e",
+   "token": "11323916987425627707432472066277778893191071400761258047448044496737129635896",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7255502,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.40% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178757",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x696f452c786fbb6017c29be17d0d91cdf504983acdc5e8a501e2736a155bba18",
+   "token": "11807424436191423905685156546101763526528597144342084727273745568469089138315",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7255864,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.45% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4178758",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x334931805ae11470f59f662e303a65f7c196e2f934749b3fcf0540c959b27b5a",
+   "token": "62338649354189376964260784559369537078137043267568780049117158054152329488902",
+   "event_id": "956932",
+   "game_ts": null,
+   "placed_ts": 1798589057.7256212,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 5-year Treasury yield dip below 4.50% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4663527",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x42d8eb18588dc35aeaaab395c95aac7352d42a8078149baab72c8892c8c3dd17",
+   "token": "85541795616203299035990522085469741856441077401144021115566830715204470221481",
+   "event_id": "227701",
+   "game_ts": null,
+   "placed_ts": 1798589057.7256627,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the NO FAKES Act become law this year?",
+   "touched": null
+  },
+  {
+   "id": "4797667",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x1fe6d77fdefb404ad02e08544db5e8d270fe91443d6daf068e08b53661c56715",
+   "token": "24871663740560433840410255972100459824381319182013369095539285958563070727444",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7257,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 4.6% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4797668",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x2e752b255c47874ce91a6c7aa4ecde625d19b6314cb7b65fd8560b4434dbf0e9",
+   "token": "47079627474308693496697859753954750724173575134815366802696782970934247507441",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7257357,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4797670",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x75c1f9848130254e6489a2243b9f5a7bcdac0ea61d483d64e0852198854aa81f",
+   "token": "4110056880674349869008406597586631727610426511221603274273081775172677688451",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7257733,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 4.2% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4797671",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xa5fb0065ffd882d492074554d1aaeed3a0100ab42e9f0419406f91bc4701b369",
+   "token": "28723740829449689360403977700727575893921460919595649365532843765886230170269",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.725809,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 4.4% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4797672",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x2db6568b722fe6946b6a8471196334e473cfaba5743d620b8b3d7c8a93f6ec15",
+   "token": "30297806029711455435079613189853054850781852762720008212591564986939292918695",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7258444,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 4.5% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4797673",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x1ea39b399c0ea9c1bc36e0b56731d782037e93705e046a083f389f78ec3615c0",
+   "token": "5153349802855555454256242348326666645082703836713396847781790790795384195713",
+   "event_id": "79123",
+   "game_ts": null,
+   "placed_ts": 1798589057.7258792,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 10-year Treasury yield dip below 4.3% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "4894413",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x2b4b6f85aca7c669bd07110ddbe0d7c7fce5506d07b1bd51c71a513a3226ac69",
+   "token": "68996831815038122489851796988635448808181234480494017023792983273095468559509",
+   "event_id": "956929",
+   "game_ts": null,
+   "placed_ts": 1798589057.726088,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Will the 30-year Treasury yield hit 5.90% before 2027?",
+   "touched": null
+  },
+  {
+   "id": "7854805",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c1089f291b9b4e11573bba7db52c8bc1000000000000000000000000000000",
+   "token": "793373837016949645053679785685540217636772941911251957364142909767095943169",
+   "event_id": "1569845",
+   "game_ts": 1798675200.0,
+   "placed_ts": 1798589057.7263422,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798588970,
+   "end_ts": 1798675200,
+   "q": "Gardner-Webb Runnin' Bulldogs vs. Radford Highlanders (W)",
    "touched": null
   }
  ],
