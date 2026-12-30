@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 195.9689,
+ "cash": 195.8627,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8107042-1798581736",
-   "id": "8107042",
-   "q": "Will Ethereum reach $1,900 on December 29?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1634655",
-   "side": 1,
-   "condition_id": "0x01bed10a3cd45c9db6b27a4c3f3e4dcefa000000000000000000000000000000",
-   "token": "789456531883203380268343685848152004840135576177501711484615098465928609793",
-   "event_id": "1634655",
-   "game_ts": null,
-   "placed_ts": 1798581801.3229465,
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 47.5772,
-   "cost": 47.482,
-   "ts": 1798581736.512333,
-   "end_ts": 1798606800.0,
-   "hours": 6.96,
-   "liq": 21198
-  },
   {
    "oid": "8104433-1798592572",
    "id": "8104433",
@@ -252,6 +227,31 @@
    "end_ts": 1798650000.0,
    "hours": 6.97,
    "liq": 20929
+  },
+  {
+   "oid": "8013528-1798628562",
+   "id": "8013528",
+   "q": "Will the price of Ethereum be above $1,300 on December 30?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1608051",
+   "side": 0,
+   "condition_id": "0x01d8ab0ee4715cfc72f3b765ae682e88d8000000000000000000000000000000",
+   "token": "835132414697789357203611930908749406111017114772793962021721355523492675584",
+   "event_id": "1608051",
+   "game_ts": null,
+   "placed_ts": 1798628635.3083518,
+   "px": 0.999,
+   "tick": 0.001,
+   "mid": 0.999,
+   "bid": 0.998,
+   "ask": 1,
+   "shares": 47.6358,
+   "cost": 47.5882,
+   "ts": 1798628562.297316,
+   "end_ts": 1798650000.0,
+   "hours": 5.95,
+   "liq": 21037
   }
  ],
  "positions": [
@@ -396,7 +396,7 @@
    "hours": 21.95,
    "liq": 1993,
    "fill_ts": 1798585332.084475,
-   "mark": 0.995,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -425,7 +425,7 @@
    "hours": 10.95,
    "liq": 2156,
    "fill_ts": 1798596137.224619,
-   "mark": 0.994,
+   "mark": 0.996,
    "stuck": false,
    "disputed": false
   },
@@ -483,7 +483,7 @@
    "hours": 19.25,
    "liq": 7099,
    "fill_ts": 1798610516.581745,
-   "mark": 0.987,
+   "mark": 0.9875,
    "stuck": false,
    "disputed": false
   },
@@ -512,7 +512,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.9745,
+   "mark": 0.982,
    "stuck": false,
    "disputed": false
   }
@@ -11437,13 +11437,33 @@
    "placed": 2,
    "shadow_open": 491,
    "shadow_closed": 19
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T11:03:55Z",
+   "equity": 964.49,
+   "cash": 195.86,
+   "orders": 10,
+   "positions": 9,
+   "closed": 120,
+   "scanned": 10376,
+   "candidates": 137,
+   "placed": 1,
+   "shadow_open": 490,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 779,
+  "placed": 780,
   "filled": 129,
-  "expired": 347,
+  "expired": 348,
   "touched_not_filled": 293
  },
  "shadow": [
@@ -16429,24 +16449,6 @@
    "touched": 1
   },
   {
-   "id": "8106978",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a05da0c7ce23caeeeffe8ec24d64f83d000000000000000000000000000000",
-   "token": "735654575991473191051002129236443930236729802559871686693309621226400907265",
-   "event_id": "1634612",
-   "game_ts": null,
-   "placed_ts": 1798581801.4224286,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798581736,
-   "end_ts": 1798606800,
-   "q": "Will Bitcoin dip to $46,000 on December 29?",
-   "touched": null
-  },
-  {
    "id": "8085642",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -16462,7 +16464,7 @@
    "ts": 1798581736,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Chongqing be 9°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8088924",
@@ -16480,43 +16482,7 @@
    "ts": 1798581736,
    "end_ts": 1798657200,
    "q": "Will it rain in Miami, FL on December 29?",
-   "touched": null
-  },
-  {
-   "id": "8106967",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x017cc678503790d2c97a14db4470d4a776000000000000000000000000000000",
-   "token": "672771674033892378306018477972332079803569147608462128482671302302672879617",
-   "event_id": "1634612",
-   "game_ts": null,
-   "placed_ts": 1798585388.7256289,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798585332,
-   "end_ts": 1798606800,
-   "q": "Will Bitcoin reach $50,000 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "8107053",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01aa47defd8ff2612695773835f2009255000000000000000000000000000000",
-   "token": "753172885397600030774280636703789370068925517321305779265803713288656125953",
-   "event_id": "1634655",
-   "game_ts": null,
-   "placed_ts": 1798585388.725691,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798585332,
-   "end_ts": 1798606800,
-   "q": "Will Ethereum reach $1,600 on December 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085553",
@@ -16534,7 +16500,7 @@
    "ts": 1798585332,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tokyo be 9°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085883",
@@ -16552,7 +16518,7 @@
    "ts": 1798585332,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Tokyo be 0°C or below on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8013666",
@@ -16570,7 +16536,7 @@
    "ts": 1798585332,
    "end_ts": 1798650000,
    "q": "Will the price of XRP be between $0.70 and $0.80 on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8111519",
@@ -16588,7 +16554,7 @@
    "ts": 1798585332,
    "end_ts": 1798664400,
    "q": "Will NVIDIA (NVDA) close above $130 on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8102911",
@@ -20188,6 +20154,42 @@
    "ts": 1798624922,
    "end_ts": 1798693140,
    "q": "Will Daniil Dubov win the 2026 FIDE World Blitz Open Championship?",
+   "touched": null
+  },
+  {
+   "id": "8093989",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01c17104f705394d5d2cdae5368a1705e2000000000000000000000000000000",
+   "token": "794094363276753570213722519097079259551844006767732858556057991865425723393",
+   "event_id": "1631824",
+   "game_ts": null,
+   "placed_ts": 1798628635.3407004,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798628562,
+   "end_ts": 1798650000,
+   "q": "Hyperliquid Up or Down on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8070097",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x027bdc0ac9f039dc6d1aa7b94b3a271263008000000000000000000000000a00",
+   "token": "1123466561196628522750424223707191194449954025515436554089563348963868805633",
+   "event_id": "1625077",
+   "game_ts": null,
+   "placed_ts": 1798628635.3835554,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798628562,
+   "end_ts": 1798693140,
+   "q": "Will Jan-Krzysztof Duda win the 2026 FIDE World Blitz Open Championship?",
    "touched": null
   }
  ],
