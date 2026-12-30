@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.0 de 28 | corridas: 490
-- Dias efectivos (con datos para ver llenados): 14.4 de 19.0
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.1 de 28 | corridas: 491
+- Dias efectivos (con datos para ver llenados): 14.4 de 19.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 131 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 98 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,046.76 | P&L: $+46.76 (+4.68%)
-- Efectivo libre: $418.44 | en ordenes abiertas: $467.46 (9) | en posiciones: $160.52 (3)
+- Escaner: 133 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 99 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,046.79 | P&L: $+46.79 (+4.68%)
+- Efectivo libre: $418.42 | en ordenes abiertas: $362.82 (7) | en posiciones: $265.17 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 736 colocadas, 132 llenadas, 337 tocadas sin llenarse (sorteo 30%), 258 expiradas, 0 sin dato
+- Ordenes virtuales: 738 colocadas, 134 llenadas, 339 tocadas sin llenarse (sorteo 30%), 258 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,26 +34,28 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.33 | 99.1c | 99.5c | deportes_previo |  | East Texas A&M Lions vs. Texas Longhorns |
+| $52.33 | 99.1c | 99.6c | deportes_previo |  | East Texas A&M Lions vs. Texas Longhorns |
+| $52.33 | 97.5c | 97.5c | deportes_previo |  | Oral Roberts Golden Eagles vs. TCU Horned Frogs |
+| $52.33 | 99.3c | 99.3c | deportes_previo |  | New Hampshire Wildcats vs. Iowa State Cyclones |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7203 | sin dato: 0 | abiertas: 532 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7208 | sin dato: 0 | abiertas: 535 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2701 | 163 | 98.77c | 99.52% | +0.75 pts | +0.38 a +1.11 | 13 |
-| cripto_cierre | tocadas | 1894 | 130 | 98.64c | 99.31% | +0.67 pts | +0.14 a +1.20 | 13 |
-| deportes_previo | todas | 3544 | 296 | 98.11c | 98.41% | +0.29 pts | -0.23 a +0.81 | 58 |
-| deportes_previo | tocadas | 2826 | 283 | 98.00c | 98.18% | +0.18 pts | -0.44 a +0.80 | 53 |
+| cripto_cierre | todas | 2704 | 163 | 98.77c | 99.52% | +0.75 pts | +0.38 a +1.12 | 13 |
+| cripto_cierre | tocadas | 1897 | 130 | 98.64c | 99.31% | +0.67 pts | +0.15 a +1.20 | 13 |
+| deportes_previo | todas | 3546 | 296 | 98.11c | 98.41% | +0.29 pts | -0.22 a +0.81 | 58 |
+| deportes_previo | tocadas | 2828 | 283 | 98.00c | 98.18% | +0.18 pts | -0.44 a +0.80 | 53 |
 | otros_cierre | todas | 878 | 67 | 98.89c | 99.89% | +1.00 pts | +0.74 a +1.25 | 1 |
 | otros_cierre | tocadas | 592 | 59 | 98.71c | 99.83% | +1.13 pts | +0.77 a +1.48 | 1 |
 | post_fin_95_97 | todas | 80 | 35 | 96.15c | 100.00% | +3.85 pts | +3.70 a +4.00 | 0 |
 | post_fin_95_97 | tocadas | 65 | 32 | 96.18c | 100.00% | +3.82 pts | +3.69 a +3.96 | 0 |
-| TOTAL | todas | 7203 | 540 | 98.43c | 99.02% | +0.59 pts | +0.29 a +0.88 | 72 |
-| TOTAL | tocadas | 5377 | 486 | 98.28c | 98.78% | +0.50 pts | +0.12 a +0.88 | 67 |
+| TOTAL | todas | 7208 | 540 | 98.43c | 99.02% | +0.59 pts | +0.29 a +0.88 | 72 |
+| TOTAL | tocadas | 5382 | 486 | 98.28c | 98.78% | +0.50 pts | +0.12 a +0.88 | 67 |
 
 Peores casos del registro sombra:
 

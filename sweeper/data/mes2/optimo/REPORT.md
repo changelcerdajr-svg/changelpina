@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.0 de 28 | corridas: 490
-- Dias efectivos (con datos para ver llenados): 14.4 de 19.0
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.1 de 28 | corridas: 491
+- Dias efectivos (con datos para ver llenados): 14.4 de 19.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 132 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 98 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.09 | P&L: $-38.91 (-3.89%)
-- Efectivo libre: $195.10 | en ordenes abiertas: $422.01 (11) | en posiciones: $347.02 (8)
+- Escaner: 134 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 99 corridas
+- Capital inicial: $1,000.00 | valor actual: $961.33 | P&L: $-38.67 (-3.87%)
+- Efectivo libre: $195.05 | en ordenes abiertas: $374.08 (10) | en posiciones: $394.99 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 762 colocadas, 124 llenadas, 285 tocadas sin llenarse (sorteo 30%), 342 expiradas, 0 sin dato
+- Ordenes virtuales: 763 colocadas, 125 llenadas, 286 tocadas sin llenarse (sorteo 30%), 342 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -39,12 +39,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $48.06 | 98.5c | 98.6c | deportes_ganador |  | Samford Bulldogs vs. Alabama Crimson Tide |
 | $48.07 | 99.5c | 99.8c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 29? |
 | $48.08 | 99.3c | 98.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
-| $48.08 | 99.3c | 97.5c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
-| $48.08 | 97.0c | 97.2c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
+| $48.08 | 99.3c | 97.7c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
+| $47.98 | 99.3c | 99.3c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
+| $48.08 | 97.0c | 97.5c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8533 | sin dato: 0 | abiertas: 609 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8533 | sin dato: 0 | abiertas: 615 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
