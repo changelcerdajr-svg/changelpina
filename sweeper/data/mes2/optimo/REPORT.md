@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.1 de 28 | corridas: 491
-- Dias efectivos (con datos para ver llenados): 14.4 de 19.1
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.1 de 28 | corridas: 492
+- Dias efectivos (con datos para ver llenados): 14.5 de 19.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 134 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 99 corridas
-- Capital inicial: $1,000.00 | valor actual: $961.33 | P&L: $-38.67 (-3.87%)
-- Efectivo libre: $195.05 | en ordenes abiertas: $374.08 (10) | en posiciones: $394.99 (9)
+- Escaner: 135 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 100 corridas
+- Capital inicial: $1,000.00 | valor actual: $960.63 | P&L: $-39.37 (-3.94%)
+- Efectivo libre: $195.28 | en ordenes abiertas: $373.84 (10) | en posiciones: $394.99 (9)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 763 colocadas, 125 llenadas, 286 tocadas sin llenarse (sorteo 30%), 342 expiradas, 0 sin dato
+- Ordenes virtuales: 765 colocadas, 125 llenadas, 287 tocadas sin llenarse (sorteo 30%), 343 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -36,31 +36,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $50.33 | 99.6c | 94.5c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
 | $5.99 | 98.4c | 99.7c | deportes_ganador |  | South Carolina State Bulldogs vs. South Carolina Gamecocks |
-| $48.06 | 98.5c | 98.6c | deportes_ganador |  | Samford Bulldogs vs. Alabama Crimson Tide |
+| $48.06 | 98.5c | 98.8c | deportes_ganador |  | Samford Bulldogs vs. Alabama Crimson Tide |
 | $48.07 | 99.5c | 99.8c | cripto_cierre |  | Will Bitcoin reach $51,000 on December 29? |
 | $48.08 | 99.3c | 98.7c | clima_cierre |  | Will the highest temperature in London be 10°C on December 30? |
-| $48.08 | 99.3c | 97.7c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
-| $47.98 | 99.3c | 99.3c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
-| $48.08 | 97.0c | 97.5c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
+| $48.08 | 99.3c | 97.5c | clima_cierre |  | Will the highest temperature in London be 13°C on December 30? |
+| $47.98 | 99.3c | 97.7c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
+| $48.08 | 97.0c | 97.6c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8533 | sin dato: 0 | abiertas: 615 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8552 | sin dato: 0 | abiertas: 605 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4369 | 49 | 99.02c | 99.27% | +0.24 pts | -0.01 a +0.49 | 32 |
-| clima_cierre | tocadas | 2404 | 47 | 98.78c | 98.84% | +0.05 pts | -0.36 a +0.47 | 28 |
-| cripto_cierre | todas | 2897 | 203 | 98.80c | 99.62% | +0.82 pts | +0.49 a +1.15 | 11 |
-| cripto_cierre | tocadas | 2009 | 140 | 98.67c | 99.45% | +0.78 pts | +0.30 a +1.26 | 11 |
-| deportes_ganador | todas | 396 | 146 | 98.43c | 99.49% | +1.07 pts | +0.37 a +1.76 | 2 |
-| deportes_ganador | tocadas | 284 | 127 | 98.27c | 99.65% | +1.37 pts | +0.67 a +2.08 | 1 |
+| clima_cierre | todas | 4378 | 49 | 99.02c | 99.27% | +0.24 pts | -0.00 a +0.49 | 32 |
+| clima_cierre | tocadas | 2408 | 47 | 98.78c | 98.84% | +0.06 pts | -0.36 a +0.47 | 28 |
+| cripto_cierre | todas | 2904 | 204 | 98.80c | 99.62% | +0.83 pts | +0.50 a +1.16 | 11 |
+| cripto_cierre | tocadas | 2011 | 140 | 98.67c | 99.45% | +0.78 pts | +0.30 a +1.26 | 11 |
+| deportes_ganador | todas | 399 | 148 | 98.43c | 99.50% | +1.07 pts | +0.38 a +1.76 | 2 |
+| deportes_ganador | tocadas | 285 | 128 | 98.27c | 99.65% | +1.37 pts | +0.67 a +2.07 | 1 |
 | otros_cierre | todas | 871 | 67 | 98.89c | 100.00% | +1.11 pts | +0.99 a +1.24 | 0 |
 | otros_cierre | tocadas | 590 | 62 | 98.70c | 100.00% | +1.30 pts | +1.20 a +1.40 | 0 |
-| TOTAL | todas | 8533 | 465 | 98.91c | 99.47% | +0.57 pts | +0.38 a +0.76 | 45 |
-| TOTAL | tocadas | 5287 | 376 | 98.70c | 99.24% | +0.54 pts | +0.26 a +0.82 | 40 |
+| TOTAL | todas | 8552 | 468 | 98.91c | 99.47% | +0.57 pts | +0.38 a +0.76 | 45 |
+| TOTAL | tocadas | 5294 | 377 | 98.70c | 99.24% | +0.54 pts | +0.26 a +0.82 | 40 |
 
 Peores casos del registro sombra:
 

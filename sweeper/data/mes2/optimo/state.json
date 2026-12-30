@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 195.0516,
+ "cash": 195.282,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8085475-1798552970",
-   "id": "8085475",
-   "q": "Will the highest temperature in Paris be 8°C on December 30?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1629394",
-   "side": 1,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000400",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915633153",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798553068.0499256,
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.996,
-   "ask": 0.999,
-   "shares": 48.2226,
-   "cost": 48.0779,
-   "ts": 1798552970.741425,
-   "end_ts": 1798632000.0,
-   "hours": 21.95,
-   "liq": 1153
-  },
   {
    "oid": "8093936-1798563795",
    "id": "8093936",
@@ -229,29 +204,54 @@
    "liq": 1377
   },
   {
-   "oid": "7687821-1798596137",
-   "id": "7687821",
-   "q": "Will the next GPT Sol model (6.3+) be released on December 29, 2026?",
+   "oid": "8085491-1798599727",
+   "id": "8085491",
+   "q": "Will the highest temperature in Seoul (Incheon) be 7°C on December 30?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1629395",
+   "side": 1,
+   "condition_id": "0x02845397a70641e95e13a3ab3149b3a4a0000b00000000000000000000000900",
+   "token": "1138426443205736746121977204669919700271072613656308560285210119438893844737",
+   "event_id": "1629395",
+   "game_ts": null,
+   "placed_ts": 1798599778.9324286,
+   "px": 0.991,
+   "tick": 0.001,
+   "mid": 0.991,
+   "bid": 0.987,
+   "ask": 0.995,
+   "shares": 48.423,
+   "cost": 47.9872,
+   "ts": 1798599727.924278,
+   "end_ts": 1798632000.0,
+   "hours": 8.96,
+   "liq": 1563
+  },
+  {
+   "oid": "1105755-1798599727",
+   "id": "1105755",
+   "q": "Will there be no head of state of Venezuela end of 2026?",
    "cat": "otros",
    "rule": "otros_cierre",
-   "event": "1529882",
+   "event": "143443",
    "side": 1,
-   "condition_id": "0x02225953825dbb10c5f99c1091bd7323e0008000000000000000000000001400",
-   "token": "965315004198592078205055392026943842061526797159398540270804522803646174209",
-   "event_id": "1529882",
+   "condition_id": "0xf752269473fe416c87c8da63dd21c74581cbe3f3920cc904b0d59cbdfa173ef7",
+   "token": "13707761272063185033084273997321282553232999497653452620386294915179257041056",
+   "event_id": "143443",
    "game_ts": null,
-   "placed_ts": 1798596182.3517146,
-   "px": 0.985,
+   "placed_ts": 1798599778.933177,
+   "px": 0.998,
    "tick": 0.001,
-   "mid": 0.985,
-   "bid": 0.971,
+   "mid": 0.9985,
+   "bid": 0.998,
    "ask": 0.999,
-   "shares": 48.1192,
-   "cost": 47.3974,
-   "ts": 1798596137.224619,
-   "end_ts": 1798606740.0,
-   "hours": 2.95,
-   "liq": 5875
+   "shares": 47.3524,
+   "cost": 47.2577,
+   "ts": 1798599727.924278,
+   "end_ts": 1798675200.0,
+   "hours": 20.96,
+   "liq": 201891
   }
  ],
  "positions": [
@@ -396,7 +396,7 @@
    "hours": 19.95,
    "liq": 11401,
    "fill_ts": 1798581736.512333,
-   "mark": 0.975,
+   "mark": 0.976,
    "stuck": false,
    "disputed": false
   },
@@ -425,7 +425,7 @@
    "hours": 21.95,
    "liq": 1993,
    "fill_ts": 1798585332.084475,
-   "mark": 0.9765,
+   "mark": 0.9755,
    "stuck": false,
    "disputed": false
   },
@@ -454,7 +454,7 @@
    "hours": 6.96,
    "liq": 20523,
    "fill_ts": 1798585332.084475,
-   "mark": 0.9855,
+   "mark": 0.9875,
    "stuck": false,
    "disputed": false
   },
@@ -512,7 +512,9 @@
    "hours": 10.95,
    "liq": 2156,
    "fill_ts": 1798596137.224619,
-   "mark": 0.993
+   "mark": 0.9765,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -11119,14 +11121,34 @@
    "placed": 1,
    "shadow_open": 615,
    "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-30T03:02:59Z",
+   "equity": 960.63,
+   "cash": 195.28,
+   "orders": 10,
+   "positions": 9,
+   "closed": 116,
+   "scanned": 11380,
+   "candidates": 206,
+   "placed": 2,
+   "shadow_open": 605,
+   "shadow_closed": 19
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 763,
+  "placed": 765,
   "filled": 125,
-  "expired": 342,
-  "touched_not_filled": 286
+  "expired": 343,
+  "touched_not_filled": 287
  },
  "shadow": [
   {
@@ -11500,24 +11522,6 @@
    "ts": 1798434124,
    "end_ts": 1798520340,
    "q": "Will the next Meta Muse Spark model be released on December 28, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "8066677",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c060199c355bde197e1bc6f8af410821000b00000000000000000000000600",
-   "token": "1244523591702609202099346984080193802955301674336433700708908021833749497345",
-   "event_id": "1624166",
-   "game_ts": null,
-   "placed_ts": 1798459330.7752028,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798459301,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Hong Kong be 17°C on December 29?",
    "touched": 0
   },
   {
@@ -11986,60 +11990,6 @@
    "ts": 1798459301,
    "end_ts": 1798545600,
    "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 29?",
-   "touched": 0
-  },
-  {
-   "id": "8066286",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02733828c24c9e50835a36c6b05b26edf8000b00000000000000000000000400",
-   "token": "1108200706271437504135495986824786886198371199881422963202225944837352326145",
-   "event_id": "1624087",
-   "game_ts": null,
-   "placed_ts": 1798462944.65844,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798462909,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Hong Kong be 18°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066291",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02733828c24c9e50835a36c6b05b26edf8000b00000000000000000000000900",
-   "token": "1108200706271437504135495986824786886198371199881422963202225944837352327425",
-   "event_id": "1624087",
-   "game_ts": null,
-   "placed_ts": 1798462944.6585228,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798462909,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Hong Kong be 23°C on December 29?",
-   "touched": 1
-  },
-  {
-   "id": "8066292",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02733828c24c9e50835a36c6b05b26edf8000b00000000000000000000000a00",
-   "token": "1108200706271437504135495986824786886198371199881422963202225944837352327681",
-   "event_id": "1624087",
-   "game_ts": null,
-   "placed_ts": 1798462944.6585512,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798462909,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Hong Kong be 24°C or higher on December 29?",
    "touched": 0
   },
   {
@@ -12691,24 +12641,6 @@
    "touched": 1
   },
   {
-   "id": "8066676",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c060199c355bde197e1bc6f8af410821000b00000000000000000000000500",
-   "token": "1244523591702609202099346984080193802955301674336433700708908021833749497089",
-   "event_id": "1624166",
-   "game_ts": null,
-   "placed_ts": 1798473834.5887809,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798473756,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Hong Kong be 16°C on December 29?",
-   "touched": 1
-  },
-  {
    "id": "8068348",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12725,24 +12657,6 @@
    "end_ts": 1798545600,
    "q": "Will the highest temperature in Houston be between 58°F and 59°F on December 29?",
    "touched": 1
-  },
-  {
-   "id": "8066285",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02733828c24c9e50835a36c6b05b26edf8000b00000000000000000000000300",
-   "token": "1108200706271437504135495986824786886198371199881422963202225944837352325889",
-   "event_id": "1624087",
-   "game_ts": null,
-   "placed_ts": 1798477473.124316,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798477376,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Hong Kong be 17°C on December 29?",
-   "touched": 0
   },
   {
    "id": "8068362",
@@ -13087,42 +13001,6 @@
    "touched": 1
   },
   {
-   "id": "7830267",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0187ca3f5ba23626939e361740d1502b49000000000000000000000000000000",
-   "token": "692233063217188490456490115249013261026338151048360361912640573133922762753",
-   "event_id": "1564108",
-   "game_ts": 1798581600.0,
-   "placed_ts": 1798495387.4000823,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798495330,
-   "end_ts": 1798581600,
-   "q": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats",
-   "touched": 0
-  },
-  {
-   "id": "7830304",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0111a23790585005248d77fbd664d109f1000000000000000000000000000000",
-   "token": "483468829591045374453611608160783459623648762279710074084112181431298424833",
-   "event_id": "1564141",
-   "game_ts": 1798581600.0,
-   "placed_ts": 1798495387.4001126,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798495330,
-   "end_ts": 1798581600,
-   "q": "Texas A&M-San Antonio Jaguars vs. Texas Southern Tigers",
-   "touched": 0
-  },
-  {
    "id": "8069875",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13139,24 +13017,6 @@
    "end_ts": 1798545600,
    "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 29?",
    "touched": 0
-  },
-  {
-   "id": "7830293",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x017b586125015566e827e026ceb39b0244000000000000000000000000000000",
-   "token": "670245010241455347703952097588325484807627520168514068427809335060874657793",
-   "event_id": "1564134",
-   "game_ts": 1798585200.0,
-   "placed_ts": 1798499000.6389322,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798498935,
-   "end_ts": 1798585200,
-   "q": "Delaware State Hornets vs. Rutgers Scarlet Knights",
-   "touched": 1
   },
   {
    "id": "8013270",
@@ -13247,24 +13107,6 @@
    "end_ts": 1798588800,
    "q": "Seattle Redhawks vs. Illinois Fighting Illini",
    "touched": 1
-  },
-  {
-   "id": "8066674",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "condition_id": "0x02c060199c355bde197e1bc6f8af410821000b00000000000000000000000300",
-   "token": "1244523591702609202099346984080193802955301674336433700708908021833749496576",
-   "event_id": "1624166",
-   "game_ts": null,
-   "placed_ts": 1798506227.2326572,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798506156,
-   "end_ts": 1798545600,
-   "q": "Will the lowest temperature in Hong Kong be 14°C on December 29?",
-   "touched": 0
   },
   {
    "id": "8068346",
@@ -13447,24 +13289,6 @@
    "touched": 0
   },
   {
-   "id": "8066287",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02733828c24c9e50835a36c6b05b26edf8000b00000000000000000000000500",
-   "token": "1108200706271437504135495986824786886198371199881422963202225944837352326401",
-   "event_id": "1624087",
-   "game_ts": null,
-   "placed_ts": 1798513423.8056817,
-   "shares": 50.4541,
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798513348,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Hong Kong be 19°C on December 29?",
-   "touched": 1
-  },
-  {
    "id": "7830190",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -13499,24 +13323,6 @@
    "end_ts": 1798599600,
    "q": "Samford Bulldogs vs. Alabama Crimson Tide",
    "touched": 1
-  },
-  {
-   "id": "8066290",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02733828c24c9e50835a36c6b05b26edf8000b00000000000000000000000800",
-   "token": "1108200706271437504135495986824786886198371199881422963202225944837352327169",
-   "event_id": "1624087",
-   "game_ts": null,
-   "placed_ts": 1798520561.963029,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798520516,
-   "end_ts": 1798545600,
-   "q": "Will the highest temperature in Hong Kong be 22°C on December 29?",
-   "touched": 0
   },
   {
    "id": "8069876",
@@ -17137,132 +16943,6 @@
    "touched": 1
   },
   {
-   "id": "7985518",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0103ccccea8d3e0e22d32dd52c1a115f9b000000000000000000000000000000",
-   "token": "459026870562646920085255915295493776294688162461752631919606958074424721409",
-   "event_id": "1602754",
-   "game_ts": null,
-   "placed_ts": 1798553068.071922,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798563600,
-   "q": "Will the price of Ethereum be above $1,600 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "7985627",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x026d558a7eca55dbb695d83756b7c7f462000b00000000000000000000000700",
-   "token": "1097802409492078632660399134978715242385350120852553706622219091162676856577",
-   "event_id": "1602805",
-   "game_ts": null,
-   "placed_ts": 1798553068.0719852,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798563600,
-   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 29?",
-   "touched": null
-  },
-  {
-   "id": "8090585",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0113dc28f2a30184b565e8a92d18b63fb1000000000000000000000000000000",
-   "token": "487402430960847635159253916026527881974887871018013083319974239440472113153",
-   "event_id": "1631007",
-   "game_ts": null,
-   "placed_ts": 1798553068.073171,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798553100,
-   "q": "Solana Up or Down - December 29, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8090587",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01848924395a1695b9006b64db08b904a7000000000000000000000000000000",
-   "token": "686483176981464214649076629801745612661915872398801637292754412915407192065",
-   "event_id": "1631008",
-   "game_ts": null,
-   "placed_ts": 1798553068.0731876,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798553100,
-   "q": "BNB Up or Down - December 29, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8090592",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x015260e2efddb2f9408734a01f24c8416f000000000000000000000000000000",
-   "token": "597862993753172008696941907243905282898417736880679127439009202074724335617",
-   "event_id": "1631011",
-   "game_ts": null,
-   "placed_ts": 1798553068.0732024,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798553100,
-   "q": "XRP Up or Down - December 29, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8090595",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x019afb4eeb72c71c5a6206283735202551000000000000000000000000000000",
-   "token": "726141762563627425030133876833695468611503835838756019766051565712244211713",
-   "event_id": "1631015",
-   "game_ts": null,
-   "placed_ts": 1798553068.0732162,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798553100,
-   "q": "Bitcoin Up or Down - December 29, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8090605",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01f9cc9f6c9c8a7b5878fac5971b018a92000000000000000000000000000000",
-   "token": "893670022037474148046594935344364002094402085680434811869309913097952034817",
-   "event_id": "1631027",
-   "game_ts": null,
-   "placed_ts": 1798553068.073278,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798553100,
-   "q": "Ethereum Up or Down - December 29, 9:00AM-9:05AM ET",
-   "touched": null
-  },
-  {
    "id": "7830199",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -17278,7 +16958,7 @@
    "ts": 1798552970,
    "end_ts": 1798585200,
    "q": "Aquinas College Saints vs. Bowling Green Falcons",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830215",
@@ -17296,7 +16976,7 @@
    "ts": 1798552970,
    "end_ts": 1798592400,
    "q": "New Orleans Privateers vs. Kansas Jayhawks",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7830243",
@@ -17314,7 +16994,7 @@
    "ts": 1798552970,
    "end_ts": 1798594200,
    "q": "Morgan State Bears vs. Auburn Tigers",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7518571",
@@ -17332,7 +17012,7 @@
    "ts": 1798552970,
    "end_ts": 1798606740,
    "q": "Will the next Grok model (4.8+) be released on December 29, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8106964",
@@ -17350,7 +17030,7 @@
    "ts": 1798552970,
    "end_ts": 1798606800,
    "q": "Will Bitcoin reach $51,000 on December 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107052",
@@ -17368,7 +17048,7 @@
    "ts": 1798552970,
    "end_ts": 1798606800,
    "q": "Will Ethereum reach $1,650 on December 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107075",
@@ -17386,7 +17066,7 @@
    "ts": 1798552970,
    "end_ts": 1798606800,
    "q": "Will XRP reach $0.80 on December 29?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085517",
@@ -17404,7 +17084,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Lucknow be 17°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085524",
@@ -17422,7 +17102,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Lucknow be 24°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085540",
@@ -17440,7 +17120,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tel Aviv be 16°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085557",
@@ -17458,7 +17138,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tokyo be 13°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085558",
@@ -17476,7 +17156,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Tokyo be 14°C or higher on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085611",
@@ -17494,7 +17174,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Madrid be 14°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085724",
@@ -17512,7 +17192,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Busan be 10°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8085790",
@@ -17530,7 +17210,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Jeddah be 29°C on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8087141",
@@ -17548,7 +17228,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Dallas be 51°F or below on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087175",
@@ -17566,7 +17246,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Chicago be between 36°F and 37°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8087182",
@@ -17584,7 +17264,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Chicago be between 50°F and 51°F on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8088204",
@@ -17602,7 +17282,7 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Sao Paulo be 31°C on December 30?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7985624",
@@ -22102,6 +21782,168 @@
    "ts": 1798596137,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Shenzhen be 10°C or below on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085564",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02e607001ef9b604b44ae95440930dfe66000b00000000000000000000000500",
+   "token": "1311048837552082607500503792035561367929418488497625916229664166012619064577",
+   "event_id": "1629402",
+   "game_ts": null,
+   "placed_ts": 1798599778.988793,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Hong Kong be 22°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085589",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02667e31debcf33a376a8c2258c5a9f607000b00000000000000000000000800",
+   "token": "1085715062308068595771960390698820392691198889655941291668270604760266049537",
+   "event_id": "1629404",
+   "game_ts": null,
+   "placed_ts": 1798599778.9888499,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Singapore be 31°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085634",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x022ee33764fa44c6789edde1ecdb093219000b00000000000000000000000800",
+   "token": "987468851998310326471471515044397417186390944463249586403172488973385730049",
+   "event_id": "1629408",
+   "game_ts": null,
+   "placed_ts": 1798599778.9889278,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Taipei be 28°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085641",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x023bacae7c48277d960001d67a3ad34acd000b00000000000000000000000100",
+   "token": "1010061478479232221207131791931321285379643566449970877730550585303349854465",
+   "event_id": "1629412",
+   "game_ts": null,
+   "placed_ts": 1798599778.9889607,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Chongqing be 8°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085678",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02dd63f5bb5b80ff33b42af80f8551ea97000b00000000000000000000000500",
+   "token": "1295788796288862492003894839410107087059279518722437439843464056138318742785",
+   "event_id": "1629416",
+   "game_ts": null,
+   "placed_ts": 1798599778.9890022,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Chengdu be 12°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085679",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02dd63f5bb5b80ff33b42af80f8551ea97000b00000000000000000000000600",
+   "token": "1295788796288862492003894839410107087059279518722437439843464056138318743041",
+   "event_id": "1629416",
+   "game_ts": null,
+   "placed_ts": 1798599778.9890275,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Chengdu be 13°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085800",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "condition_id": "0x023c3f1be27e3d079612e7b6a56d086c3d000b00000000000000000000000600",
+   "token": "1011072082844153036597283196084754957152513998987468765956907650509491406336",
+   "event_id": "1629427",
+   "game_ts": null,
+   "placed_ts": 1798599778.9891346,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the lowest temperature in Seoul (Incheon) be -3°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8085830",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02f3860edc5dfc3f262053c4b4b147d8ac000b00000000000000000000000800",
+   "token": "1334894768564770937311578326017928595970285895438964746159839655872914524161",
+   "event_id": "1629429",
+   "game_ts": null,
+   "placed_ts": 1798599778.989171,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798632000,
+   "q": "Will the highest temperature in Guangzhou be 24°C on December 30?",
+   "touched": null
+  },
+  {
+   "id": "8088925",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "condition_id": "0x014719027e247929e7d93601f2d6844fdf000000000000000000000000000000",
+   "token": "577931601045447767973234804427654149696292518421298177396271456354310291456",
+   "event_id": "1630627",
+   "game_ts": null,
+   "placed_ts": 1798599779.0184715,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798599727,
+   "end_ts": 1798657200,
+   "q": "Will it rain in Seattle, WA on December 29?",
    "touched": null
   }
  ],
