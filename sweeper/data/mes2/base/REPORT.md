@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.3 de 28 | corridas: 496
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.3 de 28 | corridas: 497
 - Dias efectivos (con datos para ver llenados): 14.6 de 19.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 139 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 104 corridas
+- Escaner: 140 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 105 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,048.74 | P&L: $+48.74 (+4.87%)
-- Efectivo libre: $419.66 | en ordenes abiertas: $520.76 (10) | en posiciones: $108.19 (2)
+- Efectivo libre: $419.66 | en ordenes abiertas: $469.81 (9) | en posiciones: $159.14 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 745 colocadas, 134 llenadas, 339 tocadas sin llenarse (sorteo 30%), 262 expiradas, 0 sin dato
+- Ordenes virtuales: 745 colocadas, 135 llenadas, 339 tocadas sin llenarse (sorteo 30%), 262 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,10 +34,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
+| $50.95 | 98.5c | 98.5c | otros_cierre |  | Will NVIDIA (NVDA) close above $130 on December 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7399 | sin dato: 0 | abiertas: 435 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7403 | sin dato: 0 | abiertas: 434 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -45,14 +46,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2748 | 165 | 98.77c | 99.53% | +0.76 pts | +0.39 a +1.12 | 13 |
 | cripto_cierre | tocadas | 1928 | 131 | 98.64c | 99.33% | +0.68 pts | +0.16 a +1.20 | 13 |
-| deportes_previo | todas | 3646 | 301 | 98.10c | 98.40% | +0.29 pts | -0.21 a +0.80 | 60 |
-| deportes_previo | tocadas | 2916 | 288 | 97.99c | 98.17% | +0.17 pts | -0.43 a +0.78 | 55 |
+| deportes_previo | todas | 3650 | 301 | 98.10c | 98.40% | +0.29 pts | -0.21 a +0.80 | 60 |
+| deportes_previo | tocadas | 2920 | 288 | 97.99c | 98.17% | +0.18 pts | -0.43 a +0.78 | 55 |
 | otros_cierre | todas | 924 | 69 | 98.87c | 99.89% | +1.02 pts | +0.77 a +1.26 | 1 |
 | otros_cierre | tocadas | 633 | 61 | 98.70c | 99.84% | +1.15 pts | +0.82 a +1.48 | 1 |
 | post_fin_95_97 | todas | 81 | 36 | 96.15c | 100.00% | +3.85 pts | +3.71 a +4.00 | 0 |
 | post_fin_95_97 | tocadas | 66 | 33 | 96.17c | 100.00% | +3.83 pts | +3.69 a +3.96 | 0 |
-| TOTAL | todas | 7399 | 550 | 98.43c | 99.02% | +0.59 pts | +0.30 a +0.88 | 74 |
-| TOTAL | tocadas | 5543 | 495 | 98.28c | 98.78% | +0.51 pts | +0.13 a +0.88 | 69 |
+| TOTAL | todas | 7403 | 550 | 98.43c | 99.02% | +0.59 pts | +0.30 a +0.88 | 74 |
+| TOTAL | tocadas | 5547 | 495 | 98.28c | 98.78% | +0.51 pts | +0.13 a +0.88 | 69 |
 
 Peores casos del registro sombra:
 
