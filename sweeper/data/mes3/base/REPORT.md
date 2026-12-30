@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.3 de 28 | corridas: 119
-- Dias efectivos (con datos para ver llenados): 4.3 de 4.3
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.4 de 28 | corridas: 120
+- Dias efectivos (con datos para ver llenados): 4.4 de 4.4
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 161 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 119 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,020.80 | P&L: $+20.80 (+2.08%)
+- Escaner: 162 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 120 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,020.51 | P&L: $+20.51 (+2.05%)
 - Efectivo libre: $309.11 | en ordenes abiertas: $560.31 (11) | en posiciones: $153.15 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 139 colocadas, 22 llenadas, 2 que solo se habrian llenado en la lectura optimista, 106 expiradas, 0 sin dato
@@ -30,12 +30,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.05 | 96.6c | 92.5c | post_fin_95_97 |  | Will the highest temperature in Chicago be between 36°F and 37°F on December 30? |
-| $51.05 | 96.5c | 99.2c | post_fin_95_97 |  | Will the highest temperature in Houston be between 66°F and 67°F on December 30? |
-| $51.05 | 97.1c | 95.0c | deportes_previo |  | Fordham Rams vs. Rhode Island Rams (W) |
+| $51.05 | 96.5c | 99.6c | post_fin_95_97 |  | Will the highest temperature in Houston be between 66°F and 67°F on December 30? |
+| $51.05 | 97.1c | 94.2c | deportes_previo |  | Fordham Rams vs. Rhode Island Rams (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1711 | sin dato: 0 | abiertas: 525 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1751 | sin dato: 0 | abiertas: 511 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -44,18 +44,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | todas | 685 | 208 | 98.98c | 99.71% | +0.73 pts | +0.32 a +1.14 | 2 |
 | cripto_cierre | optimista | 156 | 67 | 98.54c | 98.72% | +0.18 pts | -1.63 a +1.98 | 2 |
 | cripto_cierre | conservadora | 138 | 66 | 98.42c | 98.55% | +0.13 pts | -1.91 a +2.16 | 2 |
-| deportes_previo | todas | 820 | 305 | 98.08c | 97.80% | -0.27 pts | -1.67 a +1.13 | 18 |
-| deportes_previo | optimista | 43 | 39 | 98.14c | 97.67% | -0.46 pts | -5.02 a +4.10 | 1 |
-| deportes_previo | conservadora | 40 | 38 | 98.09c | 97.50% | -0.58 pts | -5.48 a +4.31 | 1 |
+| deportes_previo | todas | 860 | 305 | 98.09c | 97.91% | -0.19 pts | -1.52 a +1.15 | 18 |
+| deportes_previo | optimista | 44 | 40 | 98.11c | 97.73% | -0.38 pts | -4.84 a +4.07 | 1 |
+| deportes_previo | conservadora | 41 | 39 | 98.06c | 97.56% | -0.50 pts | -5.28 a +4.28 | 1 |
 | otros_cierre | todas | 170 | 62 | 98.79c | 100.00% | +1.21 pts | +1.06 a +1.35 | 0 |
 | otros_cierre | optimista | 19 | 11 | 98.68c | 100.00% | +1.32 pts | +0.89 a +1.74 | 0 |
 | otros_cierre | conservadora | 18 | 10 | 98.68c | 100.00% | +1.32 pts | +0.88 a +1.77 | 0 |
 | post_fin_95_97 | todas | 36 | 26 | 96.02c | 100.00% | +3.98 pts | +3.72 a +4.23 | 0 |
 | post_fin_95_97 | optimista | 10 | 9 | 96.01c | 100.00% | +3.99 pts | +3.50 a +4.48 | 0 |
 | post_fin_95_97 | conservadora | 9 | 8 | 96.07c | 100.00% | +3.93 pts | +3.40 a +4.46 | 0 |
-| TOTAL | todas | 1711 | 598 | 98.47c | 98.83% | +0.37 pts | -0.33 a +1.06 | 20 |
-| TOTAL | optimista | 228 | 125 | 98.37c | 98.68% | +0.32 pts | -1.18 a +1.81 | 3 |
-| TOTAL | conservadora | 205 | 121 | 98.28c | 98.54% | +0.26 pts | -1.41 a +1.93 | 3 |
+| TOTAL | todas | 1751 | 598 | 98.46c | 98.86% | +0.39 pts | -0.29 a +1.07 | 20 |
+| TOTAL | optimista | 229 | 126 | 98.36c | 98.69% | +0.33 pts | -1.16 a +1.82 | 3 |
+| TOTAL | conservadora | 206 | 122 | 98.27c | 98.54% | +0.27 pts | -1.38 a +1.93 | 3 |
 
 Peores casos del registro sombra:
 
@@ -72,7 +72,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (4.3 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (4.4 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: +0.32 pts (IC95 -1.18 a +1.81; n=228, 125 eventos, 3 perdidas)
-- Conservadora: +0.26 pts (IC95 -1.41 a +1.93; n=205, 121 eventos, 3 perdidas)
+- Optimista: +0.33 pts (IC95 -1.16 a +1.82; n=229, 126 eventos, 3 perdidas)
+- Conservadora: +0.27 pts (IC95 -1.38 a +1.93; n=206, 122 eventos, 3 perdidas)
