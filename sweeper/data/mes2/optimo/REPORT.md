@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.8 de 28 | corridas: 510
-- Dias efectivos (con datos para ver llenados): 15.1 de 19.8
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 19.8 de 28 | corridas: 511
+- Dias efectivos (con datos para ver llenados): 15.2 de 19.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 162 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 118 corridas
-- Capital inicial: $1,000.00 | valor actual: $965.07 | P&L: $-34.93 (-3.49%)
-- Efectivo libre: $195.29 | en ordenes abiertas: $331.44 (9) | en posiciones: $439.82 (10)
+- Escaner: 163 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 119 corridas
+- Capital inicial: $1,000.00 | valor actual: $964.48 | P&L: $-35.52 (-3.55%)
+- Efectivo libre: $195.29 | en ordenes abiertas: $283.19 (8) | en posiciones: $488.08 (11)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 791 colocadas, 132 llenadas, 297 tocadas sin llenarse (sorteo 30%), 353 expiradas, 0 sin dato
+- Ordenes virtuales: 791 colocadas, 133 llenadas, 297 tocadas sin llenarse (sorteo 30%), 353 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -40,28 +40,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $47.98 | 99.3c | 99.9c | clima_cierre |  | Will the highest temperature in Paris be 12°C on December 30? |
 | $48.08 | 97.0c | 98.5c | deportes_ganador |  | Toledo Rockets vs. Michigan Wolverines |
 | $48.09 | 98.0c | 98.8c | deportes_ganador |  | Culver-Stockton Wildcats vs. Western Illinois Leathernecks |
-| $48.07 | 97.5c | 97.1c | deportes_ganador |  | Fordham Rams vs. Rhode Island Rams (W) |
-| $44.42 | 98.8c | 98.0c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $48.25 | 98.6c | 98.6c | cripto_cierre |  | XRP Up or Down - December 30, 2:00PM-2:05PM ET |
+| $48.07 | 97.5c | 95.5c | deportes_ganador |  | Fordham Rams vs. Rhode Island Rams (W) |
+| $44.42 | 98.8c | 98.5c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $6.37 | 98.2c | 98.0c | deportes_ganador |  | Gardner-Webb Runnin' Bulldogs vs. Radford Highlanders (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8936 | sin dato: 0 | abiertas: 666 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 8949 | sin dato: 0 | abiertas: 670 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4539 | 50 | 99.03c | 99.27% | +0.25 pts | +0.00 a +0.49 | 33 |
-| clima_cierre | tocadas | 2496 | 48 | 98.78c | 98.84% | +0.05 pts | -0.34 a +0.45 | 29 |
-| cripto_cierre | todas | 3046 | 215 | 98.80c | 99.64% | +0.84 pts | +0.52 a +1.15 | 11 |
-| cripto_cierre | tocadas | 2088 | 147 | 98.67c | 99.47% | +0.80 pts | +0.34 a +1.26 | 11 |
+| clima_cierre | todas | 4548 | 51 | 99.03c | 99.27% | +0.25 pts | +0.01 a +0.49 | 33 |
+| clima_cierre | tocadas | 2504 | 49 | 98.78c | 98.84% | +0.06 pts | -0.34 a +0.45 | 29 |
+| cripto_cierre | todas | 3050 | 216 | 98.80c | 99.64% | +0.84 pts | +0.52 a +1.15 | 11 |
+| cripto_cierre | tocadas | 2091 | 148 | 98.67c | 99.47% | +0.80 pts | +0.34 a +1.26 | 11 |
 | deportes_ganador | todas | 422 | 152 | 98.43c | 99.53% | +1.10 pts | +0.44 a +1.75 | 2 |
 | deportes_ganador | tocadas | 302 | 132 | 98.29c | 99.67% | +1.38 pts | +0.72 a +2.04 | 1 |
 | otros_cierre | todas | 929 | 70 | 98.87c | 100.00% | +1.13 pts | +1.00 a +1.25 | 0 |
 | otros_cierre | tocadas | 642 | 65 | 98.70c | 100.00% | +1.30 pts | +1.21 a +1.40 | 0 |
-| TOTAL | todas | 8936 | 487 | 98.91c | 99.49% | +0.58 pts | +0.39 a +0.76 | 46 |
-| TOTAL | tocadas | 5528 | 392 | 98.70c | 99.26% | +0.55 pts | +0.28 a +0.82 | 41 |
+| TOTAL | todas | 8949 | 489 | 98.91c | 99.49% | +0.58 pts | +0.40 a +0.76 | 46 |
+| TOTAL | tocadas | 5539 | 394 | 98.71c | 99.26% | +0.55 pts | +0.29 a +0.82 | 41 |
 
 Peores casos del registro sombra:
 

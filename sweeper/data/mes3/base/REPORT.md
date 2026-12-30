@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.2 de 28 | corridas: 116
-- Dias efectivos (con datos para ver llenados): 4.2 de 4.2
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.3 de 28 | corridas: 117
+- Dias efectivos (con datos para ver llenados): 4.3 de 4.3
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 158 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 116 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,017.89 | P&L: $+17.89 (+1.79%)
+- Escaner: 159 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 117 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,018.24 | P&L: $+18.24 (+1.82%)
 - Efectivo libre: $307.53 | en ordenes abiertas: $509.26 (10) | en posiciones: $204.20 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 138 colocadas, 22 llenadas, 2 que solo se habrian llenado en la lectura optimista, 106 expiradas, 0 sin dato
@@ -30,13 +30,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $51.05 | 96.6c | 92.5c | post_fin_95_97 |  | Will the highest temperature in Chicago be between 36°F and 37°F on December 30? |
-| $51.05 | 96.5c | 94.7c | post_fin_95_97 |  | Will the highest temperature in Houston be between 66°F and 67°F on December 30? |
+| $51.05 | 96.5c | 97.0c | post_fin_95_97 |  | Will the highest temperature in Houston be between 66°F and 67°F on December 30? |
 | $51.05 | 97.0c | 97.0c | deportes_previo |  | Hapoel Haifa FC vs. Maccabi Netanya FC: O/U 6.5 |
-| $51.05 | 97.1c | 97.1c | deportes_previo |  | Fordham Rams vs. Rhode Island Rams (W) |
+| $51.05 | 97.1c | 95.5c | deportes_previo |  | Fordham Rams vs. Rhode Island Rams (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1667 | sin dato: 0 | abiertas: 511 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1667 | sin dato: 0 | abiertas: 526 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -73,7 +73,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (4.2 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (4.3 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: +0.28 pts (IC95 -1.25 a +1.81; n=223, 120 eventos, 3 perdidas)
 - Conservadora: +0.22 pts (IC95 -1.49 a +1.93; n=200, 116 eventos, 3 perdidas)
