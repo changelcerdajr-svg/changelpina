@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.3 de 28 | corridas: 498
-- Dias efectivos (con datos para ver llenados): 14.7 de 19.3
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 19.4 de 28 | corridas: 499
+- Dias efectivos (con datos para ver llenados): 14.7 de 19.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 141 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 106 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,048.51 | P&L: $+48.51 (+4.85%)
+- Escaner: 142 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 107 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,046.02 | P&L: $+46.02 (+4.60%)
 - Efectivo libre: $419.66 | en ordenes abiertas: $417.47 (8) | en posiciones: $211.48 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 745 colocadas, 136 llenadas, 339 tocadas sin llenarse (sorteo 30%), 262 expiradas, 0 sin dato
@@ -34,12 +34,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.34 | 97.3c | 97.3c | deportes_previo |  | Spread: Perth Glory FC (-2.5) |
-| $50.95 | 98.5c | 98.0c | otros_cierre |  | Will NVIDIA (NVDA) close above $130 on December 30? |
+| $52.34 | 97.3c | 92.2c | deportes_previo |  | Spread: Perth Glory FC (-2.5) |
+| $50.95 | 98.5c | 98.6c | otros_cierre |  | Will NVIDIA (NVDA) close above $130 on December 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7418 | sin dato: 0 | abiertas: 425 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7418 | sin dato: 0 | abiertas: 442 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
