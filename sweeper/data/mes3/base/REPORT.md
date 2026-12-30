@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.1 de 28 | corridas: 113
-- Dias efectivos (con datos para ver llenados): 4.1 de 4.1
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.2 de 28 | corridas: 114
+- Dias efectivos (con datos para ver llenados): 4.2 de 4.2
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 152 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 113 corridas
+- Escaner: 154 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 114 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,020.99 | P&L: $+20.99 (+2.10%)
-- Efectivo libre: $306.30 | en ordenes abiertas: $714.69 (14) | en posiciones: $0.00 (0)
+- Efectivo libre: $306.30 | en ordenes abiertas: $663.64 (13) | en posiciones: $51.05 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 130 colocadas, 18 llenadas, 2 que solo se habrian llenado en la lectura optimista, 98 expiradas, 0 sin dato
+- Ordenes virtuales: 130 colocadas, 19 llenadas, 2 que solo se habrian llenado en la lectura optimista, 98 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -25,9 +25,15 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | P&L | Precio | Pago | Regla | Mercado |
 |---|---|---|---|---|
 
+## Posiciones abiertas
+
+| Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
+|---|---|---|---|---|---|
+| $51.05 | 96.6c | 96.6c | post_fin_95_97 |  | Will the highest temperature in Chicago be between 36°F and 37°F on December 30? |
+
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1581 | sin dato: 0 | abiertas: 473 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1581 | sin dato: 0 | abiertas: 563 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -64,7 +70,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (4.1 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (4.2 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: +0.21 pts (IC95 -1.41 a +1.83; n=211, 116 eventos, 3 perdidas)
 - Conservadora: +0.14 pts (IC95 -1.66 a +1.94; n=190, 112 eventos, 3 perdidas)
