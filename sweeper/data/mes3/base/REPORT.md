@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.2 de 28 | corridas: 143
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.2 de 28 | corridas: 144
 - Dias efectivos (con datos para ver llenados): 5.2 de 5.2
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 205 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 143 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,028.48 | P&L: $+28.48 (+2.85%)
-- Efectivo libre: $206.77 | en ordenes abiertas: $668.50 (13) | en posiciones: $154.25 (3)
+- Escaner: 208 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 144 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,028.56 | P&L: $+28.56 (+2.86%)
+- Efectivo libre: $206.77 | en ordenes abiertas: $617.02 (12) | en posiciones: $205.73 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 161 colocadas, 28 llenadas, 2 que solo se habrian llenado en la lectura optimista, 120 expiradas, 0 sin dato
+- Ordenes virtuales: 161 colocadas, 29 llenadas, 2 que solo se habrian llenado en la lectura optimista, 120 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,13 +29,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.48 | 95.3c | 92.8c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
+| $51.48 | 95.3c | 92.9c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
+| $51.48 | 96.9c | 96.9c | post_fin_95_97 |  | Will the highest temperature in New York City be between 48°F and 49°F on Decemb |
 | $51.40 | 98.8c | 100.0c | deportes_previo |  | Louisville Cardinals vs. Boston College Eagles (W) |
 | $51.38 | 97.2c | 96.7c | deportes_previo |  | Tennessee Volunteers vs. Texas A&M Aggies (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 2083 | sin dato: 0 | abiertas: 2829 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2086 | sin dato: 0 | abiertas: 2836 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -47,13 +48,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | deportes_previo | todas | 1010 | 355 | 98.07c | 97.92% | -0.15 pts | -1.33 a +1.03 | 21 |
 | deportes_previo | optimista | 51 | 44 | 98.03c | 98.04% | +0.01 pts | -3.85 a +3.86 | 1 |
 | deportes_previo | conservadora | 48 | 43 | 97.98c | 97.92% | -0.06 pts | -4.16 a +4.03 | 1 |
-| otros_cierre | todas | 205 | 79 | 98.73c | 100.00% | +1.27 pts | +1.14 a +1.40 | 0 |
+| otros_cierre | todas | 208 | 80 | 98.74c | 100.00% | +1.26 pts | +1.13 a +1.39 | 0 |
 | otros_cierre | optimista | 20 | 12 | 98.67c | 100.00% | +1.33 pts | +0.93 a +1.72 | 0 |
 | otros_cierre | conservadora | 19 | 11 | 98.67c | 100.00% | +1.33 pts | +0.91 a +1.75 | 0 |
 | post_fin_95_97 | todas | 42 | 30 | 96.00c | 100.00% | +4.00 pts | +3.76 a +4.24 | 0 |
 | post_fin_95_97 | optimista | 12 | 11 | 96.10c | 100.00% | +3.90 pts | +3.48 a +4.32 | 0 |
 | post_fin_95_97 | conservadora | 11 | 10 | 96.15c | 100.00% | +3.85 pts | +3.41 a +4.28 | 0 |
-| TOTAL | todas | 2083 | 707 | 98.44c | 98.75% | +0.31 pts | -0.31 a +0.93 | 26 |
+| TOTAL | todas | 2086 | 708 | 98.45c | 98.75% | +0.31 pts | -0.31 a +0.93 | 26 |
 | TOTAL | optimista | 282 | 147 | 98.37c | 97.87% | -0.50 pts | -2.41 a +1.42 | 6 |
 | TOTAL | conservadora | 254 | 143 | 98.29c | 97.64% | -0.65 pts | -2.77 a +1.48 | 6 |
 

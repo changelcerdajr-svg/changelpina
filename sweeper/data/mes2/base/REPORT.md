@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.8 de 28 | corridas: 537
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.8 de 28 | corridas: 538
 - Dias efectivos (con datos para ver llenados): 16.1 de 20.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 205 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 145 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,057.20 | P&L: $+57.20 (+5.72%)
+- Escaner: 208 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 146 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,057.12 | P&L: $+57.12 (+5.71%)
 - Efectivo libre: $424.38 | en ordenes abiertas: $367.00 (7) | en posiciones: $265.97 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 790 colocadas, 147 llenadas, 363 tocadas sin llenarse (sorteo 30%), 273 expiradas, 0 sin dato
@@ -34,13 +34,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 97.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $52.70 | 98.5c | 99.4c | deportes_previo |  | Bowie St. Bulldogs vs. Howard Bison |
 | $52.38 | 97.4c | 97.2c | deportes_previo |  | Spread: Eastern Illinois Panthers (-17.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7947 | sin dato: 0 | abiertas: 2845 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7947 | sin dato: 0 | abiertas: 2863 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
