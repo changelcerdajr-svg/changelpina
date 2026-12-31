@@ -1,37 +1,9 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 412.4723,
+ "cash": 412.1258,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
-  {
-   "oid": "7875790-1798664602",
-   "id": "7875790",
-   "q": "Bowie St. Bulldogs vs. Howard Bison",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1575374",
-   "side": 1,
-   "condition_id": "0x01e3ada2bde6f7d490867c81d5276b9472000000000000000000000000000000",
-   "token": "854585521916352362517134107552586955254275362838602520426445485375454445569",
-   "event_id": "1575374",
-   "game_ts": 1798740000.0,
-   "placed_ts": 1798664664.5406754,
-   "px": 0.985,
-   "tick": 0.001,
-   "mid": 0.985,
-   "bid": 0.98,
-   "ask": 0.99,
-   "shares": 51.8279,
-   "cost": 51.0505,
-   "ts": 1798664602.761719,
-   "end_ts": 1798693200.0,
-   "hours": 7.94,
-   "liq": 4968,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
   {
    "oid": "7972819-1798689837",
    "id": "7972819",
@@ -308,9 +280,34 @@
    "end_ts": 1798736400.0,
    "hours": 8.96,
    "liq": 19247,
-   "vol_opt": 0.0,
+   "vol_opt": 16.0,
    "vol_cons": 0.0,
    "t_opt": null
+  },
+  {
+   "oid": "7876090-1798711452",
+   "id": "7876090",
+   "q": "Louisville Cardinals vs. Boston College Eagles (W)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1575443",
+   "side": 0,
+   "condition_id": "0x01edacc475680140ce3f3bd03fcf5fc00f000000000000000000000000000000",
+   "token": "872247999821261470422663607863301336870625748403088791577212791660499435520",
+   "event_id": "1575443",
+   "game_ts": 1798736400.0,
+   "placed_ts": 1798711543.2509987,
+   "px": 0.988,
+   "tick": 0.001,
+   "mid": 0.9885,
+   "bid": 0.98,
+   "ask": 0.997,
+   "shares": 52.0212,
+   "cost": 51.397,
+   "ts": 1798711452.323337,
+   "end_ts": 1798736400.0,
+   "hours": 6.93,
+   "liq": 51246
   }
  ],
  "positions": [
@@ -342,7 +339,7 @@
    "vol_cons": 193.58,
    "t_opt": 1798693852,
    "fill_ts": 1798693852,
-   "mark": 0.9765,
+   "mark": 0.97,
    "stuck": false,
    "disputed": false
   }
@@ -3875,13 +3872,33 @@
    "placed": 0,
    "shadow_open": 1890,
    "shadow_closed": 6
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-31T10:05:43Z",
+   "equity": 1027.94,
+   "cash": 412.13,
+   "orders": 11,
+   "positions": 1,
+   "closed": 24,
+   "scanned": 13397,
+   "candidates": 1514,
+   "placed": 1,
+   "shadow_open": 1923,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 151,
+  "placed": 152,
   "filled": 25,
-  "expired": 115,
+  "expired": 116,
   "touched_not_filled": 0,
   "solo_optimista": 2
  },
@@ -8859,42 +8876,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8126862",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x015865aac1507de968772c4855e1b04b2c000000000000000000000000000000",
-   "token": "608497070214108187487635300071445320292078947822754527445324047056979886081",
-   "event_id": "1638406",
-   "game_ts": null,
-   "placed_ts": 1798664664.560395,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798664602,
-   "end_ts": 1798664700,
-   "q": "Ethereum Up or Down - December 30, 4:00PM-4:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8134354",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x013b1e5cab5109dfc669cf554716e80e62000000000000000000000000000000",
-   "token": "556766376152427368301421982593508809263379115576935904340470126715472969729",
-   "event_id": "1639799",
-   "game_ts": null,
-   "placed_ts": 1798664664.5838592,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798664602,
-   "end_ts": 1798693200,
-   "q": "Will Bitcoin reach $50,000 on December 30?",
-   "touched": null
-  },
-  {
    "id": "8024459",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -8910,7 +8891,11 @@
    "ts": 1798664602,
    "end_ts": 1798736400,
    "q": "Will the price of XRP be between $0.60 and $0.70 on December 31?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "4424733",
@@ -8928,7 +8913,11 @@
    "ts": 1798664602,
    "end_ts": 1798750740,
    "q": "Pakistan military action against Yemen by December 31, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "4603352",
@@ -8946,7 +8935,11 @@
    "ts": 1798664602,
    "end_ts": 1798750740,
    "q": "France, UK, or Germany military action against Yemen by December 31, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "5432780",
@@ -8964,7 +8957,11 @@
    "ts": 1798664602,
    "end_ts": 1798750740,
    "q": "Will Houthis target Syria by December 31, 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335786",
@@ -8982,7 +8979,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Apple (AAPL) hit (LOW) $304 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335800",
@@ -9000,7 +9001,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $510 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335825",
@@ -9018,7 +9023,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Amazon.com, Inc. (AMZN) hit (HIGH) $288 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335878",
@@ -9036,7 +9045,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Meta Platforms, Inc. (META) hit (LOW) $480 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335896",
@@ -9054,7 +9067,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $192 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335897",
@@ -9072,7 +9089,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $184 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335898",
@@ -9090,7 +9111,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $176 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335899",
@@ -9108,7 +9133,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $168 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335900",
@@ -9126,7 +9155,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (HIGH) $160 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335906",
@@ -9144,7 +9177,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (LOW) $112 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405298",
@@ -9162,7 +9199,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) close above $120 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 27.16,
+   "vol_cons": 27.16,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405490",
@@ -9180,7 +9221,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Micron (MU) close above $620 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405494",
@@ -9198,7 +9243,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Micron (MU) close above $640 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7510780",
@@ -9216,7 +9265,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $140 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7843130",
@@ -9234,7 +9287,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will South Korea ETF (EWY) hit (LOW) $112 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7882753",
@@ -9252,7 +9309,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) hit (LOW) $120 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8044066",
@@ -9270,7 +9331,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Tesla, Inc. (TSLA) hit (LOW) $367.50 Week of December 28 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8044228",
@@ -9288,7 +9353,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $198 Week of December 28 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8044391",
@@ -9306,7 +9375,11 @@
    "ts": 1798664602,
    "end_ts": 1798750800,
    "q": "Will Micron Technology, Inc. (MU) hit (LOW) $630 Week of December 28 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7985829",
@@ -9324,43 +9397,11 @@
    "ts": 1798664602,
    "end_ts": 1798766100,
    "q": "Ravens vs. Bengals: O/U 24.5",
-   "touched": null
-  },
-  {
-   "id": "8111552",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x012eb61f071ab8fbf2b04c3b318071f225000000000000000000000000000000",
-   "token": "534844767904713711219178694565072364118763752401359766576478488532709539841",
-   "event_id": "1636206",
-   "game_ts": null,
-   "placed_ts": 1798666210.817372,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798666163,
-   "end_ts": 1798668000,
-   "q": "WTI Crude Oil (WTI) closes above $78 on December 30?",
-   "touched": null
-  },
-  {
-   "id": "8126852",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01fb9553cd463eb6ee204cdbe6d8810634000000000000000000000000000000",
-   "token": "896822081341802922843603612507928556265170688415336122357867168105104408576",
-   "event_id": "1638402",
-   "game_ts": null,
-   "placed_ts": 1798666210.8196037,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798666163,
-   "end_ts": 1798668000,
-   "q": "Bitcoin Up or Down - December 30, 4:00PM-5:00PM ET",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8024357",
@@ -9378,7 +9419,11 @@
    "ts": 1798666163,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 31?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8024400",
@@ -9396,7 +9441,11 @@
    "ts": 1798666163,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be above $46,000 on December 31?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 2203.44,
+   "vol_cons": 2203.44,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "7335768",
@@ -9414,7 +9463,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Apple (AAPL) hit (HIGH) $376 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335891",
@@ -9432,7 +9485,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Tesla, Inc. (TSLA) hit (LOW) $315 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7335909",
@@ -9450,7 +9507,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Netflix, Inc. (NFLX) hit (HIGH) $85 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405240",
@@ -9468,7 +9529,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Tesla (TSLA) close above $350 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405268",
@@ -9486,7 +9551,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Tesla (TSLA) close above $430 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405315",
@@ -9504,7 +9573,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will NVIDIA (NVDA) close above $170 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405479",
@@ -9522,7 +9595,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Micron (MU) close above $560 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405483",
@@ -9540,7 +9617,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Micron (MU) close above $580 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405524",
@@ -9558,7 +9639,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will SpaceX (SPCX) close above $70 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405542",
@@ -9576,7 +9661,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will SpaceX (SPCX) close above $120 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7510758",
@@ -9594,7 +9683,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Meta Platforms, Inc. (META) hit (HIGH) $760 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7581007",
@@ -9612,7 +9705,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will Microsoft Corporation (MSFT) hit (LOW) $375 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8044450",
@@ -9630,25 +9727,11 @@
    "ts": 1798666163,
    "end_ts": 1798750800,
    "q": "Will South Korea ETF (EWY) hit (HIGH) $133 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8134431",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01dcb03adc1bb7e3c74f9ae7cf5d82cb49000000000000000000000000000000",
-   "token": "842235497048559597141129216277024980170813554966840656886000513832605188097",
-   "event_id": "1639842",
-   "game_ts": null,
-   "placed_ts": 1798668204.190769,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798668160,
-   "end_ts": 1798693200,
-   "q": "Will XRP reach $0.80 on December 30?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "2105920",
@@ -9666,7 +9749,11 @@
    "ts": 1798668160,
    "end_ts": 1798747140,
    "q": "UAE x Saudi Arabia sever diplomatic relations in 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336116",
@@ -9684,7 +9771,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,200 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336117",
@@ -9702,7 +9793,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,100 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336118",
@@ -9720,7 +9815,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,000 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336119",
@@ -9738,7 +9837,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,900 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336125",
@@ -9756,7 +9859,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,300 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336126",
@@ -9774,7 +9881,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (LOW) $3,200 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336130",
@@ -9792,7 +9903,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $54 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336131",
@@ -9810,7 +9925,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $52 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336132",
@@ -9828,7 +9947,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $50 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336133",
@@ -9846,7 +9969,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $48 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7336139",
@@ -9864,7 +9991,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (LOW) $36 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405401",
@@ -9882,7 +10013,11 @@
    "ts": 1798668160,
    "end_ts": 1798750800,
    "q": "Will Palantir (PLTR) close above $166 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405404",
@@ -9900,7 +10035,11 @@
    "ts": 1798668160,
    "end_ts": 1798750800,
    "q": "Will Palantir (PLTR) close above $168 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7405416",
@@ -9918,7 +10057,11 @@
    "ts": 1798668160,
    "end_ts": 1798750800,
    "q": "Will Palantir (PLTR) close above $178 end of December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7562115",
@@ -9936,7 +10079,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $4,300 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7729774",
@@ -9954,7 +10101,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,800 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7780500",
@@ -9972,7 +10123,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7780501",
@@ -9990,7 +10145,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7780503",
@@ -10008,7 +10167,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $70 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 10.89,
+   "vol_cons": 10.89,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7780505",
@@ -10026,7 +10189,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $50 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7800136",
@@ -10044,7 +10211,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7800140",
@@ -10062,7 +10233,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7906320",
@@ -10080,7 +10255,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,700 in December?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 242.78,
+   "vol_cons": 242.78,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8044484",
@@ -10098,7 +10277,11 @@
    "ts": 1798668160,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,650 Week of December 28 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 27.12,
+   "vol_cons": 27.12,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "1130863",
@@ -38808,6 +38991,690 @@
    "ts": 1798707761,
    "end_ts": 1798815600,
    "q": "Port Vale FC vs. Fleetwood Town FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8137767",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01cbe2f78a75dfe99f3f4bb4a432f8d462000000000000000000000000000000",
+   "token": "812549271096066933118565413386508566321744332993403270603738263666087165952",
+   "event_id": "1640873",
+   "game_ts": null,
+   "placed_ts": 1798711543.2737007,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798711500,
+   "q": "Hyperliquid Up or Down - December 31, 5:00AM-5:05AM ET",
+   "touched": null
+  },
+  {
+   "id": "7875784",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c90bee3e732090f35eef83cbe602a09b000000000000000000000000000000",
+   "token": "807531450857565788034531990583420384613180484847837504316220160724084719617",
+   "event_id": "1575368",
+   "game_ts": 1798740000.0,
+   "placed_ts": 1798711543.284084,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798740000,
+   "q": "Regent Royals vs. Hampton Pirates",
+   "touched": null
+  },
+  {
+   "id": "7875788",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x019aa6d505f5c2b0583d1951f7e4329c7c000000000000000000000000000000",
+   "token": "725558729549006377196949718788843644075331450706958248139840906671763226625",
+   "event_id": "1575372",
+   "game_ts": 1798743600.0,
+   "placed_ts": 1798711543.2841125,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798743600,
+   "q": "Park-Gilbert Buccaneers vs. Omaha Mavericks",
+   "touched": null
+  },
+  {
+   "id": "8024461",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x020b92c4d69cb6334b37ba396b63731ec8000b00000000000000000000000400",
+   "token": "925073976596571067717770729170194614248166951835911589082841242646135964672",
+   "event_id": "1612490",
+   "game_ts": null,
+   "placed_ts": 1798711543.285118,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798736400,
+   "q": "Will the price of XRP be between $0.70 and $0.80 on December 31?",
+   "touched": null
+  },
+  {
+   "id": "7405086",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0xcc582d99a53d246c307555c4efc0f218938e87bf5e02fdf433b319338ce68c92",
+   "token": "43554950454503735513965086556998303099708567758180986196716834311467277075180",
+   "event_id": "1470361",
+   "game_ts": null,
+   "placed_ts": 1798711543.2941294,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Amazon (AMZN) close above $240 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405157",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9f5ecd62e8b553fd5d6dfade3b10c4eadd3945c0b1817a7299736ed1306180b0",
+   "token": "24931348667864490746114589135100524074982322808735626658668131319134289924521",
+   "event_id": "1470365",
+   "game_ts": null,
+   "placed_ts": 1798711543.2941806,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Google (GOOGL) close above $310 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405409",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0xde41af7dbd439f79bc9819adc220720aad7ee14b2b53732e01fe332d160716a5",
+   "token": "56611746482832899853820270730213709190235934363391017571730638914290888964800",
+   "event_id": "1470395",
+   "game_ts": null,
+   "placed_ts": 1798711543.2942362,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Palantir (PLTR) close above $172 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405411",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x5ebe224a4bc6ce811665764b06a7cbfc7dab110accf8312a3d8255ac90827df7",
+   "token": "109027102620502195285667418507485512250913532460002744203979776342037863571589",
+   "event_id": "1470395",
+   "game_ts": null,
+   "placed_ts": 1798711543.2942772,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Palantir (PLTR) close above $174 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405419",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0xe077143149b6126f0548d3558e8870e606d77b46407b6fae731e48277ebac186",
+   "token": "65936873951413384168936845577105222769174794948025660947678055732265220624654",
+   "event_id": "1470395",
+   "game_ts": null,
+   "placed_ts": 1798711543.2943108,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Palantir (PLTR) close above $180 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405422",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x0dec8f97a6746227b80340b7b69e12cf37d2e947dc3b473e6e3eb7690697ebbf",
+   "token": "34016469475883403158169348860079173625900377562770660785050083056256154246929",
+   "event_id": "1470395",
+   "game_ts": null,
+   "placed_ts": 1798711543.294342,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Palantir (PLTR) close above $182 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405560",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x4680d1265a312a87ad127f05335b9c0256dbe78e2f5efbe1830693d16b47f7ad",
+   "token": "27870207569101098705533219259425519484283235326421357453387294215796075739486",
+   "event_id": "1470407",
+   "game_ts": null,
+   "placed_ts": 1798711543.2943954,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will SpaceX (SPCX) close above $190 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7581013",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x1b268b04d224cd9a2f0d839e95169e477584f8c3d8bbb5f50053dd09db13026c",
+   "token": "24892596294326185872104148486034714378274285063691969922038985614049963094924",
+   "event_id": "1456668",
+   "game_ts": null,
+   "placed_ts": 1798711543.294447,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Tesla, Inc. (TSLA) hit (HIGH) $420 in December?",
+   "touched": null
+  },
+  {
+   "id": "8043912",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02abf00499fe45c01f63d85b7f84f9c580000b00000000000000000000000600",
+   "token": "1208413088424035150394349979460220703249752465531260299487462769628907832833",
+   "event_id": "1618235",
+   "game_ts": null,
+   "placed_ts": 1798711543.2951922,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Google (GOOGL) close at $295-$300 on the final day of trading of the week of Dec 28 –",
+   "touched": null
+  },
+  {
+   "id": "8043913",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02abf00499fe45c01f63d85b7f84f9c580000b00000000000000000000000700",
+   "token": "1208413088424035150394349979460220703249752465531260299487462769628907833089",
+   "event_id": "1618235",
+   "game_ts": null,
+   "placed_ts": 1798711543.2952404,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Google (GOOGL) close at $300-$305 on the final day of trading of the week of Dec 28 –",
+   "touched": null
+  },
+  {
+   "id": "8044077",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x01752df4f0b4e64f03f01edfa76597f405000000000000000000000000000000",
+   "token": "659351137324297512332068943528705452129174175365951502661208038082347008000",
+   "event_id": "1618249",
+   "game_ts": null,
+   "placed_ts": 1798711543.2952998,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will NVIDIA (NVDA) finish week of December 28 above $120?",
+   "touched": null
+  },
+  {
+   "id": "8044223",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000600",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765638657",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798711543.295381,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $760-$780 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044225",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000700",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765638913",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798711543.2954247,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $780-$800 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044227",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000800",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765639169",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798711543.2954664,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $800-$820 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044229",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000900",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765639425",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798711543.2955077,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $820-$840 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044231",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000a00",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765639681",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798711543.2955468,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at >$840 on the final day of trading of the week of Dec 28 – Jan 1?",
+   "touched": null
+  },
+  {
+   "id": "8044240",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000000",
+   "token": "1289080362011698465718913300268263700193927590873087127774599061282922430465",
+   "event_id": "1618263",
+   "game_ts": null,
+   "placed_ts": 1798711543.2955954,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will SpaceX (SPCX) close at <$130 on the final day of trading of the week of Dec 28 – Jan ",
+   "touched": null
+  },
+  {
+   "id": "8044243",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000100",
+   "token": "1289080362011698465718913300268263700193927590873087127774599061282922430721",
+   "event_id": "1618263",
+   "game_ts": null,
+   "placed_ts": 1798711543.295637,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will SpaceX (SPCX) close at $130-$135 on the final day of trading of the week of Dec 28 – ",
+   "touched": null
+  },
+  {
+   "id": "8044262",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000800",
+   "token": "1289080362011698465718913300268263700193927590873087127774599061282922432513",
+   "event_id": "1618263",
+   "game_ts": null,
+   "placed_ts": 1798711543.2956834,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Will SpaceX (SPCX) close at $165-$170 on the final day of trading of the week of Dec 28 – ",
+   "touched": null
+  },
+  {
+   "id": "8044512",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01089b1d172755400e8e883de70e912f08000000000000000000000000000000",
+   "token": "467518180062062717401497977773187272785331188184599458237038995134555881473",
+   "event_id": "1618282",
+   "game_ts": null,
+   "placed_ts": 1798711543.2958033,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798754400,
+   "q": "Will WTI Crude Oil (WTI) hit (HIGH) $85 Week of December 28 2026?",
+   "touched": null
+  },
+  {
+   "id": "8145754",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b6845902ddbbcec7bed2159d61595ea0000000000000000000000000000000",
+   "token": "774792444627802572708455135109035778818908295218809802066134037564019965953",
+   "event_id": "1575340",
+   "game_ts": 1798754400.0,
+   "placed_ts": 1798711543.2995365,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798754400,
+   "q": "Spread: Eastern Washington Eagles (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8145830",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c94cb332f9d6e98dc8c03ae248f01c6c000000000000000000000000000000",
+   "token": "807978472524923734335753480958079975004933798820257749363336521244840296449",
+   "event_id": "1575333",
+   "game_ts": 1798754400.0,
+   "placed_ts": 1798711543.2998571,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798754400,
+   "q": "Spread: California-San Diego Tritons (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "8147208",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d9f34df0de21b8c634fcb44e904472f9000000000000000000000000000000",
+   "token": "837397887284668957679763185437767142961996505786777542789609515445682962433",
+   "event_id": "1575335",
+   "game_ts": 1798750800.0,
+   "placed_ts": 1798711543.3021593,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798750800,
+   "q": "Spread: Northern Arizona Lumberjacks (-24.5)",
+   "touched": null
+  },
+  {
+   "id": "8149551",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01f8ec870b03ac222f2929c9080064877d000000000000000000000000000000",
+   "token": "892123373538894285193759630771531250790980303681213881322532072842747445249",
+   "event_id": "1583722",
+   "game_ts": 1798747200.0,
+   "placed_ts": 1798711543.3058262,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798747200,
+   "q": "Spread: Pacers (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8146161",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x011641605614a7e52f7589c91e266f0de1000000000000000000000000000000",
+   "token": "491634694741166680287667565621773993042238354686330177239427743661707755520",
+   "event_id": "1575366",
+   "game_ts": 1798765200.0,
+   "placed_ts": 1798711543.308999,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798765200,
+   "q": "Spread: Gonzaga Bulldogs (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "7909637",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01740f5883a9bfb3388ca83301e7ae846b000000000000000000000000000000",
+   "token": "657373020633808364600164907786712258344334439326332049911378992671857049601",
+   "event_id": "1583841",
+   "game_ts": 1798766100.0,
+   "placed_ts": 1798711543.3147166,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798766100,
+   "q": "Exact Margin: Tie",
+   "touched": null
+  },
+  {
+   "id": "1339769",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef",
+   "token": "9559276321001818883961104494552484062900112508189583684811819214039169792088",
+   "event_id": "89502",
+   "game_ts": null,
+   "placed_ts": 1798711543.3254185,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779600,
+   "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "2874991",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xaf4dde07022a866ad90b46c6bbaadd65eb1bca0e29f6c10f9e34440357c49d5c",
+   "token": "17952211760941116305161335635165798606432701026729396733348645064242035564086",
+   "event_id": "689437",
+   "game_ts": null,
+   "placed_ts": 1798711543.3290792,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779540,
+   "q": "Will Grok 5 be released by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "3840852",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xc73321f9828303361b4e18b842c207d84864f6017f09ac50d145fd5fa8c9be2b",
+   "token": "113440016457940826009236086498968568405848748080700799381555403835869559832844",
+   "event_id": "872544",
+   "game_ts": null,
+   "placed_ts": 1798711543.329907,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779540,
+   "q": "US-Canada diplomatic agreement to lower tariffs by December 31?",
+   "touched": null
+  },
+  {
+   "id": "7048648",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xd994506b02e58335ad9a64ef1a3e8c0557b9af27982884f253c430bfd618eb3b",
+   "token": "28141999172437061977227396299266387894881962087749819147319956484381354078448",
+   "event_id": "1389976",
+   "game_ts": null,
+   "placed_ts": 1798711543.3338468,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779540,
+   "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 30+ by December 31?",
+   "touched": null
+  },
+  {
+   "id": "7518573",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0257a4e4808032cb2cff9a3c6d080c5a03001e00000000000000000000001c00",
+   "token": "1059479438603677077894230125683543887045583014377858360844577619011824524289",
+   "event_id": "1492177",
+   "game_ts": null,
+   "placed_ts": 1798711543.3351722,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779540,
+   "q": "Will the next Grok model (4.8+) be released on December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7518574",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x0257a4e4808032cb2cff9a3c6d080c5a03001e00000000000000000000001d00",
+   "token": "1059479438603677077894230125683543887045583014377858360844577619011824524544",
+   "event_id": "1492177",
+   "game_ts": null,
+   "placed_ts": 1798711543.3352082,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779540,
+   "q": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7521581",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01ca8924554c64875e37d7ea6364a3dce7000000000000000000000000000000",
+   "token": "810162474459061269550907415752325446616714312612947025666416388096779091969",
+   "event_id": "1492778",
+   "game_ts": null,
+   "placed_ts": 1798711543.3353577,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798779540,
+   "q": "Will Donald Trump publicly insult Letitia James by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8049784",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017927725878c019264306f815611c1d55000000000000000000000000000000",
+   "token": "666373594280051272936436648144599430357481315776868149069363007875987800065",
+   "event_id": "1620200",
+   "game_ts": 1798815600.0,
+   "placed_ts": 1798711543.3515065,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798711452,
+   "end_ts": 1798815600,
+   "q": "Wigan Athletic FC vs. Bradford City AFC: 1st Half O/U 3.5",
    "touched": null
   }
  ],
