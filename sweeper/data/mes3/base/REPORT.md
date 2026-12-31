@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.0 de 28 | corridas: 138
-- Dias efectivos (con datos para ver llenados): 5.0 de 5.0
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.1 de 28 | corridas: 139
+- Dias efectivos (con datos para ver llenados): 5.1 de 5.1
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 188 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 138 corridas
+- Escaner: 191 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 139 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,029.52 | P&L: $+29.52 (+2.95%)
-- Efectivo libre: $413.16 | en ordenes abiertas: $616.36 (12) | en posiciones: $0.00 (0)
+- Efectivo libre: $207.26 | en ordenes abiertas: $822.26 (16) | en posiciones: $0.00 (0)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 154 colocadas, 25 llenadas, 2 que solo se habrian llenado en la lectura optimista, 117 expiradas, 0 sin dato
+- Ordenes virtuales: 158 colocadas, 25 llenadas, 2 que solo se habrian llenado en la lectura optimista, 117 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -27,13 +27,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1998 | sin dato: 0 | abiertas: 2037 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2002 | sin dato: 0 | abiertas: 2251 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 752 | 232 | 98.94c | 99.34% | +0.39 pts | -0.27 a +1.06 | 5 |
+| cripto_cierre | todas | 756 | 236 | 98.94c | 99.34% | +0.40 pts | -0.26 a +1.05 | 5 |
 | cripto_cierre | optimista | 171 | 72 | 98.54c | 97.08% | -1.46 pts | -4.39 a +1.47 | 5 |
 | cripto_cierre | conservadora | 151 | 71 | 98.42c | 96.69% | -1.73 pts | -5.05 a +1.58 | 5 |
 | deportes_previo | todas | 1002 | 353 | 98.07c | 97.90% | -0.16 pts | -1.35 a +1.02 | 21 |
@@ -45,7 +45,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | post_fin_95_97 | todas | 42 | 30 | 96.00c | 100.00% | +4.00 pts | +3.76 a +4.24 | 0 |
 | post_fin_95_97 | optimista | 12 | 11 | 96.10c | 100.00% | +3.90 pts | +3.48 a +4.32 | 0 |
 | post_fin_95_97 | conservadora | 11 | 10 | 96.15c | 100.00% | +3.85 pts | +3.41 a +4.28 | 0 |
-| TOTAL | todas | 1998 | 689 | 98.42c | 98.70% | +0.28 pts | -0.37 a +0.93 | 26 |
+| TOTAL | todas | 2002 | 693 | 98.42c | 98.70% | +0.28 pts | -0.37 a +0.93 | 26 |
 | TOTAL | optimista | 254 | 138 | 98.33c | 97.64% | -0.69 pts | -2.81 a +1.43 | 6 |
 | TOTAL | conservadora | 229 | 134 | 98.24c | 97.38% | -0.86 pts | -3.21 a +1.49 | 6 |
 
@@ -64,7 +64,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (5.0 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (5.1 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: -0.69 pts (IC95 -2.81 a +1.43; n=254, 138 eventos, 6 perdidas)
 - Conservadora: -0.86 pts (IC95 -3.21 a +1.49; n=229, 134 eventos, 6 perdidas)
