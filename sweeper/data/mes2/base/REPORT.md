@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.8 de 28 | corridas: 538
-- Dias efectivos (con datos para ver llenados): 16.1 de 20.8
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.8 de 28 | corridas: 539
+- Dias efectivos (con datos para ver llenados): 16.2 de 20.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 208 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 146 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,057.12 | P&L: $+57.12 (+5.71%)
+- Escaner: 211 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 147 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,056.90 | P&L: $+56.90 (+5.69%)
 - Efectivo libre: $424.38 | en ordenes abiertas: $367.00 (7) | en posiciones: $265.97 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 790 colocadas, 147 llenadas, 363 tocadas sin llenarse (sorteo 30%), 273 expiradas, 0 sin dato
+- Ordenes virtuales: 791 colocadas, 147 llenadas, 363 tocadas sin llenarse (sorteo 30%), 274 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,13 +34,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 97.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 98.8c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $52.70 | 98.5c | 99.4c | deportes_previo |  | Bowie St. Bulldogs vs. Howard Bison |
 | $52.38 | 97.4c | 97.2c | deportes_previo |  | Spread: Eastern Illinois Panthers (-17.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7947 | sin dato: 0 | abiertas: 2863 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7971 | sin dato: 0 | abiertas: 2871 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -48,14 +48,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2986 | 179 | 98.78c | 99.46% | +0.68 pts | +0.30 a +1.07 | 16 |
 | cripto_cierre | tocadas | 2051 | 141 | 98.65c | 99.22% | +0.57 pts | +0.01 a +1.14 | 16 |
-| deportes_previo | todas | 3903 | 321 | 98.10c | 98.40% | +0.30 pts | -0.18 a +0.79 | 64 |
-| deportes_previo | tocadas | 3122 | 308 | 97.98c | 98.22% | +0.24 pts | -0.34 a +0.82 | 57 |
-| otros_cierre | todas | 971 | 75 | 98.86c | 99.90% | +1.03 pts | +0.80 a +1.27 | 1 |
-| otros_cierre | tocadas | 669 | 66 | 98.69c | 99.85% | +1.16 pts | +0.85 a +1.47 | 1 |
+| deportes_previo | todas | 3908 | 323 | 98.10c | 98.40% | +0.31 pts | -0.18 a +0.79 | 64 |
+| deportes_previo | tocadas | 3127 | 310 | 97.98c | 98.23% | +0.24 pts | -0.33 a +0.82 | 57 |
+| otros_cierre | todas | 990 | 76 | 98.87c | 99.90% | +1.03 pts | +0.80 a +1.26 | 1 |
+| otros_cierre | tocadas | 672 | 68 | 98.69c | 99.85% | +1.16 pts | +0.85 a +1.47 | 1 |
 | post_fin_95_97 | todas | 87 | 40 | 96.10c | 100.00% | +3.90 pts | +3.74 a +4.05 | 0 |
 | post_fin_95_97 | tocadas | 70 | 36 | 96.14c | 100.00% | +3.86 pts | +3.72 a +4.00 | 0 |
-| TOTAL | todas | 7947 | 591 | 98.42c | 99.00% | +0.57 pts | +0.29 a +0.86 | 81 |
-| TOTAL | tocadas | 5912 | 531 | 98.27c | 98.77% | +0.50 pts | +0.14 a +0.87 | 74 |
+| TOTAL | todas | 7971 | 594 | 98.43c | 99.00% | +0.58 pts | +0.29 a +0.86 | 81 |
+| TOTAL | tocadas | 5920 | 535 | 98.27c | 98.78% | +0.50 pts | +0.14 a +0.87 | 74 |
 
 Peores casos del registro sombra:
 
