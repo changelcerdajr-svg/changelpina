@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.9 de 28 | corridas: 133
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.9 de 28 | corridas: 134
 - Dias efectivos (con datos para ver llenados): 4.9 de 4.9
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 179 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 133 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,027.94 | P&L: $+27.94 (+2.79%)
+- Escaner: 181 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 134 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,025.88 | P&L: $+25.88 (+2.59%)
 - Efectivo libre: $412.13 | en ordenes abiertas: $564.69 (11) | en posiciones: $51.18 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 152 colocadas, 25 llenadas, 2 que solo se habrian llenado en la lectura optimista, 116 expiradas, 0 sin dato
@@ -29,11 +29,11 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.18 | 97.1c | 97.0c | deportes_previo |  | Spread: FC Felgueiras (-2.5) |
+| $51.18 | 97.1c | 93.1c | deportes_previo |  | Spread: FC Felgueiras (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1974 | sin dato: 0 | abiertas: 1923 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1979 | sin dato: 0 | abiertas: 1937 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -42,7 +42,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | todas | 739 | 221 | 98.94c | 99.32% | +0.38 pts | -0.30 a +1.06 | 5 |
 | cripto_cierre | optimista | 170 | 71 | 98.54c | 97.06% | -1.48 pts | -4.42 a +1.47 | 5 |
 | cripto_cierre | conservadora | 150 | 70 | 98.42c | 96.67% | -1.75 pts | -5.09 a +1.59 | 5 |
-| deportes_previo | todas | 993 | 351 | 98.07c | 97.99% | -0.08 pts | -1.27 a +1.10 | 20 |
+| deportes_previo | todas | 998 | 352 | 98.07c | 97.90% | -0.17 pts | -1.37 a +1.02 | 21 |
 | deportes_previo | optimista | 49 | 43 | 98.07c | 97.96% | -0.11 pts | -4.12 a +3.90 | 1 |
 | deportes_previo | conservadora | 46 | 42 | 98.02c | 97.83% | -0.20 pts | -4.46 a +4.07 | 1 |
 | otros_cierre | todas | 202 | 77 | 98.73c | 100.00% | +1.27 pts | +1.14 a +1.41 | 0 |
@@ -51,7 +51,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | post_fin_95_97 | todas | 40 | 29 | 96.05c | 100.00% | +3.95 pts | +3.72 a +4.18 | 0 |
 | post_fin_95_97 | optimista | 12 | 11 | 96.10c | 100.00% | +3.90 pts | +3.48 a +4.32 | 0 |
 | post_fin_95_97 | conservadora | 11 | 10 | 96.15c | 100.00% | +3.85 pts | +3.41 a +4.28 | 0 |
-| TOTAL | todas | 1974 | 675 | 98.42c | 98.73% | +0.31 pts | -0.34 a +0.96 | 25 |
+| TOTAL | todas | 1979 | 676 | 98.42c | 98.69% | +0.26 pts | -0.39 a +0.92 | 26 |
 | TOTAL | optimista | 251 | 136 | 98.34c | 97.61% | -0.73 pts | -2.87 a +1.41 | 6 |
 | TOTAL | conservadora | 226 | 132 | 98.25c | 97.35% | -0.90 pts | -3.28 a +1.48 | 6 |
 
@@ -62,11 +62,11 @@ Peores casos del registro sombra:
 - 98.2c -> pago 0.0 | deportes_previo | Hull City AFC vs. Leeds United FC: Leeds United FC O/U 4.5
 - 98.1c -> pago 0.0 | deportes_previo | Spread: Thunder (-14.5)
 - 98.0c -> pago 0.0 | deportes_previo | Spread: Thunder (-12.5)
+- 97.9c -> pago 0.0 | deportes_previo | Central Coast Mariners FC vs. Melbourne City FC: O/U 6.5
 - 97.8c -> pago 0.0 | deportes_previo | Spread: Kidderminster Harriers FC (-3.5)
 - 97.7c -> pago 0.0 | cripto_cierre | Ethereum Up or Down - December 27, 12:00PM-4:00PM ET
 - 97.7c -> pago 0.0 | deportes_previo | Spread: Sheffield Wednesday FC (-3.5)
 - 97.6c -> pago 0.0 | cripto_cierre | Will Bitcoin reach $51,000 on December 30?
-- 97.5c -> pago 0.0 | deportes_previo | Spread: Murray State Racers (-34.5)
 
 ## Veredicto
 
