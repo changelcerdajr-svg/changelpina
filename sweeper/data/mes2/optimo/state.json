@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 198.2139,
+ "cash": 199.3338,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -227,6 +227,31 @@
    "end_ts": 1798736400.0,
    "hours": 17.96,
    "liq": 27108
+  },
+  {
+   "oid": "8107302-1798675366",
+   "id": "8107302",
+   "q": "Will the highest temperature in London be 6°C on December 31?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1634668",
+   "side": 1,
+   "condition_id": "0x021dda5c7e753b46d35d1adb87e8bb36e2000b00000000000000000000000500",
+   "token": "957371336381374655533292017104082345803260181643642039776427132676328129793",
+   "event_id": "1634668",
+   "game_ts": null,
+   "placed_ts": 1798675455.7091606,
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.994,
+   "bid": 0.991,
+   "ask": 0.997,
+   "shares": 47.482,
+   "cost": 47.1971,
+   "ts": 1798675366.881964,
+   "end_ts": 1798718400.0,
+   "hours": 11.95,
+   "liq": 1022
   }
  ],
  "positions": [
@@ -347,35 +372,6 @@
    "disputed": false
   },
   {
-   "oid": "8085479-1798592572",
-   "id": "8085479",
-   "q": "Will the highest temperature in Paris be 12°C on December 30?",
-   "cat": "clima",
-   "rule": "clima_cierre",
-   "event": "1629394",
-   "side": 1,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000800",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915634177",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798592650.7283535,
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.9935,
-   "bid": 0.991,
-   "ask": 0.996,
-   "shares": 48.317,
-   "cost": 47.9788,
-   "ts": 1798592572.750552,
-   "end_ts": 1798632000.0,
-   "hours": 10.95,
-   "liq": 2156,
-   "fill_ts": 1798596137.224619,
-   "mark": 0.9985,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "1130866-1798610516",
    "id": "1130866",
    "q": "Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026?",
@@ -400,7 +396,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.979,
+   "mark": 0.989,
    "stuck": false,
    "disputed": false
   },
@@ -429,7 +425,7 @@
    "hours": 14.97,
    "liq": 10443,
    "fill_ts": 1798632122.737226,
-   "mark": 0.981,
+   "mark": 0.9825,
    "stuck": false,
    "disputed": false
   },
@@ -458,7 +454,7 @@
    "hours": 9.97,
    "liq": 2592,
    "fill_ts": 1798639357.726028,
-   "mark": 0.9445,
+   "mark": 0.783,
    "stuck": false,
    "disputed": false
   },
@@ -487,7 +483,7 @@
    "hours": 7.96,
    "liq": 40052,
    "fill_ts": 1798668117.52905,
-   "mark": 0.9935,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
   },
@@ -516,7 +512,9 @@
    "hours": 14.52,
    "liq": 1181,
    "fill_ts": 1798671731.679013,
-   "mark": 0.973
+   "mark": 0.975,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -4349,6 +4347,40 @@
    "result": 1.0,
    "closed_ts": "2026-12-30T23:02:12Z",
    "days": 0.71
+  },
+  {
+   "oid": "8085479-1798592572",
+   "id": "8085479",
+   "q": "Will the highest temperature in Paris be 12°C on December 30?",
+   "cat": "clima",
+   "rule": "clima_cierre",
+   "event": "1629394",
+   "side": 1,
+   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000800",
+   "token": "952332486099517173587410716137323836876980618625483570024645229736915634177",
+   "event_id": "1629394",
+   "game_ts": null,
+   "placed_ts": 1798592650.7283535,
+   "px": 0.993,
+   "tick": 0.001,
+   "mid": 0.9935,
+   "bid": 0.991,
+   "ask": 0.996,
+   "shares": 48.317,
+   "cost": 47.9788,
+   "ts": 1798592572.750552,
+   "end_ts": 1798632000.0,
+   "hours": 10.95,
+   "liq": 2156,
+   "fill_ts": 1798596137.224619,
+   "mark": 0.9985,
+   "stuck": false,
+   "disputed": false,
+   "payout": 48.317,
+   "pnl": 0.3382,
+   "result": 1.0,
+   "closed_ts": "2026-12-31T00:02:50Z",
+   "days": 0.92
   }
  ],
  "runs": [
@@ -11907,11 +11939,31 @@
    "placed": 3,
    "shadow_open": 739,
    "shadow_closed": 17
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-31T00:04:15Z",
+   "equity": 958.22,
+   "cash": 199.33,
+   "orders": 10,
+   "positions": 9,
+   "closed": 126,
+   "scanned": 13436,
+   "candidates": 302,
+   "placed": 1,
+   "shadow_open": 741,
+   "shadow_closed": 33
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 798,
+  "placed": 799,
   "filled": 135,
   "expired": 355,
   "touched_not_filled": 299
@@ -12319,114 +12371,6 @@
    "touched": 1
   },
   {
-   "id": "8085476",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000500",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915633409",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798545840.511306,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Paris be 9°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085528",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000200",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097504769",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798545840.5117185,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 4°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085529",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000300",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097505025",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798545840.5117474,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 5°C on December 30?",
-   "touched": 0
-  },
-  {
-   "id": "8085530",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000400",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097505281",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798545840.5117767,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 6°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085535",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000900",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097506561",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798545840.5118613,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 11°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085536",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000a00",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097506817",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798545840.5118935,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 12°C or higher on December 30?",
-   "touched": 0
-  },
-  {
    "id": "8085561",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12481,132 +12425,6 @@
    "touched": 0
   },
   {
-   "id": "8085600",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000800",
-   "token": "1253913391855168931196350367940743664593124754660311650275849792809087272961",
-   "event_id": "1629405",
-   "game_ts": null,
-   "placed_ts": 1798545840.512436,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Milan be 9°C on December 30?",
-   "touched": 0
-  },
-  {
-   "id": "8085601",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000900",
-   "token": "1253913391855168931196350367940743664593124754660311650275849792809087273217",
-   "event_id": "1629405",
-   "game_ts": null,
-   "placed_ts": 1798545840.5124686,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Milan be 10°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085605",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0295431396d9a65c3e683685eb1542b68b000b00000000000000000000000200",
-   "token": "1168348854949113388747651152817139033147156057095813249780328918859638637057",
-   "event_id": "1629406",
-   "game_ts": null,
-   "placed_ts": 1798545840.5125046,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Madrid be 8°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085612",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0295431396d9a65c3e683685eb1542b68b000b00000000000000000000000900",
-   "token": "1168348854949113388747651152817139033147156057095813249780328918859638638849",
-   "event_id": "1629406",
-   "game_ts": null,
-   "placed_ts": 1798545840.5125983,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Madrid be 15°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085613",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0295431396d9a65c3e683685eb1542b68b000b00000000000000000000000a00",
-   "token": "1168348854949113388747651152817139033147156057095813249780328918859638639105",
-   "event_id": "1629406",
-   "game_ts": null,
-   "placed_ts": 1798545840.5126312,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Madrid be 16°C or higher on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085622",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02b0215ad37b8221c3729dc215dbb645f0000b00000000000000000000000800",
-   "token": "1215820986863874472001544105599352207426572697070395513299619931152543909889",
-   "event_id": "1629407",
-   "game_ts": null,
-   "placed_ts": 1798545840.5127153,
-   "shares": 51.1247,
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Warsaw be 9°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085735",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0209ae3132403c0fed553082bf17039f26000b00000000000000000000000700",
-   "token": "921729550943305656796824409420524309970073128360092935211995166972804335361",
-   "event_id": "1629421",
-   "game_ts": null,
-   "placed_ts": 1798545840.513442,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Amsterdam be 12°C on December 30?",
-   "touched": 1
-  },
-  {
    "id": "8085760",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -12623,60 +12441,6 @@
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in London be 10°C or higher on December 30?",
    "touched": 1
-  },
-  {
-   "id": "8085780",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02a38704ec6c634e4abe56d7f50ec7df36000b00000000000000000000000800",
-   "token": "1193553637220301852322779904731081381788472228749515014619037763523194128385",
-   "event_id": "1629425",
-   "game_ts": null,
-   "placed_ts": 1798545840.513708,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the lowest temperature in Paris be 11°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085781",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02a38704ec6c634e4abe56d7f50ec7df36000b00000000000000000000000900",
-   "token": "1193553637220301852322779904731081381788472228749515014619037763523194128641",
-   "event_id": "1629425",
-   "game_ts": null,
-   "placed_ts": 1798545840.5137367,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the lowest temperature in Paris be 12°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085782",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02a38704ec6c634e4abe56d7f50ec7df36000b00000000000000000000000a00",
-   "token": "1193553637220301852322779904731081381788472228749515014619037763523194128897",
-   "event_id": "1629425",
-   "game_ts": null,
-   "placed_ts": 1798545840.5137675,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798545765,
-   "end_ts": 1798632000,
-   "q": "Will the lowest temperature in Paris be 13°C or higher on December 30?",
-   "touched": 0
   },
   {
    "id": "8085908",
@@ -13345,60 +13109,6 @@
    "touched": 1
   },
   {
-   "id": "8085475",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000400",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915633153",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798549387.87641,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798549327,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Paris be 8°C on December 30?",
-   "touched": 0
-  },
-  {
-   "id": "8085594",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000200",
-   "token": "1253913391855168931196350367940743664593124754660311650275849792809087271425",
-   "event_id": "1629405",
-   "game_ts": null,
-   "placed_ts": 1798549387.87681,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798549327,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Milan be 3°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085599",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000700",
-   "token": "1253913391855168931196350367940743664593124754660311650275849792809087272705",
-   "event_id": "1629405",
-   "game_ts": null,
-   "placed_ts": 1798549387.8768475,
-   "shares": 51.1247,
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798549327,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Milan be 8°C on December 30?",
-   "touched": 1
-  },
-  {
    "id": "8085759",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13414,42 +13124,6 @@
    "ts": 1798549327,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in London be 9°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085773",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02a38704ec6c634e4abe56d7f50ec7df36000b00000000000000000000000100",
-   "token": "1193553637220301852322779904731081381788472228749515014619037763523194126593",
-   "event_id": "1629425",
-   "game_ts": null,
-   "placed_ts": 1798549387.877289,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798549327,
-   "end_ts": 1798632000,
-   "q": "Will the lowest temperature in Paris be 4°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085779",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02a38704ec6c634e4abe56d7f50ec7df36000b00000000000000000000000700",
-   "token": "1193553637220301852322779904731081381788472228749515014619037763523194128129",
-   "event_id": "1629425",
-   "game_ts": null,
-   "placed_ts": 1798549387.8773124,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798549327,
-   "end_ts": 1798632000,
-   "q": "Will the lowest temperature in Paris be 10°C on December 30?",
    "touched": 1
   },
   {
@@ -13831,24 +13505,6 @@
    "touched": 1
   },
   {
-   "id": "8085611",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0295431396d9a65c3e683685eb1542b68b000b00000000000000000000000800",
-   "token": "1168348854949113388747651152817139033147156057095813249780328918859638638593",
-   "event_id": "1629406",
-   "game_ts": null,
-   "placed_ts": 1798553068.1563904,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798552970,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Madrid be 14°C on December 30?",
-   "touched": 1
-  },
-  {
    "id": "8087141",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -13918,42 +13574,6 @@
    "ts": 1798552970,
    "end_ts": 1798632000,
    "q": "Will the highest temperature in Sao Paulo be 31°C on December 30?",
-   "touched": 0
-  },
-  {
-   "id": "8085526",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000000",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097504257",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798556629.7189317,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798556553,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 2°C or below on December 30?",
-   "touched": 0
-  },
-  {
-   "id": "8085602",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000a00",
-   "token": "1253913391855168931196350367940743664593124754660311650275849792809087273473",
-   "event_id": "1629405",
-   "game_ts": null,
-   "placed_ts": 1798556629.7191448,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798556553,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Milan be 11°C or higher on December 30?",
    "touched": 0
   },
   {
@@ -14029,24 +13649,6 @@
    "touched": 0
   },
   {
-   "id": "8085480",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000900",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915634433",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798560204.3307962,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798560139,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Paris be 13°C on December 30?",
-   "touched": 1
-  },
-  {
    "id": "8087219",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -14062,42 +13664,6 @@
    "ts": 1798560139,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Miami be between 46°F and 47°F on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085479",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000800",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915634177",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798563903.7523048,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798563795,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Paris be 12°C on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085619",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02b0215ad37b8221c3729dc215dbb645f0000b00000000000000000000000500",
-   "token": "1215820986863874472001544105599352207426572697070395513299619931152543909121",
-   "event_id": "1629407",
-   "game_ts": null,
-   "placed_ts": 1798563903.7527566,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798563795,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Warsaw be 6°C on December 30?",
    "touched": 1
   },
   {
@@ -14134,24 +13700,6 @@
    "ts": 1798563795,
    "end_ts": 1798632000,
    "q": "Will the lowest temperature in Miami be between 62°F and 63°F on December 30?",
-   "touched": 1
-  },
-  {
-   "id": "8085531",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000500",
-   "token": "953259813055224939631593289614219456615804349596913164547063225106097505537",
-   "event_id": "1629399",
-   "game_ts": null,
-   "placed_ts": 1798567456.0521445,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798567366,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Munich be 7°C on December 30?",
    "touched": 1
   },
   {
@@ -14317,24 +13865,6 @@
    "touched": 1
   },
   {
-   "id": "8085736",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0209ae3132403c0fed553082bf17039f26000b00000000000000000000000800",
-   "token": "921729550943305656796824409420524309970073128360092935211995166972804335617",
-   "event_id": "1629421",
-   "game_ts": null,
-   "placed_ts": 1798587941.4026551,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798587888,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Amsterdam be 13°C on December 30?",
-   "touched": 0
-  },
-  {
    "id": "7854838",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -14350,24 +13880,6 @@
    "ts": 1798587888,
    "end_ts": 1798671600,
    "q": "Fordham Rams vs. Rhode Island Rams (W)",
-   "touched": 1
-  },
-  {
-   "id": "8085598",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x02c5b098a7ad1c132d74de5729ee62e957000b00000000000000000000000600",
-   "token": "1253913391855168931196350367940743664593124754660311650275849792809087272449",
-   "event_id": "1629405",
-   "game_ts": null,
-   "placed_ts": 1798589057.6765418,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798588970,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Milan be 7°C on December 30?",
    "touched": 1
   },
   {
@@ -15559,24 +15071,6 @@
    "touched": 1
   },
   {
-   "id": "8085478",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "condition_id": "0x021b0047263eeddfa6ea67e9603beeb44e000b00000000000000000000000700",
-   "token": "952332486099517173587410716137323836876980618625483570024645229736915633920",
-   "event_id": "1629394",
-   "game_ts": null,
-   "placed_ts": 1798603360.5960374,
-   "shares": 51.1771,
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798603318,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Paris be 11°C on December 30?",
-   "touched": 1
-  },
-  {
    "id": "8088257",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -15628,24 +15122,6 @@
    "ts": 1798603318,
    "end_ts": 1798675200,
    "q": "Will Jack Harlow have a #1 song on the Billboard Hot 100 in 2026?",
-   "touched": 1
-  },
-  {
-   "id": "8085734",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 0,
-   "condition_id": "0x0209ae3132403c0fed553082bf17039f26000b00000000000000000000000600",
-   "token": "921729550943305656796824409420524309970073128360092935211995166972804335104",
-   "event_id": "1629421",
-   "game_ts": null,
-   "placed_ts": 1798607012.0976183,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798606947,
-   "end_ts": 1798632000,
-   "q": "Will the highest temperature in Amsterdam be 11°C on December 30?",
    "touched": 1
   },
   {
@@ -16621,24 +16097,6 @@
    "touched": 1
   },
   {
-   "id": "8093989",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c17104f705394d5d2cdae5368a1705e2000000000000000000000000000000",
-   "token": "794094363276753570213722519097079259551844006767732858556057991865425723393",
-   "event_id": "1631824",
-   "game_ts": null,
-   "placed_ts": 1798628635.3407004,
-   "shares": 50.8647,
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798628562,
-   "end_ts": 1798650000,
-   "q": "Hyperliquid Up or Down on December 30?",
-   "touched": null
-  },
-  {
    "id": "8070097",
    "rule": "deportes_ganador",
    "cat": "deportes",
@@ -16654,7 +16112,7 @@
    "ts": 1798628562,
    "end_ts": 1798693140,
    "q": "Will Jan-Krzysztof Duda win the 2026 FIDE World Blitz Open Championship?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8070088",
@@ -16672,7 +16130,7 @@
    "ts": 1798632122,
    "end_ts": 1798693140,
    "q": "Will Nodirbek Abdusattorov win the 2026 FIDE World Blitz Open Championship?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107300",
@@ -16690,7 +16148,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in London be 4°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107301",
@@ -16708,7 +16166,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in London be 5°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107302",
@@ -16726,7 +16184,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in London be 6°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107306",
@@ -16744,7 +16202,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in London be 10°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107307",
@@ -16762,7 +16220,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in London be 11°C or higher on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107316",
@@ -16780,7 +16238,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Paris be 10°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107317",
@@ -16798,7 +16256,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Paris be 11°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107320",
@@ -16816,7 +16274,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Seoul (Incheon) be 0°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107326",
@@ -16834,7 +16292,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Seoul (Incheon) be 6°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107330",
@@ -16852,7 +16310,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Ankara be 1°C or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107331",
@@ -16870,7 +16328,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Ankara be 2°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107338",
@@ -16888,7 +16346,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Ankara be 9°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107339",
@@ -16906,7 +16364,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Ankara be 10°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107346",
@@ -16924,7 +16382,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Wellington be 19°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107355",
@@ -16942,7 +16400,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Wellington be 27°C or higher on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107374",
@@ -16960,7 +16418,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Munich be 2°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107375",
@@ -16978,7 +16436,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Munich be 3°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107376",
@@ -16996,7 +16454,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Munich be 4°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107382",
@@ -17014,7 +16472,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Munich be 9°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107383",
@@ -17032,7 +16490,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Munich be 10°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107384",
@@ -17050,7 +16508,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Munich be 11°C or higher on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107396",
@@ -17068,7 +16526,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Tel Aviv be 21°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107398",
@@ -17086,7 +16544,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Tel Aviv be 22°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107403",
@@ -17104,7 +16562,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Tokyo be 5°C or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107423",
@@ -17122,7 +16580,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Tokyo be 14°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107451",
@@ -17140,7 +16598,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Hong Kong be 25°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107454",
@@ -17158,7 +16616,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Hong Kong be 27°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107492",
@@ -17176,7 +16634,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Singapore be 27°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107499",
@@ -17194,7 +16652,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Singapore be 33°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107507",
@@ -17212,7 +16670,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Milan be 3°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107515",
@@ -17230,7 +16688,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Milan be 10°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107517",
@@ -17248,7 +16706,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Milan be 11°C or higher on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107519",
@@ -17266,7 +16724,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Madrid be 6°C or below on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107521",
@@ -17284,7 +16742,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Madrid be 7°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107522",
@@ -17302,7 +16760,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Madrid be 8°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107529",
@@ -17320,7 +16778,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Madrid be 13°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107530",
@@ -17338,7 +16796,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Madrid be 14°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107531",
@@ -17356,7 +16814,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Madrid be 15°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107535",
@@ -17374,7 +16832,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Warsaw be 4°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107536",
@@ -17392,7 +16850,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Warsaw be 5°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107537",
@@ -17410,7 +16868,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Warsaw be 6°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107542",
@@ -17428,7 +16886,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Warsaw be 11°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107543",
@@ -17446,7 +16904,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Warsaw be 12°C or higher on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107547",
@@ -17464,7 +16922,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Taipei be 19°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107548",
@@ -17482,7 +16940,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Taipei be 20°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107563",
@@ -17500,7 +16958,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Chongqing be 16°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107569",
@@ -17518,7 +16976,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Beijing be -4°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107570",
@@ -17536,7 +16994,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Beijing be -3°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107577",
@@ -17554,7 +17012,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Beijing be 4°C or higher on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107586",
@@ -17572,7 +17030,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Wuhan be 15°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107590",
@@ -17590,7 +17048,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Chengdu be 9°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107597",
@@ -17608,7 +17066,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Chengdu be 16°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107598",
@@ -17626,7 +17084,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Chengdu be 17°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107609",
@@ -17644,7 +17102,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Shenzhen be 27°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107619",
@@ -17662,7 +17120,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Moscow be 4°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107620",
@@ -17680,7 +17138,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Moscow be 5°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107630",
@@ -17698,7 +17156,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Istanbul be 14°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107631",
@@ -17716,7 +17174,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Istanbul be 15°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107637",
@@ -17734,7 +17192,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Busan be 7°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107647",
@@ -17752,7 +17210,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Amsterdam be 5°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107651",
@@ -17770,7 +17228,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Amsterdam be 9°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107658",
@@ -17788,7 +17246,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Helsinki be 1°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107663",
@@ -17806,7 +17264,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Helsinki be 6°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107664",
@@ -17824,7 +17282,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Helsinki be 7°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107668",
@@ -17842,7 +17300,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Kuala Lumpur be 28°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107678",
@@ -17860,7 +17318,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Jeddah be 23°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107679",
@@ -17878,7 +17336,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Jeddah be 24°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107689",
@@ -17896,7 +17354,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Cape Town be 18°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8107699",
@@ -17914,7 +17372,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Guangzhou be 18°C or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107700",
@@ -17932,7 +17390,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Guangzhou be 19°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107713",
@@ -17950,7 +17408,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Qingdao be 0°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107725",
@@ -17968,7 +17426,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Karachi be 23°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107734",
@@ -17986,7 +17444,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Manila be 29°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107736",
@@ -18004,7 +17462,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Manila be 31°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107754",
@@ -18022,7 +17480,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the lowest temperature in London be -2°C or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107755",
@@ -18040,7 +17498,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the lowest temperature in London be -1°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107756",
@@ -18058,7 +17516,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the lowest temperature in London be 0°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107764",
@@ -18076,7 +17534,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the lowest temperature in London be 8°C or higher on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107831",
@@ -18094,7 +17552,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the lowest temperature in Hong Kong be 15°C or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109136",
@@ -18112,7 +17570,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in New York City be between 36°F and 37°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109154",
@@ -18130,7 +17588,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Dallas be between 76°F and 77°F on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8109163",
@@ -18148,7 +17606,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Atlanta be between 56°F and 57°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109170",
@@ -18166,7 +17624,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Miami be between 66°F and 67°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109187",
@@ -18184,7 +17642,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Chicago be between 52°F and 53°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109190",
@@ -18202,7 +17660,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Austin be 65°F or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109191",
@@ -18220,7 +17678,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Austin be between 66°F and 67°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109198",
@@ -18238,7 +17696,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Austin be between 80°F and 81°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109199",
@@ -18256,7 +17714,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Austin be between 82°F and 83°F on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8109201",
@@ -18274,7 +17732,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Houston be 63°F or below on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8109202",
@@ -18292,7 +17750,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Houston be between 64°F and 65°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109204",
@@ -18310,7 +17768,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Houston be between 68°F and 69°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8109212",
@@ -18328,7 +17786,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Houston be between 80°F and 81°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110024",
@@ -18346,7 +17804,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Sao Paulo be 31°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110035",
@@ -18364,7 +17822,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Buenos Aires be 24°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110043",
@@ -18382,7 +17840,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Toronto be 0°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110044",
@@ -18400,7 +17858,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Toronto be 1°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110053",
@@ -18418,7 +17876,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Seattle be 37°F or below on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110054",
@@ -18436,7 +17894,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110061",
@@ -18454,7 +17912,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Seattle be between 52°F and 53°F on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110062",
@@ -18472,7 +17930,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Seattle be between 54°F and 55°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110065",
@@ -18490,7 +17948,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Denver be between 50°F and 51°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110076",
@@ -18508,7 +17966,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Los Angeles be between 56°F and 57°F on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110083",
@@ -18526,7 +17984,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110084",
@@ -18544,7 +18002,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110089",
@@ -18562,7 +18020,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8110096",
@@ -18580,7 +18038,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in San Francisco be 64°F or higher on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110125",
@@ -18598,7 +18056,7 @@
    "ts": 1798632122,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Panama City be 37°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8111444",
@@ -25132,6 +24590,636 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,700 Week of December 28 2026?",
+   "touched": null
+  },
+  {
+   "id": "8126848",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01b55da29f3159dd4f6ac57cfc1b45fabe000000000000000000000000000000",
+   "token": "772758413994721765664280241481398890707814344728321531132629501211641380864",
+   "event_id": "1638401",
+   "game_ts": null,
+   "placed_ts": 1798675455.740152,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798678800,
+   "q": "Ethereum Up or Down - December 30, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8131220",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01597e9d0b439a3bf94f7d6c3d1dae95c3000000000000000000000000000000",
+   "token": "610436091286110202004055564702323347750245864199797962322725851157892169728",
+   "event_id": "1638956",
+   "game_ts": null,
+   "placed_ts": 1798675455.7426493,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798675500,
+   "q": "BNB Up or Down - December 30, 7:00PM-7:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8131222",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01716a3ee4c2160633580bd23bf1b1350d000000000000000000000000000000",
+   "token": "652699847623721843737022811193949148118981565603853392971452030833959895040",
+   "event_id": "1638958",
+   "game_ts": null,
+   "placed_ts": 1798675455.7426708,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798675500,
+   "q": "Solana Up or Down - December 30, 7:00PM-7:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "7404990",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x231bc486dd0998345af460aa049e9f030700c07b36be9388e1f352d4933b358b",
+   "token": "8385251946013516927457218883699554686705410618035169877517980223896977084920",
+   "event_id": "1470351",
+   "game_ts": null,
+   "placed_ts": 1798675455.781215,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will Apple (AAPL) close above $360 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7404995",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xd3f6d0003bfed4b3646f68a022ec45bc11b33e631fad3d4f40b838d70d1de909",
+   "token": "70754838821264769635437077129758646173317637772989365197631017083038385739202",
+   "event_id": "1470351",
+   "game_ts": null,
+   "placed_ts": 1798675455.7812586,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will Apple (AAPL) close above $370 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405422",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x0dec8f97a6746227b80340b7b69e12cf37d2e947dc3b473e6e3eb7690697ebbf",
+   "token": "34016469475883403158169348860079173625900377562770660785050083056256154246929",
+   "event_id": "1470395",
+   "game_ts": null,
+   "placed_ts": 1798675455.7813284,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will Palantir (PLTR) close above $182 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7405556",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x1fe888bb261d0d3df94a72412972de787a490029407d9b46d09702d84da1124c",
+   "token": "82563903086993567552590191121852583330278358559851604908507698698984450664530",
+   "event_id": "1470407",
+   "game_ts": null,
+   "placed_ts": 1798675455.7813845,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will SpaceX (SPCX) close above $170 end of December?",
+   "touched": null
+  },
+  {
+   "id": "7819918",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9f8ef1a10188e654fdf2ec551bab0686456d369ae3b7b2064912ecc0c0f7cef8",
+   "token": "97572537510022562809332461336019942533158200738942336661682808090836718496018",
+   "event_id": "1456699",
+   "game_ts": null,
+   "placed_ts": 1798675455.7814598,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will South Korea ETF (EWY) hit (HIGH) $144 in December?",
+   "touched": null
+  },
+  {
+   "id": "8043781",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02540b621a583ed19058e66f53fe1b6cb9000b00000000000000000000000000",
+   "token": "1053119414666926766651951777963755413717949793940881623367704043121159438337",
+   "event_id": "1618204",
+   "game_ts": null,
+   "placed_ts": 1798675455.7823606,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will Microsoft (MSFT) close at <$420 on the final day of trading of the week of Dec 28 – J",
+   "touched": null
+  },
+  {
+   "id": "8044240",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000000",
+   "token": "1289080362011698465718913300268263700193927590873087127774599061282922430465",
+   "event_id": "1618263",
+   "game_ts": null,
+   "placed_ts": 1798675455.7824435,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798750800,
+   "q": "Will SpaceX (SPCX) close at <$130 on the final day of trading of the week of Dec 28 – Jan ",
+   "touched": null
+  },
+  {
+   "id": "665318",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x960324c7d2db73740836bbd97eec770fcb9b5372e5b46d98b2999fdbbd017f7a",
+   "token": "80664742764535144927724195537615142554527026640240245478342373307617044724467",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.7892804,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell 101-1k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "665319",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xab77a311c7c175ff91707a06dcd358db7a7d7f4258fb7756b05b4f44d175914f",
+   "token": "96433559971245993197815501880637705319986922684384749364193086888126378928132",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.7893088,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell 1k-2.5k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "665320",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xfff9fd2422f8e3b878a2701c4eb1e9e182a35d9a71ec2d4233ccd2cac834f887",
+   "token": "97579963624866678731903283461280009667266517428659356160462670347995084766428",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.789333,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell 2.5k-5k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "665321",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xcfaa155abdb4c4447285c3fb08ce11273ad7b648cbc29b26bbc99a5d50a57688",
+   "token": "107532164421846439086348783344173461119922836080219299112376014605456903082560",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.7893567,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell 5k-10k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "665322",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xb51d73fb402680d320b8ae1a1450c17c90eb5c5061d7d406c1f86465276adb60",
+   "token": "5798682250465986989350076675203301795837240505688895325567849193712450372007",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.789379,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell 10k-25k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "665323",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xaca5aedf274be4876eed3441d1cd4c9f5f3908ee2d5dff4c838ba89cd69365d8",
+   "token": "82834542816241625492514061227288286309604590623265497797502039631748808662467",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.7894,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell 25k-100k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "665324",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xa32587f6a3b3fa89d71c5648c526fe69791ef6593159e682f1ca5d4dc364f974",
+   "token": "54074938701699388770795173053719001491386817666951566814225682866135668313701",
+   "event_id": "73105",
+   "game_ts": null,
+   "placed_ts": 1798675455.7894216,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Trump sell over 100k Gold Cards in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1722538",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x68ad245cb933f6f43524215e2c54af2049c7fd6d187d48b0e6880fe81f27064b",
+   "token": "83366601025064914569346173587137003767309282287673123797445039836022857196088",
+   "event_id": "308357",
+   "game_ts": null,
+   "placed_ts": 1798675455.7894797,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798757940,
+   "q": "Will France pass a national budget by December 31?",
+   "touched": null
+  },
+  {
+   "id": "3236056",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0xe32519c919cbbca022969647761c32caef07b9adbe20cbd37f255fcd54f99a17",
+   "token": "37927381885817712825949403956654117870174260540555327649058192315021934657869",
+   "event_id": "775290",
+   "game_ts": null,
+   "placed_ts": 1798675455.789537,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will BLG be number 1 on the end of year Global Power Rankings?",
+   "touched": null
+  },
+  {
+   "id": "3358974",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x50ceca9a075d1d9a14a1e03dc7a2468e4e66b756dc59a9d1dcd8640a00156da2",
+   "token": "75184185460235875385343932552601861806273235321353622101075745551195596449064",
+   "event_id": "800884",
+   "game_ts": null,
+   "placed_ts": 1798675455.7896218,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "3358975",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x91bd58125570f213325ac0545ca70d11ae44762fba1405856a82dd51af2010f9",
+   "token": "30056408839489014846327024738941540369564784712531745548453621983598963775688",
+   "event_id": "800884",
+   "game_ts": null,
+   "placed_ts": 1798675455.78966,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "3359066",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0f811fe56cd26f910a6c4dba7988d213846ac3dc167e1e6402f993e25f707c51",
+   "token": "92355341136829020955243591910435535549131224097994290612344968888103590343686",
+   "event_id": "800930",
+   "game_ts": null,
+   "placed_ts": 1798675455.789712,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Alphabet’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "3359138",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xdc8c47c5b5d38a0da237b5a82f500ebc5cf5150de902962ac6ff76051ffe9159",
+   "token": "92938728660364975803330956107104484845659427191353136206461707649678021719316",
+   "event_id": "800948",
+   "game_ts": null,
+   "placed_ts": 1798675455.7897553,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Apple’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
+   "touched": null
+  },
+  {
+   "id": "4188115",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x00e19bf710be67f6dd46b4d3aab5d61d1469dbef072103c3e9aa5e5098a5fadf",
+   "token": "114726604852327604553023472391177396742398567553466778756430232066063657805187",
+   "event_id": "959154",
+   "game_ts": null,
+   "placed_ts": 1798675455.7901914,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will any aircraft land or take off at Kyiv Boryspil Airport by December 31?",
+   "touched": null
+  },
+  {
+   "id": "4191607",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x4c08d829f038c375926b1ca22eb01743bad54826c12f372cef9884a8c2f21e89",
+   "token": "32119780177965491775897997713511999669363756768747563395076766398588521948415",
+   "event_id": "959873",
+   "game_ts": null,
+   "placed_ts": 1798675455.7902458,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Trump renames Lake Okeechobee to \"Trump Lake\" in 2026?",
+   "touched": null
+  },
+  {
+   "id": "4201506",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x423596394be783090eb20d8ebc2540ebbdaf909014d57938800721c1c2ebd90d",
+   "token": "6094760012881177019113132797329302436630663697053906616236751632403963485006",
+   "event_id": "961709",
+   "game_ts": null,
+   "placed_ts": 1798675455.7903125,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Lindsay Clancy convicted of manslaughter in 2026?",
+   "touched": null
+  },
+  {
+   "id": "4213842",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xad06f38dbe6058465304718be47cde48763aa313a9b2cc90b290598a8d9a78d5",
+   "token": "10237931514669206459738969692446839841298207240577627133216632526823089267744",
+   "event_id": "964399",
+   "game_ts": null,
+   "placed_ts": 1798675455.7903385,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Lindsay Clancy sentenced to prison time in 2026?",
+   "touched": null
+  },
+  {
+   "id": "4893291",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x56c715d3ab88e8d3825394f2a1975e186d7bec0e12cb7f5b840225c4057c6f26",
+   "token": "66753961465691421608425924242414054630726229864260378037184811320973987273098",
+   "event_id": "1071234",
+   "game_ts": null,
+   "placed_ts": 1798675455.7904422,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Will Spider-Man: Brand New Day reach $1B in domestic box office in 2026?",
+   "touched": null
+  },
+  {
+   "id": "5619700",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xc6e7d0c8b9da07ba8a21077ae5f6287e621d846786784887aa154f9939c60ec9",
+   "token": "99058692706550702175634018989887004905595213899214577037910574819467243696922",
+   "event_id": "1178373",
+   "game_ts": null,
+   "placed_ts": 1798675455.790632,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Ed Davey out as Liberal Democrats Leader by December 31?",
+   "touched": null
+  },
+  {
+   "id": "7875991",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a99bb8311e4ff0647e010d94920f3d83000000000000000000000000000000",
+   "token": "751984739017524666190861852016335441390010531060630364851805713576753102849",
+   "event_id": "1575411",
+   "game_ts": 1798761600.0,
+   "placed_ts": 1798675455.7907727,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761600,
+   "q": "Alabama Crimson Tide vs. South Carolina Gamecocks (W)",
+   "touched": null
+  },
+  {
+   "id": "7876018",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x0184ed87c1c4bba40c16a5f06fbf35d328000000000000000000000000000000",
+   "token": "687176035017206091327959321278050417137151530142794758275664257191583416320",
+   "event_id": "1575419",
+   "game_ts": 1798761600.0,
+   "placed_ts": 1798675455.7907863,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761600,
+   "q": "LSU Tigers vs. Auburn Tigers (W)",
+   "touched": null
+  },
+  {
+   "id": "8014093",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x016e417c863330bdb414c5190c963bb426000000000000000000000000000000",
+   "token": "647117996387722368459442017467024200184952997597685546335003271077390450689",
+   "event_id": "1551442",
+   "game_ts": null,
+   "placed_ts": 1798675455.7908752,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798754400,
+   "q": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in December?",
+   "touched": null
+  },
+  {
+   "id": "8044493",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01644cd9ee6ba8afddf7eba1b33a4579f9000000000000000000000000000000",
+   "token": "629527963200501409420176585897221107323267670922991451987355330629255299073",
+   "event_id": "1618281",
+   "game_ts": null,
+   "placed_ts": 1798675455.790965,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798754400,
+   "q": "Will Silver (XAGUSD) hit (HIGH) $48 Week of December 28 2026?",
+   "touched": null
+  },
+  {
+   "id": "8044495",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x015e5dac319de1b1e8f6d26378bea2fa7c000000000000000000000000000000",
+   "token": "619042977418763811149819444229873968639938833681234559955255876923787575297",
+   "event_id": "1618281",
+   "game_ts": null,
+   "placed_ts": 1798675455.7909913,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798754400,
+   "q": "Will Silver (XAGUSD) hit (HIGH) $46 Week of December 28 2026?",
+   "touched": null
+  },
+  {
+   "id": "8046701",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x015744a53a77705f654d510f8269b9ec11000000000000000000000000000000",
+   "token": "606502316519014916466345560284530763246430153228863276221973786423891853313",
+   "event_id": "1619200",
+   "game_ts": null,
+   "placed_ts": 1798675455.7910333,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798675366,
+   "end_ts": 1798761540,
+   "q": "Cuba nationwide internet/power outage by December 31?",
    "touched": null
   }
  ],
