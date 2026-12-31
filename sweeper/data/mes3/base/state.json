@@ -201,34 +201,6 @@
    "t_opt": null
   },
   {
-   "oid": "8134346-1798657464",
-   "id": "8134346",
-   "q": "Will Bitcoin reach $55,000 on December 30?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1639799",
-   "side": 1,
-   "condition_id": "0x012cb2f84417ea3d234dc5ee2607fcdb9f000000000000000000000000000000",
-   "token": "531289323521091364525516498879321003748570627139845631225151882915599089665",
-   "event_id": "1639799",
-   "game_ts": null,
-   "placed_ts": 1798657558.7861643,
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 50.9966,
-   "cost": 50.8946,
-   "ts": 1798657464.722959,
-   "end_ts": 1798693200.0,
-   "hours": 9.93,
-   "liq": 33121,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
-  {
    "oid": "7875790-1798664602",
    "id": "7875790",
    "q": "Bowie St. Bulldogs vs. Howard Bison",
@@ -410,9 +382,39 @@
    "vol_cons": 802.5,
    "t_opt": 1798668909,
    "fill_ts": 1798668909,
-   "mark": 0.9945,
+   "mark": 0.9715,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "8134346-1798657464",
+   "id": "8134346",
+   "q": "Will Bitcoin reach $55,000 on December 30?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1639799",
+   "side": 1,
+   "condition_id": "0x012cb2f84417ea3d234dc5ee2607fcdb9f000000000000000000000000000000",
+   "token": "531289323521091364525516498879321003748570627139845631225151882915599089665",
+   "event_id": "1639799",
+   "game_ts": null,
+   "placed_ts": 1798657558.7861643,
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.997,
+   "ask": 0.999,
+   "shares": 50.9966,
+   "cost": 50.8946,
+   "ts": 1798657464.722959,
+   "end_ts": 1798693200.0,
+   "hours": 9.93,
+   "liq": 33121,
+   "vol_opt": 4223.04,
+   "vol_cons": 4223.04,
+   "t_opt": 1798676968,
+   "fill_ts": 1798676968,
+   "mark": 0.998
   }
  ],
  "closed": [
@@ -3558,12 +3560,32 @@
    "placed": 0,
    "shadow_open": 569,
    "shadow_closed": 4
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-31T01:04:59Z",
+   "equity": 1010.9,
+   "cash": 309.19,
+   "orders": 9,
+   "positions": 5,
+   "closed": 19,
+   "scanned": 13375,
+   "candidates": 263,
+   "placed": 0,
+   "shadow_open": 573,
+   "shadow_closed": 3
   }
  ],
  "halted": false,
  "stats": {
   "placed": 140,
-  "filled": 23,
+  "filled": 24,
   "expired": 107,
   "touched_not_filled": 0,
   "solo_optimista": 2
@@ -4270,28 +4292,6 @@
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8114993",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x017d4f4c2b0c6a56ff2a4092ce6b93e8d0000000000000000000000000000000",
-   "token": "673716023131443524499060197878127432272584073899235715197574842793632727040",
-   "event_id": "1628483",
-   "game_ts": 1798675200.0,
-   "placed_ts": 1798585445.1999028,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798585389,
-   "end_ts": 1798675200,
-   "q": "Buffalo Sabres vs. Florida Panthers: O/U 2.5",
-   "touched": "ok",
-   "vol_opt": 5.05,
-   "vol_cons": 5.05,
    "llena_opt": 0,
    "llena_cons": 0
   },
@@ -7772,42 +7772,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8111449",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c63e7b06832558bd9a6b7be382c974aa000000000000000000000000000000",
-   "token": "802579792442151598119592678655478361008115237107288274832058796600582995969",
-   "event_id": "1636149",
-   "game_ts": null,
-   "placed_ts": 1798635819.1134071,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798635767,
-   "end_ts": 1798635900,
-   "q": "Bitcoin Up or Down - December 30, 8:00AM-8:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8111514",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01db2cfcd5b7bd654f95cca4cb090714bd000000000000000000000000000000",
-   "token": "839562849022655769449130159186292776386268304225680518486298729682216943617",
-   "event_id": "1636190",
-   "game_ts": null,
-   "placed_ts": 1798635819.1333506,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798635767,
-   "end_ts": 1798664400,
-   "q": "Will Tesla (TSLA) close above $410 on December 30?",
-   "touched": null
-  },
-  {
    "id": "1342933",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -7823,7 +7787,11 @@
    "ts": 1798635767,
    "end_ts": 1798675200,
    "q": "Will GBP/USD hit 1.60 (High) in 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "1345903",
@@ -7841,7 +7809,11 @@
    "ts": 1798635767,
    "end_ts": 1798675200,
    "q": "Will USD/CAD hit 1.25 (Low) in 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8135469",
@@ -7859,7 +7831,11 @@
    "ts": 1798635767,
    "end_ts": 1798686000,
    "q": "Spread: Warriors (-17.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7875789",
@@ -7877,7 +7853,11 @@
    "ts": 1798635767,
    "end_ts": 1798743600,
    "q": "Concordia (NE) Bulldogs vs. North Dakota State Bison",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7876003",
@@ -7895,7 +7875,11 @@
    "ts": 1798635767,
    "end_ts": 1798743600,
    "q": "Texas Longhorns vs. Georgia Bulldogs (W)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7876129",
@@ -7913,7 +7897,11 @@
    "ts": 1798635767,
    "end_ts": 1798743600,
    "q": "Cleveland State Vikings vs. Green Bay Phoenix (W)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125647",
@@ -7975,7 +7963,11 @@
    "ts": 1798639430,
    "end_ts": 1798677000,
    "q": "Alexandre Sarr: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8135463",
@@ -8199,7 +8191,11 @@
    "ts": 1798642994,
    "end_ts": 1798678800,
    "q": "Spread: Bulls (-16.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8134358",
@@ -8351,7 +8347,11 @@
    "ts": 1798643907,
    "end_ts": 1798678800,
    "q": "Spread: South Florida Bulls (-17.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8134421",
@@ -8643,7 +8643,11 @@
    "ts": 1798650262,
    "end_ts": 1798678800,
    "q": "Spread: Louisville Cardinals (-23.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127764",
@@ -8683,7 +8687,11 @@
    "ts": 1798650262,
    "end_ts": 1798678800,
    "q": "Spread: Little Rock Trojans (-29.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8128911",
@@ -8701,7 +8709,11 @@
    "ts": 1798650262,
    "end_ts": 1798678800,
    "q": "Spread: Stetson Hatters (-14.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8128991",
@@ -8719,7 +8731,11 @@
    "ts": 1798650262,
    "end_ts": 1798678800,
    "q": "Spread: Colorado State Rams (-12.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131396",
@@ -10309,7 +10325,11 @@
    "ts": 1798653769,
    "end_ts": 1798678800,
    "q": "Spread: Wisconsin Badgers (-34.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8129721",
@@ -10327,7 +10347,11 @@
    "ts": 1798653769,
    "end_ts": 1798678800,
    "q": "Spread: Tulsa Golden Hurricane (-26.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8134399",
@@ -14629,6 +14653,132 @@
    "ts": 1798675456,
    "end_ts": 1798779540,
    "q": "Will Cristiano Ronaldo announce his retirement in 2026?",
+   "touched": null
+  },
+  {
+   "id": "8024360",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x021b05e93d18236b66c83990d18fb59ab3000b00000000000000000000000400",
+   "token": "952371364748836288690967514793140777020610595912878988481838289431333700609",
+   "event_id": "1612447",
+   "game_ts": null,
+   "placed_ts": 1798679099.365955,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798736400,
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8024401",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x014b56b57eaa4677c06f6c4043a1b758a1000000000000000000000000000000",
+   "token": "585424821717211887124653608417599279830239552656795151989703286560389070848",
+   "event_id": "1612458",
+   "game_ts": null,
+   "placed_ts": 1798679099.3660438,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798736400,
+   "q": "Will the price of Bitcoin be above $48,000 on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8024426",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01fc6d394d5907fa12d759da6c8cd8d06c000000000000000000000000000000",
+   "token": "898312144121851191650642927246141963493291827479007976792632927207599112193",
+   "event_id": "1612458",
+   "game_ts": null,
+   "placed_ts": 1798679099.3661156,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798736400,
+   "q": "Will the price of Bitcoin be above $58,000 on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8024431",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x019824ba01fda1236766e019d4a90291ee000000000000000000000000000000",
+   "token": "721127080057794750963550900932879741506308332302184406301674077991825571841",
+   "event_id": "1612458",
+   "game_ts": null,
+   "placed_ts": 1798679099.3661408,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798736400,
+   "q": "Will the price of Bitcoin be above $60,000 on December 31?",
+   "touched": null
+  },
+  {
+   "id": "8044497",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01e13a823982d35061087644a76870b7bb000000000000000000000000000000",
+   "token": "850257250296202536507830513016876561750792685715385929988352101009804230657",
+   "event_id": "1618281",
+   "game_ts": null,
+   "placed_ts": 1798679099.3757224,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798754400,
+   "q": "Will Silver (XAGUSD) hit (HIGH) $44 Week of December 28 2026?",
+   "touched": null
+  },
+  {
+   "id": "3241909",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x226776d4bd3c0442adcfbb81083c0357581935fa61161192695e4256d4658f58",
+   "token": "12826077571229384693121588275888994285797296603426614659177448008396799928311",
+   "event_id": "777354",
+   "game_ts": null,
+   "placed_ts": 1798679099.3851418,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798761540,
+   "q": "Will Wayne Rooney be the next head coach of the England national team?",
+   "touched": null
+  },
+  {
+   "id": "7985895",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x011f4009eeb65b5726a394c157cfcfe5e5000000000000000000000000000000",
+   "token": "507527087136453555920589457984581014162567772117263814607755245976345903104",
+   "event_id": "1583841",
+   "game_ts": 1798766100.0,
+   "placed_ts": 1798679099.394486,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798679021,
+   "end_ts": 1798766100,
+   "q": "Bengals Team Total: O/U 10.5",
    "touched": null
   }
  ],
