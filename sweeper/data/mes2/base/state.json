@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 422.9668,
+ "cash": 422.8204,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "8126785-1798675288",
-   "id": "8126785",
-   "q": "XRP Up or Down - December 30, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1638376",
-   "side": 0,
-   "condition_id": "0x016ca09798a48839f067d2fa0906aa5b71000000000000000000000000000000",
-   "token": "644240698021918053655326064182135172986599555524611266036739886054297829376",
-   "event_id": "1638376",
-   "game_ts": null,
-   "placed_ts": 1798675366.102974,
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.998,
-   "bid": 0.997,
-   "ask": 0.999,
-   "shares": 52.8053,
-   "cost": 52.6997,
-   "ts": 1798675288.000567,
-   "end_ts": 1798678800.0,
-   "hours": 0.98,
-   "liq": 3344
-  },
   {
    "oid": "8133212-1798685309",
    "id": "8133212",
@@ -202,6 +177,31 @@
    "end_ts": 1798740000.0,
    "hours": 6.98,
    "liq": 2244
+  },
+  {
+   "oid": "8024351-1798722072",
+   "id": "8024351",
+   "q": "Will the price of Ethereum be above $1,100 on December 31?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1612446",
+   "side": 0,
+   "condition_id": "0x0163d8ee676f46e22652facf30ce3d86c7000000000000000000000000000000",
+   "token": "628727912567482679187276842451733513544348686729391041701597110873131843584",
+   "event_id": "1612446",
+   "game_ts": null,
+   "placed_ts": 1798722122.0685909,
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.998,
+   "bid": 0.996,
+   "ask": 1,
+   "shares": 52.952,
+   "cost": 52.8461,
+   "ts": 1798722072.127489,
+   "end_ts": 1798736400.0,
+   "hours": 3.98,
+   "liq": 22565
   }
  ],
  "positions": [
@@ -12518,13 +12518,33 @@
    "placed": 0,
    "shadow_open": 1989,
    "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 1,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-31T13:02:02Z",
+   "equity": 1056.95,
+   "cash": 422.82,
+   "orders": 8,
+   "positions": 4,
+   "closed": 141,
+   "scanned": 13821,
+   "candidates": 1524,
+   "placed": 1,
+   "shadow_open": 2012,
+   "shadow_closed": 4
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 781,
+  "placed": 782,
   "filled": 145,
-  "expired": 270,
+  "expired": 271,
   "touched_not_filled": 358
  },
  "shadow": [
@@ -18911,24 +18931,6 @@
    "touched": 1
   },
   {
-   "id": "8126848",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01b55da29f3159dd4f6ac57cfc1b45fabe000000000000000000000000000000",
-   "token": "772758413994721765664280241481398890707814344728321531132629501211641380864",
-   "event_id": "1638401",
-   "game_ts": null,
-   "placed_ts": 1798675366.1301172,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798675288,
-   "end_ts": 1798678800,
-   "q": "Ethereum Up or Down - December 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
    "id": "8086840",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18944,7 +18946,7 @@
    "ts": 1798675288,
    "end_ts": 1798714800,
    "q": "Spread: FC Felgueiras (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024359",
@@ -18962,7 +18964,7 @@
    "ts": 1798675288,
    "end_ts": 1798736400,
    "q": "Will the price of Ethereum be above $1,500 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405401",
@@ -18980,7 +18982,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Palantir (PLTR) close above $166 end of December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405416",
@@ -18998,7 +19000,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Palantir (PLTR) close above $178 end of December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819918",
@@ -19016,7 +19018,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will South Korea ETF (EWY) hit (HIGH) $144 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043781",
@@ -19034,7 +19036,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Microsoft (MSFT) close at <$420 on the final day of trading of the week of Dec 28 – J",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8043823",
@@ -19052,7 +19054,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Microsoft (MSFT) close at $490-$500 on the final day of trading of the week of Dec 28",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043825",
@@ -19070,7 +19072,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Microsoft (MSFT) close at $500-$510 on the final day of trading of the week of Dec 28",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043830",
@@ -19088,7 +19090,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Microsoft (MSFT) close at >$510 on the final day of trading of the week of Dec 28 – J",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043856",
@@ -19106,7 +19108,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Amazon (AMZN) close at $250-$255 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043870",
@@ -19124,7 +19126,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Amazon (AMZN) close at $290-$295 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8043874",
@@ -19142,7 +19144,7 @@
    "ts": 1798675288,
    "end_ts": 1798750800,
    "q": "Will Amazon (AMZN) close at >$295 on the final day of trading of the week of Dec 28 – Jan ",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "665318",
@@ -19160,7 +19162,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell 101-1k Gold Cards in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "665319",
@@ -19178,7 +19180,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell 1k-2.5k Gold Cards in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "665320",
@@ -19196,7 +19198,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell 2.5k-5k Gold Cards in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "665321",
@@ -19214,7 +19216,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell 5k-10k Gold Cards in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "665322",
@@ -19232,7 +19234,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell 10k-25k Gold Cards in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "665323",
@@ -19250,7 +19252,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell 25k-100k Gold Cards in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "665324",
@@ -19268,7 +19270,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Trump sell over 100k Gold Cards in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1722538",
@@ -19286,7 +19288,7 @@
    "ts": 1798675288,
    "end_ts": 1798757940,
    "q": "Will France pass a national budget by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2977682",
@@ -19304,7 +19306,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Hudson Williams be the #1 searched actor on Google this year?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3358962",
@@ -19322,7 +19324,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Amazon’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3358974",
@@ -19340,7 +19342,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "3358975",
@@ -19358,7 +19360,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3359066",
@@ -19376,7 +19378,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Alphabet’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "3359138",
@@ -19394,7 +19396,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Apple’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4188115",
@@ -19412,7 +19414,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will any aircraft land or take off at Kyiv Boryspil Airport by December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4191607",
@@ -19430,7 +19432,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Trump renames Lake Okeechobee to \"Trump Lake\" in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4201506",
@@ -19448,7 +19450,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Lindsay Clancy convicted of manslaughter in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4213842",
@@ -19466,7 +19468,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Lindsay Clancy sentenced to prison time in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "4893291",
@@ -19484,7 +19486,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Will Spider-Man: Brand New Day reach $1B in domestic box office in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5619700",
@@ -19502,7 +19504,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Ed Davey out as Liberal Democrats Leader by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7336140",
@@ -19520,7 +19522,7 @@
    "ts": 1798675288,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (LOW) $34 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819921",
@@ -19538,7 +19540,7 @@
    "ts": 1798675288,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $44 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8014093",
@@ -19556,7 +19558,7 @@
    "ts": 1798675288,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8044479",
@@ -19574,7 +19576,7 @@
    "ts": 1798675288,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,900 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8044483",
@@ -19592,7 +19594,7 @@
    "ts": 1798675288,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,700 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8046701",
@@ -19610,7 +19612,7 @@
    "ts": 1798675288,
    "end_ts": 1798761540,
    "q": "Cuba nationwide internet/power outage by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4080285",
@@ -19628,61 +19630,7 @@
    "ts": 1798675288,
    "end_ts": 1798779540,
    "q": "Will Valve add Cobblestone to the map pool by December 31?",
-   "touched": null
-  },
-  {
-   "id": "7854446",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x010b3f538e6b62e30f2ef50704a8ed4610000000000000000000000000000000",
-   "token": "472185228989771364066642396363087548433228908699789489154946295186587648000",
-   "event_id": "1569720",
-   "game_ts": 1798671600.0,
-   "placed_ts": 1798678944.3746681,
-   "shares": 52.2466,
-   "px": 0.957,
-   "tick": 0.001,
-   "ts": 1798678869,
-   "end_ts": 1798664400,
-   "q": "Northern Illinois Huskies vs. Youngstown State Penguins",
-   "touched": null
-  },
-  {
-   "id": "8132128",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01cd6f06141df77dc120f31f88e20e9c7b000000000000000000000000000000",
-   "token": "815282754585582375904017729899893528557387613990440979034947172789563424768",
-   "event_id": "1639130",
-   "game_ts": null,
-   "placed_ts": 1798678944.390453,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798678869,
-   "end_ts": 1798679100,
-   "q": "XRP Up or Down - December 30, 8:00PM-8:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8132129",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x010d206fea2f93b5aed71f2fbcba04446a000000000000000000000000000000",
-   "token": "475505733525211025746020345640004244383341963472845900718531024967287439360",
-   "event_id": "1639131",
-   "game_ts": null,
-   "placed_ts": 1798678944.3904817,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798678869,
-   "end_ts": 1798679100,
-   "q": "Solana Up or Down - December 30, 8:00PM-8:05PM ET",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024360",
@@ -19700,7 +19648,7 @@
    "ts": 1798678869,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024401",
@@ -19718,7 +19666,7 @@
    "ts": 1798678869,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be above $48,000 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024426",
@@ -19736,7 +19684,7 @@
    "ts": 1798678869,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be above $58,000 on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8024431",
@@ -19754,7 +19702,7 @@
    "ts": 1798678869,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be above $60,000 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8044480",
@@ -19772,7 +19720,7 @@
    "ts": 1798678869,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8044495",
@@ -19790,7 +19738,7 @@
    "ts": 1798678869,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $46 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "3241909",
@@ -19808,7 +19756,7 @@
    "ts": 1798678869,
    "end_ts": 1798761540,
    "q": "Will Wayne Rooney be the next head coach of the England national team?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876006",
@@ -48248,6 +48196,492 @@
    "ts": 1798718470,
    "end_ts": 1798807800,
    "q": "Abha Saudi Club vs. Al Fateh Saudi Club: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "4640132",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xc99e713b231c5411c24eac716328cb24e33c1370a7badad0f3fe40e8cab19f52",
+   "token": "110203010181837631801069851652867743498307928964537455719493066190950443442510",
+   "event_id": "1038469",
+   "game_ts": null,
+   "placed_ts": 1798722122.127887,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750740,
+   "q": "Houthi military action against Mecca by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7335990",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xb26638bcc1dd09310d6323ca7412db8323efe7805417a6ecc52a6bd72b9080c6",
+   "token": "43238817909453370796016974431448582982243188797991409865592601619971519412241",
+   "event_id": "1456689",
+   "game_ts": null,
+   "placed_ts": 1798722122.1280031,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $120 in December?",
+   "touched": null
+  },
+  {
+   "id": "7336137",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xdce543a4c8ed2e37c69f87fc67b70246b523a86c24e0797e0f046462247524cf",
+   "token": "110103980142923480951799800730056653384985243306775439065489814544220148973569",
+   "event_id": "1456702",
+   "game_ts": null,
+   "placed_ts": 1798722122.128091,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798754400,
+   "q": "Will Silver (XAGUSD) hit (LOW) $40 in December?",
+   "touched": null
+  },
+  {
+   "id": "8044097",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x01cf609e3156738682320c35c7ad0a965f000000000000000000000000000000",
+   "token": "818717023509123530462562782495177991678574864309411364052230750381904232449",
+   "event_id": "1618251",
+   "game_ts": null,
+   "placed_ts": 1798722122.129232,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will NVIDIA (NVDA) hit (HIGH) $160 Week of December 28 2026?",
+   "touched": null
+  },
+  {
+   "id": "8044223",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000600",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765638657",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798722122.1293244,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $760-$780 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044225",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000700",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765638913",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798722122.1293955,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $780-$800 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044227",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000800",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765639169",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798722122.129444,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $800-$820 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044229",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000900",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765639425",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798722122.1294904,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at $820-$840 on the final day of trading of the week of Dec 28 – Ja",
+   "touched": null
+  },
+  {
+   "id": "8044231",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000a00",
+   "token": "927960594056990377457211058153462813364365312748180429249013391643765639681",
+   "event_id": "1618260",
+   "game_ts": null,
+   "placed_ts": 1798722122.1295366,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798750800,
+   "q": "Will Micron (MU) close at >$840 on the final day of trading of the week of Dec 28 – Jan 1?",
+   "touched": null
+  },
+  {
+   "id": "7985763",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01987342a532ddf5265eb7d7d890dbb985000000000000000000000000000000",
+   "token": "721669100013395357664753596558339633393625771836931868406808245632323551233",
+   "event_id": "1583841",
+   "game_ts": 1798766100.0,
+   "placed_ts": 1798722122.1552439,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798766100,
+   "q": "1Q Spread: Ravens (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "813508",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x5008486648e1504fc35d468ab774f4e081b9f93f6879840519656af94bdf5cc8",
+   "token": "29091187744085799749470818846639163697168861562728516784276551461080054351569",
+   "event_id": "57727",
+   "game_ts": null,
+   "placed_ts": 1798722122.1660416,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Lecornu  out as French PM by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "1048199",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0803b42cec5723f301f77f3ea818fcb393eb58b9694096cab2d4f8b81b4a2bdf",
+   "token": "98165997526504155072211489624964995141099749875757338865080345428663813769275",
+   "event_id": "22448",
+   "game_ts": null,
+   "placed_ts": 1798722122.166302,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Taylor Swift pregnant before 2027?",
+   "touched": null
+  },
+  {
+   "id": "1295978",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9808175a3da0c4c5c12884209195e3e6236bd82ce435f34e6b88c92b0a7c4db9",
+   "token": "100438160506691254090437551267093665892351344574774405219038833438488138343331",
+   "event_id": "192873",
+   "game_ts": null,
+   "placed_ts": 1798722122.167408,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Will OpenAI announce a necklace-style wearable in 2026?",
+   "touched": null
+  },
+  {
+   "id": "1419324",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xd2d3739630b201fd89af0cff05f679987d30064895e4793a22fb0861ccfdde64",
+   "token": "19432376007169611867808273094388802357620676967768690289763422836439429014243",
+   "event_id": "225858",
+   "game_ts": null,
+   "placed_ts": 1798722122.168081,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Will Ricardo Ruiz Velasco be arrested in 2026?",
+   "touched": null
+  },
+  {
+   "id": "2875114",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xc944450eed968da79c8fb88b54d17c5b5b6fc593d8a7278107f44f533f092426",
+   "token": "18155187416499451450700104066706582694168204586812284914631320032203412450047",
+   "event_id": "689475",
+   "game_ts": null,
+   "placed_ts": 1798722122.172078,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Will the Ornn H200 Index hit $2.50 (LOW) by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "3068180",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x82e123a23a0c2ea14f3a515f48cf7300d1fbeb523a3b0a50347f567efe193c74",
+   "token": "62319345543464530702695578745557470096073637463717252118555855542730081048243",
+   "event_id": "739714",
+   "game_ts": null,
+   "placed_ts": 1798722122.1722145,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Will Novak Djokovic announce his retirement by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "3072315",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x99ac08ed7765e5b35836b9e68bd90a7d6ad89417a8444d90bac61febcb8a8d41",
+   "token": "65479171446475122814335863748663364553717148395450932965382585196703536312694",
+   "event_id": "740934",
+   "game_ts": null,
+   "placed_ts": 1798722122.1722898,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Will the highest score achieved by a Moonshot Kimi model on Humanity’s Last Exam in 2026 b",
+   "touched": null
+  },
+  {
+   "id": "3072331",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x97f8b62d7011ab06f3a376235d696106b9ffa0b2a7ae6b303a6ddc0aa3d8701f",
+   "token": "51423249645665948588246080686243200036731795470735332570099412729439403504562",
+   "event_id": "740943",
+   "game_ts": null,
+   "placed_ts": 1798722122.1723647,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "Will the highest score achieved by a Meta model on Humanity’s Last Exam in 2026 be 60% or ",
+   "touched": null
+  },
+  {
+   "id": "4418554",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9f3bf84f052bea909aa86bd2450a5d6377feb2fc9a368365604aa05e84933ff3",
+   "token": "98753132599053922358398031622353048673981675818934564323825017913354813864739",
+   "event_id": "995363",
+   "game_ts": null,
+   "placed_ts": 1798722122.173696,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798779540,
+   "q": "AI lab announces Collatz conjecture solution in 2026?",
+   "touched": null
+  },
+  {
+   "id": "2300183",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x99e6ff7ddb35f91f31d35f8fe8c352646f137a3aaec28712b4ab13409ac1ad78",
+   "token": "52629162777480775906285129760041504788965093068385215854031046101147617689506",
+   "event_id": "500824",
+   "game_ts": null,
+   "placed_ts": 1798722122.1892483,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798808400,
+   "q": "Will Neuralink's valuation hit (LOW) $25B by December 31?",
+   "touched": null
+  },
+  {
+   "id": "2300185",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x4938be139ea2fa41fafd0ba78b73c1a48f046077c8be2662d367e7a2dafe24ec",
+   "token": "67068092168105586465299185249648594471874011501080345198387917478698537593590",
+   "event_id": "500825",
+   "game_ts": null,
+   "placed_ts": 1798722122.1892977,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798808400,
+   "q": "Will Perplexity's valuation hit (HIGH) $40B by December 31?",
+   "touched": null
+  },
+  {
+   "id": "8103436",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01be6d7840ad49626c5bec9ac89d38a632000000000000000000000000000000",
+   "token": "788769323247832303705716405241334033146849341054567763868284536172289458177",
+   "event_id": "1633734",
+   "game_ts": 1798807800.0,
+   "placed_ts": 1798722122.189984,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798807800,
+   "q": "Spread: Abha Saudi Club (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8157379",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ac2d215befc6e73aefc98a5b418879d3000000000000000000000000000000",
+   "token": "756522021671051148730232242572068268292616744626627203971686285067178475521",
+   "event_id": "1646332",
+   "game_ts": 1798806600.0,
+   "placed_ts": 1798722122.195434,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798806600,
+   "q": "Millwall FC vs. Wolverhampton Wanderers FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8157380",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017c22f286bf905fb36de90880a8a197cf000000000000000000000000000000",
+   "token": "671643082489322300866639446755786199775681689476523998173794828702716002305",
+   "event_id": "1646332",
+   "game_ts": 1798806600.0,
+   "placed_ts": 1798722122.1954606,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798806600,
+   "q": "Millwall FC vs. Wolverhampton Wanderers FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8157381",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c8a433f2966500314f9c360869b3a767000000000000000000000000000000",
+   "token": "806815548444540238075708700083145703832642066032707418385051329474638905345",
+   "event_id": "1646332",
+   "game_ts": 1798806600.0,
+   "placed_ts": 1798722122.195483,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798806600,
+   "q": "Millwall FC vs. Wolverhampton Wanderers FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8103403",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012885a11ba3a0dc077693b541ca039d16000000000000000000000000000000",
+   "token": "523909006900682994787735154042339576010069968965702138962247487908124557313",
+   "event_id": "1633733",
+   "game_ts": 1798812000.0,
+   "placed_ts": 1798722122.2077525,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798812000,
+   "q": "NEOM SC vs. Al Ahli Saudi Club: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "7895866",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014780a7c61dd043e4a588af44f9b2ca7a000000000000000000000000000000",
+   "token": "578646936890112609795698224904655971888844454214337667922087535744397606913",
+   "event_id": "1580742",
+   "game_ts": 1798830000.0,
+   "placed_ts": 1798722122.2080507,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798722072,
+   "end_ts": 1798830000,
+   "q": "Rider Broncs vs. Fairfield Stags (W)",
    "touched": null
   }
  ],
