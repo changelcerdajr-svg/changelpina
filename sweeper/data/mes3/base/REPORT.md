@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.2 de 28 | corridas: 141
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.2 de 28 | corridas: 142
 - Dias efectivos (con datos para ver llenados): 5.2 de 5.2
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 199 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 141 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,029.07 | P&L: $+29.07 (+2.91%)
-- Efectivo libre: $207.17 | en ordenes abiertas: $719.58 (14) | en posiciones: $102.77 (2)
+- Escaner: 202 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 142 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,027.83 | P&L: $+27.83 (+2.78%)
+- Efectivo libre: $206.77 | en ordenes abiertas: $668.50 (13) | en posiciones: $154.25 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 159 colocadas, 27 llenadas, 2 que solo se habrian llenado en la lectura optimista, 118 expiradas, 0 sin dato
+- Ordenes virtuales: 161 colocadas, 28 llenadas, 2 que solo se habrian llenado en la lectura optimista, 120 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -29,32 +29,33 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.40 | 98.8c | 98.6c | deportes_previo |  | Louisville Cardinals vs. Boston College Eagles (W) |
-| $51.38 | 97.2c | 96.5c | deportes_previo |  | Tennessee Volunteers vs. Texas A&M Aggies (W) |
+| $51.48 | 95.3c | 95.3c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
+| $51.40 | 98.8c | 96.0c | deportes_previo |  | Louisville Cardinals vs. Boston College Eagles (W) |
+| $51.38 | 97.2c | 96.7c | deportes_previo |  | Tennessee Volunteers vs. Texas A&M Aggies (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 2009 | sin dato: 0 | abiertas: 2789 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2083 | sin dato: 0 | abiertas: 2780 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 756 | 236 | 98.94c | 99.34% | +0.40 pts | -0.26 a +1.05 | 5 |
-| cripto_cierre | optimista | 171 | 72 | 98.54c | 97.08% | -1.46 pts | -4.39 a +1.47 | 5 |
-| cripto_cierre | conservadora | 151 | 71 | 98.42c | 96.69% | -1.73 pts | -5.05 a +1.58 | 5 |
-| deportes_previo | todas | 1007 | 354 | 98.07c | 97.91% | -0.15 pts | -1.34 a +1.03 | 21 |
+| cripto_cierre | todas | 826 | 246 | 98.96c | 99.39% | +0.44 pts | -0.16 a +1.04 | 5 |
+| cripto_cierre | optimista | 199 | 81 | 98.56c | 97.49% | -1.07 pts | -3.60 a +1.45 | 5 |
+| cripto_cierre | conservadora | 176 | 80 | 98.46c | 97.16% | -1.30 pts | -4.16 a +1.55 | 5 |
+| deportes_previo | todas | 1010 | 355 | 98.07c | 97.92% | -0.15 pts | -1.33 a +1.03 | 21 |
 | deportes_previo | optimista | 51 | 44 | 98.03c | 98.04% | +0.01 pts | -3.85 a +3.86 | 1 |
 | deportes_previo | conservadora | 48 | 43 | 97.98c | 97.92% | -0.06 pts | -4.16 a +4.03 | 1 |
-| otros_cierre | todas | 204 | 78 | 98.73c | 100.00% | +1.27 pts | +1.14 a +1.41 | 0 |
+| otros_cierre | todas | 205 | 79 | 98.73c | 100.00% | +1.27 pts | +1.14 a +1.40 | 0 |
 | otros_cierre | optimista | 20 | 12 | 98.67c | 100.00% | +1.33 pts | +0.93 a +1.72 | 0 |
 | otros_cierre | conservadora | 19 | 11 | 98.67c | 100.00% | +1.33 pts | +0.91 a +1.75 | 0 |
 | post_fin_95_97 | todas | 42 | 30 | 96.00c | 100.00% | +4.00 pts | +3.76 a +4.24 | 0 |
 | post_fin_95_97 | optimista | 12 | 11 | 96.10c | 100.00% | +3.90 pts | +3.48 a +4.32 | 0 |
 | post_fin_95_97 | conservadora | 11 | 10 | 96.15c | 100.00% | +3.85 pts | +3.41 a +4.28 | 0 |
-| TOTAL | todas | 2009 | 695 | 98.42c | 98.71% | +0.28 pts | -0.36 a +0.93 | 26 |
-| TOTAL | optimista | 254 | 138 | 98.33c | 97.64% | -0.69 pts | -2.81 a +1.43 | 6 |
-| TOTAL | conservadora | 229 | 134 | 98.24c | 97.38% | -0.86 pts | -3.21 a +1.49 | 6 |
+| TOTAL | todas | 2083 | 707 | 98.44c | 98.75% | +0.31 pts | -0.31 a +0.93 | 26 |
+| TOTAL | optimista | 282 | 147 | 98.37c | 97.87% | -0.50 pts | -2.41 a +1.42 | 6 |
+| TOTAL | conservadora | 254 | 143 | 98.29c | 97.64% | -0.65 pts | -2.77 a +1.48 | 6 |
 
 Peores casos del registro sombra:
 
@@ -73,5 +74,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (5.2 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: -0.69 pts (IC95 -2.81 a +1.43; n=254, 138 eventos, 6 perdidas)
-- Conservadora: -0.86 pts (IC95 -3.21 a +1.49; n=229, 134 eventos, 6 perdidas)
+- Optimista: -0.50 pts (IC95 -2.41 a +1.42; n=282, 147 eventos, 6 perdidas)
+- Conservadora: -0.65 pts (IC95 -2.77 a +1.48; n=254, 143 eventos, 6 perdidas)
