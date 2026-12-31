@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.2 de 28 | corridas: 521
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.2 de 28 | corridas: 522
 - Dias efectivos (con datos para ver llenados): 15.5 de 20.2
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 177 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 129 corridas
-- Capital inicial: $1,000.00 | valor actual: $970.47 | P&L: $-29.53 (-2.95%)
+- Escaner: 178 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 130 corridas
+- Capital inicial: $1,000.00 | valor actual: $971.35 | P&L: $-28.65 (-2.86%)
 - Efectivo libre: $200.66 | en ordenes abiertas: $482.88 (13) | en posiciones: $288.53 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 808 colocadas, 136 llenadas, 302 tocadas sin llenarse (sorteo 30%), 357 expiradas, 0 sin dato
@@ -35,14 +35,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 99.9c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
-| $44.42 | 98.8c | 97.8c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $44.42 | 98.8c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $48.27 | 99.7c | 99.4c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 30? |
 | $48.29 | 97.3c | 94.0c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
-| $46.90 | 98.3c | 98.5c | deportes_ganador |  | Louisville Cardinals vs. Boston College Eagles (W) |
+| $46.90 | 98.3c | 98.9c | deportes_ganador |  | Louisville Cardinals vs. Boston College Eagles (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 9070 | sin dato: 0 | abiertas: 751 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 9071 | sin dato: 0 | abiertas: 2018 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -52,12 +52,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | clima_cierre | tocadas | 2557 | 49 | 98.78c | 98.87% | +0.08 pts | -0.31 a +0.47 | 29 |
 | cripto_cierre | todas | 3065 | 218 | 98.80c | 99.61% | +0.81 pts | +0.49 a +1.13 | 12 |
 | cripto_cierre | tocadas | 2100 | 150 | 98.67c | 99.43% | +0.76 pts | +0.29 a +1.23 | 12 |
-| deportes_ganador | todas | 434 | 157 | 98.42c | 99.54% | +1.12 pts | +0.49 a +1.76 | 2 |
-| deportes_ganador | tocadas | 312 | 136 | 98.28c | 99.68% | +1.40 pts | +0.76 a +2.04 | 1 |
+| deportes_ganador | todas | 435 | 157 | 98.41c | 99.54% | +1.13 pts | +0.49 a +1.76 | 2 |
+| deportes_ganador | tocadas | 313 | 137 | 98.28c | 99.68% | +1.40 pts | +0.77 a +2.04 | 1 |
 | otros_cierre | todas | 946 | 72 | 98.87c | 100.00% | +1.13 pts | +1.01 a +1.25 | 0 |
 | otros_cierre | tocadas | 652 | 66 | 98.69c | 100.00% | +1.31 pts | +1.21 a +1.41 | 0 |
-| TOTAL | todas | 9070 | 498 | 98.90c | 99.48% | +0.58 pts | +0.39 a +0.76 | 47 |
-| TOTAL | tocadas | 5621 | 401 | 98.70c | 99.25% | +0.55 pts | +0.28 a +0.82 | 42 |
+| TOTAL | todas | 9071 | 498 | 98.90c | 99.48% | +0.58 pts | +0.39 a +0.76 | 47 |
+| TOTAL | tocadas | 5622 | 402 | 98.70c | 99.25% | +0.55 pts | +0.28 a +0.82 | 42 |
 
 Peores casos del registro sombra:
 

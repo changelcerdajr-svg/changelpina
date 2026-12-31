@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.2 de 28 | corridas: 521
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.2 de 28 | corridas: 522
 - Dias efectivos (con datos para ver llenados): 15.5 de 20.2
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 175 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 129 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,056.26 | P&L: $+56.26 (+5.63%)
-- Efectivo libre: $424.34 | en ordenes abiertas: $418.79 (8) | en posiciones: $213.47 (4)
+- Escaner: 176 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 130 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,057.09 | P&L: $+57.09 (+5.71%)
+- Efectivo libre: $424.08 | en ordenes abiertas: $419.05 (8) | en posiciones: $213.47 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 775 colocadas, 144 llenadas, 355 tocadas sin llenarse (sorteo 30%), 268 expiradas, 0 sin dato
+- Ordenes virtuales: 776 colocadas, 144 llenadas, 356 tocadas sin llenarse (sorteo 30%), 268 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,12 +34,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 97.8c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $52.59 | 99.6c | 99.4c | cripto_cierre |  | Will Bitcoin reach $53,000 on December 30? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7731 | sin dato: 0 | abiertas: 588 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7749 | sin dato: 0 | abiertas: 1772 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -47,14 +47,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2848 | 172 | 98.77c | 99.51% | +0.73 pts | +0.38 a +1.09 | 14 |
 | cripto_cierre | tocadas | 1971 | 136 | 98.64c | 99.29% | +0.65 pts | +0.13 a +1.17 | 14 |
-| deportes_previo | todas | 3849 | 315 | 98.10c | 98.40% | +0.30 pts | -0.19 a +0.79 | 63 |
-| deportes_previo | tocadas | 3068 | 302 | 97.99c | 98.22% | +0.23 pts | -0.35 a +0.82 | 56 |
+| deportes_previo | todas | 3867 | 317 | 98.10c | 98.41% | +0.31 pts | -0.17 a +0.80 | 63 |
+| deportes_previo | tocadas | 3086 | 304 | 97.99c | 98.23% | +0.25 pts | -0.33 a +0.83 | 56 |
 | otros_cierre | todas | 951 | 72 | 98.87c | 99.89% | +1.02 pts | +0.79 a +1.26 | 1 |
 | otros_cierre | tocadas | 652 | 63 | 98.70c | 99.85% | +1.15 pts | +0.83 a +1.47 | 1 |
 | post_fin_95_97 | todas | 83 | 36 | 96.13c | 100.00% | +3.87 pts | +3.72 a +4.02 | 0 |
 | post_fin_95_97 | tocadas | 67 | 33 | 96.16c | 100.00% | +3.84 pts | +3.70 a +3.98 | 0 |
-| TOTAL | todas | 7731 | 574 | 98.42c | 99.01% | +0.59 pts | +0.31 a +0.87 | 78 |
-| TOTAL | tocadas | 5758 | 516 | 98.27c | 98.79% | +0.52 pts | +0.16 a +0.89 | 71 |
+| TOTAL | todas | 7749 | 576 | 98.42c | 99.01% | +0.59 pts | +0.31 a +0.87 | 78 |
+| TOTAL | tocadas | 5776 | 518 | 98.27c | 98.80% | +0.53 pts | +0.17 a +0.89 | 71 |
 
 Peores casos del registro sombra:
 
