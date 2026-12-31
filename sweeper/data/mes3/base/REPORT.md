@@ -2,10 +2,10 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 4.9 de 28 | corridas: 135
-- Dias efectivos (con datos para ver llenados): 4.9 de 4.9
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.0 de 28 | corridas: 136
+- Dias efectivos (con datos para ver llenados): 5.0 de 5.0
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 183 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 135 corridas
+- Escaner: 184 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 136 corridas
 - Capital inicial: $1,000.00 | valor actual: $1,027.54 | P&L: $+27.54 (+2.75%)
 - Efectivo libre: $412.13 | en ordenes abiertas: $564.69 (11) | en posiciones: $51.18 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
@@ -33,7 +33,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 1990 | sin dato: 0 | abiertas: 1944 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 1990 | sin dato: 0 | abiertas: 1975 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -70,7 +70,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (4.9 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (5.0 de 28 dias). Hasta ahora: **No concluyente**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: -0.72 pts (IC95 -2.86 a +1.41; n=252, 137 eventos, 6 perdidas)
 - Conservadora: -0.89 pts (IC95 -3.26 a +1.48; n=227, 133 eventos, 6 perdidas)
