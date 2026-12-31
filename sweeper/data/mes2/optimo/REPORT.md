@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.7 de 28 | corridas: 536
-- Dias efectivos (con datos para ver llenados): 16.1 de 20.7
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.8 de 28 | corridas: 537
+- Dias efectivos (con datos para ver llenados): 16.1 de 20.8
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 205 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 144 corridas
-- Capital inicial: $1,000.00 | valor actual: $970.80 | P&L: $-29.20 (-2.92%)
-- Efectivo libre: $196.74 | en ordenes abiertas: $339.77 (8) | en posiciones: $435.72 (10)
+- Escaner: 208 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 145 corridas
+- Capital inicial: $1,000.00 | valor actual: $973.63 | P&L: $-26.37 (-2.64%)
+- Efectivo libre: $196.46 | en ordenes abiertas: $340.06 (8) | en posiciones: $435.72 (10)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 825 colocadas, 142 llenadas, 309 tocadas sin llenarse (sorteo 30%), 366 expiradas, 0 sin dato
+- Ordenes virtuales: 827 colocadas, 142 llenadas, 311 tocadas sin llenarse (sorteo 30%), 366 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -35,18 +35,18 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 99.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
-| $44.42 | 98.8c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $48.13 | 98.5c | 97.5c | deportes_ganador |  | Bowie St. Bulldogs vs. Howard Bison |
-| $48.29 | 97.3c | 96.8c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
+| $44.42 | 98.8c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $48.13 | 98.5c | 99.4c | deportes_ganador |  | Bowie St. Bulldogs vs. Howard Bison |
+| $48.29 | 97.3c | 96.9c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
 | $47.97 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in Ankara be 2°C on December 31? |
 | $48.56 | 99.0c | 98.5c | clima_cierre |  | Will a hurricane make landfall in Hawaii before 2027? |
-| $46.90 | 98.3c | 96.0c | deportes_ganador |  | Louisville Cardinals vs. Boston College Eagles (W) |
-| $7.63 | 98.4c | 98.0c | deportes_ganador |  | Concordia (NE) Bulldogs vs. North Dakota State Bison |
+| $46.90 | 98.3c | 100.0c | deportes_ganador |  | Louisville Cardinals vs. Boston College Eagles (W) |
+| $7.63 | 98.4c | 97.9c | deportes_ganador |  | Concordia (NE) Bulldogs vs. North Dakota State Bison |
 | $43.18 | 98.8c | 98.8c | deportes_ganador |  | Montana State Bobcats vs. Portland State Vikings (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 9389 | sin dato: 0 | abiertas: 2901 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 9389 | sin dato: 0 | abiertas: 2942 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 

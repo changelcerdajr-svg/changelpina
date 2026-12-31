@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.2 de 28 | corridas: 142
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.2 de 28 | corridas: 143
 - Dias efectivos (con datos para ver llenados): 5.2 de 5.2
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 202 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 142 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,027.83 | P&L: $+27.83 (+2.78%)
+- Escaner: 205 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 143 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,028.48 | P&L: $+28.48 (+2.85%)
 - Efectivo libre: $206.77 | en ordenes abiertas: $668.50 (13) | en posiciones: $154.25 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 161 colocadas, 28 llenadas, 2 que solo se habrian llenado en la lectura optimista, 120 expiradas, 0 sin dato
@@ -29,13 +29,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.48 | 95.3c | 95.3c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
-| $51.40 | 98.8c | 96.0c | deportes_previo |  | Louisville Cardinals vs. Boston College Eagles (W) |
+| $51.48 | 95.3c | 92.8c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
+| $51.40 | 98.8c | 100.0c | deportes_previo |  | Louisville Cardinals vs. Boston College Eagles (W) |
 | $51.38 | 97.2c | 96.7c | deportes_previo |  | Tennessee Volunteers vs. Texas A&M Aggies (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 2083 | sin dato: 0 | abiertas: 2780 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2083 | sin dato: 0 | abiertas: 2829 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
