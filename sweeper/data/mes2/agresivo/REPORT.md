@@ -2,7 +2,7 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 20.9 de 28 | corridas: 540
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 20.9 de 28 | corridas: 541
 - Dias efectivos (con datos para ver llenados): 16.2 de 20.9
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Capital inicial: $1,000.00 | valor actual: $653.95 | P&L: $-346.05 (-34.60%)
