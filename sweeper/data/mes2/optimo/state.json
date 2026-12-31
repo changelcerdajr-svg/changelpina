@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 196.3522,
+ "cash": 196.9161,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -202,6 +202,31 @@
    "end_ts": 1798750740.0,
    "hours": 0.94,
    "liq": 2333
+  },
+  {
+   "oid": "1126694-1798750960",
+   "id": "1126694",
+   "q": "Will Cristiano Ronaldo announce his retirement in 2026?",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "148347",
+   "side": 1,
+   "condition_id": "0xadd6cf2f0db224d781cc89e7efe8d70e541181743a86ad2026f16dae9bce03de",
+   "token": "28111719564081459330891369100818298028900479873636165351232752462119507773785",
+   "event_id": "148347",
+   "game_ts": null,
+   "placed_ts": 1798751049.2075176,
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.998,
+   "ask": 0.999,
+   "shares": 47.2379,
+   "cost": 47.1434,
+   "ts": 1798750960.389029,
+   "end_ts": 1798779540.0,
+   "hours": 7.94,
+   "liq": 3438
   }
  ],
  "positions": [
@@ -288,7 +313,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.988,
+   "mark": 0.9825,
    "stuck": false,
    "disputed": false
   },
@@ -318,35 +343,6 @@
    "liq": 1181,
    "fill_ts": 1798671731.679013,
    "mark": 0.9685,
-   "stuck": false,
-   "disputed": false
-  },
-  {
-   "oid": "7876090-1798678945",
-   "id": "7876090",
-   "q": "Louisville Cardinals vs. Boston College Eagles (W)",
-   "cat": "deportes",
-   "rule": "deportes_ganador",
-   "event": "1575443",
-   "side": 0,
-   "condition_id": "0x01edacc475680140ce3f3bd03fcf5fc00f000000000000000000000000000000",
-   "token": "872247999821261470422663607863301336870625748403088791577212791660499435520",
-   "event_id": "1575443",
-   "game_ts": 1798736400.0,
-   "placed_ts": 1798679020.995345,
-   "px": 0.983,
-   "tick": 0.001,
-   "mid": 0.9835,
-   "bid": 0.977,
-   "ask": 0.99,
-   "shares": 47.7073,
-   "cost": 46.8963,
-   "ts": 1798678945.334947,
-   "end_ts": 1798736400.0,
-   "hours": 15.96,
-   "liq": 26657,
-   "fill_ts": 1798682546.055475,
-   "mark": 0.9995,
    "stuck": false,
    "disputed": false
   },
@@ -491,7 +487,7 @@
    "hours": 6.95,
    "liq": 39969,
    "fill_ts": 1798740174.096747,
-   "mark": 0.9885,
+   "mark": 0.99,
    "stuck": false,
    "disputed": false
   }
@@ -4564,6 +4560,40 @@
    "result": 1.0,
    "closed_ts": "2026-12-31T18:03:00Z",
    "days": 0.08
+  },
+  {
+   "oid": "7876090-1798678945",
+   "id": "7876090",
+   "q": "Louisville Cardinals vs. Boston College Eagles (W)",
+   "cat": "deportes",
+   "rule": "deportes_ganador",
+   "event": "1575443",
+   "side": 0,
+   "condition_id": "0x01edacc475680140ce3f3bd03fcf5fc00f000000000000000000000000000000",
+   "token": "872247999821261470422663607863301336870625748403088791577212791660499435520",
+   "event_id": "1575443",
+   "game_ts": 1798736400.0,
+   "placed_ts": 1798679020.995345,
+   "px": 0.983,
+   "tick": 0.001,
+   "mid": 0.9835,
+   "bid": 0.977,
+   "ask": 0.99,
+   "shares": 47.7073,
+   "cost": 46.8963,
+   "ts": 1798678945.334947,
+   "end_ts": 1798736400.0,
+   "hours": 15.96,
+   "liq": 26657,
+   "fill_ts": 1798682546.055475,
+   "mark": 0.9995,
+   "stuck": false,
+   "disputed": false,
+   "payout": 47.7073,
+   "pnl": 0.811,
+   "result": 1.0,
+   "closed_ts": "2026-12-31T21:02:43Z",
+   "days": 0.79
   }
  ],
  "runs": [
@@ -12602,11 +12632,31 @@
    "placed": 1,
    "shadow_open": 2966,
    "shadow_closed": 31
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-31T21:04:09Z",
+   "equity": 973.06,
+   "cash": 196.92,
+   "orders": 9,
+   "positions": 9,
+   "closed": 133,
+   "scanned": 15127,
+   "candidates": 1330,
+   "placed": 1,
+   "shadow_open": 2973,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 828,
+  "placed": 829,
   "filled": 142,
   "expired": 367,
   "touched_not_filled": 311
@@ -13111,24 +13161,6 @@
    "ts": 1798588970,
    "end_ts": 1798675200,
    "q": "Will the 10-year Treasury yield dip below 3.9% before 2027?",
-   "touched": 0
-  },
-  {
-   "id": "1105755",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xf752269473fe416c87c8da63dd21c74581cbe3f3920cc904b0d59cbdfa173ef7",
-   "token": "13707761272063185033084273997321282553232999497653452620386294915179257041056",
-   "event_id": "143443",
-   "game_ts": null,
-   "placed_ts": 1798589057.723254,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798588970,
-   "end_ts": 1798675200,
-   "q": "Will there be no head of state of Venezuela end of 2026?",
    "touched": 0
   },
   {
@@ -16876,42 +16908,6 @@
    "touched": 0
   },
   {
-   "id": "7876090",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x01edacc475680140ce3f3bd03fcf5fc00f000000000000000000000000000000",
-   "token": "872247999821261470422663607863301336870625748403088791577212791660499435520",
-   "event_id": "1575443",
-   "game_ts": 1798736400.0,
-   "placed_ts": 1798650262.3030944,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798650162,
-   "end_ts": 1798736400,
-   "q": "Louisville Cardinals vs. Boston College Eagles (W)",
-   "touched": 1
-  },
-  {
-   "id": "7876094",
-   "rule": "deportes_ganador",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x017ea9bb442f4dfd1d2d10bc76aea71d6e000000000000000000000000000000",
-   "token": "676107022568673011412491919712565581607390836035512797144893551869998137345",
-   "event_id": "1575444",
-   "game_ts": 1798736400.0,
-   "placed_ts": 1798650262.3031113,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798650162,
-   "end_ts": 1798736400,
-   "q": "New Orleans Privateers vs. East Texas A&M Lions (W)",
-   "touched": 1
-  },
-  {
    "id": "3081724",
    "rule": "clima_cierre",
    "cat": "clima",
@@ -19627,42 +19623,6 @@
    "ts": 1798685378,
    "end_ts": 1798750800,
    "q": "Will Netflix (NFLX) close above $40 end of December?",
-   "touched": 0
-  },
-  {
-   "id": "8142360",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x0183e0347996926801a6c2a98b14c9c885000000000000000000000000000000",
-   "token": "685317219972871492278890352304809543180526668327833674004910097303802478592",
-   "event_id": "1618280",
-   "game_ts": null,
-   "placed_ts": 1798685450.9243708,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798685378,
-   "end_ts": 1798754400,
-   "q": "Will Gold (XAUUSD) hit (HIGH) $3,550 Week of December 28 2026?",
-   "touched": 0
-  },
-  {
-   "id": "8142363",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x01591289c50f56b5f98bf8bfba54a26b48000000000000000000000000000000",
-   "token": "609690183048309663233872870891239157633240858119633459819835072535249027072",
-   "event_id": "1618281",
-   "game_ts": null,
-   "placed_ts": 1798685450.9243994,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798685378,
-   "end_ts": 1798754400,
-   "q": "Will Silver (XAGUSD) hit (HIGH) $41 Week of December 28 2026?",
    "touched": 0
   },
   {
@@ -46015,7 +45975,7 @@
    "ts": 1798707714,
    "end_ts": 1798750800,
    "q": "Will Micron (MU) close above $600 end of December?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8044514",
@@ -46033,7 +45993,7 @@
    "ts": 1798707714,
    "end_ts": 1798754400,
    "q": "Will WTI Crude Oil (WTI) hit (LOW) $75 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "705802",
@@ -46051,7 +46011,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Makina FDV above $300M one day after launch?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7048648",
@@ -46069,7 +46029,7 @@
    "ts": 1798707714,
    "end_ts": 1798779540,
    "q": "Will the 7-day average ship traffic through the Strait of Hormuz reach 30+ by December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7518573",
@@ -46087,7 +46047,7 @@
    "ts": 1798707714,
    "end_ts": 1798779540,
    "q": "Will the next Grok model (4.8+) be released on December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7518574",
@@ -46105,7 +46065,7 @@
    "ts": 1798707714,
    "end_ts": 1798779540,
    "q": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7561663",
@@ -46123,7 +46083,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Bitcoin reach $55,000 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7704664",
@@ -46141,7 +46101,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Bitcoin reach $55,000 by December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152875",
@@ -46159,7 +46119,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Solana reach $85 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152877",
@@ -46177,7 +46137,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Solana reach $75 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152878",
@@ -46195,7 +46155,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Solana reach $70 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152881",
@@ -46213,7 +46173,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Solana dip to $55 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152882",
@@ -46231,7 +46191,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will Solana dip to $50 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152885",
@@ -46249,7 +46209,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP reach $1.00 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152886",
@@ -46267,7 +46227,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP reach $0.95 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152887",
@@ -46285,7 +46245,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP reach $0.90 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152888",
@@ -46303,7 +46263,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP reach $0.85 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152891",
@@ -46321,7 +46281,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP dip to $0.70 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152892",
@@ -46339,7 +46299,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP dip to $0.65 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152893",
@@ -46357,7 +46317,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP dip to $0.60 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8152894",
@@ -46375,7 +46335,7 @@
    "ts": 1798707714,
    "end_ts": 1798779600,
    "q": "Will XRP dip to $0.55 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1327348",
@@ -46393,7 +46353,7 @@
    "ts": 1798707714,
    "end_ts": 1798790340,
    "q": "Will NewJeans release a song in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024461",
@@ -65923,6 +65883,222 @@
    "ts": 1798747350,
    "end_ts": 1798822800,
    "q": "Will the price of Ethereum be above $1,500 on January 1?",
+   "touched": null
+  },
+  {
+   "id": "1845390",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x5c4721c8e87e7a7b6bef2bbbb0a9140aab2299202774885b339928ee443201b8",
+   "token": "22579569774382385733477847562076856985983142936889408233120881603015587365488",
+   "event_id": "339799",
+   "game_ts": null,
+   "placed_ts": 1798751049.2859795,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798779600,
+   "q": "Will edgeX reach $1.80 before 2027?",
+   "touched": null
+  },
+  {
+   "id": "2044331",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x495d4e81ac3ce03c5a90f43b2914212a9320a46a76eac9210749eaf89bb663d3",
+   "token": "64601319572920671791932730982091375447049887440439227715055709167446176966095",
+   "event_id": "403358",
+   "game_ts": null,
+   "placed_ts": 1798751049.2861726,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798779540,
+   "q": "Claudio Lotito sells Lazio in 2026?",
+   "touched": null
+  },
+  {
+   "id": "3722612",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x96350e16fc8715d38bc482d24a9920f554cb62229277c601fc8efd34fa2b5dc2",
+   "token": "61191098078516421067474638212640526852381732981311221956535623157367298208831",
+   "event_id": "875992",
+   "game_ts": null,
+   "placed_ts": 1798751049.2892344,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798779540,
+   "q": "Will Flop launch a token by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "7608117",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x029ee564e913f8bc8ac67b710defd57edd008000000000000000000000000400",
+   "token": "1185370753855579064546075034434084731985698543130473062311889534205825123329",
+   "event_id": "1511859",
+   "game_ts": null,
+   "placed_ts": 1798751049.2933786,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798779540,
+   "q": "Will Seoul have between 90-100mm of precipitation in December?",
+   "touched": null
+  },
+  {
+   "id": "2506300",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x22657d9452e97112e7707ae3c38bb2628811853064ca544572186613c9ab2780",
+   "token": "88139201017859192883048806436982720951041131266460565247955895775568110874138",
+   "event_id": "121853",
+   "game_ts": null,
+   "placed_ts": 1798751049.2987554,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798790340,
+   "q": "Will Lil Uzi Vert release an album in 2026? ",
+   "touched": null
+  },
+  {
+   "id": "8135197",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x022b84edfd4359c6145c3025211c8bcb48000b00000000000000000000000600",
+   "token": "981517567648856026371712364879163872257639522067262720955077171957039367681",
+   "event_id": "1640021",
+   "game_ts": null,
+   "placed_ts": 1798751049.3043892,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798804800,
+   "q": "Will the lowest temperature in Hong Kong be 18°C on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8137674",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x024c55a7a04728bc7e6505a40b24d187a2000b00000000000000000000000100",
+   "token": "1039497241719500431451441484258121724358161051367034610826330630450938118401",
+   "event_id": "1640839",
+   "game_ts": null,
+   "placed_ts": 1798751049.304799,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798804800,
+   "q": "Will the highest temperature in Denver be between 50°F and 51°F on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8137675",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x024c55a7a04728bc7e6505a40b24d187a2000b00000000000000000000000200",
+   "token": "1039497241719500431451441484258121724358161051367034610826330630450938118657",
+   "event_id": "1640839",
+   "game_ts": null,
+   "placed_ts": 1798751049.3048234,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798804800,
+   "q": "Will the highest temperature in Denver be between 52°F and 53°F on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8137682",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x024c55a7a04728bc7e6505a40b24d187a2000b00000000000000000000000900",
+   "token": "1039497241719500431451441484258121724358161051367034610826330630450938120449",
+   "event_id": "1640839",
+   "game_ts": null,
+   "placed_ts": 1798751049.3048465,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798804800,
+   "q": "Will the highest temperature in Denver be between 66°F and 67°F on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8137706",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02d77c3cf4d87f6093473e4bcf522ace2d000b00000000000000000000000000",
+   "token": "1285355276022948567123026311072010553553159979562666964155556649873830838273",
+   "event_id": "1640842",
+   "game_ts": null,
+   "placed_ts": 1798751049.3049612,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798804800,
+   "q": "Will the highest temperature in Mexico City be 15°C or below on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8039334",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01dae66701da883b423df569cc27b4c5c9000000000000000000000000000000",
+   "token": "839075687434433923999326136799838420167247498894709347728438666998625337344",
+   "event_id": "1616913",
+   "game_ts": null,
+   "placed_ts": 1798751049.3286977,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798822800,
+   "q": "Will the price of Solana be above $55 on January 1?",
+   "touched": null
+  },
+  {
+   "id": "7895657",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a5869fb65fe0dd9c36125d688a94e2b8000000000000000000000000000000",
+   "token": "744771754119968977359283927521847987130978372235362340058773926824841838593",
+   "event_id": "1580707",
+   "game_ts": 1798837200.0,
+   "placed_ts": 1798751049.3328667,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798750960,
+   "end_ts": 1798837200,
+   "q": "Westminster (UT) Griffins vs. Utah State Aggies",
    "touched": null
   }
  ],
