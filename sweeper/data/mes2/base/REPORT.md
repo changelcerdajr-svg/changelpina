@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.5 de 28 | corridas: 528
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.5 de 28 | corridas: 529
 - Dias efectivos (con datos para ver llenados): 15.8 de 20.5
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 183 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 136 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,056.60 | P&L: $+56.60 (+5.66%)
+- Escaner: 185 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 137 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,057.03 | P&L: $+57.03 (+5.70%)
 - Efectivo libre: $422.97 | en ordenes abiertas: $420.26 (8) | en posiciones: $213.59 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 781 colocadas, 145 llenadas, 358 tocadas sin llenarse (sorteo 30%), 270 expiradas, 0 sin dato
@@ -34,27 +34,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 97.9c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 98.7c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $52.70 | 98.5c | 98.5c | deportes_previo |  | Bowie St. Bulldogs vs. Howard Bison |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7846 | sin dato: 0 | abiertas: 1947 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7853 | sin dato: 0 | abiertas: 1957 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2902 | 174 | 98.78c | 99.45% | +0.67 pts | +0.28 a +1.07 | 16 |
-| cripto_cierre | tocadas | 2007 | 138 | 98.64c | 99.20% | +0.56 pts | -0.02 a +1.14 | 16 |
+| cripto_cierre | todas | 2908 | 176 | 98.78c | 99.45% | +0.67 pts | +0.28 a +1.07 | 16 |
+| cripto_cierre | tocadas | 2010 | 140 | 98.64c | 99.20% | +0.56 pts | -0.01 a +1.14 | 16 |
 | deportes_previo | todas | 3892 | 318 | 98.10c | 98.39% | +0.30 pts | -0.18 a +0.78 | 64 |
 | deportes_previo | tocadas | 3111 | 305 | 97.98c | 98.22% | +0.23 pts | -0.35 a +0.81 | 57 |
 | otros_cierre | todas | 968 | 74 | 98.86c | 99.90% | +1.03 pts | +0.80 a +1.27 | 1 |
 | otros_cierre | tocadas | 666 | 65 | 98.69c | 99.85% | +1.16 pts | +0.85 a +1.48 | 1 |
-| post_fin_95_97 | todas | 84 | 37 | 96.14c | 100.00% | +3.86 pts | +3.72 a +4.01 | 0 |
-| post_fin_95_97 | tocadas | 68 | 34 | 96.16c | 100.00% | +3.84 pts | +3.70 a +3.97 | 0 |
-| TOTAL | todas | 7846 | 582 | 98.42c | 98.99% | +0.57 pts | +0.28 a +0.85 | 81 |
-| TOTAL | tocadas | 5852 | 524 | 98.27c | 98.76% | +0.49 pts | +0.12 a +0.86 | 74 |
+| post_fin_95_97 | todas | 85 | 38 | 96.12c | 100.00% | +3.88 pts | +3.73 a +4.03 | 0 |
+| post_fin_95_97 | tocadas | 69 | 35 | 96.15c | 100.00% | +3.85 pts | +3.71 a +3.99 | 0 |
+| TOTAL | todas | 7853 | 584 | 98.42c | 98.99% | +0.57 pts | +0.28 a +0.85 | 81 |
+| TOTAL | tocadas | 5856 | 526 | 98.27c | 98.76% | +0.49 pts | +0.12 a +0.86 | 74 |
 
 Peores casos del registro sombra:
 

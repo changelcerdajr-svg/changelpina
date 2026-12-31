@@ -1,58 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 197.3354,
+ "cash": 197.4147,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8126785-1798671731",
-   "id": "8126785",
-   "q": "XRP Up or Down - December 30, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1638376",
-   "side": 0,
-   "condition_id": "0x016ca09798a48839f067d2fa0906aa5b71000000000000000000000000000000",
-   "token": "644240698021918053655326064182135172986599555524611266036739886054297829376",
-   "event_id": "1638376",
-   "game_ts": null,
-   "placed_ts": 1798671788.3722186,
-   "px": 0.984,
-   "tick": 0.001,
-   "mid": 0.9845,
-   "bid": 0.973,
-   "ask": 0.996,
-   "shares": 49.0648,
-   "cost": 48.2798,
-   "ts": 1798671731.679013,
-   "end_ts": 1798678800.0,
-   "hours": 1.96,
-   "liq": 3455
-  },
-  {
-   "oid": "8126790-1798671731",
-   "id": "8126790",
-   "q": "Solana Up or Down - December 30, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1638379",
-   "side": 0,
-   "condition_id": "0x010d39f4d031feb423b9b11626f8370c13000000000000000000000000000000",
-   "token": "475681860119662622454517706365412772644843594429914013005248027014046154752",
-   "event_id": "1638379",
-   "game_ts": null,
-   "placed_ts": 1798671788.3724296,
-   "px": 0.985,
-   "tick": 0.001,
-   "mid": 0.985,
-   "bid": 0.975,
-   "ask": 0.995,
-   "shares": 38.8191,
-   "cost": 38.2368,
-   "ts": 1798671731.679013,
-   "end_ts": 1798678800.0,
-   "hours": 1.96,
-   "liq": 3804
-  },
   {
    "oid": "8107306-1798678945",
    "id": "8107306",
@@ -277,6 +227,56 @@
    "end_ts": 1798736400.0,
    "hours": 9.96,
    "liq": 66439
+  },
+  {
+   "oid": "8138014-1798715405",
+   "id": "8138014",
+   "q": "Solana Up or Down - December 31, 6:00AM-6:15AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1641021",
+   "side": 0,
+   "condition_id": "0x019011b7c86374205bca68a7edd3fd1600000000000000000000000000000000",
+   "token": "706861110372860439421014999735565448349754243482906542716666707924278575104",
+   "event_id": "1641021",
+   "game_ts": null,
+   "placed_ts": 1798715481.451834,
+   "px": 0.98,
+   "tick": 0.001,
+   "mid": 0.98,
+   "bid": 0.971,
+   "ask": 0.989,
+   "shares": 49.5285,
+   "cost": 48.5379,
+   "ts": 1798715405.0698,
+   "end_ts": 1798715700.0,
+   "hours": 0.08,
+   "liq": 1044
+  },
+  {
+   "oid": "8138019-1798715405",
+   "id": "8138019",
+   "q": "XRP Up or Down - December 31, 6:00AM-6:15AM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1641028",
+   "side": 0,
+   "condition_id": "0x01452361e49ce86d45aa684d81b5ac17aa000000000000000000000000000000",
+   "token": "574469496365689964164311699091945734611353230231712901559902783710200594432",
+   "event_id": "1641028",
+   "game_ts": null,
+   "placed_ts": 1798715481.4520605,
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.992,
+   "ask": 0.999,
+   "shares": 38.0899,
+   "cost": 37.8994,
+   "ts": 1798715405.0698,
+   "end_ts": 1798715700.0,
+   "hours": 0.08,
+   "liq": 1221
   }
  ],
  "positions": [
@@ -363,7 +363,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.9785,
+   "mark": 0.9865,
    "stuck": false,
    "disputed": false
   },
@@ -392,7 +392,7 @@
    "hours": 14.52,
    "liq": 1181,
    "fill_ts": 1798671731.679013,
-   "mark": 0.927,
+   "mark": 0.93,
    "stuck": false,
    "disputed": false
   },
@@ -12365,13 +12365,33 @@
    "placed": 0,
    "shadow_open": 2135,
    "shadow_closed": 0
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2026-12-31T11:11:21Z",
+   "equity": 970.76,
+   "cash": 197.41,
+   "orders": 11,
+   "positions": 8,
+   "closed": 131,
+   "scanned": 13858,
+   "candidates": 1491,
+   "placed": 2,
+   "shadow_open": 2145,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 813,
+  "placed": 815,
   "filled": 139,
-  "expired": 358,
+  "expired": 360,
   "touched_not_filled": 305
  },
  "shadow": [
@@ -21075,78 +21095,6 @@
    "touched": 1
   },
   {
-   "id": "8126785",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x016ca09798a48839f067d2fa0906aa5b71000000000000000000000000000000",
-   "token": "644240698021918053655326064182135172986599555524611266036739886054297829376",
-   "event_id": "1638376",
-   "game_ts": null,
-   "placed_ts": 1798671788.4148154,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798671731,
-   "end_ts": 1798678800,
-   "q": "XRP Up or Down - December 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8126790",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x010d39f4d031feb423b9b11626f8370c13000000000000000000000000000000",
-   "token": "475681860119662622454517706365412772644843594429914013005248027014046154752",
-   "event_id": "1638379",
-   "game_ts": null,
-   "placed_ts": 1798671788.4148493,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798671731,
-   "end_ts": 1798678800,
-   "q": "Solana Up or Down - December 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8126793",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0144ecbf9e71a93c1f81a021c8d4b8a903000000000000000000000000000000",
-   "token": "574092427161952058915500681594296479741242172579988699863518374200524931072",
-   "event_id": "1638381",
-   "game_ts": null,
-   "placed_ts": 1798671788.4148834,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798671731,
-   "end_ts": 1798678800,
-   "q": "Dogecoin Up or Down - December 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8126849",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0160e161bb374280cb8e7ce622c35dc705000000000000000000000000000000",
-   "token": "623485694560976970532050486384014927330827219366076175562048577407717212160",
-   "event_id": "1638400",
-   "game_ts": null,
-   "placed_ts": 1798671788.415105,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798671731,
-   "end_ts": 1798678800,
-   "q": "Bitcoin Up or Down - December 30, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
    "id": "7518572",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -21162,25 +21110,7 @@
    "ts": 1798671731,
    "end_ts": 1798693140,
    "q": "Will the next Grok model (4.8+) be released on December 30, 2026?",
-   "touched": null
-  },
-  {
-   "id": "8134357",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01b5680bb1329e555690869bc08d10e817000000000000000000000000000000",
-   "token": "772830264148732373507166200244775690377722363995171698922291224437021736961",
-   "event_id": "1639799",
-   "game_ts": null,
-   "placed_ts": 1798671788.4442651,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798671731,
-   "end_ts": 1798693200,
-   "q": "Will Bitcoin dip to $47,000 on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8107313",
@@ -21198,7 +21128,7 @@
    "ts": 1798671731,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Paris be 7°C on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8110036",
@@ -21216,7 +21146,7 @@
    "ts": 1798671731,
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Buenos Aires be 25°C on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6612122",
@@ -21234,7 +21164,7 @@
    "ts": 1798671731,
    "end_ts": 1798736400,
    "q": "Will Meta’s market capitalization be between $1.25T and $1.375T at the end of December 202",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8024359",
@@ -21252,7 +21182,7 @@
    "ts": 1798671731,
    "end_ts": 1798736400,
    "q": "Will the price of Ethereum be above $1,500 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024372",
@@ -21270,7 +21200,7 @@
    "ts": 1798671731,
    "end_ts": 1798736400,
    "q": "Will the price of Bitcoin be greater than $58,000 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8024402",
@@ -21288,7 +21218,7 @@
    "ts": 1798671731,
    "end_ts": 1798736400,
    "q": "Will the price of Ethereum be between $1,400 and $1,500 on December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8111011",
@@ -21306,7 +21236,7 @@
    "ts": 1798671731,
    "end_ts": 1798743600,
    "q": "Will it rain in Los Angeles, CA on December 30?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1302397",
@@ -21324,7 +21254,7 @@
    "ts": 1798671731,
    "end_ts": 1798756200,
    "q": "Will Jensen Huang be 3rd richest person on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1302399",
@@ -21342,7 +21272,7 @@
    "ts": 1798671731,
    "end_ts": 1798756200,
    "q": "Will Steve Ballmer be 3rd richest person on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "2859503",
@@ -21360,7 +21290,7 @@
    "ts": 1798671731,
    "end_ts": 1798757940,
    "q": "Le Pen endorses non-Bardella PM by December 31, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7336140",
@@ -21378,7 +21308,7 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (LOW) $34 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7336141",
@@ -21396,7 +21326,7 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (LOW) $32 in December?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7405090",
@@ -21414,7 +21344,7 @@
    "ts": 1798671731,
    "end_ts": 1798750800,
    "q": "Will Amazon (AMZN) close above $250 end of December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7405110",
@@ -21432,7 +21362,7 @@
    "ts": 1798671731,
    "end_ts": 1798750800,
    "q": "Will Amazon (AMZN) close above $300 end of December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7819921",
@@ -21450,7 +21380,7 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Will Silver (XAGUSD) hit (HIGH) $44 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876042",
@@ -21468,7 +21398,7 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Montana State Bobcats vs. Portland State Vikings (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876174",
@@ -21486,7 +21416,7 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Connecticut Huskies vs. Xavier Musketeers (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7876187",
@@ -21504,7 +21434,7 @@
    "ts": 1798671731,
    "end_ts": 1798758000,
    "q": "Tennessee State Tigers vs. Southern Indiana Screaming Eagles (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8044357",
@@ -21522,7 +21452,7 @@
    "ts": 1798671731,
    "end_ts": 1798750800,
    "q": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $105 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8044483",
@@ -21540,7 +21470,7 @@
    "ts": 1798671731,
    "end_ts": 1798754400,
    "q": "Will Gold (XAUUSD) hit (HIGH) $3,700 Week of December 28 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126848",
@@ -50718,6 +50648,276 @@
    "ts": 1798714927,
    "end_ts": 1798779600,
    "q": "Will the Bitcoin Volatility Index hit 120 by December 31?",
+   "touched": null
+  },
+  {
+   "id": "8138014",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x019011b7c86374205bca68a7edd3fd1600000000000000000000000000000000",
+   "token": "706861110372860439421014999735565448349754243482906542716666707924278575104",
+   "event_id": "1641021",
+   "game_ts": null,
+   "placed_ts": 1798715481.4950955,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798715700,
+   "q": "Solana Up or Down - December 31, 6:00AM-6:15AM ET",
+   "touched": null
+  },
+  {
+   "id": "8138019",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01452361e49ce86d45aa684d81b5ac17aa000000000000000000000000000000",
+   "token": "574469496365689964164311699091945734611353230231712901559902783710200594432",
+   "event_id": "1641028",
+   "game_ts": null,
+   "placed_ts": 1798715481.4951334,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798715700,
+   "q": "XRP Up or Down - December 31, 6:00AM-6:15AM ET",
+   "touched": null
+  },
+  {
+   "id": "8138029",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x011b3186a863eac7757ccfb603749e6ba1000000000000000000000000000000",
+   "token": "500359535269697414721085348445477809485261063341058205550640933862906003456",
+   "event_id": "1641038",
+   "game_ts": null,
+   "placed_ts": 1798715481.4951599,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798715700,
+   "q": "Bitcoin Up or Down - December 31, 6:00AM-6:15AM ET",
+   "touched": null
+  },
+  {
+   "id": "8138030",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01361c2b86c173ec613f753e63c49fa7ca000000000000000000000000000000",
+   "token": "547917012448144925567403259965174537612182947598365664275352590626498543616",
+   "event_id": "1641040",
+   "game_ts": null,
+   "placed_ts": 1798715481.4951837,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798715700,
+   "q": "Ethereum Up or Down - December 31, 6:00AM-6:15AM ET",
+   "touched": null
+  },
+  {
+   "id": "7405301",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0xc3527eac2b77de9ebd8fc8ac1f465ba92e16c4fb6b2a7d6deeb3be3be0455671",
+   "token": "111553610005075672235287207307428269374172252018497261103803874878610625400937",
+   "event_id": "1470387",
+   "game_ts": null,
+   "placed_ts": 1798715481.5227003,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798750800,
+   "q": "Will NVIDIA (NVDA) close above $130 end of December?",
+   "touched": null
+  },
+  {
+   "id": "8044057",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x029f1cff905329f118b9660ee0e9e7acd8000b00000000000000000000000800",
+   "token": "1185754519349587762033807144777332429449919502171908365026949293381664114689",
+   "event_id": "1618246",
+   "game_ts": null,
+   "placed_ts": 1798715481.5236557,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798750800,
+   "q": "Will NVIDIA (NVDA) close at $155-$160 on the final day of trading of the week of Dec 28 – ",
+   "touched": null
+  },
+  {
+   "id": "2262299",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x92aa13a2776a84f443f145fd9fe674b8d516e7bdd1c902d3d3cc1e329a64ea5f",
+   "token": "41898823893293290971152005553008927848804093677667083024864441115042415025922",
+   "event_id": "485540",
+   "game_ts": null,
+   "placed_ts": 1798715481.5529838,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779600,
+   "q": "Will Sui reach $1.60 before 2027?",
+   "touched": null
+  },
+  {
+   "id": "3890235",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0f0dde54970957c2a3d76951cae26b29e4df14cac39660fc41070fa2a51d0b3f",
+   "token": "36441658663434198219351194152880167464228234945395518002179370846531657315967",
+   "event_id": "913087",
+   "game_ts": null,
+   "placed_ts": 1798715481.5565267,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779540,
+   "q": "Will Bahrain join the Mecca Agreement by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "4903974",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0ce8bfcbda5a0ef4de7680d6839c887e0a1b2e1a33a4f8f9106b0821d5d7cf6c",
+   "token": "34597183582351919881004741074677737247674800015005968261609979253547773727729",
+   "event_id": "1073307",
+   "game_ts": null,
+   "placed_ts": 1798715481.5577857,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779540,
+   "q": "Will GPT Astra's output price be at or below $30 in 2026?",
+   "touched": null
+  },
+  {
+   "id": "6018065",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x719da011baed5f543e28d07c9ce08dc8d0ea946b64f9a4609176b1c969bd4a45",
+   "token": "85494289623077932570542779353538752434810038211698982640294597360130202318185",
+   "event_id": "1230652",
+   "game_ts": null,
+   "placed_ts": 1798715481.5593336,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779540,
+   "q": "Houthis capture Taiz city by December 31?",
+   "touched": null
+  },
+  {
+   "id": "6025282",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x89ac7aadeccbf8a14f92d06b4cfb471ce0503cab31eeb11d26d4710d9f925edd",
+   "token": "32269298728243308583239107534434964172531733859194120229799235577932371444442",
+   "event_id": "488234",
+   "game_ts": null,
+   "placed_ts": 1798715481.5593858,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779540,
+   "q": "Will the next Google Gemini Pro model added to the Arena Leaderboard debut at a score of a",
+   "touched": null
+  },
+  {
+   "id": "7494897",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0164f15ad302868857b6c7a9f7a3bac1af000000000000000000000000000000",
+   "token": "630663324547813870640741552835561098661508059100675139537043389164537511937",
+   "event_id": "1488035",
+   "game_ts": null,
+   "placed_ts": 1798715481.5621004,
+   "shares": 50.1002,
+   "px": 0.998,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779600,
+   "q": "Will Ethereum reach $2,400 in December?",
+   "touched": null
+  },
+  {
+   "id": "7494911",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01d1e7bb86f96fd575248361e44965b7a4000000000000000000000000000000",
+   "token": "823183244252543542958591771565962025465515853122996847234826264688344432641",
+   "event_id": "1488035",
+   "game_ts": null,
+   "placed_ts": 1798715481.562128,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779600,
+   "q": "Will Ethereum dip to $1,000 in December?",
+   "touched": null
+  },
+  {
+   "id": "7852566",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 0,
+   "condition_id": "0x02fa875514638f39e2b15fe5f514f17cff008000000000000000000000000000",
+   "token": "1347271492860614519716623457950443418331936998564783318359523559750328385536",
+   "event_id": "1569047",
+   "game_ts": null,
+   "placed_ts": 1798715481.5630205,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779540,
+   "q": "Will OpenAI be the best AI lab on the Vals Science Index at the end of December 2026?",
+   "touched": null
+  },
+  {
+   "id": "7852602",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02fa875514638f39e2b15fe5f514f17cff008000000000000000000000000b00",
+   "token": "1347271492860614519716623457950443418331936998564783318359523559750328388353",
+   "event_id": "1569047",
+   "game_ts": null,
+   "placed_ts": 1798715481.5630667,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798715405,
+   "end_ts": 1798779540,
+   "q": "Will StepFun be the best AI lab on the Vals Science Index at the end of December 2026?",
    "touched": null
   }
  ],
