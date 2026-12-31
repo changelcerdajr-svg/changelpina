@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.3 de 28 | corridas: 525
-- Dias efectivos (con datos para ver llenados): 15.7 de 20.3
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 20.4 de 28 | corridas: 526
+- Dias efectivos (con datos para ver llenados): 15.7 de 20.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 179 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 133 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,056.63 | P&L: $+56.63 (+5.66%)
-- Efectivo libre: $423.77 | en ordenes abiertas: $419.46 (8) | en posiciones: $213.59 (4)
+- Escaner: 180 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 134 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,057.40 | P&L: $+57.40 (+5.74%)
+- Efectivo libre: $423.59 | en ordenes abiertas: $419.63 (8) | en posiciones: $213.59 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 778 colocadas, 145 llenadas, 356 tocadas sin llenarse (sorteo 30%), 269 expiradas, 0 sin dato
+- Ordenes virtuales: 779 colocadas, 145 llenadas, 357 tocadas sin llenarse (sorteo 30%), 269 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,12 +34,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 99.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 98.3c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $52.70 | 98.5c | 98.1c | deportes_previo |  | Bowie St. Bulldogs vs. Howard Bison |
+| $52.70 | 98.5c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 98.5c | deportes_previo |  | Bowie St. Bulldogs vs. Howard Bison |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 7823 | sin dato: 0 | abiertas: 1895 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 7829 | sin dato: 0 | abiertas: 1917 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -49,12 +49,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | tocadas | 2000 | 138 | 98.64c | 99.25% | +0.61 pts | +0.07 a +1.14 | 15 |
 | deportes_previo | todas | 3887 | 317 | 98.10c | 98.42% | +0.32 pts | -0.16 a +0.80 | 63 |
 | deportes_previo | tocadas | 3106 | 304 | 97.98c | 98.25% | +0.26 pts | -0.31 a +0.84 | 56 |
-| otros_cierre | todas | 962 | 74 | 98.87c | 99.90% | +1.03 pts | +0.80 a +1.26 | 1 |
-| otros_cierre | tocadas | 661 | 65 | 98.69c | 99.85% | +1.16 pts | +0.84 a +1.48 | 1 |
+| otros_cierre | todas | 968 | 74 | 98.86c | 99.90% | +1.03 pts | +0.80 a +1.27 | 1 |
+| otros_cierre | tocadas | 666 | 65 | 98.69c | 99.85% | +1.16 pts | +0.85 a +1.48 | 1 |
 | post_fin_95_97 | todas | 84 | 37 | 96.14c | 100.00% | +3.86 pts | +3.72 a +4.01 | 0 |
 | post_fin_95_97 | tocadas | 68 | 34 | 96.16c | 100.00% | +3.84 pts | +3.70 a +3.97 | 0 |
-| TOTAL | todas | 7823 | 581 | 98.42c | 99.01% | +0.59 pts | +0.31 a +0.87 | 79 |
-| TOTAL | tocadas | 5835 | 523 | 98.27c | 98.79% | +0.52 pts | +0.16 a +0.89 | 72 |
+| TOTAL | todas | 7829 | 581 | 98.42c | 99.01% | +0.59 pts | +0.31 a +0.87 | 79 |
+| TOTAL | tocadas | 5840 | 523 | 98.27c | 98.79% | +0.53 pts | +0.16 a +0.89 | 72 |
 
 Peores casos del registro sombra:
 

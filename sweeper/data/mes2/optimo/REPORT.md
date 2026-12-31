@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.3 de 28 | corridas: 525
-- Dias efectivos (con datos para ver llenados): 15.7 de 20.3
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.4 de 28 | corridas: 526
+- Dias efectivos (con datos para ver llenados): 15.7 de 20.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 181 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 133 corridas
-- Capital inicial: $1,000.00 | valor actual: $971.10 | P&L: $-28.90 (-2.89%)
+- Escaner: 182 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 134 corridas
+- Capital inicial: $1,000.00 | valor actual: $971.72 | P&L: $-28.28 (-2.83%)
 - Efectivo libre: $197.34 | en ordenes abiertas: $430.89 (11) | en posiciones: $343.98 (8)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 813 colocadas, 139 llenadas, 305 tocadas sin llenarse (sorteo 30%), 358 expiradas, 0 sin dato
@@ -35,31 +35,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 99.9c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
 | $50.32 | 98.7c | 99.5c | otros_cierre |  | Will the next Grok model (4.8+) be released on December 27, 2026? |
-| $44.42 | 98.8c | 98.3c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $48.13 | 98.5c | 98.1c | deportes_ganador |  | Bowie St. Bulldogs vs. Howard Bison |
-| $48.29 | 97.3c | 94.5c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
+| $44.42 | 98.8c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $48.13 | 98.5c | 98.5c | deportes_ganador |  | Bowie St. Bulldogs vs. Howard Bison |
+| $48.29 | 97.3c | 94.3c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
 | $47.97 | 99.6c | 99.6c | clima_cierre |  | Will the highest temperature in Ankara be 2°C on December 31? |
 | $46.90 | 98.3c | 98.8c | deportes_ganador |  | Louisville Cardinals vs. Boston College Eagles (W) |
 | $7.63 | 98.4c | 98.1c | deportes_ganador |  | Concordia (NE) Bulldogs vs. North Dakota State Bison |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 9169 | sin dato: 0 | abiertas: 2112 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 9182 | sin dato: 0 | abiertas: 2121 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4670 | 51 | 99.02c | 99.29% | +0.27 pts | +0.03 a +0.51 | 33 |
-| clima_cierre | tocadas | 2585 | 49 | 98.79c | 98.88% | +0.09 pts | -0.30 a +0.48 | 29 |
-| cripto_cierre | todas | 3107 | 219 | 98.80c | 99.58% | +0.78 pts | +0.45 a +1.11 | 13 |
-| cripto_cierre | tocadas | 2128 | 151 | 98.67c | 99.39% | +0.72 pts | +0.23 a +1.20 | 13 |
+| clima_cierre | todas | 4675 | 51 | 99.02c | 99.29% | +0.27 pts | +0.03 a +0.51 | 33 |
+| clima_cierre | tocadas | 2589 | 49 | 98.79c | 98.88% | +0.09 pts | -0.30 a +0.49 | 29 |
+| cripto_cierre | todas | 3108 | 220 | 98.80c | 99.58% | +0.78 pts | +0.45 a +1.11 | 13 |
+| cripto_cierre | tocadas | 2129 | 152 | 98.67c | 99.39% | +0.72 pts | +0.23 a +1.20 | 13 |
 | deportes_ganador | todas | 436 | 158 | 98.41c | 99.54% | +1.13 pts | +0.49 a +1.76 | 2 |
 | deportes_ganador | tocadas | 314 | 138 | 98.28c | 99.68% | +1.41 pts | +0.77 a +2.04 | 1 |
-| otros_cierre | todas | 956 | 74 | 98.86c | 100.00% | +1.14 pts | +1.02 a +1.26 | 0 |
-| otros_cierre | tocadas | 660 | 68 | 98.68c | 100.00% | +1.32 pts | +1.22 a +1.41 | 0 |
-| TOTAL | todas | 9169 | 502 | 98.90c | 99.48% | +0.57 pts | +0.39 a +0.76 | 48 |
-| TOTAL | tocadas | 5687 | 406 | 98.70c | 99.24% | +0.54 pts | +0.27 a +0.81 | 43 |
+| otros_cierre | todas | 963 | 74 | 98.86c | 100.00% | +1.14 pts | +1.02 a +1.26 | 0 |
+| otros_cierre | tocadas | 666 | 68 | 98.68c | 100.00% | +1.32 pts | +1.22 a +1.42 | 0 |
+| TOTAL | todas | 9182 | 503 | 98.90c | 99.48% | +0.57 pts | +0.39 a +0.76 | 48 |
+| TOTAL | tocadas | 5698 | 407 | 98.70c | 99.25% | +0.54 pts | +0.27 a +0.81 | 43 |
 
 Peores casos del registro sombra:
 
