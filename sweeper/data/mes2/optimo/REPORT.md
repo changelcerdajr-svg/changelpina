@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 20.9 de 28 | corridas: 542
-- Dias efectivos (con datos para ver llenados): 16.3 de 20.9
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.0 de 28 | corridas: 543
+- Dias efectivos (con datos para ver llenados): 16.3 de 21.0
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 221 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 150 corridas
-- Capital inicial: $1,000.00 | valor actual: $975.02 | P&L: $-24.98 (-2.50%)
-- Efectivo libre: $196.87 | en ordenes abiertas: $492.13 (12) | en posiciones: $285.10 (6)
+- Escaner: 224 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 151 corridas
+- Capital inicial: $1,000.00 | valor actual: $975.30 | P&L: $-24.70 (-2.47%)
+- Efectivo libre: $196.19 | en ordenes abiertas: $444.05 (11) | en posiciones: $333.85 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 832 colocadas, 142 llenadas, 311 tocadas sin llenarse (sorteo 30%), 367 expiradas, 0 sin dato
+- Ordenes virtuales: 835 colocadas, 143 llenadas, 312 tocadas sin llenarse (sorteo 30%), 369 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -38,26 +38,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $44.42 | 98.8c | 99.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $48.29 | 97.3c | 97.8c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
 | $48.56 | 99.0c | 98.5c | clima_cierre |  | Will a hurricane make landfall in Hawaii before 2027? |
-| $43.18 | 98.8c | 99.3c | deportes_ganador |  | Montana State Bobcats vs. Portland State Vikings (W) |
+| $43.18 | 98.8c | 100.0c | deportes_ganador |  | Montana State Bobcats vs. Portland State Vikings (W) |
+| $48.75 | 98.8c | 98.8c | deportes_ganador |  | Michigan Wolverines vs. Purdue Boilermakers (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 9600 | sin dato: 0 | abiertas: 2822 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 9686 | sin dato: 0 | abiertas: 2747 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4821 | 53 | 99.02c | 99.29% | +0.27 pts | +0.03 a +0.51 | 34 |
-| clima_cierre | tocadas | 2685 | 51 | 98.79c | 98.88% | +0.10 pts | -0.29 a +0.48 | 30 |
-| cripto_cierre | todas | 3212 | 227 | 98.81c | 99.56% | +0.76 pts | +0.41 a +1.10 | 14 |
-| cripto_cierre | tocadas | 2183 | 155 | 98.68c | 99.36% | +0.68 pts | +0.17 a +1.20 | 14 |
-| deportes_ganador | todas | 443 | 162 | 98.41c | 99.55% | +1.14 pts | +0.51 a +1.76 | 2 |
-| deportes_ganador | tocadas | 320 | 142 | 98.28c | 99.69% | +1.41 pts | +0.78 a +2.03 | 1 |
-| otros_cierre | todas | 1124 | 80 | 98.87c | 100.00% | +1.13 pts | +1.02 a +1.23 | 0 |
-| otros_cierre | tocadas | 759 | 75 | 98.69c | 100.00% | +1.31 pts | +1.22 a +1.40 | 0 |
-| TOTAL | todas | 9600 | 522 | 98.91c | 99.48% | +0.57 pts | +0.39 a +0.76 | 50 |
-| TOTAL | tocadas | 5947 | 423 | 98.71c | 99.24% | +0.54 pts | +0.27 a +0.81 | 45 |
+| clima_cierre | todas | 4853 | 53 | 99.02c | 99.30% | +0.28 pts | +0.04 a +0.51 | 34 |
+| clima_cierre | tocadas | 2699 | 51 | 98.79c | 98.89% | +0.10 pts | -0.28 a +0.48 | 30 |
+| cripto_cierre | todas | 3219 | 230 | 98.81c | 99.53% | +0.73 pts | +0.38 a +1.08 | 15 |
+| cripto_cierre | tocadas | 2186 | 157 | 98.68c | 99.31% | +0.64 pts | +0.12 a +1.16 | 15 |
+| deportes_ganador | todas | 445 | 162 | 98.41c | 99.55% | +1.14 pts | +0.52 a +1.76 | 2 |
+| deportes_ganador | tocadas | 321 | 142 | 98.28c | 99.69% | +1.41 pts | +0.79 a +2.03 | 1 |
+| otros_cierre | todas | 1169 | 80 | 98.87c | 100.00% | +1.13 pts | +1.02 a +1.23 | 0 |
+| otros_cierre | tocadas | 788 | 75 | 98.69c | 100.00% | +1.31 pts | +1.22 a +1.40 | 0 |
+| TOTAL | todas | 9686 | 525 | 98.91c | 99.47% | +0.57 pts | +0.39 a +0.75 | 51 |
+| TOTAL | tocadas | 5994 | 425 | 98.71c | 99.23% | +0.53 pts | +0.26 a +0.79 | 46 |
 
 Peores casos del registro sombra:
 
