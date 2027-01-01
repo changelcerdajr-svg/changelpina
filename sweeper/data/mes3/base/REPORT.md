@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.4 de 28 | corridas: 175
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.4 de 28 | corridas: 176
 - Dias efectivos (con datos para ver llenados): 6.4 de 6.4
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 281 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 175 corridas
+- Escaner: 285 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 176 corridas
 - Capital inicial: $1,000.00 | valor actual: $986.99 | P&L: $-13.01 (-1.30%)
-- Efectivo libre: $394.74 | en ordenes abiertas: $547.91 (12) | en posiciones: $44.22 (1)
+- Efectivo libre: $394.74 | en ordenes abiertas: $498.56 (11) | en posiciones: $93.57 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 201 colocadas, 36 llenadas, 2 que solo se habrian llenado en la lectura optimista, 153 expiradas, 0 sin dato
+- Ordenes virtuales: 201 colocadas, 37 llenadas, 2 que solo se habrian llenado en la lectura optimista, 153 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,31 +30,32 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
+| $49.35 | 99.5c | 99.5c | cripto_cierre |  | XRP Up or Down - January 1, 4:00PM-8:00PM ET |
 | $44.22 | 97.2c | 97.5c | deportes_previo |  | Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 4861 | sin dato: 0 | abiertas: 884 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4869 | sin dato: 0 | abiertas: 883 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1538 | 513 | 99.12c | 99.28% | +0.17 pts | -0.31 a +0.64 | 11 |
-| cripto_cierre | optimista | 285 | 113 | 98.64c | 96.14% | -2.50 pts | -5.10 a +0.10 | 11 |
-| cripto_cierre | conservadora | 246 | 106 | 98.53c | 95.53% | -3.00 pts | -6.01 a +0.00 | 11 |
-| deportes_previo | todas | 1475 | 500 | 98.21c | 98.30% | +0.10 pts | -0.77 a +0.96 | 26 |
+| cripto_cierre | todas | 1542 | 516 | 99.12c | 99.29% | +0.17 pts | -0.30 a +0.65 | 11 |
+| cripto_cierre | optimista | 287 | 115 | 98.64c | 96.17% | -2.47 pts | -5.05 a +0.11 | 11 |
+| cripto_cierre | conservadora | 248 | 108 | 98.53c | 95.56% | -2.97 pts | -5.95 a +0.02 | 11 |
+| deportes_previo | todas | 1477 | 502 | 98.20c | 98.30% | +0.10 pts | -0.76 a +0.97 | 26 |
 | deportes_previo | optimista | 65 | 57 | 98.15c | 98.46% | +0.31 pts | -2.71 a +3.33 | 1 |
 | deportes_previo | conservadora | 61 | 55 | 98.09c | 98.36% | +0.27 pts | -2.95 a +3.49 | 1 |
-| otros_cierre | todas | 1793 | 693 | 99.05c | 99.67% | +0.61 pts | +0.31 a +0.91 | 6 |
-| otros_cierre | optimista | 109 | 76 | 98.91c | 95.41% | -3.50 pts | -7.96 a +0.96 | 5 |
-| otros_cierre | conservadora | 88 | 63 | 98.74c | 94.32% | -4.42 pts | -9.88 a +1.04 | 5 |
+| otros_cierre | todas | 1795 | 693 | 99.05c | 99.67% | +0.61 pts | +0.31 a +0.92 | 6 |
+| otros_cierre | optimista | 110 | 76 | 98.90c | 95.45% | -3.45 pts | -7.87 a +0.98 | 5 |
+| otros_cierre | conservadora | 89 | 63 | 98.72c | 94.38% | -4.34 pts | -9.75 a +1.06 | 5 |
 | post_fin_95_97 | todas | 55 | 38 | 95.96c | 98.18% | +2.22 pts | -1.34 a +5.78 | 1 |
 | post_fin_95_97 | optimista | 15 | 14 | 96.12c | 93.33% | -2.79 pts | -16.05 a +10.48 | 1 |
 | post_fin_95_97 | conservadora | 14 | 13 | 96.16c | 92.86% | -3.31 pts | -17.53 a +10.92 | 1 |
-| TOTAL | todas | 4861 | 1740 | 98.78c | 99.11% | +0.33 pts | +0.01 a +0.66 | 44 |
-| TOTAL | optimista | 474 | 259 | 98.56c | 96.20% | -2.35 pts | -4.31 a -0.40 | 18 |
-| TOTAL | conservadora | 409 | 236 | 98.43c | 95.60% | -2.83 pts | -5.09 a -0.57 | 18 |
+| TOTAL | todas | 4869 | 1745 | 98.78c | 99.12% | +0.34 pts | +0.01 a +0.66 | 44 |
+| TOTAL | optimista | 477 | 261 | 98.55c | 96.23% | -2.33 pts | -4.27 a -0.38 | 18 |
+| TOTAL | conservadora | 412 | 238 | 98.43c | 95.63% | -2.79 pts | -5.04 a -0.55 | 18 |
 
 Peores casos del registro sombra:
 
@@ -73,5 +74,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (6.4 de 28 dias). Hasta ahora: **Sin ventaja**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: -2.35 pts (IC95 -4.31 a -0.40; n=474, 259 eventos, 18 perdidas)
-- Conservadora: -2.83 pts (IC95 -5.09 a -0.57; n=409, 236 eventos, 18 perdidas)
+- Optimista: -2.33 pts (IC95 -4.27 a -0.38; n=477, 261 eventos, 18 perdidas)
+- Conservadora: -2.79 pts (IC95 -5.04 a -0.55; n=412, 238 eventos, 18 perdidas)

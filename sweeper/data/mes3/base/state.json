@@ -311,31 +311,6 @@
    "vol_opt": 0.0,
    "vol_cons": 0.0,
    "t_opt": null
-  },
-  {
-   "oid": "8164400-1798844745",
-   "id": "8164400",
-   "q": "XRP Up or Down - January 1, 4:00PM-8:00PM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1648038",
-   "side": 1,
-   "condition_id": "0x01341af3a12c64d7db7ac5866ef6ddd473000000000000000000000000000000",
-   "token": "544374909597340603306761926576794319176880101173661598073497669244360327169",
-   "event_id": "1648038",
-   "game_ts": null,
-   "placed_ts": 1798844896.1157322,
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.994,
-   "ask": 0.996,
-   "shares": 49.5974,
-   "cost": 49.3494,
-   "ts": 1798844745.61187,
-   "end_ts": 1798851600.0,
-   "hours": 1.9,
-   "liq": 3553
   }
  ],
  "positions": [
@@ -370,6 +345,36 @@
    "mark": 0.9745,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "8164400-1798844745",
+   "id": "8164400",
+   "q": "XRP Up or Down - January 1, 4:00PM-8:00PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1648038",
+   "side": 1,
+   "condition_id": "0x01341af3a12c64d7db7ac5866ef6ddd473000000000000000000000000000000",
+   "token": "544374909597340603306761926576794319176880101173661598073497669244360327169",
+   "event_id": "1648038",
+   "game_ts": null,
+   "placed_ts": 1798844896.1157322,
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.994,
+   "ask": 0.996,
+   "shares": 49.5974,
+   "cost": 49.3494,
+   "ts": 1798844745.61187,
+   "end_ts": 1798851600.0,
+   "hours": 1.9,
+   "liq": 3553,
+   "vol_opt": 920.25,
+   "vol_cons": 920.25,
+   "t_opt": 1798845839,
+   "fill_ts": 1798845839,
+   "mark": 0.995
   }
  ],
  "closed": [
@@ -5165,12 +5170,32 @@
    "placed": 1,
    "shadow_open": 884,
    "shadow_closed": 48
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 4,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-01T23:52:18Z",
+   "equity": 986.99,
+   "cash": 394.74,
+   "orders": 11,
+   "positions": 2,
+   "closed": 35,
+   "scanned": 16998,
+   "candidates": 401,
+   "placed": 0,
+   "shadow_open": 883,
+   "shadow_closed": 8
   }
  ],
  "halted": false,
  "stats": {
   "placed": 201,
-  "filled": 36,
+  "filled": 37,
   "expired": 153,
   "touched_not_filled": 0,
   "solo_optimista": 2
@@ -8411,28 +8436,6 @@
    "llena_cons": 0
   },
   {
-   "id": "7503449",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01bc48164b737da7ac16fb88651b98d5a1000000000000000000000000000000",
-   "token": "784977623563330291157679754264480676022339047381795228238724039986517114881",
-   "event_id": "1490082",
-   "game_ts": null,
-   "placed_ts": 1798693409.6113448,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798693363,
-   "end_ts": 1798779600,
-   "q": "Will the Bitcoin Volatility Index dip to 45 by December 31?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "7518603",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -10875,50 +10878,6 @@
    "llena_cons": 0
   },
   {
-   "id": "4412323",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x19cc5d324bef1f664dac619461636d44e21378f1178fb880f113d98c1576710b",
-   "token": "47153420974767136243491895650693013798791234482060794545849748912833396684499",
-   "event_id": "994486",
-   "game_ts": null,
-   "placed_ts": 1798743325.0823004,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798743230,
-   "end_ts": 1798779540,
-   "q": "AI labs announce 2 Millennium solutions in 2026?",
-   "touched": "ok",
-   "vol_opt": 1288.05,
-   "vol_cons": 1288.05,
-   "llena_opt": 1,
-   "llena_cons": 1
-  },
-  {
-   "id": "4412324",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xb7080f5016e21ab105cd0ce9a06995e0456264aa6d05e11eae02bc036cc520a7",
-   "token": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
-   "event_id": "994486",
-   "game_ts": null,
-   "placed_ts": 1798743325.0823374,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798743230,
-   "end_ts": 1798779540,
-   "q": "AI labs announce 3 Millennium solutions in 2026?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "6656719",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -10956,28 +10915,6 @@
    "ts": 1798743230,
    "end_ts": 1798808400,
    "q": "Will Perplexity's valuation hit (HIGH) $30B by December 31?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8160834",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x01c688a356f1c390d32f0b352ca5cae10c000000000000000000000000000000",
-   "token": "803091608540169742934206686622186541688359393856421354386300848285641867264",
-   "event_id": "1631139",
-   "game_ts": 1798837200.0,
-   "placed_ts": 1798743325.1298587,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798743230,
-   "end_ts": 1798837200,
-   "q": "New Jersey Devils vs. Anaheim Ducks: O/U 2.5",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -11027,28 +10964,6 @@
    "vol_cons": 286.07,
    "llena_opt": 1,
    "llena_cons": 1
-  },
-  {
-   "id": "8160824",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x019b5efcbf8263b961d6ec1ee2246b3b77000000000000000000000000000000",
-   "token": "726829721855361251752565488691750186920166105905261633481194451420793798656",
-   "event_id": "1631140",
-   "game_ts": 1798837200.0,
-   "placed_ts": 1798751160.558703,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798751049,
-   "end_ts": 1798837200,
-   "q": "Philadelphia Flyers vs. San Jose Sharks: O/U 2.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
   },
   {
    "id": "7518604",
@@ -15231,60 +15146,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8155679",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01d0cd0cc45c3d6b8d2887fede99049ce7000000000000000000000000000000",
-   "token": "821232240256776870498125578878229924747631276749272032120606508742353092608",
-   "event_id": "1645749",
-   "game_ts": null,
-   "placed_ts": 1798801556.1386738,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798801463,
-   "end_ts": 1798808400,
-   "q": "Ethereum Up or Down - January 1, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8155690",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01eb0ba2ede793bedb0d4daf7f47bae245000000000000000000000000000000",
-   "token": "867602220581639911977034876047305119017421410224397416528853502441503588352",
-   "event_id": "1645759",
-   "game_ts": null,
-   "placed_ts": 1798801556.1387093,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798801463,
-   "end_ts": 1798808400,
-   "q": "Solana Up or Down - January 1, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
-   "id": "8155691",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01dcc9e75c8e4f34f76a55388358c6e982000000000000000000000000000000",
-   "token": "842412691345169481874274300736366361672795617917788573683714056988552855552",
-   "event_id": "1645760",
-   "game_ts": null,
-   "placed_ts": 1798801556.1387277,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798801463,
-   "end_ts": 1798808400,
-   "q": "XRP Up or Down - January 1, 4:00AM-8:00AM ET",
-   "touched": null
-  },
-  {
    "id": "8170246",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15300,7 +15161,11 @@
    "ts": 1798801463,
    "end_ts": 1798853400,
    "q": "Zaccharie Risacher: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "1185736",
@@ -15318,7 +15183,11 @@
    "ts": 1798801463,
    "end_ts": 1798865940,
    "q": "Will Hyperliquid HIP-3 open interest hit $6B in 2026?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8091533",
@@ -15336,7 +15205,11 @@
    "ts": 1798801463,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be at least 38.0 on January 1, 2027?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 24.3,
+   "vol_cons": 17.54,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8034625",
@@ -15354,7 +15227,11 @@
    "ts": 1798801463,
    "end_ts": 1798893000,
    "q": "Brighton & Hove Albion FC vs. Manchester United FC: Manchester United FC O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8035063",
@@ -15372,7 +15249,11 @@
    "ts": 1798801463,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: Club Atlético de Madrid 1st Half O/U",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036525",
@@ -15390,7 +15271,11 @@
    "ts": 1798801463,
    "end_ts": 1798898400,
    "q": "ACF Fiorentina vs. SS Lazio: SS Lazio 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8038793",
@@ -15408,7 +15293,11 @@
    "ts": 1798801463,
    "end_ts": 1798902000,
    "q": "1st Half Spread: Crystal Palace FC (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 36.94,
+   "vol_cons": 36.94,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039686",
@@ -15426,7 +15315,11 @@
    "ts": 1798801463,
    "end_ts": 1798909200,
    "q": "Spread: Frosinone Calcio (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039688",
@@ -15444,7 +15337,11 @@
    "ts": 1798801463,
    "end_ts": 1798909200,
    "q": "Spread: Frosinone Calcio (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039693",
@@ -15462,7 +15359,11 @@
    "ts": 1798801463,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039701",
@@ -15480,7 +15381,11 @@
    "ts": 1798801463,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8040145",
@@ -15498,7 +15403,11 @@
    "ts": 1798801463,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: Neither team to score first?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057911",
@@ -15516,7 +15425,11 @@
    "ts": 1798801463,
    "end_ts": 1798907400,
    "q": "SS Monopoli vs. Altamura Societa' Sportiva SRL: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057918",
@@ -15534,7 +15447,11 @@
    "ts": 1798801463,
    "end_ts": 1798907400,
    "q": "SS Monopoli vs. Altamura Societa' Sportiva SRL: 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057948",
@@ -15552,7 +15469,11 @@
    "ts": 1798801463,
    "end_ts": 1798907400,
    "q": "ASD Pineto Calcio vs. Latina Calcio: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131192",
@@ -15570,7 +15491,11 @@
    "ts": 1798801463,
    "end_ts": 1798907400,
    "q": "Al Qadisiyah Saudi Club vs. Al Khaleej Saudi Club: O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8156755",
@@ -22918,6 +22843,132 @@
    "ts": 1798844745,
    "end_ts": 1798945200,
    "q": "Colorado Avalanche vs. Vegas Golden Knights: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "8164399",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01705023496a984ab5e5c71b83bc429161000000000000000000000000000000",
+   "token": "650752810875969914784098872017575519379615404413974687219288242537487138817",
+   "event_id": "1648039",
+   "game_ts": null,
+   "placed_ts": 1798847538.8644254,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798851600,
+   "q": "BNB Up or Down - January 1, 4:00PM-8:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8165609",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01999dde9cf8a6652d485bf1f650aa8d76000000000000000000000000000000",
+   "token": "723730025309971586418015936608482987227115028109568172244508929683911344129",
+   "event_id": "1648397",
+   "game_ts": null,
+   "placed_ts": 1798847538.864491,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798848000,
+   "q": "Ethereum Up or Down - January 1, 6:00PM-7:00PM ET",
+   "touched": null
+  },
+  {
+   "id": "8057184",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01aac33a54b260780f6524a0fccb385436000000000000000000000000000000",
+   "token": "754024262729735051719683576757734993988599144245159918000907407329798914049",
+   "event_id": "1621472",
+   "game_ts": null,
+   "placed_ts": 1798847538.9120297,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798909200,
+   "q": "Will the price of Bitcoin be above $50,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8174336",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02daa8c26fcc2b41b35ddf8e859faf7479000600000000000000000000000100",
+   "token": "1290963092677789420915020050135772385723840688869987762540002419041508524289",
+   "event_id": "1651070",
+   "game_ts": null,
+   "placed_ts": 1798847538.9250226,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798902000,
+   "q": "Will the US national average gas price be between $3.3100 and $3.3199 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8041769",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014485a413874d764da632ca91dca2bc28000000000000000000000000000000",
+   "token": "573380804740166877817186658083853563070424644598678546794294373822958141441",
+   "event_id": "1617587",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798847538.9308715,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798920000,
+   "q": "Toulouse FC vs. Angers SCO: Toulouse FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8042068",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ec27aabe61c1871b090498f09f0d7b99000000000000000000000000000000",
+   "token": "869562527218973227406540223183906814644346332454680575335365013339694432257",
+   "event_id": "1617667",
+   "game_ts": 1798919100.0,
+   "placed_ts": 1798847538.931764,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798919100,
+   "q": "AC Monza vs. AC Milan: AC Monza O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8176254",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x01eadf26eb692fcba506cdd32c77367d70000000000000000000000000000000",
+   "token": "867295200446375810071518833874739160101671697564237363985026953096632205312",
+   "event_id": "1633766",
+   "game_ts": 1798945200.0,
+   "placed_ts": 1798847538.9579382,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798847438,
+   "end_ts": 1798945200,
+   "q": "Vancouver Canucks vs. Utah: O/U 2.5",
    "touched": null
   }
  ],
