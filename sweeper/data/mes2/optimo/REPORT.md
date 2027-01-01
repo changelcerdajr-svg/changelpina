@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.3 de 28 | corridas: 551
-- Dias efectivos (con datos para ver llenados): 16.6 de 21.3
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.3 de 28 | corridas: 552
+- Dias efectivos (con datos para ver llenados): 16.7 de 21.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 241 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 159 corridas
-- Capital inicial: $1,000.00 | valor actual: $973.25 | P&L: $-26.75 (-2.67%)
-- Efectivo libre: $242.84 | en ordenes abiertas: $485.13 (11) | en posiciones: $247.31 (6)
+- Escaner: 242 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 160 corridas
+- Capital inicial: $1,000.00 | valor actual: $975.95 | P&L: $-24.05 (-2.41%)
+- Efectivo libre: $242.84 | en ordenes abiertas: $436.47 (10) | en posiciones: $295.97 (7)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 843 colocadas, 144 llenadas, 314 tocadas sin llenarse (sorteo 30%), 374 expiradas, 0 sin dato
+- Ordenes virtuales: 843 colocadas, 145 llenadas, 314 tocadas sin llenarse (sorteo 30%), 374 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,30 +34,31 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 99.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
-| $44.42 | 98.8c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $48.29 | 97.3c | 93.0c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
+| $44.42 | 98.8c | 99.0c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $48.29 | 97.3c | 98.5c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
 | $48.56 | 99.0c | 98.5c | clima_cierre |  | Will a hurricane make landfall in Hawaii before 2027? |
+| $48.66 | 97.4c | 97.4c | cripto_cierre |  | Solana Up or Down - January 1, 2:00AM-2:05AM ET |
 | $48.75 | 98.8c | 99.0c | deportes_ganador |  | Michigan Wolverines vs. Purdue Boilermakers (W) |
-| $6.96 | 98.2c | 98.6c | deportes_ganador |  | Rider Broncs vs. Fairfield Stags (W) |
+| $6.96 | 98.2c | 99.0c | deportes_ganador |  | Rider Broncs vs. Fairfield Stags (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 10560 | sin dato: 0 | abiertas: 2004 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 11313 | sin dato: 0 | abiertas: 1262 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4901 | 54 | 99.03c | 99.29% | +0.26 pts | +0.02 a +0.50 | 35 |
-| clima_cierre | tocadas | 2726 | 52 | 98.79c | 98.86% | +0.07 pts | -0.31 a +0.45 | 31 |
-| cripto_cierre | todas | 3463 | 233 | 98.84c | 99.48% | +0.64 pts | +0.25 a +1.03 | 18 |
-| cripto_cierre | tocadas | 2273 | 160 | 98.68c | 99.21% | +0.53 pts | -0.07 a +1.12 | 18 |
-| deportes_ganador | todas | 479 | 170 | 98.47c | 99.58% | +1.11 pts | +0.53 a +1.70 | 2 |
-| deportes_ganador | tocadas | 335 | 150 | 98.29c | 99.70% | +1.41 pts | +0.82 a +2.01 | 1 |
-| otros_cierre | todas | 1717 | 82 | 98.89c | 99.71% | +0.82 pts | +0.20 a +1.45 | 5 |
-| otros_cierre | tocadas | 1156 | 77 | 98.68c | 99.57% | +0.89 pts | +0.01 a +1.76 | 5 |
-| TOTAL | todas | 10560 | 539 | 98.92c | 99.43% | +0.51 pts | +0.31 a +0.72 | 60 |
-| TOTAL | tocadas | 6490 | 439 | 98.71c | 99.15% | +0.45 pts | +0.13 a +0.77 | 55 |
+| clima_cierre | todas | 4936 | 54 | 99.03c | 99.29% | +0.26 pts | +0.03 a +0.50 | 35 |
+| clima_cierre | tocadas | 2748 | 52 | 98.79c | 98.87% | +0.08 pts | -0.30 a +0.46 | 31 |
+| cripto_cierre | todas | 3718 | 233 | 98.88c | 99.52% | +0.63 pts | +0.27 a +0.99 | 18 |
+| cripto_cierre | tocadas | 2306 | 160 | 98.69c | 99.22% | +0.53 pts | -0.06 a +1.12 | 18 |
+| deportes_ganador | todas | 538 | 170 | 98.57c | 99.63% | +1.06 pts | +0.53 a +1.59 | 2 |
+| deportes_ganador | tocadas | 355 | 150 | 98.34c | 99.72% | +1.38 pts | +0.81 a +1.94 | 1 |
+| otros_cierre | todas | 2121 | 82 | 98.97c | 99.76% | +0.79 pts | +0.23 a +1.35 | 5 |
+| otros_cierre | tocadas | 1246 | 77 | 98.71c | 99.60% | +0.89 pts | +0.09 a +1.69 | 5 |
+| TOTAL | todas | 11313 | 539 | 98.95c | 99.47% | +0.52 pts | +0.33 a +0.71 | 60 |
+| TOTAL | tocadas | 6655 | 439 | 98.71c | 99.17% | +0.46 pts | +0.15 a +0.76 | 55 |
 
 Peores casos del registro sombra:
 
