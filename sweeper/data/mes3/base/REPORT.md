@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.4 de 28 | corridas: 174
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.4 de 28 | corridas: 175
 - Dias efectivos (con datos para ver llenados): 6.4 de 6.4
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 277 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 174 corridas
-- Capital inicial: $1,000.00 | valor actual: $986.87 | P&L: $-13.13 (-1.31%)
-- Efectivo libre: $394.84 | en ordenes abiertas: $547.81 (12) | en posiciones: $44.22 (1)
+- Escaner: 281 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 175 corridas
+- Capital inicial: $1,000.00 | valor actual: $986.99 | P&L: $-13.01 (-1.30%)
+- Efectivo libre: $394.74 | en ordenes abiertas: $547.91 (12) | en posiciones: $44.22 (1)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 200 colocadas, 36 llenadas, 2 que solo se habrian llenado en la lectura optimista, 152 expiradas, 0 sin dato
+- Ordenes virtuales: 201 colocadas, 36 llenadas, 2 que solo se habrian llenado en la lectura optimista, 153 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,29 +30,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $44.22 | 97.2c | 97.2c | deportes_previo |  | Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5 |
+| $44.22 | 97.2c | 97.5c | deportes_previo |  | Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 4813 | sin dato: 0 | abiertas: 913 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4861 | sin dato: 0 | abiertas: 884 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1536 | 511 | 99.12c | 99.28% | +0.17 pts | -0.31 a +0.64 | 11 |
+| cripto_cierre | todas | 1538 | 513 | 99.12c | 99.28% | +0.17 pts | -0.31 a +0.64 | 11 |
 | cripto_cierre | optimista | 285 | 113 | 98.64c | 96.14% | -2.50 pts | -5.10 a +0.10 | 11 |
 | cripto_cierre | conservadora | 246 | 106 | 98.53c | 95.53% | -3.00 pts | -6.01 a +0.00 | 11 |
-| deportes_previo | todas | 1465 | 499 | 98.20c | 98.29% | +0.09 pts | -0.78 a +0.96 | 26 |
+| deportes_previo | todas | 1475 | 500 | 98.21c | 98.30% | +0.10 pts | -0.77 a +0.96 | 26 |
 | deportes_previo | optimista | 65 | 57 | 98.15c | 98.46% | +0.31 pts | -2.71 a +3.33 | 1 |
 | deportes_previo | conservadora | 61 | 55 | 98.09c | 98.36% | +0.27 pts | -2.95 a +3.49 | 1 |
-| otros_cierre | todas | 1757 | 688 | 99.05c | 99.66% | +0.61 pts | +0.30 a +0.92 | 6 |
+| otros_cierre | todas | 1793 | 693 | 99.05c | 99.67% | +0.61 pts | +0.31 a +0.91 | 6 |
 | otros_cierre | optimista | 109 | 76 | 98.91c | 95.41% | -3.50 pts | -7.96 a +0.96 | 5 |
 | otros_cierre | conservadora | 88 | 63 | 98.74c | 94.32% | -4.42 pts | -9.88 a +1.04 | 5 |
 | post_fin_95_97 | todas | 55 | 38 | 95.96c | 98.18% | +2.22 pts | -1.34 a +5.78 | 1 |
 | post_fin_95_97 | optimista | 15 | 14 | 96.12c | 93.33% | -2.79 pts | -16.05 a +10.48 | 1 |
 | post_fin_95_97 | conservadora | 14 | 13 | 96.16c | 92.86% | -3.31 pts | -17.53 a +10.92 | 1 |
-| TOTAL | todas | 4813 | 1732 | 98.78c | 99.11% | +0.33 pts | -0.00 a +0.66 | 44 |
+| TOTAL | todas | 4861 | 1740 | 98.78c | 99.11% | +0.33 pts | +0.01 a +0.66 | 44 |
 | TOTAL | optimista | 474 | 259 | 98.56c | 96.20% | -2.35 pts | -4.31 a -0.40 | 18 |
 | TOTAL | conservadora | 409 | 236 | 98.43c | 95.60% | -2.83 pts | -5.09 a -0.57 | 18 |
 
