@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.7 de 28 | corridas: 561
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.7 de 28 | corridas: 562
 - Dias efectivos (con datos para ver llenados): 17.0 de 21.7
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 258 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 169 corridas
-- Capital inicial: $1,000.00 | valor actual: $977.21 | P&L: $-22.79 (-2.28%)
-- Efectivo libre: $290.52 | en ordenes abiertas: $438.75 (10) | en posiciones: $247.31 (6)
+- Escaner: 261 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 170 corridas
+- Capital inicial: $1,000.00 | valor actual: $976.88 | P&L: $-23.12 (-2.31%)
+- Efectivo libre: $339.03 | en ordenes abiertas: $390.24 (9) | en posiciones: $247.31 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 850 colocadas, 145 llenadas, 315 tocadas sin llenarse (sorteo 30%), 380 expiradas, 0 sin dato
+- Ordenes virtuales: 852 colocadas, 145 llenadas, 316 tocadas sin llenarse (sorteo 30%), 382 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -37,27 +37,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | $44.42 | 98.8c | 99.1c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $48.29 | 97.3c | 98.5c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
 | $48.56 | 99.0c | 98.5c | clima_cierre |  | Will a hurricane make landfall in Hawaii before 2027? |
-| $48.75 | 98.8c | 98.9c | deportes_ganador |  | Michigan Wolverines vs. Purdue Boilermakers (W) |
-| $6.96 | 98.2c | 98.9c | deportes_ganador |  | Rider Broncs vs. Fairfield Stags (W) |
+| $48.75 | 98.8c | 98.2c | deportes_ganador |  | Michigan Wolverines vs. Purdue Boilermakers (W) |
+| $6.96 | 98.2c | 98.7c | deportes_ganador |  | Rider Broncs vs. Fairfield Stags (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 11862 | sin dato: 0 | abiertas: 923 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 11919 | sin dato: 0 | abiertas: 937 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4991 | 55 | 99.03c | 99.26% | +0.23 pts | -0.01 a +0.47 | 37 |
-| clima_cierre | tocadas | 2779 | 53 | 98.79c | 98.81% | +0.02 pts | -0.38 a +0.42 | 33 |
-| cripto_cierre | todas | 3807 | 237 | 98.89c | 99.53% | +0.63 pts | +0.28 a +0.99 | 18 |
-| cripto_cierre | tocadas | 2328 | 162 | 98.69c | 99.23% | +0.54 pts | -0.05 a +1.12 | 18 |
+| clima_cierre | todas | 5039 | 55 | 99.03c | 99.25% | +0.22 pts | -0.03 a +0.47 | 38 |
+| clima_cierre | tocadas | 2802 | 53 | 98.79c | 98.79% | -0.01 pts | -0.42 a +0.41 | 34 |
+| cripto_cierre | todas | 3811 | 237 | 98.89c | 99.53% | +0.64 pts | +0.28 a +0.99 | 18 |
+| cripto_cierre | tocadas | 2331 | 162 | 98.69c | 99.23% | +0.54 pts | -0.04 a +1.12 | 18 |
 | deportes_ganador | todas | 563 | 170 | 98.60c | 99.64% | +1.04 pts | +0.53 a +1.56 | 2 |
 | deportes_ganador | tocadas | 368 | 150 | 98.37c | 99.73% | +1.36 pts | +0.80 a +1.91 | 1 |
-| otros_cierre | todas | 2501 | 83 | 99.01c | 99.76% | +0.75 pts | +0.22 a +1.28 | 6 |
-| otros_cierre | tocadas | 1382 | 78 | 98.72c | 99.64% | +0.91 pts | +0.21 a +1.62 | 5 |
-| TOTAL | todas | 11862 | 545 | 98.96c | 99.47% | +0.51 pts | +0.33 a +0.69 | 63 |
-| TOTAL | tocadas | 6857 | 443 | 98.72c | 99.17% | +0.45 pts | +0.15 a +0.74 | 57 |
+| otros_cierre | todas | 2506 | 84 | 99.01c | 99.76% | +0.75 pts | +0.22 a +1.28 | 6 |
+| otros_cierre | tocadas | 1384 | 79 | 98.72c | 99.64% | +0.91 pts | +0.21 a +1.62 | 5 |
+| TOTAL | todas | 11919 | 546 | 98.96c | 99.46% | +0.50 pts | +0.32 a +0.69 | 64 |
+| TOTAL | tocadas | 6885 | 444 | 98.72c | 99.16% | +0.44 pts | +0.14 a +0.74 | 58 |
 
 Peores casos del registro sombra:
 
