@@ -2,8 +2,8 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:14:38Z | dias corridos: 21.1 de 28 | corridas: 547
-- Dias efectivos (con datos para ver llenados): 16.5 de 21.1
+- Inicio: 2026-12-11T00:14:38Z | dias corridos: 21.2 de 28 | corridas: 548
+- Dias efectivos (con datos para ver llenados): 16.5 de 21.2
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Capital inicial: $1,000.00 | valor actual: $653.95 | P&L: $-346.05 (-34.60%)
 - Efectivo libre: $618.31 | en ordenes abiertas: $0.00 (0) | en posiciones: $35.82 (1)
@@ -42,7 +42,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 14438 | sin dato: 0 | abiertas: 12 | abiertas mas de 7 dias despues de su fecha de fin: 12
+- Resueltas: 14440 | sin dato: 0 | abiertas: 10 | abiertas mas de 7 dias despues de su fecha de fin: 10
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -54,12 +54,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | tocadas | 1931 | 116 | 98.77c | 98.96% | +0.19 pts | -0.52 a +0.90 | 20 |
 | deportes_previo | todas | 6810 | 244 | 97.90c | 97.28% | -0.61 pts | -1.13 a -0.10 | 189 |
 | deportes_previo | tocadas | 6634 | 241 | 97.93c | 97.27% | -0.65 pts | -1.17 a -0.14 | 185 |
-| otros_cierre | todas | 1463 | 50 | 99.14c | 98.70% | -0.44 pts | -1.46 a +0.57 | 19 |
-| otros_cierre | tocadas | 1386 | 49 | 99.13c | 98.63% | -0.50 pts | -1.54 a +0.55 | 19 |
+| otros_cierre | todas | 1465 | 50 | 99.14c | 98.70% | -0.44 pts | -1.45 a +0.57 | 19 |
+| otros_cierre | tocadas | 1388 | 49 | 99.13c | 98.63% | -0.49 pts | -1.54 a +0.55 | 19 |
 | post_fin_90_97 | todas | 57 | 18 | 94.01c | 96.49% | +2.48 pts | -2.09 a +7.06 | 2 |
 | post_fin_90_97 | tocadas | 53 | 15 | 94.05c | 96.23% | +2.18 pts | -2.74 a +7.09 | 2 |
-| TOTAL | todas | 14438 | 461 | 98.40c | 98.10% | -0.30 pts | -0.59 a -0.01 | 278 |
-| TOTAL | tocadas | 13777 | 437 | 98.43c | 98.04% | -0.39 pts | -0.69 a -0.09 | 274 |
+| TOTAL | todas | 14440 | 461 | 98.40c | 98.10% | -0.30 pts | -0.59 a -0.01 | 278 |
+| TOTAL | tocadas | 13779 | 437 | 98.43c | 98.04% | -0.39 pts | -0.69 a -0.09 | 274 |
 
 Peores casos del registro sombra:
 
