@@ -307,7 +307,10 @@
    "ts": 1798764513.148974,
    "end_ts": 1798790400.0,
    "hours": 7.19,
-   "liq": 3878
+   "liq": 3878,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   },
   {
    "oid": "8157379-1798764513",
@@ -332,7 +335,10 @@
    "ts": 1798764513.148974,
    "end_ts": 1798806600.0,
    "hours": 11.69,
-   "liq": 14621
+   "liq": 14621,
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "t_opt": null
   }
  ],
  "positions": [
@@ -364,7 +370,7 @@
    "vol_cons": 77.78,
    "t_opt": 1798740013,
    "fill_ts": 1798740013,
-   "mark": 0.996,
+   "mark": 0.9965,
    "stuck": false,
    "disputed": false
   },
@@ -396,7 +402,7 @@
    "vol_cons": 106.7,
    "t_opt": 1798743565,
    "fill_ts": 1798743565,
-   "mark": 0.003,
+   "mark": 0.0015,
    "stuck": false,
    "disputed": false
   },
@@ -4432,6 +4438,26 @@
    "placed": 2,
    "shadow_open": 2678,
    "shadow_closed": 6
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-01T01:03:40Z",
+   "equity": 982.62,
+   "cash": 321.46,
+   "orders": 12,
+   "positions": 3,
+   "closed": 27,
+   "scanned": 12725,
+   "candidates": 1046,
+   "placed": 0,
+   "shadow_open": 2685,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -6219,28 +6245,6 @@
    "ts": 1798671788,
    "end_ts": 1798756200,
    "q": "Will Steve Ballmer be 3rd richest person on December 31?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "2859503",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x94e9c8fdb3f40e0a92ac28ce63459cda5a755709bb62fb3442948cf7c2fbf671",
-   "token": "6237386819428750235511557154093150991879160039847931747938354455286350107208",
-   "event_id": "684330",
-   "game_ts": null,
-   "placed_ts": 1798671846.4641063,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798671788,
-   "end_ts": 1798757940,
-   "q": "Le Pen endorses non-Bardella PM by December 31, 2026?",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -46023,7 +46027,11 @@
    "ts": 1798733099,
    "end_ts": 1798765200,
    "q": "Spread: Pelicans (-14.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8156809",
@@ -46041,7 +46049,11 @@
    "ts": 1798733099,
    "end_ts": 1798765200,
    "q": "Bennett Stirtz: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "1038928",
@@ -49433,7 +49445,11 @@
    "ts": 1798736801,
    "end_ts": 1798765200,
    "q": "Spread: Wichita State Shockers (-28.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8156487",
@@ -49451,7 +49467,11 @@
    "ts": 1798736801,
    "end_ts": 1798765200,
    "q": "Walker Kessler: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8157343",
@@ -49469,7 +49489,11 @@
    "ts": 1798736801,
    "end_ts": 1798765200,
    "q": "Klay Thompson: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "566760",
@@ -59153,6 +59177,150 @@
    "ts": 1798764513,
    "end_ts": 1798847940,
    "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 song this week?",
+   "touched": null
+  },
+  {
+   "id": "8150074",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01f85ccf0b43e9d47577874d3651e33b40000000000000000000000000000000",
+   "token": "891131463207543694040283146008058558416759142613628775100880233213506617344",
+   "event_id": "1644339",
+   "game_ts": null,
+   "placed_ts": 1798765420.6210854,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798765500,
+   "q": "BNB Up or Down - December 31, 8:00PM-8:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8150079",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x0194de9ea41dc116ac76374defe580cf28000000000000000000000000000000",
+   "token": "715342678814484207165038364309343446779831255986682640390998261459721388032",
+   "event_id": "1644343",
+   "game_ts": null,
+   "placed_ts": 1798765420.6211476,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798765500,
+   "q": "XRP Up or Down - December 31, 8:00PM-8:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8150082",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x018842c11c7ae2e6389adacb8c187de370000000000000000000000000000000",
+   "token": "693064770921018263317351502643009668331107306592734902174241146725032001536",
+   "event_id": "1644346",
+   "game_ts": null,
+   "placed_ts": 1798765420.6211882,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798765500,
+   "q": "Dogecoin Up or Down - December 31, 8:00PM-8:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "718204",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x24947f7def6c5367f76b0eb0c86a138b1f11329f04d40a16e4e410d2377dab82",
+   "token": "5742531546260445790242003076018948306369004964339252403688815504905286487067",
+   "event_id": "79144",
+   "game_ts": null,
+   "placed_ts": 1798765420.6300445,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798779540,
+   "q": "Will Spark launch a token by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "2698005",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0xa4df669312f1eac65589c169abf96db9cdecf88d81200b2530836ee7c5e99c79",
+   "token": "81686033116216250237166155520918393051730730731062161165666955175697042047538",
+   "event_id": "638083",
+   "game_ts": null,
+   "placed_ts": 1798765420.634,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798779540,
+   "q": "Will OnRe launch a token by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "5636007",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xcb8acb36196b407400676911bfea3067be03079aecc5d813309523b4e6edbd6a",
+   "token": "50655488606512535546304014175774474774774977176853593450701287430055828634887",
+   "event_id": "1179500",
+   "game_ts": null,
+   "placed_ts": 1798765420.6367745,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798779540,
+   "q": "Next Muse Wonder (1.1+) released by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "5746294",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x2d46cd6929336101d550144c2403b13a66578768dc6fcd5ca4bddc2802efa5f0",
+   "token": "77750506765041837252194860776882008173043507358397427559502688280224621423049",
+   "event_id": "1195328",
+   "game_ts": null,
+   "placed_ts": 1798765420.6369991,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798779540,
+   "q": "Will N1 launch a token by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8140629",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02c2032d381823970bde06df1fec731029008000000000000000000000000300",
+   "token": "1247415952077598281903987060978087317605581937642747565375116277308597469953",
+   "event_id": "1641865",
+   "game_ts": null,
+   "placed_ts": 1798765420.689186,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798765364,
+   "end_ts": 1798847940,
+   "q": "Will \"Nicole Kidman - ADÉLA\" be the #1 song this week?",
    "touched": null
   }
  ],

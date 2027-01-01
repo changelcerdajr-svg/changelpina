@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.5 de 28 | corridas: 150
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 5.5 de 28 | corridas: 151
 - Dias efectivos (con datos para ver llenados): 5.5 de 5.5
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 226 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 150 corridas
-- Capital inicial: $1,000.00 | valor actual: $982.68 | P&L: $-17.32 (-1.73%)
+- Escaner: 228 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 151 corridas
+- Capital inicial: $1,000.00 | valor actual: $982.62 | P&L: $-17.38 (-1.74%)
 - Efectivo libre: $321.46 | en ordenes abiertas: $563.12 (12) | en posiciones: $147.05 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 172 colocadas, 30 llenadas, 2 que solo se habrian llenado en la lectura optimista, 130 expiradas, 0 sin dato
@@ -29,13 +29,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $51.48 | 95.3c | 99.6c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
-| $51.48 | 96.9c | 0.3c | post_fin_95_97 |  | Will the highest temperature in New York City be between 48°F and 49°F on Decemb |
+| $51.48 | 95.3c | 99.7c | post_fin_95_97 |  | Will the highest temperature in Seattle be between 50°F and 51°F on December 31? |
+| $51.48 | 96.9c | 0.1c | post_fin_95_97 |  | Will the highest temperature in New York City be between 48°F and 49°F on Decemb |
 | $44.10 | 98.4c | 98.5c | deportes_previo |  | Spread: Adelaide United FC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 2348 | sin dato: 0 | abiertas: 2678 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 2349 | sin dato: 0 | abiertas: 2685 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -47,13 +47,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | deportes_previo | todas | 1058 | 382 | 98.07c | 97.92% | -0.15 pts | -1.28 a +0.99 | 22 |
 | deportes_previo | optimista | 53 | 46 | 98.03c | 98.11% | +0.08 pts | -3.63 a +3.79 | 1 |
 | deportes_previo | conservadora | 50 | 45 | 97.98c | 98.00% | +0.02 pts | -3.91 a +3.95 | 1 |
-| otros_cierre | todas | 409 | 138 | 98.84c | 100.00% | +1.16 pts | +1.07 a +1.25 | 0 |
+| otros_cierre | todas | 410 | 139 | 98.84c | 100.00% | +1.16 pts | +1.07 a +1.25 | 0 |
 | otros_cierre | optimista | 29 | 19 | 98.73c | 100.00% | +1.27 pts | +0.96 a +1.58 | 0 |
 | otros_cierre | conservadora | 26 | 16 | 98.65c | 100.00% | +1.35 pts | +1.03 a +1.68 | 0 |
 | post_fin_95_97 | todas | 42 | 30 | 96.00c | 100.00% | +4.00 pts | +3.76 a +4.24 | 0 |
 | post_fin_95_97 | optimista | 12 | 11 | 96.10c | 100.00% | +3.90 pts | +3.48 a +4.32 | 0 |
 | post_fin_95_97 | conservadora | 11 | 10 | 96.15c | 100.00% | +3.85 pts | +3.41 a +4.28 | 0 |
-| TOTAL | todas | 2348 | 805 | 98.48c | 98.81% | +0.33 pts | -0.24 a +0.89 | 28 |
+| TOTAL | todas | 2349 | 806 | 98.48c | 98.81% | +0.33 pts | -0.24 a +0.89 | 28 |
 | TOTAL | optimista | 296 | 158 | 98.38c | 97.64% | -0.75 pts | -2.68 a +1.19 | 7 |
 | TOTAL | conservadora | 266 | 152 | 98.29c | 97.37% | -0.93 pts | -3.08 a +1.23 | 7 |
 

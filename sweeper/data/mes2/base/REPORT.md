@@ -2,12 +2,12 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.0 de 28 | corridas: 544
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.0 de 28 | corridas: 545
 - Dias efectivos (con datos para ver llenados): 16.4 de 21.0
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 224 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 152 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,057.44 | P&L: $+57.44 (+5.74%)
+- Escaner: 226 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 153 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,057.07 | P&L: $+57.07 (+5.71%)
 - Efectivo libre: $424.99 | en ordenes abiertas: $367.08 (7) | en posiciones: $266.08 (5)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 793 colocadas, 148 llenadas, 363 tocadas sin llenarse (sorteo 30%), 275 expiradas, 0 sin dato
@@ -34,13 +34,13 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 97.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 98.9c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 98.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $52.38 | 97.4c | 97.4c | deportes_previo |  | Spread: Eastern Illinois Panthers (-17.5) |
-| $52.81 | 99.3c | 99.5c | deportes_previo |  | Cornell Big Red vs. Gonzaga Bulldogs |
+| $52.81 | 99.3c | 99.2c | deportes_previo |  | Cornell Big Red vs. Gonzaga Bulldogs |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8205 | sin dato: 0 | abiertas: 2712 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 8205 | sin dato: 0 | abiertas: 2718 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 

@@ -363,7 +363,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.9885,
+   "mark": 0.984,
    "stuck": false,
    "disputed": false
   },
@@ -479,7 +479,7 @@
    "hours": 17.95,
    "liq": 1789,
    "fill_ts": 1798761778.895455,
-   "mark": 0.9905,
+   "mark": 0.9915,
    "stuck": false,
    "disputed": false
   }
@@ -12826,6 +12826,26 @@
    "placed": 1,
    "shadow_open": 2756,
    "shadow_closed": 13
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-01T01:02:44Z",
+   "equity": 972.66,
+   "cash": 196.69,
+   "orders": 11,
+   "positions": 7,
+   "closed": 136,
+   "scanned": 12545,
+   "candidates": 1000,
+   "placed": 0,
+   "shadow_open": 2758,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
@@ -14326,24 +14346,6 @@
    "end_ts": 1798718400,
    "q": "Will the highest temperature in Hong Kong be 20°C on December 31?",
    "touched": 0
-  },
-  {
-   "id": "8107763",
-   "rule": "clima_cierre",
-   "cat": "clima",
-   "side": 1,
-   "condition_id": "0x0261f2b9f385124b762a504baf447dc2c5000b00000000000000000000000900",
-   "token": "1077685098301722096576307110706977260807205638755487304190984179207708346625",
-   "event_id": "1634761",
-   "game_ts": null,
-   "placed_ts": 1798635767.2320876,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798635717,
-   "end_ts": 1798718400,
-   "q": "Will the lowest temperature in London be 7°C on December 31?",
-   "touched": 1
   },
   {
    "id": "8107836",
@@ -62367,6 +62369,60 @@
    "ts": 1798764418,
    "end_ts": 1798847940,
    "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #1 song this week?",
+   "touched": null
+  },
+  {
+   "id": "718204",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x24947f7def6c5367f76b0eb0c86a138b1f11329f04d40a16e4e410d2377dab82",
+   "token": "5742531546260445790242003076018948306369004964339252403688815504905286487067",
+   "event_id": "79144",
+   "game_ts": null,
+   "placed_ts": 1798765364.4282389,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798765312,
+   "end_ts": 1798779540,
+   "q": "Will Spark launch a token by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "5636007",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0xcb8acb36196b407400676911bfea3067be03079aecc5d813309523b4e6edbd6a",
+   "token": "50655488606512535546304014175774474774774977176853593450701287430055828634887",
+   "event_id": "1179500",
+   "game_ts": null,
+   "placed_ts": 1798765364.4356546,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798765312,
+   "end_ts": 1798779540,
+   "q": "Next Muse Wonder (1.1+) released by December 31, 2026?",
+   "touched": null
+  },
+  {
+   "id": "8140626",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02c2032d381823970bde06df1fec731029008000000000000000000000000000",
+   "token": "1247415952077598281903987060978087317605581937642747565375116277308597469185",
+   "event_id": "1641865",
+   "game_ts": null,
+   "placed_ts": 1798765364.4925818,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798765312,
+   "end_ts": 1798847940,
+   "q": "Will \"BbY WOW - KAROL G, Judeline, rusowsky\" be the #1 song this week?",
    "touched": null
   }
  ],
