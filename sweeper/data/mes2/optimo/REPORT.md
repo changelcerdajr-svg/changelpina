@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.2 de 28 | corridas: 550
-- Dias efectivos (con datos para ver llenados): 16.6 de 21.2
+- Inicio: 2026-12-11T00:16:26Z | dias corridos: 21.3 de 28 | corridas: 551
+- Dias efectivos (con datos para ver llenados): 16.6 de 21.3
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:51:36Z
-- Escaner: 239 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 158 corridas
-- Capital inicial: $1,000.00 | valor actual: $975.55 | P&L: $-24.45 (-2.44%)
-- Efectivo libre: $242.43 | en ordenes abiertas: $485.54 (11) | en posiciones: $247.31 (6)
+- Escaner: 241 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 159 corridas
+- Capital inicial: $1,000.00 | valor actual: $973.25 | P&L: $-26.75 (-2.67%)
+- Efectivo libre: $242.84 | en ordenes abiertas: $485.13 (11) | en posiciones: $247.31 (6)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 840 colocadas, 144 llenadas, 314 tocadas sin llenarse (sorteo 30%), 371 expiradas, 0 sin dato
+- Ordenes virtuales: 843 colocadas, 144 llenadas, 314 tocadas sin llenarse (sorteo 30%), 374 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,30 +34,30 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $50.33 | 99.6c | 99.8c | otros_cierre |  | Will "The Angry Birds Movie 3" 5-Day Opening Weekend Box Office be between 10m a |
-| $44.42 | 98.8c | 99.3c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $48.29 | 97.3c | 97.5c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
+| $44.42 | 98.8c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $48.29 | 97.3c | 93.0c | clima_cierre |  | Will it snow in Cleveland on New Year's Eve 2026? |
 | $48.56 | 99.0c | 98.5c | clima_cierre |  | Will a hurricane make landfall in Hawaii before 2027? |
 | $48.75 | 98.8c | 99.0c | deportes_ganador |  | Michigan Wolverines vs. Purdue Boilermakers (W) |
-| $6.96 | 98.2c | 98.5c | deportes_ganador |  | Rider Broncs vs. Fairfield Stags (W) |
+| $6.96 | 98.2c | 98.6c | deportes_ganador |  | Rider Broncs vs. Fairfield Stags (W) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 10357 | sin dato: 0 | abiertas: 2198 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 10560 | sin dato: 0 | abiertas: 2004 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| clima_cierre | todas | 4883 | 54 | 99.03c | 99.30% | +0.28 pts | +0.04 a +0.51 | 34 |
-| clima_cierre | tocadas | 2715 | 51 | 98.79c | 98.90% | +0.11 pts | -0.27 a +0.48 | 30 |
-| cripto_cierre | todas | 3350 | 232 | 98.82c | 99.46% | +0.65 pts | +0.24 a +1.05 | 18 |
-| cripto_cierre | tocadas | 2256 | 158 | 98.68c | 99.20% | +0.53 pts | -0.07 a +1.13 | 18 |
-| deportes_ganador | todas | 477 | 169 | 98.47c | 99.58% | +1.11 pts | +0.53 a +1.70 | 2 |
-| deportes_ganador | tocadas | 334 | 149 | 98.29c | 99.70% | +1.41 pts | +0.81 a +2.01 | 1 |
-| otros_cierre | todas | 1647 | 82 | 98.88c | 99.70% | +0.82 pts | +0.18 a +1.45 | 5 |
-| otros_cierre | tocadas | 1111 | 77 | 98.68c | 99.55% | +0.87 pts | -0.03 a +1.78 | 5 |
-| TOTAL | todas | 10357 | 537 | 98.91c | 99.43% | +0.52 pts | +0.31 a +0.73 | 59 |
-| TOTAL | tocadas | 6416 | 435 | 98.70c | 99.16% | +0.45 pts | +0.14 a +0.77 | 54 |
+| clima_cierre | todas | 4901 | 54 | 99.03c | 99.29% | +0.26 pts | +0.02 a +0.50 | 35 |
+| clima_cierre | tocadas | 2726 | 52 | 98.79c | 98.86% | +0.07 pts | -0.31 a +0.45 | 31 |
+| cripto_cierre | todas | 3463 | 233 | 98.84c | 99.48% | +0.64 pts | +0.25 a +1.03 | 18 |
+| cripto_cierre | tocadas | 2273 | 160 | 98.68c | 99.21% | +0.53 pts | -0.07 a +1.12 | 18 |
+| deportes_ganador | todas | 479 | 170 | 98.47c | 99.58% | +1.11 pts | +0.53 a +1.70 | 2 |
+| deportes_ganador | tocadas | 335 | 150 | 98.29c | 99.70% | +1.41 pts | +0.82 a +2.01 | 1 |
+| otros_cierre | todas | 1717 | 82 | 98.89c | 99.71% | +0.82 pts | +0.20 a +1.45 | 5 |
+| otros_cierre | tocadas | 1156 | 77 | 98.68c | 99.57% | +0.89 pts | +0.01 a +1.76 | 5 |
+| TOTAL | todas | 10560 | 539 | 98.92c | 99.43% | +0.51 pts | +0.31 a +0.72 | 60 |
+| TOTAL | tocadas | 6490 | 439 | 98.71c | 99.15% | +0.45 pts | +0.13 a +0.77 | 55 |
 
 Peores casos del registro sombra:
 
@@ -65,12 +65,12 @@ Peores casos del registro sombra:
 - 99.5c -> pago 0.0 | cripto_cierre | Solana Up or Down - December 17, 5:00PM-5:05PM ET
 - 99.4c -> pago 0.0 | clima_cierre | Will the highest temperature in Lucknow be 17°C on December 17?
 - 99.3c -> pago 0.0 | clima_cierre | Will the highest temperature in Madrid be 18°C or higher on December 29?
+- 99.3c -> pago 0.0 | clima_cierre | Will the highest temperature in New York City be between 48°F and 49°F on December 31?
 - 99.2c -> pago 0.0 | clima_cierre | Will the highest temperature in Shanghai be 9°C on December 17?
 - 99.2c -> pago 0.0 | clima_cierre | Will the highest temperature in Guangzhou be 17°C on December 29?
 - 99.1c -> pago 0.0 | clima_cierre | Will the highest temperature in Paris be 11°C on December 25?
 - 98.9c -> pago 0.0 | clima_cierre | Will the highest temperature in Guangzhou be 10°C on December 20?
 - 98.9c -> pago 0.0 | clima_cierre | Will the highest temperature in Guangzhou be 11°C on December 21?
-- 98.9c -> pago 0.0 | clima_cierre | Will the highest temperature in New York City be between 52°F and 53°F on December 25?
 
 ## Veredicto
 

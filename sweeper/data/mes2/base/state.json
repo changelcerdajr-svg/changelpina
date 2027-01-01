@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 425.1356,
+ "cash": 425.0297,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "1038643-1798743047",
-   "id": "1038643",
-   "q": "Will Loopscale launch a token by December 31, 2026?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "127100",
-   "side": 1,
-   "condition_id": "0x2c7f9b2304dc04b86afce858b51b01b34a742c43994a162d4c6fa551d7a3e8ea",
-   "token": "35599189330093977824612035381070653225254173835491980357862370626138813957347",
-   "event_id": "127100",
-   "game_ts": null,
-   "placed_ts": 1798743138.7006633,
-   "px": 0.993,
-   "tick": 0.001,
-   "mid": 0.9935,
-   "bid": 0.99,
-   "ask": 0.997,
-   "shares": 53.2325,
-   "cost": 52.8599,
-   "ts": 1798743047.097183,
-   "end_ts": 1798779540.0,
-   "hours": 10.14,
-   "liq": 1421
-  },
   {
    "oid": "1356655-1798747269",
    "id": "1356655",
@@ -227,6 +202,31 @@
    "end_ts": 1798807800.0,
    "hours": 6.82,
    "liq": 3987
+  },
+  {
+   "oid": "8039242-1798786866",
+   "id": "8039242",
+   "q": "Will the price of Ethereum be above $1,200 on January 1?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1616871",
+   "side": 0,
+   "condition_id": "0x0108675c01e3ec08b22e8ba95b34e9ba95000000000000000000000000000000",
+   "token": "467160985489380236199757542458798120532865586412288834957182024343149871104",
+   "event_id": "1616871",
+   "game_ts": null,
+   "placed_ts": 1798786965.6447232,
+   "px": 0.998,
+   "tick": 0.001,
+   "mid": 0.9985,
+   "bid": 0.997,
+   "ask": 1,
+   "shares": 53.072,
+   "cost": 52.9658,
+   "ts": 1798786866.639308,
+   "end_ts": 1798822800.0,
+   "hours": 9.98,
+   "liq": 14461
   }
  ],
  "positions": [
@@ -309,7 +309,7 @@
    "hours": 1.98,
    "liq": 1271,
    "fill_ts": 1798671675.188006,
-   "mark": 0.993,
+   "mark": 0.9915,
    "stuck": false,
    "disputed": false
   }
@@ -13050,13 +13050,33 @@
    "placed": 1,
    "shadow_open": 2151,
    "shadow_closed": 120
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-01T07:02:45Z",
+   "equity": 1059.32,
+   "cash": 425.03,
+   "orders": 9,
+   "positions": 3,
+   "closed": 145,
+   "scanned": 11340,
+   "candidates": 301,
+   "placed": 1,
+   "shadow_open": 2099,
+   "shadow_closed": 74
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 799,
+  "placed": 800,
   "filled": 148,
-  "expired": 277,
+  "expired": 278,
   "touched_not_filled": 365
  },
  "shadow": [
@@ -14056,24 +14076,6 @@
    "end_ts": 1798747140,
    "q": "Will Trump pardon Richard Nixon by December 31?",
    "touched": 0
-  },
-  {
-   "id": "7875990",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0144789deac52081d64f4c48d44b6427c2000000000000000000000000000000",
-   "token": "573290915985607719998779531198923991279366596643342458146505807790556053505",
-   "event_id": "1575410",
-   "game_ts": 1798768800.0,
-   "placed_ts": 1798660951.459269,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798660884,
-   "end_ts": 1798768800,
-   "q": "Arkansas Razorbacks vs. Vanderbilt Commodores (W)",
-   "touched": 1
   },
   {
    "id": "7985553",
@@ -15172,42 +15174,6 @@
    "end_ts": 1798790400,
    "q": "Western Sydney Wanderers FC vs. Macarthur FC: O/U 7.5",
    "touched": 1
-  },
-  {
-   "id": "7927268",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0193d96954ae6fa00185e20648b01cfae8000000000000000000000000000000",
-   "token": "713539885775333810879930593766473224601724240688144966514730960646400114689",
-   "event_id": "1587738",
-   "game_ts": 1798776000.0,
-   "placed_ts": 1798686118.855479,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798686068,
-   "end_ts": 1798776000,
-   "q": "Auckland FC vs. Adelaide United FC: O/U 7.5",
-   "touched": 0
-  },
-  {
-   "id": "7927269",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d30eefc58ca6c670c7d41f1556abcb34000000000000000000000000000000",
-   "token": "825220667931996114370205321325853145702583121084315443401000025216063111169",
-   "event_id": "1587738",
-   "game_ts": 1798776000.0,
-   "placed_ts": 1798686118.855506,
-   "shares": 50.4541,
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798686068,
-   "end_ts": 1798776000,
-   "q": "Auckland FC vs. Adelaide United FC: O/U 8.5",
-   "touched": 0
   },
   {
    "id": "7985541",
@@ -36936,24 +36902,6 @@
    "touched": 0
   },
   {
-   "id": "7927255",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01b9aa4344c202e4ab33f0847413b2d339000000000000000000000000000000",
-   "token": "780354666003696038028098341248010013445399362352970835863117197709043302401",
-   "event_id": "1587738",
-   "game_ts": 1798776000.0,
-   "placed_ts": 1798718516.7486274,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798718470,
-   "end_ts": 1798776000,
-   "q": "Spread: Auckland FC (-3.5)",
-   "touched": 1
-  },
-  {
    "id": "2299985",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -37437,24 +37385,6 @@
    "ts": 1798722072,
    "end_ts": 1798830000,
    "q": "Rider Broncs vs. Fairfield Stags (W)",
-   "touched": 1
-  },
-  {
-   "id": "8147376",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d511541b744863855fc7caf25fe191c3000000000000000000000000000000",
-   "token": "828770870595745562268637591957829917013250988274862399981198515390486937601",
-   "event_id": "1575331",
-   "game_ts": 1798768800.0,
-   "placed_ts": 1798725746.055819,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798725671,
-   "end_ts": 1798768800,
-   "q": "Spread: UC Santa Barbara Gauchos (-30.5)",
    "touched": 1
   },
   {
@@ -44244,564 +44174,6 @@
    "touched": 0
   },
   {
-   "id": "7335816",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x8ea9fe92a9f0700376fcbda871c2a81ac74065cb653d338d7373854c0e938953",
-   "token": "93250096667318558822826305606412726512399054378936960948686867609475799862071",
-   "event_id": "1456661",
-   "game_ts": null,
-   "placed_ts": 1798740173.287284,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Microsoft Corporation (MSFT) hit (LOW) $390 in December?",
-   "touched": null
-  },
-  {
-   "id": "7335823",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x276f9c9cca093d0c3085f516098ee5208e097d92a1e1d3e274aed442d39054e4",
-   "token": "105378478514157060201675034594065410085011507137195431051734812557120721435507",
-   "event_id": "1456664",
-   "game_ts": null,
-   "placed_ts": 1798740173.2873387,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Amazon.com, Inc. (AMZN) hit (HIGH) $296 in December?",
-   "touched": null
-  },
-  {
-   "id": "7335854",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xa133a8471a31758660a4fd66b1d804f98fc8bb90f9d1352c931128a8184d7607",
-   "token": "14292504460640778753674044211502685147889405584438677092975544589341704850487",
-   "event_id": "1456666",
-   "game_ts": null,
-   "placed_ts": 1798740173.2873802,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in December?",
-   "touched": null
-  },
-  {
-   "id": "7335865",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x1dbd321c96e10f0536c14a1fe4e30443818039a3e117a135a0b1d79a9e533b88",
-   "token": "30484267797143466039790797080071089597928349335585138104668883876018010828708",
-   "event_id": "1456666",
-   "game_ts": null,
-   "placed_ts": 1798740173.287425,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Alphabet Inc. (GOOGL) hit (LOW) $210 in December?",
-   "touched": null
-  },
-  {
-   "id": "7335968",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x526dc318499060e3025d38102010355e372db41e0fa41eb198d853a886f22b10",
-   "token": "90842206377014006606755608273138820793002802905705527721355932583385036531738",
-   "event_id": "1456687",
-   "game_ts": null,
-   "placed_ts": 1798740173.2875466,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $36 in December?",
-   "touched": null
-  },
-  {
-   "id": "7335987",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xb9cc8d22351f9b8cfcfb184130f7a21a898f3cca358baf7f02c03b6e8391dcf8",
-   "token": "98085310161597093675190852127841675535040800519072231256201547506077395716968",
-   "event_id": "1456689",
-   "game_ts": null,
-   "placed_ts": 1798740173.287607,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $135 in December?",
-   "touched": null
-  },
-  {
-   "id": "7336011",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xcb5de467a27f78932c61eebaa2bc0d1b1ae4e2102d4d273e4b30ff751e7a2e12",
-   "token": "41245868417408661640356414971910163220903705183831880203880618430326476846968",
-   "event_id": "1456690",
-   "game_ts": null,
-   "placed_ts": 1798740173.2876515,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $45 in December?",
-   "touched": null
-  },
-  {
-   "id": "7336025",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x5308d50e8682501fb86afed6cc097fdec85e92e1a7d4781c79c59875b02955ac",
-   "token": "31400598748138666397468344524698944188485737082062658535285498110801241656509",
-   "event_id": "1456691",
-   "game_ts": null,
-   "placed_ts": 1798740173.2876885,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Micron Technology, Inc. (MU) hit (LOW) $420 in December?",
-   "touched": null
-  },
-  {
-   "id": "7351315",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x5f8088ae2c9ba35c0499c43362cb1fc565a1b1d0a5bb88a548c7b36d86ce1175",
-   "token": "18161254766739853322986097171165059186370021331536749649678542705719831489684",
-   "event_id": "1456699",
-   "game_ts": null,
-   "placed_ts": 1798740173.2879283,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $114 in December?",
-   "touched": null
-  },
-  {
-   "id": "7405321",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x1cc96a350977fac3351e026a03593b2f966359c08112fa1205a40353229bad00",
-   "token": "96665615433933208466016155201453248693377421458137266005765555833379581489848",
-   "event_id": "1470387",
-   "game_ts": null,
-   "placed_ts": 1798740173.288042,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will NVIDIA (NVDA) close above $190 end of December?",
-   "touched": null
-  },
-  {
-   "id": "7686883",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x25115598753eec976f300538be19cb79ca9c47f1aba7fa27dbc521b14a97325f",
-   "token": "61775686534681156572760398718844067567391437701134885941802643722739413265276",
-   "event_id": "1456668",
-   "game_ts": null,
-   "placed_ts": 1798740173.288242,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Tesla, Inc. (TSLA) hit (LOW) $270 in December?",
-   "touched": null
-  },
-  {
-   "id": "7748055",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xdf69fccaec8b0110f4fbb3d5444d54705c4ec9c857d85e64544232a3fb935c2e",
-   "token": "64681586888595932600024303039174489841478543144401816640689610112352842377600",
-   "event_id": "1456667",
-   "game_ts": null,
-   "placed_ts": 1798740173.2883084,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Meta Platforms, Inc. (META) hit (HIGH) $800 in December?",
-   "touched": null
-  },
-  {
-   "id": "7882756",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xfc484648dbf800d717739370670388ac1ecd83da4e78cb337f6ee1d6b614ac2b",
-   "token": "23162586071894744980939445941270576863421024681928175049819604117387537972096",
-   "event_id": "1456685",
-   "game_ts": null,
-   "placed_ts": 1798740173.2887812,
-   "shares": 50.8647,
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $180 in December?",
-   "touched": null
-  },
-  {
-   "id": "7927024",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x18d3cb5daf99a5e57f5c800172a12cb4eb56e24d3f4f454dc70b6e308fe668f0",
-   "token": "69967583601663704793059837120192224663460332419029882285527569927766591737577",
-   "event_id": "1456664",
-   "game_ts": null,
-   "placed_ts": 1798740173.2888687,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Amazon.com, Inc. (AMZN) hit (LOW) $264 in December?",
-   "touched": null
-  },
-  {
-   "id": "8043884",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01c1c29ea0a8239f5d412e15d3ae53d8fb000000000000000000000000000000",
-   "token": "794657547467480444712712364925025033113151838521555321862682971072960135169",
-   "event_id": "1618233",
-   "game_ts": null,
-   "placed_ts": 1798740173.2895741,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Amazon (AMZN) finish week of December 28 above $275?",
-   "touched": null
-  },
-  {
-   "id": "8043960",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02cc90b6a028eb1901665e066645f3c1d5000b00000000000000000000000400",
-   "token": "1266061273432353942528105190898210827094535902876225943217546747482090767361",
-   "event_id": "1618239",
-   "game_ts": null,
-   "placed_ts": 1798740173.2896788,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Meta (META) close at $720-$730 on the final day of trading of the week of Dec 28 – Ja",
-   "touched": null
-  },
-  {
-   "id": "8044239",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01509672f0f82b35d24ec88ed90eb81bfc000000000000000000000000000000",
-   "token": "594698974528516493667705430585896477810991415912650672942297857273152667649",
-   "event_id": "1618261",
-   "game_ts": null,
-   "placed_ts": 1798740173.289999,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Opendoor (OPEN) finish week of December 28 above $2.00?",
-   "touched": null
-  },
-  {
-   "id": "8044245",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01ddcd8585a043832c36930869fae0ff46000000000000000000000000000000",
-   "token": "844204507645751584267100528778759402677715666297118564480871565678040055809",
-   "event_id": "1618261",
-   "game_ts": null,
-   "placed_ts": 1798740173.290032,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Opendoor (OPEN) finish week of December 28 above $3.00?",
-   "touched": null
-  },
-  {
-   "id": "8044258",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000600",
-   "token": "1289080362011698465718913300268263700193927590873087127774599061282922432001",
-   "event_id": "1618263",
-   "game_ts": null,
-   "placed_ts": 1798740173.2900877,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) close at $155-$160 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
-  },
-  {
-   "id": "8044280",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01e2eaa01f859ea1ea749178cb6ca9ebd9000000000000000000000000000000",
-   "token": "853239610779445963717179806364011854743356016565489922209760414957406519297",
-   "event_id": "1618265",
-   "game_ts": null,
-   "placed_ts": 1798740173.2901323,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Micron (MU) finish week of December 28 above $740?",
-   "touched": null
-  },
-  {
-   "id": "8044369",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x019eeef332f9abbf3221d2144e9a28d197000000000000000000000000000000",
-   "token": "733123857084150612916704703253189916443783537154781417925539509802385801217",
-   "event_id": "1618272",
-   "game_ts": null,
-   "placed_ts": 1798740173.290207,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $85 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8094661",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x0166eceb9fecf4e59744398cfdc0cd7a8d000000000000000000000000000000",
-   "token": "634166413758103621675691158102707373027633149287149260435129536679275134977",
-   "event_id": "1618278",
-   "game_ts": null,
-   "placed_ts": 1798740173.2905018,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will South Korea ETF (EWY) hit (LOW) $118 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8138633",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x016cb32aa98aa15d699ea0cbdc9a3a86d3000000000000000000000000000000",
-   "token": "644368894347973929812261799554628759313336548226130672128166898934495576065",
-   "event_id": "1641377",
-   "game_ts": null,
-   "placed_ts": 1798740173.2906294,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will Amazon (AMZN) close above $275 on December 31?",
-   "touched": null
-  },
-  {
-   "id": "8142560",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x019ccf533538c05d748f0701ced751b7cb000000000000000000000000000000",
-   "token": "729371895462951004964418443202734339397072414833388394680687598255111929856",
-   "event_id": "1642600",
-   "game_ts": null,
-   "placed_ts": 1798740173.2911677,
-   "shares": 50.8647,
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798740300,
-   "q": "Dogecoin Up or Down - December 31, 1:00PM-1:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8161498",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x018351e151a044febb5aded6637d8fef74000000000000000000000000000000",
-   "token": "684334930107551558320233230942461847220430786897958156137864272600467767296",
-   "event_id": "1618278",
-   "game_ts": null,
-   "placed_ts": 1798740173.306733,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798750800,
-   "q": "Will South Korea ETF (EWY) hit (HIGH) $123 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "1302392",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xb188fc35bbd00ad03717cceb0c289cb89a2cf71aedb68a05e028610289e73c28",
-   "token": "51036078751015695497930482256159095964832338259225994099028772035833211855699",
-   "event_id": "194023",
-   "game_ts": null,
-   "placed_ts": 1798740173.3068473,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798756200,
-   "q": "Will Elon Musk be 3rd richest person on December 31?",
-   "touched": null
-  },
-  {
-   "id": "7336128",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x4dd7f3c444d4b9e41088bd9963e070a29bbcb437397e49ae2c684331356e43d6",
-   "token": "62634181125520570760235801859008850964614206794950509626652868050159789713911",
-   "event_id": "1456701",
-   "game_ts": null,
-   "placed_ts": 1798740173.3077638,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798754400,
-   "q": "Will Gold (XAUUSD) hit (LOW) $3,000 in December?",
-   "touched": null
-  },
-  {
-   "id": "7780507",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x016839a0a85cbe9415826be25adafaa355000000000000000000000000000000",
-   "token": "636462674184070017791109569946299715576702325775828788772518306360894423041",
-   "event_id": "1551442",
-   "game_ts": null,
-   "placed_ts": 1798740173.3078141,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798754400,
-   "q": "Will WTI Crude Oil (WTI) hit (LOW) $30 in December?",
-   "touched": null
-  },
-  {
-   "id": "7780508",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x0152221b799c11f40d7aa1bbed9ec65a56000000000000000000000000000000",
-   "token": "597429707996435615156229119144816269733149015410226679049607090517892399105",
-   "event_id": "1551442",
-   "game_ts": null,
-   "placed_ts": 1798740173.307845,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798754400,
-   "q": "Will WTI Crude Oil (WTI) hit (LOW) $20 in December?",
-   "touched": null
-  },
-  {
-   "id": "8044512",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01089b1d172755400e8e883de70e912f08000000000000000000000000000000",
-   "token": "467518180062062717401497977773187272785331188184599458237038995134555881473",
-   "event_id": "1618282",
-   "game_ts": null,
-   "placed_ts": 1798740173.3080711,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798754400,
-   "q": "Will WTI Crude Oil (WTI) hit (HIGH) $85 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8161503",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x0121ce1dc8d44d7c964f4cf42bb8791278000000000000000000000000000000",
-   "token": "512041364456639866283407759426234884234070355396138570058206685336680005632",
-   "event_id": "1618279",
-   "game_ts": null,
-   "placed_ts": 1798740173.3165426,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798754400,
-   "q": "Will US Dollar Index (DXY) hit (LOW) 107.40 Week of December 28 2026?",
-   "touched": null
-  },
-  {
    "id": "7985581",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -44817,79 +44189,7 @@
    "ts": 1798740067,
    "end_ts": 1798766100,
    "q": "Spread: Ravens (-21.5)",
-   "touched": null
-  },
-  {
-   "id": "8101525",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0234802a3bf57e20096d40bf26e5756fca007e00000000000000000000000800",
-   "token": "997386306699573012249416573960203756032302913558268550672913383601410672641",
-   "event_id": "1633357",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3186202,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Will Jacoby Brissett score the first touchdown?",
-   "touched": null
-  },
-  {
-   "id": "8101664",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01b7315cc8508ae2228c1d4e662f98c9a5000000000000000000000000000000",
-   "token": "775986548419388437951572288685644972767014960966765700952051310922985111553",
-   "event_id": "1633358",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3189478,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Drew Sample: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8101671",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0170467a7f818cade580e1433d32de2b14000000000000000000000000000000",
-   "token": "650686144624168791902404855412875989186063537401202626749584326272665780225",
-   "event_id": "1633358",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3189962,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Joe Burrow: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8102788",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x016637aee76aca865cbde7a3a7375965d2000000000000000000000000000000",
-   "token": "632915560641525846306771340357362699295533145799540834134200809920997097473",
-   "event_id": "1633358",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3191655,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Dohnte Meyers: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8102790",
@@ -44907,7 +44207,7 @@
    "ts": 1798740067,
    "end_ts": 1798766100,
    "q": "Elijah Sarratt: 2+ Touchdowns",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8102792",
@@ -44925,97 +44225,7 @@
    "ts": 1798740067,
    "end_ts": 1798766100,
    "q": "Jack Endries: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8102794",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01c2895387612dd553fc82826964d2fcf1000000000000000000000000000000",
-   "token": "796028970332493141118725849326225196521954371667508302391004515299143712769",
-   "event_id": "1633358",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3192334,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Josh Cuevas: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8102796",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x018df40c8e1daa68e98e39b3be0a9e5d5b000000000000000000000000000000",
-   "token": "703122649311544645204950350899988811123782191907890792058641858286086782977",
-   "event_id": "1633358",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3192537,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Matt Hibner: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8133939",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x012be99a7c33b003da21b671d1569dc654000000000000000000000000000000",
-   "token": "529899544179313052389011424808554003725107081448391028190113649242417397761",
-   "event_id": "1633358",
-   "game_ts": 1798766100.0,
-   "placed_ts": 1798740173.3194928,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798766100,
-   "q": "Jacoby Brissett: 2+ Touchdowns",
-   "touched": null
-  },
-  {
-   "id": "8141264",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x0106a552408e98c3e2757b7f455444bb92000000000000000000000000000000",
-   "token": "464054936633431406471098827878743753750959478874749925397283782879078252544",
-   "event_id": "1628516",
-   "game_ts": 1798768800.0,
-   "placed_ts": 1798740173.3195603,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798768800,
-   "q": "New York Rangers vs. Dallas Stars: O/U 2.5",
-   "touched": null
-  },
-  {
-   "id": "677139",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01cd5a30163eea35cb9cf3cceac52c7334b686aa0116c3fb8281497a8a777d19",
-   "token": "84389491616513714823666614754053572948282834121525668471568267103087673737349",
-   "event_id": "79123",
-   "game_ts": null,
-   "placed_ts": 1798740173.330168,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798779540,
-   "q": "Will the 10-year Treasury yield dip below 3.5% before 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "704274",
@@ -45033,7 +44243,7 @@
    "ts": 1798740067,
    "end_ts": 1798779600,
    "q": "Ostium FDV above $700M one day after launch?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "704275",
@@ -45051,7 +44261,7 @@
    "ts": 1798740067,
    "end_ts": 1798779600,
    "q": "Ostium FDV above $1B one day after launch?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "916722",
@@ -45069,7 +44279,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will more than 16 SpaceX Starship launches successfully reach Space in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1076131",
@@ -45087,7 +44297,7 @@
    "ts": 1798740067,
    "end_ts": 1798779600,
    "q": "Will Pudgy Penguins floor price reach 10 ETH before 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1130863",
@@ -45105,7 +44315,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will A$AP Rocky have a #1 song on the Billboard Hot 100 in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1214584",
@@ -45123,7 +44333,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Kylie Jenner and Timothée Chalamet engaged in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2362958",
@@ -45141,7 +44351,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Yeet launch a token by December 31, 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "2485818",
@@ -45159,7 +44369,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Pedro Castillo pardoned in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2555609",
@@ -45177,7 +44387,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Valve officially release Deadlock before 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2734550",
@@ -45195,7 +44405,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Adani Power Ltd be the largest Indian company?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "2830879",
@@ -45213,7 +44423,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Revolut's valuation hit (HIGH) $200B by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2830880",
@@ -45231,7 +44441,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Revolut's valuation hit (HIGH) $175B by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2830886",
@@ -45249,7 +44459,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Revolut's valuation hit (LOW) $80B by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2831102",
@@ -45267,7 +44477,7 @@
    "ts": 1798740067,
    "end_ts": 1798779600,
    "q": "Ostium FDV above $50M one day after launch?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2870571",
@@ -45285,7 +44495,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will the Ornn H100 Index be between $2.00 and $2.50 on December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2870572",
@@ -45303,7 +44513,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will the Ornn H100 Index be between $2.50 and $3.00 on December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2870660",
@@ -45321,7 +44531,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will the Ornn H100 Index hit $2.25 (LOW) by December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2923760",
@@ -45339,25 +44549,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Clavicular visit Brazil in 2026?",
-   "touched": null
-  },
-  {
-   "id": "3020449",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x3ede296874a7ea074a1fcb73bbc16e0b4511c69db4ca8c470b0d2729775d1f46",
-   "token": "89375404398086713141287351084046213312078011386253488304881214543466536140676",
-   "event_id": "730236",
-   "game_ts": null,
-   "placed_ts": 1798740173.3379214,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798779540,
-   "q": "Will Total Crypto Market Cap dip to 1.5T in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3212720",
@@ -45375,7 +44567,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will the next Google Gemini Pro model debut with a Humanity’s Last Exam score of 45% or hi",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "3241899",
@@ -45393,7 +44585,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Eddie Howe be the next head coach of the England national team?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3565032",
@@ -45411,7 +44603,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Does Logan hold any WWE championship belt at any point in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3752421",
@@ -45429,7 +44621,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will an F1 race be held in Saudi Arabia in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4657167",
@@ -45447,7 +44639,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "SpaceXAI announces a full training pause in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4664359",
@@ -45465,7 +44657,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Supreme Court accepts AI copyright case before 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4892018",
@@ -45483,43 +44675,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Next GPT Luna (6.1+) released by December 31, 2026?",
-   "touched": null
-  },
-  {
-   "id": "5176769",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0xd0a36d8130559b95d2ea6c71ee2df4bdea340845994ac37a7c41a5aa3c470637",
-   "token": "335274422116243910258260278919942435342010468490763642128504775209467591334",
-   "event_id": "1113952",
-   "game_ts": null,
-   "placed_ts": 1798740173.3401294,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798779540,
-   "q": "Will Anthropic be the third-best Math AI lab at the end of December 2026?",
-   "touched": null
-  },
-  {
-   "id": "5194888",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0xea2590e990456ee92ecdce851ccce6f0164c46b39044f308da5e84e75e443c57",
-   "token": "64347331751948650892055452974723137417595315656612023941543186050978341140121",
-   "event_id": "1116514",
-   "game_ts": null,
-   "placed_ts": 1798740173.3407106,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798779540,
-   "q": "Will the 2-year Treasury yield hit 4.90% before 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "5997609",
@@ -45537,7 +44693,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Will Marved play for KRÜ Esports in 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7096707",
@@ -45555,43 +44711,7 @@
    "ts": 1798740067,
    "end_ts": 1798779540,
    "q": "Nvidia hit with a BIS export-control penalty by December 31, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7927256",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x018c9de9d160db92e0ca6024a88c76ccf2000000000000000000000000000000",
-   "token": "700761315546373668633240020688729163020568681911003265058149554325611872257",
-   "event_id": "1587738",
-   "game_ts": 1798776000.0,
-   "placed_ts": 1798740173.3446183,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798776000,
-   "q": "Spread: Adelaide United FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "8152852",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x019c24ac399c25a1f66c363662b5740212000000000000000000000000000000",
-   "token": "728194096735041330201281638597122585776553352499599728553001775489601241089",
-   "event_id": "1644942",
-   "game_ts": null,
-   "placed_ts": 1798740173.3478408,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798779600,
-   "q": "Will Bitcoin reach $52,000 on December 31?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7927213",
@@ -45609,7 +44729,7 @@
    "ts": 1798740067,
    "end_ts": 1798790400,
    "q": "Western Sydney Wanderers FC vs. Macarthur FC: Western Sydney Wanderers FC O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2300184",
@@ -45627,7 +44747,7 @@
    "ts": 1798740067,
    "end_ts": 1798808400,
    "q": "Will Perplexity's valuation hit (HIGH) $50B by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8049703",
@@ -45645,7 +44765,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Sheffield Wednesday FC vs. Huddersfield Town AFC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8049814",
@@ -45663,7 +44783,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Blackpool FC vs. Doncaster Rovers FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8049925",
@@ -45681,7 +44801,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Barnsley FC vs. Notts County FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8049962",
@@ -45699,7 +44819,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Leyton Orient FC vs. Oxford United FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8050522",
@@ -45717,7 +44837,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Colchester United FC vs. Rotherham United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050523",
@@ -45735,7 +44855,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Colchester United FC vs. Rotherham United FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050634",
@@ -45753,7 +44873,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Accrington Stanley FC vs. Shrewsbury Town FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050732",
@@ -45771,7 +44891,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Cheltenham Town FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050769",
@@ -45789,7 +44909,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Barnet FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050781",
@@ -45807,7 +44927,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Newport County AFC vs. Barnet FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050782",
@@ -45825,7 +44945,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Newport County AFC vs. Barnet FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050804",
@@ -45843,7 +44963,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Fleetwood Town FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8157393",
@@ -45861,7 +44981,7 @@
    "ts": 1798740067,
    "end_ts": 1798806600,
    "q": "Millwall FC vs. Wolverhampton Wanderers FC: Millwall FC O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8157408",
@@ -45879,7 +44999,7 @@
    "ts": 1798740067,
    "end_ts": 1798806600,
    "q": "Millwall FC vs. Wolverhampton Wanderers FC: Wolverhampton Wanderers FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8159675",
@@ -45897,7 +45017,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Will the US national average gas price be less than $3.3200 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160075",
@@ -45915,7 +45035,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Derby County FC vs. Blackburn Rovers FC: Blackburn Rovers FC O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160080",
@@ -45933,7 +45053,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Derby County FC vs. Blackburn Rovers FC: Derby County FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160090",
@@ -45951,7 +45071,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Bolton Wanderers FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160136",
@@ -45969,7 +45089,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Charlton Athletic FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160172",
@@ -45987,7 +45107,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Swansea City AFC vs. Charlton Athletic FC: Swansea City AFC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160273",
@@ -46005,7 +45125,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Birmingham City FC vs. Portsmouth FC: Birmingham City FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160319",
@@ -46023,7 +45143,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Middlesbrough FC vs. Preston North End FC: Middlesbrough FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160329",
@@ -46041,7 +45161,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Queens Park Rangers FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160369",
@@ -46059,7 +45179,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Watford FC vs. Queens Park Rangers FC: Queens Park Rangers FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160408",
@@ -46077,7 +45197,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "West Bromwich Albion FC vs. Stoke City FC: Stoke City FC O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160469",
@@ -46095,7 +45215,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Spread: Cardiff City FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160505",
@@ -46113,7 +45233,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Southampton FC vs. Cardiff City FC: Southampton FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160509",
@@ -46131,7 +45251,7 @@
    "ts": 1798740067,
    "end_ts": 1798815600,
    "q": "Southampton FC vs. Cardiff City FC: Cardiff City FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039243",
@@ -46149,7 +45269,7 @@
    "ts": 1798740067,
    "end_ts": 1798822800,
    "q": "Will the price of Bitcoin be between $40,000 and $42,000 on January 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8103323",
@@ -46167,7 +45287,7 @@
    "ts": 1798740067,
    "end_ts": 1798821000,
    "q": "Spread: Al Nassr Saudi Club (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8161539",
@@ -46185,7 +45305,7 @@
    "ts": 1798740067,
    "end_ts": 1798824600,
    "q": "Spread: Burnley FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8161543",
@@ -46203,7 +45323,7 @@
    "ts": 1798740067,
    "end_ts": 1798824600,
    "q": "Spread: Burnley FC (-5.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8161551",
@@ -46221,7 +45341,7 @@
    "ts": 1798740067,
    "end_ts": 1798824600,
    "q": "Burnley FC vs. Sheffield United FC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8161552",
@@ -46239,7 +45359,7 @@
    "ts": 1798740067,
    "end_ts": 1798824600,
    "q": "Burnley FC vs. Sheffield United FC: O/U 7.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8161553",
@@ -46257,7 +45377,7 @@
    "ts": 1798740067,
    "end_ts": 1798824600,
    "q": "Burnley FC vs. Sheffield United FC: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8161580",
@@ -46275,7 +45395,7 @@
    "ts": 1798740067,
    "end_ts": 1798824600,
    "q": "Burnley FC vs. Sheffield United FC: Sheffield United FC 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8028520",
@@ -46293,7 +45413,7 @@
    "ts": 1798740067,
    "end_ts": 1798833600,
    "q": "Leeds United FC vs. Everton FC: Everton FC O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8028521",
@@ -46311,385 +45431,7 @@
    "ts": 1798740067,
    "end_ts": 1798833600,
    "q": "Leeds United FC vs. Everton FC: Everton FC O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "7335784",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x5b9a112c9fc9246f7a7939499c64cc6f4fb6733e46bfd240bf4e10fb26cd116b",
-   "token": "1876876045637735553015839620967747060458181946181943418054842548771048703163",
-   "event_id": "1456660",
-   "game_ts": null,
-   "placed_ts": 1798743138.7405279,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Apple (AAPL) hit (LOW) $312 in December?",
-   "touched": null
-  },
-  {
-   "id": "7335973",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xbfc4e6534383a1bea342404d5a9a6cc8e4311a2e640397b9f123f7fe74a74702",
-   "token": "47838384978602739398590075469126790463012368673504148965215810866369434478908",
-   "event_id": "1456688",
-   "game_ts": null,
-   "placed_ts": 1798743138.7406638,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Airbnb, Inc. (ABNB) hit (HIGH) $200 in December?",
-   "touched": null
-  },
-  {
-   "id": "7405223",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x15fe94977a03a183cc9898e34495a3c132a4dca5a46da771221345737136f3f1",
-   "token": "106190495390856969134661031215188731755694579143717140084988218392170517785727",
-   "event_id": "1470379",
-   "game_ts": null,
-   "placed_ts": 1798743138.7408493,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Meta (META) close above $720 end of December?",
-   "touched": null
-  },
-  {
-   "id": "7405226",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a",
-   "token": "65422135287443532161348598087494430127057782708076222637573503260091106144648",
-   "event_id": "1470379",
-   "game_ts": null,
-   "placed_ts": 1798743138.7408981,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Meta (META) close above $740 end of December?",
-   "touched": null
-  },
-  {
-   "id": "7405261",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xd2b2dc703505e01672ca6a5bbbbc56360e5de1b8b1b26cb59ecc98f206e5aaa8",
-   "token": "68325946789614240264089478397276378096697383275265043052711452751473311054300",
-   "event_id": "1470384",
-   "game_ts": null,
-   "placed_ts": 1798743138.7409449,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Tesla (TSLA) close above $410 end of December?",
-   "touched": null
-  },
-  {
-   "id": "7706565",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xe64c9f7e511d9031e3b80aaa0695edee1d76833135a605501ca234641d0af778",
-   "token": "90084924640601408454824363466631248791815550102028779894164217056948148645533",
-   "event_id": "1456689",
-   "game_ts": null,
-   "placed_ts": 1798743138.741159,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $110 in December?",
-   "touched": null
-  },
-  {
-   "id": "7819916",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xdd5bc3f86d7e3cce44c77ab28e6cc5494d6c4778773c5dba3a787f96d9cde550",
-   "token": "106250155376220996834137824856311268718356821246550562410553961774354870793092",
-   "event_id": "1456697",
-   "game_ts": null,
-   "placed_ts": 1798743138.7412114,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) hit (HIGH) $175 in December?",
-   "touched": null
-  },
-  {
-   "id": "7867215",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xe40742f70850aaad05fd489311da69a68506e434e4a3b19045a8f60a9c0bb29e",
-   "token": "67631164782171881975817691662146086306290905098725799327025494256957566460952",
-   "event_id": "1456697",
-   "game_ts": null,
-   "placed_ts": 1798743138.7412505,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) hit (LOW) $145 in December?",
-   "touched": null
-  },
-  {
-   "id": "7882747",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x8f3f164dd3230f13e009a67e5e35d715d87b0a250b55f84ae4bfd6b2d7d14672",
-   "token": "54643532683073589130210872307219445990731678050237974107779555111864767327302",
-   "event_id": "1456667",
-   "game_ts": null,
-   "placed_ts": 1798743138.7417738,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Meta Platforms, Inc. (META) hit (LOW) $680 in December?",
-   "touched": null
-  },
-  {
-   "id": "8043819",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x017078c92f461b8976708bdebb232d3a37000000000000000000000000000000",
-   "token": "651033353327858686589317381836314685118796882682959770044354915202032992257",
-   "event_id": "1618217",
-   "game_ts": null,
-   "placed_ts": 1798743138.7427337,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Microsoft Corporation (MSFT) hit (HIGH) $495 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8044014",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02c425c8cc83a4132e6ea33818fb746371000b00000000000000000000000800",
-   "token": "1251188500005122219213709373351669070442818432697229738671370375352824104961",
-   "event_id": "1618243",
-   "game_ts": null,
-   "placed_ts": 1798743138.7429698,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Tesla (TSLA) close at $405-$410 on the final day of trading of the week of Dec 28 – J",
-   "touched": null
-  },
-  {
-   "id": "8044221",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x020d35036e437f35b366958b207ab1d4db000b00000000000000000000000500",
-   "token": "927960594056990377457211058153462813364365312748180429249013391643765638401",
-   "event_id": "1618260",
-   "game_ts": null,
-   "placed_ts": 1798743138.74325,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Micron (MU) close at $740-$760 on the final day of trading of the week of Dec 28 – Ja",
-   "touched": null
-  },
-  {
-   "id": "8044243",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000100",
-   "token": "1289080362011698465718913300268263700193927590873087127774599061282922430721",
-   "event_id": "1618263",
-   "game_ts": null,
-   "placed_ts": 1798743138.743317,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) close at $130-$135 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
-  },
-  {
-   "id": "8044246",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000200",
-   "token": "1289080362011698465718913300268263700193927590873087127774599061282922430977",
-   "event_id": "1618263",
-   "game_ts": null,
-   "placed_ts": 1798743138.743366,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) close at $135-$140 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
-  },
-  {
-   "id": "8044249",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000300",
-   "token": "1289080362011698465718913300268263700193927590873087127774599061282922431233",
-   "event_id": "1618263",
-   "game_ts": null,
-   "placed_ts": 1798743138.7434113,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) close at $140-$145 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
-  },
-  {
-   "id": "8044265",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000900",
-   "token": "1289080362011698465718913300268263700193927590873087127774599061282922432769",
-   "event_id": "1618263",
-   "game_ts": null,
-   "placed_ts": 1798743138.7434583,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) close at $170-$175 on the final day of trading of the week of Dec 28 – ",
-   "touched": null
-  },
-  {
-   "id": "8044267",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02d997f81335ed163ba31972b435d32ec1000b00000000000000000000000a00",
-   "token": "1289080362011698465718913300268263700193927590873087127774599061282922433025",
-   "event_id": "1618263",
-   "game_ts": null,
-   "placed_ts": 1798743138.7435024,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will SpaceX (SPCX) close at >$175 on the final day of trading of the week of Dec 28 – Jan ",
-   "touched": null
-  },
-  {
-   "id": "8044358",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x0130919fb1d6ff876120f57b0d4fdbae9a000000000000000000000000000000",
-   "token": "538126566273154283037144636119208150781847324205653994121077012556131860481",
-   "event_id": "1618271",
-   "game_ts": null,
-   "placed_ts": 1798743138.743612,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $102.50 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8044365",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01674c44c1f113bbb3e07ae48302bb1845000000000000000000000000000000",
-   "token": "634824482678615075073328162633298344506601485943141110477699896437033140225",
-   "event_id": "1618271",
-   "game_ts": null,
-   "placed_ts": 1798743138.743649,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Will Coinbase Global, Inc. (COIN) hit (LOW) $85 Week of December 28 2026?",
-   "touched": null
-  },
-  {
-   "id": "8138660",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x015dbd1f9a1d377a23b9b38459c1b1b2ca000000000000000000000000000000",
-   "token": "617934907655658202523445236077748884902996893714312386816181448127151079425",
-   "event_id": "1641391",
-   "game_ts": null,
-   "placed_ts": 1798743138.7441165,
-   "shares": 51.1771,
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798750800,
-   "q": "Micron (MU) Up or Down on December 31?",
-   "touched": null
-  },
-  {
-   "id": "3358961",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xd15c8bbe94a4bb619edf8416777264999572311c04d7339a160a2a6ffc297856",
-   "token": "35963945730670049538452347577694731321250334597406757925351087413948417942673",
-   "event_id": "800876",
-   "game_ts": null,
-   "placed_ts": 1798743138.7642803,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798761540,
-   "q": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7985566",
@@ -46707,7 +45449,7 @@
    "ts": 1798743047,
    "end_ts": 1798766100,
    "q": "Spread: Ravens (-17.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7985577",
@@ -46725,7 +45467,7 @@
    "ts": 1798743047,
    "end_ts": 1798766100,
    "q": "Spread: Ravens (-19.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7985578",
@@ -46743,7 +45485,7 @@
    "ts": 1798743047,
    "end_ts": 1798766100,
    "q": "Spread: Ravens (-20.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8156487",
@@ -46761,25 +45503,7 @@
    "ts": 1798743047,
    "end_ts": 1798765200,
    "q": "Walker Kessler: Assists O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "8157343",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0124a5a5ef6fb72f9d2ddf2adc8667aa94000000000000000000000000000000",
-   "token": "517062604669303575909550211069640503760586455045998784376007173034228056065",
-   "event_id": "1583726",
-   "game_ts": 1798765200.0,
-   "placed_ts": 1798743138.7859232,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798765200,
-   "q": "Klay Thompson: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "1059407",
@@ -46797,7 +45521,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will Alexandre Pantoja become UFC champion in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1059408",
@@ -46815,7 +45539,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will Manel Kape become UFC champion in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1059410",
@@ -46833,7 +45557,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will Umar Nurmagomedov become UFC champion in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "1059418",
@@ -46851,7 +45575,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will Charles Oliveira become UFC champion in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "2496523",
@@ -46869,7 +45593,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will the close USD/JPY price at the end of 2026 be between 140 and 150?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "3072320",
@@ -46887,7 +45611,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will the highest score achieved by a SpaceXAI Grok model on Humanity’s Last Exam in 2026 b",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "3127298",
@@ -46905,7 +45629,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will Beezie launch a token by December 31, 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4412323",
@@ -46923,7 +45647,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "AI labs announce 2 Millennium solutions in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "4657165",
@@ -46941,7 +45665,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Anthropic announces a full training pause in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6026468",
@@ -46959,7 +45683,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will Bryan Johnson dunk before 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "6656719",
@@ -46977,43 +45701,7 @@
    "ts": 1798743047,
    "end_ts": 1798779540,
    "q": "Will the Ornn H200 Index be less than $4.50 on December 31, 2026?",
-   "touched": null
-  },
-  {
-   "id": "7498618",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01ebb6595409cfae7c59f3b992f45670fd000000000000000000000000000000",
-   "token": "868780434926824581694380736120112807576901502877776829069971161029749506049",
-   "event_id": "1488593",
-   "game_ts": null,
-   "placed_ts": 1798743138.8036528,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798779600,
-   "q": "Will Hyperliquid dip to $52 in December?",
-   "touched": null
-  },
-  {
-   "id": "7498634",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a09ceb55db3b59927a808d42a470a69b000000000000000000000000000000",
-   "token": "736091396007105527396848917843638865883808712892576996136868880354937667585",
-   "event_id": "1488595",
-   "game_ts": null,
-   "placed_ts": 1798743138.8036761,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798743047,
-   "end_ts": 1798779600,
-   "q": "Will BNB dip to $300 in December?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8049806",
@@ -47031,7 +45719,7 @@
    "ts": 1798743047,
    "end_ts": 1798815600,
    "q": "Spread: Blackpool FC (-5.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8049858",
@@ -47049,7 +45737,7 @@
    "ts": 1798743047,
    "end_ts": 1798815600,
    "q": "Bromley FC vs. Stevenage FC: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160422",
@@ -47067,7 +45755,7 @@
    "ts": 1798743047,
    "end_ts": 1798815600,
    "q": "Spread: Bristol City FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039309",
@@ -47085,7 +45773,7 @@
    "ts": 1798743047,
    "end_ts": 1798822800,
    "q": "Will the price of Bitcoin be above $52,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8103347",
@@ -47103,7 +45791,7 @@
    "ts": 1798743047,
    "end_ts": 1798821000,
    "q": "Spread: Al Nassr Saudi Club (-5.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8160834",
@@ -47121,7 +45809,7 @@
    "ts": 1798743047,
    "end_ts": 1798837200,
    "q": "New Jersey Devils vs. Anaheim Ducks: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160844",
@@ -47139,7 +45827,7 @@
    "ts": 1798743047,
    "end_ts": 1798833600,
    "q": "Boston Bruins vs. Chicago Blackhawks: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8160854",
@@ -47157,7 +45845,7 @@
    "ts": 1798743047,
    "end_ts": 1798830000,
    "q": "Florida Panthers vs. Nashville Predators: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7398131",
@@ -51711,6 +50399,402 @@
    "ts": 1798783264,
    "end_ts": 1798889400,
    "q": "Cagliari Calcio vs. Genoa CFC: Genoa CFC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8049748",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c0318068f72e36ef58fecaeabc8034ae000000000000000000000000000000",
+   "token": "791889132519044816487643817859816088689829933542994462821914484663585341441",
+   "event_id": "1620199",
+   "game_ts": 1798815600.0,
+   "placed_ts": 1798786965.6815279,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798815600,
+   "q": "Wycombe Wanderers FC vs. Leicester City FC: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8160447",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01656d63a97bbb8087b96163b0056c8a1e000000000000000000000000000000",
+   "token": "631519379361081286362443752273585224900585386712415542124763760504392908801",
+   "event_id": "1646868",
+   "game_ts": 1798815600.0,
+   "placed_ts": 1798786965.6906965,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798815600,
+   "q": "Bristol City FC vs. West Ham United FC: Bristol City FC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8140547",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02fcb1486ace57e054feb47104ebfd00e9008000000000000000000000000000",
+   "token": "1351094718958215205771893503109286657881885157252047208760102931339348541441",
+   "event_id": "1641850",
+   "game_ts": null,
+   "placed_ts": 1798786965.7004771,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798847940,
+   "q": "Will \"Choosin' Texas - Ella Langley\" be the #2 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "8140577",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x028ff8a7d7cebe042b144f584cb6ea39de008000000000000000000000000700",
+   "token": "1159000985562130747688145030755442554587485114742988020878840866696671004417",
+   "event_id": "1641852",
+   "game_ts": null,
+   "placed_ts": 1798786965.7005494,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798847940,
+   "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 US song this week?",
+   "touched": null
+  },
+  {
+   "id": "8140606",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x0281f59df88265964636b71b73af44f6e5008000000000000000000000000600",
+   "token": "1134244155260625261985750626127399338522789228816769004839637936748638504449",
+   "event_id": "1641855",
+   "game_ts": null,
+   "placed_ts": 1798786965.7005942,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798847940,
+   "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #2 song this week?",
+   "touched": null
+  },
+  {
+   "id": "8140628",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02c2032d381823970bde06df1fec731029008000000000000000000000000200",
+   "token": "1247415952077598281903987060978087317605581937642747565375116277308597469697",
+   "event_id": "1641865",
+   "game_ts": null,
+   "placed_ts": 1798786965.7006316,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798847940,
+   "q": "Will \"Stop The Wedding! - Ashe\" be the #1 song this week?",
+   "touched": null
+  },
+  {
+   "id": "8140635",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02c2032d381823970bde06df1fec731029008000000000000000000000000800",
+   "token": "1247415952077598281903987060978087317605581937642747565375116277308597471233",
+   "event_id": "1641865",
+   "game_ts": null,
+   "placed_ts": 1798786965.700664,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798847940,
+   "q": "Will \"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard\"",
+   "touched": null
+  },
+  {
+   "id": "8167777",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012a2ba72fc4b60064db593a9e4d3e9088000000000000000000000000000000",
+   "token": "526821707738563835543512348838043679188204524615216749803641396849914413057",
+   "event_id": "1583729",
+   "game_ts": 1798849800.0,
+   "placed_ts": 1798786965.703424,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798849800,
+   "q": "Spread: Clippers (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "8163783",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0181ad121efa452835b11fc1c420bcf312000000000000000000000000000000",
+   "token": "681430610599036659151247651166543258629514846366490560556200438272953942017",
+   "event_id": "1583731",
+   "game_ts": 1798853400.0,
+   "placed_ts": 1798786965.7044258,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798853400,
+   "q": "Spread: Mavericks (-10.5)",
+   "touched": null
+  },
+  {
+   "id": "8091539",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000300",
+   "token": "1269376935338984657686954679288903309762792364808433896991253364532844692225",
+   "event_id": "1631443",
+   "game_ts": null,
+   "placed_ts": 1798786965.7067447,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798865940,
+   "q": "Will Trump's approval rating be between 38.0 and 38.4 on January 1, 2027?",
+   "touched": null
+  },
+  {
+   "id": "8168221",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x014d87c759a8b894bbb60d589546ec9cd1000000000000000000000000000000",
+   "token": "589297182799607230962805448239370880563395802796246928526635890878191763457",
+   "event_id": "1649333",
+   "game_ts": null,
+   "placed_ts": 1798786965.707356,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798866000,
+   "q": "Will Ethereum dip to $1,500 on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8168226",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x012526e6dae136f0fee88559cf060d7813000000000000000000000000000000",
+   "token": "517954680179705597142905436034338645919173574506117628496069636035251798017",
+   "event_id": "1649333",
+   "game_ts": null,
+   "placed_ts": 1798786965.7073715,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798866000,
+   "q": "Will Ethereum dip to $1,250 on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8033882",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x010f3cf10b56cadc71153ecf00acdec52b000000000000000000000000000000",
+   "token": "479236157877035912005154145264156486029987118848772099931436498899129335809",
+   "event_id": "1615887",
+   "game_ts": 1798889400.0,
+   "placed_ts": 1798786965.7090976,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798889400,
+   "q": "Spread: Genoa CFC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8034606",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01219baff398d6a36b2f41b80665ed5a48000000000000000000000000000000",
+   "token": "511693316049133319173404580698665385009663528424765804322475971453627924481",
+   "event_id": "1616148",
+   "game_ts": 1798893000.0,
+   "placed_ts": 1798786965.7095768,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798893000,
+   "q": "Brighton & Hove Albion FC vs. Manchester United FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8034607",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0166099bc15d7d3684917d0d84c2c953c3000000000000000000000000000000",
+   "token": "632597564063247595872922360257251103991280895497822754800634219421333716993",
+   "event_id": "1616148",
+   "game_ts": 1798893000.0,
+   "placed_ts": 1798786965.7095878,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798893000,
+   "q": "Brighton & Hove Albion FC vs. Manchester United FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8034630",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0113916940f72ef4ca6f02fe90a4262d8a000000000000000000000000000000",
+   "token": "486886533670412402130525458242840731185946496292158688254810158614261530625",
+   "event_id": "1616148",
+   "game_ts": 1798893000.0,
+   "placed_ts": 1798786965.7097065,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798893000,
+   "q": "Brighton & Hove Albion FC vs. Manchester United FC: Brighton & Hove Albion FC 1st Half O/U",
+   "touched": null
+  },
+  {
+   "id": "8035020",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0117c14444db5e3360a663488c5df97205000000000000000000000000000000",
+   "token": "494284208645951755661644462352207687008913676869437959961253797783515693057",
+   "event_id": "1616191",
+   "game_ts": 1798894800.0,
+   "placed_ts": 1798786965.7097635,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798894800,
+   "q": "Spread: Rayo Vallecano de Madrid (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8035034",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014569630a4efcaa48c7a5e6a6ce130788000000000000000000000000000000",
+   "token": "574952649539724237057933022521698802803343674949238460465845669692014854145",
+   "event_id": "1616191",
+   "game_ts": 1798894800.0,
+   "placed_ts": 1798786965.7098274,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798894800,
+   "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8035035",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x016fd5d29597fbd7aae569f152019edb7e000000000000000000000000000000",
+   "token": "649908622088387491548390478059086007362092189399663488738482257775413952513",
+   "event_id": "1616191",
+   "game_ts": 1798894800.0,
+   "placed_ts": 1798786965.7098382,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798894800,
+   "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8035036",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d0bf85bd5b02f913c73db16937fb8732000000000000000000000000000000",
+   "token": "821138877223777189040891261865810292646221545451403149858445808676032741377",
+   "event_id": "1616191",
+   "game_ts": 1798894800.0,
+   "placed_ts": 1798786965.7098498,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798894800,
+   "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8035047",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014d97b5785a2f48057882df52d248fbc0000000000000000000000000000000",
+   "token": "589407128694488942089080535682889574006938127520802409059551545906266374145",
+   "event_id": "1616191",
+   "game_ts": 1798894800.0,
+   "placed_ts": 1798786965.7099133,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798894800,
+   "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: Rayo Vallecano de Madrid O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8131816",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015f9be11ba59e94cc8362e333f08d70b5000000000000000000000000000000",
+   "token": "621239159320529314241986908610352581225518152469813566832969944655456108545",
+   "event_id": "1639054",
+   "game_ts": 1798893000.0,
+   "placed_ts": 1798786965.712204,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798786866,
+   "end_ts": 1798893000,
+   "q": "Spread: Dundee FC (-3.5)",
    "touched": null
   }
  ],
