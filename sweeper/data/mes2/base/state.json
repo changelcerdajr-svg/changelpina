@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 424.7808,
+ "cash": 424.8106,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "8039242-1798786866",
-   "id": "8039242",
-   "q": "Will the price of Ethereum be above $1,200 on January 1?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1616871",
-   "side": 0,
-   "condition_id": "0x0108675c01e3ec08b22e8ba95b34e9ba95000000000000000000000000000000",
-   "token": "467160985489380236199757542458798120532865586412288834957182024343149871104",
-   "event_id": "1616871",
-   "game_ts": null,
-   "placed_ts": 1798786965.6447232,
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.997,
-   "ask": 1,
-   "shares": 53.072,
-   "cost": 52.9658,
-   "ts": 1798786866.639308,
-   "end_ts": 1798822800.0,
-   "hours": 9.98,
-   "liq": 14461
-  },
   {
    "oid": "8155430-1798792139",
    "id": "8155430",
@@ -202,6 +177,31 @@
    "end_ts": 1798866000.0,
    "hours": 11.98,
    "liq": 32704
+  },
+  {
+   "oid": "8168201-1798830073",
+   "id": "8168201",
+   "q": "Will Bitcoin reach $53,000 on January 1?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1649332",
+   "side": 1,
+   "condition_id": "0x0165151a549afd0f0c1a39b01905fdfa3a000000000000000000000000000000",
+   "token": "630910048667770228811552702267922433624836016224891263188505424205155663873",
+   "event_id": "1649332",
+   "game_ts": null,
+   "placed_ts": 1798830134.7565885,
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.994,
+   "ask": 0.998,
+   "shares": 53.1486,
+   "cost": 52.936,
+   "ts": 1798830073.136954,
+   "end_ts": 1798866000.0,
+   "hours": 9.98,
+   "liq": 39392
   }
  ],
  "positions": [
@@ -284,7 +284,7 @@
    "hours": 1.98,
    "liq": 1271,
    "fill_ts": 1798671675.188006,
-   "mark": 0.9905,
+   "mark": 0.99,
    "stuck": false,
    "disputed": false
   },
@@ -313,7 +313,7 @@
    "hours": 6.98,
    "liq": 6604,
    "fill_ts": 1798819274.470772,
-   "mark": 0.966,
+   "mark": 0.9605,
    "stuck": false,
    "disputed": false
   }
@@ -13368,13 +13368,33 @@
    "placed": 0,
    "shadow_open": 905,
    "shadow_closed": 37
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 2,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-01T19:02:14Z",
+   "equity": 1059.14,
+   "cash": 424.81,
+   "orders": 8,
+   "positions": 4,
+   "closed": 146,
+   "scanned": 15824,
+   "candidates": 372,
+   "placed": 1,
+   "shadow_open": 916,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 812,
+  "placed": 813,
   "filled": 150,
-  "expired": 282,
+  "expired": 283,
   "touched_not_filled": 372
  },
  "shadow": [
@@ -13888,24 +13908,6 @@
    "end_ts": 1798675200,
    "q": "Will Kassym-Jomart Tokayev be the next Secretary-General of the United Nations?",
    "touched": 1
-  },
-  {
-   "id": "3222416",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x39605ffa16456a7b84b238d7a2305443fbc971cbbf94bf84c34c76cd5410180a",
-   "token": "45538914115675970353424331187537826230935613658905555474438998079079696654132",
-   "event_id": "192787",
-   "game_ts": null,
-   "placed_ts": 1798588969.6653984,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798588879,
-   "end_ts": 1798675200,
-   "q": "Will Gold (GC) dip to (LOW) $3,000 by end of December?",
-   "touched": 0
   },
   {
    "id": "1130872",
@@ -17310,24 +17312,6 @@
    "touched": 0
   },
   {
-   "id": "4640132",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xc99e713b231c5411c24eac716328cb24e33c1370a7badad0f3fe40e8cab19f52",
-   "token": "110203010181837631801069851652867743498307928964537455719493066190950443442510",
-   "event_id": "1038469",
-   "game_ts": null,
-   "placed_ts": 1798722122.127887,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798722072,
-   "end_ts": 1798750740,
-   "q": "Houthi military action against Mecca by December 31, 2026?",
-   "touched": 0
-  },
-  {
    "id": "2875114",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18748,24 +18732,6 @@
    "end_ts": 1798824600,
    "q": "Burnley FC vs. Sheffield United FC: O/U 8.5",
    "touched": 0
-  },
-  {
-   "id": "8161580",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x014fe79967ad68ebe2fefe58404e7a9f69000000000000000000000000000000",
-   "token": "593492205897210160900161221617802680319586011459009333109486822705053302785",
-   "event_id": "1647232",
-   "game_ts": 1798824600.0,
-   "placed_ts": 1798740173.3825734,
-   "shares": 50.8647,
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798740067,
-   "end_ts": 1798824600,
-   "q": "Burnley FC vs. Sheffield United FC: Sheffield United FC 1st Half O/U 3.5",
-   "touched": 1
   },
   {
    "id": "8028520",
@@ -20856,42 +20822,6 @@
    "touched": 1
   },
   {
-   "id": "8049748",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01c0318068f72e36ef58fecaeabc8034ae000000000000000000000000000000",
-   "token": "791889132519044816487643817859816088689829933542994462821914484663585341441",
-   "event_id": "1620199",
-   "game_ts": 1798815600.0,
-   "placed_ts": 1798786965.6815279,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798786866,
-   "end_ts": 1798815600,
-   "q": "Wycombe Wanderers FC vs. Leicester City FC: 1st Half O/U 4.5",
-   "touched": null
-  },
-  {
-   "id": "8160447",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01656d63a97bbb8087b96163b0056c8a1e000000000000000000000000000000",
-   "token": "631519379361081286362443752273585224900585386712415542124763760504392908801",
-   "event_id": "1646868",
-   "game_ts": 1798815600.0,
-   "placed_ts": 1798786965.6906965,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798786866,
-   "end_ts": 1798815600,
-   "q": "Bristol City FC vs. West Ham United FC: Bristol City FC O/U 3.5",
-   "touched": null
-  },
-  {
    "id": "8140547",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -20907,7 +20837,7 @@
    "ts": 1798786866,
    "end_ts": 1798847940,
    "q": "Will \"Choosin' Texas - Ella Langley\" be the #2 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140577",
@@ -20925,7 +20855,7 @@
    "ts": 1798786866,
    "end_ts": 1798847940,
    "q": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #1 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140606",
@@ -20943,7 +20873,7 @@
    "ts": 1798786866,
    "end_ts": 1798847940,
    "q": "Will \"Jingle Bell Rock - Bobby Helms\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140628",
@@ -20961,7 +20891,7 @@
    "ts": 1798786866,
    "end_ts": 1798847940,
    "q": "Will \"Stop The Wedding! - Ashe\" be the #1 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140635",
@@ -20979,7 +20909,7 @@
    "ts": 1798786866,
    "end_ts": 1798847940,
    "q": "Will \"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard\"",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8167777",
@@ -20997,7 +20927,7 @@
    "ts": 1798786866,
    "end_ts": 1798849800,
    "q": "Spread: Clippers (-17.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8163783",
@@ -21015,7 +20945,7 @@
    "ts": 1798786866,
    "end_ts": 1798853400,
    "q": "Spread: Mavericks (-10.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8091539",
@@ -21033,7 +20963,7 @@
    "ts": 1798786866,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be between 38.0 and 38.4 on January 1, 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168221",
@@ -21051,7 +20981,7 @@
    "ts": 1798786866,
    "end_ts": 1798866000,
    "q": "Will Ethereum dip to $1,500 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168226",
@@ -21069,7 +20999,7 @@
    "ts": 1798786866,
    "end_ts": 1798866000,
    "q": "Will Ethereum dip to $1,250 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033882",
@@ -21087,7 +21017,7 @@
    "ts": 1798786866,
    "end_ts": 1798889400,
    "q": "Spread: Genoa CFC (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8034606",
@@ -21105,7 +21035,7 @@
    "ts": 1798786866,
    "end_ts": 1798893000,
    "q": "Brighton & Hove Albion FC vs. Manchester United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8034607",
@@ -21123,7 +21053,7 @@
    "ts": 1798786866,
    "end_ts": 1798893000,
    "q": "Brighton & Hove Albion FC vs. Manchester United FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8034630",
@@ -21141,7 +21071,7 @@
    "ts": 1798786866,
    "end_ts": 1798893000,
    "q": "Brighton & Hove Albion FC vs. Manchester United FC: Brighton & Hove Albion FC 1st Half O/U",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8035020",
@@ -21159,7 +21089,7 @@
    "ts": 1798786866,
    "end_ts": 1798894800,
    "q": "Spread: Rayo Vallecano de Madrid (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8035034",
@@ -21177,7 +21107,7 @@
    "ts": 1798786866,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8035035",
@@ -21195,7 +21125,7 @@
    "ts": 1798786866,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8035036",
@@ -21213,7 +21143,7 @@
    "ts": 1798786866,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8035047",
@@ -21231,7 +21161,7 @@
    "ts": 1798786866,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: Rayo Vallecano de Madrid O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131816",
@@ -21249,7 +21179,7 @@
    "ts": 1798786866,
    "end_ts": 1798893000,
    "q": "Spread: Dundee FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7360408",
@@ -29601,6 +29531,294 @@
    "ts": 1798826482,
    "end_ts": 1798934400,
    "q": "Long Beach State Beach vs. California-San Diego Tritons (W)",
+   "touched": null
+  },
+  {
+   "id": "8070569",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0113cccf9e3054e7f605fcb77c9894c4ed000000000000000000000000000000",
+   "token": "487296496436985642989065505520043881214143149278530195943484935863869112321",
+   "event_id": "1625184",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798830134.9471278,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798902000,
+   "q": "Northampton Town FC vs. Bristol Rovers FC: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8070572",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b22ceedec275e31b303543593ee3bfdc000000000000000000000000000000",
+   "token": "767121742879709524467771038312036811907076675022832509098168188412520038401",
+   "event_id": "1625184",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798830134.9471598,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798902000,
+   "q": "Northampton Town FC vs. Bristol Rovers FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8141577",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017f16dfb420a8c23af202d74063c249c8000000000000000000000000000000",
+   "token": "676860295267505086819772067361148138898265498204725979266125249721919340545",
+   "event_id": "1642280",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798830134.9529698,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798902000,
+   "q": "Spread: Hampton & Richmond Borough (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8141602",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x015220014f1ef3e74bf2b9cbb9d681871d000000000000000000000000000000",
+   "token": "597415199070542132404418024075600513203371773571061888132444761830966951936",
+   "event_id": "1642281",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798830134.953095,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798902000,
+   "q": "Farnham Town vs. Walton and Hersham FC: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "8057264",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01308731b50e66cf9f7205f204a3a6fe32000000000000000000000000000000",
+   "token": "538054583554281521595614637596190951336650076866074771605419741139051741185",
+   "event_id": "1621513",
+   "game_ts": null,
+   "placed_ts": 1798830134.9611228,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798909200,
+   "q": "Will the price of XRP be above $0.80 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057874",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012d6facd575f8fa8e04fd92df958c0f6c000000000000000000000000000000",
+   "token": "532591719933663412792066473925265911756537745066722060214108225065935962113",
+   "event_id": "1621610",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798830134.9614303,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798907400,
+   "q": "Cosenza Calcio vs. Audace Cerignola: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8057947",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017a6aa89186c4caa0ada6297ac8e2c036000000000000000000000000000000",
+   "token": "668604320195752084033538688522997005284775717456364659496476416834281668609",
+   "event_id": "1621612",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798830134.9617634,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798907400,
+   "q": "ASD Pineto Calcio vs. Latina Calcio: O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8090387",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012e69585571f235d3a375fb9f1cbe8501000000000000000000000000000000",
+   "token": "534314878403211298442287403370034891665228808215236223636719542150109331457",
+   "event_id": "1630950",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.963322,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Spread: Difaâ Hassani El Jadida (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8090400",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0188bdae95ac295c6307f367940fc282e0000000000000000000000000000000",
+   "token": "693913186245744776925043485192699443970618968871131477270714390074697449473",
+   "event_id": "1630950",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.9633908,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Wydad Sportif Témara vs. Difaâ Hassani El Jadida: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8090408",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0130ce600e93afaae38df91ea3c8e2cfe7000000000000000000000000000000",
+   "token": "538545857130074401480971690940175373350654056683534767501756526932353089537",
+   "event_id": "1630950",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.963441,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Wydad Sportif Témara vs. Difaâ Hassani El Jadida: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8127328",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ec0a0c77d4f09b34be8d999a05162f19000000000000000000000000000000",
+   "token": "869358109473554091071542187216778433935746617583497515844463395717255266305",
+   "event_id": "1638415",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.9666212,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Spread: En Avant Guingamp (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8127476",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014db0e549d2e3e20d6ae9d6a86568dbf2000000000000000000000000000000",
+   "token": "589580961530576373428415842699887363041536151802252877568270192492291293185",
+   "event_id": "1638416",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.9668286,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Spread: Dijon Football Côte d'Or (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8164626",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01749b4def8be901a17b0c1a22ed97b9ef000000000000000000000000000000",
+   "token": "658338979924398297544290958355769014751055668344620504951902143106718367745",
+   "event_id": "1648122",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.9676387,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Glentoran FC vs. Cliftonville FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8164644",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b436fa77319f3df4bff5d878140cba1b000000000000000000000000000000",
+   "token": "770724767085345077241769621816318345044201366778940353956384257998789279745",
+   "event_id": "1648122",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798830134.967743,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798912800,
+   "q": "Glentoran FC vs. Cliftonville FC: Cliftonville FC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8177513",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e9b2cd7385c0677f2ce81a9f01a8c189000000000000000000000000000000",
+   "token": "865222264481361173580868955457034760705702775057554595853604515946831020033",
+   "event_id": "1651719",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798830134.9706166,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798907400,
+   "q": "Spread: Gimnastic de Tarragona (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8177524",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0177abf69100c6c8a7b03fb5448ee32fa9000000000000000000000000000000",
+   "token": "663754495334677154264389194890360217013369973690413154239204881525700034561",
+   "event_id": "1651719",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798830134.9706814,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798830073,
+   "end_ts": 1798907400,
+   "q": "Gimnastic de Tarragona vs. CF Rayo Majadahonda: O/U 5.5",
    "touched": null
   }
  ],
