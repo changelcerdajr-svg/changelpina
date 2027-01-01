@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.5 de 28 | corridas: 556
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.5 de 28 | corridas: 557
 - Dias efectivos (con datos para ver llenados): 16.8 de 21.5
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 246 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 164 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,058.97 | P&L: $+58.97 (+5.90%)
-- Efectivo libre: $424.49 | en ordenes abiertas: $474.54 (9) | en posiciones: $160.89 (3)
+- Escaner: 249 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 165 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,059.37 | P&L: $+59.37 (+5.94%)
+- Efectivo libre: $424.46 | en ordenes abiertas: $474.57 (9) | en posiciones: $160.89 (3)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 804 colocadas, 148 llenadas, 367 tocadas sin llenarse (sorteo 30%), 280 expiradas, 0 sin dato
+- Ordenes virtuales: 805 colocadas, 148 llenadas, 368 tocadas sin llenarse (sorteo 30%), 280 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,26 +34,26 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 97.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 98.5c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 10212 | sin dato: 0 | abiertas: 1000 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 10262 | sin dato: 0 | abiertas: 988 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 3555 | 185 | 98.88c | 99.47% | +0.59 pts | +0.23 a +0.95 | 19 |
+| cripto_cierre | todas | 3556 | 185 | 98.88c | 99.47% | +0.59 pts | +0.23 a +0.95 | 19 |
 | cripto_cierre | tocadas | 2184 | 144 | 98.66c | 99.13% | +0.47 pts | -0.12 a +1.05 | 19 |
-| deportes_previo | todas | 4150 | 334 | 98.13c | 98.49% | +0.36 pts | -0.09 a +0.82 | 64 |
-| deportes_previo | tocadas | 3271 | 321 | 97.99c | 98.30% | +0.31 pts | -0.24 a +0.87 | 57 |
-| otros_cierre | todas | 2415 | 83 | 99.01c | 99.75% | +0.74 pts | +0.25 a +1.24 | 6 |
-| otros_cierre | tocadas | 1362 | 75 | 98.73c | 99.56% | +0.83 pts | +0.08 a +1.58 | 6 |
+| deportes_previo | todas | 4154 | 334 | 98.13c | 98.50% | +0.36 pts | -0.09 a +0.82 | 64 |
+| deportes_previo | tocadas | 3273 | 321 | 97.99c | 98.30% | +0.31 pts | -0.24 a +0.87 | 57 |
+| otros_cierre | todas | 2460 | 83 | 99.01c | 99.76% | +0.75 pts | +0.26 a +1.23 | 6 |
+| otros_cierre | tocadas | 1376 | 75 | 98.73c | 99.56% | +0.83 pts | +0.10 a +1.57 | 6 |
 | post_fin_95_97 | todas | 92 | 43 | 96.10c | 100.00% | +3.90 pts | +3.75 a +4.04 | 0 |
 | post_fin_95_97 | tocadas | 74 | 39 | 96.15c | 100.00% | +3.85 pts | +3.72 a +3.98 | 0 |
-| TOTAL | todas | 10212 | 619 | 98.58c | 99.14% | +0.56 pts | +0.32 a +0.81 | 89 |
-| TOTAL | tocadas | 6891 | 557 | 98.33c | 98.83% | +0.50 pts | +0.15 a +0.86 | 82 |
+| TOTAL | todas | 10262 | 619 | 98.58c | 99.15% | +0.57 pts | +0.32 a +0.81 | 89 |
+| TOTAL | tocadas | 6907 | 557 | 98.33c | 98.83% | +0.50 pts | +0.15 a +0.86 | 82 |
 
 Peores casos del registro sombra:
 
