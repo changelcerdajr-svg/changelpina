@@ -2,25 +2,25 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.0 de 28 | corridas: 545
-- Dias efectivos (con datos para ver llenados): 16.4 de 21.0
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.1 de 28 | corridas: 546
+- Dias efectivos (con datos para ver llenados): 16.4 de 21.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 226 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 153 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,057.07 | P&L: $+57.07 (+5.71%)
-- Efectivo libre: $424.99 | en ordenes abiertas: $367.08 (7) | en posiciones: $266.08 (5)
+- Escaner: 228 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 154 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,058.81 | P&L: $+58.81 (+5.88%)
+- Efectivo libre: $425.75 | en ordenes abiertas: $420.11 (8) | en posiciones: $213.70 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 793 colocadas, 148 llenadas, 363 tocadas sin llenarse (sorteo 30%), 275 expiradas, 0 sin dato
+- Ordenes virtuales: 795 colocadas, 148 llenadas, 364 tocadas sin llenarse (sorteo 30%), 275 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
 | Regla | n | Precio medio | Pago real | IC95 del pago | Edge | P&L | Dias medios |
 |---|---|---|---|---|---|---|---|
 | cripto_cierre | 44 | 98.99c | 97.57% | 88.2-99.6% | -1.42 pts | $-33.09 | 0.21 |
-| deportes_previo | 60 | 98.14c | 100.00% | 94.0-100.0% | +1.86 pts | $+57.52 | 0.26 |
+| deportes_previo | 61 | 98.13c | 100.00% | 94.1-100.0% | +1.87 pts | $+58.92 | 0.26 |
 | otros_cierre | 30 | 99.03c | 100.00% | 88.6-100.0% | +0.97 pts | $+15.22 | 0.33 |
 | post_fin_95_97 | 9 | 96.23c | 100.00% | 70.1-100.0% | +3.77 pts | $+18.50 | 0.59 |
-| TOTAL | 143 | 98.47c | 99.25% | 96.1-99.9% | +0.78 pts | $+58.15 | 0.28 |
+| TOTAL | 144 | 98.46c | 99.26% | 96.2-99.9% | +0.80 pts | $+59.55 | 0.28 |
 
 ## Peores casos
 
@@ -34,13 +34,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 97.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 98.4c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $52.38 | 97.4c | 97.4c | deportes_previo |  | Spread: Eastern Illinois Panthers (-17.5) |
-| $52.81 | 99.3c | 99.2c | deportes_previo |  | Cornell Big Red vs. Gonzaga Bulldogs |
+| $52.70 | 98.5c | 98.7c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.81 | 99.3c | 99.6c | deportes_previo |  | Cornell Big Red vs. Gonzaga Bulldogs |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8205 | sin dato: 0 | abiertas: 2718 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 8233 | sin dato: 0 | abiertas: 2697 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -48,14 +47,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 2994 | 182 | 98.78c | 99.43% | +0.65 pts | +0.26 a +1.04 | 17 |
 | cripto_cierre | tocadas | 2054 | 142 | 98.65c | 99.17% | +0.53 pts | -0.04 a +1.10 | 17 |
-| deportes_previo | todas | 3950 | 327 | 98.09c | 98.42% | +0.32 pts | -0.15 a +0.80 | 64 |
-| deportes_previo | tocadas | 3162 | 314 | 97.98c | 98.24% | +0.27 pts | -0.31 a +0.84 | 57 |
-| otros_cierre | todas | 1174 | 80 | 98.88c | 99.91% | +1.04 pts | +0.84 a +1.23 | 1 |
-| otros_cierre | tocadas | 785 | 72 | 98.69c | 99.87% | +1.18 pts | +0.91 a +1.45 | 1 |
+| deportes_previo | todas | 3964 | 329 | 98.09c | 98.42% | +0.33 pts | -0.15 a +0.81 | 64 |
+| deportes_previo | tocadas | 3176 | 316 | 97.98c | 98.25% | +0.27 pts | -0.29 a +0.84 | 57 |
+| otros_cierre | todas | 1188 | 80 | 98.88c | 99.92% | +1.04 pts | +0.84 a +1.23 | 1 |
+| otros_cierre | tocadas | 795 | 72 | 98.69c | 99.87% | +1.18 pts | +0.91 a +1.45 | 1 |
 | post_fin_95_97 | todas | 87 | 40 | 96.10c | 100.00% | +3.90 pts | +3.74 a +4.05 | 0 |
 | post_fin_95_97 | tocadas | 70 | 36 | 96.14c | 100.00% | +3.86 pts | +3.72 a +4.00 | 0 |
-| TOTAL | todas | 8205 | 605 | 98.44c | 99.02% | +0.58 pts | +0.31 a +0.86 | 82 |
-| TOTAL | tocadas | 6071 | 544 | 98.28c | 98.79% | +0.51 pts | +0.15 a +0.87 | 75 |
+| TOTAL | todas | 8233 | 607 | 98.43c | 99.02% | +0.59 pts | +0.31 a +0.86 | 82 |
+| TOTAL | tocadas | 6095 | 546 | 98.28c | 98.79% | +0.52 pts | +0.16 a +0.88 | 75 |
 
 Peores casos del registro sombra:
 
