@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.1 de 28 | corridas: 546
-- Dias efectivos (con datos para ver llenados): 16.4 de 21.1
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 21.1 de 28 | corridas: 547
+- Dias efectivos (con datos para ver llenados): 16.5 de 21.1
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 228 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 154 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,058.81 | P&L: $+58.81 (+5.88%)
-- Efectivo libre: $425.75 | en ordenes abiertas: $420.11 (8) | en posiciones: $213.70 (4)
+- Escaner: 230 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 155 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,059.13 | P&L: $+59.13 (+5.91%)
+- Efectivo libre: $425.58 | en ordenes abiertas: $420.27 (8) | en posiciones: $213.70 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 795 colocadas, 148 llenadas, 364 tocadas sin llenarse (sorteo 30%), 275 expiradas, 0 sin dato
+- Ordenes virtuales: 797 colocadas, 148 llenadas, 365 tocadas sin llenarse (sorteo 30%), 276 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,27 +34,27 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.01 | 99.5c | 99.8c | otros_cierre |  | Will the next Meta Muse Spark model be released on December 26, 2026? |
 | $54.18 | 99.7c | 97.7c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
-| $52.70 | 98.5c | 98.7c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
+| $52.70 | 98.5c | 99.2c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
 | $52.81 | 99.3c | 99.6c | deportes_previo |  | Cornell Big Red vs. Gonzaga Bulldogs |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 8233 | sin dato: 0 | abiertas: 2697 | abiertas mas de 7 dias despues de su fecha de fin: 3
+- Resueltas: 8251 | sin dato: 0 | abiertas: 2694 | abiertas mas de 7 dias despues de su fecha de fin: 3
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 2994 | 182 | 98.78c | 99.43% | +0.65 pts | +0.26 a +1.04 | 17 |
-| cripto_cierre | tocadas | 2054 | 142 | 98.65c | 99.17% | +0.53 pts | -0.04 a +1.10 | 17 |
-| deportes_previo | todas | 3964 | 329 | 98.09c | 98.42% | +0.33 pts | -0.15 a +0.81 | 64 |
-| deportes_previo | tocadas | 3176 | 316 | 97.98c | 98.25% | +0.27 pts | -0.29 a +0.84 | 57 |
-| otros_cierre | todas | 1188 | 80 | 98.88c | 99.92% | +1.04 pts | +0.84 a +1.23 | 1 |
-| otros_cierre | tocadas | 795 | 72 | 98.69c | 99.87% | +1.18 pts | +0.91 a +1.45 | 1 |
+| cripto_cierre | todas | 2996 | 182 | 98.78c | 99.37% | +0.59 pts | +0.16 a +1.01 | 19 |
+| cripto_cierre | tocadas | 2056 | 142 | 98.65c | 99.08% | +0.43 pts | -0.19 a +1.05 | 19 |
+| deportes_previo | todas | 3974 | 330 | 98.09c | 98.43% | +0.34 pts | -0.14 a +0.81 | 64 |
+| deportes_previo | tocadas | 3186 | 317 | 97.98c | 98.26% | +0.28 pts | -0.28 a +0.85 | 57 |
+| otros_cierre | todas | 1194 | 81 | 98.88c | 99.92% | +1.04 pts | +0.85 a +1.23 | 1 |
+| otros_cierre | tocadas | 801 | 73 | 98.69c | 99.88% | +1.18 pts | +0.92 a +1.45 | 1 |
 | post_fin_95_97 | todas | 87 | 40 | 96.10c | 100.00% | +3.90 pts | +3.74 a +4.05 | 0 |
 | post_fin_95_97 | tocadas | 70 | 36 | 96.14c | 100.00% | +3.86 pts | +3.72 a +4.00 | 0 |
-| TOTAL | todas | 8233 | 607 | 98.43c | 99.02% | +0.59 pts | +0.31 a +0.86 | 82 |
-| TOTAL | tocadas | 6095 | 546 | 98.28c | 98.79% | +0.52 pts | +0.16 a +0.88 | 75 |
+| TOTAL | todas | 8251 | 609 | 98.43c | 99.00% | +0.57 pts | +0.29 a +0.85 | 84 |
+| TOTAL | tocadas | 6113 | 548 | 98.27c | 98.76% | +0.49 pts | +0.12 a +0.86 | 77 |
 
 Peores casos del registro sombra:
 
