@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 339.0075,
+ "cash": 339.0053,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
   {
@@ -204,7 +204,7 @@
    "liq": 1933
   },
   {
-   "oid": "4852052-1798824772",
+   "oid": "4852052-1798826549",
    "id": "4852052",
    "q": "Will the lowest 2026 Great Salt Lake elevation be 4,189.3 or 4,189.4 ft?",
    "cat": "clima",
@@ -215,18 +215,18 @@
    "token": "53334267867896358299814788649474424793748208081546425789047920327894037607848",
    "event_id": "1065588",
    "game_ts": null,
-   "placed_ts": 1798824854.6415727,
+   "placed_ts": 1798826611.0654287,
    "px": 0.997,
    "tick": 0.001,
    "mid": 0.9975,
    "bid": 0.996,
    "ask": 0.999,
-   "shares": 49.0108,
-   "cost": 48.8638,
-   "ts": 1798824772.848587,
+   "shares": 49.013,
+   "cost": 48.866,
+   "ts": 1798826549.281672,
    "end_ts": 1798865940.0,
-   "hours": 11.44,
-   "liq": 2170
+   "hours": 10.94,
+   "liq": 2149
   }
  ],
  "positions": [
@@ -284,7 +284,7 @@
    "hours": 17.97,
    "liq": 1841,
    "fill_ts": 1798612875.697551,
-   "mark": 0.99,
+   "mark": 0.9905,
    "stuck": false,
    "disputed": false
   },
@@ -371,7 +371,7 @@
    "hours": 17.95,
    "liq": 1789,
    "fill_ts": 1798761778.895455,
-   "mark": 0.991,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
   },
@@ -400,7 +400,7 @@
    "hours": 18.22,
    "liq": 17287,
    "fill_ts": 1798772559.223087,
-   "mark": 0.987,
+   "mark": 0.9795,
    "stuck": false,
    "disputed": false
   }
@@ -13227,14 +13227,34 @@
    "placed": 1,
    "shadow_open": 872,
    "shadow_closed": 74
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 3,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-01T18:03:31Z",
+   "equity": 977.32,
+   "cash": 339.01,
+   "orders": 9,
+   "positions": 6,
+   "closed": 139,
+   "scanned": 15323,
+   "candidates": 215,
+   "placed": 1,
+   "shadow_open": 873,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 853,
+  "placed": 854,
   "filled": 145,
   "expired": 382,
-  "touched_not_filled": 317
+  "touched_not_filled": 318
  },
  "shadow": [
   {
@@ -22641,96 +22661,6 @@
    "touched": 0
   },
   {
-   "id": "8154290",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01d1a7d8d69762406f4c36b6250daaece9000000000000000000000000000000",
-   "token": "822742322709448940448904421790497677134068775407496132545254082385335549952",
-   "event_id": "1645301",
-   "game_ts": null,
-   "placed_ts": 1798783373.0935898,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798783315,
-   "end_ts": 1798783500,
-   "q": "Bitcoin Up or Down - January 1, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8154291",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x017e71266dc985f264f33f0f4828c39a84000000000000000000000000000000",
-   "token": "675716512122445139505033567862760329788535364834456479549806508352735281152",
-   "event_id": "1645299",
-   "game_ts": null,
-   "placed_ts": 1798783373.093623,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798783315,
-   "end_ts": 1798783500,
-   "q": "Solana Up or Down - January 1, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8154294",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0133ab31dd0a436b42f08357665d2d92f7000000000000000000000000000000",
-   "token": "543603591827890424255717793654153144851038986672125331380171458588708962304",
-   "event_id": "1645297",
-   "game_ts": null,
-   "placed_ts": 1798783373.0936728,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798783315,
-   "end_ts": 1798783500,
-   "q": "XRP Up or Down - January 1, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8154295",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0158848b5e4e99ebefc4052295cbd7cda5000000000000000000000000000000",
-   "token": "608710178165817395966383635468038616398953541681349280515576578459603828736",
-   "event_id": "1645300",
-   "game_ts": null,
-   "placed_ts": 1798783373.0936942,
-   "shares": 50.4541,
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798783315,
-   "end_ts": 1798783500,
-   "q": "Dogecoin Up or Down - January 1, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8154304",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01fdda0066f52b484e8509f87236fc0db9000000000000000000000000000000",
-   "token": "900829747518508423204841236936922512728493818704257550466038752896656343040",
-   "event_id": "1645311",
-   "game_ts": null,
-   "placed_ts": 1798783373.093774,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798783315,
-   "end_ts": 1798783500,
-   "q": "Ethereum Up or Down - January 1, 1:00AM-1:05AM ET",
-   "touched": null
-  },
-  {
    "id": "8140558",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -22746,7 +22676,7 @@
    "ts": 1798783315,
    "end_ts": 1798847940,
    "q": "Will \"stupid song - Olivia Rodrigo\" be the #2 US song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140595",
@@ -22764,7 +22694,7 @@
    "ts": 1798783315,
    "end_ts": 1798847940,
    "q": "Will \"Stop The Wedding! - Ashe\" be the #2 song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8140600",
@@ -22782,7 +22712,7 @@
    "ts": 1798783315,
    "end_ts": 1798847940,
    "q": "Will \"the cure - Olivia Rodrigo\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140602",
@@ -22800,7 +22730,7 @@
    "ts": 1798783315,
    "end_ts": 1798847940,
    "q": "Will \"Nicole Kidman - ADÉLA\" be the #2 song this week?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140610",
@@ -22818,7 +22748,7 @@
    "ts": 1798783315,
    "end_ts": 1798847940,
    "q": "Will \"Last Christmas - Wham!\" be the #2 song this week?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "734885",
@@ -22836,7 +22766,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Donald Trump visit New Hampshire in 2026?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "734887",
@@ -22854,7 +22784,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Donald Trump visit New Mexico in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "734895",
@@ -22872,7 +22802,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Donald Trump visit Rhode Island in 2026?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8091526",
@@ -22890,7 +22820,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Netflix Game Controller be #1 Free App in the US Apple App Store on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8091536",
@@ -22908,7 +22838,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be less than 37.0 on January 1, 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8091540",
@@ -22926,7 +22856,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be between 38.5 and 38.9 on January 1, 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8091541",
@@ -22944,7 +22874,7 @@
    "ts": 1798783315,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be 39.0 or higher on January 1, 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8168197",
@@ -22962,7 +22892,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin reach $57,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168198",
@@ -22980,7 +22910,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin reach $56,000 on January 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8168199",
@@ -22998,7 +22928,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin reach $55,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168200",
@@ -23016,7 +22946,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin reach $54,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168201",
@@ -23034,7 +22964,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin reach $53,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168202",
@@ -23052,7 +22982,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin reach $52,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168208",
@@ -23070,7 +23000,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin dip to $46,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168209",
@@ -23088,7 +23018,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin dip to $45,000 on January 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8168210",
@@ -23106,7 +23036,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin dip to $44,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168211",
@@ -23124,7 +23054,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin dip to $43,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168212",
@@ -23142,7 +23072,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Bitcoin dip to $42,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168213",
@@ -23160,7 +23090,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum reach $1,900 on January 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8168214",
@@ -23178,7 +23108,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum reach $1,850 on January 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8168215",
@@ -23196,7 +23126,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum reach $1,800 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168216",
@@ -23214,7 +23144,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum reach $1,750 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168222",
@@ -23232,7 +23162,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum dip to $1,450 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168223",
@@ -23250,7 +23180,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum dip to $1,400 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168224",
@@ -23268,7 +23198,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum dip to $1,350 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168225",
@@ -23286,7 +23216,7 @@
    "ts": 1798783315,
    "end_ts": 1798866000,
    "q": "Will Ethereum dip to $1,300 on January 1?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8154895",
@@ -28866,6 +28796,114 @@
    "ts": 1798824772,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $65 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153173",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x026611d00ff0b81adc3c4519541022b885000b00000000000000000000000100",
+   "token": "1084967036809440678954184299415970597458749382215497587327880361805411778817",
+   "event_id": "1644995",
+   "game_ts": null,
+   "placed_ts": 1798826611.1362312,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798826549,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Lucknow be 17°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153204",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02cfbfe72dc6666ceb77f749b79e5783ff000b00000000000000000000000300",
+   "token": "1271687505696245634505232139397308262084111378782983293847507521540611638017",
+   "event_id": "1645004",
+   "game_ts": null,
+   "placed_ts": 1798826611.1363375,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798826549,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Tel Aviv be 17°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153227",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02f901372511beae50b4e12f36ba4e7d80000b00000000000000000000000300",
+   "token": "1344579004743618557190126857084391057807329206971817198277293476031909331713",
+   "event_id": "1645009",
+   "game_ts": null,
+   "placed_ts": 1798826611.1364048,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798826549,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Tokyo be 7°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153463",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x027ec0d62b0d06e40b29a3c4bff5ade9be000b00000000000000000000000300",
+   "token": "1128579336589567265398669015199518880568811708179081153131057637508186637057",
+   "event_id": "1645079",
+   "game_ts": null,
+   "placed_ts": 1798826611.1366897,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798826549,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Istanbul be 13°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057263",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x02ada3304cd0fa5b90d3d2dfd18eedd4e5000b00000000000000000000000400",
+   "token": "1211416526194862863962150776761269384550566718851266578926977088205801653248",
+   "event_id": "1621514",
+   "game_ts": null,
+   "placed_ts": 1798826611.1690826,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798826549,
+   "end_ts": 1798909200,
+   "q": "Will the price of XRP be between $0.70 and $0.80 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057264",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01308731b50e66cf9f7205f204a3a6fe32000000000000000000000000000000",
+   "token": "538054583554281521595614637596190951336650076866074771605419741139051741185",
+   "event_id": "1621513",
+   "game_ts": null,
+   "placed_ts": 1798826611.1691086,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798826549,
+   "end_ts": 1798909200,
+   "q": "Will the price of XRP be above $0.80 on January 2?",
    "touched": null
   }
  ],
