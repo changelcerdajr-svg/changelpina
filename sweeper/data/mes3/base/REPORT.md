@@ -2,14 +2,14 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.4 de 28 | corridas: 176
-- Dias efectivos (con datos para ver llenados): 6.4 de 6.4
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.5 de 28 | corridas: 177
+- Dias efectivos (con datos para ver llenados): 6.5 de 6.5
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 285 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 176 corridas
-- Capital inicial: $1,000.00 | valor actual: $986.99 | P&L: $-13.01 (-1.30%)
-- Efectivo libre: $394.74 | en ordenes abiertas: $498.56 (11) | en posiciones: $93.57 (2)
+- Escaner: 289 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 177 corridas
+- Capital inicial: $1,000.00 | valor actual: $987.14 | P&L: $-12.86 (-1.29%)
+- Efectivo libre: $394.73 | en ordenes abiertas: $498.57 (11) | en posiciones: $93.57 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 201 colocadas, 37 llenadas, 2 que solo se habrian llenado en la lectura optimista, 153 expiradas, 0 sin dato
+- Ordenes virtuales: 202 colocadas, 37 llenadas, 2 que solo se habrian llenado en la lectura optimista, 154 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -30,12 +30,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $49.35 | 99.5c | 99.5c | cripto_cierre |  | XRP Up or Down - January 1, 4:00PM-8:00PM ET |
+| $49.35 | 99.5c | 99.8c | cripto_cierre |  | XRP Up or Down - January 1, 4:00PM-8:00PM ET |
 | $44.22 | 97.2c | 97.5c | deportes_previo |  | Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 4869 | sin dato: 0 | abiertas: 883 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 4870 | sin dato: 0 | abiertas: 883 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -44,7 +44,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | todas | 1542 | 516 | 99.12c | 99.29% | +0.17 pts | -0.30 a +0.65 | 11 |
 | cripto_cierre | optimista | 287 | 115 | 98.64c | 96.17% | -2.47 pts | -5.05 a +0.11 | 11 |
 | cripto_cierre | conservadora | 248 | 108 | 98.53c | 95.56% | -2.97 pts | -5.95 a +0.02 | 11 |
-| deportes_previo | todas | 1477 | 502 | 98.20c | 98.30% | +0.10 pts | -0.76 a +0.97 | 26 |
+| deportes_previo | todas | 1478 | 503 | 98.20c | 98.31% | +0.10 pts | -0.76 a +0.97 | 26 |
 | deportes_previo | optimista | 65 | 57 | 98.15c | 98.46% | +0.31 pts | -2.71 a +3.33 | 1 |
 | deportes_previo | conservadora | 61 | 55 | 98.09c | 98.36% | +0.27 pts | -2.95 a +3.49 | 1 |
 | otros_cierre | todas | 1795 | 693 | 99.05c | 99.67% | +0.61 pts | +0.31 a +0.92 | 6 |
@@ -53,7 +53,7 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | post_fin_95_97 | todas | 55 | 38 | 95.96c | 98.18% | +2.22 pts | -1.34 a +5.78 | 1 |
 | post_fin_95_97 | optimista | 15 | 14 | 96.12c | 93.33% | -2.79 pts | -16.05 a +10.48 | 1 |
 | post_fin_95_97 | conservadora | 14 | 13 | 96.16c | 92.86% | -3.31 pts | -17.53 a +10.92 | 1 |
-| TOTAL | todas | 4869 | 1745 | 98.78c | 99.12% | +0.34 pts | +0.01 a +0.66 | 44 |
+| TOTAL | todas | 4870 | 1746 | 98.78c | 99.12% | +0.34 pts | +0.01 a +0.66 | 44 |
 | TOTAL | optimista | 477 | 261 | 98.55c | 96.23% | -2.33 pts | -4.27 a -0.38 | 18 |
 | TOTAL | conservadora | 412 | 238 | 98.43c | 95.63% | -2.79 pts | -5.04 a -0.55 | 18 |
 
@@ -72,7 +72,7 @@ Peores casos del registro sombra:
 
 ## Veredicto
 
-El periodo sigue abierto (6.4 de 28 dias). Hasta ahora: **Sin ventaja**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
+El periodo sigue abierto (6.5 de 28 dias). Hasta ahora: **Sin ventaja**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
 - Optimista: -2.33 pts (IC95 -4.27 a -0.38; n=477, 261 eventos, 18 perdidas)
 - Conservadora: -2.79 pts (IC95 -5.04 a -0.55; n=412, 238 eventos, 18 perdidas)

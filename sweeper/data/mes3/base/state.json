@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 394.7446,
+ "cash": 394.7314,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -28,34 +28,6 @@
    "end_ts": 1798847940.0,
    "hours": 6.91,
    "liq": 1933,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
-  {
-   "oid": "8162241-1798823077",
-   "id": "8162241",
-   "q": "Spread: Rider Broncs (-12.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1580706",
-   "side": 1,
-   "condition_id": "0x0103f1b44e2204efd46a5df97a6140b67c000000000000000000000000000000",
-   "token": "459281571665931626422604293710554918623873980027756689056439657541123702785",
-   "event_id": "1580706",
-   "game_ts": 1798848000.0,
-   "placed_ts": 1798823184.470981,
-   "px": 0.977,
-   "tick": 0.001,
-   "mid": 0.9775,
-   "bid": 0.965,
-   "ask": 0.99,
-   "shares": 50.5054,
-   "cost": 49.3437,
-   "ts": 1798823077.881095,
-   "end_ts": 1798848000.0,
-   "hours": 6.92,
-   "liq": 9135,
    "vol_opt": 0.0,
    "vol_cons": 0.0,
    "t_opt": null
@@ -311,6 +283,31 @@
    "vol_opt": 0.0,
    "vol_cons": 0.0,
    "t_opt": null
+  },
+  {
+   "oid": "7973140-1798848294",
+   "id": "7973140",
+   "q": "Spread: Georgia (-24.5)",
+   "cat": "deportes",
+   "rule": "post_fin_95_97",
+   "event": "1599202",
+   "side": 1,
+   "condition_id": "0x019bda60a0648cf638b1894fb8fe222c06000000000000000000000000000000",
+   "token": "727681329373727146611340134936407491749884069157070783004396231752241119233",
+   "event_id": "1599202",
+   "game_ts": 1798837200.0,
+   "placed_ts": 1798848398.061638,
+   "px": 0.955,
+   "tick": 0.001,
+   "mid": 0.955,
+   "bid": 0.954,
+   "ask": 0.956,
+   "shares": 51.6826,
+   "cost": 49.3569,
+   "ts": 1798848294.513634,
+   "end_ts": 1798837200.0,
+   "hours": -3.08,
+   "liq": 91642
   }
  ],
  "positions": [
@@ -374,7 +371,9 @@
    "vol_cons": 920.25,
    "t_opt": 1798845839,
    "fill_ts": 1798845839,
-   "mark": 0.995
+   "mark": 0.998,
+   "stuck": false,
+   "disputed": false
   }
  ],
  "closed": [
@@ -5190,13 +5189,33 @@
    "placed": 0,
    "shadow_open": 883,
    "shadow_closed": 8
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 4,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T00:06:38Z",
+   "equity": 987.14,
+   "cash": 394.73,
+   "orders": 11,
+   "positions": 2,
+   "closed": 35,
+   "scanned": 16746,
+   "candidates": 410,
+   "placed": 1,
+   "shadow_open": 883,
+   "shadow_closed": 1
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 201,
+  "placed": 202,
   "filled": 37,
-  "expired": 153,
+  "expired": 154,
   "touched_not_filled": 0,
   "solo_optimista": 2
  },
@@ -11003,28 +11022,6 @@
    "ts": 1798754621,
    "end_ts": 1798862400,
    "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 7.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8160814",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x0196e89535f6997cae538ffbe59e9ebd0c000000000000000000000000000000",
-   "token": "718945136167529486919476211278302853259280645974827019631158745606945505280",
-   "event_id": "1631141",
-   "game_ts": 1798844400.0,
-   "placed_ts": 1798758363.8620012,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798758262,
-   "end_ts": 1798844400,
-   "q": "Minnesota Wild vs. Pittsburgh Penguins: O/U 2.5",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -19117,7 +19114,11 @@
    "ts": 1798823077,
    "end_ts": 1798848000,
    "q": "Spread: Rider Broncs (-12.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8172067",
@@ -22969,6 +22970,24 @@
    "ts": 1798847438,
    "end_ts": 1798945200,
    "q": "Vancouver Canucks vs. Utah: O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "7973140",
+   "rule": "post_fin_95_97",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x019bda60a0648cf638b1894fb8fe222c06000000000000000000000000000000",
+   "token": "727681329373727146611340134936407491749884069157070783004396231752241119233",
+   "event_id": "1599202",
+   "game_ts": 1798837200.0,
+   "placed_ts": 1798848398.0912888,
+   "shares": 52.356,
+   "px": 0.955,
+   "tick": 0.001,
+   "ts": 1798848294,
+   "end_ts": 1798837200,
+   "q": "Spread: Georgia (-24.5)",
    "touched": null
   }
  ],
