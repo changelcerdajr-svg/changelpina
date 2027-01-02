@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 428.324,
+ "cash": 428.0646,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "8168198-1798822869",
-   "id": "8168198",
-   "q": "Will Bitcoin reach $56,000 on January 1?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1649332",
-   "side": 1,
-   "condition_id": "0x01081f51830de030a8867ba9fc517ee660000000000000000000000000000000",
-   "token": "466663776795542367636536007302823608587216816236060117855565502923151507457",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798822972.99164,
-   "px": 0.998,
-   "tick": 0.001,
-   "mid": 0.9985,
-   "bid": 0.998,
-   "ask": 0.999,
-   "shares": 53.0784,
-   "cost": 52.9722,
-   "ts": 1798822869.60679,
-   "end_ts": 1798866000.0,
-   "hours": 11.98,
-   "liq": 32704
-  },
   {
    "oid": "8168201-1798830073",
    "id": "8168201",
@@ -77,31 +52,6 @@
    "end_ts": 1798866000.0,
    "hours": 7.98,
    "liq": 21172
-  },
-  {
-   "oid": "7948438-1798847232",
-   "id": "7948438",
-   "q": "Sydney FC vs. Brisbane Roar FC: O/U 6.5",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1592760",
-   "side": 1,
-   "condition_id": "0x01fca8c30caab9345d3ebe8d86482fffa9000000000000000000000000000000",
-   "token": "898723060817259204462042859212467797612603126383604569709319723984636346369",
-   "event_id": "1592760",
-   "game_ts": 1798879200.0,
-   "placed_ts": 1798847334.2122216,
-   "px": 0.977,
-   "tick": 0.001,
-   "mid": 0.9775,
-   "bid": 0.975,
-   "ask": 0.98,
-   "shares": 54.2811,
-   "cost": 53.0326,
-   "ts": 1798847232.538151,
-   "end_ts": 1798879200.0,
-   "hours": 8.88,
-   "liq": 7844
   },
   {
    "oid": "8033882-1798851664",
@@ -227,6 +177,56 @@
    "end_ts": 1798909200.0,
    "hours": 11.98,
    "liq": 22761
+  },
+  {
+   "oid": "8034594-1798869687",
+   "id": "8034594",
+   "q": "Spread: Manchester United FC (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1616148",
+   "side": 1,
+   "condition_id": "0x01572c9040c0970d8818c7e4334d13f83f000000000000000000000000000000",
+   "token": "606336109109778297669015938801718741873353046942732852457922530085988990977",
+   "event_id": "1616148",
+   "game_ts": 1798893000.0,
+   "placed_ts": 1798869834.869347,
+   "px": 0.993,
+   "tick": 0.001,
+   "mid": 0.993,
+   "bid": 0.99,
+   "ask": 0.996,
+   "shares": 53.5066,
+   "cost": 53.1321,
+   "ts": 1798869687.343229,
+   "end_ts": 1798893000.0,
+   "hours": 6.48,
+   "liq": 39221
+  },
+  {
+   "oid": "8057151-1798869687",
+   "id": "8057151",
+   "q": "Will the price of Bitcoin be less than $40,000 on January 2?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1621470",
+   "side": 1,
+   "condition_id": "0x02ff9cc95c9654b49e0d0013ac69a2e6fa000b00000000000000000000000000",
+   "token": "1356253799814973576976058169318072974587052735375108406575507630149473402881",
+   "event_id": "1621470",
+   "game_ts": null,
+   "placed_ts": 1798869834.870459,
+   "px": 0.997,
+   "tick": 0.001,
+   "mid": 0.997,
+   "bid": 0.996,
+   "ask": 0.998,
+   "shares": 53.2919,
+   "cost": 53.1321,
+   "ts": 1798869687.343229,
+   "end_ts": 1798909200.0,
+   "hours": 10.98,
+   "liq": 23087
   }
  ],
  "positions": [
@@ -13706,14 +13706,34 @@
    "placed": 2,
    "shadow_open": 915,
    "shadow_closed": 10
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 5,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T06:03:55Z",
+   "equity": 1062.64,
+   "cash": 428.06,
+   "orders": 9,
+   "positions": 3,
+   "closed": 149,
+   "scanned": 20192,
+   "candidates": 491,
+   "placed": 2,
+   "shadow_open": 907,
+   "shadow_closed": 52
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 826,
+  "placed": 828,
   "filled": 152,
-  "expired": 286,
-  "touched_not_filled": 379
+  "expired": 287,
+  "touched_not_filled": 380
  },
  "shadow": [
   {
@@ -18360,348 +18380,6 @@
    "touched": 0
   },
   {
-   "id": "8168197",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x014a90dbd8ccb96f60406c786be71a5528000000000000000000000000000000",
-   "token": "584059309910798491426291904715322540829990558611605254700166291687773044737",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2707152,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $57,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168198",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01081f51830de030a8867ba9fc517ee660000000000000000000000000000000",
-   "token": "466663776795542367636536007302823608587216816236060117855565502923151507457",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.270732,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $56,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168199",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01e4b027b02931c35c9acf7835d9b3c677000000000000000000000000000000",
-   "token": "856369756699602895268132140414649454350391801524471051965335816587962220545",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2707481,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $55,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168200",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a9908314b4512e23bc84952204561965000000000000000000000000000000",
-   "token": "751907387938188568047221886405199855156772045491173640013174317913143771137",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2707648,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $54,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168201",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0165151a549afd0f0c1a39b01905fdfa3a000000000000000000000000000000",
-   "token": "630910048667770228811552702267922433624836016224891263188505424205155663873",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2707822,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $53,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168202",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01d43eb40fc29befe15aa84ff35210db0e000000000000000000000000000000",
-   "token": "827317189039926895523245627341293764291755311504753158645966197057466138625",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2708004,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $52,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168208",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01d9b13f5f04f351e709ed23c6a2e7c1ab000000000000000000000000000000",
-   "token": "836941979226901961298886449259412952630706571813615150150653277102101495809",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2708716,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin dip to $46,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168209",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01bca44cc2354c9bb136452dc9c2155853000000000000000000000000000000",
-   "token": "785614052570933621916706079702476626305725454189185519374478662366935384065",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2708874,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin dip to $45,000 on January 1?",
-   "touched": 0
-  },
-  {
-   "id": "8168210",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x017f1a785f70daf2ba9db6f20ddefaa234000000000000000000000000000000",
-   "token": "676885116459831483211659325576636210762321705496790536205305906418210045953",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2709038,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin dip to $44,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168211",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01b0c841890f28257c168f8a814090c444000000000000000000000000000000",
-   "token": "764660048084172621428513833564116849315021042760532711823728327290041401345",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2709217,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin dip to $43,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168212",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x010e8f75c7ea231355649a7b01440382bd000000000000000000000000000000",
-   "token": "478038832584979299070432045408488408212073328995835352888811344711479459841",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798783315.2709377,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin dip to $42,000 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168213",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x018dd6bdd7fdf92e279780df815d25fb92000000000000000000000000000000",
-   "token": "702920376611773140246851437506210963767534155867604243400622786930142085121",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.2709534,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum reach $1,900 on January 1?",
-   "touched": 0
-  },
-  {
-   "id": "8168214",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01beb7abe8dad54b9aa1ecf25a53ef9e1b000000000000000000000000000000",
-   "token": "789281445145976584783564897213405579148367631583462796422646341945511641089",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.2709694,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum reach $1,850 on January 1?",
-   "touched": 0
-  },
-  {
-   "id": "8168215",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0159081d8bece48723a706fac4e7858b79000000000000000000000000000000",
-   "token": "609618247893630806553512132087853387971939907389576990360711033434195099649",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.270985,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum reach $1,800 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168216",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01d17c979f515dd3c7fe65ef1d08168ced000000000000000000000000000000",
-   "token": "822443789399024100109245909178732063748051492642423640543810708885154562049",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.271001,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum reach $1,750 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168222",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x017dc37a8ed9388610ee456754480ffefc000000000000000000000000000000",
-   "token": "674517876375386851134888755326756678510770313811667313835507689212514140161",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.2710495,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum dip to $1,450 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168223",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01dcac65272195adb36b2ec88518caca1c000000000000000000000000000000",
-   "token": "842209030281767611845865988916777775089251861256561372428965345643718508545",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.2710662,
-   "shares": 50.4541,
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum dip to $1,400 on January 1?",
-   "touched": 0
-  },
-  {
-   "id": "8168224",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01b3863de51bb3064a29f3a3acc9363e50000000000000000000000000000000",
-   "token": "769504975873723444357817707497552761640739543560021574906992187829508898817",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.2710814,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum dip to $1,350 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168225",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0130597329732a7aa0abc4ee3b4ee81b84000000000000000000000000000000",
-   "token": "537738867876540394271721254489359538465851869023462882861294467091106103297",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798783315.2710977,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum dip to $1,300 on January 1?",
-   "touched": 0
-  },
-  {
    "id": "8033881",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18843,42 +18521,6 @@
    "ts": 1798783264,
    "end_ts": 1798889400,
    "q": "Cagliari Calcio vs. Genoa CFC: Genoa CFC O/U 3.5",
-   "touched": 1
-  },
-  {
-   "id": "8168221",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x014d87c759a8b894bbb60d589546ec9cd1000000000000000000000000000000",
-   "token": "589297182799607230962805448239370880563395802796246928526635890878191763457",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798786965.707356,
-   "shares": 51.4403,
-   "px": 0.972,
-   "tick": 0.001,
-   "ts": 1798786866,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum dip to $1,500 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168226",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x012526e6dae136f0fee88559cf060d7813000000000000000000000000000000",
-   "token": "517954680179705597142905436034338645919173574506117628496069636035251798017",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798786965.7073715,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798786866,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum dip to $1,250 on January 1?",
    "touched": 1
   },
   {
@@ -19384,312 +19026,6 @@
    "end_ts": 1798896600,
    "q": "Novara FC vs. Juventus Next Gen: O/U 6.5",
    "touched": 0
-  },
-  {
-   "id": "8168217",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01f969dad6de1301aa6e8ba5fe8998b562000000000000000000000000000000",
-   "token": "892988350976056996758204696219832467252451693378423169598075115499851612161",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798792184.377121,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum reach $1,700 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168227",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01a6f267f7a39e166f5de6d95feb125e44000000000000000000000000000000",
-   "token": "747282486906352609919011048327776217565802300266905031081689770046309531649",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3771548,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana reach $80 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168228",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x013548a298bb83d02a8936b6938ba8a9de000000000000000000000000000000",
-   "token": "546457052349457244076978082082879838837516937851484552771015676488776155137",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3771682,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana reach $75 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168229",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01639bdbf6263ef45ffe1ed9ef4c5d8745000000000000000000000000000000",
-   "token": "628306408830956288264158040506168915168455015026524119322001338071758405633",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3771815,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana reach $70 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168233",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01071faaa0167defc8c8fccdab03e34ae0000000000000000000000000000000",
-   "token": "464899332223618316207082959629020238229786254215421532819546750490945519617",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3772047,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana dip to $50 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168234",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x017e6458524e81ef52d6f60efe19e9f906000000000000000000000000000000",
-   "token": "675628134523232632491565384694822347844908358553538980912261237642400628737",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3772187,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana dip to $45 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168235",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x012142af069b54889fa82b53ed6ad51b1f000000000000000000000000000000",
-   "token": "511079035666280891825377430433982573141301576659596098664171867001405308929",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3772323,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana dip to $40 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168236",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0128d95e3dc3f95013af48157d19d80fa5000000000000000000000000000000",
-   "token": "524486950871310795233893887787926392872158579584484145427391168391245987841",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798792184.3772454,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will Solana dip to $35 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168237",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x010e416025ec2f7499efd61e4202dca969000000000000000000000000000000",
-   "token": "477499913151301020720063261382099653959461599988579966881243776049951539201",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.3772597,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP reach $0.95 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168238",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01d6b08782e3ca61bc67a07c23f5f06ec2000000000000000000000000000000",
-   "token": "831636481179981354991004056100786127443312374134238042923907444978122489857",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.3772726,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP reach $0.90 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168239",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0105f614d2710fa4fb1549188a0e06e405000000000000000000000000000000",
-   "token": "462845474869494025538968097421353119984109295306537043377905098989569572865",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.377295,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP reach $0.85 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168243",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01cd7142802967310c057fddcffddcc154000000000000000000000000000000",
-   "token": "815298187053508119367278581712541122751523725930268006276417175463592460289",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.3773246,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP dip to $0.65 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168244",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01748aca4191f1a709f1406ce6b890c3f5000000000000000000000000000000",
-   "token": "658225001907979652084444946318457234152489186214212588716889723214569144321",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.3773384,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP dip to $0.60 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168245",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01363c8276b0bd6bf62a6ecd3bbdd728b4000000000000000000000000000000",
-   "token": "548140212154730311969340054517986181082289117765116550193843285608550629377",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.3773508,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP dip to $0.55 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8168246",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x018bf6bf70ea511059fcc733bbcb330a70000000000000000000000000000000",
-   "token": "699607581429954662752705437477322445728804967805721658024280800470860038145",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798792184.3773642,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798866000,
-   "q": "Will XRP dip to $0.50 on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8170244",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01200b5c6f745f4a6d41fc7293338948a6000000000000000000000000000000",
-   "token": "508930365918619894651400731525844704889499399060651271550239257961431040001",
-   "event_id": "1583732",
-   "game_ts": 1798857000.0,
-   "placed_ts": 1798794168.2607346,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798794082,
-   "end_ts": 1798857000,
-   "q": "Josh Okogie: Assists O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "8168232",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x017eedb9abf710a0f6f53ee014e8c7306b000000000000000000000000000000",
-   "token": "676576298329704103525045211248701480739004693671158722826386367850506878977",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798794168.2625449,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798794082,
-   "end_ts": 1798866000,
-   "q": "Will Solana dip to $55 on January 1?",
-   "touched": 1
   },
   {
    "id": "8034594",
@@ -20463,42 +19799,6 @@
    "ts": 1798797672,
    "end_ts": 1798808400,
    "q": "Will Neuralink's valuation hit (LOW) $35B by December 31?",
-   "touched": 1
-  },
-  {
-   "id": "8170564",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x011948fc5fcb29c6bc00be3027f5bf2d40000000000000000000000000000000",
-   "token": "496987754934499235899590069068754783045946774805610535916855475469268549633",
-   "event_id": "1583732",
-   "game_ts": 1798857000.0,
-   "placed_ts": 1798797767.727691,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798797672,
-   "end_ts": 1798857000,
-   "q": "Jordan Walsh: Assists O/U 5.5",
-   "touched": 1
-  },
-  {
-   "id": "8168242",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c21a8737dbb11c26f9d86a12a0f4e77b000000000000000000000000000000",
-   "token": "795264270030641589339680911254326197670243628246013731836217163663508766721",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798797767.7286472,
-   "shares": 51.0725,
-   "px": 0.979,
-   "tick": 0.001,
-   "ts": 1798797672,
-   "end_ts": 1798866000,
-   "q": "Will XRP dip to $0.70 on January 1?",
    "touched": 1
   },
   {
@@ -21834,24 +21134,6 @@
    "touched": 1
   },
   {
-   "id": "8169940",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x012b74cfa580e7e479379dcb2523a685e8000000000000000000000000000000",
-   "token": "529093473083481628113058132005332709062805807613825966121784548321581334529",
-   "event_id": "1583732",
-   "game_ts": 1798857000.0,
-   "placed_ts": 1798808562.2929602,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798808464,
-   "end_ts": 1798857000,
-   "q": "Lauri Markkanen: Assists O/U 5.5",
-   "touched": 1
-  },
-  {
    "id": "2759175",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -21867,24 +21149,6 @@
    "ts": 1798808464,
    "end_ts": 1798865940,
    "q": "Will Glean's valuation hit (LOW) $5B by December 31?",
-   "touched": 1
-  },
-  {
-   "id": "8168240",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01b7857fccb51870a9eb2a4e890172a94c000000000000000000000000000000",
-   "token": "776567239173266449121349886527116218048771703417102852384236545307444248577",
-   "event_id": "1649335",
-   "game_ts": null,
-   "placed_ts": 1798808562.2939978,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798808464,
-   "end_ts": 1798866000,
-   "q": "Will XRP reach $0.80 on January 1?",
    "touched": 1
   },
   {
@@ -23076,24 +22340,6 @@
    "touched": 1
   },
   {
-   "id": "8168230",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x016ba246c2380fa566fd04af0149a74b36000000000000000000000000000000",
-   "token": "642485475072647073337395438334037654948563259170612894867019336891712405505",
-   "event_id": "1649334",
-   "game_ts": null,
-   "placed_ts": 1798815722.7673855,
-   "shares": 51.1247,
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798815666,
-   "end_ts": 1798866000,
-   "q": "Will Solana reach $65 on January 1?",
-   "touched": 0
-  },
-  {
    "id": "8036517",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -24012,96 +23258,6 @@
    "touched": 1
   },
   {
-   "id": "8140587",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x028ff8a7d7cebe042b144f584cb6ea39de008000000000000000000000000a00",
-   "token": "1159000985562130747688145030755442554587485114742988020878840866696671005184",
-   "event_id": "1641852",
-   "game_ts": null,
-   "placed_ts": 1798822973.0318878,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798822869,
-   "end_ts": 1798847940,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
-   "touched": null
-  },
-  {
-   "id": "8140633",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x02c2032d381823970bde06df1fec731029008000000000000000000000000700",
-   "token": "1247415952077598281903987060978087317605581937642747565375116277308597470976",
-   "event_id": "1641865",
-   "game_ts": null,
-   "placed_ts": 1798822973.0319593,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798822869,
-   "end_ts": 1798847940,
-   "q": "Will \"Last Christmas - Wham!\" be the #1 song this week?",
-   "touched": null
-  },
-  {
-   "id": "8162241",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0103f1b44e2204efd46a5df97a6140b67c000000000000000000000000000000",
-   "token": "459281571665931626422604293710554918623873980027756689056439657541123702785",
-   "event_id": "1580706",
-   "game_ts": 1798848000.0,
-   "placed_ts": 1798822973.032082,
-   "shares": 51.1771,
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798822869,
-   "end_ts": 1798848000,
-   "q": "Spread: Rider Broncs (-12.5)",
-   "touched": null
-  },
-  {
-   "id": "8167717",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01646b31112711da67e053a3def7807315000000000000000000000000000000",
-   "token": "629737364763979418739582900135769646303764225694600883477159495198346051585",
-   "event_id": "1583728",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798822973.0358117,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798822869,
-   "end_ts": 1798849800,
-   "q": "Spread: Pistons (-32.5)",
-   "touched": null
-  },
-  {
-   "id": "8172067",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0136455d4cece6170f01e0507eca1993c2000000000000000000000000000000",
-   "token": "548201325955456412265451591376129802291882560107334589499212037529551241217",
-   "event_id": "1583729",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798822973.038427,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798822869,
-   "end_ts": 1798849800,
-   "q": "Brook Lopez: Assists O/U 5.5",
-   "touched": null
-  },
-  {
    "id": "8035055",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -24117,7 +23273,7 @@
    "ts": 1798822869,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: Club Atlético de Madrid O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8036430",
@@ -24135,7 +23291,7 @@
    "ts": 1798822869,
    "end_ts": 1798898400,
    "q": "Spread: Venezia FC (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8036516",
@@ -24153,7 +23309,7 @@
    "ts": 1798822869,
    "end_ts": 1798898400,
    "q": "ACF Fiorentina vs. SS Lazio: SS Lazio O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8054229",
@@ -24171,7 +23327,7 @@
    "ts": 1798822869,
    "end_ts": 1798896600,
    "q": "Spread: US Sambenedettese (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072516",
@@ -24189,7 +23345,7 @@
    "ts": 1798822869,
    "end_ts": 1798894800,
    "q": "Wealdstone FC vs. Aldershot Town FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8123793",
@@ -24207,7 +23363,7 @@
    "ts": 1798822869,
    "end_ts": 1798894500,
    "q": "Al Dhafra SSC vs. Ajman Club: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8123814",
@@ -24225,7 +23381,7 @@
    "ts": 1798822869,
    "end_ts": 1798894500,
    "q": "Spread: Dubai United FC (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8131322",
@@ -24243,7 +23399,7 @@
    "ts": 1798822869,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131323",
@@ -24261,7 +23417,7 @@
    "ts": 1798822869,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131330",
@@ -24279,7 +23435,7 @@
    "ts": 1798822869,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037510",
@@ -24297,7 +23453,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Spread: Liverpool FC (-5.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037527",
@@ -24315,7 +23471,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Liverpool FC vs. Coventry City FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037612",
@@ -24333,7 +23489,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Sunderland AFC vs. Hull City AFC: O/U 5.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8039724",
@@ -24351,7 +23507,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: Frosinone Calcio O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057150",
@@ -24369,7 +23525,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,100 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057151",
@@ -24387,7 +23543,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be less than $40,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057153",
@@ -24405,7 +23561,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,200 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057154",
@@ -24423,7 +23579,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,300 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057155",
@@ -24441,7 +23597,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $42,000 and $44,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057156",
@@ -24459,7 +23615,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,400 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057157",
@@ -24477,7 +23633,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $44,000 and $46,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057158",
@@ -24495,7 +23651,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,500 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057164",
@@ -24513,7 +23669,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,800 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057165",
@@ -24531,7 +23687,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $52,000 and $54,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057167",
@@ -24549,7 +23705,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $54,000 and $56,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057168",
@@ -24567,7 +23723,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $2,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057170",
@@ -24585,7 +23741,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $2,100 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057173",
@@ -24603,7 +23759,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,100 and $1,200 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057174",
@@ -24621,7 +23777,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $40,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057175",
@@ -24639,7 +23795,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,200 and $1,300 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057176",
@@ -24657,7 +23813,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $42,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057177",
@@ -24675,7 +23831,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,300 and $1,400 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057178",
@@ -24693,7 +23849,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $44,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057179",
@@ -24711,7 +23867,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,400 and $1,500 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057180",
@@ -24729,7 +23885,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $46,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057186",
@@ -24747,7 +23903,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $52,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057187",
@@ -24765,7 +23921,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $54,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057189",
@@ -24783,7 +23939,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,800 and $1,900 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057199",
@@ -24801,7 +23957,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $56,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057202",
@@ -24819,7 +23975,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be greater than $2,000 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057232",
@@ -24837,7 +23993,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $35 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057234",
@@ -24855,7 +24011,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $40 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057235",
@@ -24873,7 +24029,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $20 and $30 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057236",
@@ -24891,7 +24047,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $45 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057237",
@@ -24909,7 +24065,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $30 and $40 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057238",
@@ -24927,7 +24083,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $50 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057239",
@@ -24945,7 +24101,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $55 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057240",
@@ -24963,7 +24119,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $40 and $50 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057245",
@@ -24981,7 +24137,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $70 and $80 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057248",
@@ -24999,7 +24155,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $75 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057249",
@@ -25017,7 +24173,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $90 and $100 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057250",
@@ -25035,7 +24191,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $80 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057251",
@@ -25053,7 +24209,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $100 and $110 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057252",
@@ -25071,7 +24227,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $85 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057253",
@@ -25089,7 +24245,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be greater than $110 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057254",
@@ -25107,7 +24263,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.30 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057256",
@@ -25125,7 +24281,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.40 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057258",
@@ -25143,7 +24299,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.50 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057260",
@@ -25161,7 +24317,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.60 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057261",
@@ -25179,7 +24335,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.60 and $0.70 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057262",
@@ -25197,7 +24353,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.70 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057265",
@@ -25215,7 +24371,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.80 and $0.90 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057266",
@@ -25233,7 +24389,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.90 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057267",
@@ -25251,7 +24407,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.90 and $1.00 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057268",
@@ -25269,7 +24425,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $1.00 and $1.10 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057269",
@@ -25287,7 +24443,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.00 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057270",
@@ -25305,7 +24461,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $1.10 and $1.20 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057271",
@@ -25323,7 +24479,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.10 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057272",
@@ -25341,7 +24497,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.20 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057273",
@@ -25359,7 +24515,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $1.20 and $1.30 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057274",
@@ -25377,7 +24533,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be greater than $1.30 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057275",
@@ -25395,7 +24551,7 @@
    "ts": 1798822869,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.30 on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057862",
@@ -25413,7 +24569,7 @@
    "ts": 1798822869,
    "end_ts": 1798907400,
    "q": "Spread: Cosenza Calcio (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057863",
@@ -25431,7 +24587,7 @@
    "ts": 1798822869,
    "end_ts": 1798907400,
    "q": "Spread: Audace Cerignola (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057910",
@@ -25449,7 +24605,7 @@
    "ts": 1798822869,
    "end_ts": 1798907400,
    "q": "SS Monopoli vs. Altamura Societa' Sportiva SRL: O/U 5.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057934",
@@ -25467,7 +24623,7 @@
    "ts": 1798822869,
    "end_ts": 1798907400,
    "q": "Spread: ASD Pineto Calcio (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057937",
@@ -25485,7 +24641,7 @@
    "ts": 1798822869,
    "end_ts": 1798907400,
    "q": "Spread: Latina Calcio (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072109",
@@ -25503,7 +24659,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Altrincham FC vs. Yeovil Town FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072309",
@@ -25521,7 +24677,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Spread: Sutton United FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072312",
@@ -25539,7 +24695,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Spread: Harrogate Town AFC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072442",
@@ -25557,7 +24713,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Forest Green Rovers FC vs. Barrow AFC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072465",
@@ -25575,7 +24731,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "AFC Fylde vs. Boreham Wood FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131231",
@@ -25593,7 +24749,7 @@
    "ts": 1798822869,
    "end_ts": 1798907400,
    "q": "Al Qadisiyah Saudi Club vs. Al Khaleej Saudi Club: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131755",
@@ -25611,7 +24767,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Heart of Midlothian FC vs. Kilmarnock FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8141634",
@@ -25629,7 +24785,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Spread: Dagenham and Redbridge FC (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8141653",
@@ -25647,7 +24803,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Spread: Chesham United (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8164714",
@@ -25665,7 +24821,7 @@
    "ts": 1798822869,
    "end_ts": 1798902000,
    "q": "Dungannon Swifts vs. Limavady United FC: Dungannon Swifts O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039900",
@@ -25683,7 +24839,7 @@
    "ts": 1798822869,
    "end_ts": 1798911000,
    "q": "AFC Bournemouth vs. Aston Villa FC: AFC Bournemouth O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039907",
@@ -25701,7 +24857,7 @@
    "ts": 1798822869,
    "end_ts": 1798911000,
    "q": "AFC Bournemouth vs. Aston Villa FC: Aston Villa FC O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8090361",
@@ -25719,7 +24875,7 @@
    "ts": 1798822869,
    "end_ts": 1798920000,
    "q": "IR Tanger vs. COD Meknès: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8125020",
@@ -25737,7 +24893,7 @@
    "ts": 1798822869,
    "end_ts": 1798911000,
    "q": "Spread: Burgos CF (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8125034",
@@ -25755,7 +24911,7 @@
    "ts": 1798822869,
    "end_ts": 1798911000,
    "q": "Real Valladolid CF vs. Burgos CF: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8125035",
@@ -25773,7 +24929,7 @@
    "ts": 1798822869,
    "end_ts": 1798911000,
    "q": "Real Valladolid CF vs. Burgos CF: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126882",
@@ -25791,7 +24947,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126886",
@@ -25809,7 +24965,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126891",
@@ -25827,7 +24983,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126984",
@@ -25845,7 +25001,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Rodez Aveyron Football vs. Red Star FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126986",
@@ -25863,7 +25019,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Rodez Aveyron Football vs. Red Star FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8127065",
@@ -25881,7 +25037,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Grenoble Foot 38 vs. FC Sochaux-Montbéliard: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8127075",
@@ -25899,7 +25055,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Grenoble Foot 38 vs. FC Sochaux-Montbéliard: O/U 8.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8127190",
@@ -25917,7 +25073,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Clermont Foot 63 vs. Pau FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8127191",
@@ -25935,7 +25091,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Clermont Foot 63 vs. Pau FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8127384",
@@ -25953,7 +25109,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Montpellier HSC vs. En Avant Guingamp: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8127529",
@@ -25971,43 +25127,7 @@
    "ts": 1798822869,
    "end_ts": 1798912800,
    "q": "Dijon Football Côte d'Or vs. FC Nantes: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "8161159",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0167f8c0f8ba018eece915956b5ca788a6000000000000000000000000000000",
-   "token": "636014931853170926875665468263200460633543259946318420859014741736625799168",
-   "event_id": "1647119",
-   "game_ts": null,
-   "placed_ts": 1798824771.9903798,
-   "shares": 51.1247,
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798824692,
-   "end_ts": 1798826400,
-   "q": "Ethereum Up or Down - January 1, 12:00PM-1:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8168207",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c921ee3daccc450864783377c9d28157000000000000000000000000000000",
-   "token": "807683289195607245510454758527404820288721125477622333616368648578949709825",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798824772.0161831,
-   "shares": 51.1247,
-   "px": 0.978,
-   "tick": 0.001,
-   "ts": 1798824692,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin dip to $47,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8174983",
@@ -26025,7 +25145,7 @@
    "ts": 1798824692,
    "end_ts": 1798891200,
    "q": "Spread: Cultural Leonesa (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039731",
@@ -26043,7 +25163,7 @@
    "ts": 1798824692,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: Frosinone Calcio 1st Half O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8056683",
@@ -26061,7 +25181,7 @@
    "ts": 1798824692,
    "end_ts": 1798905600,
    "q": "Spread: Hapoel Jerusalem FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057244",
@@ -26079,7 +25199,7 @@
    "ts": 1798824692,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $65 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057898",
@@ -26097,7 +25217,7 @@
    "ts": 1798824692,
    "end_ts": 1798907400,
    "q": "Spread: Altamura Societa' Sportiva SRL (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8059018",
@@ -26115,7 +25235,7 @@
    "ts": 1798824692,
    "end_ts": 1798911000,
    "q": "Spread: Maccabi Petah Tikva FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8070534",
@@ -26133,7 +25253,7 @@
    "ts": 1798824692,
    "end_ts": 1798902000,
    "q": "Gillingham FC vs. Exeter City FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072162",
@@ -26151,7 +25271,7 @@
    "ts": 1798824692,
    "end_ts": 1798902000,
    "q": "Spread: Scunthorpe United FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8141615",
@@ -26169,25 +25289,7 @@
    "ts": 1798824692,
    "end_ts": 1798902000,
    "q": "Spread: Dover Athletic FC (-3.5)",
-   "touched": null
-  },
-  {
-   "id": "8163799",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0124ab55087e9fe235304c30e2a46027c7000000000000000000000000000000",
-   "token": "517101834030644768432643832619257057350808435430994997697735099723028627457",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798826548.6371145,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798826482,
-   "end_ts": 1798853400,
-   "q": "Spread: Mavericks (-14.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7948512",
@@ -26205,25 +25307,7 @@
    "ts": 1798826482,
    "end_ts": 1798862400,
    "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: Wellington Phoenix FC O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "8168203",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01edff1fa0955358a66a7b7708dab25fb2000000000000000000000000000000",
-   "token": "872816400923917393972693305477378865747662615937628573269382471364399595521",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798826548.6506925,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798826482,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $51,000 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072220",
@@ -26241,7 +25325,7 @@
    "ts": 1798826482,
    "end_ts": 1798902000,
    "q": "Carlisle United FC vs. Solihull Moors FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072368",
@@ -26259,7 +25343,7 @@
    "ts": 1798826482,
    "end_ts": 1798902000,
    "q": "Tamworth FC vs. Gateshead FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8056732",
@@ -26277,7 +25361,7 @@
    "ts": 1798826482,
    "end_ts": 1798905600,
    "q": "Bnei Sakhnin FC vs. Hapoel Haifa FC: O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8056757",
@@ -26295,7 +25379,7 @@
    "ts": 1798826482,
    "end_ts": 1798903800,
    "q": "Spread: Hapoel Ramat Gan Givatayim FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057263",
@@ -26313,7 +25397,7 @@
    "ts": 1798826482,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.70 and $0.80 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057824",
@@ -26331,7 +25415,7 @@
    "ts": 1798826482,
    "end_ts": 1798907400,
    "q": "Spread: AZ Picerno (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8090487",
@@ -26349,7 +25433,7 @@
    "ts": 1798826482,
    "end_ts": 1798905600,
    "q": "Spread: US Amal Tiznit (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8126801",
@@ -26367,7 +25451,7 @@
    "ts": 1798826482,
    "end_ts": 1798912800,
    "q": "Spread: USL Dunkerque (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8127177",
@@ -26385,7 +25469,7 @@
    "ts": 1798826482,
    "end_ts": 1798912800,
    "q": "Spread: Clermont Foot 63 (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8127178",
@@ -26403,7 +25487,7 @@
    "ts": 1798826482,
    "end_ts": 1798912800,
    "q": "Spread: Pau FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917948",
@@ -26421,7 +25505,7 @@
    "ts": 1798826482,
    "end_ts": 1798934400,
    "q": "Long Beach State Beach vs. California-San Diego Tritons (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8070569",
@@ -30129,6 +29213,798 @@
    "ts": 1798866066,
    "end_ts": 1798956000,
    "q": "Spread: Perth Glory FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8141633",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e6f1617efffb6b320cd8fa81cedeb061000000000000000000000000000000",
+   "token": "860353622841351703755968531942764986732746791166445906419936190652026454017",
+   "event_id": "1642283",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798869834.92239,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798902000,
+   "q": "Spread: Chelmsford City (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8057183",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x02a3eeaa81605ca4ae654d15007adaac94000b00000000000000000000000600",
+   "token": "1194268981171805598899413141540296380648429526064024742564211948034780562945",
+   "event_id": "1621471",
+   "game_ts": null,
+   "placed_ts": 1798869834.9306285,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798909200,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057241",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x0265ae3110635165cd6335335d2152a6ab000b00000000000000000000000400",
+   "token": "1084279477336731548010487638057985711637209497398078032195436895427847259136",
+   "event_id": "1621512",
+   "game_ts": null,
+   "placed_ts": 1798869834.9306693,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798909200,
+   "q": "Will the price of Solana be between $50 and $60 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057242",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01a644b5468f52be5321131e1436b903d7000000000000000000000000000000",
+   "token": "746083667269226868018017092002468427633891307149761788639081184504901009409",
+   "event_id": "1621511",
+   "game_ts": null,
+   "placed_ts": 1798869834.9306872,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798909200,
+   "q": "Will the price of Solana be above $60 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057243",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0265ae3110635165cd6335335d2152a6ab000b00000000000000000000000500",
+   "token": "1084279477336731548010487638057985711637209497398078032195436895427847259393",
+   "event_id": "1621512",
+   "game_ts": null,
+   "placed_ts": 1798869834.930703,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798909200,
+   "q": "Will the price of Solana be between $60 and $70 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8041792",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015261eed073c24debf7e904498926105f000000000000000000000000000000",
+   "token": "597870215710616528125034548569461292593518570626070658384451602577788764161",
+   "event_id": "1617588",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798869834.9496837,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798920000,
+   "q": "Spread: OGC Nice (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8041819",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014cdbdbbbbf60c232dcc99ad127098efe000000000000000000000000000000",
+   "token": "588110631956817706570628718636052180167358097235552490109035225377151123457",
+   "event_id": "1617588",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798869834.949844,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798920000,
+   "q": "AS Monaco FC vs. OGC Nice: AS Monaco FC O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8041824",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01f97a21cf9b0d631d42bc1b8f95ef5ca3000000000000000000000000000000",
+   "token": "893100692309061740525396907358303204910517814074246855092943410354370641921",
+   "event_id": "1617588",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798869834.949882,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798920000,
+   "q": "AS Monaco FC vs. OGC Nice: OGC Nice O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8181187",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015a01109463b4c0c8cb7b048984dd2cde000000000000000000000000000000",
+   "token": "611336433146050306724983672352899107399169551862836693349830233672896217089",
+   "event_id": "1652529",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798869834.9583824,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798920000,
+   "q": "Spread: Hercules de Alicante CF (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8185306",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012ecc6eb7a9bb60d8293e096b03c35212000000000000000000000000000000",
+   "token": "534998754753923777326253917869280782645181750167535966691029083649384382465",
+   "event_id": "1585479",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798869834.9750419,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798934400,
+   "q": "Spread: Pelicans (-18.5)",
+   "touched": null
+  },
+  {
+   "id": "8176253",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d8e2c86a65959e23fb32cba1d42b45d6000000000000000000000000000000",
+   "token": "835517012443997834479584163280790543437863840021997854366883641722331463681",
+   "event_id": "1633766",
+   "game_ts": 1798945200.0,
+   "placed_ts": 1798869834.9838398,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798945200,
+   "q": "Spread: Vancouver Canucks (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8185529",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e31c817b1d632690ff7e3ed1dfdf4db1000000000000000000000000000000",
+   "token": "853583871984290941632015778294253120278305469020397980063519970711841013761",
+   "event_id": "1585316",
+   "game_ts": 1798938000.0,
+   "placed_ts": 1798869834.9861932,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798938000,
+   "q": "Spread: UNLV Runnin' Rebels (-38.5)",
+   "touched": null
+  },
+  {
+   "id": "7936401",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01216632cb225aff9e42f22a4938d65a69000000000000000000000000000000",
+   "token": "511324149238187292707706916093047829464845348446758924889577817860068081665",
+   "event_id": "1590244",
+   "game_ts": 1798925400.0,
+   "placed_ts": 1798869834.9930327,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Exact Margin: Tie",
+   "touched": null
+  },
+  {
+   "id": "7966983",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01dc55fe6af04572ad13b8a341052399fb000000000000000000000000000000",
+   "token": "841612710362386383930911843683632749670232466468380433741388128031197888513",
+   "event_id": "1597819",
+   "game_ts": 1798956000.0,
+   "placed_ts": 1798869834.9932125,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798956000,
+   "q": "Melbourne Victory FC vs. Perth Glory FC: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8191064",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x014194d8cb79c2fc55b4181d43474bfdca000000000000000000000000000000",
+   "token": "568185211030151529262716966336957399433395170893894723767013288765036691457",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9948373,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $54,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191066",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x013028b04f65b125b44950f753fa14ed07000000000000000000000000000000",
+   "token": "537402330858618573853009405763710704161782539068693289543480855245950550017",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9948545,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $53,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191068",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0100abc50382852197e6132ebeb928715f000000000000000000000000000000",
+   "token": "453498358687690710204415549969322859548780355763524224075732481724574072833",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9948688,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $52,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191071",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01a40a32d5c1244936b6c83da8c51b6ead000000000000000000000000000000",
+   "token": "742146155178694711227881199373950093006928454348757658711503644967370227713",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9948826,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $51,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191097",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0159c3650491adc58950ca2978c20cc6d0000000000000000000000000000000",
+   "token": "610910801321958082974196159897544633700494178484823376226487843703679352833",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9949656,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $41,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191100",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0116db3752977b5484187fa13fcd45bd8c000000000000000000000000000000",
+   "token": "492696457953328568134325166659200743606201447967553029157532467948800704513",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9949803,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $40,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191101",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x015f958a48c10325aaca582173bd3bbdb1000000000000000000000000000000",
+   "token": "621195408077410412757888086452259176383034144589992985788401475338654187521",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798869834.9949954,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $39,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191118",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0124dec35ba49483758788e505b1c177ab000000000000000000000000000000",
+   "token": "517456797444998704475457751525543384405328681833524778344446416460321914881",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9950094,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum reach $1,850 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191120",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0114721cff4b026555e4b3b57cd1593d54000000000000000000000000000000",
+   "token": "488437370726366315355990170474935147646137657695393851280552935805992042497",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9950376,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum reach $1,800 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191122",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01afde777a2f498cd125a0dcc5bda48503000000000000000000000000000000",
+   "token": "763046493709676994649591282923270852142933365080061325319994832587489017857",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9950516,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum reach $1,750 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191123",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01f4928d741da57f0546dbcf1ff32b5da4000000000000000000000000000000",
+   "token": "884435000936725339036647352646110334500955089827375708860595211168261341185",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.995067,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum reach $1,700 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191130",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01b207961281f8974a54bd3928a97fbe9a000000000000000000000000000000",
+   "token": "766863984279334647889200005872589484199636385683587809579168564403194822657",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9951286,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum dip to $1,350 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191131",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x013804a165fd1c65dfdf6fb6200d26c50f000000000000000000000000000000",
+   "token": "551288242488321739854847207700278767825286932686455954664600371876188913665",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9951446,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum dip to $1,300 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191132",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01f6fbba0861b781cc0747469c3f8731b3000000000000000000000000000000",
+   "token": "888694580284570158254945857003311835989597666854173742115201597622913597441",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9951587,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum dip to $1,250 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191133",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0193456e5b692a866768b101f4ddbf662b000000000000000000000000000000",
+   "token": "712518562824432191827236470633700802794151095057458942537020199021754449921",
+   "event_id": "1653766",
+   "game_ts": null,
+   "placed_ts": 1798869834.9951723,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Ethereum dip to $1,200 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191134",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01f8dac6d83c4afb3ab8a6cec6c7e21ae6000000000000000000000000000000",
+   "token": "892000862193604200018145196762532502893104257900222553696005344620837863425",
+   "event_id": "1653767",
+   "game_ts": null,
+   "placed_ts": 1798869834.9951868,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Solana reach $80 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191135",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0184f3484fcfb307b9ece855b299755dc0000000000000000000000000000000",
+   "token": "687215735017556854790633997714312173787083300746632377513970376212675035137",
+   "event_id": "1653767",
+   "game_ts": null,
+   "placed_ts": 1798869834.9952002,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Solana reach $75 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191136",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01cd65e108a7b0c6a1c10ea311e6f3f406000000000000000000000000000000",
+   "token": "815219640143343348319135610038633632640065530512940522428247380557909983233",
+   "event_id": "1653767",
+   "game_ts": null,
+   "placed_ts": 1798869834.995214,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Solana reach $70 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191137",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0169f8952a454180aaf0586ef6e74144e7000000000000000000000000000000",
+   "token": "639547444962660670570683623161905444179925426733276969069470384156202500097",
+   "event_id": "1653767",
+   "game_ts": null,
+   "placed_ts": 1798869834.995228,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Solana reach $65 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191142",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x011a9c2e4f2644446ad95360d32ab1c920000000000000000000000000000000",
+   "token": "499328793190563434183185199553774912302359952769825610439115915647099338753",
+   "event_id": "1653767",
+   "game_ts": null,
+   "placed_ts": 1798869834.9952416,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Solana dip to $40 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191143",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x016b7500d3a120f1999b3871188218f940000000000000000000000000000000",
+   "token": "642173011124306046664962563510797679966582502890350909246809993927414775809",
+   "event_id": "1653767",
+   "game_ts": null,
+   "placed_ts": 1798869834.9952548,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798952400,
+   "q": "Will Solana dip to $35 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8051283",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0125f607bff1c713904a64edfa1f573611000000000000000000000000000000",
+   "token": "519384228515113019060854795360111423842749960525515968849015556145613373441",
+   "event_id": "1620544",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.9964664,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "Spread: US Sassuolo Calcio (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "8051285",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a26f22ae74ea650904717ad9d7f57519000000000000000000000000000000",
+   "token": "739309101932480125669978909965366508296454757158070618981590694375551139841",
+   "event_id": "1620544",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.996488,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "Spread: US Sassuolo Calcio (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8051292",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x01fe0c7d1e161e47d647dbfddcc6b960e6000000000000000000000000000000",
+   "token": "901178197154938572874585981693630360213148745937864368117224192326548586496",
+   "event_id": "1620544",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.9965272,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "FC Internazionale Milano vs. US Sassuolo Calcio: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "8051300",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d3d96dc8c3e7cae63bb89b2aff9a2d4c000000000000000000000000000000",
+   "token": "826618217985994910865935139620296637181824645979358812325374246136028594177",
+   "event_id": "1620544",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.996592,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "FC Internazionale Milano vs. US Sassuolo Calcio: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8051317",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01923ba48280ac775be6bad5d9bb95c89b000000000000000000000000000000",
+   "token": "710684158250155761779715527011236100219924310945953709191549873540187553793",
+   "event_id": "1620544",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.996696,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "FC Internazionale Milano vs. US Sassuolo Calcio: US Sassuolo Calcio O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8071963",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0142bdf5709a97663bf16aad193e2e4c08000000000000000000000000000000",
+   "token": "570235801963688504302527034232733452699736090208106497559312829632191922177",
+   "event_id": "1625531",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.9973016,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "Cavese 1919 vs. SSC Bari: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8071964",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017abf41df13a47415c8fdc5fa6bd5b807000000000000000000000000000000",
+   "token": "669188199927721094310230932477896490156902999452626028371657206992142860289",
+   "event_id": "1625531",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.9973161,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "Cavese 1919 vs. SSC Bari: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8071970",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018f2ac43a06d0b237ca4c48245d02aca5000000000000000000000000000000",
+   "token": "705267142453603848125793496203549639134115808068280407930246850218431610881",
+   "event_id": "1625531",
+   "game_ts": 1798975800.0,
+   "placed_ts": 1798869834.9973524,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798975800,
+   "q": "Cavese 1919 vs. SSC Bari: 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8149604",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014df413c8b37fbda851353ba34d3f1ec2000000000000000000000000000000",
+   "token": "590044632055105489460064626007015588549059162687066162403405713640295235585",
+   "event_id": "1644257",
+   "game_ts": 1798977600.0,
+   "placed_ts": 1798869834.998517,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798869687,
+   "end_ts": 1798977600,
+   "q": "Spread: Celtic FC (-2.5)",
    "touched": null
   }
  ],
