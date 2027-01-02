@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 22.3 de 28 | corridas: 580
-- Dias efectivos (con datos para ver llenados): 17.7 de 22.3
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 22.4 de 28 | corridas: 581
+- Dias efectivos (con datos para ver llenados): 17.7 de 22.4
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 324 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 188 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,063.09 | P&L: $+63.09 (+6.31%)
-- Efectivo libre: $479.40 | en ordenes abiertas: $424.75 (8) | en posiciones: $159.94 (3)
+- Escaner: 329 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 189 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,062.95 | P&L: $+62.95 (+6.30%)
+- Efectivo libre: $479.38 | en ordenes abiertas: $371.61 (7) | en posiciones: $213.10 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 829 colocadas, 153 llenadas, 380 tocadas sin llenarse (sorteo 30%), 288 expiradas, 0 sin dato
+- Ordenes virtuales: 830 colocadas, 154 llenadas, 381 tocadas sin llenarse (sorteo 30%), 288 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -34,11 +34,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|
 | $54.18 | 99.7c | 97.6c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
 | $52.70 | 98.5c | 98.8c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $53.06 | 99.2c | 99.2c | deportes_previo |  | Spread: Genoa CFC (-3.5) |
+| $53.15 | 97.7c | 97.7c | cripto_cierre |  | XRP Up or Down - January 2, 12:00AM-4:00AM ET |
+| $53.06 | 99.2c | 99.0c | deportes_previo |  | Spread: Genoa CFC (-3.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 10994 | sin dato: 0 | abiertas: 838 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 10996 | sin dato: 0 | abiertas: 861 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
@@ -46,14 +47,14 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 |---|---|---|---|---|---|---|---|---|
 | cripto_cierre | todas | 3725 | 195 | 98.88c | 99.46% | +0.59 pts | +0.24 a +0.93 | 20 |
 | cripto_cierre | tocadas | 2281 | 151 | 98.67c | 99.12% | +0.45 pts | -0.11 a +1.02 | 20 |
-| deportes_previo | todas | 4411 | 348 | 98.14c | 98.47% | +0.33 pts | -0.10 a +0.76 | 70 |
-| deportes_previo | tocadas | 3455 | 334 | 98.00c | 98.25% | +0.25 pts | -0.28 a +0.78 | 63 |
+| deportes_previo | todas | 4413 | 348 | 98.14c | 98.47% | +0.33 pts | -0.10 a +0.77 | 70 |
+| deportes_previo | tocadas | 3457 | 334 | 98.00c | 98.25% | +0.25 pts | -0.28 a +0.78 | 63 |
 | otros_cierre | todas | 2762 | 88 | 99.03c | 99.71% | +0.68 pts | +0.21 a +1.15 | 8 |
 | otros_cierre | tocadas | 1491 | 80 | 98.75c | 99.53% | +0.78 pts | +0.11 a +1.45 | 7 |
 | post_fin_95_97 | todas | 96 | 47 | 96.09c | 100.00% | +3.91 pts | +3.77 a +4.05 | 0 |
 | post_fin_95_97 | tocadas | 78 | 43 | 96.13c | 100.00% | +3.87 pts | +3.74 a +4.00 | 0 |
-| TOTAL | todas | 10994 | 648 | 98.60c | 99.13% | +0.54 pts | +0.30 a +0.77 | 98 |
-| TOTAL | tocadas | 7305 | 582 | 98.34c | 98.80% | +0.46 pts | +0.13 a +0.80 | 90 |
+| TOTAL | todas | 10996 | 648 | 98.60c | 99.13% | +0.54 pts | +0.30 a +0.77 | 98 |
+| TOTAL | tocadas | 7307 | 582 | 98.34c | 98.80% | +0.46 pts | +0.13 a +0.80 | 90 |
 
 Peores casos del registro sombra:
 
