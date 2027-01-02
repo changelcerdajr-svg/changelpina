@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.7 de 28 | corridas: 183
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.7 de 28 | corridas: 184
 - Dias efectivos (con datos para ver llenados): 6.7 de 6.7
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 312 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 183 corridas
-- Capital inicial: $1,000.00 | valor actual: $990.72 | P&L: $-9.28 (-0.93%)
+- Escaner: 317 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 184 corridas
+- Capital inicial: $1,000.00 | valor actual: $990.73 | P&L: $-9.27 (-0.93%)
 - Efectivo libre: $447.52 | en ordenes abiertas: $493.59 (11) | en posiciones: $49.62 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 207 colocadas, 40 llenadas, 2 que solo se habrian llenado en la lectura optimista, 156 expiradas, 0 sin dato
@@ -30,12 +30,12 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $5.15 | 97.7c | 97.7c | deportes_previo |  | Sydney FC vs. Brisbane Roar FC: O/U 6.5 |
+| $5.15 | 97.7c | 97.9c | deportes_previo |  | Sydney FC vs. Brisbane Roar FC: O/U 6.5 |
 | $44.46 | 97.6c | 97.6c | deportes_previo |  | Cagliari Calcio vs. Genoa CFC: O/U 5.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 5018 | sin dato: 0 | abiertas: 910 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 5026 | sin dato: 0 | abiertas: 913 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
@@ -44,16 +44,16 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | cripto_cierre | todas | 1613 | 537 | 99.11c | 99.26% | +0.15 pts | -0.32 a +0.61 | 12 |
 | cripto_cierre | optimista | 307 | 123 | 98.63c | 96.09% | -2.54 pts | -5.00 a -0.07 | 12 |
 | cripto_cierre | conservadora | 266 | 116 | 98.53c | 95.49% | -3.04 pts | -5.88 a -0.20 | 12 |
-| deportes_previo | todas | 1511 | 514 | 98.19c | 98.28% | +0.09 pts | -0.76 a +0.94 | 27 |
+| deportes_previo | todas | 1515 | 514 | 98.19c | 98.28% | +0.09 pts | -0.76 a +0.95 | 27 |
 | deportes_previo | optimista | 67 | 59 | 98.14c | 98.51% | +0.37 pts | -2.56 a +3.30 | 1 |
 | deportes_previo | conservadora | 63 | 57 | 98.08c | 98.41% | +0.33 pts | -2.78 a +3.45 | 1 |
-| otros_cierre | todas | 1838 | 701 | 99.06c | 99.62% | +0.56 pts | +0.25 a +0.88 | 7 |
+| otros_cierre | todas | 1842 | 702 | 99.06c | 99.62% | +0.56 pts | +0.25 a +0.88 | 7 |
 | otros_cierre | optimista | 112 | 78 | 98.88c | 94.64% | -4.24 pts | -8.88 a +0.40 | 6 |
 | otros_cierre | conservadora | 91 | 65 | 98.71c | 93.41% | -5.30 pts | -10.94 a +0.34 | 6 |
 | post_fin_95_97 | todas | 56 | 39 | 95.94c | 98.21% | +2.27 pts | -1.23 a +5.77 | 1 |
 | post_fin_95_97 | optimista | 15 | 14 | 96.12c | 93.33% | -2.79 pts | -16.05 a +10.48 | 1 |
 | post_fin_95_97 | conservadora | 14 | 13 | 96.16c | 92.86% | -3.31 pts | -17.53 a +10.92 | 1 |
-| TOTAL | todas | 5018 | 1787 | 98.78c | 99.08% | +0.31 pts | -0.02 a +0.63 | 47 |
+| TOTAL | todas | 5026 | 1788 | 98.78c | 99.08% | +0.31 pts | -0.01 a +0.63 | 47 |
 | TOTAL | optimista | 501 | 273 | 98.54c | 96.01% | -2.54 pts | -4.45 a -0.62 | 20 |
 | TOTAL | conservadora | 434 | 250 | 98.43c | 95.39% | -3.03 pts | -5.24 a -0.83 | 20 |
 
