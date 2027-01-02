@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 424.5093,
+ "cash": 426.0712,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -129,31 +129,6 @@
    "liq": 6639
   },
   {
-   "oid": "2759174-1798844469",
-   "id": "2759174",
-   "q": "Will Glean's valuation hit (LOW) $5.5B by December 31?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "655750",
-   "side": 1,
-   "condition_id": "0xc78ac70216ef6d81a22972bbb2f0da9b2be3d616bf3d6a6c96b3a111f4dd8414",
-   "token": "69732635941030077385849873203110681613731737418184366097048622835246046612456",
-   "event_id": "655750",
-   "game_ts": null,
-   "placed_ts": 1798844606.3175652,
-   "px": 0.994,
-   "tick": 0.001,
-   "mid": 0.9945,
-   "bid": 0.99,
-   "ask": 0.999,
-   "shares": 51.5515,
-   "cost": 51.2421,
-   "ts": 1798844469.891536,
-   "end_ts": 1798865940.0,
-   "hours": 5.96,
-   "liq": 2347
-  },
-  {
    "oid": "7948438-1798847232",
    "id": "7948438",
    "q": "Sydney FC vs. Brisbane Roar FC: O/U 6.5",
@@ -177,6 +152,31 @@
    "end_ts": 1798879200.0,
    "hours": 8.88,
    "liq": 7844
+  },
+  {
+   "oid": "8033882-1798851664",
+   "id": "8033882",
+   "q": "Spread: Genoa CFC (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1615887",
+   "side": 1,
+   "condition_id": "0x010f3cf10b56cadc71153ecf00acdec52b000000000000000000000000000000",
+   "token": "479236157877035912005154145264156486029987118848772099931436498899129335809",
+   "event_id": "1615887",
+   "game_ts": 1798889400.0,
+   "placed_ts": 1798851733.3764274,
+   "px": 0.992,
+   "tick": 0.001,
+   "mid": 0.992,
+   "bid": 0.989,
+   "ask": 0.995,
+   "shares": 53.4892,
+   "cost": 53.0613,
+   "ts": 1798851664.473393,
+   "end_ts": 1798889400.0,
+   "hours": 10.48,
+   "liq": 28056
   }
  ],
  "positions": [
@@ -230,7 +230,7 @@
    "hours": 4.67,
    "liq": 2095,
    "fill_ts": 1798382389.270791,
-   "mark": 0.977,
+   "mark": 0.979,
    "stuck": false,
    "disputed": false
   },
@@ -264,35 +264,6 @@
    "disputed": false
   },
   {
-   "oid": "8167884-1798815666",
-   "id": "8167884",
-   "q": "Spread: Wizards (-11.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1583727",
-   "side": 1,
-   "condition_id": "0x011040c6708112598d35205b24230389bb000000000000000000000000000000",
-   "token": "481029463303428905416995442409041424436718543233521212387830586854848069633",
-   "event_id": "1583727",
-   "game_ts": 1798840800.0,
-   "placed_ts": 1798815722.683159,
-   "px": 0.97,
-   "tick": 0.001,
-   "mid": 0.97,
-   "bid": 0.962,
-   "ask": 0.978,
-   "shares": 54.6232,
-   "cost": 52.9845,
-   "ts": 1798815666.144801,
-   "end_ts": 1798840800.0,
-   "hours": 6.98,
-   "liq": 6604,
-   "fill_ts": 1798819274.470772,
-   "mark": 0.991,
-   "stuck": false,
-   "disputed": false
-  },
-  {
    "oid": "7948492-1798837266",
    "id": "7948492",
    "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5",
@@ -317,9 +288,36 @@
    "hours": 6.98,
    "liq": 9326,
    "fill_ts": 1798840866.770726,
-   "mark": 0.9745,
+   "mark": 0.974,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "2759174-1798844469",
+   "id": "2759174",
+   "q": "Will Glean's valuation hit (LOW) $5.5B by December 31?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "655750",
+   "side": 1,
+   "condition_id": "0xc78ac70216ef6d81a22972bbb2f0da9b2be3d616bf3d6a6c96b3a111f4dd8414",
+   "token": "69732635941030077385849873203110681613731737418184366097048622835246046612456",
+   "event_id": "655750",
+   "game_ts": null,
+   "placed_ts": 1798844606.3175652,
+   "px": 0.994,
+   "tick": 0.001,
+   "mid": 0.9945,
+   "bid": 0.99,
+   "ask": 0.999,
+   "shares": 51.5515,
+   "cost": 51.2421,
+   "ts": 1798844469.891536,
+   "end_ts": 1798865940.0,
+   "hours": 5.96,
+   "liq": 2347,
+   "fill_ts": 1798851664.473393,
+   "mark": 0.994
   }
  ],
  "closed": [
@@ -4834,6 +4832,40 @@
    "result": 1.0,
    "closed_ts": "2027-01-01T15:01:07Z",
    "days": 0.08
+  },
+  {
+   "oid": "8167884-1798815666",
+   "id": "8167884",
+   "q": "Spread: Wizards (-11.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1583727",
+   "side": 1,
+   "condition_id": "0x011040c6708112598d35205b24230389bb000000000000000000000000000000",
+   "token": "481029463303428905416995442409041424436718543233521212387830586854848069633",
+   "event_id": "1583727",
+   "game_ts": 1798840800.0,
+   "placed_ts": 1798815722.683159,
+   "px": 0.97,
+   "tick": 0.001,
+   "mid": 0.97,
+   "bid": 0.962,
+   "ask": 0.978,
+   "shares": 54.6232,
+   "cost": 52.9845,
+   "ts": 1798815666.144801,
+   "end_ts": 1798840800.0,
+   "hours": 6.98,
+   "liq": 6604,
+   "fill_ts": 1798819274.470772,
+   "mark": 0.991,
+   "stuck": false,
+   "disputed": false,
+   "payout": 54.6232,
+   "pnl": 1.6387,
+   "result": 1.0,
+   "closed_ts": "2027-01-02T01:01:06Z",
+   "days": 0.37
   }
  ],
  "runs": [
@@ -13512,12 +13544,32 @@
    "placed": 0,
    "shadow_open": 885,
    "shadow_closed": 2
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 3,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T01:02:13Z",
+   "equity": 1061.23,
+   "cash": 426.07,
+   "orders": 7,
+   "positions": 5,
+   "closed": 147,
+   "scanned": 16371,
+   "candidates": 405,
+   "placed": 1,
+   "shadow_open": 887,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 820,
-  "filled": 151,
+  "placed": 821,
+  "filled": 152,
   "expired": 285,
   "touched_not_filled": 377
  },
@@ -13890,24 +13942,6 @@
    "touched": 0
   },
   {
-   "id": "1345894",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x05212ec39011e26adf13933e8e43b4f1ebcbe57268c212364432d1c921673b0c",
-   "token": "112678209861141340384793704526309186975360727390712826344469998016020901065599",
-   "event_id": "200525",
-   "game_ts": null,
-   "placed_ts": 1798588969.664894,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798588879,
-   "end_ts": 1798675200,
-   "q": "Will USD/CAD hit 1.70 (High) in 2026?",
-   "touched": 0
-  },
-  {
    "id": "2038087",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -14014,24 +14048,6 @@
    "end_ts": 1798675200,
    "q": "Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026?",
    "touched": 1
-  },
-  {
-   "id": "1342932",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xb455f26215ab2dcdea2c23739485ee2c420817d2fa29cb83ca2fe5221ec6a418",
-   "token": "103463211984596312570300213253686023624277112493835503718650403457901318884688",
-   "event_id": "199711",
-   "game_ts": null,
-   "placed_ts": 1798606946.4341543,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798606881,
-   "end_ts": 1798675200,
-   "q": "Will GBP/USD hit 1.70 (High) in 2026?",
-   "touched": 0
   },
   {
    "id": "7518602",
@@ -14175,24 +14191,6 @@
    "ts": 1798660884,
    "end_ts": 1798675200,
    "q": "Will GBP/USD hit 1.40 (High) in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "1345905",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x8a39d5a3b6813244534037a510c4f264bc0d205b2b527558e4278f440585a553",
-   "token": "85492042908521086522299052749299186944714772069006538803468032062496443961905",
-   "event_id": "200525",
-   "game_ts": null,
-   "placed_ts": 1798660951.4018898,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798660884,
-   "end_ts": 1798675200,
-   "q": "Will USD/CAD hit 1.10 (Low) in 2026?",
    "touched": 0
   },
   {
@@ -16554,24 +16552,6 @@
    "touched": 0
   },
   {
-   "id": "2439578",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xb234ece72960980f4df5b1b891feda190285e10ed326afa31a07e48649dc7777",
-   "token": "109782726646318522651751194939577072399756387622567489964499171534568258073151",
-   "event_id": "560269",
-   "game_ts": null,
-   "placed_ts": 1798696922.544139,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798696870,
-   "end_ts": 1798779540,
-   "q": "Will USD/BRL hit 7 (High) in 2026?",
-   "touched": 0
-  },
-  {
    "id": "2439579",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -17254,24 +17234,6 @@
    "end_ts": 1798815600,
    "q": "Swindon Town FC vs. Crawley Town FC: O/U 6.5",
    "touched": 0
-  },
-  {
-   "id": "7895657",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01a5869fb65fe0dd9c36125d688a94e2b8000000000000000000000000000000",
-   "token": "744771754119968977359283927521847987130978372235362340058773926824841838593",
-   "event_id": "1580707",
-   "game_ts": 1798837200.0,
-   "placed_ts": 1798729382.0134122,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798729275,
-   "end_ts": 1798837200,
-   "q": "Westminster (UT) Griffins vs. Utah State Aggies",
-   "touched": 1
   },
   {
    "id": "1130869",
@@ -18711,24 +18673,6 @@
    "ts": 1798779668,
    "end_ts": 1798840800,
    "q": "Spread: UIC Flames (-23.5)",
-   "touched": 1
-  },
-  {
-   "id": "8167927",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x018f5ee7dffe8f472b633f8a4e90923a22000000000000000000000000000000",
-   "token": "705626994340214592654111624813258451150201578390692820590699989131254038529",
-   "event_id": "1583727",
-   "game_ts": 1798840800.0,
-   "placed_ts": 1798779738.9683852,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798840800,
-   "q": "Spread: Wizards (-13.5)",
    "touched": 1
   },
   {
@@ -22725,7 +22669,7 @@
    "ts": 1798808464,
    "end_ts": 1798849800,
    "q": "Wendell Carter Jr.: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8169940",
@@ -22743,7 +22687,7 @@
    "ts": 1798808464,
    "end_ts": 1798857000,
    "q": "Lauri Markkanen: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8170246",
@@ -22761,7 +22705,7 @@
    "ts": 1798808464,
    "end_ts": 1798853400,
    "q": "Zaccharie Risacher: Assists O/U 5.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "2759175",
@@ -22779,7 +22723,7 @@
    "ts": 1798808464,
    "end_ts": 1798865940,
    "q": "Will Glean's valuation hit (LOW) $5B by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8091530",
@@ -22797,7 +22741,7 @@
    "ts": 1798808464,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be at least 35.0 on January 1, 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8091538",
@@ -22815,7 +22759,7 @@
    "ts": 1798808464,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be between 37.5 and 37.9 on January 1, 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168240",
@@ -22833,7 +22777,7 @@
    "ts": 1798808464,
    "end_ts": 1798866000,
    "q": "Will XRP reach $0.80 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8033907",
@@ -22851,7 +22795,7 @@
    "ts": 1798808464,
    "end_ts": 1798889400,
    "q": "Cagliari Calcio vs. Genoa CFC: Cagliari Calcio O/U 4.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8123822",
@@ -22869,7 +22813,7 @@
    "ts": 1798808464,
    "end_ts": 1798894500,
    "q": "Dubai United FC vs. Al Ain FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8125242",
@@ -22887,7 +22831,7 @@
    "ts": 1798808464,
    "end_ts": 1798894800,
    "q": "SD Eibar vs. Real Sociedad de Fútbol B: SD Eibar 1st Half O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131817",
@@ -22905,7 +22849,7 @@
    "ts": 1798808464,
    "end_ts": 1798893000,
    "q": "Spread: Dundee United FC (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8072206",
@@ -22923,7 +22867,7 @@
    "ts": 1798808464,
    "end_ts": 1798902000,
    "q": "Carlisle United FC vs. Solihull Moors FC: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917515",
@@ -22941,7 +22885,7 @@
    "ts": 1798808464,
    "end_ts": 1798916400,
    "q": "Dartmouth Big Green vs. Harvard Crimson (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "7917702",
@@ -22959,7 +22903,7 @@
    "ts": 1798808464,
    "end_ts": 1798916400,
    "q": "High Point Panthers vs. Charleston Southern Buccaneers (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917812",
@@ -22977,7 +22921,7 @@
    "ts": 1798808464,
    "end_ts": 1798916400,
    "q": "Purdue Fort Wayne Mastodons vs. Green Bay Phoenix (W)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8127537",
@@ -22995,7 +22939,7 @@
    "ts": 1798808464,
    "end_ts": 1798912800,
    "q": "Dijon Football Côte d'Or vs. FC Nantes: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8141948",
@@ -29385,6 +29329,150 @@
    "ts": 1798848071,
    "end_ts": 1798920000,
    "q": "Toulouse FC vs. Angers SCO: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8040037",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015e98cf80f81e882d8dd403aafef6c1a2000000000000000000000000000000",
+   "token": "619451132408150460305661388822077449001272993803161900082099695474486280193",
+   "event_id": "1617128",
+   "game_ts": 1798911000.0,
+   "placed_ts": 1798851733.4688702,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798911000,
+   "q": "Real Sociedad de Fútbol vs. CA Osasuna: Real Sociedad de Fútbol O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8057200",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x02a3eeaa81605ca4ae654d15007adaac94000b00000000000000000000000900",
+   "token": "1194268981171805598899413141540296380648429526064024742564211948034780563713",
+   "event_id": "1621471",
+   "game_ts": null,
+   "placed_ts": 1798851733.4701056,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798909200,
+   "q": "Will the price of Ethereum be between $1,900 and $2,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057246",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x015977f043ebcb92431fc69f10365a046d000000000000000000000000000000",
+   "token": "610390022703934848012162141990947385741400128082559513091519433119323127809",
+   "event_id": "1621511",
+   "game_ts": null,
+   "placed_ts": 1798851733.4701815,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798909200,
+   "q": "Will the price of Solana be above $70 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8148295",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012a00d793f0c45e20419d812e20ac739f000000000000000000000000000000",
+   "token": "526526237272444667015717613723843482788852925352564226043062009077361016833",
+   "event_id": "1643899",
+   "game_ts": null,
+   "placed_ts": 1798851733.4769099,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798909200,
+   "q": "Will the Rose Bowl be played in Pasadena on January 1?",
+   "touched": null
+  },
+  {
+   "id": "8041399",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c2a017c881544d64bc9cd4c3d5514b86000000000000000000000000000000",
+   "token": "796186099760194107270844693490634560071184822485862475594989682168820662273",
+   "event_id": "1617529",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798851733.4872875,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798920000,
+   "q": "Spread: RCD Espanyol de Barcelona (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8145041",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014a9d2ea4b317c7cab4177006cd6f7a44000000000000000000000000000000",
+   "token": "584144363055750012478586806130988819361161624107371174574652249565122527233",
+   "event_id": "1643429",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798851733.4932227,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798920000,
+   "q": "Granada CF vs. UD Almería: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8176141",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011ff6b74bb7b480ef5ca738dfcaf586c2000000000000000000000000000000",
+   "token": "508787878836940636674558046107135724810734986373986480270842720693124071425",
+   "event_id": "1633763",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798851733.5032277,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798934400,
+   "q": "Spread: Nashville Predators (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8176244",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x01e24052560f0287d8ae204a1768ada506000000000000000000000000000000",
+   "token": "852064216768034341477686315435599111727767226419807813320622760714534125568",
+   "event_id": "1633767",
+   "game_ts": 1798945200.0,
+   "placed_ts": 1798851733.5078814,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798851664,
+   "end_ts": 1798945200,
+   "q": "New York Islanders vs. Seattle Kraken: O/U 2.5",
    "touched": null
   }
  ],
