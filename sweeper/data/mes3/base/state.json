@@ -1,7 +1,7 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 394.9334,
+ "cash": 397.1402,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
   {
@@ -335,7 +335,35 @@
    "ts": 1798855545.685137,
    "end_ts": 1798866000.0,
    "hours": 2.9,
-   "liq": 33733
+   "liq": 33733,
+   "vol_opt": 37.32,
+   "vol_cons": 37.32,
+   "t_opt": null
+  },
+  {
+   "oid": "8033881-1798859128",
+   "id": "8033881",
+   "q": "Spread: Cagliari Calcio (-3.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1615887",
+   "side": 1,
+   "condition_id": "0x01cb854d7d2ed9bda609782ebd54d93b38000000000000000000000000000000",
+   "token": "811902824096604579839616111349640155099309144800573381349157104664289738753",
+   "event_id": "1615887",
+   "game_ts": 1798889400.0,
+   "placed_ts": 1798859256.979168,
+   "px": 0.992,
+   "tick": 0.001,
+   "mid": 0.9925,
+   "bid": 0.987,
+   "ask": 0.998,
+   "shares": 49.8748,
+   "cost": 49.4758,
+   "ts": 1798859128.118233,
+   "end_ts": 1798889400.0,
+   "hours": 8.41,
+   "liq": 62872
   }
  ],
  "positions": [
@@ -367,39 +395,7 @@
    "vol_cons": 272.17,
    "t_opt": 1798840159,
    "fill_ts": 1798840159,
-   "mark": 0.974,
-   "stuck": false,
-   "disputed": false
-  },
-  {
-   "oid": "7973140-1798848294",
-   "id": "7973140",
-   "q": "Spread: Georgia (-24.5)",
-   "cat": "deportes",
-   "rule": "post_fin_95_97",
-   "event": "1599202",
-   "side": 1,
-   "condition_id": "0x019bda60a0648cf638b1894fb8fe222c06000000000000000000000000000000",
-   "token": "727681329373727146611340134936407491749884069157070783004396231752241119233",
-   "event_id": "1599202",
-   "game_ts": 1798837200.0,
-   "placed_ts": 1798848398.061638,
-   "px": 0.955,
-   "tick": 0.001,
-   "mid": 0.955,
-   "bid": 0.954,
-   "ask": 0.956,
-   "shares": 51.6826,
-   "cost": 49.3569,
-   "ts": 1798848294.513634,
-   "end_ts": 1798837200.0,
-   "hours": -3.08,
-   "liq": 91642,
-   "vol_opt": 59.7,
-   "vol_cons": 59.7,
-   "t_opt": 1798848667,
-   "fill_ts": 1798848667,
-   "mark": 0.955,
+   "mark": 0.9735,
    "stuck": false,
    "disputed": false
   }
@@ -1732,6 +1728,43 @@
    "result": 1.0,
    "closed_ts": "2027-01-02T02:05:47Z",
    "days": 0.11
+  },
+  {
+   "oid": "7973140-1798848294",
+   "id": "7973140",
+   "q": "Spread: Georgia (-24.5)",
+   "cat": "deportes",
+   "rule": "post_fin_95_97",
+   "event": "1599202",
+   "side": 1,
+   "condition_id": "0x019bda60a0648cf638b1894fb8fe222c06000000000000000000000000000000",
+   "token": "727681329373727146611340134936407491749884069157070783004396231752241119233",
+   "event_id": "1599202",
+   "game_ts": 1798837200.0,
+   "placed_ts": 1798848398.061638,
+   "px": 0.955,
+   "tick": 0.001,
+   "mid": 0.955,
+   "bid": 0.954,
+   "ask": 0.956,
+   "shares": 51.6826,
+   "cost": 49.3569,
+   "ts": 1798848294.513634,
+   "end_ts": 1798837200.0,
+   "hours": -3.08,
+   "liq": 91642,
+   "vol_opt": 59.7,
+   "vol_cons": 59.7,
+   "t_opt": 1798848667,
+   "fill_ts": 1798848667,
+   "mark": 0.955,
+   "stuck": false,
+   "disputed": false,
+   "payout": 51.6826,
+   "pnl": 2.3257,
+   "result": 1.0,
+   "closed_ts": "2027-01-02T03:05:31Z",
+   "days": 0.12
   }
  ],
  "runs": [
@@ -5314,11 +5347,31 @@
    "placed": 1,
    "shadow_open": 888,
    "shadow_closed": 12
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 3,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T03:07:37Z",
+   "equity": 989.52,
+   "cash": 397.14,
+   "orders": 13,
+   "positions": 1,
+   "closed": 37,
+   "scanned": 17348,
+   "candidates": 424,
+   "placed": 1,
+   "shadow_open": 896,
+   "shadow_closed": 5
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 205,
+  "placed": 206,
   "filled": 38,
   "expired": 155,
   "touched_not_filled": 0,
@@ -5891,28 +5944,6 @@
    "ts": 1798607012,
    "end_ts": 1798693140,
    "q": "Will the next Meta Muse Spark model be released on December 30, 2026?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "1345904",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x13f319827bf148c75e2ad9121cdb1f20b9f5d0caa4c3e6972e3b75994a5b97cc",
-   "token": "26193891965484837887705488457450528277584543883004187960897537796107468676258",
-   "event_id": "200525",
-   "game_ts": null,
-   "placed_ts": 1798643046.601207,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798642994,
-   "end_ts": 1798675200,
-   "q": "Will USD/CAD hit 1.20 (Low) in 2026?",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -16304,42 +16335,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8141953",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01d07fecbe27f41c952fde0834b6819c89000000000000000000000000000000",
-   "token": "820699942416397536838094958854089767618812754256278316655934947011959193600",
-   "event_id": "1642366",
-   "game_ts": null,
-   "placed_ts": 1798812368.5533128,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798812272,
-   "end_ts": 1798822800,
-   "q": "XRP Up or Down on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8141954",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01a15e8d553bcc2b460d5fb7ffd789f11d000000000000000000000000000000",
-   "token": "737427800497808717714393058030247783401510060122996254646736211428492967936",
-   "event_id": "1642368",
-   "game_ts": null,
-   "placed_ts": 1798812368.55334,
-   "shares": 50.6586,
-   "px": 0.987,
-   "tick": 0.001,
-   "ts": 1798812272,
-   "end_ts": 1798822800,
-   "q": "Solana Up or Down on January 1?",
-   "touched": null
-  },
-  {
    "id": "8167679",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -16443,7 +16438,11 @@
    "ts": 1798812272,
    "end_ts": 1798889400,
    "q": "Cagliari Calcio vs. Genoa CFC: Cagliari Calcio O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8033913",
@@ -16461,7 +16460,11 @@
    "ts": 1798812272,
    "end_ts": 1798889400,
    "q": "Cagliari Calcio vs. Genoa CFC: Genoa CFC O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8034614",
@@ -16479,7 +16482,11 @@
    "ts": 1798812272,
    "end_ts": 1798893000,
    "q": "Brighton & Hove Albion FC vs. Manchester United FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8035947",
@@ -16497,7 +16504,11 @@
    "ts": 1798812272,
    "end_ts": 1798894800,
    "q": "1st Half Spread: Rayo Vallecano de Madrid (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036484",
@@ -16515,7 +16526,11 @@
    "ts": 1798812272,
    "end_ts": 1798898400,
    "q": "Spread: ACF Fiorentina (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036510",
@@ -16533,7 +16548,11 @@
    "ts": 1798812272,
    "end_ts": 1798898400,
    "q": "ACF Fiorentina vs. SS Lazio: ACF Fiorentina O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036516",
@@ -16551,7 +16570,11 @@
    "ts": 1798812272,
    "end_ts": 1798898400,
    "q": "ACF Fiorentina vs. SS Lazio: SS Lazio O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036520",
@@ -16569,7 +16592,11 @@
    "ts": 1798812272,
    "end_ts": 1798898400,
    "q": "ACF Fiorentina vs. SS Lazio: ACF Fiorentina 1st Half O/U 2.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8053276",
@@ -16587,7 +16614,11 @@
    "ts": 1798812272,
    "end_ts": 1798894800,
    "q": "Spread: Hapoel Ironi Kiryat Shmona FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8054297",
@@ -16605,7 +16636,11 @@
    "ts": 1798812272,
    "end_ts": 1798896600,
    "q": "SEF Torres Sassari vs. US Livorno 1915: US Livorno 1915 O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8054301",
@@ -16623,7 +16658,11 @@
    "ts": 1798812272,
    "end_ts": 1798896600,
    "q": "Spread: US Grosseto (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8054342",
@@ -16641,7 +16680,11 @@
    "ts": 1798812272,
    "end_ts": 1798896600,
    "q": "Spread: US Pianese (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8054343",
@@ -16659,7 +16702,11 @@
    "ts": 1798812272,
    "end_ts": 1798896600,
    "q": "Spread: Campobasso FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072495",
@@ -16677,7 +16724,11 @@
    "ts": 1798812272,
    "end_ts": 1798894800,
    "q": "Spread: Aldershot Town FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123822",
@@ -16695,7 +16746,11 @@
    "ts": 1798812272,
    "end_ts": 1798894500,
    "q": "Dubai United FC vs. Al Ain FC: O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125242",
@@ -16713,7 +16768,11 @@
    "ts": 1798812272,
    "end_ts": 1798894800,
    "q": "SD Eibar vs. Real Sociedad de Fútbol B: SD Eibar 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131321",
@@ -16731,7 +16790,11 @@
    "ts": 1798812272,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131322",
@@ -16749,7 +16812,11 @@
    "ts": 1798812272,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131817",
@@ -16767,7 +16834,11 @@
    "ts": 1798812272,
    "end_ts": 1798893000,
    "q": "Spread: Dundee United FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131836",
@@ -16785,7 +16856,11 @@
    "ts": 1798812272,
    "end_ts": 1798893000,
    "q": "Dundee FC vs. Dundee United FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037505",
@@ -16803,7 +16878,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Spread: Coventry City FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069709",
@@ -16821,7 +16900,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Stockport County FC vs. Burton Albion FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069710",
@@ -16839,7 +16922,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Stockport County FC vs. Burton Albion FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069745",
@@ -16857,7 +16944,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Cambridge United FC vs. Mansfield Town FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069746",
@@ -16875,7 +16966,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Cambridge United FC vs. Mansfield Town FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069747",
@@ -16893,7 +16988,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Cambridge United FC vs. Mansfield Town FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069783",
@@ -16911,7 +17010,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Plymouth Argyle FC vs. Luton Town FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069784",
@@ -16929,7 +17032,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Plymouth Argyle FC vs. Luton Town FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131276",
@@ -16947,7 +17054,11 @@
    "ts": 1798812272,
    "end_ts": 1798901700,
    "q": "Al Diraiyah Saudi Club vs. Al Shabab Saudi Club: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131717",
@@ -16965,7 +17076,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Falkirk FC vs. Hibernian FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131718",
@@ -16983,7 +17098,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Falkirk FC vs. Hibernian FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131719",
@@ -17001,7 +17120,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Falkirk FC vs. Hibernian FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131741",
@@ -17019,7 +17142,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Spread: Kilmarnock FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131791",
@@ -17037,7 +17164,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Motherwell FC vs. St Johnstone FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131792",
@@ -17055,7 +17186,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Motherwell FC vs. St Johnstone FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131793",
@@ -17073,7 +17208,11 @@
    "ts": 1798812272,
    "end_ts": 1798902000,
    "q": "Motherwell FC vs. St Johnstone FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7917442",
@@ -17091,7 +17230,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Jacksonville State Gamecocks vs. Middle Tennessee Blue Raiders (W)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041397",
@@ -17109,7 +17252,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Spread: RCD Espanyol de Barcelona (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041407",
@@ -17127,7 +17274,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "RCD Espanyol de Barcelona vs. FC Barcelona: O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 14.28,
+   "vol_cons": 14.28,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041415",
@@ -17145,7 +17296,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "RCD Espanyol de Barcelona vs. FC Barcelona: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041429",
@@ -17163,7 +17318,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "RCD Espanyol de Barcelona vs. FC Barcelona: FC Barcelona O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041615",
@@ -17181,7 +17340,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Spread: AJ Auxerre (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041643",
@@ -17199,7 +17362,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "FC Lorient vs. AJ Auxerre: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041644",
@@ -17217,7 +17384,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "FC Lorient vs. AJ Auxerre: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041646",
@@ -17235,7 +17406,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "FC Lorient vs. AJ Auxerre: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041655",
@@ -17253,7 +17428,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "FC Lorient vs. AJ Auxerre: 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041666",
@@ -17271,7 +17450,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "FC Lorient vs. AJ Auxerre: FC Lorient O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041691",
@@ -17289,7 +17472,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Spread: ES Troyes AC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041704",
@@ -17307,7 +17494,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "ES Troyes AC vs. Stade Rennais FC 1901: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041705",
@@ -17325,7 +17516,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "ES Troyes AC vs. Stade Rennais FC 1901: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041741",
@@ -17343,7 +17538,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Spread: Angers SCO (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041755",
@@ -17361,7 +17560,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Toulouse FC vs. Angers SCO: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041756",
@@ -17379,7 +17582,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Toulouse FC vs. Angers SCO: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041794",
@@ -17397,7 +17604,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Spread: OGC Nice (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041805",
@@ -17415,7 +17626,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "AS Monaco FC vs. OGC Nice: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041806",
@@ -17433,7 +17648,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "AS Monaco FC vs. OGC Nice: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041807",
@@ -17451,7 +17670,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "AS Monaco FC vs. OGC Nice: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042029",
@@ -17469,7 +17692,11 @@
    "ts": 1798812272,
    "end_ts": 1798919100,
    "q": "Spread: AC Monza (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042047",
@@ -17487,7 +17714,11 @@
    "ts": 1798812272,
    "end_ts": 1798919100,
    "q": "AC Monza vs. AC Milan: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 7.61,
+   "vol_cons": 7.61,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042048",
@@ -17505,7 +17736,11 @@
    "ts": 1798812272,
    "end_ts": 1798919100,
    "q": "AC Monza vs. AC Milan: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042049",
@@ -17523,7 +17758,11 @@
    "ts": 1798812272,
    "end_ts": 1798919100,
    "q": "AC Monza vs. AC Milan: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042075",
@@ -17541,7 +17780,11 @@
    "ts": 1798812272,
    "end_ts": 1798919100,
    "q": "AC Monza vs. AC Milan: AC Milan O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042086",
@@ -17559,7 +17802,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "1st Half Spread: RCD Espanyol de Barcelona (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042089",
@@ -17577,7 +17824,11 @@
    "ts": 1798812272,
    "end_ts": 1798919100,
    "q": "AC Monza vs. AC Milan: AC Milan 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042100",
@@ -17595,7 +17846,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "1st Half Spread: AJ Auxerre (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042348",
@@ -17613,7 +17868,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "RCD Espanyol de Barcelona vs. FC Barcelona: Neither team to score first?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8145040",
@@ -17631,43 +17890,11 @@
    "ts": 1798812272,
    "end_ts": 1798920000,
    "q": "Granada CF vs. UD Almería: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "8039257",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x02c2c510671aebfaff3f342ac86bc47e8e000b00000000000000000000000600",
-   "token": "1248754113981244779620617701608170256978954251390042494933344165370519356929",
-   "event_id": "1616872",
-   "game_ts": null,
-   "placed_ts": 1798815842.068213,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798815778,
-   "end_ts": 1798822800,
-   "q": "Will the price of Bitcoin be between $50,000 and $52,000 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039305",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c95a5aa31f506a23ac88c5e1505cf5a8000000000000000000000000000000",
-   "token": "808072709348918256503126057488369386740751350468357859947899774236509601793",
-   "event_id": "1616885",
-   "game_ts": null,
-   "placed_ts": 1798815842.0682716,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798815778,
-   "end_ts": 1798822800,
-   "q": "Will the price of Bitcoin be above $50,000 on January 1?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8167717",
@@ -17707,7 +17934,11 @@
    "ts": 1798815778,
    "end_ts": 1798866000,
    "q": "Will Solana reach $65 on January 1?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036517",
@@ -17725,7 +17956,11 @@
    "ts": 1798815778,
    "end_ts": 1798898400,
    "q": "ACF Fiorentina vs. SS Lazio: SS Lazio O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037584",
@@ -17743,7 +17978,11 @@
    "ts": 1798815778,
    "end_ts": 1798902000,
    "q": "Brentford FC vs. Crystal Palace FC: Crystal Palace FC O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037674",
@@ -17761,7 +18000,11 @@
    "ts": 1798815778,
    "end_ts": 1798902000,
    "q": "Nottingham Forest FC vs. Fulham FC: Nottingham Forest FC O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8038773",
@@ -17779,7 +18022,11 @@
    "ts": 1798815778,
    "end_ts": 1798902000,
    "q": "Arsenal FC vs. Ipswich Town FC: Neither team to score first?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123793",
@@ -17797,7 +18044,11 @@
    "ts": 1798815778,
    "end_ts": 1798894500,
    "q": "Al Dhafra SSC vs. Ajman Club: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125226",
@@ -17815,7 +18066,11 @@
    "ts": 1798815778,
    "end_ts": 1798894800,
    "q": "SD Eibar vs. Real Sociedad de Fútbol B: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131686",
@@ -17833,7 +18088,11 @@
    "ts": 1798815778,
    "end_ts": 1798902000,
    "q": "Spread: Hibernian FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8164832",
@@ -17851,7 +18110,11 @@
    "ts": 1798815778,
    "end_ts": 1798902000,
    "q": "Bangor FC vs. Portadown FC: Portadown FC O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125154",
@@ -17869,7 +18132,11 @@
    "ts": 1798815778,
    "end_ts": 1798902900,
    "q": "Spread: CE Sabadell FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8041754",
@@ -17887,7 +18154,11 @@
    "ts": 1798815778,
    "end_ts": 1798920000,
    "q": "Toulouse FC vs. Angers SCO: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8050214",
@@ -17905,7 +18176,11 @@
    "ts": 1798815778,
    "end_ts": 1798921800,
    "q": "Spread: CD Santa Clara (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8050218",
@@ -17923,7 +18198,11 @@
    "ts": 1798815778,
    "end_ts": 1798921800,
    "q": "Spread: CD Santa Clara (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8050253",
@@ -17941,7 +18220,11 @@
    "ts": 1798815778,
    "end_ts": 1798921800,
    "q": "Sporting CP vs. CD Santa Clara: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8050254",
@@ -17959,7 +18242,11 @@
    "ts": 1798815778,
    "end_ts": 1798921800,
    "q": "Sporting CP vs. CD Santa Clara: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039254",
@@ -21641,7 +21928,11 @@
    "ts": 1798833836,
    "end_ts": 1798857000,
    "q": "Jaren Jackson Jr.: Assists O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036469",
@@ -23351,6 +23642,240 @@
    "ts": 1798855545,
    "end_ts": 1798956000,
    "q": "Melbourne Victory FC vs. Perth Glory FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072251",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d173fd1258613d1912f0ccb1b1c30341000000000000000000000000000000",
+   "token": "822384408750315024007063627309840849209258550102074291056436088202357374977",
+   "event_id": "1625573",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798859257.0518465,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798902000,
+   "q": "Worthing FC vs. Kidderminster Harriers FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8131685",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e8926d2f8fcdf4a906099cd6520744e2000000000000000000000000000000",
+   "token": "863231966221505148972115916435630428782320922470043484938771814132664500225",
+   "event_id": "1639031",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798859257.0569909,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798902000,
+   "q": "Spread: Falkirk FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8141532",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b2143f2b430ccb9379c20d50bebe47e0000000000000000000000000000000",
+   "token": "766951364073405945012571108179874690691119637268667795329557118173453484033",
+   "event_id": "1642277",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798859257.058296,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798902000,
+   "q": "Weston-super-Mare vs. Slough Town: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8056696",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b13c9fe95a904303c36fb9284dd4ef64000000000000000000000000000000",
+   "token": "765463195036387556538561333303785975738737322277325474526825307570855477249",
+   "event_id": "1621425",
+   "game_ts": 1798905600.0,
+   "placed_ts": 1798859257.0693045,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798905600,
+   "q": "Hapoel Jerusalem FC vs. Ironi Tiberias: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8161170",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01f1a3a5426e7e7cd75f4f61e466e460d7000000000000000000000000000000",
+   "token": "879252431236649836842029705408521053697755809687063504222404068217167282177",
+   "event_id": "1647130",
+   "game_ts": null,
+   "placed_ts": 1798859257.0799918,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798909200,
+   "q": "Solana Up or Down on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8179371",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0145df213f465fffce0db5ba99aeafdda7000000000000000000000000000000",
+   "token": "575765281830174188510072305874019493045809920914609790681808103638931865601",
+   "event_id": "1585471",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798859257.085292,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798912800,
+   "q": "Spread: Cavaliers (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8179445",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e9d844f67d9791c443e3b10de9a692f6000000000000000000000000000000",
+   "token": "865480851122399395706023308373229313381507215362335080284990180508959768577",
+   "event_id": "1585293",
+   "game_ts": 1798909200.0,
+   "placed_ts": 1798859257.085575,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798909200,
+   "q": "Ohio State Buckeyes vs. Iowa Hawkeyes: O/U 174.5",
+   "touched": null
+  },
+  {
+   "id": "8180137",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01dd6d255017f9ca84f2718bf2109412b3000000000000000000000000000000",
+   "token": "843539346203962564734330666401267691068658020421598253902941588165268340737",
+   "event_id": "1585181",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798859257.0867448,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798912800,
+   "q": "Clemson Tigers vs. North Carolina State Wolfpack: O/U 171.5",
+   "touched": null
+  },
+  {
+   "id": "8183488",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0199aeec8e10b28f72d4ca850b9d80a48c000000000000000000000000000000",
+   "token": "723847730867328567027058666651378965137659670119160877598041793284594991105",
+   "event_id": "1585300",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798859257.1046226,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798920000,
+   "q": "Spread: Southern Illinois Salukis (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "8179372",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0105c8be76b52a45a251a9ba5a720c23e1000000000000000000000000000000",
+   "token": "462532568067760608006750011996120783537710111005851046534730058362089635841",
+   "event_id": "1585474",
+   "game_ts": 1798927200.0,
+   "placed_ts": 1798859257.1161873,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798927200,
+   "q": "Spread: Knicks (-21.5)",
+   "touched": null
+  },
+  {
+   "id": "8179373",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d10b334d16191e0845136019d224051b000000000000000000000000000000",
+   "token": "821661187407180529651628758952913665805496305499516149345819869270041952257",
+   "event_id": "1585476",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798859257.116211,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798934400,
+   "q": "Spread: Timberwolves (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8179520",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b8b259291f3a9a4cd2d874a1fc0bac85000000000000000000000000000000",
+   "token": "778643623118121991471783851981153154805367674594861813388611629074054381569",
+   "event_id": "1585476",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798859257.1162598,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798934400,
+   "q": "Spread: Timberwolves (-30.5)",
+   "touched": null
+  },
+  {
+   "id": "8185041",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x016a17300f65469fcc49c558862648cec1000000000000000000000000000000",
+   "token": "639758673314538187339098439625244168469406277845565208143470418075265794049",
+   "event_id": "1585204",
+   "game_ts": 1798927200.0,
+   "placed_ts": 1798859257.1203573,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798859128,
+   "end_ts": 1798927200,
+   "q": "Spread: Southern Utah Thunderbirds (-12.5)",
    "touched": null
   }
  ],
