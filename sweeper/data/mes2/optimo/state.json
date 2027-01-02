@@ -1,58 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 199.1607,
+ "cash": 199.191,
  "started": "2026-12-11T00:16:26Z",
  "orders": [
-  {
-   "oid": "8157563-1798808563",
-   "id": "8157563",
-   "q": "Solana Up or Down - January 1, 8:00AM-8:05AM ET",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1646399",
-   "side": 0,
-   "condition_id": "0x01138aff1456f801591911cc2649f02a31000000000000000000000000000000",
-   "token": "486842260738335622301522911237530463137480078141228724959008183697927045120",
-   "event_id": "1646399",
-   "game_ts": null,
-   "placed_ts": 1798808666.6095698,
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.996,
-   "ask": 0.999,
-   "shares": 49.0066,
-   "cost": 48.8596,
-   "ts": 1798808563.053248,
-   "end_ts": 1798808700.0,
-   "hours": 0.04,
-   "liq": 6586
-  },
-  {
-   "oid": "8039251-1798812175",
-   "id": "8039251",
-   "q": "Will the price of Ethereum be above $1,500 on January 1?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1616871",
-   "side": 0,
-   "condition_id": "0x01ee1333f6d5a8b12850cf043db1736884000000000000000000000000000000",
-   "token": "872954984133108849978141654939003640594171953451287197237393252287646793728",
-   "event_id": "1616871",
-   "game_ts": null,
-   "placed_ts": 1798812271.722539,
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.996,
-   "ask": 0.999,
-   "shares": 38.3094,
-   "cost": 38.1945,
-   "ts": 1798812175.708756,
-   "end_ts": 1798822800.0,
-   "hours": 2.95,
-   "liq": 26255
-  },
   {
    "oid": "8140587-1798822973",
    "id": "8140587",
@@ -327,6 +277,56 @@
    "end_ts": 1798865940.0,
    "hours": 3.95,
    "liq": 2422
+  },
+  {
+   "oid": "8166841-1798855413",
+   "id": "8166841",
+   "q": "BNB Up or Down - January 1, 9:00PM-9:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1648856",
+   "side": 0,
+   "condition_id": "0x01cce4bb1bdc16f70496391fdaaad554f5000000000000000000000000000000",
+   "token": "814328292409123326218774521966530578185559376885545132826325960570037075968",
+   "event_id": "1648856",
+   "game_ts": null,
+   "placed_ts": 1798855545.3412411,
+   "px": 0.996,
+   "tick": 0.001,
+   "mid": 0.996,
+   "bid": 0.993,
+   "ask": 0.999,
+   "shares": 49.0758,
+   "cost": 48.8795,
+   "ts": 1798855413.373411,
+   "end_ts": 1798855500.0,
+   "hours": 0.02,
+   "liq": 1905
+  },
+  {
+   "oid": "8166843-1798855413",
+   "id": "8166843",
+   "q": "Bitcoin Up or Down - January 1, 9:00PM-9:05PM ET",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1648864",
+   "side": 0,
+   "condition_id": "0x01d6d0f1346b3dabdaf0ca900a0bd827b1000000000000000000000000000000",
+   "token": "831860186553475371122946956107230984052400558639014928923815912940337364992",
+   "event_id": "1648864",
+   "game_ts": null,
+   "placed_ts": 1798855545.3414385,
+   "px": 0.981,
+   "tick": 0.001,
+   "mid": 0.9815,
+   "bid": 0.981,
+   "ask": 0.982,
+   "shares": 38.8831,
+   "cost": 38.1443,
+   "ts": 1798855413.373411,
+   "end_ts": 1798855500.0,
+   "hours": 0.02,
+   "liq": 17055
   }
  ],
  "positions": [
@@ -13546,13 +13546,33 @@
    "placed": 1,
    "shadow_open": 773,
    "shadow_closed": 8
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 4,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T02:05:45Z",
+   "equity": 977.59,
+   "cash": 199.19,
+   "orders": 13,
+   "positions": 5,
+   "closed": 141,
+   "scanned": 17742,
+   "candidates": 168,
+   "placed": 2,
+   "shadow_open": 772,
+   "shadow_closed": 16
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 871,
+  "placed": 873,
   "filled": 146,
-  "expired": 387,
+  "expired": 389,
   "touched_not_filled": 325
  },
  "shadow": [
@@ -13924,24 +13944,6 @@
    "touched": 0
   },
   {
-   "id": "1335147",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x191b7db868425a5af73c37fe2aa505290f6de53eca4092f7dbf624649e15d81e",
-   "token": "22592429046085153991956897234999221625130114846501461700577540026364678494710",
-   "event_id": "198672",
-   "game_ts": null,
-   "placed_ts": 1798589057.723877,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798588970,
-   "end_ts": 1798675200,
-   "q": "Will EUR/USD hit 1.00 (Low) in 2026?",
-   "touched": 0
-  },
-  {
    "id": "2038087",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -13994,24 +13996,6 @@
    "end_ts": 1798675200,
    "q": "Will Zach Bryan have a #1 song on the Billboard Hot 100 in 2026?",
    "touched": 0
-  },
-  {
-   "id": "1345902",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xb5d8c9ebd73cfc56954f035de76b9e50034578d7a6aa059792443c7c13ac7d9e",
-   "token": "519670915059156452090479524336028481322782122687813343886709608053448897649",
-   "event_id": "200525",
-   "game_ts": null,
-   "placed_ts": 1798592650.8167267,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798592572,
-   "end_ts": 1798675200,
-   "q": "Will USD/CAD hit 1.30 (Low) in 2026?",
-   "touched": 1
   },
   {
    "id": "1130872",
@@ -14102,42 +14086,6 @@
    "end_ts": 1798718400,
    "q": "Will the lowest temperature in Hong Kong be 15°C or below on December 31?",
    "touched": 1
-  },
-  {
-   "id": "1342933",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xf80dd4b079a9151b3deeb41ec09c91d6a02cb294e86fac9518cda6622b1ca685",
-   "token": "8800646543535556207867601395353757860221417150593851763242233876206873276113",
-   "event_id": "199711",
-   "game_ts": null,
-   "placed_ts": 1798635767.20075,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798635717,
-   "end_ts": 1798675200,
-   "q": "Will GBP/USD hit 1.60 (High) in 2026?",
-   "touched": 1
-  },
-  {
-   "id": "1345903",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xc8e78b319d05d5fd647f4c33d9b8efd8a7e8622fce5bbc892e84e74ed94a48d1",
-   "token": "81243149191230400112546524908150668184411534625327268435731295229184274123472",
-   "event_id": "200525",
-   "game_ts": null,
-   "placed_ts": 1798635767.2007926,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798635717,
-   "end_ts": 1798675200,
-   "q": "Will USD/CAD hit 1.25 (Low) in 2026?",
-   "touched": 0
   },
   {
    "id": "7592460",
@@ -14425,42 +14373,6 @@
    "ts": 1798657363,
    "end_ts": 1798675200,
    "q": "Will Frank Ocean have a #1 song on the Billboard Hot 100 in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "1342940",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x4b35aa95bc415b6873ebf20d37eaff5508d06e1bde3e1d283e0d5f8540a62f8b",
-   "token": "37711443423113392759241786202052262008155854123103091779130315575151491877299",
-   "event_id": "199711",
-   "game_ts": null,
-   "placed_ts": 1798657464.4496877,
-   "shares": 50.7614,
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798657363,
-   "end_ts": 1798675200,
-   "q": "Will GBP/USD hit 1.20 (Low) in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "1342937",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xf423fedf4fca019b1bc0a68d35470af00b4324b9dd7fbc8adccf9b02853e36b3",
-   "token": "108314833331717674884020791381830827292170221622316846181463220122717398645747",
-   "event_id": "199711",
-   "game_ts": null,
-   "placed_ts": 1798661021.5936162,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798660952,
-   "end_ts": 1798675200,
-   "q": "Will GBP/USD hit 1.40 (High) in 2026?",
    "touched": 0
   },
   {
@@ -16966,42 +16878,6 @@
    "touched": 0
   },
   {
-   "id": "2439579",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x8a5814162e7ed4cc7f04c7c26e8d92019229ac788e10c961ecb05941740f7eff",
-   "token": "89557046920260025021746035907208805461526505369647844265358645061671380837571",
-   "event_id": "560269",
-   "game_ts": null,
-   "placed_ts": 1798696968.5239604,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798696923,
-   "end_ts": 1798779540,
-   "q": "Will USD/BRL hit 6.75 (High) in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "2439580",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xe1f2ec84ab7c6a2c35ace2126cf0e44a52dafac3fab20c5cae397636d6433e56",
-   "token": "9538531618601287924106592672421472304453702262611875113850260041858779111060",
-   "event_id": "560269",
-   "game_ts": null,
-   "placed_ts": 1798696968.5239797,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798696923,
-   "end_ts": 1798779540,
-   "q": "Will USD/BRL hit 6.5 (High) in 2026?",
-   "touched": 0
-  },
-  {
    "id": "2496527",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -17414,24 +17290,6 @@
    "end_ts": 1798779540,
    "q": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 40+ by December",
    "touched": 0
-  },
-  {
-   "id": "7503533",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x016fa92c1e454c329414a955826dbaf7c9000000000000000000000000000000",
-   "token": "649600457331804157313182895197332874903573467835785479786867015171105095681",
-   "event_id": "1490086",
-   "game_ts": null,
-   "placed_ts": 1798714984.877861,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798714927,
-   "end_ts": 1798779600,
-   "q": "Will the Ethereum Volatility Index dip to 45 by December 31?",
-   "touched": 1
   },
   {
    "id": "7726452",
@@ -20257,24 +20115,6 @@
    "ts": 1798764418,
    "end_ts": 1798779540,
    "q": "Will USD/BRL hit 4.5 (Low) in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "2439586",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x40d085a1810083db21fcc319b429a815c895422d4972294da1b36ddbce3487e7",
-   "token": "67589457352361467189358566508303166953516089666075201279911886076052883084192",
-   "event_id": "560269",
-   "game_ts": null,
-   "placed_ts": 1798764512.8127851,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798764418,
-   "end_ts": 1798779540,
-   "q": "Will USD/BRL hit 4.25 (Low) in 2026?",
    "touched": 0
   },
   {
@@ -23392,78 +23232,6 @@
    "touched": 0
   },
   {
-   "id": "8157563",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01138aff1456f801591911cc2649f02a31000000000000000000000000000000",
-   "token": "486842260738335622301522911237530463137480078141228724959008183697927045120",
-   "event_id": "1646399",
-   "game_ts": null,
-   "placed_ts": 1798808666.7714639,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798808563,
-   "end_ts": 1798808700,
-   "q": "Solana Up or Down - January 1, 8:00AM-8:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8157566",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x012e4d1dd53cec66cf45b7538f631e3702000000000000000000000000000000",
-   "token": "534120052326808864801966064124270202252104546496278603402841771073800765440",
-   "event_id": "1646402",
-   "game_ts": null,
-   "placed_ts": 1798808666.7715166,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798808563,
-   "end_ts": 1798808700,
-   "q": "Bitcoin Up or Down - January 1, 8:00AM-8:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8157571",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0190628fd285e2fe9bcb5e72b8cbce5daf000000000000000000000000000000",
-   "token": "707419074496371652755828687002180085553269024703956960087384207574817570816",
-   "event_id": "1646408",
-   "game_ts": null,
-   "placed_ts": 1798808666.7715764,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798808563,
-   "end_ts": 1798808700,
-   "q": "Hyperliquid Up or Down - January 1, 8:00AM-8:05AM ET",
-   "touched": null
-  },
-  {
-   "id": "8157582",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01130c7e81400ece738c2a5faf03896a38000000000000000000000000000000",
-   "token": "485969174335134729591280639127775309239025340462528972663419553719055810560",
-   "event_id": "1646417",
-   "game_ts": null,
-   "placed_ts": 1798808666.7716312,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798808563,
-   "end_ts": 1798808700,
-   "q": "Ethereum Up or Down - January 1, 8:00AM-8:05AM ET",
-   "touched": null
-  },
-  {
    "id": "2759175",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -23479,7 +23247,7 @@
    "ts": 1798808563,
    "end_ts": 1798865940,
    "q": "Will Glean's valuation hit (LOW) $5B by December 31?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8091530",
@@ -23497,7 +23265,7 @@
    "ts": 1798808563,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be at least 35.0 on January 1, 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8091531",
@@ -23515,7 +23283,7 @@
    "ts": 1798808563,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be at least 36.0 on January 1, 2027?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8091538",
@@ -23533,7 +23301,7 @@
    "ts": 1798808563,
    "end_ts": 1798865940,
    "q": "Will Trump's approval rating be between 37.5 and 37.9 on January 1, 2027?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8168240",
@@ -23551,7 +23319,7 @@
    "ts": 1798808563,
    "end_ts": 1798866000,
    "q": "Will XRP reach $0.80 on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153146",
@@ -23569,7 +23337,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Ankara be 4°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153147",
@@ -23587,7 +23355,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Ankara be 5°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153153",
@@ -23605,7 +23373,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Ankara be 11°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153181",
@@ -23623,7 +23391,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Lucknow be 24°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8153197",
@@ -23641,7 +23409,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Munich be 9°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153206",
@@ -23659,7 +23427,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Tel Aviv be 18°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8153229",
@@ -23677,7 +23445,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Tokyo be 8°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153298",
@@ -23695,7 +23463,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Singapore be 28°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153299",
@@ -23713,7 +23481,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Singapore be 29°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153330",
@@ -23731,7 +23499,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Madrid be 9°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153331",
@@ -23749,7 +23517,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Madrid be 10°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153346",
@@ -23767,7 +23535,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Warsaw be 4°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8153348",
@@ -23785,7 +23553,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Warsaw be 5°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153352",
@@ -23803,7 +23571,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Warsaw be 9°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8153402",
@@ -23821,7 +23589,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Beijing be 8°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153436",
@@ -23839,7 +23607,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Chengdu be 15°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153453",
@@ -23857,7 +23625,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Moscow be -2°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153456",
@@ -23875,7 +23643,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Moscow be 1°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153464",
@@ -23893,7 +23661,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Istanbul be 14°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8153474",
@@ -23911,7 +23679,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Busan be 2°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153507",
@@ -23929,7 +23697,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Kuala Lumpur be 31°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153525",
@@ -23947,7 +23715,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Jeddah be 35°C or higher on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153549",
@@ -23965,7 +23733,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Qingdao be -1°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153567",
@@ -23983,7 +23751,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Manila be 35°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153602",
@@ -24001,7 +23769,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the lowest temperature in London be 3°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8154993",
@@ -24019,7 +23787,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Dallas be between 66°F and 67°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8154994",
@@ -24037,7 +23805,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Dallas be between 68°F and 69°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8155001",
@@ -24055,7 +23823,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Dallas be between 82°F and 83°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8155026",
@@ -24073,7 +23841,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Chicago be between 34°F and 35°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8155050",
@@ -24091,7 +23859,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Houston be between 70°F and 71°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8155056",
@@ -24109,7 +23877,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Houston be between 82°F and 83°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8156041",
@@ -24127,7 +23895,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Sao Paulo be 25°C on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8156090",
@@ -24145,7 +23913,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Los Angeles be 55°F or below on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8156091",
@@ -24163,7 +23931,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Los Angeles be between 56°F and 57°F on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8156092",
@@ -24181,7 +23949,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Los Angeles be between 58°F and 59°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8156096",
@@ -24199,7 +23967,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Los Angeles be between 66°F and 67°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8156097",
@@ -24217,7 +23985,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8156104",
@@ -24235,7 +24003,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in San Francisco be between 50°F and 51°F on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8156105",
@@ -24253,7 +24021,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in San Francisco be between 52°F and 53°F on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8156109",
@@ -24271,7 +24039,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in San Francisco be between 60°F and 61°F on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8156119",
@@ -24289,43 +24057,7 @@
    "ts": 1798808563,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Mexico City be 23°C on January 2?",
-   "touched": null
-  },
-  {
-   "id": "8141953",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01d07fecbe27f41c952fde0834b6819c89000000000000000000000000000000",
-   "token": "820699942416397536838094958854089767618812754256278316655934947011959193600",
-   "event_id": "1642366",
-   "game_ts": null,
-   "placed_ts": 1798812271.7654617,
-   "shares": 50.8647,
-   "px": 0.983,
-   "tick": 0.001,
-   "ts": 1798812175,
-   "end_ts": 1798822800,
-   "q": "XRP Up or Down on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8141954",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01a15e8d553bcc2b460d5fb7ffd789f11d000000000000000000000000000000",
-   "token": "737427800497808717714393058030247783401510060122996254646736211428492967936",
-   "event_id": "1642368",
-   "game_ts": null,
-   "placed_ts": 1798812271.765489,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798812175,
-   "end_ts": 1798822800,
-   "q": "Solana Up or Down on January 1?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153169",
@@ -24343,7 +24075,7 @@
    "ts": 1798812175,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Wellington be 24°C or higher on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153180",
@@ -24361,7 +24093,7 @@
    "ts": 1798812175,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Lucknow be 23°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153315",
@@ -24379,7 +24111,7 @@
    "ts": 1798812175,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Milan be 5°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153429",
@@ -24397,7 +24129,7 @@
    "ts": 1798812175,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Chengdu be 8°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153431",
@@ -24415,7 +24147,7 @@
    "ts": 1798812175,
    "end_ts": 1798891200,
    "q": "Will the highest temperature in Chengdu be 10°C on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8153694",
@@ -24433,7 +24165,7 @@
    "ts": 1798812175,
    "end_ts": 1798891200,
    "q": "Will the lowest temperature in Tokyo be 8°C or higher on January 2?",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8039257",
@@ -27403,6 +27135,276 @@
    "ts": 1798851734,
    "end_ts": 1798934400,
    "q": "Long Beach State Beach vs. California-San Diego Tritons (W)",
+   "touched": null
+  },
+  {
+   "id": "2759170",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x9e3b1fe6578e62d4dba36473b157d02bc29973b9feffb26178cbac9e1fe83df7",
+   "token": "96424096743109507089484426226963102111806525800394756393707073636713696448832",
+   "event_id": "655750",
+   "game_ts": null,
+   "placed_ts": 1798855545.3808908,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798865940,
+   "q": "Will Glean's valuation hit (HIGH) $8B by December 31?",
+   "touched": null
+  },
+  {
+   "id": "8166841",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01cce4bb1bdc16f70496391fdaaad554f5000000000000000000000000000000",
+   "token": "814328292409123326218774521966530578185559376885545132826325960570037075968",
+   "event_id": "1648856",
+   "game_ts": null,
+   "placed_ts": 1798855545.3821633,
+   "shares": 50.2008,
+   "px": 0.996,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798855500,
+   "q": "BNB Up or Down - January 1, 9:00PM-9:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8166843",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01d6d0f1346b3dabdaf0ca900a0bd827b1000000000000000000000000000000",
+   "token": "831860186553475371122946956107230984052400558639014928923815912940337364992",
+   "event_id": "1648864",
+   "game_ts": null,
+   "placed_ts": 1798855545.3821857,
+   "shares": 50.9684,
+   "px": 0.981,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798855500,
+   "q": "Bitcoin Up or Down - January 1, 9:00PM-9:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8166845",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01ab169cbaea606760b9e238c75a50b9be000000000000000000000000000000",
+   "token": "754599760516182758555571722756130921932621388411215696793691196042799742976",
+   "event_id": "1648859",
+   "game_ts": null,
+   "placed_ts": 1798855545.3822157,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798855500,
+   "q": "XRP Up or Down - January 1, 9:00PM-9:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8166846",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x01612522b67748ac7b6ff398d1f710d291000000000000000000000000000000",
+   "token": "623953314335695228809865167671408370256711334429477884489531461406000414720",
+   "event_id": "1648862",
+   "game_ts": null,
+   "placed_ts": 1798855545.3822324,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798855500,
+   "q": "Dogecoin Up or Down - January 1, 9:00PM-9:05PM ET",
+   "touched": null
+  },
+  {
+   "id": "8153166",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 0,
+   "condition_id": "0x02c7280fbe4d56fa74db9479a915ef0a97000b00000000000000000000000700",
+   "token": "1256504757351654036711700949761461899923970473547660054461976155303238960896",
+   "event_id": "1644990",
+   "game_ts": null,
+   "placed_ts": 1798855545.3994474,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Wellington be 21°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153167",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02c7280fbe4d56fa74db9479a915ef0a97000b00000000000000000000000800",
+   "token": "1256504757351654036711700949761461899923970473547660054461976155303238961153",
+   "event_id": "1644990",
+   "game_ts": null,
+   "placed_ts": 1798855545.3994775,
+   "shares": 50.6586,
+   "px": 0.987,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Wellington be 22°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153196",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02a1f8fa229010e8e2ff1f3288639876d9000b00000000000000000000000800",
+   "token": "1190806451316406754945549918793062071695750016665137172004909545696685721601",
+   "event_id": "1644999",
+   "game_ts": null,
+   "placed_ts": 1798855545.399533,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the highest temperature in Munich be 8°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153678",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02790eca8275eed8f894dc01f97e7223a4000b00000000000000000000000900",
+   "token": "1118516276101911851366278162527318414263594451066616847725737801685827324161",
+   "event_id": "1645137",
+   "game_ts": null,
+   "placed_ts": 1798855545.399966,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the lowest temperature in Munich be 3°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153679",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x02790eca8275eed8f894dc01f97e7223a4000b00000000000000000000000a00",
+   "token": "1118516276101911851366278162527318414263594451066616847725737801685827324417",
+   "event_id": "1645137",
+   "game_ts": null,
+   "placed_ts": 1798855545.399989,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the lowest temperature in Munich be 4°C or higher on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153827",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0214f2ce71e42743e97e63d8a4bfd8f4b8000b00000000000000000000000000",
+   "token": "941638426821183027995733531169694846676998842322100916305666862408443887617",
+   "event_id": "1645186",
+   "game_ts": null,
+   "placed_ts": 1798855545.400085,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the lowest temperature in Helsinki be -4°C or below on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153830",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0214f2ce71e42743e97e63d8a4bfd8f4b8000b00000000000000000000000300",
+   "token": "941638426821183027995733531169694846676998842322100916305666862408443888385",
+   "event_id": "1645186",
+   "game_ts": null,
+   "placed_ts": 1798855545.4001064,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the lowest temperature in Helsinki be -1°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153835",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x0214f2ce71e42743e97e63d8a4bfd8f4b8000b00000000000000000000000700",
+   "token": "941638426821183027995733531169694846676998842322100916305666862408443889409",
+   "event_id": "1645186",
+   "game_ts": null,
+   "placed_ts": 1798855545.4001255,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the lowest temperature in Helsinki be 3°C on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8153841",
+   "rule": "clima_cierre",
+   "cat": "clima",
+   "side": 1,
+   "condition_id": "0x020c67f3907d22659c29ce93612d0b476b000b00000000000000000000000000",
+   "token": "926545308301080225775639606340025350857056561503523221540397491044384505857",
+   "event_id": "1645190",
+   "game_ts": null,
+   "placed_ts": 1798855545.400148,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798891200,
+   "q": "Will the lowest temperature in Jeddah be 17°C or below on January 2?",
+   "touched": null
+  },
+  {
+   "id": "7917442",
+   "rule": "deportes_ganador",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e2c853c582b8ace6fc5aefe240373633000000000000000000000000000000",
+   "token": "853002892968409851863840839215861551130196265700227921408379750197476982785",
+   "event_id": "1585334",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798855545.4263804,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798855413,
+   "end_ts": 1798920000,
+   "q": "Jacksonville State Gamecocks vs. Middle Tennessee Blue Raiders (W)",
    "touched": null
   }
  ],
