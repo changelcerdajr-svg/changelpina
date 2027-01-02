@@ -1,6 +1,6 @@
 {
  "capital0": 1000.0,
- "cash": 480.3261,
+ "cash": 427.3077,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
   {
@@ -52,31 +52,6 @@
    "end_ts": 1798865940.0,
    "hours": 0.96,
    "liq": 1398
-  },
-  {
-   "oid": "8174983-1798866066",
-   "id": "8174983",
-   "q": "Spread: Cultural Leonesa (-2.5)",
-   "cat": "deportes",
-   "rule": "deportes_previo",
-   "event": "1651169",
-   "side": 1,
-   "condition_id": "0x01ba7f247eb6e6de43bd2aaaad6d539423000000000000000000000000000000",
-   "token": "781823908320758491223893326693336669438626067729394415189288056431382102017",
-   "event_id": "1651169",
-   "game_ts": 1798891200.0,
-   "placed_ts": 1798866228.4580708,
-   "px": 0.971,
-   "tick": 0.001,
-   "mid": 0.971,
-   "bid": 0.965,
-   "ask": 0.977,
-   "shares": 54.7189,
-   "cost": 53.1321,
-   "ts": 1798866066.041116,
-   "end_ts": 1798891200.0,
-   "hours": 6.98,
-   "liq": 2979
   },
   {
    "oid": "8057150-1798866066",
@@ -202,6 +177,31 @@
    "end_ts": 1798909200.0,
    "hours": 6.98,
    "liq": 19565
+  },
+  {
+   "oid": "8174336-1798887670",
+   "id": "8174336",
+   "q": "Will the US national average gas price be between $3.3100 and $3.3199 on January 2?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1651070",
+   "side": 1,
+   "condition_id": "0x02daa8c26fcc2b41b35ddf8e859faf7479000600000000000000000000000100",
+   "token": "1290963092677789420915020050135772385723840688869987762540002419041508524289",
+   "event_id": "1651070",
+   "game_ts": null,
+   "placed_ts": 1798887842.569354,
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.9955,
+   "bid": 0.992,
+   "ask": 0.999,
+   "shares": 53.2848,
+   "cost": 53.0184,
+   "ts": 1798887670.419015,
+   "end_ts": 1798902000.0,
+   "hours": 3.98,
+   "liq": 1046
   }
  ],
  "positions": [
@@ -230,7 +230,7 @@
    "hours": 4.67,
    "liq": 2095,
    "fill_ts": 1798382389.270791,
-   "mark": 0.976,
+   "mark": 0.984,
    "stuck": false,
    "disputed": false
   },
@@ -288,9 +288,36 @@
    "hours": 10.48,
    "liq": 28056,
    "fill_ts": 1798876864.444356,
-   "mark": 0.9895,
+   "mark": 0.9925,
    "stuck": false,
    "disputed": false
+  },
+  {
+   "oid": "8174983-1798866066",
+   "id": "8174983",
+   "q": "Spread: Cultural Leonesa (-2.5)",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1651169",
+   "side": 1,
+   "condition_id": "0x01ba7f247eb6e6de43bd2aaaad6d539423000000000000000000000000000000",
+   "token": "781823908320758491223893326693336669438626067729394415189288056431382102017",
+   "event_id": "1651169",
+   "game_ts": 1798891200.0,
+   "placed_ts": 1798866228.4580708,
+   "px": 0.971,
+   "tick": 0.001,
+   "mid": 0.971,
+   "bid": 0.965,
+   "ask": 0.977,
+   "shares": 54.7189,
+   "cost": 53.1321,
+   "ts": 1798866066.041116,
+   "end_ts": 1798891200.0,
+   "hours": 6.98,
+   "liq": 2979,
+   "fill_ts": 1798887670.419015,
+   "mark": 0.971
   }
  ],
  "closed": [
@@ -13867,12 +13894,32 @@
    "placed": 2,
    "shadow_open": 870,
    "shadow_closed": 2
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 6,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T11:04:02Z",
+   "equity": 1064.8,
+   "cash": 427.31,
+   "orders": 8,
+   "positions": 4,
+   "closed": 151,
+   "scanned": 24297,
+   "candidates": 292,
+   "placed": 1,
+   "shadow_open": 888,
+   "shadow_closed": 6
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 832,
-  "filled": 154,
+  "placed": 833,
+  "filled": 155,
   "expired": 289,
   "touched_not_filled": 381
  },
@@ -24191,60 +24238,6 @@
    "touched": 1
   },
   {
-   "id": "8164420",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c3c5e7cf6ba6a49ebf62ace3583e3cda000000000000000000000000000000",
-   "token": "798213919836978592858175703375793670124188002869220389561187565415864205313",
-   "event_id": "1648059",
-   "game_ts": null,
-   "placed_ts": 1798840976.996421,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798840866,
-   "end_ts": 1798851600,
-   "q": "Ethereum Up or Down - January 1, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8168204",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x015363f889c4ba4856400c81b7ef4feda0000000000000000000000000000000",
-   "token": "599651128423691033345842290426335339636047660445285729844321258394003439617",
-   "event_id": "1649332",
-   "game_ts": null,
-   "placed_ts": 1798840977.0170524,
-   "shares": 51.1771,
-   "px": 0.977,
-   "tick": 0.001,
-   "ts": 1798840866,
-   "end_ts": 1798866000,
-   "q": "Will Bitcoin reach $50,000 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8168218",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01dc33cee70093f968782304a2eb978b94000000000000000000000000000000",
-   "token": "841376769974587853555734192768913168748889480258871849976280001940016857089",
-   "event_id": "1649333",
-   "game_ts": null,
-   "placed_ts": 1798840977.0170863,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798840866,
-   "end_ts": 1798866000,
-   "q": "Will Ethereum reach $1,650 on January 1?",
-   "touched": null
-  },
-  {
    "id": "8034592",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -24260,7 +24253,7 @@
    "ts": 1798840866,
    "end_ts": 1798893000,
    "q": "Spread: Manchester United FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037491",
@@ -24278,7 +24271,7 @@
    "ts": 1798840866,
    "end_ts": 1798902000,
    "q": "Arsenal FC vs. Ipswich Town FC: Ipswich Town FC O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037499",
@@ -24296,7 +24289,7 @@
    "ts": 1798840866,
    "end_ts": 1798902000,
    "q": "Arsenal FC vs. Ipswich Town FC: Ipswich Town FC 1st Half O/U 1.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8054310",
@@ -24314,7 +24307,7 @@
    "ts": 1798840866,
    "end_ts": 1798896600,
    "q": "Spezia Calcio vs. US Grosseto: O/U 0.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072146",
@@ -24332,7 +24325,7 @@
    "ts": 1798840866,
    "end_ts": 1798902000,
    "q": "FC Halifax Town vs. Southend United FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072405",
@@ -24350,7 +24343,7 @@
    "ts": 1798840866,
    "end_ts": 1798902000,
    "q": "Boston United FC vs. Eastleigh FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8174335",
@@ -24368,7 +24361,7 @@
    "ts": 1798840866,
    "end_ts": 1798902000,
    "q": "Will the US national average gas price be less than $3.3100 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8041426",
@@ -24386,7 +24379,7 @@
    "ts": 1798840866,
    "end_ts": 1798920000,
    "q": "RCD Espanyol de Barcelona vs. FC Barcelona: RCD Espanyol de Barcelona O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8050269",
@@ -24404,61 +24397,7 @@
    "ts": 1798840866,
    "end_ts": 1798921800,
    "q": "Sporting CP vs. CD Santa Clara: Sporting CP O/U 5.5",
-   "touched": null
-  },
-  {
-   "id": "8164400",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01341af3a12c64d7db7ac5866ef6ddd473000000000000000000000000000000",
-   "token": "544374909597340603306761926576794319176880101173661598073497669244360327169",
-   "event_id": "1648038",
-   "game_ts": null,
-   "placed_ts": 1798844606.3501253,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798844469,
-   "end_ts": 1798851600,
-   "q": "XRP Up or Down - January 1, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8164408",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0173e4d1b209df6d335d72db17171d2179000000000000000000000000000000",
-   "token": "657079512578351604207233404664594812742780608558048056544850600284450193409",
-   "event_id": "1648045",
-   "game_ts": null,
-   "placed_ts": 1798844606.350154,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798844469,
-   "end_ts": 1798851600,
-   "q": "Solana Up or Down - January 1, 4:00PM-8:00PM ET",
-   "touched": null
-  },
-  {
-   "id": "8164419",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01cea0157cfb8068e3b547fce5116f51ee000000000000000000000000000000",
-   "token": "817388202664165984981538249036512196524133459794862187687897853884096315393",
-   "event_id": "1648058",
-   "game_ts": null,
-   "placed_ts": 1798844606.3501718,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798844469,
-   "end_ts": 1798851600,
-   "q": "Bitcoin Up or Down - January 1, 4:00PM-8:00PM ET",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8054243",
@@ -24476,7 +24415,7 @@
    "ts": 1798844469,
    "end_ts": 1798896600,
    "q": "Forli FC vs. US Sambenedettese: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8054244",
@@ -24494,7 +24433,7 @@
    "ts": 1798844469,
    "end_ts": 1798896600,
    "q": "Forli FC vs. US Sambenedettese: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037880",
@@ -24512,7 +24451,7 @@
    "ts": 1798844469,
    "end_ts": 1798902900,
    "q": "Levante UD vs. Valencia CF: Levante UD O/U 4.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8057163",
@@ -24530,7 +24469,7 @@
    "ts": 1798844469,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $50,000 and $52,000 on January 2?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039895",
@@ -24548,7 +24487,7 @@
    "ts": 1798844469,
    "end_ts": 1798911000,
    "q": "AFC Bournemouth vs. Aston Villa FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8090352",
@@ -24566,7 +24505,7 @@
    "ts": 1798844469,
    "end_ts": 1798920000,
    "q": "IR Tanger vs. COD Meknès: O/U 5.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8126955",
@@ -24584,7 +24523,7 @@
    "ts": 1798844469,
    "end_ts": 1798912800,
    "q": "Spread: Rodez Aveyron Football (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8176324",
@@ -24602,7 +24541,7 @@
    "ts": 1798844469,
    "end_ts": 1798912800,
    "q": "Montreal Canadiens vs. Florida Panthers: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8176172",
@@ -24620,7 +24559,7 @@
    "ts": 1798844469,
    "end_ts": 1798921800,
    "q": "Edmonton Oilers vs. Detroit Red Wings: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8176142",
@@ -24638,7 +24577,7 @@
    "ts": 1798844469,
    "end_ts": 1798934400,
    "q": "Nashville Predators vs. Carolina Hurricanes: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8176162",
@@ -24656,7 +24595,7 @@
    "ts": 1798844469,
    "end_ts": 1798934400,
    "q": "Boston Bruins vs. Columbus Blue Jackets: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8176294",
@@ -24674,7 +24613,7 @@
    "ts": 1798844469,
    "end_ts": 1798934400,
    "q": "Ottawa Senators vs. Washington Capitals: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8176314",
@@ -24692,7 +24631,7 @@
    "ts": 1798844469,
    "end_ts": 1798934400,
    "q": "St. Louis Blues vs. Minnesota Wild: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8147510",
@@ -24710,7 +24649,7 @@
    "ts": 1798844469,
    "end_ts": 1798945200,
    "q": "Counter-Strike: Imperial vs DKR - Map 1 Winner",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8147512",
@@ -24728,7 +24667,7 @@
    "ts": 1798844469,
    "end_ts": 1798945200,
    "q": "Counter-Strike: Imperial vs DKR (BO3) - RES Showdown South America Playoffs",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8176234",
@@ -24746,7 +24685,7 @@
    "ts": 1798844469,
    "end_ts": 1798945200,
    "q": "Colorado Avalanche vs. Vegas Golden Knights: O/U 2.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8164399",
@@ -29480,6 +29419,438 @@
    "ts": 1798884063,
    "end_ts": 1798988400,
    "q": "Game Handicap: GE (-2.5) vs S8UL Esports (+2.5)",
+   "touched": null
+  },
+  {
+   "id": "8174336",
+   "rule": "otros_cierre",
+   "cat": "otros",
+   "side": 1,
+   "condition_id": "0x02daa8c26fcc2b41b35ddf8e859faf7479000600000000000000000000000100",
+   "token": "1290963092677789420915020050135772385723840688869987762540002419041508524289",
+   "event_id": "1651070",
+   "game_ts": null,
+   "placed_ts": 1798887842.640132,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798902000,
+   "q": "Will the US national average gas price be between $3.3100 and $3.3199 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8041727",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a324d46a61a9470cbaeca79427aa1b1b000000000000000000000000000000",
+   "token": "740563109722599351225332739250319258621947436685541821901023394548900954113",
+   "event_id": "1617586",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798887842.6479123,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798920000,
+   "q": "ES Troyes AC vs. Stade Rennais FC 1901: ES Troyes AC 1st Half O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "8127035",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01fb9a43faff44bf5fffaf8b2f6e6796bc000000000000000000000000000000",
+   "token": "896856163529557606750710706322675986012439637568650054337670705936496328705",
+   "event_id": "1638413",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798887842.6544642,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798912800,
+   "q": "Spread: FC Sochaux-Montbéliard (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8190436",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01aae152831f8f858e5f09f525241bc51b000000000000000000000000000000",
+   "token": "754231967048139806993144151073541644752939444913559497333394427922587058177",
+   "event_id": "1585486",
+   "game_ts": 1798938000.0,
+   "placed_ts": 1798887842.707227,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798938000,
+   "q": "Spread: Jazz (-12.5)",
+   "touched": null
+  },
+  {
+   "id": "7935869",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01f74d082821ee38c3662965b115691017000000000000000000000000000000",
+   "token": "889255727958253415300738950633818314941611935161505069823753997578892476417",
+   "event_id": "1590124",
+   "game_ts": 1798995600.0,
+   "placed_ts": 1798887842.7347052,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798995600,
+   "q": "Auburn Tigers vs. Kentucky Wildcats (W)",
+   "touched": null
+  },
+  {
+   "id": "8056407",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0115e8d30bb22b637646d0287663599010000000000000000000000000000000",
+   "token": "491023531876544522702286738543471421426380454905128663978609198370838806529",
+   "event_id": "1621401",
+   "game_ts": 1798992900.0,
+   "placed_ts": 1798887842.7352765,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798992900,
+   "q": "Spread: RC Strasbourg Alsace (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8056428",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0198ceecb31deaf0bebd628360ae4012d3000000000000000000000000000000",
+   "token": "722301743587640761557202646657632294848184297491133545984067887128314380289",
+   "event_id": "1621401",
+   "game_ts": 1798992900.0,
+   "placed_ts": 1798887842.7353628,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798992900,
+   "q": "Lille OSC vs. RC Strasbourg Alsace: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8056453",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01988c7d9f141e65c4f969fd1fb2b1c97a000000000000000000000000000000",
+   "token": "721843233664395624275797471558522357901944897568457287578734332729517670401",
+   "event_id": "1621401",
+   "game_ts": 1798992900.0,
+   "placed_ts": 1798887842.7355313,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798992900,
+   "q": "Lille OSC vs. RC Strasbourg Alsace: Lille OSC 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8056464",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011d3f197d251316eb7638c3ada696f1fe000000000000000000000000000000",
+   "token": "503986910659642069633298262799622001521811969295559409878685153227979096065",
+   "event_id": "1621410",
+   "game_ts": 1798992900.0,
+   "placed_ts": 1798887842.7356079,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798992900,
+   "q": "Spread: Le Havre AC (-1.5)",
+   "touched": null
+  },
+  {
+   "id": "8056466",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011ac5979855d44d77633c953e4a30eea6000000000000000000000000000000",
+   "token": "499614603292545324348584566778082133940419019223406062137421786968338989057",
+   "event_id": "1621410",
+   "game_ts": 1798992900.0,
+   "placed_ts": 1798887842.7356405,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798992900,
+   "q": "Spread: Le Havre AC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8057379",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c606e6d81ff392b9ab24427f4b166174000000000000000000000000000000",
+   "token": "802196201435799741342473335396221137276461625206180929118004504028340289537",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7363577,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Spread: Tottenham Hotspur FC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8057381",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b46876e2afecd892f647af71ee0f342f000000000000000000000000000000",
+   "token": "771066307010097848420352142013697534318567222873689856152906559746278948865",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7363865,
+   "shares": 50.2513,
+   "px": 0.995,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Spread: Tottenham Hotspur FC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8057393",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x016bb74bc01918b1aadad84319997c1567000000000000000000000000000000",
+   "token": "642630546322300306705477952252256295756490075156784576625832422456065785857",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7364664,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Manchester City FC vs. Tottenham Hotspur FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8057394",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x019ab5c7a9ba81adf4f5b197ced9c973ea000000000000000000000000000000",
+   "token": "725661895551795071006302444341126762758113382428196804948279333335546724353",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7364821,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Manchester City FC vs. Tottenham Hotspur FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8057407",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01efe8e2bd2338637ef517f74da19669fe000000000000000000000000000000",
+   "token": "876196615084214333297416181596273482781522206635457571284322837914221281281",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7365875,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Manchester City FC vs. Tottenham Hotspur FC: Manchester City FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8057411",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b1f8fe28d66a3cd65b329efc904270f8000000000000000000000000000000",
+   "token": "766763264270194808665126789933003256543737113817974582509357454910312939521",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7366455,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Manchester City FC vs. Tottenham Hotspur FC: Tottenham Hotspur FC O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8057417",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011d6962fa10a7afa8b2e528a353306fb7000000000000000000000000000000",
+   "token": "504278765237950320542879522342140690992900791471234269123878831448794333185",
+   "event_id": "1621531",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.736687,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Manchester City FC vs. Tottenham Hotspur FC: Manchester City FC 1st Half O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8058187",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0133054edbdb530e913f3468c0f2ec4ecf000000000000000000000000000000",
+   "token": "542458683648154696976814664401529072858626239847849657378664958854969688065",
+   "event_id": "1621662",
+   "game_ts": 1798995600.0,
+   "placed_ts": 1798887842.7378407,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798995600,
+   "q": "Spread: Parma Calcio 1913 (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8058201",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ddcd1b590488e3557377cd11d2a5d77d000000000000000000000000000000",
+   "token": "844201645193600837485209036599460973843612573172194963324047244788693467137",
+   "event_id": "1621662",
+   "game_ts": 1798995600.0,
+   "placed_ts": 1798887842.7379332,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798995600,
+   "q": "Parma Calcio 1913 vs. SSC Napoli: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8058202",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d99acd03e32545428b2474239f2b7e12000000000000000000000000000000",
+   "token": "836787057776027450690272389401795200421028643414818825828665829820922331137",
+   "event_id": "1621662",
+   "game_ts": 1798995600.0,
+   "placed_ts": 1798887842.7379496,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798995600,
+   "q": "Parma Calcio 1913 vs. SSC Napoli: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8058203",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b972f79ce6ca90dec3fdc696552e9252000000000000000000000000000000",
+   "token": "779973030281287923016708126099024976286142339958324839708663905314664349697",
+   "event_id": "1621662",
+   "game_ts": 1798995600.0,
+   "placed_ts": 1798887842.7379649,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798995600,
+   "q": "Parma Calcio 1913 vs. SSC Napoli: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8058226",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ab0f9e70570ef4ebe85f22358111d4dd000000000000000000000000000000",
+   "token": "754551494357935802519991326055825667445398403336443015941883334743147151361",
+   "event_id": "1621662",
+   "game_ts": 1798995600.0,
+   "placed_ts": 1798887842.7381084,
+   "shares": 51.0204,
+   "px": 0.98,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798995600,
+   "q": "Parma Calcio 1913 vs. SSC Napoli: SSC Napoli O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8077460",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01cf70b6d6188a65104a35cc3932af9c0b000000000000000000000000000000",
+   "token": "818828115840451745409677047682726228686101498905611505200318113277458513921",
+   "event_id": "1626679",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.7399197,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "Treviso FBC 1993 vs. AC Trento: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8077541",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x016e3eb274fd3d6f45320e44edb291ea40000000000000000000000000000000",
+   "token": "647098745173299150875053120759360490518587544745015885000992290225044586497",
+   "event_id": "1626681",
+   "game_ts": 1798993800.0,
+   "placed_ts": 1798887842.740298,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798887670,
+   "end_ts": 1798993800,
+   "q": "US Pergolettese Crema vs. AS Cittadella: 1st Half O/U 3.5",
    "touched": null
   }
  ],

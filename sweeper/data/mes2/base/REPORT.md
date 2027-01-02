@@ -2,15 +2,15 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-11T00:13:52Z | dias corridos: 22.4 de 28 | corridas: 582
-- Dias efectivos (con datos para ver llenados): 17.8 de 22.4
+- Inicio: 2026-12-11T00:13:52Z | dias corridos: 22.5 de 28 | corridas: 583
+- Dias efectivos (con datos para ver llenados): 17.8 de 22.5
   - Sin datos del 2026-12-10 19:02 al 2026-12-15 15:58 UTC: Polymarket retiro el historial de precios que usaba el simulador (HTTP 410).
 - Categorias corregidas y escaner completo desde: 2026-12-26T12:50:34Z
-- Escaner: 333 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 190 corridas
-- Capital inicial: $1,000.00 | valor actual: $1,064.20 | P&L: $+64.20 (+6.42%)
-- Efectivo libre: $480.33 | en ordenes abiertas: $425.08 (8) | en posiciones: $159.94 (3)
+- Escaner: 339 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 191 corridas
+- Capital inicial: $1,000.00 | valor actual: $1,064.80 | P&L: $+64.80 (+6.48%)
+- Efectivo libre: $427.31 | en ordenes abiertas: $424.96 (8) | en posiciones: $213.07 (4)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
-- Ordenes virtuales: 832 colocadas, 154 llenadas, 381 tocadas sin llenarse (sorteo 30%), 289 expiradas, 0 sin dato
+- Ordenes virtuales: 833 colocadas, 155 llenadas, 381 tocadas sin llenarse (sorteo 30%), 289 expiradas, 0 sin dato
 
 ## Operaciones cerradas: pago real contra precio pagado
 
@@ -32,28 +32,29 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
-| $54.18 | 99.7c | 97.6c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
+| $54.18 | 99.7c | 98.4c | otros_cierre |  | Will "Mr. Irrelevant" Opening Weekend Box Office be between 6m and 8m? |
 | $52.70 | 98.5c | 98.8c | otros_cierre |  | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? |
-| $53.06 | 99.2c | 99.0c | deportes_previo |  | Spread: Genoa CFC (-3.5) |
+| $53.06 | 99.2c | 99.2c | deportes_previo |  | Spread: Genoa CFC (-3.5) |
+| $53.13 | 97.1c | 97.1c | deportes_previo |  | Spread: Cultural Leonesa (-2.5) |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 10998 | sin dato: 0 | abiertas: 870 | abiertas mas de 7 dias despues de su fecha de fin: 2
+- Resueltas: 11004 | sin dato: 0 | abiertas: 888 | abiertas mas de 7 dias despues de su fecha de fin: 2
 - "Tocadas" significa que el PUNTO MEDIO bajo del limite. No es una venta: exagera lo que se podia comprar.
 - El IC95 agrupa los mercados del mismo evento (aqui, por categoria y hora de cierre: estas filas no guardaron el evento).
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 3725 | 195 | 98.88c | 99.46% | +0.59 pts | +0.24 a +0.93 | 20 |
-| cripto_cierre | tocadas | 2281 | 151 | 98.67c | 99.12% | +0.45 pts | -0.11 a +1.02 | 20 |
+| cripto_cierre | todas | 3731 | 196 | 98.88c | 99.46% | +0.59 pts | +0.24 a +0.93 | 20 |
+| cripto_cierre | tocadas | 2286 | 152 | 98.67c | 99.13% | +0.46 pts | -0.11 a +1.02 | 20 |
 | deportes_previo | todas | 4413 | 348 | 98.14c | 98.47% | +0.33 pts | -0.10 a +0.77 | 70 |
 | deportes_previo | tocadas | 3457 | 334 | 98.00c | 98.25% | +0.25 pts | -0.28 a +0.78 | 63 |
 | otros_cierre | todas | 2764 | 88 | 99.03c | 99.71% | +0.68 pts | +0.21 a +1.15 | 8 |
 | otros_cierre | tocadas | 1492 | 80 | 98.75c | 99.53% | +0.78 pts | +0.11 a +1.45 | 7 |
 | post_fin_95_97 | todas | 96 | 47 | 96.09c | 100.00% | +3.91 pts | +3.77 a +4.05 | 0 |
 | post_fin_95_97 | tocadas | 78 | 43 | 96.13c | 100.00% | +3.87 pts | +3.74 a +4.00 | 0 |
-| TOTAL | todas | 10998 | 648 | 98.60c | 99.13% | +0.54 pts | +0.30 a +0.77 | 98 |
-| TOTAL | tocadas | 7308 | 582 | 98.34c | 98.80% | +0.46 pts | +0.13 a +0.80 | 90 |
+| TOTAL | todas | 11004 | 649 | 98.60c | 99.13% | +0.54 pts | +0.30 a +0.77 | 98 |
+| TOTAL | tocadas | 7313 | 583 | 98.34c | 98.80% | +0.46 pts | +0.13 a +0.80 | 90 |
 
 Peores casos del registro sombra:
 

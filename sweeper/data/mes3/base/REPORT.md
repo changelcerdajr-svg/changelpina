@@ -2,11 +2,11 @@
 
 Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 
-- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.9 de 28 | corridas: 188
+- Inicio: 2026-12-26T13:11:35Z | dias corridos: 6.9 de 28 | corridas: 189
 - Dias efectivos (con datos para ver llenados): 6.9 de 6.9
 - Categorias corregidas y escaner completo desde: 2026-12-26T13:12:49Z
-- Escaner: 336 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 188 corridas
-- Capital inicial: $1,000.00 | valor actual: $990.57 | P&L: $-9.43 (-0.94%)
+- Escaner: 342 ventanas llegaron al tope de Gamma, 0 quedaron cortadas y 0 pedidos fallaron, en 189 corridas
+- Capital inicial: $1,000.00 | valor actual: $990.52 | P&L: $-9.48 (-0.95%)
 - Efectivo libre: $545.13 | en ordenes abiertas: $395.98 (9) | en posiciones: $49.62 (2)
 - Capital inmovilizado (mercado abierto > 7 dias tras su fecha de fin): $0.00 en 0 posiciones
 - Ordenes virtuales: 213 colocadas, 40 llenadas, 2 que solo se habrian llenado en la lectura optimista, 164 expiradas, 0 sin dato
@@ -31,19 +31,19 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | Costo | Precio | Marca | Regla | Inmovilizada | Mercado |
 |---|---|---|---|---|---|
 | $5.15 | 97.7c | 95.6c | deportes_previo |  | Sydney FC vs. Brisbane Roar FC: O/U 6.5 |
-| $44.46 | 97.6c | 97.5c | deportes_previo |  | Cagliari Calcio vs. Genoa CFC: O/U 5.5 |
+| $44.46 | 97.6c | 97.4c | deportes_previo |  | Cagliari Calcio vs. Genoa CFC: O/U 5.5 |
 
 ## Registro sombra: todas las oportunidades detectadas, sin limite de capital
 
-- Resueltas: 5143 | sin dato: 0 | abiertas: 870 | abiertas mas de 7 dias despues de su fecha de fin: 0
+- Resueltas: 5146 | sin dato: 0 | abiertas: 891 | abiertas mas de 7 dias despues de su fecha de fin: 0
 - Orden de $50 por mercado, medida con ventas reales. "Optimista": se vendieron todas sus acciones al limite o mejor. "Conservadora": se vendieron al menos 1 tick por debajo del limite.
 - El IC95 agrupa los mercados del mismo evento.
 
 | Regla | Grupo | n | Eventos | Precio medio | Pago real | Edge | IC95 del edge | Perdidas |
 |---|---|---|---|---|---|---|---|---|
-| cripto_cierre | todas | 1623 | 544 | 99.11c | 99.26% | +0.15 pts | -0.31 a +0.61 | 12 |
-| cripto_cierre | optimista | 308 | 123 | 98.63c | 96.10% | -2.52 pts | -4.97 a -0.07 | 12 |
-| cripto_cierre | conservadora | 267 | 116 | 98.53c | 95.51% | -3.02 pts | -5.85 a -0.20 | 12 |
+| cripto_cierre | todas | 1626 | 545 | 99.11c | 99.26% | +0.15 pts | -0.31 a +0.62 | 12 |
+| cripto_cierre | optimista | 311 | 124 | 98.62c | 96.14% | -2.47 pts | -4.89 a -0.05 | 12 |
+| cripto_cierre | conservadora | 270 | 117 | 98.52c | 95.56% | -2.96 pts | -5.75 a -0.17 | 12 |
 | deportes_previo | todas | 1515 | 514 | 98.19c | 98.28% | +0.09 pts | -0.76 a +0.95 | 27 |
 | deportes_previo | optimista | 67 | 59 | 98.14c | 98.51% | +0.37 pts | -2.56 a +3.30 | 1 |
 | deportes_previo | conservadora | 63 | 57 | 98.08c | 98.41% | +0.33 pts | -2.78 a +3.45 | 1 |
@@ -53,9 +53,9 @@ Dinero virtual. Ninguna orden real. Se regenera en cada corrida.
 | post_fin_95_97 | todas | 57 | 40 | 95.94c | 98.25% | +2.31 pts | -1.13 a +5.75 | 1 |
 | post_fin_95_97 | optimista | 16 | 15 | 96.08c | 93.75% | -2.33 pts | -14.76 a +10.10 | 1 |
 | post_fin_95_97 | conservadora | 15 | 14 | 96.12c | 93.33% | -2.79 pts | -16.05 a +10.48 | 1 |
-| TOTAL | todas | 5143 | 1812 | 98.79c | 99.10% | +0.31 pts | +0.00 a +0.63 | 47 |
-| TOTAL | optimista | 510 | 280 | 98.55c | 96.08% | -2.47 pts | -4.35 a -0.59 | 20 |
-| TOTAL | conservadora | 441 | 255 | 98.42c | 95.46% | -2.96 pts | -5.13 a -0.79 | 20 |
+| TOTAL | todas | 5146 | 1813 | 98.79c | 99.11% | +0.32 pts | +0.00 a +0.63 | 47 |
+| TOTAL | optimista | 513 | 281 | 98.54c | 96.10% | -2.44 pts | -4.31 a -0.57 | 20 |
+| TOTAL | conservadora | 444 | 256 | 98.42c | 95.50% | -2.92 pts | -5.08 a -0.77 | 20 |
 
 Peores casos del registro sombra:
 
@@ -74,5 +74,5 @@ Peores casos del registro sombra:
 
 El periodo sigue abierto (6.9 de 28 dias). Hasta ahora: **Sin ventaja**. "Positivo" exige que el limite inferior del IC95 pase de 0 en las dos lecturas, con al menos 100 casos.
 
-- Optimista: -2.47 pts (IC95 -4.35 a -0.59; n=510, 280 eventos, 20 perdidas)
-- Conservadora: -2.96 pts (IC95 -5.13 a -0.79; n=441, 255 eventos, 20 perdidas)
+- Optimista: -2.44 pts (IC95 -4.31 a -0.57; n=513, 281 eventos, 20 perdidas)
+- Conservadora: -2.92 pts (IC95 -5.08 a -0.77; n=444, 256 eventos, 20 perdidas)
