@@ -1,33 +1,8 @@
 {
  "capital0": 1000.0,
- "cash": 425.8966,
+ "cash": 427.0385,
  "started": "2026-12-11T00:13:52Z",
  "orders": [
-  {
-   "oid": "8039251-1798819274",
-   "id": "8039251",
-   "q": "Will the price of Ethereum be above $1,500 on January 1?",
-   "cat": "cripto",
-   "rule": "cripto_cierre",
-   "event": "1616871",
-   "side": 0,
-   "condition_id": "0x01ee1333f6d5a8b12850cf043db1736884000000000000000000000000000000",
-   "token": "872954984133108849978141654939003640594171953451287197237393252287646793728",
-   "event_id": "1616871",
-   "game_ts": null,
-   "placed_ts": 1798819371.6972442,
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.996,
-   "ask": 0.999,
-   "shares": 53.144,
-   "cost": 52.9845,
-   "ts": 1798819274.470772,
-   "end_ts": 1798822800.0,
-   "hours": 0.98,
-   "liq": 18467
-  },
   {
    "oid": "8168198-1798822869",
    "id": "8168198",
@@ -177,34 +152,59 @@
    "end_ts": 1798889400.0,
    "hours": 8.48,
    "liq": 62872
+  },
+  {
+   "oid": "2759175-1798862480",
+   "id": "2759175",
+   "q": "Will Glean's valuation hit (LOW) $5B by December 31?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "655750",
+   "side": 1,
+   "condition_id": "0x0c9335b0228172a2fc779bd84fac44ea859268866a962e2c55480b50e637fb0e",
+   "token": "64741288165750535026225013197898829403815133153493252387249931327616547941148",
+   "event_id": "655750",
+   "game_ts": null,
+   "placed_ts": 1798862590.0016596,
+   "px": 0.985,
+   "tick": 0.001,
+   "mid": 0.985,
+   "bid": 0.971,
+   "ask": 0.999,
+   "shares": 53.8693,
+   "cost": 53.0612,
+   "ts": 1798862480.776607,
+   "end_ts": 1798865940.0,
+   "hours": 0.96,
+   "liq": 1398
+  },
+  {
+   "oid": "8168221-1798862480",
+   "id": "8168221",
+   "q": "Will Ethereum dip to $1,500 on January 1?",
+   "cat": "cripto",
+   "rule": "cripto_cierre",
+   "event": "1649333",
+   "side": 1,
+   "condition_id": "0x014d87c759a8b894bbb60d589546ec9cd1000000000000000000000000000000",
+   "token": "589297182799607230962805448239370880563395802796246928526635890878191763457",
+   "event_id": "1649333",
+   "game_ts": null,
+   "placed_ts": 1798862590.0018709,
+   "px": 0.992,
+   "tick": 0.001,
+   "mid": 0.9925,
+   "bid": 0.992,
+   "ask": 0.993,
+   "shares": 53.4891,
+   "cost": 53.0612,
+   "ts": 1798862480.776607,
+   "end_ts": 1798866000.0,
+   "hours": 0.98,
+   "liq": 17490
   }
  ],
  "positions": [
-  {
-   "oid": "7518598-1798264888",
-   "id": "7518598",
-   "q": "Will the next Meta Muse Spark model be released on December 26, 2026?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1492178",
-   "side": 1,
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131517697",
-   "px": 0.995,
-   "tick": 0.001,
-   "mid": 0.995,
-   "bid": 0.993,
-   "ask": 0.997,
-   "shares": 54.2798,
-   "cost": 54.0084,
-   "ts": 1798264888.877057,
-   "end_ts": 1798347540.0,
-   "hours": 22.96,
-   "liq": 4442,
-   "fill_ts": 1798279286.208946,
-   "mark": 0.9975,
-   "stuck": false,
-   "disputed": false
-  },
   {
    "oid": "7575414-1798355983",
    "id": "7575414",
@@ -230,7 +230,7 @@
    "hours": 4.67,
    "liq": 2095,
    "fill_ts": 1798382389.270791,
-   "mark": 0.98,
+   "mark": 0.976,
    "stuck": false,
    "disputed": false
   },
@@ -288,7 +288,7 @@
    "hours": 6.98,
    "liq": 9326,
    "fill_ts": 1798840866.770726,
-   "mark": 0.9735,
+   "mark": 0.974,
    "stuck": false,
    "disputed": false
   },
@@ -317,7 +317,7 @@
    "hours": 5.96,
    "liq": 2347,
    "fill_ts": 1798851664.473393,
-   "mark": 0.9915,
+   "mark": 0.9945,
    "stuck": false,
    "disputed": false
   }
@@ -4868,6 +4868,36 @@
    "result": 1.0,
    "closed_ts": "2027-01-02T01:01:06Z",
    "days": 0.37
+  },
+  {
+   "oid": "7518598-1798264888",
+   "id": "7518598",
+   "q": "Will the next Meta Muse Spark model be released on December 26, 2026?",
+   "cat": "otros",
+   "rule": "otros_cierre",
+   "event": "1492178",
+   "side": 1,
+   "token": "1161297403051423488981722242737552176255246701156341893708792157761131517697",
+   "px": 0.995,
+   "tick": 0.001,
+   "mid": 0.995,
+   "bid": 0.993,
+   "ask": 0.997,
+   "shares": 54.2798,
+   "cost": 54.0084,
+   "ts": 1798264888.877057,
+   "end_ts": 1798347540.0,
+   "hours": 22.96,
+   "liq": 4442,
+   "fill_ts": 1798279286.208946,
+   "mark": 0.9975,
+   "stuck": false,
+   "disputed": false,
+   "payout": 54.2798,
+   "pnl": 0.2714,
+   "result": 1.0,
+   "closed_ts": "2027-01-02T04:01:23Z",
+   "days": 6.75
   }
  ],
  "runs": [
@@ -13606,13 +13636,33 @@
    "placed": 1,
    "shadow_open": 890,
    "shadow_closed": 15
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 3,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T04:03:10Z",
+   "equity": 1061.22,
+   "cash": 427.04,
+   "orders": 8,
+   "positions": 4,
+   "closed": 148,
+   "scanned": 16883,
+   "candidates": 432,
+   "placed": 2,
+   "shadow_open": 862,
+   "shadow_closed": 49
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 822,
+  "placed": 824,
   "filled": 152,
-  "expired": 285,
+  "expired": 286,
   "touched_not_filled": 378
  },
  "shadow": [
@@ -13641,32 +13691,6 @@
    "end_ts": 1797829140,
    "q": "Will the next Claude Haiku model (5.6+) be released between December 14 and December 20, 2",
    "touched": 0
-  },
-  {
-   "id": "7518597",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131517441",
-   "px": 0.985,
-   "tick": 0.001,
-   "ts": 1798220968,
-   "end_ts": 1798261140,
-   "q": "Will the next Meta Muse Spark model be released on December 25, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7518598",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131517697",
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798261273,
-   "end_ts": 1798347540,
-   "q": "Will the next Meta Muse Spark model be released on December 26, 2026?",
-   "touched": 1
   },
   {
    "id": "7575412",
@@ -13858,60 +13882,6 @@
    "touched": 0
   },
   {
-   "id": "7518599",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001800",
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131517953",
-   "event_id": "1492178",
-   "game_ts": null,
-   "placed_ts": 1798347737.0154402,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798347674,
-   "end_ts": 1798433940,
-   "q": "Will the next Meta Muse Spark model be released on December 27, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7518600",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001900",
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131518209",
-   "event_id": "1492178",
-   "game_ts": null,
-   "placed_ts": 1798434123.570424,
-   "shares": 50.4541,
-   "px": 0.991,
-   "tick": 0.001,
-   "ts": 1798434084,
-   "end_ts": 1798520340,
-   "q": "Will the next Meta Muse Spark model be released on December 28, 2026?",
-   "touched": 0
-  },
-  {
-   "id": "7518601",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001a00",
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131518465",
-   "event_id": "1492178",
-   "game_ts": null,
-   "placed_ts": 1798520515.445784,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798520470,
-   "end_ts": 1798606740,
-   "q": "Will the next Meta Muse Spark model be released on December 29, 2026?",
-   "touched": 1
-  },
-  {
    "id": "1130878",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -14053,24 +14023,6 @@
    "ts": 1798603274,
    "end_ts": 1798675200,
    "q": "Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026?",
-   "touched": 1
-  },
-  {
-   "id": "7518602",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001b00",
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131518721",
-   "event_id": "1492178",
-   "game_ts": null,
-   "placed_ts": 1798606946.4479895,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798606881,
-   "end_ts": 1798693140,
-   "q": "Will the next Meta Muse Spark model be released on December 30, 2026?",
    "touched": 1
   },
   {
@@ -16180,24 +16132,6 @@
    "touched": 0
   },
   {
-   "id": "7518603",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001c00",
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131518977",
-   "event_id": "1492178",
-   "game_ts": null,
-   "placed_ts": 1798693316.2056236,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798693271,
-   "end_ts": 1798779540,
-   "q": "Will the next Meta Muse Spark model be released on December 31, 2026?",
-   "touched": 0
-  },
-  {
    "id": "7521573",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18088,24 +18022,6 @@
    "touched": 1
   },
   {
-   "id": "7518604",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x02914562b3a653a44474c20a1eeae5893b001e00000000000000000000001d00",
-   "token": "1161297403051423488981722242737552176255246701156341893708792157761131519232",
-   "event_id": "1492178",
-   "game_ts": null,
-   "placed_ts": 1798754546.524961,
-   "shares": 50.813,
-   "px": 0.984,
-   "tick": 0.001,
-   "ts": 1798754472,
-   "end_ts": 1798779540,
-   "q": "Will there be no next Meta Muse Spark model release by December 31, 2026?",
-   "touched": 0
-  },
-  {
    "id": "7948499",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -18176,24 +18092,6 @@
    "end_ts": 1798862400,
    "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 8.5",
    "touched": 1
-  },
-  {
-   "id": "2439585",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x0e8b04ee018525f753e993850615a725fb139451bcb9f6caf1fc46b39f76301b",
-   "token": "12953363696989983346910912977011416690076380236162369166508990391107601889435",
-   "event_id": "560269",
-   "game_ts": null,
-   "placed_ts": 1798764417.3340456,
-   "shares": 50.5561,
-   "px": 0.989,
-   "tick": 0.001,
-   "ts": 1798764318,
-   "end_ts": 1798779540,
-   "q": "Will USD/BRL hit 4.5 (Low) in 2026?",
-   "touched": 0
   },
   {
    "id": "2915161",
@@ -18484,114 +18382,6 @@
    "touched": 1
   },
   {
-   "id": "8167060",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0146227efd7bed2b71bd7db96f5684126a000000000000000000000000000000",
-   "token": "576230226141814405896902798205342623683611294746849558534088859588034035713",
-   "event_id": "1583730",
-   "game_ts": 1798851600.0,
-   "placed_ts": 1798779738.9721034,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798851600,
-   "q": "Spread: Bucks (-15.5)",
-   "touched": 0
-  },
-  {
-   "id": "734808",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xa72b575f99e4e6fe42aa121881c1d2acabda234b0c1cf1a1477840d5955a5fef",
-   "token": "75944738372375114237566649545226815863882819091009828264074728751799391039730",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798779738.9728663,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit Arkansas in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "734852",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x5827c5375b0aa8db432d3d5696b9a6b40ae7adeba2f02aa5ee83b628e24a0269",
-   "token": "104541689029355951227734841624252942099784130424646989253872700636165851514273",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798779738.972893,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit Idaho in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "734865",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x3bae734291ce3ff479f09731696f3adcab27c4bc81858fef99c6183bc2efcd44",
-   "token": "114069940548714991744623888524647841378674061918025620497557020303434849564512",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798779738.9729178,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit Indiana in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "734901",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xea35fa0cfef147a97653f013694568931f737fb3dbd92af4da136fd3811a988d",
-   "token": "35972162436373213146768428430905832353666621308338348629355281032167586446307",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798779738.972966,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit Vermont in 2026?",
-   "touched": 1
-  },
-  {
-   "id": "1185738",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0b6116e7ce990ab76351002a3c7f471e2a499a7bb0cdf6437b5e7fa1412e6179",
-   "token": "50602019240941809622861470779703535720835263427930127933401833028250618535493",
-   "event_id": "164589",
-   "game_ts": null,
-   "placed_ts": 1798779738.9730148,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Hyperliquid HIP-3 open interest hit $8B in 2026?",
-   "touched": 0
-  },
-  {
    "id": "2759174",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -18608,240 +18398,6 @@
    "end_ts": 1798865940,
    "q": "Will Glean's valuation hit (LOW) $5.5B by December 31?",
    "touched": 0
-  },
-  {
-   "id": "3208510",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0xac2b2809c84e7377487ce4992e00028c6cb582708b8be80b81ea8280c2b3e1ae",
-   "token": "106131332518129627777580969409939255653301342252728658693306792026232919805898",
-   "event_id": "769510",
-   "game_ts": null,
-   "placed_ts": 1798779738.9731016,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Kirsten Gillibrand vote \"Yea\" on the Clarity Act?",
-   "touched": 0
-  },
-  {
-   "id": "3208511",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0xad092af284139699dccec4f340d5165d590e73cdaba082737b4321c013538f56",
-   "token": "57394394644126905977481390087408931882332999296637503593316530445448691728356",
-   "event_id": "769510",
-   "game_ts": null,
-   "placed_ts": 1798779738.97312,
-   "shares": 50.2008,
-   "px": 0.996,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Lisa Blunt Rochester vote \"Yea\" on the Clarity Act?",
-   "touched": 0
-  },
-  {
-   "id": "8091535",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x018accb866e73c607aa6e86e9e10273cb5000000000000000000000000000000",
-   "token": "697550671244594116856150853058868443585195775717172752715248917242634567681",
-   "event_id": "1631442",
-   "game_ts": null,
-   "placed_ts": 1798779738.973735,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be at least 40.0 on January 1, 2027?",
-   "touched": 0
-  },
-  {
-   "id": "8091537",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000100",
-   "token": "1269376935338984657686954679288903309762792364808433896991253364532844691713",
-   "event_id": "1631443",
-   "game_ts": null,
-   "placed_ts": 1798779738.9737666,
-   "shares": 50.3018,
-   "px": 0.994,
-   "tick": 0.001,
-   "ts": 1798779668,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be between 37.0 and 37.4 on January 1, 2027?",
-   "touched": 0
-  },
-  {
-   "id": "8166986",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01dde3aa688dd6f3d7726cc3ae56d14748000000000000000000000000000000",
-   "token": "844357340521771983335203128172218769068495610530254941604909637708608962561",
-   "event_id": "1583730",
-   "game_ts": 1798851600.0,
-   "placed_ts": 1798783315.2671835,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798851600,
-   "q": "Spread: Bucks (-13.5)",
-   "touched": 1
-  },
-  {
-   "id": "8167682",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x014c67b1ab58d1b2eb2b613e5daef3e359000000000000000000000000000000",
-   "token": "587308895335643059881046890808706788353188670199620612359323265980375760897",
-   "event_id": "1583728",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798783315.2680798,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798849800,
-   "q": "Spread: Magic (-19.5)",
-   "touched": 1
-  },
-  {
-   "id": "734816",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x842c58a3a652f953f72ae54c9a375137b612521eae55690a0f1cc1cb892e02d0",
-   "token": "77320145457825028918761095914555867832173436306259394185011535363612622231948",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798783315.2685237,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit Colorado in 2026?",
-   "touched": 1
-  },
-  {
-   "id": "734885",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x6170365b0760af1d5fe0293d5b41c08de1765d31cd50cc0dbf0fd5cb238950b2",
-   "token": "40907514964910709412271098295844884908475681698120110231946372537535144949240",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798783315.268556,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit New Hampshire in 2026?",
-   "touched": 0
-  },
-  {
-   "id": "734887",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0xe7350d938688fd39e01f5110596ae637bd55257469176f2268554efede2d49cf",
-   "token": "80067444048216832271422486505673314663755044592499183837343485071950706647173",
-   "event_id": "92611",
-   "game_ts": null,
-   "placed_ts": 1798783315.2685819,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Donald Trump visit New Mexico in 2026?",
-   "touched": 1
-  },
-  {
-   "id": "8091526",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02a6619bcf82a8bca27467635ab7b9cac4008000000000000000000000000300",
-   "token": "1198595979960511091668241372788424235566907558651353952139011699000226087681",
-   "event_id": "1631441",
-   "game_ts": null,
-   "placed_ts": 1798783315.2692504,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Netflix Game Controller be #1 Free App in the US Apple App Store on January 1?",
-   "touched": 1
-  },
-  {
-   "id": "8091536",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000000",
-   "token": "1269376935338984657686954679288903309762792364808433896991253364532844691457",
-   "event_id": "1631443",
-   "game_ts": null,
-   "placed_ts": 1798783315.2692878,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be less than 37.0 on January 1, 2027?",
-   "touched": 0
-  },
-  {
-   "id": "8091540",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000400",
-   "token": "1269376935338984657686954679288903309762792364808433896991253364532844692481",
-   "event_id": "1631443",
-   "game_ts": null,
-   "placed_ts": 1798783315.2693608,
-   "shares": 50.3525,
-   "px": 0.993,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be between 38.5 and 38.9 on January 1, 2027?",
-   "touched": 0
-  },
-  {
-   "id": "8091541",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000500",
-   "token": "1269376935338984657686954679288903309762792364808433896991253364532844692737",
-   "event_id": "1631443",
-   "game_ts": null,
-   "placed_ts": 1798783315.2693884,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798783264,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be 39.0 or higher on January 1, 2027?",
-   "touched": 1
   },
   {
    "id": "8168197",
@@ -19330,24 +18886,6 @@
    "touched": 1
   },
   {
-   "id": "8167777",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x012a2ba72fc4b60064db593a9e4d3e9088000000000000000000000000000000",
-   "token": "526821707738563835543512348838043679188204524615216749803641396849914413057",
-   "event_id": "1583729",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798786965.703424,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798786866,
-   "end_ts": 1798849800,
-   "q": "Spread: Clippers (-17.5)",
-   "touched": 1
-  },
-  {
    "id": "8163783",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -19363,24 +18901,6 @@
    "ts": 1798786866,
    "end_ts": 1798853400,
    "q": "Spread: Mavericks (-10.5)",
-   "touched": 1
-  },
-  {
-   "id": "8091539",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000300",
-   "token": "1269376935338984657686954679288903309762792364808433896991253364532844692225",
-   "event_id": "1631443",
-   "game_ts": null,
-   "placed_ts": 1798786965.7067447,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798786866,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be between 38.0 and 38.4 on January 1, 2027?",
    "touched": 1
   },
   {
@@ -19598,24 +19118,6 @@
    "end_ts": 1798893000,
    "q": "Spread: Dundee FC (-3.5)",
    "touched": 1
-  },
-  {
-   "id": "8091528",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02a6619bcf82a8bca27467635ab7b9cac4008000000000000000000000000500",
-   "token": "1198595979960511091668241372788424235566907558651353952139011699000226088193",
-   "event_id": "1631441",
-   "game_ts": null,
-   "placed_ts": 1798790511.1712928,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798790466,
-   "end_ts": 1798865940,
-   "q": "Will ChatGPT be #1 Free App in the US Apple App Store on January 1?",
-   "touched": 0
   },
   {
    "id": "676992",
@@ -19940,24 +19442,6 @@
    "end_ts": 1798896600,
    "q": "Novara FC vs. Juventus Next Gen: O/U 6.5",
    "touched": 0
-  },
-  {
-   "id": "8167719",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01efbf767ac07ff8795f77a58e26f98382000000000000000000000000000000",
-   "token": "875910724818533407746929331311928710731752311462644643239990673106773475329",
-   "event_id": "1583728",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798792184.3728838,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798792139,
-   "end_ts": 1798849800,
-   "q": "Spread: Magic (-21.5)",
-   "touched": 1
   },
   {
    "id": "8168217",
@@ -21508,24 +20992,6 @@
    "touched": 1
   },
   {
-   "id": "8091533",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x01ad371b213e181bea236d39f02c5f07a9000000000000000000000000000000",
-   "token": "758357718258410058903549426708195918775239902012323657768617045276839903233",
-   "event_id": "1631442",
-   "game_ts": null,
-   "placed_ts": 1798801372.104869,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798801285,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be at least 38.0 on January 1, 2027?",
-   "touched": 1
-  },
-  {
    "id": "8034625",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -22444,24 +21910,6 @@
    "touched": 1
   },
   {
-   "id": "8171326",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0186f6d22c47a9498d9bcd220ef6c34ed8000000000000000000000000000000",
-   "token": "690773851116901042402658669973928141877479475708117701979035236518552666113",
-   "event_id": "1583728",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798808562.2884376,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798808464,
-   "end_ts": 1798849800,
-   "q": "Wendell Carter Jr.: Assists O/U 5.5",
-   "touched": 1
-  },
-  {
    "id": "8169940",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -22513,42 +21961,6 @@
    "ts": 1798808464,
    "end_ts": 1798865940,
    "q": "Will Glean's valuation hit (LOW) $5B by December 31?",
-   "touched": 1
-  },
-  {
-   "id": "8091530",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x011d007271d25b436c60435747cdc0ca95000000000000000000000000000000",
-   "token": "503554498882584191495718095950114222953007889236147979648443599780212375552",
-   "event_id": "1631442",
-   "game_ts": null,
-   "placed_ts": 1798808562.2932503,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798808464,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be at least 35.0 on January 1, 2027?",
-   "touched": 0
-  },
-  {
-   "id": "8091538",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x02ce711f5c6a919ca928c25d180fcafb68008000000000000000000000000200",
-   "token": "1269376935338984657686954679288903309762792364808433896991253364532844691968",
-   "event_id": "1631443",
-   "game_ts": null,
-   "placed_ts": 1798808562.2932863,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798808464,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be between 37.5 and 37.9 on January 1, 2027?",
    "touched": 1
   },
   {
@@ -22732,24 +22144,6 @@
    "touched": 1
   },
   {
-   "id": "8167824",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01309b9765b3003224207e20ac92e0d242000000000000000000000000000000",
-   "token": "538195360038506215532300030884543972884851232269038279372434853814194929665",
-   "event_id": "1583729",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798812174.9936104,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798812078,
-   "end_ts": 1798849800,
-   "q": "Spread: Raptors (-34.5)",
-   "touched": 1
-  },
-  {
    "id": "8170243",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -22768,24 +22162,6 @@
    "touched": 1
   },
   {
-   "id": "8171321",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x013522a5e8f102d9182d5723298ff3227b000000000000000000000000000000",
-   "token": "546194875315109610149433937688954133307125911439467497491880182347286446081",
-   "event_id": "1583728",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798812174.9955518,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798812078,
-   "end_ts": 1798849800,
-   "q": "Jalen Duren: Assists O/U 5.5",
-   "touched": 1
-  },
-  {
    "id": "7948492",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -22801,24 +22177,6 @@
    "ts": 1798812078,
    "end_ts": 1798862400,
    "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5",
-   "touched": 0
-  },
-  {
-   "id": "8091531",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x01e53e0edeb3751b41c7806eb9616c7630000000000000000000000000000000",
-   "token": "857349135583424017117325770788055907879935045324495251057961788224070221824",
-   "event_id": "1631442",
-   "game_ts": null,
-   "placed_ts": 1798812174.9971368,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798812078,
-   "end_ts": 1798865940,
-   "q": "Will Trump's approval rating be at least 36.0 on January 1, 2027?",
    "touched": 0
   },
   {
@@ -23848,60 +23206,6 @@
    "touched": 1
   },
   {
-   "id": "8166980",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x01899936e0ea7d932b554b8f4d0f56fa82000000000000000000000000000000",
-   "token": "695428343172501165332376781826615826315965659294738617429838104566247194624",
-   "event_id": "1583730",
-   "game_ts": 1798851600.0,
-   "placed_ts": 1798815722.7558787,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798815666,
-   "end_ts": 1798851600,
-   "q": "76ers vs. Bucks: O/U 197.5",
-   "touched": 1
-  },
-  {
-   "id": "8167679",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01083ca68a5ead9e47b9e5301d0543103e000000000000000000000000000000",
-   "token": "466866219805492245023833806493585736483454814564971499947306450892493946881",
-   "event_id": "1583728",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798815722.7573447,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798815666,
-   "end_ts": 1798849800,
-   "q": "Spread: Magic (-17.5)",
-   "touched": 1
-  },
-  {
-   "id": "8167773",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x01bb60d1813f8b3d901b29e2719ff4654e000000000000000000000000000000",
-   "token": "783381465586395659459227035478695591097402408376203582857999976409625264128",
-   "event_id": "1583729",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798815722.7578292,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798815666,
-   "end_ts": 1798849800,
-   "q": "Clippers vs. Raptors: O/U 188.5",
-   "touched": 1
-  },
-  {
    "id": "8168230",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -24172,132 +23476,6 @@
    "touched": 1
   },
   {
-   "id": "8039254",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01425ea3856a1cecdd91aeeec8fd52c4b7000000000000000000000000000000",
-   "token": "569577927536731956457351710392963318414112540174571635360437061105886429184",
-   "event_id": "1616871",
-   "game_ts": null,
-   "placed_ts": 1798819371.7454624,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798822800,
-   "q": "Will the price of Ethereum be above $1,600 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039255",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x02c2c510671aebfaff3f342ac86bc47e8e000b00000000000000000000000500",
-   "token": "1248754113981244779620617701608170256978954251390042494933344165370519356672",
-   "event_id": "1616872",
-   "game_ts": null,
-   "placed_ts": 1798819371.745498,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798822800,
-   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039308",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0205801fe7a65b5f73f1f43253372789ae000b00000000000000000000000600",
-   "token": "914344216176735217324389073196130802070501044713357512616212813496165860864",
-   "event_id": "1616883",
-   "game_ts": null,
-   "placed_ts": 1798819371.7455473,
-   "shares": 50.5051,
-   "px": 0.99,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798822800,
-   "q": "Will the price of Ethereum be between $1,600 and $1,700 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039336",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x014d3ba33c0d1cecc896512c85c679ed13000000000000000000000000000000",
-   "token": "588771676401101241073340420797393877804587331889077549809979705970749603840",
-   "event_id": "1616913",
-   "game_ts": null,
-   "placed_ts": 1798819371.745608,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798822800,
-   "q": "Will the price of Solana be above $60 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8140555",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 1,
-   "condition_id": "0x02fcb1486ace57e054feb47104ebfd00e9008000000000000000000000000300",
-   "token": "1351094718958215205771893503109286657881885157252047208760102931339348542209",
-   "event_id": "1641850",
-   "game_ts": null,
-   "placed_ts": 1798819371.759362,
-   "shares": 50.4032,
-   "px": 0.992,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798847940,
-   "q": "Will \"Stop The Wedding! - Ashe\" be the #2 US song this week?",
-   "touched": null
-  },
-  {
-   "id": "8166978",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0121c13bbe1394d720a01a2ccab7c03780000000000000000000000000000000",
-   "token": "511952449420127752828832876502096867378523754892670129621953435853798768641",
-   "event_id": "1583730",
-   "game_ts": 1798851600.0,
-   "placed_ts": 1798819371.762571,
-   "shares": 51.4933,
-   "px": 0.971,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798851600,
-   "q": "Spread: Bucks (-11.5)",
-   "touched": null
-  },
-  {
-   "id": "8167774",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01829f91776c85b966501f05acf2a56da6000000000000000000000000000000",
-   "token": "683104266442669005842517267788393774458991695531928300395452515990101819393",
-   "event_id": "1583729",
-   "game_ts": 1798849800.0,
-   "placed_ts": 1798819371.7634048,
-   "shares": 51.3875,
-   "px": 0.973,
-   "tick": 0.001,
-   "ts": 1798819274,
-   "end_ts": 1798849800,
-   "q": "Spread: Clippers (-15.5)",
-   "touched": null
-  },
-  {
    "id": "8037481",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -24313,7 +23491,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Arsenal FC vs. Ipswich Town FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8037537",
@@ -24331,7 +23509,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Liverpool FC vs. Coventry City FC: Coventry City FC O/U 3.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8038773",
@@ -24349,7 +23527,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Arsenal FC vs. Ipswich Town FC: Neither team to score first?",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8069733",
@@ -24367,7 +23545,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Cambridge United FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8069784",
@@ -24385,7 +23563,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Plymouth Argyle FC vs. Luton Town FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8070520",
@@ -24403,7 +23581,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Exeter City FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8070521",
@@ -24421,7 +23599,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Gillingham FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8070571",
@@ -24439,7 +23617,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Northampton Town FC vs. Bristol Rovers FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072139",
@@ -24457,7 +23635,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "FC Halifax Town vs. Southend United FC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072140",
@@ -24475,7 +23653,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "FC Halifax Town vs. Southend United FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072199",
@@ -24493,7 +23671,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Solihull Moors FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072323",
@@ -24511,7 +23689,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Sutton United FC vs. Harrogate Town AFC: O/U 6.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8072347",
@@ -24529,7 +23707,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Gateshead FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8072386",
@@ -24547,7 +23725,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Eastleigh FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8123741",
@@ -24565,7 +23743,7 @@
    "ts": 1798819274,
    "end_ts": 1798904700,
    "q": "Spread: Al-Nasr Dubai CSC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8123755",
@@ -24583,7 +23761,7 @@
    "ts": 1798819274,
    "end_ts": 1798904700,
    "q": "Al Wasl FC vs. Al-Nasr Dubai CSC: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8123756",
@@ -24601,7 +23779,7 @@
    "ts": 1798819274,
    "end_ts": 1798904700,
    "q": "Al Wasl FC vs. Al-Nasr Dubai CSC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131276",
@@ -24619,7 +23797,7 @@
    "ts": 1798819274,
    "end_ts": 1798901700,
    "q": "Al Diraiyah Saudi Club vs. Al Shabab Saudi Club: O/U 7.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131277",
@@ -24637,7 +23815,7 @@
    "ts": 1798819274,
    "end_ts": 1798901700,
    "q": "Al Diraiyah Saudi Club vs. Al Shabab Saudi Club: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131686",
@@ -24655,7 +23833,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Hibernian FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131756",
@@ -24673,7 +23851,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Heart of Midlothian FC vs. Kilmarnock FC: O/U 8.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8141519",
@@ -24691,7 +23869,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Slough Town (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8141557",
@@ -24709,7 +23887,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Hemel Hempstead Town (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8141578",
@@ -24727,7 +23905,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Tonbridge Angels (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8141595",
@@ -24745,7 +23923,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Walton and Hersham FC (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8141670",
@@ -24763,7 +23941,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Braintree Town FC (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8141689",
@@ -24781,7 +23959,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: AFC Totton (-2.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8155948",
@@ -24799,7 +23977,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Maidenhead United FC (-3.5)",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8155949",
@@ -24817,7 +23995,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Salisbury FC (-3.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8155966",
@@ -24835,7 +24013,7 @@
    "ts": 1798819274,
    "end_ts": 1798902000,
    "q": "Spread: Folkestone Invicta (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8039723",
@@ -24853,7 +24031,7 @@
    "ts": 1798819274,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: Frosinone Calcio O/U 4.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8057955",
@@ -24871,7 +24049,7 @@
    "ts": 1798819274,
    "end_ts": 1798907400,
    "q": "ASD Pineto Calcio vs. Latina Calcio: 1st Half O/U 3.5",
-   "touched": null
+   "touched": 0
   },
   {
    "id": "8127189",
@@ -24889,7 +24067,7 @@
    "ts": 1798819274,
    "end_ts": 1798912800,
    "q": "Clermont Foot 63 vs. Pau FC: O/U 6.5",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8131185",
@@ -24907,7 +24085,7 @@
    "ts": 1798819274,
    "end_ts": 1798907400,
    "q": "Spread: Al Khaleej Saudi Club (-2.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917898",
@@ -24925,7 +24103,7 @@
    "ts": 1798819274,
    "end_ts": 1798927200,
    "q": "Northwestern Wildcats vs. USC Trojans (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7917913",
@@ -24943,7 +24121,7 @@
    "ts": 1798819274,
    "end_ts": 1798927200,
    "q": "UC Riverside Highlanders vs. UC Santa Barbara Gauchos (W)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "7985949",
@@ -24961,7 +24139,7 @@
    "ts": 1798819274,
    "end_ts": 1798925400,
    "q": "Spread: Commanders (-14.5)",
-   "touched": null
+   "touched": 1
   },
   {
    "id": "8140587",
@@ -29569,6 +28747,384 @@
    "ts": 1798858868,
    "end_ts": 1798941600,
    "q": "Spread: Kings (-11.5)",
+   "touched": null
+  },
+  {
+   "id": "8123777",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x010e1c03c04c103acd8cc5e75d41c21a43000000000000000000000000000000",
+   "token": "477242057518964573298218194051422397952508855820874238239565158594029551617",
+   "event_id": "1637606",
+   "game_ts": 1798894500.0,
+   "placed_ts": 1798862590.0391276,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798894500,
+   "q": "Spread: Al Dhafra SSC (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8070535",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01299b0bbd89936ac1317102831ec33990000000000000000000000000000000",
+   "token": "525823665442964568378260881404144639177245048969793870483836026760353284097",
+   "event_id": "1625183",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0549998,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Gillingham FC vs. Exeter City FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072213",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01926ce6b5008e8630884082f8534bbb71000000000000000000000000000000",
+   "token": "711024128495851145561456357240850351250099773214876947454560744403942506497",
+   "event_id": "1625572",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0558238,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Carlisle United FC vs. Solihull Moors FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8072214",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01cbd792df968f935eaf7e0e25bc760cdc000000000000000000000000000000",
+   "token": "812470637896629962670206170717387819187610608680949804213546969704947515393",
+   "event_id": "1625572",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0558383,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Carlisle United FC vs. Solihull Moors FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072250",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x013a42613c8323617633642a7339719d6d000000000000000000000000000000",
+   "token": "555248115086812199285578175918092703755442754757688151873497720346516652033",
+   "event_id": "1625573",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0560029,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Worthing FC vs. Kidderminster Harriers FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8072251",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d173fd1258613d1912f0ccb1b1c30341000000000000000000000000000000",
+   "token": "822384408750315024007063627309840849209258550102074291056436088202357374977",
+   "event_id": "1625573",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.056016,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Worthing FC vs. Kidderminster Harriers FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8131762",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015af2b3578459a250534903c5af3aca17000000000000000000000000000000",
+   "token": "613004142076312776338970047440472613277614193640541063337082396264812773377",
+   "event_id": "1639052",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0594518,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Heart of Midlothian FC vs. Kilmarnock FC: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8141532",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b2143f2b430ccb9379c20d50bebe47e0000000000000000000000000000000",
+   "token": "766951364073405945012571108179874690691119637268667795329557118173453484033",
+   "event_id": "1642277",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0599937,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Weston-super-Mare vs. Slough Town: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8141659",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x0105b79613cf6866d4b6f868cd37d09738000000000000000000000000000000",
+   "token": "462414149566877225370999264819171397639646634333717595848855079665451139072",
+   "event_id": "1642284",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798862590.0604994,
+   "shares": 51.1771,
+   "px": 0.977,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798902000,
+   "q": "Chesham United vs. Dorking Wanderers: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "8127480",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x012a9b7a38e6c04e3072b35bb38ea8a554000000000000000000000000000000",
+   "token": "527593491093618328372477592543648081913002598458562220853067264685082935297",
+   "event_id": "1638416",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798862590.072085,
+   "shares": 50.8647,
+   "px": 0.983,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798912800,
+   "q": "Spread: FC Nantes (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8179371",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0145df213f465fffce0db5ba99aeafdda7000000000000000000000000000000",
+   "token": "575765281830174188510072305874019493045809920914609790681808103638931865601",
+   "event_id": "1585471",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798862590.0771446,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798912800,
+   "q": "Spread: Cavaliers (-28.5)",
+   "touched": null
+  },
+  {
+   "id": "8050216",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01bc9f263765de776c79b2b260ede652da000000000000000000000000000000",
+   "token": "785578504742798215425244792215940907174481407891581825155557181570076901377",
+   "event_id": "1620237",
+   "game_ts": 1798921800.0,
+   "placed_ts": 1798862590.088147,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798921800,
+   "q": "Spread: CD Santa Clara (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8145029",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0132c3decb6460b2e2133cc9a503086b32000000000000000000000000000000",
+   "token": "542007048887658083802916498919550218464745974663780193639471226801277108225",
+   "event_id": "1643429",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798862590.0895386,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798920000,
+   "q": "Spread: UD Almería (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8181190",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01590ad079ee3ad56f2f3adbac2c03f33e000000000000000000000000000000",
+   "token": "609636875321706621888693092466563720367415546258879721650602586801545674753",
+   "event_id": "1652529",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798862590.093416,
+   "shares": 51.1247,
+   "px": 0.978,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798920000,
+   "q": "Spread: AD Alcorcon (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8181934",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011b54e91f1d0317e8a2e0972610791b01000000000000000000000000000000",
+   "token": "500603750969602539386838086222152982738266562768514161472116899769627967489",
+   "event_id": "1585351",
+   "game_ts": 1798918200.0,
+   "placed_ts": 1798862590.0938902,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798918200,
+   "q": "Spread: Dayton Flyers (-17.5)",
+   "touched": null
+  },
+  {
+   "id": "8183488",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0199aeec8e10b28f72d4ca850b9d80a48c000000000000000000000000000000",
+   "token": "723847730867328567027058666651378965137659670119160877598041793284594991105",
+   "event_id": "1585300",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798862590.0942593,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798920000,
+   "q": "Spread: Southern Illinois Salukis (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "8185972",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01142a867b48e1afd1d1336b9e633798f3000000000000000000000000000000",
+   "token": "487943288841646298791575043723498630203520356960864107377923970834293063681",
+   "event_id": "1585221",
+   "game_ts": 1798927200.0,
+   "placed_ts": 1798862590.0967324,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798927200,
+   "q": "Spread: Samford Bulldogs (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "8178256",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ccaa3d9624abbe1be433ee2131c2b1bf000000000000000000000000000000",
+   "token": "813924607045687154679470667903487571601446042769119761855232963922001657857",
+   "event_id": "1585295",
+   "game_ts": 1798938000.0,
+   "placed_ts": 1798862590.1013694,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798938000,
+   "q": "Spread: Illinois Fighting Illini (-36.5)",
+   "touched": null
+  },
+  {
+   "id": "8179520",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b8b259291f3a9a4cd2d874a1fc0bac85000000000000000000000000000000",
+   "token": "778643623118121991471783851981153154805367674594861813388611629074054381569",
+   "event_id": "1585476",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798862590.1020083,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798934400,
+   "q": "Spread: Timberwolves (-30.5)",
+   "touched": null
+  },
+  {
+   "id": "8185312",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ab1bcce669429cef3caf02af0a5fe0c6000000000000000000000000000000",
+   "token": "754635567905982174087548581849751195311245915428743686003084424228968071169",
+   "event_id": "1585479",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798862590.1044168,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798934400,
+   "q": "Spread: Pelicans (-20.5)",
+   "touched": null
+  },
+  {
+   "id": "8187445",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x013950eef697ee7d9ce1d38376e7c927cf000000000000000000000000000000",
+   "token": "553581713420009109357770772903637346585539140167178368493744030620760145921",
+   "event_id": "1585488",
+   "game_ts": 1798939800.0,
+   "placed_ts": 1798862590.1090791,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798862480,
+   "end_ts": 1798939800,
+   "q": "Spread: Warriors (-33.5)",
    "touched": null
   }
  ],
