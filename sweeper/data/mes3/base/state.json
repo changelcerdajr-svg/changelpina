@@ -1,37 +1,9 @@
 {
  "modelo": "ventas",
  "capital0": 1000.0,
- "cash": 397.1402,
+ "cash": 447.5158,
  "started": "2026-12-26T13:11:35Z",
  "orders": [
-  {
-   "oid": "8140587-1798823077",
-   "id": "8140587",
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
-   "cat": "otros",
-   "rule": "otros_cierre",
-   "event": "1641852",
-   "side": 0,
-   "condition_id": "0x028ff8a7d7cebe042b144f584cb6ea39de008000000000000000000000000a00",
-   "token": "1159000985562130747688145030755442554587485114742988020878840866696671005184",
-   "event_id": "1641852",
-   "game_ts": null,
-   "placed_ts": 1798823184.4707928,
-   "px": 0.997,
-   "tick": 0.001,
-   "mid": 0.9975,
-   "bid": 0.995,
-   "ask": 1,
-   "shares": 49.4922,
-   "cost": 49.3437,
-   "ts": 1798823077.881095,
-   "end_ts": 1798847940.0,
-   "hours": 6.91,
-   "liq": 1933,
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "t_opt": null
-  },
   {
    "oid": "8163292-1798833836",
    "id": "8163292",
@@ -367,42 +339,34 @@
    "vol_opt": 0.0,
    "vol_cons": 0.0,
    "t_opt": null
-  }
- ],
- "positions": [
+  },
   {
-   "oid": "7948492-1798837412",
-   "id": "7948492",
-   "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5",
+   "oid": "8033892-1798866410",
+   "id": "8033892",
+   "q": "Cagliari Calcio vs. Genoa CFC: O/U 5.5",
    "cat": "deportes",
    "rule": "deportes_previo",
-   "event": "1592816",
-   "side": 0,
-   "condition_id": "0x01547496a765aa0894e90f2d4a4975bb8a000000000000000000000000000000",
-   "token": "601532666221853382110653409984140203597371944015837802068479372540292104192",
-   "event_id": "1592816",
-   "game_ts": 1798862400.0,
-   "placed_ts": 1798837487.0348358,
-   "px": 0.972,
+   "event": "1615887",
+   "side": 1,
+   "condition_id": "0x01ce851430c446e8ab0c5c7425e1166dfa000000000000000000000000000000",
+   "token": "817201820526403717808284720309822866107189238228275756278436669078928097281",
+   "event_id": "1615887",
+   "game_ts": 1798889400.0,
+   "placed_ts": 1798866581.7272453,
+   "px": 0.976,
    "tick": 0.001,
-   "mid": 0.972,
-   "bid": 0.967,
-   "ask": 0.977,
-   "shares": 45.4968,
-   "cost": 44.2229,
-   "ts": 1798837412.582833,
-   "end_ts": 1798862400.0,
-   "hours": 6.94,
-   "liq": 9316,
-   "vol_opt": 272.17,
-   "vol_cons": 272.17,
-   "t_opt": 1798840159,
-   "fill_ts": 1798840159,
-   "mark": 0.974,
-   "stuck": false,
-   "disputed": false
+   "mid": 0.9765,
+   "bid": 0.975,
+   "ask": 0.978,
+   "shares": 45.5582,
+   "cost": 44.4649,
+   "ts": 1798866410.819631,
+   "end_ts": 1798889400.0,
+   "hours": 6.39,
+   "liq": 88300
   }
  ],
+ "positions": [],
  "closed": [
   {
    "oid": "7949334-1798290695",
@@ -1768,6 +1732,43 @@
    "result": 1.0,
    "closed_ts": "2027-01-02T03:05:31Z",
    "days": 0.12
+  },
+  {
+   "oid": "7948492-1798837412",
+   "id": "7948492",
+   "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5",
+   "cat": "deportes",
+   "rule": "deportes_previo",
+   "event": "1592816",
+   "side": 0,
+   "condition_id": "0x01547496a765aa0894e90f2d4a4975bb8a000000000000000000000000000000",
+   "token": "601532666221853382110653409984140203597371944015837802068479372540292104192",
+   "event_id": "1592816",
+   "game_ts": 1798862400.0,
+   "placed_ts": 1798837487.0348358,
+   "px": 0.972,
+   "tick": 0.001,
+   "mid": 0.972,
+   "bid": 0.967,
+   "ask": 0.977,
+   "shares": 45.4968,
+   "cost": 44.2229,
+   "ts": 1798837412.582833,
+   "end_ts": 1798862400.0,
+   "hours": 6.94,
+   "liq": 9316,
+   "vol_opt": 272.17,
+   "vol_cons": 272.17,
+   "t_opt": 1798840159,
+   "fill_ts": 1798840159,
+   "mark": 0.974,
+   "stuck": false,
+   "disputed": false,
+   "payout": 45.4968,
+   "pnl": 1.2739,
+   "result": 1.0,
+   "closed_ts": "2027-01-02T05:06:56Z",
+   "days": 0.3
   }
  ],
  "runs": [
@@ -5390,13 +5391,33 @@
    "placed": 0,
    "shadow_open": 888,
    "shadow_closed": 47
+  },
+  {
+   "datos": true,
+   "scan": {
+    "ventanas": 14,
+    "topes": 5,
+    "cortadas": 0,
+    "errores": 0
+   },
+   "ts": "2027-01-02T05:09:41Z",
+   "equity": 990.72,
+   "cash": 447.52,
+   "orders": 13,
+   "positions": 0,
+   "closed": 38,
+   "scanned": 18420,
+   "candidates": 489,
+   "placed": 1,
+   "shadow_open": 921,
+   "shadow_closed": 23
   }
  ],
  "halted": false,
  "stats": {
-  "placed": 206,
+  "placed": 207,
   "filled": 38,
-  "expired": 155,
+  "expired": 156,
   "touched_not_filled": 0,
   "solo_optimista": 2
  },
@@ -6605,50 +6626,6 @@
    "ts": 1798693363,
    "end_ts": 1798779540,
    "q": "Will Monster launch a token by December 31, 2026?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "4338099",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x750ddb1d6fe0bcf447e9c2b8f641e294b84b0a2686a56d719bdb134c1438e4df",
-   "token": "106632778664391508360040609135646906565239036865307086046223783442671855755924",
-   "event_id": "983313",
-   "game_ts": null,
-   "placed_ts": 1798693409.5949016,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798693363,
-   "end_ts": 1798779540,
-   "q": "Will PumpSwap monthly volume hit $20B in 2026?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "4338100",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x7388248139f700585bc6499967a97aab857699b0b958d401d2334d2dfd8e5bbb",
-   "token": "19695443238648663178357389678506213375662669676878095581192905669004433101333",
-   "event_id": "983313",
-   "game_ts": null,
-   "placed_ts": 1798693409.59492,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798693363,
-   "end_ts": 1798779540,
-   "q": "Will PumpSwap monthly volume hit $25B in 2026?",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -9912,50 +9889,6 @@
    "llena_cons": 0
   },
   {
-   "id": "4338101",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0xff849cce962ff587cb16659ac4cfec2e56e3a7f39abb8472642b4a537fcd0c4b",
-   "token": "104160224374521513432781047495088441804614849108389379757865482601127771051306",
-   "event_id": "983313",
-   "game_ts": null,
-   "placed_ts": 1798737012.869624,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798736801,
-   "end_ts": 1798779540,
-   "q": "Will PumpSwap monthly volume hit $30B in 2026?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "4338102",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x2bf289d7697188a934352cc5842d91931ecf07c619a89528bff322e4936218d5",
-   "token": "27088228960133927386121742353100725729769652201311002299226974790582898821992",
-   "event_id": "983313",
-   "game_ts": null,
-   "placed_ts": 1798737012.86964,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798736801,
-   "end_ts": 1798779540,
-   "q": "Will PumpSwap monthly volume hit $35B in 2026?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "6656704",
    "rule": "otros_cierre",
    "cat": "otros",
@@ -11056,28 +10989,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8163791",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01f3115e13e439721be87b1e34ef2a2fef000000000000000000000000000000",
-   "token": "881776551342115545418913753517807811058086575829557388891679958806837592065",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798776391.5865839,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798776280,
-   "end_ts": 1798853400,
-   "q": "Spread: Mavericks (-12.5)",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "8050855",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -11753,28 +11664,6 @@
    "ts": 1798783373,
    "end_ts": 1798889400,
    "q": "Cagliari Calcio vs. Genoa CFC: Genoa CFC O/U 3.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8163783",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0181ad121efa452835b11fc1c420bcf312000000000000000000000000000000",
-   "token": "681430610599036659151247651166543258629514846366490560556200438272953942017",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798787151.0522528,
-   "shares": 51.5464,
-   "px": 0.97,
-   "tick": 0.001,
-   "ts": 1798787059,
-   "end_ts": 1798853400,
-   "q": "Spread: Mavericks (-10.5)",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -12633,28 +12522,6 @@
    "ts": 1798792235,
    "end_ts": 1798866000,
    "q": "Will XRP dip to $0.50 on January 1?",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8170240",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01e0134f2999e9f12834369c58391b0d6e000000000000000000000000000000",
-   "token": "848219858491120641872497387022045674559908268144642413272063786048519405569",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798794351.5527203,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798794261,
-   "end_ts": 1798853400,
-   "q": "Jabari Smith Jr.: Assists O/U 5.5",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -14202,28 +14069,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8170246",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01a71a47ac05255b3d2ec31a7a11184526000000000000000000000000000000",
-   "token": "747557686078317570880211259670237134410751760968802976273386611266843312129",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798801556.1705346,
-   "shares": 51.0204,
-   "px": 0.98,
-   "tick": 0.001,
-   "ts": 1798801463,
-   "end_ts": 1798853400,
-   "q": "Zaccharie Risacher: Assists O/U 5.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "8034625",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15346,28 +15191,6 @@
    "llena_cons": 0
   },
   {
-   "id": "7948492",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 0,
-   "condition_id": "0x01547496a765aa0894e90f2d4a4975bb8a000000000000000000000000000000",
-   "token": "601532666221853382110653409984140203597371944015837802068479372540292104192",
-   "event_id": "1592816",
-   "game_ts": 1798862400.0,
-   "placed_ts": 1798808772.1794574,
-   "shares": 51.3347,
-   "px": 0.974,
-   "tick": 0.001,
-   "ts": 1798808667,
-   "end_ts": 1798862400,
-   "q": "Wellington Phoenix FC vs. Newcastle United Jets FC: O/U 0.5",
-   "touched": "ok",
-   "vol_opt": 272.17,
-   "vol_cons": 272.17,
-   "llena_opt": 1,
-   "llena_cons": 1
-  },
-  {
    "id": "8169940",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -15537,28 +15360,6 @@
    "ts": 1798808667,
    "end_ts": 1798912800,
    "q": "Dijon Football Côte d'Or vs. FC Nantes: O/U 8.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
-   "id": "8170243",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01830a64b7c793efcdf77e4022ae6c167f000000000000000000000000000000",
-   "token": "683841546881620308493396452234203527071052846871529139452173763527869202433",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798812368.5735943,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798812272,
-   "end_ts": 1798853400,
-   "q": "Max Christie: Assists O/U 5.5",
    "touched": "ok",
    "vol_opt": 0.0,
    "vol_cons": 0.0,
@@ -17370,132 +17171,6 @@
    "llena_cons": 0
   },
   {
-   "id": "8039254",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01425ea3856a1cecdd91aeeec8fd52c4b7000000000000000000000000000000",
-   "token": "569577927536731956457351710392963318414112540174571635360437061105886429184",
-   "event_id": "1616871",
-   "game_ts": null,
-   "placed_ts": 1798819564.5458589,
-   "shares": 50.7099,
-   "px": 0.986,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Will the price of Ethereum be above $1,600 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039255",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x02c2c510671aebfaff3f342ac86bc47e8e000b00000000000000000000000500",
-   "token": "1248754113981244779620617701608170256978954251390042494933344165370519356672",
-   "event_id": "1616872",
-   "game_ts": null,
-   "placed_ts": 1798819564.5458894,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039306",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x0205801fe7a65b5f73f1f43253372789ae000b00000000000000000000000500",
-   "token": "914344216176735217324389073196130802070501044713357512616212813496165860609",
-   "event_id": "1616883",
-   "game_ts": null,
-   "placed_ts": 1798819564.5459394,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Will the price of Ethereum be between $1,500 and $1,600 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039308",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x0205801fe7a65b5f73f1f43253372789ae000b00000000000000000000000600",
-   "token": "914344216176735217324389073196130802070501044713357512616212813496165860864",
-   "event_id": "1616883",
-   "game_ts": null,
-   "placed_ts": 1798819564.5459604,
-   "shares": 50.6073,
-   "px": 0.988,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Will the price of Ethereum be between $1,600 and $1,700 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8039336",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x014d3ba33c0d1cecc896512c85c679ed13000000000000000000000000000000",
-   "token": "588771676401101241073340420797393877804587331889077549809979705970749603840",
-   "event_id": "1616913",
-   "game_ts": null,
-   "placed_ts": 1798819564.5460043,
-   "shares": 51.2295,
-   "px": 0.976,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Will the price of Solana be above $60 on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8141948",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01619784be6966594037449c61340eacfc000000000000000000000000000000",
-   "token": "624742756330789486931944617215219801824042048033378238877139282065465802752",
-   "event_id": "1642361",
-   "game_ts": null,
-   "placed_ts": 1798819564.5473387,
-   "shares": 50.1002,
-   "px": 0.998,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Ethereum Up or Down on January 1?",
-   "touched": null
-  },
-  {
-   "id": "8157574",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 1,
-   "condition_id": "0x01c953ab96d68380d7a16561606ca251ed000000000000000000000000000000",
-   "token": "808026579586474899913654843660991469897215120574508697798144754422699261953",
-   "event_id": "1646411",
-   "game_ts": null,
-   "placed_ts": 1798819564.5473673,
-   "shares": 50.9684,
-   "px": 0.981,
-   "tick": 0.001,
-   "ts": 1798819469,
-   "end_ts": 1798822800,
-   "q": "Bitcoin Up or Down - January 1, 8:00AM-12:00PM ET",
-   "touched": null
-  },
-  {
    "id": "8037481",
    "rule": "deportes_previo",
    "cat": "deportes",
@@ -17511,7 +17186,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Arsenal FC vs. Ipswich Town FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037537",
@@ -17529,7 +17208,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Liverpool FC vs. Coventry City FC: Coventry City FC O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8054229",
@@ -17547,7 +17230,11 @@
    "ts": 1798819469,
    "end_ts": 1798896600,
    "q": "Spread: US Sambenedettese (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8069733",
@@ -17565,7 +17252,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Cambridge United FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070521",
@@ -17583,7 +17274,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Gillingham FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070571",
@@ -17601,7 +17296,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Northampton Town FC vs. Bristol Rovers FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072109",
@@ -17619,7 +17318,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Altrincham FC vs. Yeovil Town FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072139",
@@ -17637,7 +17340,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "FC Halifax Town vs. Southend United FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072199",
@@ -17655,7 +17362,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Solihull Moors FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072312",
@@ -17673,7 +17384,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Harrogate Town AFC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072323",
@@ -17691,7 +17406,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Sutton United FC vs. Harrogate Town AFC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072347",
@@ -17709,7 +17428,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Gateshead FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 82.29,
+   "vol_cons": 82.29,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8072386",
@@ -17727,7 +17450,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Eastleigh FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072465",
@@ -17745,7 +17472,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "AFC Fylde vs. Boreham Wood FC: O/U 0.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123741",
@@ -17763,7 +17494,11 @@
    "ts": 1798819469,
    "end_ts": 1798904700,
    "q": "Spread: Al-Nasr Dubai CSC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123755",
@@ -17781,7 +17516,11 @@
    "ts": 1798819469,
    "end_ts": 1798904700,
    "q": "Al Wasl FC vs. Al-Nasr Dubai CSC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123756",
@@ -17799,7 +17538,11 @@
    "ts": 1798819469,
    "end_ts": 1798904700,
    "q": "Al Wasl FC vs. Al-Nasr Dubai CSC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131277",
@@ -17817,7 +17560,11 @@
    "ts": 1798819469,
    "end_ts": 1798901700,
    "q": "Al Diraiyah Saudi Club vs. Al Shabab Saudi Club: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131756",
@@ -17835,7 +17582,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Heart of Midlothian FC vs. Kilmarnock FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141519",
@@ -17853,7 +17604,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Slough Town (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141557",
@@ -17871,7 +17626,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Hemel Hempstead Town (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141578",
@@ -17889,7 +17648,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Tonbridge Angels (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141595",
@@ -17907,7 +17670,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Walton and Hersham FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141634",
@@ -17925,7 +17692,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Dagenham and Redbridge FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141670",
@@ -17943,7 +17714,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Braintree Town FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141689",
@@ -17961,7 +17736,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: AFC Totton (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8155948",
@@ -17979,7 +17758,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Maidenhead United FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8155949",
@@ -17997,7 +17780,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Salisbury FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8155966",
@@ -18015,7 +17802,11 @@
    "ts": 1798819469,
    "end_ts": 1798902000,
    "q": "Spread: Folkestone Invicta (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039723",
@@ -18033,7 +17824,11 @@
    "ts": 1798819469,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: Frosinone Calcio O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039724",
@@ -18051,7 +17846,11 @@
    "ts": 1798819469,
    "end_ts": 1798909200,
    "q": "AS Roma vs. Frosinone Calcio: Frosinone Calcio O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057955",
@@ -18069,7 +17868,11 @@
    "ts": 1798819469,
    "end_ts": 1798907400,
    "q": "ASD Pineto Calcio vs. Latina Calcio: 1st Half O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127189",
@@ -18087,7 +17890,11 @@
    "ts": 1798819469,
    "end_ts": 1798912800,
    "q": "Clermont Foot 63 vs. Pau FC: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131185",
@@ -18105,7 +17912,11 @@
    "ts": 1798819469,
    "end_ts": 1798907400,
    "q": "Spread: Al Khaleej Saudi Club (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7917898",
@@ -18123,7 +17934,11 @@
    "ts": 1798819469,
    "end_ts": 1798927200,
    "q": "Northwestern Wildcats vs. USC Trojans (W)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7917913",
@@ -18141,7 +17956,11 @@
    "ts": 1798819469,
    "end_ts": 1798927200,
    "q": "UC Riverside Highlanders vs. UC Santa Barbara Gauchos (W)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "7985949",
@@ -18159,7 +17978,11 @@
    "ts": 1798819469,
    "end_ts": 1798925400,
    "q": "Spread: Commanders (-14.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8042067",
@@ -18177,7 +18000,11 @@
    "ts": 1798819469,
    "end_ts": 1798919100,
    "q": "AC Monza vs. AC Milan: AC Monza O/U 3.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8090361",
@@ -18195,61 +18022,11 @@
    "ts": 1798819469,
    "end_ts": 1798920000,
    "q": "IR Tanger vs. COD Meknès: 1st Half O/U 3.5",
-   "touched": null
-  },
-  {
-   "id": "8161145",
-   "rule": "cripto_cierre",
-   "cat": "cripto",
-   "side": 0,
-   "condition_id": "0x01053879697c209a7ea66f0218ce1f1300000000000000000000000000000000",
-   "token": "461536854964978965092749861274124344286744702075324401739529974014151753728",
-   "event_id": "1647103",
-   "game_ts": null,
-   "placed_ts": 1798823184.4962354,
-   "shares": 50.2513,
-   "px": 0.995,
-   "tick": 0.001,
-   "ts": 1798823077,
-   "end_ts": 1798823100,
-   "q": "Zcash Up or Down - January 1, 12:00PM-12:05PM ET",
-   "touched": null
-  },
-  {
-   "id": "8140587",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x028ff8a7d7cebe042b144f584cb6ea39de008000000000000000000000000a00",
-   "token": "1159000985562130747688145030755442554587485114742988020878840866696671005184",
-   "event_id": "1641852",
-   "game_ts": null,
-   "placed_ts": 1798823184.5064783,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798823077,
-   "end_ts": 1798847940,
-   "q": "Will \"Rockin' Around The Christmas Tree - Brenda Lee\" be the #1 US song this week?",
-   "touched": null
-  },
-  {
-   "id": "8140633",
-   "rule": "otros_cierre",
-   "cat": "otros",
-   "side": 0,
-   "condition_id": "0x02c2032d381823970bde06df1fec731029008000000000000000000000000700",
-   "token": "1247415952077598281903987060978087317605581937642747565375116277308597470976",
-   "event_id": "1641865",
-   "game_ts": null,
-   "placed_ts": 1798823184.5065405,
-   "shares": 50.1505,
-   "px": 0.997,
-   "tick": 0.001,
-   "ts": 1798823077,
-   "end_ts": 1798847940,
-   "q": "Will \"Last Christmas - Wham!\" be the #1 song this week?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8035055",
@@ -18267,7 +18044,11 @@
    "ts": 1798823077,
    "end_ts": 1798894800,
    "q": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: Club Atlético de Madrid O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8036430",
@@ -18285,7 +18066,11 @@
    "ts": 1798823077,
    "end_ts": 1798898400,
    "q": "Spread: Venezia FC (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072516",
@@ -18303,7 +18088,11 @@
    "ts": 1798823077,
    "end_ts": 1798894800,
    "q": "Wealdstone FC vs. Aldershot Town FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123812",
@@ -18321,7 +18110,11 @@
    "ts": 1798823077,
    "end_ts": 1798894500,
    "q": "Spread: Dubai United FC (-1.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8123814",
@@ -18339,7 +18132,11 @@
    "ts": 1798823077,
    "end_ts": 1798894500,
    "q": "Spread: Dubai United FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131323",
@@ -18357,7 +18154,11 @@
    "ts": 1798823077,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131330",
@@ -18375,7 +18176,11 @@
    "ts": 1798823077,
    "end_ts": 1798896600,
    "q": "Al Faisaly Saudi Club vs. Al Riyadh Saudi Club: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037510",
@@ -18393,7 +18198,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Spread: Liverpool FC (-5.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037527",
@@ -18411,7 +18220,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Liverpool FC vs. Coventry City FC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8037612",
@@ -18429,7 +18242,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Sunderland AFC vs. Hull City AFC: O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 7.61,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057150",
@@ -18447,7 +18264,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,100 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057151",
@@ -18465,7 +18286,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be less than $40,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 1215.35,
+   "vol_cons": 552.24,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057153",
@@ -18483,7 +18308,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,200 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057154",
@@ -18501,7 +18330,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,300 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057155",
@@ -18519,7 +18352,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $42,000 and $44,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 7937.42,
+   "vol_cons": 7937.42,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057156",
@@ -18537,7 +18374,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,400 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 8102.79,
+   "vol_cons": 8102.79,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057157",
@@ -18555,7 +18396,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $44,000 and $46,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 14797.99,
+   "vol_cons": 14797.99,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057158",
@@ -18573,7 +18418,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,500 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 16663.91,
+   "vol_cons": 14594.34,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057164",
@@ -18591,7 +18440,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $1,800 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 510.96,
+   "vol_cons": 510.96,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057165",
@@ -18609,7 +18462,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $52,000 and $54,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057167",
@@ -18627,7 +18484,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be between $54,000 and $56,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057168",
@@ -18645,7 +18506,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $2,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057170",
@@ -18663,7 +18528,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be above $2,100 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057173",
@@ -18681,7 +18550,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,100 and $1,200 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 10.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057174",
@@ -18699,7 +18572,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $40,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 15594.08,
+   "vol_cons": 14594.08,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057175",
@@ -18717,7 +18594,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,200 and $1,300 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 710.94,
+   "vol_cons": 710.94,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057176",
@@ -18735,7 +18616,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $42,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 16306.98,
+   "vol_cons": 16306.98,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057177",
@@ -18753,7 +18638,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,300 and $1,400 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 389.09,
+   "vol_cons": 389.09,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057178",
@@ -18771,7 +18660,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $44,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 41851.74,
+   "vol_cons": 41851.74,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057179",
@@ -18789,7 +18682,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,400 and $1,500 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 1867.05,
+   "vol_cons": 1867.05,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057180",
@@ -18807,7 +18704,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $46,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 69085.43,
+   "vol_cons": 68839.28,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057186",
@@ -18825,7 +18726,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $52,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 569.33,
+   "vol_cons": 516.7,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057187",
@@ -18843,7 +18748,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $54,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 646.75,
+   "vol_cons": 0.0,
+   "llena_opt": 1,
+   "llena_cons": 0
   },
   {
    "id": "8057189",
@@ -18861,7 +18770,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be between $1,800 and $1,900 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057199",
@@ -18879,7 +18792,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Bitcoin be above $56,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 3040.0,
+   "vol_cons": 3040.0,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057202",
@@ -18897,7 +18814,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Ethereum be greater than $2,000 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057232",
@@ -18915,7 +18836,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $35 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057234",
@@ -18933,7 +18858,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $40 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057235",
@@ -18951,7 +18880,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $20 and $30 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057236",
@@ -18969,7 +18902,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $45 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057237",
@@ -18987,7 +18924,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $30 and $40 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057238",
@@ -19005,7 +18946,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $50 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 25.0,
+   "vol_cons": 25.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057239",
@@ -19023,7 +18968,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $55 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 344.72,
+   "vol_cons": 344.72,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057240",
@@ -19041,7 +18990,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $40 and $50 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 9.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057245",
@@ -19059,7 +19012,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $70 and $80 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057248",
@@ -19077,7 +19034,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $75 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057249",
@@ -19095,7 +19056,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $90 and $100 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057250",
@@ -19113,7 +19078,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $80 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057251",
@@ -19131,7 +19100,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be between $100 and $110 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057252",
@@ -19149,7 +19122,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be above $85 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057253",
@@ -19167,7 +19144,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of Solana be greater than $110 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057254",
@@ -19185,7 +19166,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.30 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057256",
@@ -19203,7 +19188,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.40 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057258",
@@ -19221,7 +19210,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.50 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057260",
@@ -19239,7 +19232,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.60 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057261",
@@ -19257,7 +19254,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.60 and $0.70 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 259.96,
+   "vol_cons": 259.96,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057262",
@@ -19275,7 +19276,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.70 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 91.03,
+   "vol_cons": 91.03,
+   "llena_opt": 1,
+   "llena_cons": 1
   },
   {
    "id": "8057265",
@@ -19293,7 +19298,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.80 and $0.90 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 38.82,
+   "vol_cons": 38.82,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057266",
@@ -19311,7 +19320,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $0.90 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057267",
@@ -19329,7 +19342,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $0.90 and $1.00 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057268",
@@ -19347,7 +19364,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $1.00 and $1.10 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057269",
@@ -19365,7 +19386,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.00 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057270",
@@ -19383,7 +19408,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be between $1.10 and $1.20 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057271",
@@ -19401,7 +19430,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.10 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057272",
@@ -19419,7 +19452,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.20 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057274",
@@ -19437,7 +19474,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be greater than $1.30 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057275",
@@ -19455,7 +19496,11 @@
    "ts": 1798823077,
    "end_ts": 1798909200,
    "q": "Will the price of XRP be above $1.30 on January 2?",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057862",
@@ -19473,7 +19518,11 @@
    "ts": 1798823077,
    "end_ts": 1798907400,
    "q": "Spread: Cosenza Calcio (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057863",
@@ -19491,7 +19540,11 @@
    "ts": 1798823077,
    "end_ts": 1798907400,
    "q": "Spread: Audace Cerignola (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057910",
@@ -19509,7 +19562,11 @@
    "ts": 1798823077,
    "end_ts": 1798907400,
    "q": "SS Monopoli vs. Altamura Societa' Sportiva SRL: O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057934",
@@ -19527,7 +19584,11 @@
    "ts": 1798823077,
    "end_ts": 1798907400,
    "q": "Spread: ASD Pineto Calcio (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8057937",
@@ -19545,7 +19606,11 @@
    "ts": 1798823077,
    "end_ts": 1798907400,
    "q": "Spread: Latina Calcio (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8070520",
@@ -19563,7 +19628,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Spread: Exeter City FC (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072140",
@@ -19581,7 +19650,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "FC Halifax Town vs. Southend United FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8072442",
@@ -19599,7 +19672,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Forest Green Rovers FC vs. Barrow AFC: 1st Half O/U 4.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131231",
@@ -19617,7 +19694,11 @@
    "ts": 1798823077,
    "end_ts": 1798907400,
    "q": "Al Qadisiyah Saudi Club vs. Al Khaleej Saudi Club: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8131755",
@@ -19635,7 +19716,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Heart of Midlothian FC vs. Kilmarnock FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8141653",
@@ -19653,7 +19738,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Spread: Chesham United (-3.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8164714",
@@ -19671,7 +19760,11 @@
    "ts": 1798823077,
    "end_ts": 1798902000,
    "q": "Dungannon Swifts vs. Limavady United FC: Dungannon Swifts O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8039907",
@@ -19689,7 +19782,11 @@
    "ts": 1798823077,
    "end_ts": 1798911000,
    "q": "AFC Bournemouth vs. Aston Villa FC: Aston Villa FC O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125020",
@@ -19707,7 +19804,11 @@
    "ts": 1798823077,
    "end_ts": 1798911000,
    "q": "Spread: Burgos CF (-2.5)",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125034",
@@ -19725,7 +19826,11 @@
    "ts": 1798823077,
    "end_ts": 1798911000,
    "q": "Real Valladolid CF vs. Burgos CF: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8125035",
@@ -19743,7 +19848,11 @@
    "ts": 1798823077,
    "end_ts": 1798911000,
    "q": "Real Valladolid CF vs. Burgos CF: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8126882",
@@ -19761,7 +19870,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8126886",
@@ -19779,7 +19892,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8126891",
@@ -19797,7 +19914,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "USL Dunkerque vs. US Boulogne Côte d'Opale: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8126984",
@@ -19815,7 +19936,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Rodez Aveyron Football vs. Red Star FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8126986",
@@ -19833,7 +19958,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Rodez Aveyron Football vs. Red Star FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127065",
@@ -19851,7 +19980,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Grenoble Foot 38 vs. FC Sochaux-Montbéliard: O/U 5.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127075",
@@ -19869,7 +20002,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Grenoble Foot 38 vs. FC Sochaux-Montbéliard: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127190",
@@ -19887,7 +20024,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Clermont Foot 63 vs. Pau FC: O/U 7.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127191",
@@ -19905,7 +20046,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Clermont Foot 63 vs. Pau FC: O/U 8.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127384",
@@ -19923,7 +20068,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Montpellier HSC vs. En Avant Guingamp: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8127529",
@@ -19941,7 +20090,11 @@
    "ts": 1798823077,
    "end_ts": 1798912800,
    "q": "Dijon Football Côte d'Or vs. FC Nantes: O/U 6.5",
-   "touched": null
+   "touched": "ok",
+   "vol_opt": 0.0,
+   "vol_cons": 0.0,
+   "llena_opt": 0,
+   "llena_cons": 0
   },
   {
    "id": "8161159",
@@ -20212,28 +20365,6 @@
    "end_ts": 1798902000,
    "q": "Spread: Dover Athletic FC (-3.5)",
    "touched": null
-  },
-  {
-   "id": "8163799",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x0124ab55087e9fe235304c30e2a46027c7000000000000000000000000000000",
-   "token": "517101834030644768432643832619257057350808435430994997697735099723028627457",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798826679.2846222,
-   "shares": 50.9165,
-   "px": 0.982,
-   "tick": 0.001,
-   "ts": 1798826611,
-   "end_ts": 1798853400,
-   "q": "Spread: Mavericks (-14.5)",
-   "touched": "ok",
-   "vol_opt": 248.62,
-   "vol_cons": 248.62,
-   "llena_opt": 1,
-   "llena_cons": 1
   },
   {
    "id": "7948512",
@@ -20564,28 +20695,6 @@
    "touched": null
   },
   {
-   "id": "8169761",
-   "rule": "deportes_previo",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01fed16f08b7f2ebc78e570f386dc341d6000000000000000000000000000000",
-   "token": "902537461495705815504693231772691074534392557533281114146661102718172528641",
-   "event_id": "1583731",
-   "game_ts": 1798853400.0,
-   "placed_ts": 1798830263.0012345,
-   "shares": 51.2821,
-   "px": 0.975,
-   "tick": 0.001,
-   "ts": 1798830199,
-   "end_ts": 1798853400,
-   "q": "Santi Aldama: Assists O/U 7.5",
-   "touched": "ok",
-   "vol_opt": 0.0,
-   "vol_cons": 0.0,
-   "llena_opt": 0,
-   "llena_cons": 0
-  },
-  {
    "id": "8168203",
    "rule": "cripto_cierre",
    "cat": "cripto",
@@ -20799,24 +20908,6 @@
    "ts": 1798830199,
    "end_ts": 1798912800,
    "q": "Glentoran FC vs. Cliftonville FC: O/U 6.5",
-   "touched": null
-  },
-  {
-   "id": "7973086",
-   "rule": "post_fin_95_97",
-   "cat": "deportes",
-   "side": 1,
-   "condition_id": "0x01d524a92c2110647025265e5cfa84d20b000000000000000000000000000000",
-   "token": "828904297127876046812127585423498205769640567765012577585489340893210083329",
-   "event_id": "1599201",
-   "game_ts": 1798822800.0,
-   "placed_ts": 1798833922.5063372,
-   "shares": 52.6316,
-   "px": 0.95,
-   "tick": 0.001,
-   "ts": 1798833836,
-   "end_ts": 1798822800,
-   "q": "Spread: Notre Dame (-23.5)",
    "touched": null
   },
   {
@@ -23579,6 +23670,1014 @@
    "ts": 1798862715,
    "end_ts": 1798939800,
    "q": "Spread: Warriors (-33.5)",
+   "touched": null
+  },
+  {
+   "id": "8036460",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x011fbff7d1ab13f3bffc923fb8870a6c8e000000000000000000000000000000",
+   "token": "508410022331106426901829797649352590402814374334832153452458500347226226689",
+   "event_id": "1616436",
+   "game_ts": 1798898400.0,
+   "placed_ts": 1798866581.7665505,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798898400,
+   "q": "Torino FC vs. Venezia FC: Torino FC O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8054319",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x016837c1c431c5ad1202a1249f228084ad000000000000000000000000000000",
+   "token": "636449763300682850771099560848199760635241871276552346739073419673627262977",
+   "event_id": "1620995",
+   "game_ts": 1798896600.0,
+   "placed_ts": 1798866581.7689059,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798896600,
+   "q": "Spezia Calcio vs. US Grosseto: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8054355",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a6c1e145747bf18f48fdba5b0ea43092000000000000000000000000000000",
+   "token": "746947571683875801756144152978365494013376883152612250772539203003713847297",
+   "event_id": "1620997",
+   "game_ts": 1798896600.0,
+   "placed_ts": 1798866581.7691104,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798896600,
+   "q": "US Pianese vs. Campobasso FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8054356",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01e085127abc960e271aa91de7a9b1149a000000000000000000000000000000",
+   "token": "849005021562467059198195328841868019012907337129747254800870811147912085505",
+   "event_id": "1620997",
+   "game_ts": 1798896600.0,
+   "placed_ts": 1798866581.7691286,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798896600,
+   "q": "US Pianese vs. Campobasso FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8054380",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0176c7de9ce6df6677d19fa615b01ee13e000000000000000000000000000000",
+   "token": "662180251381980171626973898850747987674904935563961773490673857884730687489",
+   "event_id": "1620998",
+   "game_ts": 1798896600.0,
+   "placed_ts": 1798866581.769262,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798896600,
+   "q": "Spread: Juventus Next Gen (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8054392",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x013e90ae5d8181bdf7b20c2765627bb2a1000000000000000000000000000000",
+   "token": "562855918951503276807044075439648564605470819841941180346990247563218649089",
+   "event_id": "1620998",
+   "game_ts": 1798896600.0,
+   "placed_ts": 1798866581.7693326,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798896600,
+   "q": "Novara FC vs. Juventus Next Gen: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8054393",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01082cc094551392daad79ff42eff21ab6000000000000000000000000000000",
+   "token": "466756493871729933170671991594867996588262113637279426215974877517829898241",
+   "event_id": "1620998",
+   "game_ts": 1798896600.0,
+   "placed_ts": 1798866581.7693489,
+   "shares": 50.813,
+   "px": 0.984,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798896600,
+   "q": "Novara FC vs. Juventus Next Gen: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072510",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01be003d36f0399f3ccafebd058080e50c000000000000000000000000000000",
+   "token": "788015441233592725742876077536452042443490259399184639166378766425751814145",
+   "event_id": "1625580",
+   "game_ts": 1798894800.0,
+   "placed_ts": 1798866581.7707088,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798894800,
+   "q": "Wealdstone FC vs. Aldershot Town FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8038014",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01ddd1942302517b6ce6ffff9e3fa1afa5000000000000000000000000000000",
+   "token": "844232508644759188751034649199527367415249591881559415729169963829061222401",
+   "event_id": "1616755",
+   "game_ts": 1798905600.0,
+   "placed_ts": 1798866581.7804046,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798905600,
+   "q": "Stade Brestois 29 vs. Olympique de Marseille: Stade Brestois 29 O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8038020",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01f4603c941d672f63016690b5dfabd0b1000000000000000000000000000000",
+   "token": "884087733233598975010619873153188612462973210296106516162590225125756370945",
+   "event_id": "1616755",
+   "game_ts": 1798905600.0,
+   "placed_ts": 1798866581.7804601,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798905600,
+   "q": "Stade Brestois 29 vs. Olympique de Marseille: Olympique de Marseille O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8038028",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015a763d221d3a8d83770bbbea05d0656e000000000000000000000000000000",
+   "token": "612145138631630876224713493095067904316747687814681596952167521473473282049",
+   "event_id": "1616755",
+   "game_ts": 1798905600.0,
+   "placed_ts": 1798866581.7805138,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798905600,
+   "q": "Stade Brestois 29 vs. Olympique de Marseille: Olympique de Marseille 1st Half O/U 2.5",
+   "touched": null
+  },
+  {
+   "id": "8057172",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x02a3eeaa81605ca4ae654d15007adaac94000b00000000000000000000000000",
+   "token": "1194268981171805598899413141540296380648429526064024742564211948034780561409",
+   "event_id": "1621471",
+   "game_ts": null,
+   "placed_ts": 1798866581.7875123,
+   "shares": 50.1505,
+   "px": 0.997,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798909200,
+   "q": "Will the price of Ethereum be less than $1,100 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057241",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 0,
+   "condition_id": "0x0265ae3110635165cd6335335d2152a6ab000b00000000000000000000000400",
+   "token": "1084279477336731548010487638057985711637209497398078032195436895427847259136",
+   "event_id": "1621512",
+   "game_ts": null,
+   "placed_ts": 1798866581.7875888,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798909200,
+   "q": "Will the price of Solana be between $50 and $60 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057243",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0265ae3110635165cd6335335d2152a6ab000b00000000000000000000000500",
+   "token": "1084279477336731548010487638057985711637209497398078032195436895427847259393",
+   "event_id": "1621512",
+   "game_ts": null,
+   "placed_ts": 1798866581.7876167,
+   "shares": 51.4933,
+   "px": 0.971,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798909200,
+   "q": "Will the price of Solana be between $60 and $70 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8057838",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01b649dfb93e75b61bccc4c39b9e676c1f000000000000000000000000000000",
+   "token": "774388873432823256293544638241587670897238259994703406039630337293420593153",
+   "event_id": "1621609",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798866581.7884521,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798907400,
+   "q": "AC Savoia 1908 vs. AZ Picerno: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8057839",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x019160b820ee96c114d3b94978025a5233000000000000000000000000000000",
+   "token": "709173204723753873256611447218329420541453624433894900815344115325733961729",
+   "event_id": "1621609",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798866581.7884696,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798907400,
+   "q": "AC Savoia 1908 vs. AZ Picerno: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8057875",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a56673dc12e966c2c4b4ab3360102091000000000000000000000000000000",
+   "token": "744549715969423161779385659953613751343580274033727667578761075173005197313",
+   "event_id": "1621610",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798866581.7886488,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798907400,
+   "q": "Cosenza Calcio vs. Audace Cerignola: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8057876",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01f4e82bb5e8187f35f63495f7532dc8c1000000000000000000000000000000",
+   "token": "885025915976357684429446149336980082211144611560715445509467846618332004353",
+   "event_id": "1621610",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798866581.7886643,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798907400,
+   "q": "Cosenza Calcio vs. Audace Cerignola: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8057949",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0124a095d6f523010b419e434b37842cea000000000000000000000000000000",
+   "token": "517027662000501940481458651518331952857913966175285000784781803864721457153",
+   "event_id": "1621612",
+   "game_ts": 1798907400.0,
+   "placed_ts": 1798866581.7889938,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798907400,
+   "q": "ASD Pineto Calcio vs. Latina Calcio: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8072102",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0115e08fe6a845113cad4a100fe6607f38000000000000000000000000000000",
+   "token": "490966507688716210223669934025018340149256674313671428562564896557891584001",
+   "event_id": "1625549",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7909272,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Altrincham FC vs. Yeovil Town FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8072176",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c2f5531646fdca551027057983f2a272000000000000000000000000000000",
+   "token": "796774347026884581790376664376018858918016387429457856947008355633138237441",
+   "event_id": "1625571",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7913375,
+   "shares": 51.0725,
+   "px": 0.979,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Woking FC vs. Scunthorpe United FC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8072177",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x018f03821130fe4761fce93e9ed882896a000000000000000000000000000000",
+   "token": "704996190689146072171720107492871782983447577352930838582619123970555772929",
+   "event_id": "1625571",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7913547,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Woking FC vs. Scunthorpe United FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072324",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01a3a1c79d698f2359906aea4a0f2d0b03000000000000000000000000000000",
+   "token": "741425482910817378470653643347475531205572616699373025546252485971232686081",
+   "event_id": "1625575",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7919068,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Sutton United FC vs. Harrogate Town AFC: O/U 7.5",
+   "touched": null
+  },
+  {
+   "id": "8072325",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01100d803005c0145ad5df1a24a5a3b67d000000000000000000000000000000",
+   "token": "480675580252757750918994590473882120640331547578282521372667138037898018817",
+   "event_id": "1625575",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.791924,
+   "shares": 50.3525,
+   "px": 0.993,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Sutton United FC vs. Harrogate Town AFC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072362",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d25a992766ca349fe92c89faebdb3c91000000000000000000000000000000",
+   "token": "823976018379242995475228225153282702107445795692685847710835925776120938497",
+   "event_id": "1625576",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7921174,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Tamworth FC vs. Gateshead FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072399",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01585bf8d47e0efb23461d56530d30ca84000000000000000000000000000000",
+   "token": "608430157646158904879789905893628241555449097065177277806556184682518544385",
+   "event_id": "1625577",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.792344,
+   "shares": 50.3018,
+   "px": 0.994,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Boston United FC vs. Eastleigh FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8072473",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01864656920173b5d593111c49762f0529000000000000000000000000000000",
+   "token": "689555811439450501973643255690089463435767108618756077514137296590054883329",
+   "event_id": "1625579",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.792555,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "AFC Fylde vs. Boreham Wood FC: O/U 8.5",
+   "touched": null
+  },
+  {
+   "id": "8131263",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0104fcd808c241e900f21cd482cdca0228000000000000000000000000000000",
+   "token": "461125301192662470243593504522537970302218066387239061819360325786973241345",
+   "event_id": "1638964",
+   "game_ts": 1798901700.0,
+   "placed_ts": 1798866581.795555,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798901700,
+   "q": "Spread: Al Diraiyah Saudi Club (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8131762",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x015af2b3578459a250534903c5af3aca17000000000000000000000000000000",
+   "token": "613004142076312776338970047440472613277614193640541063337082396264812773377",
+   "event_id": "1639052",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7961152,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Heart of Midlothian FC vs. Kilmarnock FC: 1st Half O/U 4.5",
+   "touched": null
+  },
+  {
+   "id": "8141659",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 0,
+   "condition_id": "0x0105b79613cf6866d4b6f868cd37d09738000000000000000000000000000000",
+   "token": "462414149566877225370999264819171397639646634333717595848855079665451139072",
+   "event_id": "1642284",
+   "game_ts": 1798902000.0,
+   "placed_ts": 1798866581.7973423,
+   "shares": 51.4403,
+   "px": 0.972,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798902000,
+   "q": "Chesham United vs. Dorking Wanderers: O/U 0.5",
+   "touched": null
+  },
+  {
+   "id": "8161166",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01902641da94f66cd359cbd76b875688b6000000000000000000000000000000",
+   "token": "707002867688424380283360350014212583665172816899607027375502584771564797953",
+   "event_id": "1647127",
+   "game_ts": null,
+   "placed_ts": 1798866581.7980366,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798909200,
+   "q": "Bitcoin Up or Down on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8161167",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x011f0fb230a122b401c9b9571f894bbc1b000000000000000000000000000000",
+   "token": "507193437778382238199683282682754917771661475350531565772933353662452858881",
+   "event_id": "1647129",
+   "game_ts": null,
+   "placed_ts": 1798866581.798058,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798909200,
+   "q": "XRP Up or Down on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8176912",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017d0d750e47a5b45c325363704ce2fc97000000000000000000000000000000",
+   "token": "673261610200678829693849783703499743173353913623342318918638879775194611713",
+   "event_id": "1651532",
+   "game_ts": 1798903800.0,
+   "placed_ts": 1798866581.8028173,
+   "shares": 50.5561,
+   "px": 0.989,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798903800,
+   "q": "Spread: CE Europa (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8176925",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01781dcdeedd673b3faf23fac6cc526424000000000000000000000000000000",
+   "token": "664540198945201630592012143419587907327027396413381085138964332380950626305",
+   "event_id": "1651532",
+   "game_ts": 1798903800.0,
+   "placed_ts": 1798866581.8029041,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798903800,
+   "q": "Real Madrid Castilla vs. CE Europa: O/U 6.5",
+   "touched": null
+  },
+  {
+   "id": "8180009",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01dd2374c68bf3c5af809d7580783156f8000000000000000000000000000000",
+   "token": "843030759284647144996347378803370046938458766000794579096801454529066303489",
+   "event_id": "1585180",
+   "game_ts": 1798909200.0,
+   "placed_ts": 1798866581.8044994,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798909200,
+   "q": "Spread: Georgia Tech Yellow Jackets (-6.5)",
+   "touched": null
+  },
+  {
+   "id": "8041671",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d2852e6321c83c53c8bc1095dfcd42d7000000000000000000000000000000",
+   "token": "824269915048210985573374002677376580083617899858326670542519932804873060353",
+   "event_id": "1617573",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798866581.8081846,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798920000,
+   "q": "FC Lorient vs. AJ Auxerre: AJ Auxerre O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8041724",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x010b5e3a2982c2680adbd67ef45ea45250000000000000000000000000000000",
+   "token": "472398498500928879321073537453372787808081313253107755868489077302111502337",
+   "event_id": "1617586",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798866581.8085008,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798920000,
+   "q": "ES Troyes AC vs. Stade Rennais FC 1901: Stade Rennais FC 1901 O/U 5.5",
+   "touched": null
+  },
+  {
+   "id": "8041773",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01be7fb600f6262f92ff6a1ed450005e2b000000000000000000000000000000",
+   "token": "788895219488755126560688540630430120621287077648144436798739128738771894273",
+   "event_id": "1617587",
+   "game_ts": 1798920000.0,
+   "placed_ts": 1798866581.8087857,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798920000,
+   "q": "Toulouse FC vs. Angers SCO: Angers SCO O/U 3.5",
+   "touched": null
+  },
+  {
+   "id": "8127332",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01d51cb0e6c346a4540bebb8fb49364bbd000000000000000000000000000000",
+   "token": "828849291531544752979378822115854565342110929354184349808670884562015879169",
+   "event_id": "1638415",
+   "game_ts": 1798912800.0,
+   "placed_ts": 1798866581.815506,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798912800,
+   "q": "Spread: Montpellier HSC (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8178362",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01c5962d9c491eb987cf43ab44b0a166c6000000000000000000000000000000",
+   "token": "801418211953024038849364039935596850100449597624305315900694428776558231553",
+   "event_id": "1651878",
+   "game_ts": 1798911900.0,
+   "placed_ts": 1798866581.8198729,
+   "shares": 51.3875,
+   "px": 0.973,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798911900,
+   "q": "Spread: Unionistas de Salamanca CF (-2.5)",
+   "touched": null
+  },
+  {
+   "id": "8178384",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0146d3d780972d9b81b4b5293651ed507b000000000000000000000000000000",
+   "token": "577454221527623956748194788613633894319908773751006221576519725937560911873",
+   "event_id": "1651879",
+   "game_ts": 1798911900.0,
+   "placed_ts": 1798866581.819999,
+   "shares": 50.4541,
+   "px": 0.991,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798911900,
+   "q": "Spread: Pontevedra CF (-3.5)",
+   "touched": null
+  },
+  {
+   "id": "8182117",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01bac8264185f402fd4336ba81437fd9a1000000000000000000000000000000",
+   "token": "782327783279781434791746295392715097871941688332201583451150698049343324161",
+   "event_id": "1585302",
+   "game_ts": 1798916400.0,
+   "placed_ts": 1798866581.8231688,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798916400,
+   "q": "Spread: Northern Iowa Panthers (-27.5)",
+   "touched": null
+  },
+  {
+   "id": "8179376",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01756d67216a4c977f3cba137d641f366a000000000000000000000000000000",
+   "token": "659789025907678816988271471330873031255399398402518204869866336881741922305",
+   "event_id": "1585474",
+   "game_ts": 1798927200.0,
+   "placed_ts": 1798866581.838088,
+   "shares": 51.3347,
+   "px": 0.974,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798927200,
+   "q": "Spread: Nuggets (-30.5)",
+   "touched": null
+  },
+  {
+   "id": "8185605",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0194a6f7a08a815e2044d2cdb3837db51f000000000000000000000000000000",
+   "token": "714958580077805748991629352673486521897810573420934530424659820641182023681",
+   "event_id": "1585301",
+   "game_ts": 1798927200.0,
+   "placed_ts": 1798866581.8434722,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798927200,
+   "q": "Spread: Illinois State Redbirds (-34.5)",
+   "touched": null
+  },
+  {
+   "id": "8185310",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x01bd584cad22761f0bfa164ea62966549a000000000000000000000000000000",
+   "token": "786856364694048360697158753118770213728131156152582408182673492281569312769",
+   "event_id": "1585479",
+   "game_ts": 1798934400.0,
+   "placed_ts": 1798866581.855617,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798934400,
+   "q": "Spread: Heat (-31.5)",
+   "touched": null
+  },
+  {
+   "id": "8187447",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x0108137f0d3be25e5210c54dff6a65feb9000000000000000000000000000000",
+   "token": "466582183589003955822743063214691670652295302347437595668632049324245647361",
+   "event_id": "1585488",
+   "game_ts": 1798939800.0,
+   "placed_ts": 1798866581.8592784,
+   "shares": 51.5464,
+   "px": 0.97,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798939800,
+   "q": "Spread: Nets (-16.5)",
+   "touched": null
+  },
+  {
+   "id": "8187529",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x017519d4dc4fab3801b64ed08a999a8882000000000000000000000000000000",
+   "token": "659212237531178575019814221426135860213803902274115421792082590708778663937",
+   "event_id": "1585488",
+   "game_ts": 1798939800.0,
+   "placed_ts": 1798866581.8594832,
+   "shares": 51.2295,
+   "px": 0.976,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798939800,
+   "q": "Spread: Nets (-18.5)",
+   "touched": null
+  },
+  {
+   "id": "8191064",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x014194d8cb79c2fc55b4181d43474bfdca000000000000000000000000000000",
+   "token": "568185211030151529262716966336957399433395170893894723767013288765036691457",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.86459,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $54,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191066",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x013028b04f65b125b44950f753fa14ed07000000000000000000000000000000",
+   "token": "537402330858618573853009405763710704161782539068693289543480855245950550017",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.8646123,
+   "shares": 50.4032,
+   "px": 0.992,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $53,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191068",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0100abc50382852197e6132ebeb928715f000000000000000000000000000000",
+   "token": "453498358687690710204415549969322859548780355763524224075732481724574072833",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.864631,
+   "shares": 50.5051,
+   "px": 0.99,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $52,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191071",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01a40a32d5c1244936b6c83da8c51b6ead000000000000000000000000000000",
+   "token": "742146155178694711227881199373950093006928454348757658711503644967370227713",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.86465,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin reach $51,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191096",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x01a6c7b788c257b37293494ccdb1ce846d000000000000000000000000000000",
+   "token": "746987856932149165819229630237180152684436696199903043914314209803206918145",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.8647547,
+   "shares": 50.9165,
+   "px": 0.982,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $42,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191097",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0159c3650491adc58950ca2978c20cc6d0000000000000000000000000000000",
+   "token": "610910801321958082974196159897544633700494178484823376226487843703679352833",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.8647726,
+   "shares": 50.7099,
+   "px": 0.986,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $41,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191100",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x0116db3752977b5484187fa13fcd45bd8c000000000000000000000000000000",
+   "token": "492696457953328568134325166659200743606201447967553029157532467948800704513",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.8647907,
+   "shares": 50.7614,
+   "px": 0.985,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $40,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "8191101",
+   "rule": "cripto_cierre",
+   "cat": "cripto",
+   "side": 1,
+   "condition_id": "0x015f958a48c10325aaca582173bd3bbdb1000000000000000000000000000000",
+   "token": "621195408077410412757888086452259176383034144589992985788401475338654187521",
+   "event_id": "1653764",
+   "game_ts": null,
+   "placed_ts": 1798866581.8648095,
+   "shares": 50.6073,
+   "px": 0.988,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798952400,
+   "q": "Will Bitcoin dip to $39,000 on January 2?",
+   "touched": null
+  },
+  {
+   "id": "7966970",
+   "rule": "deportes_previo",
+   "cat": "deportes",
+   "side": 1,
+   "condition_id": "0x014c63c00f3c6d25ea34f8a73f1f79f45d000000000000000000000000000000",
+   "token": "587281676309058293789952665249023057840041207346104092675424180946990006273",
+   "event_id": "1597819",
+   "game_ts": 1798956000.0,
+   "placed_ts": 1798866581.8649282,
+   "shares": 51.2821,
+   "px": 0.975,
+   "tick": 0.001,
+   "ts": 1798866410,
+   "end_ts": 1798956000,
+   "q": "Spread: Perth Glory FC (-2.5)",
    "touched": null
   }
  ],
